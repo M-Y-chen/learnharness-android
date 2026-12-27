@@ -1,0 +1,63 @@
+# 第三方组件与许可说明
+
+本文件汇总「轻学 LearnHarness」安卓版使用的第三方组件及其许可信息，便于用户与发布者核对。它**不是法律意见**；各组件的版权归其各自作者所有，完整许可文本以各组件仓库/发行包为准。
+
+本应用整体以 **GNU AGPL-3.0** 许可发布（见仓库根目录 `LICENSE`，应用内「设置 → 关于 → AGPL-3.0 全文」也可查看）。
+
+## 随 APK 分发的运行时组件
+
+| 组件 | 版本 | 许可 | 用途 / 说明 |
+| --- | --- | --- | --- |
+| AndroidX Core KTX | 1.17.0 | Apache-2.0 | Android 基础扩展 |
+| AndroidX Activity Compose | 1.11.0 | Apache-2.0 | 单 Activity + Compose 入口、返回处理 |
+| AndroidX Lifecycle（runtime-compose / viewmodel） | 2.9.4 | Apache-2.0 | ViewModel 与生命周期感知的状态收集 |
+| AndroidX Core SplashScreen | 1.0.1 | Apache-2.0 | 启动页（兼容 Android 8–11） |
+| Jetpack Compose（BOM 2025.11.01：UI、Foundation、Material 3 1.4.0、UI Tooling 等） | 见 BOM | Apache-2.0 | 全部界面、主题与组件 |
+| Compose Material Icons Core | 1.7.8 | Apache-2.0 | 界面图标 |
+| Kotlin 标准库 | 2.2.21 | Apache-2.0 | 语言运行时 |
+| kotlinx.coroutines | 1.10.2 | Apache-2.0 | 协程、Flow、流式取消 |
+| kotlinx.serialization（JSON） | 1.9.0 | Apache-2.0 | 本地 JSON 持久化与协议解析 |
+| OkHttp / Okio | 4.12.0 | Apache-2.0 | HTTP、SSE 流式请求、测试连接 |
+| Markwon（core、inline-parser、ext-latex、ext-tables、linkify） | 4.6.2 | Apache-2.0 | Markdown 渲染、表格、自动链接、LaTeX 扩展桥接 |
+| CommonMark 及 GFM 表格扩展 | 0.13.0 | BSD-2-Clause | Markwon 的 Markdown 解析依赖（Atlassian CommonMark） |
+| **JLaTeXMath / jlatexmath-android** | 0.2.0（`ru.noties:jlatexmath-android`） | **GPL-2.0**（见下方说明） | LaTeX 公式排版与渲染 |
+
+### 关于 JLaTeXMath（GPLv2 + Classpath Exception）
+
+- `ru.noties:jlatexmath-android:0.2.0` 是 JLaTeXMath 的 Android 移植版；其 Maven POM 声明的许可为 **GNU General Public License, version 2**。
+- 上游 JLaTeXMath（Scilab / Calixte Denizet 等）采用 **GPLv2 with Classpath Exception**；`jlatexmath-android` 是独立的 Android 适配库，并由 Markwon 的 `ext-latex` 通过 `JLatexMathPlugin` 调用。
+- 本应用**未修改**该库源码；它以独立库的形式随 APK 原样分发（包含其内置的 LaTeX 字体资源）。
+- 源码与许可：
+  - https://github.com/noties/jlatexmath-android
+  - https://github.com/opencollab/jlatexmath
+  - GPL-2.0：https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+  - Classpath Exception：https://openjdk.org/legal/gplv2+ce.html
+- Markwon 的 `ext-latex` 会注册 `MarkwonInlineParserPlugin`；Google 的 Markwon 发行包本身为 Apache-2.0。应用内「设置 → 关于 → 开源许可与第三方声明」同样列出了此项。
+
+> 发布者若对 AGPL-3.0 与 GPL-2.0(+Classpath Exception) 组件的组合分发有额外合规要求，请在发布前自行复核；本仓库已如实保留该库的原始许可信息与来源链接。
+
+## 仅用于构建 / 测试、不随 APK 分发的组件
+
+| 组件 | 版本 | 许可 | 用途 |
+| --- | --- | --- | --- |
+| JUnit 4 | 4.13.2 | EPL-1.0 | JVM 单元测试 |
+| Robolectric | 4.16.1 | MIT | JVM 上的 Android/Compose UI 测试 |
+| OkHttp MockWebServer | 4.12.0 | Apache-2.0 | 网络层测试桩 |
+| AndroidX Test Core KTX / Ext JUnit | 1.7.0 / 1.3.0 | Apache-2.0 | Robolectric 集成 |
+| kotlinx-coroutines-test | 1.10.2 | Apache-2.0 | ViewModel 协程测试 |
+| Compose UI Test（ui-test-junit4 / ui-test-manifest） | 见 BOM | Apache-2.0 | Compose 语义/交互测试 |
+
+## 上游与致谢
+
+- 教学理念与产品灵感来自 **Amos Blomqvist** 的 **LearnHarness**：https://github.com/amosblomqvist/learnharness
+- 「轻学 LearnHarness」安卓版是**独立实现的非官方社区版本**，与上游项目没有官方关联，也未获得其背书。它复制/遵循了上游的 AGPL-3.0 许可与教学思路，但不包含上游桌面版的代码、账号、云同步或插件体系。
+- 上游名称与相关权利归其作者所有。
+
+## 许可文本位置
+
+- AGPL-3.0 全文：仓库根目录 `LICENSE`；应用内 `res/raw/agpl_3_0.txt`。
+- Apache-2.0：https://www.apache.org/licenses/LICENSE-2.0
+- BSD-2-Clause：https://opensource.org/licenses/BSD-2-Clause
+- GPL-2.0：https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+- EPL-1.0：https://www.eclipse.org/legal/epl-v10.html
+- MIT：https://opensource.org/licenses/MIT

@@ -1,0 +1,811 @@
+package com.mychen.learnharness.ui
+
+import com.mychen.learnharness.data.model.ModelSettings
+import com.mychen.learnharness.data.model.NotePointInput
+import com.mychen.learnharness.data.store.LearnRepository
+import com.mychen.learnharness.data.store.SettingsStorage
+import com.mychen.learnharness.domain.ProviderPreset
+import com.mychen.learnharness.domain.SessionAnalysis
+import com.mychen.learnharness.domain.SessionProgress
+import com.mychen.learnharness.domain.protocol.MessageParser
+import com.mychen.learnharness.domain.protocol.ParseMode
+import com.mychen.learnharness.network.ChatService
+import com.mychen.learnharness.network.ConnectionTestResult
+import com.mychen.learnharness.network.StreamEvent
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.test.StandardTestDispatcher
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
+import kotlinx.coroutines.test.advanceTimeBy
+import kotlinx.coroutines.test.advanceUntilIdle
+import kotlinx.coroutines.test.resetMain
+import kotlinx.coroutines.test.runCurrent
+import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.test.setMain
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+
+@OptIn(ExperimentalCoroutinesApi::class)
+class MainViewModelTest {
+
+    @get:Rule
+    val tempFolder = TemporaryFolder()
+
+    private val dispatcher = StandardTestDispatcher()
+    private lateinit var repository: LearnRepository
+    private lateinit var storage: InMemorySettingsStorage
+    private lateinit var chat: FakeChatService
+    private lateinit var viewModel: MainViewModel
+    private var now = 1_000L
+    private var idCounter = 0
+
+    @Before
+    fun setUp() {
+        Dispatchers.setMain(dispatcher)
+        repository = LearnRepository(tempFolder.root, clock = { now })
+        storage = InMemorySettingsStorage(ModelSettings(apiKey = "sk-test"))
+        chat = FakeChatService()
+        viewModel = MainViewModel(
+            repository = repository,
+            settingsStorage = storage,
+            chatService = chat,
+            ioDispatcher = dispatcher,
+            clock = { now },
+            idGenerator = { "id-${++idCounter}" },
+            streamPersistIntervalMs = 0L,
+        )
+    }
+
+    @After
+    fun tearDown() {
+        Dispatchers.resetMain()
+    }
+
+    private fun TestScope.collectEvents(): MutableList<String> {
+        val events = mutableListOf<String>()
+        backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) {
+            viewModel.events.collect { events += it }
+        }
+        return events
+    }
+
+    private fun singleQuestion(
+        id: String = "q1",
+        prompt: String = "1+1=?",
+        answer: String = "B",
+        explanation: String = "因为 1+1=2",
+    ) = """
+        ```lh-question
+        {"id":"$id","kind":"single","prompt":"$prompt","options":[{"id":"A","text":"1"},{"id":"B","text":"2"}],"answer":["$answer"],"explanation":"$explanation"}
+        ```
+    """.trimIndent()
+
+    private val shortQuestion = """
+        请简要解释：
+
+        ```lh-question
+        {"id":"q1","kind":"short","prompt":"解释一下","options":[],"answer":[],"reference":"参考要点 A","explanation":"补充说明"}
+        ```
+    """.trimIndent()
+
+    private fun currentSession(id: String) = viewModel.sessions.value.first { it.id == id }
+
+    private fun reloadFromDisk(): LearnRepository = LearnRepository(tempFolder.root, clock = { now }).also { it.load() }
+
+    // -----------------------------------------------------------------------
+    // 初始化
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `init loads settings and data`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        assertTrue(viewModel.loaded.value)
+        assertEquals("sk-test", viewModel.settings.value.apiKey)
+        assertTrue(viewModel.sessions.value.isEmpty())
+        assertTrue(viewModel.notes.value.isEmpty())
+        assertFalse(viewModel.generation.value.isGenerating)
+    }
+
+    // -----------------------------------------------------------------------
+    // 学习会话
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `startLearning injects reference notes and saves plan question and notes on completion`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        repository.saveNotesForSession("old", "旧课", 1, listOf(NotePointInput("n1", "旧要点", "旧内容")))
+
+        val assistantContent = buildString {
+            append("先做一道摸底题。\n\n")
+            append("```lh-plan\n{\"steps\":[{\"id\":\"s1\",\"title\":\"摸底\",\"status\":\"active\"},{\"id\":\"s2\",\"title\":\"讲解\",\"status\":\"pending\"}]}\n```\n\n")
+            append(singleQuestion()).append("\n\n")
+            append("```lh-notes\n{\"points\":[{\"id\":\"n1\",\"title\":\"贝叶斯要点\",\"content\":\"要点内容\"}]}\n```")
+        }
+        chat.streamHandler = { _, _ ->
+            flowOf(
+                StreamEvent.Reasoning("先分析一下"),
+                StreamEvent.Content(assistantContent),
+                StreamEvent.Finished("stop"),
+            )
+        }
+
+        val created = viewModel.startLearning("理解贝叶斯定理", "学过概率论", true)
+        assertNotNull(created)
+        advanceUntilIdle()
+        val id = created!!
+
+        val session = currentSession(id)
+        assertEquals(com.mychen.learnharness.data.model.SessionMode.LEARN, session.mode)
+        assertEquals("理解贝叶斯定理", session.goal)
+        assertEquals("学过概率论", session.background)
+        assertEquals("理解贝叶斯定理", session.title)
+        assertEquals(listOf("old:n1"), session.referenceNoteIds)
+        assertFalse(viewModel.generation.value.isGenerating)
+
+        // 消息
+        assertEquals(2, session.messages.size)
+        val assistant = session.messages.last()
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.COMPLETE, assistant.status)
+        assertEquals(assistantContent, assistant.content)
+        assertEquals("先分析一下", assistant.reasoning)
+        assertEquals(com.mychen.learnharness.data.model.MessageRole.USER, session.messages.first().role)
+        assertTrue(session.messages.first().content.contains("【学习目标】理解贝叶斯定理"))
+        assertTrue(session.messages.first().content.contains("【我的基础/补充说明】学过概率论"))
+
+        // 计划 / 题号 / 要点
+        assertEquals(listOf("s1", "s2"), session.plan?.steps?.map { it.id })
+        assertEquals("s1", session.plan?.activeStep?.id)
+        assertEquals(listOf("q1"), session.questionIds)
+        val savedNote = repository.notes.value.single { it.sessionId == id }
+        assertEquals("贝叶斯要点", savedNote.title)
+        assertEquals("要点内容", savedNote.content)
+        assertEquals(session.title, savedNote.sessionTitle)
+        assertEquals(id, savedNote.sessionId)
+
+        // 发给模型的请求
+        val request = chat.requests.single()
+        assertTrue(request.systemPrompt.contains("学习教练"))
+        assertTrue(request.systemPrompt.contains("学习目标：理解贝叶斯定理"))
+        assertTrue(request.systemPrompt.contains("《旧要点》"))
+        assertTrue(request.systemPrompt.contains("旧内容"))
+        assertTrue(request.systemPrompt.contains("当前学习计划：暂无"))
+        assertEquals(1, request.messages.size)
+        assertEquals("user", request.messages.single().role)
+        assertTrue(request.messages.single().content.contains("【学习目标】理解贝叶斯定理"))
+        assertEquals("sk-test", chat.settingsUsed.single().apiKey)
+
+        // 落盘
+        val reloaded = reloadFromDisk()
+        assertEquals(assistantContent, reloaded.sessions.value.single().messages.last().content)
+        assertEquals("s1", reloaded.sessions.value.single().plan?.steps?.first()?.id)
+        assertEquals(1, reloaded.notes.value.count { it.sessionId == id })
+    }
+
+    @Test
+    fun `startLearning without notes and without configuration guidance`() = runTest(dispatcher) {
+        val events = collectEvents()
+        advanceUntilIdle()
+        assertNull(viewModel.startLearning("   ", "基础", true))
+        advanceUntilIdle()
+        assertTrue(events.any { it.contains("请输入学习目标") })
+        assertTrue(viewModel.sessions.value.isEmpty())
+        assertEquals(0, chat.requests.size)
+
+        // 清空数据后未配置 → 拒绝开始并提示去设置
+        viewModel.clearAllData()
+        advanceUntilIdle()
+        assertNull(viewModel.startLearning("新的目标", "", false))
+        advanceUntilIdle()
+        assertTrue(events.any { it.contains("请先到「设置」配置模型服务") })
+        assertTrue(viewModel.sessions.value.isEmpty())
+        assertEquals(0, chat.requests.size)
+    }
+
+    // -----------------------------------------------------------------------
+    // 练习会话
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `practice session injects selected notes ignores plan blocks and tracks question count`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        repository.saveNotesForSession("old", "旧课", 1, listOf(NotePointInput("n1", "要点甲", "内容甲")))
+
+        val content = buildString {
+            append("先来一题。\n\n")
+            append("```lh-plan\n{\"steps\":[{\"id\":\"s1\",\"title\":\"不应生效\",\"status\":\"active\"}]}\n```\n\n")
+            append("```lh-question\n{\"id\":\"q1\",\"kind\":\"single\",\"prompt\":\"甲？\",\"options\":[{\"id\":\"A\",\"text\":\"是\"},{\"id\":\"B\",\"text\":\"否\"}],\"answer\":[\"A\"]}\n```")
+        }
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content(content), StreamEvent.Finished("stop")) }
+
+        val id = viewModel.startPractice("专项练习", listOf("old:n1"))!!
+        advanceUntilIdle()
+        val session = currentSession(id)
+
+        assertEquals(com.mychen.learnharness.data.model.SessionMode.PRACTICE, session.mode)
+        assertEquals("专项练习", session.title)
+        assertNull("练习模式不应用 lh-plan", session.plan)
+        assertEquals(listOf("q1"), session.questionIds)
+        assertEquals(listOf("old:n1"), session.referenceNoteIds)
+        assertEquals("已出 1 题", SessionProgress.subtitle(session))
+
+        val request = chat.requests.single()
+        assertTrue(request.systemPrompt.contains("练习教练"))
+        assertTrue(request.systemPrompt.contains("练习模式"))
+        assertTrue(request.systemPrompt.contains("《要点甲》"))
+        assertFalse(request.systemPrompt.contains("当前学习计划（App 已保存的快照）"))
+        assertTrue(request.messages.single().content.contains("【练习主题】专项练习"))
+
+        // 未配置的要点 id 被忽略
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("好的。"), StreamEvent.Finished("stop")) }
+        val id2 = viewModel.startPractice("只靠主题", listOf("missing:id"))!!
+        advanceUntilIdle()
+        val second = currentSession(id2)
+        assertTrue(second.referenceNoteIds.isEmpty())
+        assertTrue(chat.requests.last().systemPrompt.contains("参考知识要点\n无。"))
+    }
+
+    @Test
+    fun `practice session by notes only uses note title and clears note selection`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        repository.saveNotesForSession("old", "旧课", 1, listOf(NotePointInput("n1", "贝叶斯公式", "内容")))
+        viewModel.toggleNoteSelection("old:n1")
+        assertEquals(listOf("old:n1"), viewModel.selectedNoteIds.value)
+
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("练习开始。"), StreamEvent.Finished("stop")) }
+        val id = viewModel.startPractice("", listOf("old:n1"))!!
+        advanceUntilIdle()
+
+        val session = currentSession(id)
+        assertEquals("要点练习：贝叶斯公式", session.title)
+        assertEquals("", session.goal)
+        assertTrue(viewModel.selectedNoteIds.value.isEmpty())
+        assertTrue(chat.requests.single().messages.single().content.contains("参考知识要点"))
+    }
+
+    @Test
+    fun `startPractice validates input`() = runTest(dispatcher) {
+        val events = collectEvents()
+        advanceUntilIdle()
+        assertNull(viewModel.startPractice("   ", emptyList()))
+        advanceUntilIdle()
+        assertTrue(events.any { it.contains("至少选择一条知识要点") })
+        assertTrue(viewModel.sessions.value.isEmpty())
+        assertEquals(0, chat.requests.size)
+    }
+
+    // -----------------------------------------------------------------------
+    // 流式 / 停止
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `sendMessage streams increments and stop keeps partial content as stopped`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("你好，我是教练。"), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+
+        chat.streamHandler = { _, _ ->
+            flow {
+                emit(StreamEvent.Content("第一段"))
+                delay(100)
+                emit(StreamEvent.Content("第二段"))
+                emit(StreamEvent.Finished("stop"))
+            }
+        }
+        viewModel.sendMessage(id, "继续讲")
+        advanceTimeBy(50)
+        runCurrent()
+
+        var session = currentSession(id)
+        assertEquals(4, session.messages.size)
+        val streaming = session.messages.last()
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.STREAMING, streaming.status)
+        assertEquals("第一段", streaming.content)
+        assertTrue(viewModel.generation.value.isGenerating)
+        assertEquals(id, viewModel.generation.value.sessionId)
+
+        // 生成中再发送被拒绝，不追加消息
+        viewModel.sendMessage(id, "插队消息")
+        runCurrent()
+        assertEquals(4, currentSession(id).messages.size)
+
+        viewModel.stopGeneration()
+        advanceUntilIdle()
+
+        session = currentSession(id)
+        assertFalse(viewModel.generation.value.isGenerating)
+        assertEquals(4, session.messages.size)
+        val stopped = session.messages.last()
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.STOPPED, stopped.status)
+        assertEquals("第一段", stopped.content)
+        assertNull(stopped.error)
+        assertEquals("继续讲", session.messages[2].content)
+        assertEquals(com.mychen.learnharness.data.model.MessageRole.USER, session.messages[2].role)
+
+        val reloaded = reloadFromDisk()
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.STOPPED, reloaded.sessions.value.single().messages.last().status)
+        assertEquals("第一段", reloaded.sessions.value.single().messages.last().content)
+    }
+
+    @Test
+    fun `failed generation shows error and retry reuses user message without leaking failed reply`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ ->
+            flow {
+                emit(StreamEvent.Content("已经写了一半"))
+                emit(StreamEvent.Failed(com.mychen.learnharness.network.ApiError("网络错误：连接中断")))
+            }
+        }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+
+        var session = currentSession(id)
+        assertEquals(2, session.messages.size)
+        val failed = session.messages.last()
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.ERROR, failed.status)
+        assertEquals("已经写了一半", failed.content)
+        assertEquals("网络错误：连接中断", failed.error)
+        assertFalse(viewModel.generation.value.isGenerating)
+
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("这次成功了"), StreamEvent.Finished("stop")) }
+        viewModel.retry(id)
+        advanceUntilIdle()
+
+        session = currentSession(id)
+        assertEquals("重试应替换失败消息而不是追加", 2, session.messages.size)
+        val ok = session.messages.last()
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.COMPLETE, ok.status)
+        assertEquals("这次成功了", ok.content)
+        assertNull(ok.error)
+        assertEquals(2, chat.requests.size)
+        // 重试请求的历史中不包含失败消息
+        assertEquals(1, chat.requests[1].messages.size)
+        assertEquals("user", chat.requests[1].messages.single().role)
+
+        val reloaded = reloadFromDisk()
+        assertEquals("这次成功了", reloaded.sessions.value.single().messages.last().content)
+        assertEquals(2, reloaded.sessions.value.single().messages.size)
+    }
+
+    @Test
+    fun `retry is ignored when last message is not an error`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("正常回复"), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+        viewModel.retry(id)
+        advanceUntilIdle()
+        assertEquals(1, chat.requests.size)
+        assertEquals(2, currentSession(id).messages.size)
+    }
+
+    @Test
+    fun `empty or reasoning-only completion becomes retryable error`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Reasoning("只有思考"), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+        val message = currentSession(id).messages.last()
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.ERROR, message.status)
+        assertTrue(message.error!!.contains("思考过程"))
+        assertEquals("只有思考", message.reasoning)
+        assertFalse(viewModel.generation.value.isGenerating)
+    }
+
+    // -----------------------------------------------------------------------
+    // 题卡作答
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `choice answer is graded locally forwarded to AI and cannot be submitted twice`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("题目：\n\n" + singleQuestion()), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("算术", "", false)!!
+        advanceUntilIdle()
+        val question = MessageParser.parse(currentSession(id).messages.last().content, ParseMode.COMPLETE).questions.single()
+        assertEquals(listOf("q1"), currentSession(id).questionIds)
+
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("回答正确，因为 1+1=2。"), StreamEvent.Finished("stop")) }
+        viewModel.submitAnswer(id, question, listOf("B"), "", "先排除 A")
+
+        // 本地判分立即可见，AI 反馈仍在生成
+        assertTrue(viewModel.generation.value.isGenerating)
+        var session = currentSession(id)
+        assertEquals(4, session.messages.size)
+        val record = session.answers["q1"]!!
+        assertEquals(true, record.correct)
+        assertEquals(listOf("B"), record.selected)
+        assertEquals("先排除 A", record.reasoning)
+        assertEquals(com.mychen.learnharness.data.model.QuestionKind.SINGLE, record.kind)
+        val answerMessage = session.messages[2]
+        assertEquals("【作答】题号 q1\n我的思路：先排除 A\n我的答案：B", answerMessage.content)
+        assertEquals(com.mychen.learnharness.data.model.MessageRole.USER, answerMessage.role)
+
+        // 生成中/已作答后再次提交被忽略
+        viewModel.submitAnswer(id, question, listOf("A"), "", "")
+        advanceUntilIdle()
+        session = currentSession(id)
+        viewModel.submitAnswer(id, question, listOf("A"), "", "")
+        advanceUntilIdle()
+
+        session = currentSession(id)
+        assertEquals(1, session.answers.size)
+        assertEquals(true, session.answers["q1"]!!.correct)
+        assertEquals(listOf("B"), session.answers["q1"]!!.selected)
+        assertEquals(4, session.messages.size)
+        assertEquals(com.mychen.learnharness.data.model.MessageStatus.COMPLETE, session.messages.last().status)
+        assertEquals("回答正确，因为 1+1=2。", session.messages.last().content)
+
+        // 转发给 AI 的请求包含作答消息与题目状态
+        assertEquals(2, chat.requests.size)
+        val feedbackRequest = chat.requests[1]
+        assertEquals(answerMessage.content, feedbackRequest.messages.last().content)
+        assertEquals("user", feedbackRequest.messages.last().role)
+        assertTrue(feedbackRequest.systemPrompt.contains("已收到作答：q1"))
+        assertTrue(feedbackRequest.systemPrompt.contains("等待学习者作答：无"))
+
+        // 持久化
+        val reloaded = reloadFromDisk()
+        val restored = reloaded.sessions.value.single()
+        assertEquals(true, restored.answers["q1"]!!.correct)
+        assertEquals("B", restored.answers["q1"]!!.selected.single())
+        assertEquals("先排除 A", restored.answers["q1"]!!.reasoning)
+    }
+
+    @Test
+    fun `wrong choice is graded false locally and forwarded with the chosen option`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content(singleQuestion()), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("算术", "", false)!!
+        advanceUntilIdle()
+        val question = MessageParser.parse(currentSession(id).messages.last().content, ParseMode.COMPLETE).questions.single()
+
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("再想想，正确答案是 B。"), StreamEvent.Finished("stop")) }
+        viewModel.submitAnswer(id, question, listOf("A"), "", "")
+        advanceUntilIdle()
+
+        val session = currentSession(id)
+        val record = session.answers["q1"]!!
+        assertEquals(false, record.correct)
+        assertEquals(listOf("A"), record.selected)
+        assertEquals("【作答】题号 q1\n我的思路：（未填写）\n我的答案：A", session.messages[2].content)
+        assertEquals("再想想，正确答案是 B。", session.messages.last().content)
+    }
+
+    @Test
+    fun `short answer awaits feedback and is marked received after AI reply`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content(shortQuestion), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+        val question = MessageParser.parse(currentSession(id).messages.last().content, ParseMode.COMPLETE).questions.single()
+
+        // 用闸门让“等待点评”状态可被观察，再放行 AI 回复。
+        val gate = CompletableDeferred<Unit>()
+        chat.streamHandler = { _, _ ->
+            flow {
+                gate.await()
+                emit(StreamEvent.Content("你的思路不错，补充两点。"))
+                emit(StreamEvent.Finished("stop"))
+            }
+        }
+        viewModel.submitAnswer(id, question, emptyList(), " 我认为是这样 ", " 先定义 ")
+        runCurrent()
+
+        // 提交后：已记录答案，但还没有点评
+        var session = currentSession(id)
+        val record = session.answers["q1"]!!
+        assertNull(record.correct)
+        assertEquals("我认为是这样", record.text)
+        assertFalse(SessionAnalysis.isShortFeedbackReceived(session, record))
+        assertEquals(listOf("q1"), SessionAnalysis.awaitingFeedbackShortAnswers(session))
+        assertEquals("【作答】题号 q1\n我的思路：先定义\n我的答案：我认为是这样", session.messages[2].content)
+        assertTrue(chat.requests.last().systemPrompt.contains("学习者已提交简答题 q1"))
+
+        gate.complete(Unit)
+        advanceUntilIdle()
+        session = currentSession(id)
+        assertTrue(SessionAnalysis.isShortFeedbackReceived(session, session.answers["q1"]!!))
+        assertTrue(SessionAnalysis.awaitingFeedbackShortAnswers(session).isEmpty())
+        assertEquals("你的思路不错，补充两点。", session.messages.last().content)
+
+        val restored = reloadFromDisk().sessions.value.single()
+        assertTrue(SessionAnalysis.isShortFeedbackReceived(restored, restored.answers["q1"]!!))
+    }
+
+    @Test
+    fun `short answer with blank text is rejected without recording`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content(shortQuestion), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+        val question = MessageParser.parse(currentSession(id).messages.last().content, ParseMode.COMPLETE).questions.single()
+        val requestsBefore = chat.requests.size
+
+        viewModel.submitAnswer(id, question, emptyList(), "   ", "思路")
+        advanceUntilIdle()
+
+        val session = currentSession(id)
+        assertTrue(session.answers.isEmpty())
+        assertEquals(2, session.messages.size)
+        assertEquals(requestsBefore, chat.requests.size)
+    }
+
+    // -----------------------------------------------------------------------
+    // 删除 / 清空
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `deleting the generating session cancels generation and removes only its notes`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        repository.saveNotesForSession("other", "另一课", 1, listOf(NotePointInput("n1", "保留要点", "保留内容")))
+
+        val content = "总结：\n\n```lh-notes\n{\"points\":[{\"id\":\"n1\",\"title\":\"要点甲\",\"content\":\"甲\"}]}\n```"
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content(content), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+        assertEquals(1, repository.notes.value.count { it.sessionId == id })
+        assertEquals(1, repository.notes.value.count { it.sessionId == "other" })
+
+        chat.streamHandler = { _, _ ->
+            flow {
+                emit(StreamEvent.Content("生成中"))
+                delay(5_000)
+                emit(StreamEvent.Finished("stop"))
+            }
+        }
+        viewModel.sendMessage(id, "继续")
+        advanceTimeBy(100)
+        runCurrent()
+        assertTrue(viewModel.generation.value.isGenerating)
+
+        viewModel.deleteSession(id)
+        advanceUntilIdle()
+
+        assertFalse(viewModel.generation.value.isGenerating)
+        assertTrue(viewModel.sessions.value.none { it.id == id })
+        assertTrue(repository.notes.value.none { it.sessionId == id })
+        assertEquals(1, repository.notes.value.count { it.sessionId == "other" })
+
+        val reloaded = reloadFromDisk()
+        assertTrue(reloaded.sessions.value.none { it.id == id })
+        assertTrue(reloaded.notes.value.none { it.sessionId == id })
+        assertEquals(1, reloaded.notes.value.count { it.sessionId == "other" })
+    }
+
+    @Test
+    fun `clearAllData wipes sessions notes settings and api key`() = runTest(dispatcher) {
+        val events = collectEvents()
+        advanceUntilIdle()
+        val content = "总结：\n\n```lh-notes\n{\"points\":[{\"id\":\"n1\",\"title\":\"要点\",\"content\":\"内容\"}]}\n```"
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content(content), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+        assertEquals(1, viewModel.sessions.value.size)
+        assertEquals(1, viewModel.notes.value.size)
+
+        viewModel.clearAllData()
+        advanceUntilIdle()
+
+        assertTrue(viewModel.sessions.value.isEmpty())
+        assertTrue(viewModel.notes.value.isEmpty())
+        assertEquals("", viewModel.settings.value.apiKey)
+        assertEquals(ProviderPreset.DEEPSEEK, viewModel.settings.value.provider)
+        assertEquals("", storage.settings.apiKey)
+        assertTrue(events.contains("已清空本地数据"))
+        val reloaded = reloadFromDisk()
+        assertTrue(reloaded.sessions.value.isEmpty())
+        assertTrue(reloaded.notes.value.isEmpty())
+
+        // 清空后未配置：不能开始，也不会调用模型
+        val requestsBefore = chat.requests.size
+        assertNull(viewModel.startLearning("新目标", "", false))
+        advanceUntilIdle()
+        assertTrue(events.any { it.contains("请先到「设置」配置模型服务") })
+        assertEquals(requestsBefore, chat.requests.size)
+        assertTrue(viewModel.sessions.value.isEmpty())
+    }
+
+    @Test
+    fun `deleting a note removes it from memory and disk`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        repository.saveNotesForSession("s1", "会话", 1, listOf(NotePointInput("n1", "甲", "内容")))
+        viewModel.toggleNoteSelection("s1:n1")
+        viewModel.deleteNote("s1:n1")
+        advanceUntilIdle()
+        assertTrue(viewModel.notes.value.isEmpty())
+        assertTrue(viewModel.selectedNoteIds.value.isEmpty())
+        assertTrue(reloadFromDisk().notes.value.isEmpty())
+    }
+
+    // -----------------------------------------------------------------------
+    // 设置 / 测试连接 / 草稿
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `saveSettings validates normalizes and persists`() = runTest(dispatcher) {
+        val events = collectEvents()
+        advanceUntilIdle()
+
+        val ok = viewModel.saveSettings(
+            ModelSettings(
+                provider = ProviderPreset.OPENAI,
+                baseUrl = " https://api.openai.com/v1/chat/completions/ ",
+                model = " gpt-4o-mini ",
+                apiKey = " Bearer sk-abc ",
+            ),
+        )
+        advanceUntilIdle()
+        assertTrue(ok)
+        val saved = viewModel.settings.value
+        assertEquals(ProviderPreset.OPENAI, saved.provider)
+        assertEquals("https://api.openai.com/v1", saved.baseUrl)
+        assertEquals("gpt-4o-mini", saved.model)
+        assertEquals("sk-abc", saved.apiKey)
+        assertEquals(saved, storage.settings)
+        assertTrue(saved.isConfigured)
+
+        // 校验失败：不保存、不覆盖
+        assertFalse(
+            viewModel.saveSettings(
+                ModelSettings(provider = ProviderPreset.OPENAI, baseUrl = "not a url", model = "", apiKey = ""),
+            ),
+        )
+        advanceUntilIdle()
+        assertEquals("sk-abc", viewModel.settings.value.apiKey)
+        assertEquals("gpt-4o-mini", viewModel.settings.value.model)
+        assertTrue(events.isNotEmpty())
+
+        // 自定义服务允许无 Key，并自动补 http 协议
+        assertTrue(
+            viewModel.saveSettings(
+                ModelSettings(provider = ProviderPreset.CUSTOM, baseUrl = "localhost:11434/v1", model = "qwen", apiKey = ""),
+            ),
+        )
+        advanceUntilIdle()
+        assertEquals("http://localhost:11434/v1", viewModel.settings.value.baseUrl)
+        assertEquals("", viewModel.settings.value.apiKey)
+        assertTrue(viewModel.settings.value.isConfigured)
+    }
+
+    @Test
+    fun `testConnection uses draft values without saving and reports result`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        val original = storage.settings
+        chat.testHandler = {
+            ConnectionTestResult(success = true, httpStatus = 200, modelCount = 2, modelNames = listOf("m1", "m2"), message = "连接成功")
+        }
+
+        viewModel.testConnection("  http://localhost:11434/v1/  ", "sk-draft-key")
+        assertEquals(ConnectionTestState.Loading, viewModel.connectionTest.value)
+        advanceUntilIdle()
+
+        val success = viewModel.connectionTest.value
+        assertTrue(success is ConnectionTestState.Success)
+        assertEquals(2, (success as ConnectionTestState.Success).result.modelCount)
+        assertEquals(listOf("m1", "m2"), success.result.modelNames)
+        assertEquals("http://localhost:11434/v1/", chat.testBaseUrl)
+        assertEquals("sk-draft-key", chat.testApiKey)
+        assertEquals("测试连接不保存设置", original, storage.settings)
+        assertEquals(original, viewModel.settings.value)
+
+        chat.testHandler = {
+            ConnectionTestResult(success = false, httpStatus = 429, message = "请求过于频繁或额度不足（HTTP 429）")
+        }
+        viewModel.testConnection("https://api.example.com/v1", "sk")
+        advanceUntilIdle()
+        val failure = viewModel.connectionTest.value
+        assertTrue(failure is ConnectionTestState.Failure)
+        assertEquals(429, (failure as ConnectionTestState.Failure).httpStatus)
+        assertTrue(failure.message.contains("HTTP 429"))
+
+        // 非法 Base URL 本地短路，不发请求
+        val callsBefore = chat.testCalls
+        viewModel.testConnection("ftp://bad", "sk")
+        advanceUntilIdle()
+        assertTrue(viewModel.connectionTest.value is ConnectionTestState.Failure)
+        assertEquals(callsBefore, chat.testCalls)
+
+        viewModel.clearConnectionTest()
+        assertEquals(ConnectionTestState.Idle, viewModel.connectionTest.value)
+    }
+
+    @Test
+    fun `draft is auto-saved after debounce and cleared when sending`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("你好。"), StreamEvent.Finished("stop")) }
+        val id = viewModel.startLearning("目标", "", false)!!
+        advanceUntilIdle()
+
+        viewModel.updateDraft(id, "未发送的草稿")
+        assertEquals("未发送的草稿", currentSession(id).draft)
+        // 500ms 防抖期间尚未落盘
+        var reloaded = reloadFromDisk()
+        assertEquals("", reloaded.sessions.value.single().draft)
+
+        advanceTimeBy(600)
+        runCurrent()
+        reloaded = reloadFromDisk()
+        assertEquals("未发送的草稿", reloaded.sessions.value.single().draft)
+
+        chat.streamHandler = { _, _ -> flowOf(StreamEvent.Content("收到。"), StreamEvent.Finished("stop")) }
+        viewModel.sendMessage(id, "发送草稿内容")
+        advanceUntilIdle()
+        assertEquals("", currentSession(id).draft)
+        assertEquals("收到。", currentSession(id).messages.last().content)
+    }
+
+    @Test
+    fun `saving settings clears stale connection test result`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.testHandler = { ConnectionTestResult(success = false, message = "失败") }
+        viewModel.testConnection("https://api.example.com/v1", "sk")
+        advanceUntilIdle()
+        assertTrue(viewModel.connectionTest.value is ConnectionTestState.Failure)
+        assertTrue(viewModel.saveSettings(ModelSettings(apiKey = "sk-saved")))
+        advanceUntilIdle()
+        assertEquals(ConnectionTestState.Idle, viewModel.connectionTest.value)
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 测试替身
+// ---------------------------------------------------------------------------
+
+private class InMemorySettingsStorage(
+    var settings: ModelSettings = ModelSettings(),
+) : SettingsStorage {
+    override fun load(): ModelSettings = settings
+
+    override fun save(settings: ModelSettings) {
+        this.settings = settings
+    }
+
+    override fun clear() {
+        settings = ModelSettings()
+    }
+}
+
+private class FakeChatService : ChatService {
+    val requests = mutableListOf<com.mychen.learnharness.domain.prompt.PromptRequest>()
+    val settingsUsed = mutableListOf<ModelSettings>()
+    var streamHandler: (ModelSettings, com.mychen.learnharness.domain.prompt.PromptRequest) -> Flow<StreamEvent> =
+        { _, _ -> flowOf(StreamEvent.Finished("stop")) }
+    var testHandler: suspend () -> ConnectionTestResult =
+        { ConnectionTestResult(success = true, httpStatus = 200, modelCount = 1, modelNames = listOf("m"), message = "连接成功") }
+    var testBaseUrl: String? = null
+    var testApiKey: String? = null
+    var testCalls = 0
+
+    override fun streamChat(
+        settings: ModelSettings,
+        request: com.mychen.learnharness.domain.prompt.PromptRequest,
+    ): Flow<StreamEvent> {
+        settingsUsed += settings
+        requests += request
+        return streamHandler(settings, request)
+    }
+
+    override suspend fun testConnection(baseUrl: String, apiKey: String): ConnectionTestResult {
+        testCalls++
+        testBaseUrl = baseUrl
+        testApiKey = apiKey
+        return testHandler()
+    }
+}
