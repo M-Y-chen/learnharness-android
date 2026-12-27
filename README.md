@@ -235,6 +235,7 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 - `gradle :app:assembleDebug`：**BUILD SUCCESSFUL** → `app/build/outputs/apk/debug/app-debug.apk`。
 - `gradle :app:assembleRelease`：**BUILD SUCCESSFUL** → `app/build/outputs/apk/release/app-release.apk`（debug 签名，待重签）。
 - Android Lint：未作为验收门槛运行（`lint { abortOnError = false }`）。
+- **正式发布包**：已用独立发布密钥重签为 `LearnHarness-1.0.0-release.apk` 并通过 `apksigner verify --print-certs`（v2/v3）；在 Android 16 模拟器上卸载 debug 版后全新安装并启动到首页（无配置状态）。该 APK 通过 GitHub Release 分发，见 [Release v1.0.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.0.0)（SHA-256 `993B10ADFF8630B0C7B35F6DF2A94B222C85195E00F440E4010727D46DFA0BD0`）。
 - **模拟器端到端**（Android 16 / API 36、1080×2400、WHPX、debug 构建；本地假 OpenAI 兼容端点 `http://10.0.2.2:8787/v1`，无 API Key）：
   - 首页输入目标 → 摸底单选题卡 → 选择/提交 → 本地判分（正确、正确答案、解析）+ AI 反馈 + `lh-plan` 计划进度（第 1/3 步、33%）。
   - 发送「continue」→ 分步讲解（标题、列表、粗体、代码块、行内 LaTeX 公式）+ 简答题卡 → 提交简答 → AI 反馈、参考答案、要点保存（2 条）。
@@ -306,11 +307,11 @@ learnharness-android/
 
 ## 发布清单（给发布负责人）
 
-- [ ] 用独立发布 keystore 对 `app/build/outputs/apk/release/app-release.apk` 重新签名并校验（`apksigner verify`）；不要提交 keystore/密码。
-- [ ] 在模拟器/真机做端到端验证：配置→测试连接→保存→学习（摸底→计划→题卡→反馈→要点）→练习→要点库→删除/清空；重点检查 JLaTeXMath 公式、链接跳转、软键盘/IME、长会话滚动、深色主题。
-- [ ] 截图放入 `docs/screenshots/` 并更新 README 截图区。
-- [ ] 创建 GitHub Release、上传已签名 APK；发布说明中再次注明「非官方社区版」与 AGPL-3.0 / 第三方许可。
-- [ ] 推送仓库到 GitHub（本任务只做本地提交，未执行 push）。
+- [x] 用独立发布 keystore 对 `app/build/outputs/apk/release/app-release.apk` 重新签名并校验（`apksigner verify` 通过，v2/v3）；keystore/密码未入库。
+- [x] 在 Android 16 模拟器完成端到端验证：配置→测试连接→保存→学习（摸底→计划→题卡→反馈→要点）→练习→要点库→强杀/重装恢复；并验证已签名 release 包可安装启动。真机、链接跳转、系统输入法兼容、长会话滚动、深色主题观感仍未验证（见「已知限制」）。
+- [x] 截图放入 `docs/screenshots/` 并更新 README 截图区。
+- [x] 创建 GitHub Release、上传已签名 APK；发布说明中注明「非官方社区版」与 AGPL-3.0 / 第三方许可。
+- [x] 推送仓库到 GitHub（通过 GitHub REST API 上传）。
 - [ ] （可选）运行 `./gradlew :app:lintDebug` 并处理告警；可考虑为 release 开启 R8 并补规则。
 
 ## 设计记录
