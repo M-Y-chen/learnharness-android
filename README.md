@@ -5,6 +5,7 @@
 「LearnHarness 非官方二创版」是一个**本地优先、无遥测**的安卓学习应用：你配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点），输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
 
 - **显示名**：LearnHarness 非官方二创版（应用 label、首页、设置/关于与发布标题统一使用）
+- **官网**：<https://m-y-chen.github.io/>（产品介绍、界面预览、下载与账号注册/登录；与 App 账号互通）
 - **版本**：1.1.0（versionCode 2）
 - **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0 安装/数据并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
 - **系统要求**：Android 8.0+（minSdk 26）；compileSdk / targetSdk 36
