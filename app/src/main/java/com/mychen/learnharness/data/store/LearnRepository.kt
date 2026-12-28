@@ -155,6 +155,18 @@ class LearnRepository(
         return writeNotes(_notes.value)
     }
 
+    /** 云端同步应用远端要点：按 id 覆盖或追加（保留原顺序；不存在则追加）。 */
+    @Synchronized
+    fun upsertNote(note: NotePoint): Boolean {
+        val index = _notes.value.indexOfFirst { it.id == note.id }
+        _notes.value = if (index >= 0) {
+            _notes.value.toMutableList().also { it[index] = note }
+        } else {
+            _notes.value + note
+        }
+        return writeNotes(_notes.value)
+    }
+
     @Synchronized
     fun persistNotes(): Boolean = writeNotes(_notes.value)
 

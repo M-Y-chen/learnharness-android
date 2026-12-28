@@ -29,11 +29,15 @@ class SharedPreferencesSettingsStorage(context: Context) : SettingsStorage {
             ?.takeIf { it.isNotBlank() }
             ?: provider.defaultModel
         val apiKey = prefs.getString(KEY_API_KEY, null).orEmpty()
+        val deepseekAsrKey = prefs.getString(KEY_ASR_API_KEY, null).orEmpty()
+        val savedAt = prefs.getLong(KEY_SAVED_AT, 0L)
         return ModelSettings(
             provider = provider,
             baseUrl = baseUrl,
             model = model,
             apiKey = apiKey,
+            deepseekAsrKey = deepseekAsrKey,
+            savedAt = savedAt,
         )
     }
 
@@ -43,6 +47,8 @@ class SharedPreferencesSettingsStorage(context: Context) : SettingsStorage {
             .putString(KEY_BASE_URL, settings.baseUrl)
             .putString(KEY_MODEL, settings.model)
             .putString(KEY_API_KEY, settings.apiKey)
+            .putString(KEY_ASR_API_KEY, settings.deepseekAsrKey)
+            .putLong(KEY_SAVED_AT, settings.savedAt)
             .apply()
     }
 
@@ -51,10 +57,13 @@ class SharedPreferencesSettingsStorage(context: Context) : SettingsStorage {
     }
 
     companion object {
-        const val PREFS_NAME = "learnharness_settings"
+        // 新品牌使用新的 applicationId，数据目录独立；内部 prefs 名同步改为 qingxue_settings。
+        const val PREFS_NAME = "qingxue_settings"
         const val KEY_PROVIDER = "provider"
         const val KEY_BASE_URL = "base_url"
         const val KEY_MODEL = "model"
         const val KEY_API_KEY = "api_key"
+        const val KEY_ASR_API_KEY = "deepseek_asr_key"
+        const val KEY_SAVED_AT = "saved_at"
     }
 }

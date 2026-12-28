@@ -1,0 +1,50 @@
+{
+	"note": "Shared interop vectors: the first matches docs/account-sync-architecture.md §9.4; all generated independently with Node crypto (PBKDF2-HMAC-SHA256 600000 + AES-256-GCM, AAD learnharness-api-keys-v1, standard base64 with padding). Test-only fake passphrases/keys.",
+	"vectors": [
+		{
+			"passphrase": "qingxue-test-passphrase-2026",
+			"saltHex": "000102030405060708090a0b0c0d0e0f",
+			"ivHex": "101112131415161718191a1b",
+			"plaintext": "{\"v\":1,\"keys\":{\"DEEPSEEK_API_KEY\":\"sk-test-deepseek\",\"OPENAI_API_KEY\":\"sk-test-openai\"}}",
+			"envelope": {
+				"v": 1,
+				"alg": "AES-256-GCM",
+				"kdf": "PBKDF2-HMAC-SHA256",
+				"iterations": 600000,
+				"salt": "AAECAwQFBgcICQoLDA0ODw==",
+				"iv": "EBESExQVFhcYGRob",
+				"ciphertext": "S8Ez0oLwaxoDpDHQpYzJzjlkDqo1pOq3GpPqHIwSydP+ssqujbzhjRZJp/Hntq+POFGDuOoP8e3iMNeR4Z00NYhVDkY3Q/ofmHepDwodlFbQ4ck7FAJdHhznn5plfCwkQcrAIM9aNUE="
+			}
+		},
+		{
+			"passphrase": "qingxue-test-passphrase-1",
+			"saltHex": "000102030405060708090a0b0c0d0e0f",
+			"ivHex": "101112131415161718191a1b",
+			"plaintext": "{\"v\":1,\"keys\":{\"CUSTOM_OPENAI_API_KEY\":\"sk-test-custom-0004\",\"DEEPSEEK_API_KEY\":\"sk-test-deepseek-0001\",\"OPENAI_API_KEY\":\"sk-test-openai-0002\",\"ZHIPU_API_KEY\":\"sk-test-zhipu-0003\"}}",
+			"envelope": {
+				"v": 1,
+				"alg": "AES-256-GCM",
+				"kdf": "PBKDF2-HMAC-SHA256",
+				"iterations": 600000,
+				"salt": "AAECAwQFBgcICQoLDA0ODw==",
+				"iv": "EBESExQVFhcYGRob",
+				"ciphertext": "aCXPApFHGQtv43+iWMZQEkd2HhU+W6lC57OZ82RQoxP8fYymYcEVJp60KsCasOP5JDFwd18lFuV6C4a6jl2M093m6jdlhRmjD8eZ3z/qsWbZmjM+VdxhEiTIg0r74E7oeg/sOEsKh1WlgSzfWcKTyE/NVynurSeQgdqZz3Ebji1jS2nNZ9hBuTwpTl+RPtgzulau/pI1ZrjZiFtoDqsJgVSmR2L2hqtZm3N7VD1Wy7E4brCf/ttTCYesR5axHDCbclr/LuU="
+			}
+		},
+		{
+			"passphrase": "qingxue-test-passphrase-2",
+			"saltHex": "f0e1d2c3b4a5968778695a4b3c2d1e0f",
+			"ivHex": "202122232425262728292a2b",
+			"plaintext": "{\"v\":1,\"keys\":{\"DEEPSEEK_API_KEY\":\"sk-deepseek-second-vector\"}}",
+			"envelope": {
+				"v": 1,
+				"alg": "AES-256-GCM",
+				"kdf": "PBKDF2-HMAC-SHA256",
+				"iterations": 600000,
+				"salt": "8OHSw7Sllod4aVpLPC0eDw==",
+				"iv": "ICEiIyQlJicoKSor",
+				"ciphertext": "kFwZhL+vjm7WUWBckdu0ygE8b6V6fsXHSDnHnDlpa5mTlSvgEx/sch7fsiepwlCRNrqd71IPdgUV9T/mAUGzjnePj0vmsGJ/OvK0/KTuzg=="
+			}
+		}
+	]
+}

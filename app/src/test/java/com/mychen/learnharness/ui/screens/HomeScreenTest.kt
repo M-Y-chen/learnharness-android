@@ -86,7 +86,9 @@ class HomeScreenTest {
     fun `shows brand empty state and configuration guidance when unconfigured`() {
         setHome(configured = false)
 
-        composeRule.onNodeWithText("轻学 LearnHarness").assertExists()
+        composeRule.onNodeWithText("轻学").assertExists()
+        composeRule.onNodeWithText("Qingxue").assertExists()
+        composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
         composeRule.onNodeWithText("尚未配置模型服务").assertExists()
         composeRule.onNodeWithText("还没有学习记录").assertExists()
         composeRule.onNodeWithText("开始学习").assertExists()
@@ -175,7 +177,9 @@ class HomeScreenTest {
 
     @Test
     fun `recent sessions show mode time progress and generation state`() {
-        val now = System.currentTimeMillis()
+        // 固定为「今天中午」而不是当前时刻，避免测试恰好在午夜后运行（now-60s 变成「昨天」）导致“今天”计数断言不稳定。
+        val now = java.time.LocalDate.now().atTime(12, 0)
+            .atZone(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli()
         val learn = Session(
             id = "learn",
             mode = SessionMode.LEARN,

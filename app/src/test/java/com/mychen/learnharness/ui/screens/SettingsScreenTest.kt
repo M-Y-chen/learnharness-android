@@ -2,8 +2,10 @@ package com.mychen.learnharness.ui.screens
 
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -88,13 +90,18 @@ class SettingsScreenTest {
         composeRule.onNodeWithText("保存设置").assertExists()
 
         // 关于：版本、非官方声明、上游链接、AGPL 与隐私说明
-        composeRule.onNodeWithText("版本 1.0.0（1）").performScrollTo().assertExists()
+        composeRule.onNodeWithText("版本 1.1.0（2）").performScrollTo().assertExists()
         composeRule.onNodeWithText("非官方社区安卓版", substring = true).assertExists()
+        composeRule.onNodeWithText("LearnHarness（AGPL-3.0）", substring = true).assertExists()
         composeRule.onNodeWithText("上游项目：https://github.com/amosblomqvist/learnharness").assertExists()
         composeRule.onNodeWithText("本应用以 GNU AGPL-3.0 许可发布；第三方组件及其许可见下方声明。").assertExists()
+        composeRule.onNodeWithText("从 1.0.0 升级说明", substring = true).assertExists()
+        composeRule.onNodeWithText("旧版 1.0.0 的本机数据不会自动迁移", substring = true).assertExists()
+        // 产品名不再使用 LearnHarness
+        composeRule.onNodeWithText("轻学 LearnHarness", substring = true).assertDoesNotExist()
         composeRule.onNodeWithText("隐私说明").performScrollTo().assertExists()
-        composeRule.onNodeWithText("API Key 仅保存在本机应用私有存储", substring = true).assertExists()
-        composeRule.onNodeWithText("应用只与你配置的模型服务地址通信", substring = true).assertExists()
+        composeRule.onNodeWithText("API Key 保存在本机应用私有存储", substring = true).assertExists()
+        composeRule.onNodeWithText("应用只与你配置的模型服务地址、你主动使用的 DeepSeek 云端语音", substring = true).assertExists()
         composeRule.onNodeWithText("为支持本地/局域网模型服务", substring = true).assertExists()
         composeRule.onNodeWithText("清空本地数据").performScrollTo().assertExists()
     }
@@ -104,16 +111,14 @@ class SettingsScreenTest {
         setSettings()
         composeRule.onNodeWithTag("settings_api_key").performScrollTo()
 
-        composeRule.onNodeWithText("显示").performClick()
+        composeRule.onNodeWithTag("settings_toggle_key").performClick()
         composeRule.waitForIdle()
         assertEquals("sk-old", fieldText("settings_api_key"))
         composeRule.onNodeWithText("隐藏").assertExists()
-        composeRule.onNodeWithText("显示").assertDoesNotExist()
 
-        composeRule.onNodeWithText("隐藏").performClick()
+        composeRule.onNodeWithTag("settings_toggle_key").performClick()
         composeRule.waitForIdle()
         assertEquals("••••••", fieldText("settings_api_key"))
-        composeRule.onNodeWithText("显示").assertExists()
     }
 
     @Test
@@ -294,5 +299,32 @@ class SettingsScreenTest {
         composeRule.onNodeWithText("GPL-2.0（GNU General Public License v2）").assertExists()
         composeRule.onNodeWithText("关闭").performClick()
         composeRule.onNodeWithText("GPL-2.0（GNU General Public License v2）").assertDoesNotExist()
+    }
+
+    @Test
+    fun `deepseek asr key is optional masked and saved separately from model key`() {
+        setSettings(initial = ModelSettings(apiKey = "sk-old", deepseekAsrKey = "sk-asr"))
+
+        composeRule.onNodeWithText("DeepSeek 语音识别（可选）").performScrollTo().assertExists()
+        composeRule.onNodeWithText("DeepSeek 语音识别 Key").assertExists()
+        // 页面上两处说明“按量计费”：ASR 设置说明 + 隐私说明
+        composeRule.onAllNodesWithText("按量计费", substring = true).assertCountEquals(2)
+        composeRule.onNodeWithText("当前模型服务为 DeepSeek 时直接复用上方 API Key", substring = true).assertExists()
+
+        // 独立语音 Key 同样默认掩码显示
+        assertEquals("••••••", fieldText("settings_asr_key"))
+        composeRule.onNodeWithTag("settings_toggle_asr_key").performScrollTo().performClick()
+        composeRule.waitForIdle()
+        assertEquals("sk-asr", fieldText("settings_asr_key"))
+
+        composeRule.onNodeWithTag("settings_asr_key").performTextReplacement("sk-new-asr")
+        composeRule.onNodeWithTag("settings_save").performScrollTo().performClick()
+        composeRule.waitForIdle()
+
+        composeRule.runOnIdle {
+            assertEquals(1, savedDrafts.size)
+            assertEquals("sk-new-asr", savedDrafts.single().deepseekAsrKey)
+            assertEquals("sk-old", savedDrafts.single().apiKey)
+        }
     }
 }

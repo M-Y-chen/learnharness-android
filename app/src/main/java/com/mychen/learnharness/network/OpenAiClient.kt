@@ -53,35 +53,34 @@ class OpenAiClient(
             return@flow
         }
 
-        val handle = currentCoroutineContext().job.invokeOnCompletion { cause ->
-            if (cause != null) call.cancel()
-        }
         try {
-            call.execute().use { response ->
-                if (!response.isSuccessful) {
-                    val bodyText = runCatching { response.body?.string() }.getOrNull()
-                    emit(StreamEvent.Failed(ApiErrors.fromHttp(response.code, bodyText)))
-                    return@flow
-                }
-                val source = response.body?.source()
-                if (source == null) {
-                    emit(StreamEvent.Failed(ApiErrors.emptyResponse()))
-                    return@flow
-                }
-                val decoder = StreamChunkDecoder()
-                var terminal = false
-                while (!terminal) {
-                    val line = source.readUtf8Line() ?: break
-                    for (event in decoder.feed(line)) {
-                        emit(event)
-                        if (event is StreamEvent.Finished || event is StreamEvent.Failed) {
-                            terminal = true
-                            break
+            withCancellableCall(call) {
+                call.execute().use { response ->
+                    if (!response.isSuccessful) {
+                        val bodyText = runCatching { response.body?.string() }.getOrNull()
+                        emit(StreamEvent.Failed(ApiErrors.fromHttp(response.code, bodyText)))
+                    } else {
+                        val source = response.body?.source()
+                        if (source == null) {
+                            emit(StreamEvent.Failed(ApiErrors.emptyResponse()))
+                        } else {
+                            val decoder = StreamChunkDecoder()
+                            var terminal = false
+                            while (!terminal) {
+                                val line = source.readUtf8Line() ?: break
+                                for (event in decoder.feed(line)) {
+                                    emit(event)
+                                    if (event is StreamEvent.Finished || event is StreamEvent.Failed) {
+                                        terminal = true
+                                        break
+                                    }
+                                }
+                            }
+                            if (!terminal) {
+                                for (event in decoder.finish()) emit(event)
+                            }
                         }
                     }
-                }
-                if (!terminal) {
-                    for (event in decoder.finish()) emit(event)
                 }
             }
         } catch (e: CancellationException) {
@@ -94,8 +93,6 @@ class OpenAiClient(
         } catch (e: Exception) {
             currentCoroutineContext().ensureActive()
             emit(StreamEvent.Failed(ApiErrors.fromThrowable(e)))
-        } finally {
-            handle.dispose()
         }
     }.flowOn(ioDispatcher)
 
@@ -124,37 +121,36 @@ class OpenAiClient(
                 .callTimeout(testTimeoutMs, TimeUnit.MILLISECONDS)
                 .build()
             val call = client.newCall(requestBuilder.build())
-            val handle = currentCoroutineContext().job.invokeOnCompletion { cause ->
-                if (cause != null) call.cancel()
-            }
             try {
-                call.execute().use { response ->
-                    val body = runCatching { response.body?.string() }.getOrNull()
-                    if (!response.isSuccessful) {
-                        val error = ApiErrors.fromHttp(response.code, body)
-                        ConnectionTestResult(
-                            success = false,
-                            httpStatus = response.code,
-                            message = error.message,
-                        )
-                    } else {
-                        val names = ModelsListParser.parse(body.orEmpty())
-                        if (names.isEmpty()) {
+                withCancellableCall(call) {
+                    call.execute().use { response ->
+                        val body = runCatching { response.body?.string() }.getOrNull()
+                        if (!response.isSuccessful) {
+                            val error = ApiErrors.fromHttp(response.code, body)
                             ConnectionTestResult(
-                                success = true,
+                                success = false,
                                 httpStatus = response.code,
-                                modelCount = 0,
-                                modelNames = emptyList(),
-                                message = "连接成功，但服务未返回可识别的模型列表（请确认 /models 接口兼容 OpenAI）。",
+                                message = error.message,
                             )
                         } else {
-                            ConnectionTestResult(
-                                success = true,
-                                httpStatus = response.code,
-                                modelCount = names.size,
-                                modelNames = names,
-                                message = "连接成功",
-                            )
+                            val names = ModelsListParser.parse(body.orEmpty())
+                            if (names.isEmpty()) {
+                                ConnectionTestResult(
+                                    success = true,
+                                    httpStatus = response.code,
+                                    modelCount = 0,
+                                    modelNames = emptyList(),
+                                    message = "连接成功，但服务未返回可识别的模型列表（请确认 /models 接口兼容 OpenAI）。",
+                                )
+                            } else {
+                                ConnectionTestResult(
+                                    success = true,
+                                    httpStatus = response.code,
+                                    modelCount = names.size,
+                                    modelNames = names,
+                                    message = "连接成功",
+                                )
+                            }
                         }
                     }
                 }
@@ -168,8 +164,6 @@ class OpenAiClient(
             } catch (e: Exception) {
                 currentCoroutineContext().ensureActive()
                 ConnectionTestResult(success = false, message = ApiErrors.fromThrowable(e).message)
-            } finally {
-                handle.dispose()
             }
         }
 

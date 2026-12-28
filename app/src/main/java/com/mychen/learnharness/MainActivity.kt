@@ -18,6 +18,9 @@ class MainActivity : ComponentActivity() {
             repository = app.container.repository,
             settingsStorage = app.container.settingsStorage,
             chatService = app.container.chatService,
+            voiceRecorder = app.container.voiceRecorder,
+            asrService = app.container.asrService,
+            accountDeps = app.container.accountDeps,
         )
     }
 

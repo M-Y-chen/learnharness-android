@@ -92,7 +92,7 @@ fun MarkdownText(
             if (textView.tag != key) {
                 textView.tag = key
                 // Markwon ext-latex only recognises $$...$$ for inline math, while
-                // the shared teaching prompts (and LearnHarness desktop) use
+                // the shared teaching prompts (and the upstream LearnHarness desktop) use
                 // single-dollar $...$ inline formulas. Normalise those here
                 // without touching fenced blocks, inline code or currency.
                 val rendered = normalizeInlineLatex(displayText)

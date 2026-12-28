@@ -93,6 +93,9 @@ fun SettingsScreen(
     onTestConnection: (baseUrl: String, apiKey: String) -> Unit,
     onClearTestResult: () -> Unit,
     onClearAllData: () -> Unit,
+    /** 账号与同步入口（可选；为 null 时不显示入口，保持既有调用/测试兼容）。 */
+    accountLabel: String? = null,
+    onOpenAccount: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -104,6 +107,8 @@ fun SettingsScreen(
     var model by rememberSaveable { mutableStateOf(settings.model) }
     var apiKey by rememberSaveable { mutableStateOf(settings.apiKey) }
     var showKey by rememberSaveable { mutableStateOf(false) }
+    var deepseekAsrKey by rememberSaveable { mutableStateOf(settings.deepseekAsrKey) }
+    var showAsrKey by rememberSaveable { mutableStateOf(false) }
     var baseUrlError by rememberSaveable { mutableStateOf("") }
     var modelError by rememberSaveable { mutableStateOf("") }
     var apiKeyError by rememberSaveable { mutableStateOf("") }
@@ -115,7 +120,8 @@ fun SettingsScreen(
     val provider = ProviderPreset.fromName(providerName)
     val appliedKey = buildString {
         append(settings.provider.name).append('|').append(settings.baseUrl).append('|')
-            .append(settings.model).append('|').append(settings.apiKey)
+            .append(settings.model).append('|').append(settings.apiKey).append('|')
+            .append(settings.deepseekAsrKey)
     }
     var appliedKeyState by rememberSaveable { mutableStateOf(appliedKey) }
 
@@ -123,13 +129,15 @@ fun SettingsScreen(
     LaunchedEffect(settings) {
         val key = buildString {
             append(settings.provider.name).append('|').append(settings.baseUrl).append('|')
-                .append(settings.model).append('|').append(settings.apiKey)
+                .append(settings.model).append('|').append(settings.apiKey).append('|')
+                .append(settings.deepseekAsrKey)
         }
         if (key != appliedKeyState) {
             providerName = settings.provider.name
             baseUrl = settings.baseUrl
             model = settings.model
             apiKey = settings.apiKey
+            deepseekAsrKey = settings.deepseekAsrKey
             baseUrlError = ""
             modelError = ""
             apiKeyError = ""
@@ -143,16 +151,24 @@ fun SettingsScreen(
         modelError = validation.modelError.orEmpty()
         apiKeyError = validation.apiKeyError.orEmpty()
         if (!validation.isValid) return
-        val draft = ModelSettings(provider = provider, baseUrl = baseUrl, model = model, apiKey = apiKey)
+        val draft = ModelSettings(
+            provider = provider,
+            baseUrl = baseUrl,
+            model = model,
+            apiKey = apiKey,
+            deepseekAsrKey = deepseekAsrKey,
+        )
         if (onSave(draft)) {
             val normalized = draft.normalized()
             baseUrl = normalized.baseUrl
             model = normalized.model
             apiKey = normalized.apiKey
+            deepseekAsrKey = normalized.deepseekAsrKey
             baseUrlError = ""
             modelError = ""
             apiKeyError = ""
             showKey = false
+            showAsrKey = false
         }
     }
 
@@ -393,6 +409,55 @@ fun SettingsScreen(
                 ),
             )
 
+            Spacer(Modifier.height(16.dp))
+            Text(
+                text = "DeepSeek 语音识别（可选）",
+                style = MaterialTheme.typography.labelLarge,
+                color = colors.onSurface,
+            )
+            Spacer(Modifier.height(4.dp))
+            Text(
+                text = "应用内语音输入使用 DeepSeek 云端识别（非本地识别）：录音会先上传到 DeepSeek 云端转写，并按量计费；不配置时仍可使用系统输入法自带的语音输入。当前模型服务为 DeepSeek 时直接复用上方 API Key；其他服务商请在此单独填写。",
+                style = MaterialTheme.typography.bodySmall,
+                color = colors.onSurfaceVariant,
+            )
+            Spacer(Modifier.height(8.dp))
+            OutlinedTextField(
+                value = deepseekAsrKey,
+                onValueChange = {
+                    deepseekAsrKey = it
+                },
+                modifier = Modifier.fillMaxWidth().testTag("settings_asr_key"),
+                label = { Text("DeepSeek 语音识别 Key") },
+                placeholder = {
+                    Text(
+                        if (provider == ProviderPreset.DEEPSEEK) {
+                            "留空即可复用上方 DeepSeek API Key"
+                        } else {
+                            "sk-…（仅用于云端语音识别）"
+                        },
+                    )
+                },
+                supportingText = {
+                    Text("可选。仅保存在本机；账号同步时纳入端到端加密的 API Key 保险库，不会明文上传；不记录音频与 Key。")
+                },
+                singleLine = true,
+                shape = RoundedCornerShape(14.dp),
+                visualTransformation = if (showAsrKey) VisualTransformation.None else PasswordVisualTransformation(),
+                trailingIcon = {
+                    TextButton(
+                        onClick = { showAsrKey = !showAsrKey },
+                        modifier = Modifier.testTag("settings_toggle_asr_key"),
+                    ) {
+                        Text(if (showAsrKey) "隐藏" else "显示")
+                    }
+                },
+                keyboardOptions = KeyboardOptions(
+                    keyboardType = KeyboardType.Password,
+                    imeAction = ImeAction.Done,
+                ),
+            )
+
             Spacer(Modifier.height(14.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -438,6 +503,57 @@ fun SettingsScreen(
             Spacer(Modifier.height(10.dp))
             ConnectionTestResultCard(state = connectionTest)
 
+            if (onOpenAccount != null && accountLabel != null) {
+                Spacer(Modifier.height(20.dp))
+                HorizontalDivider(color = colors.outlineVariant)
+                Spacer(Modifier.height(18.dp))
+                Text(
+                    text = "账号与同步",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = colors.onSurface,
+                )
+                Spacer(Modifier.height(8.dp))
+                Surface(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("settings_account")
+                        .clickable(role = Role.Button, onClick = onOpenAccount),
+                    shape = RoundedCornerShape(18.dp),
+                    color = colors.surfaceContainerLow,
+                    border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "账号与同步",
+                                style = MaterialTheme.typography.titleSmall,
+                                color = colors.onSurface,
+                            )
+                            Spacer(Modifier.height(2.dp))
+                            Text(
+                                text = accountLabel,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        Text(
+                            text = "进入",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = colors.primary,
+                        )
+                    }
+                }
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    text = "可选功能：登录后可同步会话、要点与设置；API Key 仅在设置同步口令后以加密形式上传。不登录不影响本地使用。",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+            }
+
             // ---------------- 关于 ----------------
             Spacer(Modifier.height(26.dp))
             HorizontalDivider(color = colors.outlineVariant)
@@ -456,7 +572,7 @@ fun SettingsScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp)) {
                     Text(
-                        text = "轻学 LearnHarness",
+                        text = "轻学 Qingxue",
                         style = MaterialTheme.typography.titleMedium,
                         color = colors.onSurface,
                     )
@@ -468,7 +584,7 @@ fun SettingsScreen(
                     )
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        text = "非官方社区安卓版：基于 Amos Blomqvist 的 LearnHarness 教学理念，与上游项目没有官方关联，也未获得其背书。",
+                        text = "轻学（Qingxue）是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品，为非官方社区安卓版；与上游项目没有官方关联，也未获得其背书。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = colors.onSurface,
                     )
@@ -481,6 +597,12 @@ fun SettingsScreen(
                     Spacer(Modifier.height(4.dp))
                     Text(
                         text = "本应用以 GNU AGPL-3.0 许可发布；第三方组件及其许可见下方声明。",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        text = "从 1.0.0 升级说明：新品牌使用新的应用标识（com.mychen.qingxue），旧版 1.0.0 的本机数据不会自动迁移；旧版可继续单独使用，卸载旧版会删除其数据。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -526,11 +648,15 @@ fun SettingsScreen(
                         color = colors.onSurface,
                     )
                     Spacer(Modifier.height(8.dp))
-                    PrivacyBullet("API Key 仅保存在本机应用私有存储（SharedPreferences，未额外加密），不参与系统备份，也不会发送给除你配置的模型服务之外的任何一方。")
-                    PrivacyBullet("应用只与你配置的模型服务地址通信。没有账号、云同步、遥测、广告、自动更新或自建中转服务器。")
-                    PrivacyBullet("会话与知识要点只保存在本机应用私有目录；卸载应用或在下方「清空本地数据」会删除全部会话、要点、设置与 API Key。")
+                    PrivacyBullet("API Key 保存在本机应用私有存储（SharedPreferences，未额外加密），不参与系统备份，不会发送给除你配置的模型服务之外的任何一方——除非你主动在「账号与同步」设置同步口令并解锁保险库后保存设置，此时 API Key 仅以 AES-256-GCM 密文上传到你的 Supabase 账号；同步口令与明文 Key 不会上传。")
+                    PrivacyBullet("应用只与你配置的模型服务地址、你主动使用的 DeepSeek 云端语音、以及可选的（你/发布者自建）Supabase 账号服务通信。没有遥测、广告、自动更新或自建中转服务器。")
+                    PrivacyBullet("会话、知识要点与设置默认只保存在本机应用私有目录；若你登录并同步，这些内容会以明文保存到你的 Supabase 项目中（RLS 仅本人可读写；项目所有者可在控制台查看）。云端不保存登录密码、同步口令、派生密钥或明文 API Key。")
+                    PrivacyBullet("不登录时全部功能仍在本机使用，不会创建账号绑定或触碰云同步元数据。退出登录保留本机数据；「清空本地数据」会解除本机账号绑定并清除登录状态、保险库本地信封与缓存，但不会删除云端数据（重新登录可恢复）。切换账号需确认并清理本机旧账号数据。")
+                    PrivacyBullet("卸载应用或在下方「清空本地数据」会删除全部本机会话、要点、设置与 API Key。")
                     PrivacyBullet("为支持本地/局域网模型服务，自定义 Base URL 允许 http://。使用 http 时 API Key 与对话内容会以明文经过网络，请仅在可信网络中使用，并优先选择 https。")
-                    PrivacyBullet("应用仅申请网络权限（INTERNET），不含麦克风、存储、相册、位置等权限，也没有应用内语音或文件上传功能；如需语音输入，可使用系统键盘自带的语音输入。")
+                    PrivacyBullet("应用仅申请网络权限（INTERNET）与录音权限（RECORD_AUDIO）。录音权限只在你主动点击麦克风开始应用内语音时请求；不含存储、相册、位置等其他权限，也不做文件/图片上传。")
+                    PrivacyBullet("应用内语音使用 DeepSeek 云端识别：录音会先上传到 DeepSeek 云端转写（按量计费，受 DeepSeek 服务条款与隐私政策约束）；应用不把录音写入磁盘或日志、不保留音频，识别结果只写入输入框草稿、不会自动发送。不配置 DeepSeek 语音 Key 时不会录音，可继续使用系统输入法的语音输入（由输入法处理）。")
+                    PrivacyBullet("安卓版不提供应用内本地语音识别（无 SenseVoice 等本地模型）；系统输入法语音与 DeepSeek 云端语音均为可选方式，不会自动替代系统输入法。")
                     PrivacyBullet("对话内容会发送给你配置的模型服务商，其数据处理方式受该服务商的隐私政策约束。")
                 }
             }
@@ -549,7 +675,7 @@ fun SettingsScreen(
             }
             Spacer(Modifier.height(6.dp))
             Text(
-                text = "将删除本机保存的全部会话、知识要点、设置与 API Key，且无法恢复。",
+                text = "将删除本机保存的全部会话、知识要点、设置与 API Key，并解除本机账号绑定、清除登录状态与保险库缓存；不会删除云端数据（重新登录可恢复）。",
                 style = MaterialTheme.typography.bodySmall,
                 color = colors.onSurfaceVariant,
             )
@@ -559,7 +685,7 @@ fun SettingsScreen(
     if (showClearDialog) {
         ConfirmDialog(
             title = "清空本地数据？",
-            text = "将删除本机保存的全部会话、知识要点、设置与 API Key，且无法恢复。",
+            text = "将删除本机保存的全部会话、知识要点、设置与 API Key，并解除本机账号绑定、清除登录状态与保险库缓存；不会删除云端数据（重新登录可恢复）。本机数据清除后无法恢复。",
             confirmLabel = "全部清空",
             destructive = true,
             onConfirm = {
@@ -707,7 +833,7 @@ private fun LicensesDialog(onDismiss: () -> Unit) {
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 Text(
-                    text = "轻学 LearnHarness 以 GNU AGPL-3.0 许可发布。完整许可见「AGPL-3.0 全文」、仓库 LICENSE 文件，或 https://www.gnu.org/licenses/agpl-3.0.html。",
+                    text = "轻学（Qingxue）以 GNU AGPL-3.0 许可发布，是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品。完整许可见「AGPL-3.0 全文」、仓库 LICENSE 文件，或 https://www.gnu.org/licenses/agpl-3.0.html。",
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurface,
                 )

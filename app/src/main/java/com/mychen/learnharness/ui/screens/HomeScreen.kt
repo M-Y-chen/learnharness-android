@@ -90,6 +90,9 @@ fun HomeScreen(
     onOpenSession: (String) -> Unit,
     onDeleteSession: (String) -> Unit,
     onOpenSettings: () -> Unit,
+    /** 品牌旁账号入口（可选；为 null 时不显示，保持既有调用/测试兼容）。 */
+    accountLabel: String? = null,
+    onOpenAccount: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -148,16 +151,39 @@ fun HomeScreen(
             }
             Spacer(Modifier.width(12.dp))
             Column {
-                Text(
-                    text = "轻学 LearnHarness",
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = colors.onSurface,
-                )
+                Row(verticalAlignment = Alignment.Bottom) {
+                    Text(
+                        text = "轻学",
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = colors.onSurface,
+                    )
+                    Spacer(Modifier.width(6.dp))
+                    Text(
+                        text = "Qingxue",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = colors.primary,
+                        modifier = Modifier.padding(bottom = 4.dp),
+                    )
+                }
                 Text(
                     text = "一步一步，把知识真正学会",
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurfaceVariant,
                 )
+            }
+            if (onOpenAccount != null) {
+                Spacer(Modifier.weight(1f))
+                TextButton(
+                    onClick = onOpenAccount,
+                    modifier = Modifier.testTag("home_account"),
+                ) {
+                    Text(
+                        text = accountLabel ?: "账号",
+                        style = MaterialTheme.typography.labelLarge,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
             }
         }
 

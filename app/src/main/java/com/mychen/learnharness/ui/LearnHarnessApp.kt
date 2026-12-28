@@ -4,11 +4,13 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -45,11 +47,14 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.mychen.learnharness.ui.screens.AccountScreen
 import com.mychen.learnharness.ui.screens.ChatScreen
 import com.mychen.learnharness.ui.screens.HomeScreen
 import com.mychen.learnharness.ui.screens.NotesScreen
 import com.mychen.learnharness.ui.screens.SettingsScreen
 import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.voice.AsrKeys
+import com.mychen.learnharness.voice.VoiceState
 
 enum class MainTab(val label: String, val icon: ImageVector) {
     HOME("学习", Icons.Default.Home),
@@ -75,9 +80,15 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     val generation by viewModel.generation.collectAsStateWithLifecycle()
     val connectionTest by viewModel.connectionTest.collectAsStateWithLifecycle()
     val selectedNoteIds by viewModel.selectedNoteIds.collectAsStateWithLifecycle()
+    val voiceState by viewModel.voiceState.collectAsStateWithLifecycle()
+    val account by viewModel.accountState.collectAsStateWithLifecycle()
+    val syncState by viewModel.syncState.collectAsStateWithLifecycle()
+    val vaultState by viewModel.vaultState.collectAsStateWithLifecycle()
+    val cloudConversations by viewModel.cloudConversations.collectAsStateWithLifecycle()
 
     var currentTabName by rememberSaveable { mutableStateOf(MainTab.HOME.name) }
     var openSessionId by rememberSaveable { mutableStateOf<String?>(null) }
+    var showAccount by rememberSaveable { mutableStateOf(false) }
     val snackbarHostState = remember { SnackbarHostState() }
 
     LaunchedEffect(viewModel) {
@@ -129,10 +140,41 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                 viewModel.submitAnswer(openSession.id, question, selected, text, reasoning)
             },
             onDraftChange = { viewModel.updateDraft(openSession.id, it) },
+            voiceState = voiceState,
+            asrKeyAvailable = AsrKeys.resolve(settings) != null,
+            onStartVoice = { viewModel.startVoiceRecording(openSession.id) },
+            onStopVoice = { viewModel.stopVoiceRecording() },
+            onCancelVoice = { viewModel.cancelVoiceRecording() },
+            onCancelTranscription = { viewModel.cancelVoiceTranscription() },
+            onVoiceInfo = { message -> viewModel.notifyUser(message) },
             onDelete = {
                 openSessionId = null
                 viewModel.deleteSession(openSession.id)
             },
+        )
+        return
+    }
+
+    if (showAccount) {
+        BackHandler { showAccount = false }
+        AccountScreen(
+            account = account,
+            sync = syncState,
+            vault = vaultState,
+            cloudConversations = cloudConversations,
+            onBack = { showAccount = false },
+            onSignIn = { email, password -> viewModel.accountSignIn(email, password) },
+            onSignUp = { email, password, name -> viewModel.accountSignUp(email, password, name) },
+            onConfirmPending = { viewModel.accountConfirmPending() },
+            onCancelPending = { viewModel.accountCancelPending() },
+            onLogout = { viewModel.accountLogout() },
+            onSyncNow = { viewModel.accountSyncNow() },
+            onUpdateDisplayName = { viewModel.accountUpdateDisplayName(it) },
+            onSetPassphrase = { viewModel.vaultSetPassphrase(it) },
+            onUnlockVault = { viewModel.vaultUnlock(it) },
+            onLockVault = { viewModel.vaultLock() },
+            onResetPassphrase = { viewModel.vaultResetPassphrase(it) },
+            onDismissMessages = { viewModel.accountDismissMessages() },
         )
         return
     }
@@ -204,6 +246,16 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                         onOpenSession = { openSessionId = it },
                         onDeleteSession = { viewModel.deleteSession(it) },
                         onOpenSettings = { currentTabName = MainTab.SETTINGS.name },
+                        accountLabel = when {
+                            account.signedIn -> account.displayName.ifBlank { "账号" }
+                            account.pending != null -> "待确认"
+                            account.sessionExpired -> "已过期"
+                            else -> "账号"
+                        },
+                        onOpenAccount = {
+                            viewModel.accountDismissMessages()
+                            showAccount = true
+                        },
                     )
 
                     MainTab.NOTES -> NotesScreen(
@@ -239,6 +291,11 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                         onTestConnection = { baseUrl, apiKey -> viewModel.testConnection(baseUrl, apiKey) },
                         onClearTestResult = { viewModel.clearConnectionTest() },
                         onClearAllData = { viewModel.clearAllData() },
+                        accountLabel = account.shortLabel,
+                        onOpenAccount = {
+                            viewModel.accountDismissMessages()
+                            showAccount = true
+                        },
                     )
                 }
             }
@@ -270,11 +327,20 @@ private fun LoadingScreen() {
                 )
             }
             Spacer(Modifier.height(14.dp))
-            Text(
-                text = "轻学 LearnHarness",
-                style = MaterialTheme.typography.titleLarge,
-                color = colors.onSurface,
-            )
+            Row(verticalAlignment = Alignment.Bottom) {
+                Text(
+                    text = "轻学",
+                    style = MaterialTheme.typography.titleLarge,
+                    color = colors.onSurface,
+                )
+                Spacer(Modifier.width(6.dp))
+                Text(
+                    text = "Qingxue",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = colors.primary,
+                    modifier = Modifier.padding(bottom = 3.dp),
+                )
+            }
             Spacer(Modifier.height(18.dp))
             CircularProgressIndicator(
                 modifier = Modifier.size(24.dp),

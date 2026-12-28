@@ -1,6 +1,6 @@
 # 第三方组件与许可说明
 
-本文件汇总「轻学 LearnHarness」安卓版使用的第三方组件及其许可信息，便于用户与发布者核对。它**不是法律意见**；各组件的版权归其各自作者所有，完整许可文本以各组件仓库/发行包为准。
+本文件汇总「轻学 Qingxue」安卓版使用的第三方组件及其许可信息，便于用户与发布者核对。它**不是法律意见**；各组件的版权归其各自作者所有，完整许可文本以各组件仓库/发行包为准。
 
 本应用整体以 **GNU AGPL-3.0** 许可发布（见仓库根目录 `LICENSE`，应用内「设置 → 关于 → AGPL-3.0 全文」也可查看）。
 
@@ -47,10 +47,17 @@
 | kotlinx-coroutines-test | 1.10.2 | Apache-2.0 | ViewModel 协程测试 |
 | Compose UI Test（ui-test-junit4 / ui-test-manifest） | 见 BOM | Apache-2.0 | Compose 语义/交互测试 |
 
+## 外部服务（非内置 SDK）
+
+- **DeepSeek 云端语音识别（ASR，可选）**：应用通过 HTTPS 调用 `https://api.deepseek.com/v1/tools/asr`（可在构建期通过 `DEEPSEEK_ASR_BASE_URL` 覆盖）；仅当用户主动点击麦克风并已配置 DeepSeek Key 时才上传录音，按 DeepSeek 的计费与服务条款使用。**应用不内置 DeepSeek 的 SDK、模型或代码**，也不携带任何真实 API Key；`DeepSeekAsrClient` 是独立实现的 HTTP 客户端。
+- **DeepSeek / OpenAI 兼容模型服务（用户自配）**：应用不含任何模型服务商代码或 SDK；对话内容发送到用户自行配置的端点，受该服务商条款约束。
+- **Supabase 账号与云同步（可选，已实现）**：应用通过 HTTPS 直接调用用户/发布者自建 Supabase 项目的 Auth 与 PostgREST/RPC 接口；不内置 Supabase SDK、服务端代码或密钥（不使用 `service_role`/数据库密码）。项目 URL 与 anon/publishable key 由构建配置提供（缺省为空时账号功能显示未配置）。应用自身的 AGPL-3.0 许可不改变 Supabase 服务及其组件的许可/条款；Supabase 名称与商标归其所有者所有，本项目与之无官方关联或背书。账号数据处理说明见 README 与 `docs/ACCOUNT_SYNC_ANDROID.md`。
+- 上述外部服务的名称与商标归其各自所有者所有；本项目与之无官方关联或背书。应用不内置其代码，因此其许可不随 APK 分发，但用户使用对应服务时须遵守其服务条款与隐私政策。
+
 ## 上游与致谢
 
 - 教学理念与产品灵感来自 **Amos Blomqvist** 的 **LearnHarness**：https://github.com/amosblomqvist/learnharness
-- 「轻学 LearnHarness」安卓版是**独立实现的非官方社区版本**，与上游项目没有官方关联，也未获得其背书。它复制/遵循了上游的 AGPL-3.0 许可与教学思路，但不包含上游桌面版的代码、账号、云同步或插件体系。
+- 「轻学 Qingxue」安卓版是**独立实现的非官方社区版本**，与上游项目没有官方关联，也未获得其背书。它复制/遵循了上游的 AGPL-3.0 许可与教学思路，但不包含上游桌面版的代码、账号、云同步或插件体系。
 - 上游名称与相关权利归其作者所有。
 
 ## 许可文本位置

@@ -1,5 +1,9 @@
 package com.mychen.learnharness.ui.screens
 
+import android.Manifest
+import android.content.pm.PackageManager
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -80,7 +84,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -88,6 +94,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.core.content.ContextCompat
+import com.mychen.learnharness.R
 import com.mychen.learnharness.data.model.ChatMessage
 import com.mychen.learnharness.data.model.LearningPlan
 import com.mychen.learnharness.data.model.LearningQuestion
@@ -106,9 +114,12 @@ import com.mychen.learnharness.domain.protocol.MessageSegment
 import com.mychen.learnharness.domain.protocol.ParseMode
 import com.mychen.learnharness.domain.protocol.wrapAsCodeBlock
 import com.mychen.learnharness.ui.components.ConfirmDialog
+import com.mychen.learnharness.ui.components.InfoBanner
 import com.mychen.learnharness.ui.components.MarkdownText
 import com.mychen.learnharness.ui.components.QuestionCard
 import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.voice.VoiceState
+import com.mychen.learnharness.voice.VoiceText
 import kotlin.math.roundToInt
 
 /**
@@ -130,9 +141,18 @@ fun ChatScreen(
     onSubmitAnswer: (LearningQuestion, List<String>, String, String) -> Unit,
     onDraftChange: (String) -> Unit,
     onDelete: () -> Unit,
+    /** 应用内语音（DeepSeek 云端 ASR）状态与回调；默认 Idle/未配置，便于既有调用与测试。 */
+    voiceState: VoiceState = VoiceState.Idle,
+    asrKeyAvailable: Boolean = false,
+    onStartVoice: () -> Unit = {},
+    onStopVoice: () -> Unit = {},
+    onCancelVoice: () -> Unit = {},
+    onCancelTranscription: () -> Unit = {},
+    onVoiceInfo: (String) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
+    val context = LocalContext.current
     val messages = session.messages
     val sessionNotes = remember(notes, session.id) { notes.filter { it.sessionId == session.id } }
     val planProgress = remember(session.plan) { SessionProgress.planProgress(session.plan) }
@@ -143,6 +163,36 @@ fun ChatScreen(
     var showPlanDialog by rememberSaveable { mutableStateOf(false) }
     var showNotesDialog by rememberSaveable { mutableStateOf(false) }
     var showDeleteDialog by rememberSaveable { mutableStateOf(false) }
+    var micDenied by rememberSaveable { mutableStateOf(false) }
+
+    // 运行时麦克风权限：仅在用户主动点麦克风时请求；拒绝后给出明确提示，不静默失败。
+    val permissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission(),
+    ) { granted ->
+        if (granted) {
+            micDenied = false
+            onStartVoice()
+        } else {
+            micDenied = true
+            onVoiceInfo("未授予麦克风权限，无法使用应用内语音；可在系统设置中开启，或使用输入法语音输入。")
+        }
+    }
+
+    fun onMicClick() {
+        if (!asrKeyAvailable) {
+            onVoiceInfo("请先在「设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
+            return
+        }
+        if (voiceState != VoiceState.Idle) return
+        val granted = ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
+            PackageManager.PERMISSION_GRANTED
+        if (granted) {
+            micDenied = false
+            onStartVoice()
+        } else {
+            permissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
+        }
+    }
 
     val atBottom by remember {
         derivedStateOf { listState.layoutInfo.visibleItemsInfo.any { it.index == 0 } }
@@ -263,6 +313,12 @@ fun ChatScreen(
                 isAnyGenerating = isGenerating,
                 onSend = { onSend(session.draft) },
                 onStop = onStop,
+                voiceState = voiceState,
+                micDenied = micDenied,
+                onMicClick = { onMicClick() },
+                onStopVoice = onStopVoice,
+                onCancelVoice = onCancelVoice,
+                onCancelTranscription = onCancelTranscription,
             )
         },
     ) { innerPadding ->
@@ -283,6 +339,7 @@ fun ChatScreen(
                         session = session,
                         isLastMessage = message.id == messages.lastOrNull()?.id,
                         isGenerating = isGenerating,
+                        answersEnabled = !isGenerating && voiceState == VoiceState.Idle,
                         onRetry = onRetry,
                         onSubmitAnswer = onSubmitAnswer,
                         onShowPlan = { showPlanDialog = true },
@@ -369,6 +426,12 @@ private fun ChatInputBar(
     isAnyGenerating: Boolean,
     onSend: () -> Unit,
     onStop: () -> Unit,
+    voiceState: VoiceState,
+    micDenied: Boolean,
+    onMicClick: () -> Unit,
+    onStopVoice: () -> Unit,
+    onCancelVoice: () -> Unit,
+    onCancelTranscription: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
     Surface(color = colors.surface, tonalElevation = 2.dp) {
@@ -386,51 +449,158 @@ private fun ChatInputBar(
                     modifier = Modifier.padding(start = 4.dp, bottom = 6.dp),
                 )
             }
-            Row(verticalAlignment = Alignment.Bottom) {
-                OutlinedTextField(
-                    value = draft,
-                    onValueChange = onDraftChange,
-                    modifier = Modifier.weight(1f).testTag("chat_input"),
-                    placeholder = {
-                        Text(if (isThisSessionGenerating) "生成中…可先输入下一句" else "输入消息或追问…")
-                    },
-                    maxLines = 5,
-                    shape = RoundedCornerShape(22.dp),
-                    textStyle = MaterialTheme.typography.bodyLarge,
+            if (micDenied && voiceState == VoiceState.Idle) {
+                InfoBanner(
+                    text = "未授予麦克风权限，无法使用应用内语音；可在系统设置中开启，或使用输入法语音输入。",
+                    icon = Icons.Default.Info,
+                    modifier = Modifier.padding(bottom = 6.dp).testTag("voice_permission_hint"),
                 )
-                Spacer(Modifier.width(8.dp))
-                if (isThisSessionGenerating) {
-                    FilledIconButton(
-                        onClick = onStop,
-                        modifier = Modifier
-                            .size(48.dp)
-                            .testTag("chat_stop")
-                            .semantics { contentDescription = "停止生成" },
-                        shape = CircleShape,
-                        colors = IconButtonDefaults.filledIconButtonColors(
-                            containerColor = colors.errorContainer,
-                            contentColor = colors.onErrorContainer,
-                        ),
+            }
+            when (voiceState) {
+                is VoiceState.Recording -> {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().testTag("chat_recording"),
+                        verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Box(
                             modifier = Modifier
-                                .size(14.dp)
-                                .clip(RoundedCornerShape(3.dp))
-                                .background(colors.onErrorContainer),
+                                .size(10.dp)
+                                .clip(CircleShape)
+                                .background(colors.error),
                         )
+                        Spacer(Modifier.width(8.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "录音中 ${VoiceText.formatElapsed(voiceState.elapsedMs)} / 最长 2:00",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = colors.onSurface,
+                                fontWeight = FontWeight.Medium,
+                            )
+                            Text(
+                                text = "录音仅暂存在内存；停止后将上传 DeepSeek 云端识别（按量计费），不会自动发送。",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        Spacer(Modifier.width(4.dp))
+                        IconButton(
+                            onClick = onCancelVoice,
+                            modifier = Modifier
+                                .testTag("chat_record_cancel")
+                                .semantics { contentDescription = "取消录音" },
+                        ) {
+                            Icon(Icons.Default.Close, contentDescription = null, tint = colors.onSurfaceVariant)
+                        }
+                        FilledIconButton(
+                            onClick = onStopVoice,
+                            modifier = Modifier
+                                .size(48.dp)
+                                .testTag("chat_record_stop")
+                                .semantics { contentDescription = "停止录音并识别" },
+                            shape = CircleShape,
+                        ) {
+                            Icon(Icons.Default.Check, contentDescription = null, modifier = Modifier.size(22.dp))
+                        }
                     }
-                } else {
-                    FilledIconButton(
-                        onClick = onSend,
-                        enabled = draft.isNotBlank() && !isAnyGenerating,
-                        modifier = Modifier.size(48.dp).testTag("chat_send"),
-                        shape = CircleShape,
+                }
+
+                VoiceState.Transcribing -> {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("chat_transcribing"),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.size(18.dp),
+                            strokeWidth = 2.dp,
+                            color = colors.primary,
+                        )
+                        Spacer(Modifier.width(10.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "正在识别语音…",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = colors.onSurface,
+                                fontWeight = FontWeight.Medium,
+                            )
+                            Text(
+                                text = "上传至 DeepSeek 云端识别，最多等待 30 秒；不会自动重试。",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        IconButton(
+                            onClick = onCancelTranscription,
+                            modifier = Modifier
+                                .testTag("chat_transcribe_cancel")
+                                .semantics { contentDescription = "取消语音识别" },
+                        ) {
+                            Icon(Icons.Default.Close, contentDescription = null, tint = colors.onSurfaceVariant)
+                        }
+                    }
+                }
+
+                VoiceState.Idle -> Row(verticalAlignment = Alignment.Bottom) {
+                    IconButton(
+                        onClick = onMicClick,
+                        enabled = !isAnyGenerating,
+                        modifier = Modifier
+                            .size(48.dp)
+                            .testTag("chat_mic")
+                            .semantics { contentDescription = "语音输入（DeepSeek 云端识别）" },
                     ) {
                         Icon(
-                            imageVector = Icons.AutoMirrored.Filled.Send,
-                            contentDescription = "发送",
-                            modifier = Modifier.size(20.dp),
+                            painter = painterResource(R.drawable.ic_mic),
+                            contentDescription = null,
+                            tint = if (isAnyGenerating) colors.onSurface.copy(alpha = 0.38f) else colors.primary,
+                            modifier = Modifier.size(22.dp),
                         )
+                    }
+                    Spacer(Modifier.width(4.dp))
+                    OutlinedTextField(
+                        value = draft,
+                        onValueChange = onDraftChange,
+                        modifier = Modifier.weight(1f).testTag("chat_input"),
+                        placeholder = {
+                            Text(if (isThisSessionGenerating) "生成中…可先输入下一句" else "输入消息或追问…")
+                        },
+                        maxLines = 5,
+                        shape = RoundedCornerShape(22.dp),
+                        textStyle = MaterialTheme.typography.bodyLarge,
+                    )
+                    Spacer(Modifier.width(8.dp))
+                    if (isThisSessionGenerating) {
+                        FilledIconButton(
+                            onClick = onStop,
+                            modifier = Modifier
+                                .size(48.dp)
+                                .testTag("chat_stop")
+                                .semantics { contentDescription = "停止生成" },
+                            shape = CircleShape,
+                            colors = IconButtonDefaults.filledIconButtonColors(
+                                containerColor = colors.errorContainer,
+                                contentColor = colors.onErrorContainer,
+                            ),
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(14.dp)
+                                    .clip(RoundedCornerShape(3.dp))
+                                    .background(colors.onErrorContainer),
+                            )
+                        }
+                    } else {
+                        FilledIconButton(
+                            onClick = onSend,
+                            enabled = draft.isNotBlank() && !isAnyGenerating,
+                            modifier = Modifier.size(48.dp).testTag("chat_send"),
+                            shape = CircleShape,
+                        ) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.Send,
+                                contentDescription = "发送",
+                                modifier = Modifier.size(20.dp),
+                            )
+                        }
                     }
                 }
             }
@@ -444,6 +614,7 @@ private fun MessageItem(
     session: Session,
     isLastMessage: Boolean,
     isGenerating: Boolean,
+    answersEnabled: Boolean,
     onRetry: () -> Unit,
     onSubmitAnswer: (LearningQuestion, List<String>, String, String) -> Unit,
     onShowPlan: () -> Unit,
@@ -456,6 +627,7 @@ private fun MessageItem(
             session = session,
             isLastMessage = isLastMessage,
             isGenerating = isGenerating,
+            answersEnabled = answersEnabled,
             onRetry = onRetry,
             onSubmitAnswer = onSubmitAnswer,
             onShowPlan = onShowPlan,
@@ -489,6 +661,7 @@ private fun AssistantMessage(
     session: Session,
     isLastMessage: Boolean,
     isGenerating: Boolean,
+    answersEnabled: Boolean,
     onRetry: () -> Unit,
     onSubmitAnswer: (LearningQuestion, List<String>, String, String) -> Unit,
     onShowPlan: () -> Unit,
@@ -545,7 +718,7 @@ private fun AssistantMessage(
                                     question = question,
                                     answer = answer,
                                     shortFeedbackReceived = shortFeedback,
-                                    enabled = !isGenerating,
+                                    enabled = answersEnabled,
                                     isGenerating = isGenerating,
                                     onSubmit = onSubmitAnswer,
                                 )

@@ -1,4 +1,5 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import java.util.Properties
 
 plugins {
     alias(libs.plugins.android.application)
@@ -7,20 +8,44 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
 }
 
+// 账号/语音的运行期配置：从环境变量或 local.properties 读取（两者都不入库），写入 BuildConfig。
+// 缺少配置时构建仍成功，账号功能在应用内显示“未配置”，不崩溃。
+val localProperties = Properties().apply {
+    val file = rootProject.file("local.properties")
+    if (file.isFile) file.inputStream().use { load(it) }
+}
+
+fun configValue(name: String): String =
+    (System.getenv(name) ?: localProperties.getProperty(name) ?: "").trim()
+
+fun buildConfigString(value: String): String =
+    "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"") + "\""
+
 android {
     namespace = "com.mychen.learnharness"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.mychen.learnharness"
+        // 品牌切换：新 applicationId（旧版 com.mychen.learnharness 的数据不会自动迁移）；namespace 保留内部代码包。
+        applicationId = "com.mychen.qingxue"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
         }
+
+        // 账号后端（用户自建 Supabase 项目）：只放 URL 与 anon/publishable key，绝不放 service_role。
+        buildConfigField("String", "SUPABASE_URL", buildConfigString(configValue("SUPABASE_URL")))
+        buildConfigField("String", "SUPABASE_ANON_KEY", buildConfigString(configValue("SUPABASE_ANON_KEY")))
+        // DeepSeek 云端语音识别服务地址（可覆盖以便本地 mock/代理测试；不是密钥）。
+        buildConfigField(
+            "String",
+            "DEEPSEEK_ASR_BASE_URL",
+            buildConfigString(configValue("DEEPSEEK_ASR_BASE_URL").ifBlank { "https://api.deepseek.com" }),
+        )
     }
 
     buildTypes {

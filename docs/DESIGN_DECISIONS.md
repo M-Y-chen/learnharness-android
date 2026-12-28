@@ -1,11 +1,11 @@
 # 设计决策与实现记录
 
-本文记录「轻学 LearnHarness」安卓版在已批准计划范围内做出的实现决策、取舍与已知限制。需求说明未明确的细节按“简单、可解释、对学习者友好、可离线自洽”的原则选定，并在此留档。
+本文记录「轻学 Qingxue」安卓版在已批准计划范围内做出的实现决策、取舍与已知限制。需求说明未明确的细节按“简单、可解释、对学习者友好、可离线自洽”的原则选定，并在此留档。
 
 ## 1. 应用标识与工程
 
 - **包名 / namespace**：`com.mychen.learnharness`。原拟的 `com.m-y-chen` 含连字符，不是合法的 Android 包名，故规范化为 `com.mychen.learnharness`。
-- **应用名**：轻学 LearnHarness；版本 `1.0.0`（versionCode `1`）。
+- **应用名**：轻学（Qingxue）；applicationId `com.mychen.qingxue`（namespace 保留 `com.mychen.learnharness`）；版本 `1.1.0`（versionCode `2`）。旧版 1.0.0 数据不自动迁移（新 applicationId 使用独立数据目录，旧版可共存）。
 - **独立工程**：位于 `F:\Study\learnharness-android`，与上游 `F:\Study\learnharness` 完全分离；未修改上游仓库。上游仅用于借鉴教学理念与复制 AGPL-3.0 `LICENSE`。
 - **构建组合**：AGP 8.13.2、Gradle 8.14.3、Kotlin 2.2.21、Compose BOM 2025.11.01（Compose 1.9.5 / Material 3 1.4.0）、OkHttp 4.12.0、kotlinx-serialization 1.9.0、Robolectric 4.16.1。
 - **工具链备注**：`F:\Study\toolchains\env.ps1` 原第 5 行把路径写成 `$(jdk-17.0.2.FullName)`，PowerShell 无法解析；已修正为字面量路径，使 `java` / `gradle` 进入 PATH。
@@ -115,13 +115,30 @@ com.mychen.learnharness
 - **预设**：DeepSeek、通义千问、Kimi/月之暗面、智谱 GLM、硅基流动、OpenAI、自定义；选择后自动填 Base URL 与首个建议模型，并展示可点击的建议模型胶囊；模型名可自由编辑。自定义服务允许不填 API Key。
 - **配置判定**：`baseUrl` 与 `model` 非空，且（API Key 非空 或 选择“自定义”）。首次启动默认 DeepSeek 预设但无 Key → 首页显示配置提示条；点击开始会提示并切换到设置页。
 
+### 8.1 云端语音输入（DeepSeek ASR，阶段 2）
+
+- **范围**：应用内语音只做「录音 → 上传 DeepSeek 云端转写 → 写入草稿」；不做本地语音识别（不引入 SenseVoice 等本地模型），不自动替代系统输入法。系统键盘自带语音始终可用，两者互不干扰。
+- **权限**：`AndroidManifest` 新增 `RECORD_AUDIO`；只在用户点麦克风时用 `rememberLauncherForActivityResult(RequestPermission)` 请求。未授权时显示 `InfoBanner` 并 Snackbar 提示，不静默失败；未配置 ASR Key 时点麦克风直接提示去设置，不请求录音权限。
+- **录音**：`AndroidVoiceRecorder` 使用 `AudioRecord`（`MIC`、16 kHz、单声道、PCM16），每次读 3200 字节（100 ms），累积在 `ByteArrayOutputStream` 内存中；**不落盘**。约每 200 ms 通过 `onTick` 回报已录时长；`requestStop()`/`cancel()` 以 `@Volatile` 标志通知循环；`AudioRecord` 在 `finally` 中 `stop/release`，`cancel()` 也会主动 `stop()` 以尽快解除阻塞。到达 120 秒（`MAX_DURATION_MS`）或 8 MiB（`MAX_BYTES`）时自动停止并在 `RecordOutcome.Success.autoStopped=true`；`MIN_DURATION_MS=200ms` 以下视为误触，不上传。
+- **WAV**：`WavEncoder` 纯 JVM 实现 44 字节 RIFF/WAVE 头 + PCM16 little-endian 数据（16 kHz、单声道、16 bit）。`inspect`/`validateForUpload` 校验 RIFF/WAVE、`fmt ` chunk、PCM、单声道、16000 Hz、16 bit、`data` 大小与截断、120 秒、8 MiB、空数据/过短；`MAX_PCM_BYTES=3,840,000`（120 秒先于 8 MiB 生效）。编码/校验不写磁盘、不打日志。
+- **ASR 客户端**（`DeepSeekAsrClient`）：`POST {base}/v1/tools/asr`（`base` 已以 `/v1` 结尾则不重复），`multipart/form-data` 仅含 `file` 字段（filename=`voice.wav`，`audio/wav`），`Authorization: Bearer <DeepSeek Key>`，`Accept: application/json`。默认 base `https://api.deepseek.com`（可由 `BuildConfig.DEEPSEEK_ASR_BASE_URL` / `local.properties` 覆盖到 mock）；30 秒总超时（connect 10s、read/write 30s、callTimeout 30s），`retryOnConnectionFailure(false)`，**不自动重试**（避免重复扣费）。请求前本地校验：无 Key / WAV 无效 / 超限不发请求。响应解析 `text`（trim），200 内 `error` 对象也视为失败；空文本/非 JSON/无 text 有中文错误。
+- **错误映射**：400 请求无效、401 Key 无效/未授权、402 余额不足、403 无权限、404 接口不存在、408 超时、413 文件过大、429 频率/额度、503 服务繁忙、其他 5xx 服务异常、请求超时、网络/DNS/TLS、无法解析、空文本、缺失 Key；保留服务端摘要（≤300 字符，压缩空白），**绝不包含 Key 或音频**；不写日志/不保存音频或 Key。
+- **取消**：新增 `network/CallCancellation.kt` 的 `withCancellableCall`：`coroutineScope` 内启动挂起 watcher 子协程（`awaitCancellation` + `finally { call.cancel() }`），主协程取消时**立即** `call.cancel()` 解除阻塞读，修复旧 `invokeOnCompletion` 在阻塞读时无法及时取消的问题。`OpenAiClient`（流式与测试连接）与 `DeepSeekAsrClient` 均改用此机制；流式行为、事件与错误语义不变（OpenAiClientTest 回归通过）。
+- **状态机（MainViewModel）**：`VoiceState = Idle | Recording(elapsedMs) | Transcribing`；`voiceToken` 单调递增 + `voiceSessionId` 记录归属，防止重复点击、旧协程回写、切页后继续上传。`startVoiceRecording(sessionId)` 要求已加载、Idle、会话存在、ASR Key 可用；`stopVoiceRecording()` 停止并转识别；`cancelVoiceRecording()` 放弃录音不上传；`cancelVoiceTranscription()` 取消上传；`cancelVoice()` 统一取消并释放；`onCleared()` 释放录音器；`onChatClosed()`、`deleteSession`（同一会话）、`clearAllData`、`startLearning`、`startPractice` 均取消语音。生成中麦克风禁用；语音忙时 `sendMessage`/`submitAnswer`/`retry` 被拒绝并提示「正在处理语音输入，请稍候」。
+- **写入草稿、不发送**：识别成功只 `updateSessionInMemory { draft = VoiceText.append(...), updatedAt = clock() }` 并 `persistSessionsAsync()`；不触发生成、不自动重试、不自动发送。`VoiceText.append`：草稿为空直接取识别文本；中文直接拼接；中英/英文单词间、中文后接英文单词时补一个空格；中文标点后不补空格。
+- **Key 解析**（`AsrKeys`）：当前 provider 为 DeepSeek 且模型 API Key 非空 → 复用 `apiKey`；否则使用 `deepseekAsrKey`；都为空 → null。`AsrKeys.localVaultKeys(settings)` 生成端到端保险库的 canonical 键映射（provider Key + `DEEPSEEK_API_KEY` ASR 别名；DeepSeek 时模型 Key 优先，其他 provider 的 `DEEPSEEK_API_KEY` 取独立 ASR Key），已用于端到端保险库的保存/恢复/解锁合并。
+- **设置与存储**：`ModelSettings` 新增 `deepseekAsrKey`（`normalized()` trim）与 `savedAt`（用户显式保存时间，作为 `android.settings` 的上传门槛与时间戳）；`SettingsStorage` 新增 `deepseek_asr_key`、`saved_at`，prefs 名改为 `qingxue_settings`（新 applicationId 数据目录独立）。设置页新增「DeepSeek 语音识别（可选）」区块：说明云端、上传、按量计费、复用的规则、不替代系统输入法；独立 Key 密码掩码可切换；保存与外部变更同步草稿均纳入该字段。
+- **UI**：`ChatScreen` 输入栏新增麦克风按钮（`ic_mic`，内容描述“语音输入（DeepSeek 云端识别）”）；录音中显示 `录音中 m:ss / 最长 2:00` 与取消/停止按钮（testTag `chat_recording`、`chat_record_cancel`、`chat_record_stop`）；识别中显示「正在识别语音…」与取消（`chat_transcribing`、`chat_transcribe_cancel`）；录音/识别时隐藏输入框与发送；生成中禁用麦克风与题卡作答；权限拒绝提示条 `voice_permission_hint`。`LearnHarnessApp` 将 `voiceState`、`asrKeyAvailable = AsrKeys.resolve(settings) != null` 与回调接入。
+- **测试**：`WavEncoderTest`、`DeepSeekAsrClientTest`（MockWebServer：路径/头/multipart 字段/流式与边界大小/超时/错误码/取消/本地预检）、`VoiceViewModelTest`（假录音器 + 假 ASR：草稿写入不发送、失败保留、并发拒绝、取消与清理）、`ChatScreenVoiceTest`（权限请求/拒绝、录音/识别 UI、无 Key 引导、生成中隐藏、题卡禁用、草稿显示不发送）、`SettingsScreenTest`（独立 Key 掩码/显示/保存与说明）。阶段 2 共 287 测试通过；真实 DeepSeek 调用与模拟器/真机麦克风待发布负责人验证。
+
 ## 9. 持久化与隐私
 
 - 数据目录：`filesDir/learnharness-data/`，`sessions.json` 与 `notes.json`；写入为 `*.tmp` + `fsync` + 原子 rename，覆盖前把旧主文件备份为 `*.bak`；主文件损坏时尝试从 `.bak` 恢复并修复主文件（恢复过程不覆盖备份）；两份都坏时以空数据启动不崩溃。
-- 设置存 `SharedPreferences`（`learnharness_settings`，MODE_PRIVATE）：provider、base_url、model、api_key。API Key 以**明文**保存在应用私有沙箱内（未额外加密），不写日志、不上传；通过 `allowBackup=false` + `fullBackupContent`/`dataExtractionRules` 排除系统备份与设备迁移。
-- 仅申请 `INTERNET` 权限；`usesCleartextTraffic=true` 以支持本地/局域网 http 服务（README 与设置页均提示明文风险）；无麦克风、存储、相册、位置等权限。
-- 无账号、云同步、遥测、广告、自动更新、自建中转服务器、导入导出或桌面端互通。
-- 清空本地数据：取消生成与测试连接，清空会话/要点文件、SharedPreferences（含 API Key）、内存选择状态，设置恢复默认；需二次确认。
+- 设置存 `SharedPreferences`（`qingxue_settings`，MODE_PRIVATE）：provider、base_url、model、api_key、deepseek_asr_key、saved_at。API Key 以**明文**保存在应用私有沙箱内（未额外加密），不写日志、不上传；通过 `allowBackup=false` + `fullBackupContent`/`dataExtractionRules` 排除系统备份与设备迁移。
+- 申请 `INTERNET` 与 `RECORD_AUDIO` 权限；`usesCleartextTraffic=true` 以支持本地/局域网 http 服务（README 与设置页均提示明文风险）；`RECORD_AUDIO` 仅用于可选的 DeepSeek 云端语音转写，录音只在内存暂存，不落盘、不写日志；无存储、相册、位置等其他权限。
+- 无遥测、广告、自动更新、自建中转服务器、导入导出或桌面端互通；账号与云同步为可选功能（自建 Supabase），未登录时全部数据仍只在本机、不创建绑定、不触碰同步元数据。
+- 账号相关本机存储（均 MODE_PRIVATE + 排除备份）：`qingxue_account`（Keystore 包装的登录会话密文）、`qingxue_sync_meta`（同步元数据：userId、每记录已同步快照、lastSyncedAt、vault 快照）、`qingxue_vault`（云端信封 + Keystore 包装的派生密钥缓存）。token、派生密钥不以明文落盘；密码/同步口令不落盘。
+- 清空本地数据：取消生成/语音/测试连接，清空会话/要点文件、`qingxue_settings`（含 API Key）、内存选择状态，设置恢复默认；同时由 AccountManager 解除本机账号绑定、清除 token、保险库本地信封/缓存、同步元数据与云端会话列表。**不删除云端数据**（重新登录可拉取恢复）。需二次确认。
 
 ## 10. 界面与交互
 
@@ -130,7 +147,9 @@ com.mychen.learnharness
 - 会话页：思考过程默认折叠（流式思考中自动展开，用户可手动切换）；用户气泡右对齐；AI 消息带“轻”头像；计划/要点提示卡片可点击打开对话框；错误卡片带“重试”；停止后显示“已停止生成”；流式未闭合协议块隐藏并显示“正在整理…”；底部多行输入框 + 发送/停止按钮；输入发送被 `imePadding`/insets 处理。
 - 自动滚动：使用 `LazyColumn(reverseLayout = true)`（最新消息在索引 0，天然贴底）；新消息/打开会话/发送/提交答案/键盘弹出时回到底部；流式增长仅在用户处于底部时保持贴底，用户上滑阅读时不打扰。
 - 深浅色跟随系统；中文排版正文 16sp/行高 26sp；Edge-to-edge；启动页用 `core-splashscreen`（Android 12+ 系统 SplashScreen，低版本兼容）；自适应图标（渐变背景 + 打开的书与星芒 + Android 13 单色图标）。
-- 设置页：预设下拉、Base URL、模型与建议胶囊、API Key（默认密码掩码，可切换显示/隐藏）、测试连接与结果卡片、保存校验、关于（版本、非官方声明、上游链接、AGPL-3.0 全文/第三方声明、隐私说明）、清空本地数据。
+- 设置页：预设下拉、Base URL、模型与建议胶囊、API Key（默认密码掩码，可切换显示/隐藏）、DeepSeek 语音识别（可选，独立 Key，默认掩码；说明云端/上传/计费/复用/不替代输入法）、测试连接与结果卡片、保存校验、「账号与同步」入口（显示未配置/未登录/已登录昵称/过期摘要）、关于（版本、非官方声明、上游链接、AGPL-3.0 全文/第三方声明、隐私说明）、清空本地数据（说明不删除云端数据）。
+- 会话输入栏：左侧麦克风按钮（仅用户主动触发）；录音中显示计时与取消/停止，识别中显示「正在识别语音…」与取消；识别成功只追加到输入框草稿，不自动发送。
+- 首页品牌旁账号入口（已登录显示昵称，否则「账号」/「待确认」/「已过期」）；账号页为全屏子页：未配置说明、登录/注册表单（校验、忘记密码弹窗、服务器错误/登录过期提示）、待确认弹窗（合并/切换）、已登录资料（内联编辑昵称）、同步卡（状态/时间/摘要/警告/立即同步/云端会话入口）、保险库卡（未设置/锁定/解锁/不支持 + 内联修改/重设口令确认区）、退出登录确认、隐私与账号隔离说明。云端会话列表/详情为同一子页内的只读子视图（标题、来源、模式、时间；Markdown 正文与要点；无输入框）。**编辑昵称与修改/重设口令采用内联展开而非含输入框的对话框**：避免对话框自动聚焦输入框导致键盘弹出/测试无法 idle，也便于用户在上下文中确认警告；只有忘记密码与退出登录使用纯文本 AlertDialog。
 - 关于里的 AGPL 全文从 `res/raw/agpl_3_0.txt` 读取；开源许可弹窗列出运行时与测试组件。
 
 ## 11. 构建与发布
@@ -144,11 +163,38 @@ com.mychen.learnharness
 ## 12. 测试策略与已知限制
 
 - **JVM 单元测试**：协议解析、判分/格式、计划进度、简答反馈推导/恢复、Base URL/预设/校验、提示词/参考要点预算/历史裁剪、原子文件存储与备份恢复、仓库级联删除与要点去重、SSE/非流式/错误/空响应解码、错误映射、/models 解析、MockWebServer 客户端（流式成功、401/429/5xx/404、超时、取消、连接失败、非流式回退、测试连接、无 Key、非法 URL）、ViewModel 全流程（新建/练习/流式/停止/失败重试/作答判分/简答等待反馈/删除/清空/保存设置/测试连接/草稿防抖）。
-- **Robolectric Compose UI 测试**（`@Config(sdk = [35])`，因当前 JDK 17 上 Robolectric 对 SDK 36 要求 Java 21；compileSdk/targetSdk 仍为 36）：首页（品牌/空态/配置引导/表单校验/模式切换/要点勾选/会话进度/菜单与长按删除确认）、题卡（单选/多选/简答/判分/锁定/等待点评→已反馈/生成中禁用/无障碍描述/点击选项文字）、设置（预设自动填充、建议模型、可编辑、校验与规范化、显示/隐藏 Key、测试连接成功/失败/加载/非法 URL/清空结果、清空数据确认、许可弹窗、关于/隐私文案）、要点库（分组/搜索标题与内容/空态/选择练习/清空选择/删除确认）、会话页（完整消息/计划进度/思考过程折叠/计划与要点弹窗/删除确认/输入发送清空草稿/流式占位与停止/错误重试/停止标记/练习模式不显示计划/另一会话生成中提示/已作答题卡）。
+- **Robolectric Compose UI 测试**（`@Config(sdk = [35])`，因当前 JDK 17 上 Robolectric 对 SDK 36 要求 Java 21；compileSdk/targetSdk 仍为 36）：首页（品牌/空态/配置引导/表单校验/模式切换/要点勾选/会话进度/菜单与长按删除确认）、题卡（单选/多选/简答/判分/锁定/等待点评→已反馈/生成中禁用/无障碍描述/点击选项文字）、设置（预设自动填充、建议模型、可编辑、校验与规范化、显示/隐藏 Key、独立语音 Key、测试连接成功/失败/加载/非法 URL/清空结果、清空数据确认、许可弹窗、关于/隐私文案）、要点库（分组/搜索标题与内容/空态/选择练习/清空选择/删除确认）、会话页（完整消息/计划进度/思考过程折叠/计划与要点弹窗/删除确认/输入发送清空草稿/流式占位与停止/错误重试/停止标记/练习模式不显示计划/另一会话生成中提示/已作答题卡/语音权限与录音识别 UI/无 Key 引导）、`ChatScreenVoiceTest`（`ChatScreenVoiceTest` 7 项）。
 - Robolectric 不验证实际绘制（字体、LaTeX 字形、二维码等不存在）、真实软键盘、真实网络与真机性能；这些留给模拟器/真机 E2E。
 - **无 Room/Hilt/Navigation**：这是有意的轻量选择，减少依赖与构建风险。
-- **未实现**：文件/图片上传、应用内语音、知识图谱可视化、插件、账号、云同步、导入导出、桌面互通、自动更新、提示词自定义、会话标题手动重命名、消息重新生成（仅对失败消息提供重试）。
+- **阶段 2/3/4 已实现**：可选的 DeepSeek 云端语音输入；可选的账号/云同步（Supabase Auth + profiles + sync_records + push RPC）、跨端只读云端会话、API Key 端到端加密保险库。**仍未实现**：文件/图片上传、本地语音识别、知识图谱可视化、插件、导入导出、桌面原生集合同步（`desktop.*` 被忽略）、自动更新、提示词自定义、会话标题手动重命名、消息重新生成（仅对失败消息提供重试）。详见 §13 与 `docs/ACCOUNT_SYNC_ANDROID.md`。
+- **应用内语音限制**：仅 DeepSeek 云端识别；需 DeepSeek 模型 Key 或独立语音 Key；单次 ≤120 秒、≤8 MiB、30 秒超时、不重试；识别成功只追加草稿不自动发送；不保留音频与历史；模拟器通常无可用麦克风，自动化测试用假录音器 + MockWebServer；真实 DeepSeek 调用待测试 Key；`DEEPSEEK_ASR_BASE_URL` 可在构建期覆盖到本地 mock（`local.properties`，勿提交）。
 - **LaTeX 范围**：取决于 JLaTeXMath 支持的 TeX 子集；复杂宏包/环境（如 TikZ、部分 `\begin{...}` 环境）可能无法渲染或显示错误；行内 `$...$` 与独立 `$$...$$` 已启用。若不支持，公式区域会显示为错误占位或原始文本，不影响其他内容。
 - **长会话**：历史仅按字符预算裁剪，不做摘要；极端超长单条消息仍会整体保留（最新/保护消息），可能超出上下文限制并触发服务端 400（会显示服务端错误摘要）。
 - **页面状态**：离开会话页后思考过程展开状态、对话框状态、题卡未提交草稿不保留（已提交答案保留）；滚动位置不保证恢复。
-- **截图**：仓库暂未内置截图；`docs/screenshots/` 为发布流程预留（由 lead 在模拟器/真机截图后放入并在 README 展示）。
+- **截图**：仓库暂未内置截图；`docs/screenshots/` 为发布流程预留（由 lead 在模拟器/真机截图后放入并在 README 展示）。清单已含语音、账号与同步、云端会话、口令等 v1.1.0 页面。
+
+## 13. 账号、云同步与端到端保险库（阶段 3/4）
+
+实现文件：`account/`（`AccountManager` 状态机与编排、`SupabaseHttp` 原生 REST、`SyncEngine`、`SyncWireModels`/`SyncTime`/`SyncHashing`、`CanonicalConversation`、`TokenStore`/`PrefsSyncMetaStore`、`SupabaseConfig`、`AccountModels`、`AccountDeps`）、`vault/`（`VaultCrypto`、`VaultModels`、`VaultStore`、`SecretCipher`、`VaultManager`、`ApiKeyNames`）、`ui/screens/AccountScreen.kt`、`CloudConversationsScreen.kt`。完整映射见 `docs/ACCOUNT_SYNC_ANDROID.md`。
+
+- **不做的事/边界**：不引入 Supabase SDK（原生 REST + OkHttp）；不读/写 `desktop.chat`/`desktop.settings`/`desktop.graph`；不提供桌面原生互通或跨端继续作答；不使用 service_role；不把任何 Key/token/口令/明文 payload 写日志；新增依赖为零。
+- **配置**：`SupabaseConfig.fromBuildConfig()` 读取 `BuildConfig.SUPABASE_URL/SUPABASE_ANON_KEY`（env 或 `local.properties`）；缺失时账号状态 `configured=false`，不创建任何网络请求。`AppContainer.accountDeps` 懒加载 Keystore/存储，避免 UI 测试触碰真实 Keystore。
+- **账号状态机**：`restoreLocked()`（启动恢复持久化会话；过期先刷新；刷新网络失败不销毁 token、本次不登录并提示；metadata 不一致则保守清除会话）→ `signIn/signUp`（认证 + profile）→ `completeAuthDecisionLocked()`（已绑定同 uid 直接登录 / 绑定其他 uid → SWITCH 待确认 / 未绑定+本地数据 → MERGE 待确认 / 未绑定+空数据 → 自动绑定）→ `enterPendingLocked()`（清持久化 token、`currentSession=null`、不绑定不同步）→ `confirmPendingLocked()`（MERGE：清旧 vault/元数据后绑定；SWITCH：先 `clearLocalState()` 清本机数据+设置，再清元数据/vault/云列表后绑定）→ `enterSignedInLocked()`（持久化 token、prepare vault、置状态、异步触发同步）。`cancelPending` 清 token 并尽力登出；`logout` 清 token/缓存/云列表但保留数据与 metadata.userId；`onLocalDataCleared` 清绑定/token/元数据/vault/云列表但不动云端。所有操作经 `opsMutex` 串行；`allowTokenPersist` 保证待确认/未绑定时刷新后的 token 不落盘。
+- **401 与刷新**：`authed {}` 在请求前检查过期（提前 60 秒）主动刷新；收到 401 刷新一次后重试原请求，第二次仍 401 → `expireSessionLocked()`：清 token/vault 缓存/云列表，`sessionExpired=true`，保留本机数据、metadata 与绑定，`_sync` 置 FAILED；重新登录同一账号即可继续上传。刷新遇到网络错误返回可重试失败、不判过期、不销毁 token。
+- **同步引擎**已按架构 §8 实现（见 `docs/ACCOUNT_SYNC_ANDROID.md` §4）。两处为提升收敛性/避免无意义回推的**实现细节（不改变 LWW 语义）**：
+  1. 同时间戳且内容完全相同（规范化 payload 哈希相等）时采用远端等同于 no-op，直接记已同步（解决「新设备拉回会话后重新生成的 canonical 与云端一致却被判 dirty 而回推」）；
+  2. 对 `shared.conversation`，若已采用更新的远端状态（时间戳晚于本地会话）则不回推本地旧 canonical；远端 canonical tombstone 采用后，仅当会话 `updatedAt` 晚于 tombstone 时间才重新生成复活；本地会话较旧时不反复推送已知会被拒的 canonical。
+  - settings 远端 tombstone：记录 deleted 快照并忽略；本地 `savedAt` 不晚于 tombstone 时不回推，之后用户显式保存才以保存时间重新写入。
+  - 采用远端 session/note/settings 时，快照哈希记录**应用后本机实际 payload** 的哈希（而非远端原始字节），避免远端额外/未知字段导致本轮或下轮反复回推；conversation 不写本机，记录远端 payload 哈希。
+  - 远端 session 删除级联删除本机要点（复用 `LearnRepository.deleteSession`），这些要点按各自旧快照推送 tombstone；`android.note` 独立 tombstone 只删除该要点。远端 payload 解析失败/版本过高不标记已同步，下轮重试；错误展示不含记录内容/ID。
+  - 本机流式生成期间暂停同步（`syncAllowed = { !generation.isGenerating }`，由 VM 注入）：避免未完成的 STREAMING 会话上传或被远端较新会话覆盖；生成完成/停止/失败后 VM 再次触发同步；生成中手动同步提示稍后再试。删除会话取消生成、清空数据/切换账号不受影响。
+  - **跨平台删除边界（真实双端 E2E 回归修复）**：canonical 的本地缺失→tombstone 仅限「本机拥有」= `android:<sessionId>` 且元数据里存在对应 `android.session` 快照；`desktop:*` 与仅远端只读拉取的他机 `android:*` canonical 永远不 tombstone。合并阶段对非本机拥有的 canonical 在本地缺失时不使用 `L.ts=now`（视作无本地状态），保证首次合并/新设备保留远端 canonical 且后续桌面更新可被采用。修复前的新设备首次合并会把所有已采用的 `desktop:*` 快照误当本地删除而推 tombstone（真实 E2E 发现的阻塞 bug）。旧版已误删的 `desktop:*` 需桌面端重新发布或重置，安卓不自动复活（他端权威）。`android.session`/`android.note`/`android.settings`/`account.secrets` 与未知集合经审计不受该逻辑影响（settings/secrets 无 tombstone；session/note 为安卓自有；desktop.* 忽略）。
+- **canonical**：`CanonicalConversation.build/read` 纯函数；安卓投影规则见 `docs/ACCOUNT_SYNC_ANDROID.md` §5；单测覆盖未作答题不泄露 answer/reference/explanation（含 multi 与 short 等待/点评前后）、计划/要点、ERROR/STREAMING/reasoning 排除、STOPPED 用 INTERRUPTED、草稿不进入、ISO UTC 时间、桌面未知字段/未知角色/非法条目、`schemaVersion>1` Unsupported。读取桌面 canonical 仅用于只读展示，不写回本机会话。
+- **保险库**：`VaultCrypto` 纯 JVM（PBKDF2-HMAC-SHA256 600000、AES-256-GCM、固定 AAD `learnharness-api-keys-v1`、标准 Base64）；`VaultEnvelopeCodec` 区分 Ok/Unsupported（v≠1、alg、kdf、异常 iterations）/Invalid（缺字段、Base64/长度），未知额外字段忽略；`VaultPlaintext` 键排序紧凑 JSON、只接受 string→string、保留未知键。与桌面共享夹具 `app/src/test/resources/account-vault-vectors.json` 及架构 §9.4 向量验证解密与再加密字节一致。
+- **保险库生命周期**：`VaultManager` 实现「首次设置不覆盖已有 / 同 salt 新 IV 重写 / 改重设换新 salt + 新 IV / 写前拉最新解密合并未知键 / 同 salt LWW 冲突解密返回行合并后换 IV 最多 3 次尝试 / salt 不同停止写入并清缓存锁定 / 未知版本 UNSUPPORTED 不覆盖 / 错误口令不改数据 / 未解锁不写」。`account.secrets` 由 `VaultManager` 通过同一 `SyncApi`（自动 401 刷新）单独读写，不进入 SyncEngine 的通用拉取合并推送（同步周期内把拉取到的信封交给 `applyRemote` 更新锁定/解锁/不支持状态，不写云端）。
+  - `applyRemote`：远端不存在 → 保持当前解锁态或清空为 NONE；远端合法 + 本机缓存 salt/iterations 匹配且可解密 → 解锁并更新信封/元数据；缓存 salt 不同 → 清缓存、锁 LOCKED、`remotePassphraseChanged=true`、不覆盖远端；缓存解密失败 → 清缓存、锁定、提示重新输入；无缓存 → 记录远端信封并锁定（新设备/退出后需口令）。`prepareForAccount` 在登录后、首次同步前按本机信封+缓存恢复；`onSignOut` 只清缓存；`resetForAccount` 清空缓存与信封。
+  - 解锁恢复 Key 不改 `savedAt`；本机非空 Key 优先并合并写回；`mergeLocalKeys` 仅在 UNLOCKED 时由「保存设置」触发（未解锁不写，其他集合同步照常）；`onLocalSettingsSaved` 先合并再触发同步。
+  - 密钥缓存与 token 都经 Android Keystore AES-GCM 包装（不同 alias）；`PrefsVaultStore`/`KeystoreTokenStore` 损坏/篡改即清除并按未登录/锁定处理，不回退明文；测试用 AES-GCM 内存 cipher 替身（`TestSecretCipher`）、`InMemoryVaultStore`、`InMemorySyncMetaStore`、`InMemoryTokenStore`。
+- **错误映射**：Auth 错误中文映射（invalid_credentials / user_already_exists / email_exists / email_not_confirmed / weak_password / email_address_invalid / signup_disabled / over_request_rate_limit / invalid_grant 等）；REST 401→authExpired；403→权限或未初始化 schema；404/405→未初始化；429/5xx/网络→retryable；400/422→同步请求被拒（带服务端摘要）；响应非 JSON→retryable。错误不含 Key/token/口令。自动退避 3 次（3s/6s/12s），手动立即同步重置。
+- **已知实现限制/取舍**：无定时轮询（仅登录后、变更去抖、手动、失败退避）；无登录态一键切号（退出→登录→确认）；同步周期内 vault 写回仅由用户操作/保存设置/冲突重试触发，普通周期不自动重写 vault；`api.pullAll` 在 vault 操作时也会拉取全部集合并丢弃非 secrets 行（个人规模可接受，换取复用带刷新逻辑的 SyncApi）；`SyncEngine` 采用快照合并的 O(n) 重建（个人规模可接受）；PBKDF2 600000 在主线程外（AccountManager 的 IO 协程）执行。
+- **验证**：`account.*`、`vault.*`、`AccountScreenTest`、`AccountEntryTest`、`AndroidStoresTest` 等新增测试；MockWebServer 内存 Supabase（`FakeSupabaseServer`）验证 Auth/profiles/分页 +00:00/push LWW 与真实 OkHttp 路径；`FakeSyncApi` 验证引擎与保险库。**模拟器冒烟**：Android 16 模拟器（AVD `lh_android`）安装 debug APK 验证首页品牌/账号入口、账号页未配置降级与隐私说明、设置页语音与账号入口（截图存 `F:\Study\qingxue-work\android-v11-smoke\`）。**真实双端 E2E**：lead 在真实 Supabase + Android 16 模拟器 + 桌面端首轮验证发现「安卓首次合并误 tombstone 桌面 canonical」阻塞 bug；已修复并新增 5 个回归测试（`SyncEngineTest` 4 + `AccountManagerTest` 1），共 393 测试；修复后真机复验待 lead 重装 APK。真实双端 E2E 首轮（lead：真实 Supabase + Android 16 模拟器 + 桌面端）已验证真实登录/首次合并/上传/桌面 canonical 拉取/Vault 解锁恢复 Key（真实 Keystore 间接验证），并发现上述 canonical 误 tombstone bug；修复后复验待重装 APK；**仍未验证**：A/B 切号与隔离、Vault 重设/跨设备 salt 变化、离线/401、真机与深色主题、真实 DeepSeek 语音；详见 `docs/ACCOUNT_SYNC_ANDROID.md` §9 与 README 已知限制。

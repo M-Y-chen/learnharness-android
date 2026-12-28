@@ -3,6 +3,12 @@ package com.mychen.learnharness.ui
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.mychen.learnharness.account.AccountDeps
+import com.mychen.learnharness.account.AccountManager
+import com.mychen.learnharness.account.AccountUiState
+import com.mychen.learnharness.account.CloudConversation
+import com.mychen.learnharness.account.SyncUiState
+import com.mychen.learnharness.account.VaultUiState
 import com.mychen.learnharness.data.model.AnswerRecord
 import com.mychen.learnharness.data.model.ChatMessage
 import com.mychen.learnharness.data.model.LearningQuestion
@@ -30,6 +36,16 @@ import com.mychen.learnharness.network.ApiErrors
 import com.mychen.learnharness.network.ChatService
 import com.mychen.learnharness.network.ConnectionTestResult
 import com.mychen.learnharness.network.StreamEvent
+import com.mychen.learnharness.voice.AsrError
+import com.mychen.learnharness.voice.AsrKeys
+import com.mychen.learnharness.voice.AsrResult
+import com.mychen.learnharness.voice.AsrService
+import com.mychen.learnharness.voice.NoOpAsrService
+import com.mychen.learnharness.voice.NoOpVoiceRecorder
+import com.mychen.learnharness.voice.RecordOutcome
+import com.mychen.learnharness.voice.VoiceRecorder
+import com.mychen.learnharness.voice.VoiceState
+import com.mychen.learnharness.voice.VoiceText
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
@@ -78,6 +94,9 @@ class MainViewModel(
     private val clock: () -> Long = System::currentTimeMillis,
     private val idGenerator: () -> String = { UUID.randomUUID().toString() },
     private val streamPersistIntervalMs: Long = 800L,
+    private val voiceRecorder: VoiceRecorder = NoOpVoiceRecorder(),
+    private val asrService: AsrService = NoOpAsrService(),
+    private val accountDeps: AccountDeps? = null,
 ) : ViewModel() {
 
     val sessions: StateFlow<List<Session>> = repository.sessions
@@ -95,6 +114,9 @@ class MainViewModel(
     private val _connectionTest = MutableStateFlow<ConnectionTestState>(ConnectionTestState.Idle)
     val connectionTest: StateFlow<ConnectionTestState> = _connectionTest.asStateFlow()
 
+    private val _voiceState = MutableStateFlow<VoiceState>(VoiceState.Idle)
+    val voiceState: StateFlow<VoiceState> = _voiceState.asStateFlow()
+
     /** 要点页勾选、准备用于“用所选要点练习”的要点 id（按勾选顺序）。 */
     private val _selectedNoteIds = MutableStateFlow<List<String>>(emptyList())
     val selectedNoteIds: StateFlow<List<String>> = _selectedNoteIds.asStateFlow()
@@ -106,6 +128,46 @@ class MainViewModel(
     private var generationToken = 0L
     private var testJob: Job? = null
     private var draftPersistJob: Job? = null
+    private var voiceJob: Job? = null
+    private var voiceToken = 0L
+    private var voiceSessionId: String? = null
+
+    /**
+     * 账号与云同步（可选；[accountDeps] 为 null 时全部禁用，既有本地功能与测试完全不受影响）。
+     * 真实 Keystore 存储由 AppContainer 懒加载注入；测试使用内存实现。
+     */
+    private val accountManager: AccountManager? = accountDeps?.let { deps ->
+        AccountManager(
+            config = deps.config,
+            repository = repository,
+            settingsProvider = { _settings.value },
+            applySettings = { next ->
+                settingsStorage.save(next)
+                _settings.value = next
+            },
+            clearLocalState = { clearLocalStateForAccountSwitch() },
+            metaStore = deps.metaStore,
+            tokenStore = deps.tokenStore,
+            vaultStore = deps.vaultStore,
+            scope = viewModelScope,
+            ioDispatcher = deps.ioDispatcher,
+            clock = clock,
+            syncAllowed = { !_generation.value.isGenerating },
+            httpClient = deps.httpClient,
+        )
+    }
+
+    private val _emptyAccount = MutableStateFlow(AccountUiState())
+    val accountState: StateFlow<AccountUiState> = accountManager?.account ?: _emptyAccount.asStateFlow()
+
+    private val _emptySync = MutableStateFlow(SyncUiState())
+    val syncState: StateFlow<SyncUiState> = accountManager?.sync ?: _emptySync.asStateFlow()
+
+    private val _emptyVault = MutableStateFlow(VaultUiState())
+    val vaultState: StateFlow<VaultUiState> = accountManager?.vaultState ?: _emptyVault.asStateFlow()
+
+    private val _emptyCloud = MutableStateFlow<List<CloudConversation>>(emptyList())
+    val cloudConversations: StateFlow<List<CloudConversation>> = accountManager?.cloudConversations ?: _emptyCloud.asStateFlow()
 
     init {
         viewModelScope.launch {
@@ -140,11 +202,15 @@ class MainViewModel(
             return false
         }
         return try {
-            settingsStorage.save(normalized)
-            _settings.value = normalized
+            // savedAt 仅在此处（用户显式保存）更新；云同步据此判断是否上传 android.settings。
+            val saved = normalized.copy(savedAt = clock())
+            settingsStorage.save(saved)
+            _settings.value = saved
             testJob?.cancel()
             testJob = null
             _connectionTest.value = ConnectionTestState.Idle
+            // 已登录且保险库解锁时，先把本机非空 Key 合并进云端保险库（新 IV），再触发设置同步。
+            accountManager?.onLocalSettingsSaved()
             true
         } catch (_: Exception) {
             notifyUser("保存设置失败，请重试")
@@ -190,6 +256,7 @@ class MainViewModel(
     /** 清空全部本地数据：会话、要点、设置与 API Key（需二次确认，由界面负责）。 */
     fun clearAllData() {
         cancelGeneration()
+        cancelVoice()
         testJob?.cancel()
         testJob = null
         _connectionTest.value = ConnectionTestState.Idle
@@ -200,6 +267,8 @@ class MainViewModel(
                 runCatching { settingsStorage.clear() }
             }
             _settings.value = ModelSettings()
+            // 清空本地数据同时解除本机账号绑定、token 与保险库本地信封；不删除云端数据（重新登录可恢复）。
+            accountManager?.onLocalDataCleared()
             notifyUser("已清空本地数据")
         }
     }
@@ -227,6 +296,7 @@ class MainViewModel(
             return null
         }
         cancelGeneration()
+        cancelVoice()
         val now = clock()
         val referenceIds = if (useNotes) {
             notes.value.sortedByDescending { it.updatedAt }
@@ -283,6 +353,7 @@ class MainViewModel(
             return null
         }
         cancelGeneration()
+        cancelVoice()
         _selectedNoteIds.value = emptyList()
         val now = clock()
         val session = Session(
@@ -318,6 +389,10 @@ class MainViewModel(
     /** 发送自由输入/追问。生成中或未配置时拒绝并提示。 */
     fun sendMessage(sessionId: String, text: String) {
         if (!_loaded.value) return
+        if (_voiceState.value != VoiceState.Idle) {
+            notifyUser("正在处理语音输入，请稍候")
+            return
+        }
         val trimmed = text.trim()
         if (trimmed.isEmpty()) return
         if (_generation.value.isGenerating) {
@@ -349,16 +424,20 @@ class MainViewModel(
 
     /** 自动保存输入框草稿（内存即时更新；磁盘 500ms 防抖）。 */
     fun updateDraft(sessionId: String, draft: String) {
-        repository.updateSessionInMemory(sessionId) { it.copy(draft = draft) }
+        // 草稿也是会话内容的一部分（云同步的 android.session 包含草稿），因此更新 updatedAt。
+        repository.updateSessionInMemory(sessionId) { it.copy(draft = draft, updatedAt = clock()) }
         draftPersistJob?.cancel()
         draftPersistJob = viewModelScope.launch {
             delay(500)
             withContext(ioDispatcher) { repository.persistSessions() }
+            onLocalDataChanged()
         }
     }
 
     /** 离开会话页时调用：尽快把草稿落盘。 */
     fun onChatClosed() {
+        // 离开会话页：放弃未完成录音/识别，避免后台占用麦克风或继续上传；已保存的草稿立即落盘。
+        cancelVoice()
         draftPersistJob?.cancel()
         draftPersistJob = null
         persistSessionsAsync()
@@ -367,6 +446,10 @@ class MainViewModel(
     /** 重试最后一条失败的 AI 回复（移除错误消息后重新请求；不会重复用户消息）。 */
     fun retry(sessionId: String) {
         if (!_loaded.value) return
+        if (_voiceState.value != VoiceState.Idle) {
+            notifyUser("正在处理语音输入，请稍候")
+            return
+        }
         if (_generation.value.isGenerating) {
             notifyUser("正在生成回复，请稍候")
             return
@@ -399,6 +482,10 @@ class MainViewModel(
         reasoning: String,
     ) {
         if (!_loaded.value) return
+        if (_voiceState.value != VoiceState.Idle) {
+            notifyUser("正在处理语音输入，请稍候")
+            return
+        }
         if (_generation.value.isGenerating) {
             notifyUser("正在生成回复，请稍候再作答")
             return
@@ -459,6 +546,216 @@ class MainViewModel(
     }
 
     // -----------------------------------------------------------------------
+    // 云端语音输入（DeepSeek ASR；安卓不做本地 SenseVoice）
+    // -----------------------------------------------------------------------
+
+    /**
+     * 开始录音。要求：已加载、当前空闲、会话存在、ASR Key 可用（DeepSeek 模型 Key 或独立语音 Key）。
+     * 录音在 IO 线程进行；约每 200ms 更新 [voiceState]；到 120s / 8MiB 由录音器自动停止并转入识别。
+     * 麦克风权限由界面在调用本方法前请求；未授权时录音器也会返回中文错误。
+     */
+    fun startVoiceRecording(sessionId: String) {
+        if (!_loaded.value) return
+        if (_voiceState.value != VoiceState.Idle) return
+        if (repository.session(sessionId) == null) return
+        if (AsrKeys.resolve(_settings.value) == null) {
+            notifyUser("请先在「设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
+            return
+        }
+        cancelVoice()
+        val token = ++voiceToken
+        voiceSessionId = sessionId
+        _voiceState.value = VoiceState.Recording(0L)
+        voiceJob = viewModelScope.launch(ioDispatcher) {
+            try {
+                val outcome = try {
+                    voiceRecorder.record { elapsedMs ->
+                        if (voiceToken == token) _voiceState.value = VoiceState.Recording(elapsedMs)
+                    }
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (e: Exception) {
+                    RecordOutcome.Failure("录音失败：${e.message?.takeIf { it.isNotBlank() } ?: "未知错误"}，请重试。")
+                }
+                if (voiceToken != token) return@launch
+                when (outcome) {
+                    is RecordOutcome.Cancelled -> {
+                        _voiceState.value = VoiceState.Idle
+                    }
+
+                    is RecordOutcome.Failure -> {
+                        notifyUser(outcome.message)
+                        _voiceState.value = VoiceState.Idle
+                    }
+
+                    is RecordOutcome.Success -> {
+                        if (outcome.autoStopped) {
+                            notifyUser("录音已达到 120 秒 / 8MB 上限，已自动停止并开始识别。")
+                        }
+                        _voiceState.value = VoiceState.Transcribing
+                        val key = AsrKeys.resolve(_settings.value)
+                        if (key == null) {
+                            notifyUser("请先在「设置」配置 DeepSeek 语音识别 Key。")
+                            _voiceState.value = VoiceState.Idle
+                            return@launch
+                        }
+                        val result = try {
+                            asrService.transcribe(key, outcome.wav, "voice.wav")
+                        } catch (e: CancellationException) {
+                            throw e
+                        } catch (e: Exception) {
+                            AsrResult.Failure(
+                                AsrError("语音识别失败：${e.message?.takeIf { it.isNotBlank() } ?: "未知错误"}"),
+                            )
+                        }
+                        if (voiceToken != token) return@launch
+                        when (result) {
+                            is AsrResult.Success -> {
+                                val text = result.text.trim()
+                                if (text.isEmpty()) {
+                                    notifyUser("没有识别到语音内容，请靠近麦克风再试一次。")
+                                } else {
+                                    val updated = repository.updateSessionInMemory(sessionId) { current ->
+                                        current.copy(
+                                            draft = VoiceText.append(current.draft, text),
+                                            updatedAt = clock(),
+                                        )
+                                    }
+                                    if (updated != null) {
+                                        // 只写入草稿/输入框，不自动发送；用户检查后可手动发送。失败不自动重试（避免重复计费）。
+                                        persistSessionsAsync()
+                                        onLocalDataChanged()
+                                    }
+                                }
+                            }
+
+                            is AsrResult.Failure -> notifyUser(result.error.message)
+                        }
+                        _voiceState.value = VoiceState.Idle
+                    }
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } finally {
+                if (voiceToken == token) {
+                    voiceJob = null
+                    voiceSessionId = null
+                    if (_voiceState.value != VoiceState.Idle) _voiceState.value = VoiceState.Idle
+                }
+            }
+        }
+    }
+
+    /** 停止录音并开始识别（保留已录内容；不自动重试）。 */
+    fun stopVoiceRecording() {
+        if (_voiceState.value is VoiceState.Recording) voiceRecorder.requestStop()
+    }
+
+    /** 取消录音（丢弃已录内容，不上传）。 */
+    fun cancelVoiceRecording() {
+        if (_voiceState.value is VoiceState.Recording) cancelVoice()
+    }
+
+    /** 取消正在进行的云端识别（已发出的请求会被取消；不自动重试）。 */
+    fun cancelVoiceTranscription() {
+        if (_voiceState.value == VoiceState.Transcribing) cancelVoice()
+    }
+
+    /** 取消当前语音任务（停止录音器、取消协程、复位状态），防止切页/重复点击造成泄漏或并发上传。 */
+    private fun cancelVoice() {
+        val wasRecording = _voiceState.value is VoiceState.Recording
+        voiceToken++
+        voiceJob?.cancel()
+        voiceJob = null
+        voiceSessionId = null
+        if (wasRecording) {
+            // AudioRecord.read 是阻塞的：通知录音器取消，确保麦克风尽快释放且不会进入上传。
+            runCatching { voiceRecorder.cancel() }
+        }
+        if (_voiceState.value != VoiceState.Idle) _voiceState.value = VoiceState.Idle
+    }
+
+    /** 本地数据变化后的云同步挂钩：未登录/未配置时无操作；去抖 1.5 秒。生成期间由完成/失败/停止路径再触发。 */
+    private fun onLocalDataChanged() {
+        if (_generation.value.isGenerating) return
+        accountManager?.scheduleSync()
+    }
+
+    // -----------------------------------------------------------------------
+    // 账号与云同步（可选）
+    // -----------------------------------------------------------------------
+
+    fun accountSignIn(email: String, password: String) {
+        accountManager?.signIn(email, password)
+    }
+
+    fun accountSignUp(email: String, password: String, displayName: String) {
+        accountManager?.signUp(email, password, displayName)
+    }
+
+    fun accountConfirmPending() {
+        accountManager?.confirmPending()
+    }
+
+    fun accountCancelPending() {
+        accountManager?.cancelPending()
+    }
+
+    fun accountLogout() {
+        accountManager?.logout()
+    }
+
+    fun accountSyncNow() {
+        if (_generation.value.isGenerating) {
+            notifyUser("正在生成回复，请稍后再同步")
+            return
+        }
+        accountManager?.syncNow()
+    }
+
+    fun accountUpdateDisplayName(displayName: String) {
+        accountManager?.updateDisplayName(displayName)
+    }
+
+    fun accountDismissMessages() {
+        accountManager?.dismissMessages()
+    }
+
+    fun vaultSetPassphrase(passphrase: String) {
+        accountManager?.setVaultPassphrase(passphrase)
+    }
+
+    fun vaultUnlock(passphrase: String) {
+        accountManager?.unlockVault(passphrase)
+    }
+
+    fun vaultLock() {
+        accountManager?.lockVault()
+    }
+
+    fun vaultResetPassphrase(newPassphrase: String) {
+        accountManager?.resetVaultPassphrase(newPassphrase)
+    }
+
+    /**
+     * 切换账号确认后清理本机旧账号的全部学习数据/设置/Key/选择状态（在账号管理器的 IO 协程中同步调用）。
+     * 云端旧账号数据不受影响；新绑定与保险库清理由 AccountManager 完成。
+     */
+    private fun clearLocalStateForAccountSwitch() {
+        cancelGeneration()
+        cancelVoice()
+        testJob?.cancel()
+        testJob = null
+        _connectionTest.value = ConnectionTestState.Idle
+        draftPersistJob?.cancel()
+        draftPersistJob = null
+        repository.clearAll()
+        runCatching { settingsStorage.clear() }
+        _settings.value = ModelSettings()
+        _selectedNoteIds.value = emptyList()
+    }
+
+    // -----------------------------------------------------------------------
     // 要点与删除
     // -----------------------------------------------------------------------
 
@@ -475,10 +772,12 @@ class MainViewModel(
     /** 删除会话（同时删除其生成的知识要点）。若该会话正在生成则先取消。 */
     fun deleteSession(sessionId: String) {
         if (_generation.value.sessionId == sessionId) cancelGeneration()
+        if (voiceSessionId == sessionId) cancelVoice()
         viewModelScope.launch(ioDispatcher) {
             val ok = repository.deleteSession(sessionId)
             pruneNoteSelection()
             if (!ok) notifyUser("删除会话失败，请重试")
+            onLocalDataChanged()
         }
     }
 
@@ -488,6 +787,7 @@ class MainViewModel(
         viewModelScope.launch(ioDispatcher) {
             val ok = repository.deleteNote(noteId)
             if (!ok) notifyUser("删除要点失败，请重试")
+            onLocalDataChanged()
         }
     }
 
@@ -640,6 +940,7 @@ class MainViewModel(
                 )
             }
             repository.persistSessions()
+            onLocalDataChanged()
         } catch (e: CancellationException) {
             // 用户停止 / 删除会话 / 清空数据 / ViewModel 销毁：保存已生成的部分内容。
             val partialContent = content.toString()
@@ -662,6 +963,7 @@ class MainViewModel(
                 )
             }
             repository.persistSessions()
+            onLocalDataChanged()
             throw e
         } catch (e: Exception) {
             currentCoroutineContext().ensureActive()
@@ -678,6 +980,8 @@ class MainViewModel(
                 if (_generation.value.sessionId == sessionId) {
                     _generation.value = GenerationState()
                 }
+                // 生成结束/失败/停止后再触发一次云同步（生成期间不推送未完成的 STREAMING 内容）。
+                accountManager?.scheduleSync()
             }
         }
     }
@@ -707,18 +1011,26 @@ class MainViewModel(
             )
         }
         repository.persistSessions()
+        onLocalDataChanged()
     }
 
     private fun persistSessionsAsync() {
         viewModelScope.launch(ioDispatcher) {
             val ok = repository.persistSessions()
             if (!ok) notifyUser("保存本地数据失败，请检查存储空间")
+            onLocalDataChanged()
         }
     }
 
     private fun pruneNoteSelection() {
         val existing = repository.notes.value.map { it.id }.toSet()
         _selectedNoteIds.update { current -> current.filter { it in existing } }
+    }
+
+    override fun onCleared() {
+        // ViewModel 销毁（Activity 真正结束等）：确保录音器停止并释放麦克风。
+        runCatching { voiceRecorder.cancel() }
+        super.onCleared()
     }
 
     // -----------------------------------------------------------------------
@@ -729,11 +1041,21 @@ class MainViewModel(
         private val repository: LearnRepository,
         private val settingsStorage: SettingsStorage,
         private val chatService: ChatService,
+        private val voiceRecorder: VoiceRecorder = NoOpVoiceRecorder(),
+        private val asrService: AsrService = NoOpAsrService(),
+        private val accountDeps: AccountDeps? = null,
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
             if (modelClass.isAssignableFrom(MainViewModel::class.java)) {
-                return MainViewModel(repository, settingsStorage, chatService) as T
+                return MainViewModel(
+                    repository = repository,
+                    settingsStorage = settingsStorage,
+                    chatService = chatService,
+                    voiceRecorder = voiceRecorder,
+                    asrService = asrService,
+                    accountDeps = accountDeps,
+                ) as T
             }
             throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")
         }
