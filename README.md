@@ -132,7 +132,7 @@
 
 ## 安装
 
-**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/latest)**（本仓库不提交构建产物；v1.1.0 新品牌 APK 由发布负责人重签后发布，文件名与 SHA-256 以 Release 说明为准）。
+**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0)**：[`Qingxue-1.1.0-release.apk`](https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/Qingxue-1.1.0-release.apk)（9,308,921 字节，约 8.88 MB；SHA-256 `2A5A77B273FDD42B458C96E08B9BF424B69709DEC5642D646EA1AAE06383E8F0`）。本仓库不提交构建产物；APK 已用独立发布密钥重签（v2+v3）。
 
 > 历史 Release 中的 v1.0.0 安装包使用旧品牌与应用标识 `com.mychen.learnharness`；新品牌 `com.mychen.qingxue` 使用不同的 applicationId，**两者可共存但数据不互通、不自动迁移**。请勿把旧版数据当作新版数据继续使用。
 
@@ -386,7 +386,7 @@ learnharness-android/
 - [x] 自建 Supabase 项目：已执行 `supabase/schema.sql`、关闭 Confirm email、Project URL + publishable key 配置到本地 `local.properties`（不入库）；真实项目 E2E 已完成登录、首次合并、`android.session/note/settings` 上传、双端只读会话、Vault 解锁/换设备恢复，修复 `desktop:*` 误 tombstone 后以新账号 C 复验通过。A/B 切换隔离、Vault 重设/换 salt、离线/401 仍仅自动化测试覆盖。
 - [ ] 在实体真机验证真实 Android Keystore 包装（模拟器已通过登录态持久化与 Vault 解锁间接验证）、真实 DeepSeek ASR（需测试 Key）与麦克风权限流程；确认设备无 Keystore 时的退化（token 不持久化/每次需口令）可接受。
 - [x] 在 Android 16 模拟器验证 v1.1.0 新页面并补齐关键截图（首页、题卡作答、要点、设置含语音 Key 与账号入口、账号与同步、云端会话只读、Vault 已解锁）；已更新 README 截图区。未补：语音录音/识别中、登录/注册表单、Vault 未设置/锁定/重设态、深色主题；真机截图待补。
-- [ ] 用独立发布密钥重签 v1.1.0 release APK，验证 `com.mychen.qingxue` 全新安装与从 v1.1.0 覆盖升级（1.0.0 旧 applicationId 数据不迁移）；创建 Release 并注明非官方社区版、AGPL-3.0/第三方/外部服务与「1.0.0 旧数据不自动迁移」。
+- [x] 用独立发布密钥重签 v1.1.0 release APK（`apksigner verify` v2+v3 通过，证书指纹与 v1.0.0 相同），在 Android 16 模拟器上全新安装已签名 APK 并启动到首页、账号页显示登录/注册表单（内嵌 Supabase 公共配置生效）；创建 [Release v1.1.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0)（非官方社区版、AGPL-3.0、旧数据不自动迁移、真实 E2E 与未验证范围均已注明）。旧 `com.mychen.learnharness` 与新 `com.mychen.qingxue` 为不同应用，旧数据不迁移、可共存；v1.1.0 后续覆盖安装需同发布密钥。
 - [x] 真实项目 E2E 后更新 `docs/ACCOUNT_SYNC_ANDROID.md` §9 的验证状态（首轮 + 修复后新账号 C 复验）。
 - [ ] 可选：按需加入定时同步（如 5–10 分钟）。
 
