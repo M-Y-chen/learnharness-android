@@ -1,6 +1,6 @@
-# 账号、云同步与端到端保险库（安卓实现说明）
+# 账号、云同步与端到端保险库（LearnHarness 非官方二创版 · Android 实现说明）
 
-本文说明「轻学 Qingxue」安卓版的可选账号/云同步与 API Key 端到端加密保险库（vault）的实现、配置、数据语义与验证边界。跨端契约以项目后端的 `docs/account-sync-architecture.md`、`supabase/schema.sql`、`tests/fixtures/account-vault-vectors.json` 为准；安卓实现遵循该契约（不含桌面 `desktop.*` 集合，不引入 Supabase SDK）。
+本文说明「LearnHarness 非官方二创版」（Android）的可选账号/云同步与 API Key 端到端加密保险库（vault）的实现、配置、数据语义与验证边界。本二创版恢复上游显示名与图标，但技术身份不变：applicationId `com.mychen.qingxue`、`qingxue_*` 本机存储名、数据目录 `learnharness-data` 等均为技术标识，不是产品显示名；账号/同步契约不变。跨端契约以项目后端的 `docs/account-sync-architecture.md`、`supabase/schema.sql`、`tests/fixtures/account-vault-vectors.json` 为准；安卓实现遵循该契约（不含桌面 `desktop.*` 集合，不引入 Supabase SDK）。
 
 ## 1. 配置（可选功能）
 
@@ -22,7 +22,7 @@
 
 ### 2.1 入口与未登录
 
-- **入口**：设置页「账号与同步」卡片；首页品牌旁的账号按钮。账号页为全屏子页（返回键返回）。
+- **入口**：设置页「账号与同步」卡片；首页品牌区的账号按钮。账号页为全屏子页（返回键返回）。
 - 未登录：登录 / 注册切换；邮箱、密码（掩码，可切换显示）；注册时昵称 1–30 字；邮箱格式与密码 ≥6 位本地校验；错误中文提示（`invalid_credentials`→邮箱或密码不正确、`user_already_exists`→已注册、`weak_password`、`email_not_confirmed`、`signup_disabled`、`over_request_rate_limit` 等）。
 - 忘记密码：本期不提供短信/自助找回；弹窗提示联系项目管理员在 Supabase 控制台重置（或按部署文档操作），本机学习数据不受影响。
 - 若项目仍开启 Confirm email：注册返回无 session → 提示「注册成功，但项目仍开启邮箱验证…」，**不视为已登录**、不保存 token、不绑定。
@@ -180,6 +180,7 @@ canonical 字段：`schemaVersion:1`、`id: android:<sessionId>`、`sourcePlatfo
 - **UI（Robolectric）**：`AccountScreenTest`（未配置、登录/注册校验与回调、忘记密码、错误/过期、合并/切换确认、已登录资料与同步摘要、云端会话列表/只读详情、口令未设置/锁定/解锁/不支持、内联修改昵称与重设口令、退出确认、同步失败与警告展示）；`AccountEntryTest`（首页与设置入口）；既有 `SettingsScreenTest`/`HomeScreenTest`/`ChatScreenTest` 等回归。
 - **未验证/待办**：
   - **真实 Supabase 项目 E2E（lead 执行，首轮 + 修复后复验，均已完成）**：真实项目 + Android 16 模拟器 + 桌面端共享账号 A：登录、首次合并「合并并同步」、`android.session`（seed 1 个）/`android.note`（2 条）/`android.settings` 上传、桌面只读 canonical 拉取、Vault 解锁（约 10–20 秒 PBKDF2 600k 属正常；云端保险库 2 个 API Key；解锁后本机 `qingxue_settings` 的 `api_key` 恢复为测试 Key）均成功；首轮发现并已修复 `desktop:*` canonical 误 tombstone（见上）。**修复后复验（新账号 C，避开账号 A 云端旧 tombstone）**：重装修复版 debug APK（`1c0d47d`）并清空/seed 后登录 C、选「合并并同步」→「上传 5 条 · 采用远端 1 条 · **删除 0 条** · 云端会话 2 条」；云端 14 条记录 **0 tombstone**，桌面 canonical 内容/时间戳不变；再次手动同步与强杀重启自动同步均为「上传 0 条 · 删除 0 条 · 云端会话 2 条」；「云端会话（2）」同时列出电脑与手机会话，桌面端也能打开安卓来源只读详情并正确渲染题卡作答/解析。**仍未覆盖（仅自动化/未做真实走查）**：A/B 账号切换与本机旧账号隔离真机走查、离线/401、Vault 重设口令/跨设备 salt 变化提示、取消合并等 UI 流程、真实 DeepSeek 云端 ASR（无测试 Key）、实体真机/真机 Keystore。
+  - **品牌回退说明（本次）**：上述真实双端 E2E 在 v1.1.0 品牌回退前的旧显示名构建上执行（应用标识 `com.mychen.qingxue`）；其后仅改显示名/图标，不改 applicationId、`qingxue_*` 存储名、数据目录、vault 参数、同步集合/ID 或协议，故技术结论保留有效。账号 A/C 与 `qx-*` 测试账号仅作历史测试数据，不作为产品名也无需改名。新品牌包的最终构建、全新安装冒烟与截图由发布负责人回填（见 README「发布清单」）。
   - **真实 Android Keystore**：模拟器上已通过真实登录会话持久化与 Vault 解锁（本机 `api_key` 恢复）间接验证；尚未在实体真机验证。Robolectric 测试使用内存 cipher 替身。若某设备 Keystore 不可用：token 无法持久化（重启需重新登录）、vault 缓存不落盘（每次需重新输入同步口令），不会回退明文。
   - **模拟器 UI 冒烟**：未配置构建下首页品牌/账号入口、账号页「未配置」降级与隐私说明、设置页语音识别与账号与同步入口已检查；真实账号下的登录/合并/同步/Vault 解锁/云端会话由 lead 在真实双端 E2E 验证（见上）。
   - 自动同步仅覆盖：登录后、本地变更去抖、手动、可重试失败退避；**没有定时轮询**（如 5–10 分钟周期）。如需可后续加入。

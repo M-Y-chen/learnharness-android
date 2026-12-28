@@ -89,16 +89,21 @@ class SettingsScreenTest {
         composeRule.onNodeWithText("测试连接").assertExists()
         composeRule.onNodeWithText("保存设置").assertExists()
 
-        // 关于：版本、非官方声明、上游链接、AGPL 与隐私说明
+        // 关于：显示名、版本、非官方社区二创声明、上游链接、技术标识、AGPL 与隐私说明
+        composeRule.onNodeWithText("LearnHarness 非官方二创版").assertExists()
         composeRule.onNodeWithText("版本 1.1.0（2）").performScrollTo().assertExists()
-        composeRule.onNodeWithText("非官方社区安卓版", substring = true).assertExists()
+        composeRule.onNodeWithText("非官方社区中文二创版", substring = true).assertExists()
         composeRule.onNodeWithText("LearnHarness（AGPL-3.0）", substring = true).assertExists()
+        composeRule.onNodeWithText("与上游项目没有隶属关系，也未获得其背书", substring = true).assertExists()
+        composeRule.onNodeWithText("上游 LearnHarness 的名称、图标与官方发布归其作者所有", substring = true).assertExists()
         composeRule.onNodeWithText("上游项目：https://github.com/amosblomqvist/learnharness").assertExists()
         composeRule.onNodeWithText("本应用以 GNU AGPL-3.0 许可发布；第三方组件及其许可见下方声明。").assertExists()
-        composeRule.onNodeWithText("从 1.0.0 升级说明", substring = true).assertExists()
+        composeRule.onNodeWithText("技术标识说明", substring = true).assertExists()
+        composeRule.onNodeWithText("applicationId 为 com.mychen.qingxue", substring = true).assertExists()
         composeRule.onNodeWithText("旧版 1.0.0 的本机数据不会自动迁移", substring = true).assertExists()
-        // 产品名不再使用 LearnHarness
-        composeRule.onNodeWithText("轻学 LearnHarness", substring = true).assertDoesNotExist()
+        // 不再把旧品牌作为显示名（技术标识 qingxue_* 仍保留）
+        composeRule.onNodeWithText("轻学", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithText("Qingxue", substring = true).assertDoesNotExist()
         composeRule.onNodeWithText("隐私说明").performScrollTo().assertExists()
         composeRule.onNodeWithText("API Key 保存在本机应用私有存储", substring = true).assertExists()
         composeRule.onNodeWithText("应用只与你配置的模型服务地址、你主动使用的 DeepSeek 云端语音", substring = true).assertExists()

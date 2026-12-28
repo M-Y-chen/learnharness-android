@@ -57,7 +57,7 @@ class SharedPreferencesSettingsStorage(context: Context) : SettingsStorage {
     }
 
     companion object {
-        // 新品牌使用新的 applicationId，数据目录独立；内部 prefs 名同步改为 qingxue_settings。
+        // applicationId 为 com.mychen.qingxue，数据目录独立；内部 prefs 名保留 qingxue_settings。
         const val PREFS_NAME = "qingxue_settings"
         const val KEY_PROVIDER = "provider"
         const val KEY_BASE_URL = "base_url"

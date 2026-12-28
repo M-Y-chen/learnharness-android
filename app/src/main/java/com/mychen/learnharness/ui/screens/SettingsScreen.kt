@@ -82,7 +82,7 @@ private const val UPSTREAM_URL = "https://github.com/amosblomqvist/learnharness"
 
 /**
  * 设置页：模型服务预设 / Base URL / 模型 / API Key / 测试连接 / 保存校验；
- * 关于（版本、非官方声明、上游致谢、AGPL-3.0、第三方许可、隐私说明）；清空本地数据（二次确认）。
+ * 关于（版本、非官方社区二创声明、上游致谢、技术标识说明、AGPL-3.0、第三方许可、隐私说明）；清空本地数据（二次确认）。
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -572,7 +572,7 @@ fun SettingsScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp)) {
                     Text(
-                        text = "轻学 Qingxue",
+                        text = "LearnHarness 非官方二创版",
                         style = MaterialTheme.typography.titleMedium,
                         color = colors.onSurface,
                     )
@@ -584,7 +584,7 @@ fun SettingsScreen(
                     )
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        text = "轻学（Qingxue）是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品，为非官方社区安卓版；与上游项目没有官方关联，也未获得其背书。",
+                        text = "LearnHarness 非官方二创版是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品，属非官方社区中文二创版；与上游项目没有隶属关系，也未获得其背书。上游 LearnHarness 的名称、图标与官方发布归其作者所有；本二创版恢复使用上游原版图标并叠加「非官方」角标以示区分。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = colors.onSurface,
                     )
@@ -602,7 +602,7 @@ fun SettingsScreen(
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        text = "从 1.0.0 升级说明：新品牌使用新的应用标识（com.mychen.qingxue），旧版 1.0.0 的本机数据不会自动迁移；旧版可继续单独使用，卸载旧版会删除其数据。",
+                        text = "技术标识说明：applicationId 为 com.mychen.qingxue，代码命名空间为 com.mychen.learnharness，本机存储沿用 qingxue_* 名称；这些标识为兼容既有安装与数据而保留，不是应用显示名。旧版 1.0.0 的本机数据不会自动迁移，两者可共存，卸载旧版会删除其数据。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -833,7 +833,7 @@ private fun LicensesDialog(onDismiss: () -> Unit) {
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 Text(
-                    text = "轻学（Qingxue）以 GNU AGPL-3.0 许可发布，是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品。完整许可见「AGPL-3.0 全文」、仓库 LICENSE 文件，或 https://www.gnu.org/licenses/agpl-3.0.html。",
+                    text = "LearnHarness 非官方二创版（非官方社区中文二创版）以 GNU AGPL-3.0 许可发布，是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品。完整许可见「AGPL-3.0 全文」、仓库 LICENSE 文件，或 https://www.gnu.org/licenses/agpl-3.0.html。",
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurface,
                 )

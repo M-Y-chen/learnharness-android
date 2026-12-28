@@ -108,6 +108,8 @@ class PromptAssemblerTest {
         val system = request.systemPrompt
 
         assertTrue(system.contains("学习教练"))
+        assertTrue(system.contains("LearnHarness 非官方二创版"))
+        assertFalse(system.contains("轻学"))
         assertTrue(system.contains("摸底"))
         assertTrue(system.contains("lh-plan"))
         assertTrue(system.contains("lh-question"))
@@ -150,6 +152,8 @@ class PromptAssemblerTest {
         val system = PromptAssembler.build(s, notes).systemPrompt
 
         assertTrue(system.contains("练习教练"))
+        assertTrue(system.contains("LearnHarness 非官方二创版"))
+        assertFalse(system.contains("轻学"))
         assertTrue(system.contains("练习模式"))
         assertTrue(system.contains("默认共 5 题"))
         assertTrue(system.contains("不要输出 lh-plan"))

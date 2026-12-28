@@ -1,11 +1,11 @@
 # 设计决策与实现记录
 
-本文记录「轻学 Qingxue」安卓版在已批准计划范围内做出的实现决策、取舍与已知限制。需求说明未明确的细节按“简单、可解释、对学习者友好、可离线自洽”的原则选定，并在此留档。
+本文记录「LearnHarness 非官方二创版」（Android）在已批准计划范围内做出的实现决策、取舍与已知限制。需求说明未明确的细节按“简单、可解释、对学习者友好、可离线自洽”的原则选定，并在此留档。
 
 ## 1. 应用标识与工程
 
 - **包名 / namespace**：`com.mychen.learnharness`。原拟的 `com.m-y-chen` 含连字符，不是合法的 Android 包名，故规范化为 `com.mychen.learnharness`。
-- **应用名**：轻学（Qingxue）；applicationId `com.mychen.qingxue`（namespace 保留 `com.mychen.learnharness`）；版本 `1.1.0`（versionCode `2`）。旧版 1.0.0 数据不自动迁移（新 applicationId 使用独立数据目录，旧版可共存）。
+- **应用名**：`LearnHarness 非官方二创版`（应用 label、首页、设置/关于、README 与发布标题统一）；applicationId `com.mychen.qingxue`（保留既有 v1.1.0 安装/数据，namespace 保留 `com.mychen.learnharness`）；版本 `1.1.0`（versionCode `2`）。旧版 1.0.0（`com.mychen.learnharness`）数据不自动迁移（不同 applicationId 使用独立数据目录，旧版可共存）。品牌回退只改显示名与图标，技术标识（applicationId、`qingxue_*` prefs、数据目录 `learnharness-data`、vault 参数、同步集合/ID/协议）保持不变。
 - **独立工程**：位于 `F:\Study\learnharness-android`，与上游 `F:\Study\learnharness` 完全分离；未修改上游仓库。上游仅用于借鉴教学理念与复制 AGPL-3.0 `LICENSE`。
 - **构建组合**：AGP 8.13.2、Gradle 8.14.3、Kotlin 2.2.21、Compose BOM 2025.11.01（Compose 1.9.5 / Material 3 1.4.0）、OkHttp 4.12.0、kotlinx-serialization 1.9.0、Robolectric 4.16.1。
 - **工具链备注**：`F:\Study\toolchains\env.ps1` 原第 5 行把路径写成 `$(jdk-17.0.2.FullName)`，PowerShell 无法解析；已修正为字面量路径，使 `java` / `gradle` 进入 PATH。
@@ -127,7 +127,7 @@ com.mychen.learnharness
 - **状态机（MainViewModel）**：`VoiceState = Idle | Recording(elapsedMs) | Transcribing`；`voiceToken` 单调递增 + `voiceSessionId` 记录归属，防止重复点击、旧协程回写、切页后继续上传。`startVoiceRecording(sessionId)` 要求已加载、Idle、会话存在、ASR Key 可用；`stopVoiceRecording()` 停止并转识别；`cancelVoiceRecording()` 放弃录音不上传；`cancelVoiceTranscription()` 取消上传；`cancelVoice()` 统一取消并释放；`onCleared()` 释放录音器；`onChatClosed()`、`deleteSession`（同一会话）、`clearAllData`、`startLearning`、`startPractice` 均取消语音。生成中麦克风禁用；语音忙时 `sendMessage`/`submitAnswer`/`retry` 被拒绝并提示「正在处理语音输入，请稍候」。
 - **写入草稿、不发送**：识别成功只 `updateSessionInMemory { draft = VoiceText.append(...), updatedAt = clock() }` 并 `persistSessionsAsync()`；不触发生成、不自动重试、不自动发送。`VoiceText.append`：草稿为空直接取识别文本；中文直接拼接；中英/英文单词间、中文后接英文单词时补一个空格；中文标点后不补空格。
 - **Key 解析**（`AsrKeys`）：当前 provider 为 DeepSeek 且模型 API Key 非空 → 复用 `apiKey`；否则使用 `deepseekAsrKey`；都为空 → null。`AsrKeys.localVaultKeys(settings)` 生成端到端保险库的 canonical 键映射（provider Key + `DEEPSEEK_API_KEY` ASR 别名；DeepSeek 时模型 Key 优先，其他 provider 的 `DEEPSEEK_API_KEY` 取独立 ASR Key），已用于端到端保险库的保存/恢复/解锁合并。
-- **设置与存储**：`ModelSettings` 新增 `deepseekAsrKey`（`normalized()` trim）与 `savedAt`（用户显式保存时间，作为 `android.settings` 的上传门槛与时间戳）；`SettingsStorage` 新增 `deepseek_asr_key`、`saved_at`，prefs 名改为 `qingxue_settings`（新 applicationId 数据目录独立）。设置页新增「DeepSeek 语音识别（可选）」区块：说明云端、上传、按量计费、复用的规则、不替代系统输入法；独立 Key 密码掩码可切换；保存与外部变更同步草稿均纳入该字段。
+- **设置与存储**：`ModelSettings` 新增 `deepseekAsrKey`（`normalized()` trim）与 `savedAt`（用户显式保存时间，作为 `android.settings` 的上传门槛与时间戳）；`SettingsStorage` 新增 `deepseek_asr_key`、`saved_at`，prefs 名保留 `qingxue_settings`（与 applicationId `com.mychen.qingxue` 的数据目录配套）。设置页新增「DeepSeek 语音识别（可选）」区块：说明云端、上传、按量计费、复用的规则、不替代系统输入法；独立 Key 密码掩码可切换；保存与外部变更同步草稿均纳入该字段。
 - **UI**：`ChatScreen` 输入栏新增麦克风按钮（`ic_mic`，内容描述“语音输入（DeepSeek 云端识别）”）；录音中显示 `录音中 m:ss / 最长 2:00` 与取消/停止按钮（testTag `chat_recording`、`chat_record_cancel`、`chat_record_stop`）；识别中显示「正在识别语音…」与取消（`chat_transcribing`、`chat_transcribe_cancel`）；录音/识别时隐藏输入框与发送；生成中禁用麦克风与题卡作答；权限拒绝提示条 `voice_permission_hint`。`LearnHarnessApp` 将 `voiceState`、`asrKeyAvailable = AsrKeys.resolve(settings) != null` 与回调接入。
 - **测试**：`WavEncoderTest`、`DeepSeekAsrClientTest`（MockWebServer：路径/头/multipart 字段/流式与边界大小/超时/错误码/取消/本地预检）、`VoiceViewModelTest`（假录音器 + 假 ASR：草稿写入不发送、失败保留、并发拒绝、取消与清理）、`ChatScreenVoiceTest`（权限请求/拒绝、录音/识别 UI、无 Key 引导、生成中隐藏、题卡禁用、草稿显示不发送）、`SettingsScreenTest`（独立 Key 掩码/显示/保存与说明）。阶段 2 共 287 测试通过；真实 DeepSeek 调用与模拟器/真机麦克风待发布负责人验证。
 
@@ -143,13 +143,13 @@ com.mychen.learnharness
 ## 10. 界面与交互
 
 - 底部导航：学习 / 要点 / 设置；会话页全屏（隐藏底部导航）。首页/设置/要点使用独立 `TopAppBar`，会话页有进度条（仅学习模式且有计划时）。
-- 首页：品牌头部 + 渐变“轻”标识；配置提示条；学习/练习分段切换；表单校验与错误提示；最近会话卡片（模式徽标、更新时间、标题、进度或练习题目数、生成中指示）；点击继续；菜单与长按均可触发删除确认（提示将同时删除要点）。
-- 会话页：思考过程默认折叠（流式思考中自动展开，用户可手动切换）；用户气泡右对齐；AI 消息带“轻”头像；计划/要点提示卡片可点击打开对话框；错误卡片带“重试”；停止后显示“已停止生成”；流式未闭合协议块隐藏并显示“正在整理…”；底部多行输入框 + 发送/停止按钮；输入发送被 `imePadding`/insets 处理。
+- 首页：两行品牌区（第一行 `LearnHarness` 单行粗体不折行，第二行琥珀底 `非官方二创版` 徽标，其下 tagline；品牌区 semantics `contentDescription` 为完整显示名「LearnHarness 非官方二创版」；账号入口固定显示「账号」，不展示可能被截断的长昵称）；配置提示条；学习/练习分段切换；表单校验与错误提示；最近会话卡片（模式徽标、更新时间、标题、进度或练习题目数、生成中指示）；点击继续；菜单与长按均可触发删除确认（提示将同时删除要点）。
+- 会话页：思考过程默认折叠（流式思考中自动展开，用户可手动切换）；用户气泡右对齐；AI 消息带“LH”头像；计划/要点提示卡片可点击打开对话框；错误卡片带“重试”；停止后显示“已停止生成”；流式未闭合协议块隐藏并显示“正在整理…”；底部多行输入框 + 发送/停止按钮；输入发送被 `imePadding`/insets 处理。
 - 自动滚动：使用 `LazyColumn(reverseLayout = true)`（最新消息在索引 0，天然贴底）；新消息/打开会话/发送/提交答案/键盘弹出时回到底部；流式增长仅在用户处于底部时保持贴底，用户上滑阅读时不打扰。
-- 深浅色跟随系统；中文排版正文 16sp/行高 26sp；Edge-to-edge；启动页用 `core-splashscreen`（Android 12+ 系统 SplashScreen，低版本兼容）；自适应图标（渐变背景 + 打开的书与星芒 + Android 13 单色图标）。
-- 设置页：预设下拉、Base URL、模型与建议胶囊、API Key（默认密码掩码，可切换显示/隐藏）、DeepSeek 语音识别（可选，独立 Key，默认掩码；说明云端/上传/计费/复用/不替代输入法）、测试连接与结果卡片、保存校验、「账号与同步」入口（显示未配置/未登录/已登录昵称/过期摘要）、关于（版本、非官方声明、上游链接、AGPL-3.0 全文/第三方声明、隐私说明）、清空本地数据（说明不删除云端数据）。
+- 深浅色跟随系统；中文排版正文 16sp/行高 26sp；Edge-to-edge；启动页用 `core-splashscreen`（Android 12+ 系统 SplashScreen，低版本兼容）；自适应图标恢复上游原版 LearnHarness 图标 + 「非官方」角标（图标资源由图标任务更新，最终资源以发布负责人核验为准；旧版“渐变背景 + 打开的书与星芒”为二创版此前自有图标设计，已弃用）。`splash_background` 与图标背景色资源同步改为 `#141414`（浅色/深色主题一致），白色螺旋与琥珀「非官方」角标在深色启动底上对比正常；`window_background` 等主题色未改。
+- 设置页：预设下拉、Base URL、模型与建议胶囊、API Key（默认密码掩码，可切换显示/隐藏）、DeepSeek 语音识别（可选，独立 Key，默认掩码；说明云端/上传/计费/复用/不替代输入法）、测试连接与结果卡片、保存校验、「账号与同步」入口（显示未配置/未登录/已登录昵称/过期摘要）、关于（显示名与版本、非官方社区二创声明、上游名称/图标/官方发布归属、上游链接、技术标识说明、AGPL-3.0 全文/第三方声明、隐私说明）、清空本地数据（说明不删除云端数据）。
 - 会话输入栏：左侧麦克风按钮（仅用户主动触发）；录音中显示计时与取消/停止，识别中显示「正在识别语音…」与取消；识别成功只追加到输入框草稿，不自动发送。
-- 首页品牌旁账号入口（已登录显示昵称，否则「账号」/「待确认」/「已过期」）；账号页为全屏子页：未配置说明、登录/注册表单（校验、忘记密码弹窗、服务器错误/登录过期提示）、待确认弹窗（合并/切换）、已登录资料（内联编辑昵称）、同步卡（状态/时间/摘要/警告/立即同步/云端会话入口）、保险库卡（未设置/锁定/解锁/不支持 + 内联修改/重设口令确认区）、退出登录确认、隐私与账号隔离说明。云端会话列表/详情为同一子页内的只读子视图（标题、来源、模式、时间；Markdown 正文与要点；无输入框）。**编辑昵称与修改/重设口令采用内联展开而非含输入框的对话框**：避免对话框自动聚焦输入框导致键盘弹出/测试无法 idle，也便于用户在上下文中确认警告；只有忘记密码与退出登录使用纯文本 AlertDialog。
+- 首页品牌区账号入口固定显示「账号」（不展示可能被截断的长昵称）；设置页「账号与同步」入口显示未配置/未登录/已登录昵称/过期摘要；账号页为全屏子页：未配置说明、登录/注册表单（校验、忘记密码弹窗、服务器错误/登录过期提示）、待确认弹窗（合并/切换）、已登录资料（内联编辑昵称）、同步卡（状态/时间/摘要/警告/立即同步/云端会话入口）、保险库卡（未设置/锁定/解锁/不支持 + 内联修改/重设口令确认区）、退出登录确认、隐私与账号隔离说明。云端会话列表/详情为同一子页内的只读子视图（标题、来源、模式、时间；Markdown 正文与要点；无输入框）。**编辑昵称与修改/重设口令采用内联展开而非含输入框的对话框**：避免对话框自动聚焦输入框导致键盘弹出/测试无法 idle，也便于用户在上下文中确认警告；只有忘记密码与退出登录使用纯文本 AlertDialog。
 - 关于里的 AGPL 全文从 `res/raw/agpl_3_0.txt` 读取；开源许可弹窗列出运行时与测试组件。
 
 ## 11. 构建与发布
@@ -171,7 +171,7 @@ com.mychen.learnharness
 - **LaTeX 范围**：取决于 JLaTeXMath 支持的 TeX 子集；复杂宏包/环境（如 TikZ、部分 `\begin{...}` 环境）可能无法渲染或显示错误；行内 `$...$` 与独立 `$$...$$` 已启用。若不支持，公式区域会显示为错误占位或原始文本，不影响其他内容。
 - **长会话**：历史仅按字符预算裁剪，不做摘要；极端超长单条消息仍会整体保留（最新/保护消息），可能超出上下文限制并触发服务端 400（会显示服务端错误摘要）。
 - **页面状态**：离开会话页后思考过程展开状态、对话框状态、题卡未提交草稿不保留（已提交答案保留）；滚动位置不保证恢复。
-- **截图**：仓库暂未内置截图；`docs/screenshots/` 为发布流程预留（由 lead 在模拟器/真机截图后放入并在 README 展示）。清单已含语音、账号与同步、云端会话、口令等 v1.1.0 页面。
+- **截图**：v1.1.0 的 8 张截图已内置于 `docs/screenshots/` 并在 README 展示（首轮为品牌回退前的显示名构建）；品牌回退后由发布负责人按「LearnHarness 非官方二创版」重拍并覆盖同名文件（状态见 README「发布清单」）。清单已含语音、账号与同步、云端会话、口令等 v1.1.0 页面。
 
 ## 13. 账号、云同步与端到端保险库（阶段 3/4）
 
@@ -197,4 +197,4 @@ com.mychen.learnharness
   - 密钥缓存与 token 都经 Android Keystore AES-GCM 包装（不同 alias）；`PrefsVaultStore`/`KeystoreTokenStore` 损坏/篡改即清除并按未登录/锁定处理，不回退明文；测试用 AES-GCM 内存 cipher 替身（`TestSecretCipher`）、`InMemoryVaultStore`、`InMemorySyncMetaStore`、`InMemoryTokenStore`。
 - **错误映射**：Auth 错误中文映射（invalid_credentials / user_already_exists / email_exists / email_not_confirmed / weak_password / email_address_invalid / signup_disabled / over_request_rate_limit / invalid_grant 等）；REST 401→authExpired；403→权限或未初始化 schema；404/405→未初始化；429/5xx/网络→retryable；400/422→同步请求被拒（带服务端摘要）；响应非 JSON→retryable。错误不含 Key/token/口令。自动退避 3 次（3s/6s/12s），手动立即同步重置。
 - **已知实现限制/取舍**：无定时轮询（仅登录后、变更去抖、手动、失败退避）；无登录态一键切号（退出→登录→确认）；同步周期内 vault 写回仅由用户操作/保存设置/冲突重试触发，普通周期不自动重写 vault；`api.pullAll` 在 vault 操作时也会拉取全部集合并丢弃非 secrets 行（个人规模可接受，换取复用带刷新逻辑的 SyncApi）；`SyncEngine` 采用快照合并的 O(n) 重建（个人规模可接受）；PBKDF2 600000 在主线程外（AccountManager 的 IO 协程）执行。
-- **验证**：`account.*`、`vault.*`、`AccountScreenTest`、`AccountEntryTest`、`AndroidStoresTest` 等新增测试；MockWebServer 内存 Supabase（`FakeSupabaseServer`）验证 Auth/profiles/分页 +00:00/push LWW 与真实 OkHttp 路径；`FakeSyncApi` 验证引擎与保险库。**模拟器冒烟**：Android 16 模拟器（AVD `lh_android`）安装 debug APK 验证首页品牌/账号入口、账号页未配置降级与隐私说明、设置页语音与账号入口（截图存 `F:\Study\qingxue-work\android-v11-smoke\`）。**真实双端 E2E**：lead 在真实 Supabase + Android 16 模拟器 + 桌面端首轮验证发现「安卓首次合并误 tombstone 桌面 canonical」阻塞 bug；已修复并新增 5 个回归测试（`SyncEngineTest` 4 + `AccountManagerTest` 1），共 393 测试；修复后真机复验待 lead 重装 APK。真实双端 E2E 首轮（lead：真实 Supabase + Android 16 模拟器 + 桌面端）已验证真实登录/首次合并/上传/桌面 canonical 拉取/Vault 解锁恢复 Key（真实 Keystore 间接验证），并发现上述 canonical 误 tombstone bug；修复后复验待重装 APK；**仍未验证**：A/B 切号与隔离、Vault 重设/跨设备 salt 变化、离线/401、真机与深色主题、真实 DeepSeek 语音；详见 `docs/ACCOUNT_SYNC_ANDROID.md` §9 与 README 已知限制。
+- **验证**：`account.*`、`vault.*`、`AccountScreenTest`、`AccountEntryTest`、`AndroidStoresTest` 等新增测试；MockWebServer 内存 Supabase（`FakeSupabaseServer`）验证 Auth/profiles/分页 +00:00/push LWW 与真实 OkHttp 路径；`FakeSyncApi` 验证引擎与保险库。**模拟器冒烟**：Android 16 模拟器（AVD `lh_android`）安装 debug APK 验证首页品牌/账号入口、账号页未配置降级与隐私说明、设置页语音与账号入口（截图存 `F:\Study\qingxue-work\android-v11-smoke\`）。**真实双端 E2E**：lead 在真实 Supabase + Android 16 模拟器 + 桌面端首轮验证发现「安卓首次合并误 tombstone 桌面 canonical」阻塞 bug；已修复并新增 5 个回归测试（`SyncEngineTest` 4 + `AccountManagerTest` 1），共 393 测试；修复后已以新账号 C 复验通过（上传 5 条、采用远端 1 条、删除 0 条、云端会话 2 条、0 tombstone；再次同步与强杀重启均不 tombstone；详见 README 与 `docs/ACCOUNT_SYNC_ANDROID.md` §9）。**品牌回退**：随后撤销此前「轻学 Qingxue」显示名，恢复「LearnHarness 非官方二创版」与上游原版 LearnHarness 图标 + 「非官方」角标；技术身份（applicationId `com.mychen.qingxue`、`qingxue_*` prefs、数据目录、vault 参数、同步集合/ID/协议）均未变，上述验证的技术结论保留有效；品牌回退后 `gradle :app:testDebugUnitTest` 393 测试全部通过；新品牌包的最终构建、全新安装冒烟与截图待发布负责人回填。**仍未验证**：A/B 切号与隔离、Vault 重设/跨设备 salt 变化、离线/401、真机与深色主题、真实 DeepSeek 语音；详见 `docs/ACCOUNT_SYNC_ANDROID.md` §9 与 README 已知限制。

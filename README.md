@@ -1,19 +1,23 @@
-# 轻学 Qingxue（Android）
+# LearnHarness 非官方二创版（Android）
 
 > 一步一步，把知识真正学会。
 
-「轻学 Qingxue」是一个**本地优先、无遥测**的安卓学习应用：你配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点），输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
+「LearnHarness 非官方二创版」是一个**本地优先、无遥测**的安卓学习应用：你配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点），输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
 
+- **显示名**：LearnHarness 非官方二创版（应用 label、首页、设置/关于与发布标题统一使用）
 - **版本**：1.1.0（versionCode 2）
-- **应用标识**：`com.mychen.qingxue`（namespace / 代码包保留 `com.mychen.learnharness`，属内部标识）
+- **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0 安装/数据并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
 - **系统要求**：Android 8.0+（minSdk 26）；compileSdk / targetSdk 36
 - **许可**：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 - **可选云服务**：账号/云同步需你或发布者自建 Supabase 项目（`SUPABASE_URL` + anon/publishable key）；未配置时账号功能显示「未配置」，本地功能全部照常。应用内语音需 DeepSeek Key。详见 [账号、云同步与保险库说明](docs/ACCOUNT_SYNC_ANDROID.md)。
-- **性质**：**非官方社区安卓版**。轻学是基于 Amos Blomqvist 的 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的独立衍生作品；与上游项目没有官方关联，也未获得其背书。上游名称仅用于事实性署名与许可说明，不是本产品名称。
+- **性质**：**非官方社区中文二创版**。本二创版基于 Amos Blomqvist 的 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）独立实现，与上游项目没有隶属关系，也未获得其背书；上游 LearnHarness 的名称、图标与官方发布归其作者所有。本二创版不是上游官方发布。
+- **图标**：恢复上游原版 LearnHarness 图标 + 「非官方」角标，以明确区分于上游官方应用；启动页底色同步为与图标一致的深色 `#141414`。官方发布请以 Amos Blomqvist 的上游仓库/渠道为准。
 
 > 这是社区第三方安卓客户端，不是上游官方 App。本仓库不包含遥测、广告、自动更新或导入导出；账号与云同步为可选功能，只在你主动登录后连接你/发布者自建的 Supabase 项目（本项目本身不运营任何服务器）。
 >
-> **从 1.0.0 升级**：新品牌使用新的应用标识 `com.mychen.qingxue`，**旧版 1.0.0（`com.mychen.learnharness`）的本机数据不会自动迁移**。旧版可继续单独使用（与新版共存），卸载旧版会删除其数据；如需保留旧数据请在卸载前自行备份。本期不提供导入/导出。
+> **名称与技术标识（保留不变）**：本二创版撤销了此前「轻学 Qingxue」显示名，恢复上游名称与图标；但为保留现有 v1.1.0 安装数据并与 1.0.0 独立共存，技术身份保持不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、SharedPreferences `qingxue_settings` / `qingxue_account` / `qingxue_vault` / `qingxue_sync_meta`、数据目录 `filesDir/learnharness-data/`、旧测试账号前缀 `qx-*` 均保留。以上是技术标识/测试数据，不是产品显示名，也不表示本二创版重新使用「轻学/Qingxue」作为品牌；历史 E2E 账号 A/C 与 `qx-e2e-...@example.com` 等测试账号同样只是测试数据，无需随显示名更改。
+>
+> **与 1.0.0 的关系**：旧版 1.0.0（`com.mychen.learnharness`，显示名「轻学 LearnHarness」）与本二创版（`com.mychen.qingxue`）的 applicationId 不同，**本机数据不会自动迁移**；两者可共存，卸载旧版会删除其数据；如需保留旧数据请在卸载前自行备份。本期不提供导入/导出。
 
 ---
 
@@ -21,7 +25,7 @@
 
 ### 1. 学习 / 练习（首页 · 学习 tab）
 
-- 顶部品牌「轻学 Qingxue」；未配置模型时显示提示条与「去设置」入口。
+- 顶部品牌区：两行布局——`LearnHarness`（单行粗体）+ 琥珀底「非官方二创版」徽标（完整显示名同时作为品牌区无障碍描述），其下为 tagline「一步一步，把知识真正学会」；右上角账号入口固定显示「账号」，不展示可能被截断的长昵称；未配置模型时显示提示条与「去设置」入口。
 - **学习**：填写学习目标（必填）+「我的基础/补充说明」（可选）；「参考已学知识要点」开关（有点要时默认开启）；开始学习。
 - **练习**：填写练习主题（可选），或从已有知识要点勾选（可多选，至少一项或填主题）；开始练习。
 - **最近会话**：模式徽标、更新时间、标题、教学进度（如 `进度 2/5`）或练习题目数（如 `已出 3 题`）、后台生成中提示；点击继续；右上菜单或长按可删除（二次确认，提示将同时删除该会话生成的知识要点）；空状态引导。
@@ -65,7 +69,7 @@
 - **DeepSeek 语音识别（可选）**：独立「DeepSeek 语音识别 Key」输入框（同样默认掩码、可切换显示/隐藏）；说明「云端识别、录音会上传 DeepSeek、按量计费、不配置可用系统输入法语音；当前模型为 DeepSeek 时复用上方 API Key」。页面明确不提供本地识别、不自动替代系统输入法。
 - 「测试连接」：`GET {base}/models`，有 Key 带 `Authorization: Bearer`，无 Key 不带；成功显示模型数量与名称；失败显示中文错误与 HTTP 状态；**不保存、不记录 Key 内容**。
 - 「保存设置」校验：Base URL 合法、模型名非空、非自定义服务必须有 API Key（自定义/本地免鉴权可留空）；保存时规范化 Base URL、模型名与 Key（去掉误粘贴的 `Bearer ` 前缀）。
-- 关于：应用名/版本、非官方社区版声明与上游致谢/链接、AGPL-3.0 全文、第三方许可声明、隐私说明。
+- 关于：应用名/版本、非官方社区二创声明（基于上游 LearnHarness、无隶属关系、未获背书、上游名称/图标/官方发布归属）、上游致谢/链接、技术标识说明、AGPL-3.0 全文、第三方许可声明、隐私说明。
 - 「账号与同步」入口（显示未配置 / 未登录 · 本地模式 / 已登录昵称 / 登录已过期等摘要）→ 账号页。
 - 「清空本地数据」：二次确认后清空本机会话、知识要点、设置与 API Key，取消进行中的生成/测试连接，并解除本机账号绑定、清除登录状态、保险库本地信封/缓存与同步元数据；**不会删除云端数据**（重新登录可恢复云端会话/要点/设置，API Key 需解锁保险库或重新填写）。
 
@@ -90,7 +94,7 @@
 
 ### 9. 账号与云同步（可选，自建 Supabase）
 
-- **入口**：设置页「账号与同步」卡片与首页品牌旁账号按钮（账号页为全屏子页）。未配置 Supabase 时只显示说明与隐私卡片，不显示表单、不发请求。
+- **入口**：设置页「账号与同步」卡片与首页品牌区账号按钮（账号页为全屏子页）。未配置 Supabase 时只显示说明与隐私卡片，不显示表单、不发请求。
 - **登录/注册**：邮箱 + 密码（掩码可切换）；注册昵称 1–30 字；本地校验邮箱格式与密码 ≥6 位；错误中文提示（已注册、密码错误、未验证、密码太弱、频率限制、未初始化等）；忘记密码给管理员重置指引（本期无短信/自助找回）；若项目仍开 Confirm email，注册成功但无 session 时**不视为已登录**。
 - **首次合并 / 切换账号确认**：本机有数据且未绑定时弹「合并本机数据并登录？」（列出会话/要点/设置数量）；绑定另一个账号时弹「切换账号？」，确认后清除本机旧账号的全部会话、要点、设置、API Key 与保险库缓存（云端旧账号数据不受影响）；待确认期间**不持久化 token、不绑定、不上传任何数据**；取消保持未登录与原数据/绑定不变。
 - **登录后**：昵称首字头像、昵称与邮箱、内联编辑昵称（PATCH profiles）；同步状态（尚未同步/同步中/已同步/失败）、上次成功同步时间、本次上传/采用远端/删除/云端会话摘要与警告；「立即同步」；「云端会话（N）」；退出登录（二次确认，保留本机数据与绑定）；切换账号需先退出再登录其他邮箱（会再次要求确认清理）。
@@ -114,27 +118,29 @@
 
 ## 界面截图
 
-> 以下为 v1.1.0（轻学 Qingxue）在 Android 16（API 36）模拟器上的真实截图，使用一次性测试账号与测试数据。1.0.0 旧品牌（LearnHarness）的截图已移除，历史截图仍可在 git 历史中查看；截图清单见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
+> 以下为 v1.1.0（LearnHarness 非官方二创版）的 8 张界面截图（文件名固定；发布负责人按新品牌重拍并覆盖同名文件，状态见文末「发布清单」），使用一次性测试账号与测试数据。旧「轻学 Qingxue」品牌 Release 已撤下，旧品牌截图可在 git 历史中查看；截图清单见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
 
-| 首页 · 学习 | 题卡作答、计划与要点 |
+| 首页 · 学习（LearnHarness 非官方二创版） | 题卡作答、计划与要点 |
 | --- | --- |
 | <img src="docs/screenshots/01-home.png" width="300" alt="首页"> | <img src="docs/screenshots/03-question-result.png" width="300" alt="题卡作答"> |
-| **知识要点库** | **设置：DeepSeek 语音识别与账号入口** |
+| **知识要点库** | **设置：DeepSeek 语音识别、账号入口与关于** |
 | <img src="docs/screenshots/05-notes-library.png" width="300" alt="知识要点"> | <img src="docs/screenshots/07-settings.png" width="300" alt="设置"> |
 | **账号与同步（同步摘要 / 云端会话入口）** | **同步口令与 API Key 保险库（已解锁）** |
 | <img src="docs/screenshots/09-account-sync.png" width="300" alt="账号与同步"> | <img src="docs/screenshots/12-vault-unlocked.png" width="300" alt="保险库"> |
 | **云端会话（只读：手机 + 电脑）** | **云端会话只读详情** |
 | <img src="docs/screenshots/10-cloud-conversations.png" width="300" alt="云端会话"> | <img src="docs/screenshots/11-cloud-read-only.png" width="300" alt="云端只读详情"> |
 
-> 截图数据：seed 的安卓学习会话、桌面端 mock 会话与两个假 API Key；真实账号邮箱已在截图裁切中隐去。真实 DeepSeek 云端语音与真机录音尚未验证（见「已知限制」）。
+> 截图数据：seed 的安卓学习会话、桌面端 mock 会话与两个假 API Key；真实账号邮箱已在截图裁切中隐去。账号 A/C、`qx-*` 测试账号与测试邮箱仅为历史/自动化测试数据，不作为产品名，也无需随显示名更改。真实 DeepSeek 云端语音与真机录音尚未验证（见「已知限制」）。
 
 ---
 
 ## 安装
 
-**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0)**：[`Qingxue-1.1.0-release.apk`](https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/Qingxue-1.1.0-release.apk)（9,308,921 字节，约 8.88 MB；SHA-256 `2A5A77B273FDD42B458C96E08B9BF424B69709DEC5642D646EA1AAE06383E8F0`）。本仓库不提交构建产物；APK 已用独立发布密钥重签（v2+v3）。
+**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0)**：[`LearnHarness-unofficial-1.1.0-release.apk`](https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/LearnHarness-unofficial-1.1.0-release.apk)（9,337,761 字节，约 8.90 MB；SHA-256 `9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369`）。本仓库不提交构建产物；APK 已用独立发布密钥重签（v2+v3，证书指纹与 v1.0.0 相同）。旧「轻学 Qingxue」品牌 v1.1.0 构建及其 Release 已撤下，不再提供 `Qingxue-1.1.0-release.apk`。
 
-> 历史 Release 中的 v1.0.0 安装包使用旧品牌与应用标识 `com.mychen.learnharness`；新品牌 `com.mychen.qingxue` 使用不同的 applicationId，**两者可共存但数据不互通、不自动迁移**。请勿把旧版数据当作新版数据继续使用。
+> 发布状态：`v1.1.0` 已重新发布——旧「轻学 Qingxue」资产与 Release 已撤下，新资产 `LearnHarness-unofficial-1.1.0-release.apk` 已上传（见上列大小与 SHA-256）。状态见文末「发布清单」。
+
+> 历史 Release 中的 v1.0.0 安装包使用旧显示名「轻学 LearnHarness」与应用标识 `com.mychen.learnharness`；本二创版使用 `com.mychen.qingxue`，**两者可共存但数据不互通、不自动迁移**。请勿把旧版数据当作本二创版数据继续使用。
 
 本地构建产物位于：
 
@@ -291,9 +297,10 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 
 ### 本机验证结果（最终交付时）
 
-- `gradle :app:testDebugUnitTest :app:assembleDebug`：**BUILD SUCCESSFUL**，**393 个测试全部通过**（0 failures / 0 errors；阶段 1 为 238、阶段 2 为 287；阶段 3/4 新增 101 个账号/同步/保险库/UI/存储测试；双端 canonical 删除边界回归修复新增 5 个），debug APK 已重建（含 Supabase 构建配置；本地配置不入库）。
+- `gradle :app:testDebugUnitTest :app:assembleDebug`：**BUILD SUCCESSFUL**，**393 个测试全部通过**（0 failures / 0 errors；阶段 1 为 238、阶段 2 为 287；阶段 3/4 新增 101 个账号/同步/保险库/UI/存储测试；双端 canonical 删除边界回归修复新增 5 个），debug APK 已重建（含 Supabase 构建配置；本地配置不入库）。上述为阶段 3/4 的验证记录；品牌回退后仅复跑单元测试（见下条），最终 APK 由发布负责人统一构建。
   - 逻辑与网络（JVM）：`ProtocolParserTest` 33、`PromptAssemblerTest` 22、`SseStreamDecoderTest` 26、`OpenAiClientTest` 22（MockWebServer）、`LearnRepositoryTest` 20、`SessionLogicTest` 17、`SyncEngineTest` 18、`DeepSeekAsrClientTest` 16（MockWebServer）、`SupabaseHttpTest` 15（MockWebServer）、`WavEncoderTest` 13、`ApiHelpersTest` 12、`SettingsAndUrlTest` 11、`QuestionGraderTest` 10、`VaultManagerTest` 10、`VaultCryptoTest` 7、`SyncTimeAndHashTest` 6、`MarkdownInlineLatexTest` 4；`MainViewModelTest` 21、`VoiceViewModelTest` 12、`AccountManagerTest` 15（真实 OkHttp + 内存 Supabase）、`CanonicalConversationTest` 11。
   - UI / Robolectric：`AccountScreenTest` 16、`ChatScreenTest` 12、`SettingsScreenTest` 10、`QuestionCardTest` 8、`ChatScreenVoiceTest` 7、`HomeScreenTest` 6、`NotesScreenTest` 5、`AccountEntryTest` 4、`AndroidStoresTest` 4（token/vault 包装与元数据存储）。
+- **品牌回退（LearnHarness 非官方二创版）验证**：仅改用户可见文案、首页品牌区布局、README/docs 与测试期望；`gradle :app:testDebugUnitTest --console=plain` → **BUILD SUCCESSFUL**，**393 tests / 0 failures / 0 errors / 0 skipped**（`HomeScreenTest` 6、`SettingsScreenTest` 10、`AccountEntryTest` 4、`PromptAssemblerTest` 22 等全部通过；提示词测试新增身份断言）。技术身份（applicationId、namespace、versionName/versionCode、`qingxue_*` prefs、`learnharness-data`、vault/同步协议）未变。**本步未重新构建/签名 APK**（按分工由发布负责人统一构建、签名与截图）；最终 APK 冒烟、SHA-256 与截图待回填。
 - `gradle :app:assembleRelease`：**BUILD SUCCESSFUL** → `app/build/outputs/apk/release/app-release.apk`（debug 签名，待重签）。
 - Android Lint：未作为验收门槛运行（`lint { abortOnError = false }`）。
 - **正式发布包**：已用独立发布密钥重签为 `LearnHarness-1.0.0-release.apk` 并通过 `apksigner verify --print-certs`（v2/v3）；在 Android 16 模拟器上卸载 debug 版后全新安装并启动到首页（无配置状态）。该 APK 通过 GitHub Release 分发，见 [Release v1.0.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.0.0)（SHA-256 `993B10ADFF8630B0C7B35F6DF2A94B222C85195E00F440E4010727D46DFA0BD0`）。
@@ -307,8 +314,9 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
   - 系统输入法的语音听写按钮在输入时可见；App 自身不申请麦克风权限（v1.0.0；阶段 2 起为可选云端语音申请 `RECORD_AUDIO`）。
 - **v1.1.0 阶段 2（云端语音）验证**：`gradle :app:testDebugUnitTest :app:assembleDebug` → **BUILD SUCCESSFUL**，287 测试通过；测试用假录音器 + MockWebServer 验证 multipart 字段、超时、取消与错误码（未调用真实 DeepSeek，真实 Key 待提供）；模拟器/真机麦克风录音与真实 DeepSeek ASR 调用待发布负责人验证（模拟器通常无麦克风输入；可用 `local.properties` 的 `DEEPSEEK_ASR_BASE_URL` 指向本地 mock 做界面验证）。
 - **v1.1.0 阶段 3/4（账号、云同步、只读云端会话、端到端保险库）验证**：`gradle :app:testDebugUnitTest :app:assembleDebug` → **BUILD SUCCESSFUL**，**393 测试全部通过（0 failures / 0 errors）**。自动化覆盖：MockWebServer 上的内存 Supabase（`FakeSupabaseServer`：Auth 注册/登录/刷新/登出、profiles、sync_records 分页与 `+00:00` 时间、push RPC LWW/返回行、401 刷新一次、刷新失败保留数据、首次合并/切换确认、清空本地不删云端、重启恢复、Vault 与设置 Key 整合）；`FakeSyncApi` 上的同步引擎（LWW/相等时间戳/删除与重启/tombstone 快照/canonical 抑制复活/settings 门槛/未知集合/坏 payload/账号隔离/批量 200）；共享 vault 向量与 §9.4 固定向量；Robolectric 账号页、云端会话只读、入口与包装存储。
-  - **模拟器冒烟（未配置构建）**：在 Android 16 模拟器（AVD `lh_android`，API 36，1080×2400）实际安装 debug APK 并验证：首页显示「轻学 Qingxue」、账号入口、未配置模型提示；点击账号入口进入「账号与同步」子页，显示「账号服务未配置（构建时未提供 SUPABASE_URL / SUPABASE_ANON_KEY）」、本地功能不受影响说明与「账号、数据与隐私」全部条目；设置页显示 DeepSeek 语音识别（可选）说明/Key 字段、账号与同步入口与更新后的隐私说明。冒烟截图与 UI dump 保存在仓库外的 `F:\Study\qingxue-work\android-v11-smoke\` 供发布负责人参考。
+  - **模拟器冒烟（未配置构建）**：在 Android 16 模拟器（AVD `lh_android`，API 36，1080×2400）实际安装 debug APK 并验证：首页显示当时的构建显示名「轻学 Qingxue」（该轮为品牌回退前的构建；当前显示名为「LearnHarness 非官方二创版」）、账号入口、未配置模型提示；点击账号入口进入「账号与同步」子页，显示「账号服务未配置（构建时未提供 SUPABASE_URL / SUPABASE_ANON_KEY）」、本地功能不受影响说明与「账号、数据与隐私」全部条目；设置页显示 DeepSeek 语音识别（可选）说明/Key 字段、账号与同步入口与更新后的隐私说明。冒烟截图与 UI dump 保存在仓库外的 `F:\Study\qingxue-work\android-v11-smoke\` 供发布负责人参考。
   - **真实双端 E2E（lead 执行，首轮）**：真实 Supabase 项目 + Android 16 模拟器（真实 Chrome/桌面端共享账号 A）已验证：Android 登录成功、首次合并「合并并同步」成功、`android.session`（seed 1 个）/`android.note`（2 条）/`android.settings` 上传、桌面只读 canonical 拉取、真实 Android Keystore 登录态与 Vault 解锁（约 10–20 秒 PBKDF2 600k 属正常；云端保险库 2 个 API Key；解锁后本机 `qingxue_settings` 的 `api_key` 恢复为测试 Key）。**首轮发现并已修复阻塞 bug**：安卓首次合并把只读拉取到的 `desktop:*` canonical 误推为 tombstone（根因：推送阶段把「元数据有非删除快照 + 本地缺失」一律当成本地删除，未区分记录是否本机拥有；合并阶段也对非本机拥有的 canonical 误用 `L.ts=now`）。修复：仅本机拥有的 `android:<sessionId>`（且元数据存在对应 `android.session` 快照）才允许 canonical tombstone；`desktop:*` 与仅远端拉取的他机 `android:*` canonical 本地缺失视为「无本地状态」，首次合并/新设备/重启重同步均保留且后续桌面更新可被采用；新增 `SyncEngineTest` 4 项 + `AccountManagerTest` 1 项回归（含「首次合并后 desktop 仍在、再次同步不 tombstone」「删除本机会话仅 tombstone android:*」「远端 desktop canonical 更新被采用」）。**修复后真机复验（新账号 C，避开账号 A 云端旧 tombstone）**：重装修复版 debug APK 并清空/seed 后登录 C、选「合并并同步」→「上传 5 条 · 采用远端 1 条 · 删除 0 条 · 云端会话 2 条」；云端 14 条记录 **0 tombstone**，桌面 canonical 内容/时间戳不变；再次手动同步与强杀重启自动同步均为「上传 0 条 · 删除 0 条 · 云端会话 2 条」；安卓「云端会话（2）」与桌面端「云端会话 2 个会话」互见对方会话，桌面端打开安卓来源只读详情时题卡作答/解析渲染正确。真实账号 A 云端已被旧版标 tombstone 的 `desktop:*` 不会自动复活，需桌面端重新发布更新的 canonical 或重置测试账号/云端数据。
+  - **品牌回退说明（本次）**：上述真实双端 E2E 与模拟器冒烟使用 v1.1.0 的技术身份（applicationId `com.mychen.qingxue`、`qingxue_settings` 等 `qingxue_*` prefs、`learnharness-data` 数据目录、vault 参数与同步集合/ID/协议均未变）；其后仅撤销「轻学 Qingxue」显示名、恢复「LearnHarness 非官方二创版」与上游原版图标 + 「非官方」角标，技术结论保留有效。账号 A/C 与 `qx-*` 测试账号仅作历史测试数据，不作为产品名。新品牌包的最终构建、全新安装冒烟、截图与 SHA-256 由发布负责人回填（见「发布清单」）。
 - **未在真实环境验证/待补**：A/B 账号切换与本机旧账号隔离的真机走查、离线/401 真机场景、Vault 重设口令新 salt 与跨设备 salt 变化提示、取消合并等 UI 流程、真实 DeepSeek ASR（需 Key + 可用麦克风）、实体真机与深色主题；云端只读会话详情真机渲染已由新账号 C 复验覆盖（安卓只读列表与详情、桌面端打开安卓来源详情）。真实 Android Keystore 已在模拟器上经登录会话持久化与 Vault 解锁间接验证，但尚未在实体真机上验证。完整验收步骤见 [docs/ACCOUNT_SYNC_ANDROID.md](docs/ACCOUNT_SYNC_ANDROID.md) §9。
 
 ### 测试覆盖概览
@@ -338,7 +346,7 @@ learnharness-android/
 │   ├── DESIGN_DECISIONS.md         # 设计决策、实现坑与已知限制
 │   ├── THIRD_PARTY_LICENSES.md     # 第三方组件许可说明
 │   ├── ACCOUNT_SYNC_ANDROID.md     # 账号/云同步/保险库实现、语义与验收清单
-│   └── screenshots/                # 截图占位（由发布流程补充）
+│   └── screenshots/                # v1.1.0 截图（品牌回退后待重拍覆盖同名文件）
 ├── settings.gradle.kts
 ├── build.gradle.kts
 ├── gradle.properties
@@ -372,7 +380,7 @@ learnharness-android/
 ## 许可与上游归属
 
 - 本应用以 **GNU AGPL-3.0** 发布。你可自由使用、修改、分发，但分发修改版本时须遵守 AGPL-3.0（包括向网络用户提供对应源代码等义务）。完整许可见 [LICENSE](LICENSE)。
-- **上游致谢**：轻学（Qingxue）是基于 **Amos Blomqvist** 的开源项目 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的**独立衍生作品**：沿用其教学理念与 AGPL-3.0 许可，Android 端为独立实现，**未包含**上游桌面版代码；与上游项目没有官方关联，也未获得其背书。上游的 LearnHarness 名称、Logo、banner 与相关权利归其作者所有；轻学不使用上游 Logo/banner，产品名称与图标为自有设计。上游名称仅用于事实性署名与许可说明。
+- **上游致谢**：**LearnHarness 非官方二创版**（Android）是基于 **Amos Blomqvist** 的开源项目 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的**独立衍生作品**：沿用其教学理念与 AGPL-3.0 许可，Android 端为独立实现，**未包含**上游桌面版代码；与上游项目没有隶属关系，也未获得其背书。上游 LearnHarness 的名称、图标、Logo/banner 与官方发布归其作者所有；本二创版恢复使用上游原版 LearnHarness 图标并叠加「非官方」角标，以明确区分于上游官方应用，不冒充官方发布。官方发布请以 Amos Blomqvist 的上游仓库/渠道为准。
 - **第三方组件**：见 [docs/THIRD_PARTY_LICENSES.md](docs/THIRD_PARTY_LICENSES.md)。重点：Markwon（Apache-2.0）、CommonMark（BSD-2-Clause）、OkHttp/Okio（Apache-2.0）、Kotlin/kotlinx（Apache-2.0）、AndroidX/Compose（Apache-2.0）；**JLaTeXMath / jlatexmath-android 0.2.0 为 GPL-2.0**（上游 JLaTeXMath 为 GPLv2 with Classpath Exception），作为独立库随 APK 原样分发，未修改。应用内「设置 → 关于 → 开源许可与第三方声明」亦列出。
 - **外部服务（非内置 SDK）**：DeepSeek 云端语音/模型服务、用户自配模型服务、可选的自建 Supabase 账号服务均由应用通过 HTTPS 直接调用；APK 不内置其 SDK、模型或服务端代码，也不含任何真实 Key。使用时须遵守对应服务的条款与隐私政策；相关名称/商标归其所有者所有，本项目与之无官方关联或背书。详见 [docs/THIRD_PARTY_LICENSES.md](docs/THIRD_PARTY_LICENSES.md) 的「外部服务」一节。
 - 发布者若对 AGPL-3.0 与 GPL-2.0(+Classpath Exception) 组件的组合分发有额外合规要求，请在发布前自行复核。
@@ -381,13 +389,23 @@ learnharness-android/
 
 ## 发布清单（给发布负责人）
 
-### v1.1.0（轻学 Qingxue）待办
+### v1.1.0（LearnHarness 非官方二创版）发布清单
+
+> 当前状态：品牌回退的文案、README/docs、图标、测试、APK 构建/签名、模拟器验证、8 张截图重拍、Release 重建与 SHA-256 回填均已完成（2026-12-28，lead 执行）。旧「轻学 Qingxue」品牌 Release 已撤下；新 Release 使用 tag `v1.1.0`。
 
 - [x] 自建 Supabase 项目：已执行 `supabase/schema.sql`、关闭 Confirm email、Project URL + publishable key 配置到本地 `local.properties`（不入库）；真实项目 E2E 已完成登录、首次合并、`android.session/note/settings` 上传、双端只读会话、Vault 解锁/换设备恢复，修复 `desktop:*` 误 tombstone 后以新账号 C 复验通过。A/B 切换隔离、Vault 重设/换 salt、离线/401 仍仅自动化测试覆盖。
-- [ ] 在实体真机验证真实 Android Keystore 包装（模拟器已通过登录态持久化与 Vault 解锁间接验证）、真实 DeepSeek ASR（需测试 Key）与麦克风权限流程；确认设备无 Keystore 时的退化（token 不持久化/每次需口令）可接受。
-- [x] 在 Android 16 模拟器验证 v1.1.0 新页面并补齐关键截图（首页、题卡作答、要点、设置含语音 Key 与账号入口、账号与同步、云端会话只读、Vault 已解锁）；已更新 README 截图区。未补：语音录音/识别中、登录/注册表单、Vault 未设置/锁定/重设态、深色主题；真机截图待补。
-- [x] 用独立发布密钥重签 v1.1.0 release APK（`apksigner verify` v2+v3 通过，证书指纹与 v1.0.0 相同），在 Android 16 模拟器上全新安装已签名 APK 并启动到首页、账号页显示登录/注册表单（内嵌 Supabase 公共配置生效）；创建 [Release v1.1.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0)（非官方社区版、AGPL-3.0、旧数据不自动迁移、真实 E2E 与未验证范围均已注明）。旧 `com.mychen.learnharness` 与新 `com.mychen.qingxue` 为不同应用，旧数据不迁移、可共存；v1.1.0 后续覆盖安装需同发布密钥。
+- [x] 品牌回退文案（UI/系统提示/文档）：应用 label、首页品牌区、加载页、会话头像、设置「关于」、开源许可弹窗、隐私/权限说明、系统提示统一为「LearnHarness 非官方二创版」；不再以「轻学 Qingxue」作为显示名；技术标识与 `qx-*` 测试数据保留并解释。
+- [x] 图标：恢复上游原版 LearnHarness 螺旋图标 + 琥珀「非官方」角标（桌面/安卓共用概念）；Android 为自适应前景（安全区实测最大半径 ≤32.6dp < 33dp）+ 深色背景 `#141414`，无旧书+星/monochrome 残留；启动页底色同步为 `#141414`。模拟器安装后桌面图标、首页与启动画面已实拍核验。
+- [x] 启动页/图标底色：`values` 与 `values-night` 的 `splash_background` 及图标背景色资源统一为 `#141414`（白螺旋 + 琥珀「非官方」角标在深色启动底上对比正常）；`window_background` 等主题色未改。最终启动画面观感由发布负责人实机/模拟器核验。
+- [x] 技术身份未变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、versionName `1.1.0` / versionCode `2`、`qingxue_settings`/`qingxue_account`/`qingxue_vault`/`qingxue_sync_meta`、数据目录 `learnharness-data`、vault 加密参数、同步集合/ID、测试账号与发布签名 keystore 均不改；未改版本号。
+- [x] 文档与测试：README、`docs/ACCOUNT_SYNC_ANDROID.md`、`docs/DESIGN_DECISIONS.md`、`docs/THIRD_PARTY_LICENSES.md`、`docs/screenshots/README.md` 更新为新品牌并保留真实 E2E 历史；`gradle :app:testDebugUnitTest --console=plain` → **BUILD SUCCESSFUL，393 tests / 0 failures / 0 errors / 0 skipped**（品牌回退后复跑）。
+- [x] 旧「轻学 Qingxue」品牌 v1.1.0 Release 已由发布负责人撤下；`Qingxue-1.1.0-release.apk` 不再提供。
+- [x] 真实项目 E2E（v1.1.0 技术身份；品牌回退前构建）：已完成登录、首次合并、`android.session/note/settings` 上传、桌面只读 canonical 拉取、真实 Android Keystore 登录态与 Vault 解锁/换设备恢复；首轮发现并修复 `desktop:*` 误 tombstone（`1c0d47d`），修复后以新账号 C 复验通过（上传 5 条、删除 0 条、云端会话 2 条、0 tombstone；再次同步与重启不 tombstone）。A/B 切换隔离、Vault 重设/换 salt、离线/401 仍仅自动化测试覆盖；新品牌包的最终冒烟待后文发布构建项回填。
 - [x] 真实项目 E2E 后更新 `docs/ACCOUNT_SYNC_ANDROID.md` §9 的验证状态（首轮 + 修复后新账号 C 复验）。
+- [x] 已用独立发布密钥重新构建并签名 `LearnHarness-unofficial-1.1.0-release.apk`（9,337,761 字节；SHA-256 `9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369`；`apksigner verify` v2+v3 通过；证书指纹 `18d2dc…0191` 与既有发布密钥一致）。在 Android 16 模拟器覆盖安装（保留旧安装数据）后启动：应用 label/首页/关于为「LearnHarness 非官方二创版」；登录账号 C 后自动同步「上传 0 条 · 采用远端 6 条 · 删除 0 条 · 云端会话 2 条」，云端 0 tombstone；输入同步口令解锁保险库后本机 `api_key` 恢复为测试 Key；桌面端与手机会话只读互见。旧 `com.mychen.learnharness` 与本二创版 `com.mychen.qingxue` 为不同应用，旧数据不迁移、可共存；v1.1.0 后续覆盖安装需同发布密钥。
+- [x] 重建 [Release v1.1.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0)：新资产 `LearnHarness-unofficial-1.1.0-release.apk` 已上传并核验 SHA-256；发布说明已注明基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）、非官方社区中文二创、与上游无隶属/未获背书、上游名称/图标/官方发布归其作者所有、恢复上游原版图标 + 「非官方」角标、旧数据不自动迁移、真实 E2E 与未验证范围；旧 Qingxue 资产/Release/tag 已删除。
+- [x] 已按新品牌在 Android 16 模拟器重拍 8 张截图并覆盖 `docs/screenshots/` 同名文件（首页含 LearnHarness + 「非官方二创版」徽标、题卡作答、要点、设置、账号与同步、云端会话只读、Vault 已解锁）；测试账号邮箱在账号截图中已裁切。未补：语音录音/识别中、登录/注册表单、Vault 未设置/锁定/重设态、深色主题；真机截图待补。
+- [ ] 在实体真机验证真实 Android Keystore 包装（模拟器已通过登录态持久化与 Vault 解锁间接验证）、真实 DeepSeek ASR（需测试 Key）与麦克风权限流程；确认设备无 Keystore 时的退化（token 不持久化/每次需口令）可接受。
 - [ ] 可选：按需加入定时同步（如 5–10 分钟）。
 
 ### v1.0.0（历史，已完成）

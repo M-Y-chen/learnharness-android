@@ -90,7 +90,10 @@ fun HomeScreen(
     onOpenSession: (String) -> Unit,
     onDeleteSession: (String) -> Unit,
     onOpenSettings: () -> Unit,
-    /** 品牌旁账号入口（可选；为 null 时不显示，保持既有调用/测试兼容）。 */
+    /**
+     * 首页品牌区账号入口（可选；为 null 时不显示，保持既有调用/测试兼容）。
+     * 入口固定显示「账号」，不使用此标签，避免长昵称被截断；该参数保留用于兼容既有调用。
+     */
     accountLabel: String? = null,
     onOpenAccount: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
@@ -133,7 +136,9 @@ fun HomeScreen(
             .padding(horizontal = 20.dp)
             .padding(top = 16.dp, bottom = 28.dp),
     ) {
-        // 品牌头部
+        // 品牌头部：有意设计成两行品牌区——第一行 LearnHarness（单行不折行），
+        // 第二行「非官方二创版」琥珀徽标，其下 tagline；整个品牌区提供完整显示名的无障碍描述。
+        // 账号入口固定显示「账号」，不展示可能被截断的长昵称。
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(
                 modifier = Modifier
@@ -143,28 +148,46 @@ fun HomeScreen(
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
-                    text = "轻",
+                    text = "LH",
                     color = Color.White,
-                    fontSize = 22.sp,
+                    fontSize = 20.sp,
                     fontWeight = FontWeight.Bold,
                 )
             }
             Spacer(Modifier.width(12.dp))
-            Column {
-                Row(verticalAlignment = Alignment.Bottom) {
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .semantics { contentDescription = "LearnHarness 非官方二创版" },
+            ) {
+                Text(
+                    text = "LearnHarness",
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontWeight = FontWeight.Bold,
+                    color = colors.onSurface,
+                    maxLines = 1,
+                    softWrap = false,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Spacer(Modifier.height(4.dp))
+                Surface(
+                    color = Color(0xFFF59E0B),
+                    contentColor = Color(0xFF111827),
+                    shape = RoundedCornerShape(6.dp),
+                ) {
                     Text(
-                        text = "轻学",
-                        style = MaterialTheme.typography.headlineSmall,
-                        color = colors.onSurface,
-                    )
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        text = "Qingxue",
-                        style = MaterialTheme.typography.labelMedium,
-                        color = colors.primary,
-                        modifier = Modifier.padding(bottom = 4.dp),
+                        text = "非官方二创版",
+                        modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.dp),
+                        style = MaterialTheme.typography.labelSmall,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 12.sp,
+                        lineHeight = 16.sp,
+                        color = Color(0xFF111827),
+                        maxLines = 1,
+                        softWrap = false,
                     )
                 }
+                Spacer(Modifier.height(4.dp))
                 Text(
                     text = "一步一步，把知识真正学会",
                     style = MaterialTheme.typography.bodySmall,
@@ -172,16 +195,14 @@ fun HomeScreen(
                 )
             }
             if (onOpenAccount != null) {
-                Spacer(Modifier.weight(1f))
                 TextButton(
                     onClick = onOpenAccount,
                     modifier = Modifier.testTag("home_account"),
                 ) {
                     Text(
-                        text = accountLabel ?: "账号",
+                        text = "账号",
                         style = MaterialTheme.typography.labelLarge,
                         maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
                     )
                 }
             }

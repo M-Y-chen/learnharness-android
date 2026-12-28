@@ -796,7 +796,7 @@ private fun AssistantAvatar() {
         contentAlignment = Alignment.Center,
     ) {
         Text(
-            text = "轻",
+            text = "LH",
             color = colors.onPrimary,
             fontSize = 12.sp,
             fontWeight = FontWeight.Bold,

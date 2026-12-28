@@ -26,7 +26,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        // 品牌切换：新 applicationId（旧版 com.mychen.learnharness 的数据不会自动迁移）；namespace 保留内部代码包。
+        // applicationId 保留 com.mychen.qingxue（与 1.0.0 的 com.mychen.learnharness 不同，旧数据不会自动迁移）；namespace 保留内部代码包。
         applicationId = "com.mychen.qingxue"
         minSdk = 26
         targetSdk = 36

@@ -1,6 +1,7 @@
 package com.mychen.learnharness.ui.screens
 
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -16,7 +17,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
-/** 账号入口：首页品牌旁 + 设置页「账号与同步」；未传入入口回调时不显示（兼容旧行为）。 */
+/** 账号入口：首页品牌区（固定显示「账号」）+ 设置页「账号与同步」；未传入入口回调时不显示（兼容旧行为）。 */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class AccountEntryTest {
@@ -67,9 +68,16 @@ class AccountEntryTest {
 
     @Test
     fun `home brand header shows account entry when provided and invokes callback`() {
-        setHome(accountLabel = "小明", onOpenAccount = { accountClicks++ })
+        setHome(
+            accountLabel = "一个非常长的账号昵称用于测试截断",
+            onOpenAccount = { accountClicks++ },
+        )
+        composeRule.onNodeWithText("LearnHarness").assertExists()
+        composeRule.onNodeWithText("非官方二创版").assertExists()
+        composeRule.onNodeWithContentDescription("LearnHarness 非官方二创版").assertExists()
         composeRule.onNodeWithTag("home_account").assertExists()
-        composeRule.onNodeWithText("小明").assertExists()
+        composeRule.onNodeWithText("账号").assertExists()
+        composeRule.onNodeWithText("一个非常长的账号昵称用于测试截断").assertDoesNotExist()
         composeRule.onNodeWithTag("home_account").performClick()
         composeRule.waitForIdle()
         assertEquals(1, accountClicks)
@@ -79,7 +87,9 @@ class AccountEntryTest {
     fun `home hides account entry when callback is absent`() {
         setHome(accountLabel = null, onOpenAccount = null)
         composeRule.onNodeWithTag("home_account").assertDoesNotExist()
-        composeRule.onNodeWithText("轻学").assertExists()
+        composeRule.onNodeWithText("LearnHarness").assertExists()
+        composeRule.onNodeWithText("非官方二创版").assertExists()
+        composeRule.onNodeWithContentDescription("LearnHarness 非官方二创版").assertExists()
     }
 
     @Test

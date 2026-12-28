@@ -739,7 +739,7 @@ private fun SignedInContent(
                     contentAlignment = Alignment.Center,
                 ) {
                     Text(
-                        text = (account.displayName.trim().firstOrNull() ?: '轻').toString(),
+                        text = (account.displayName.trim().firstOrNull() ?: 'L').toString(),
                         color = Color.White,
                         fontSize = 22.sp,
                         fontWeight = FontWeight.Bold,

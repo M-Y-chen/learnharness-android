@@ -1,28 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 品牌图形：一本打开的书 + 一颗代表“灵光/轻学”的星。108dp 自适应图标前景。 -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <!-- 左页 -->
-    <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M30,43 C38.5,38.5 46.5,39 54,45 L54,74 C46.5,68.5 38.5,68 30,72.5 Z" />
-    <!-- 右页 -->
-    <path
-        android:fillColor="#E6FFFFFF"
-        android:pathData="M78,43 C69.5,38.5 61.5,39 54,45 L54,74 C61.5,68.5 69.5,68 78,72.5 Z" />
-    <!-- 书脊 -->
-    <path
-        android:fillColor="#33FFFFFF"
-        android:pathData="M53.2,46 h1.6 v27 h-1.6 z" />
-    <!-- 星芒 -->
-    <path
-        android:fillColor="#FFFBBF24"
-        android:pathData="M77,21.5 L79.6,28.4 L86.5,31 L79.6,33.6 L77,40.5 L74.4,33.6 L67.5,31 L74.4,28.4 Z" />
-    <!-- 小光点 -->
-    <path
-        android:fillColor="#FFFDE68A"
-        android:pathData="M35,31 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
-</vector>
+<!-- Splash-screen icon (windowSplashScreenAnimatedIcon in themes.xml).
+     The adaptive-icon foreground itself is the density-specific
+     @mipmap/ic_launcher_foreground PNG (upstream LearnHarness spiral + amber
+     "非官方" tag). This bitmap delegate keeps the existing
+     @drawable/ic_launcher_foreground reference working without duplicating
+     the artwork as a vector or touching res/values. -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@mipmap/ic_launcher_foreground"
+    android:gravity="fill" />

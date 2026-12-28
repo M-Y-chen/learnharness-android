@@ -86,9 +86,11 @@ class HomeScreenTest {
     fun `shows brand empty state and configuration guidance when unconfigured`() {
         setHome(configured = false)
 
-        composeRule.onNodeWithText("轻学").assertExists()
-        composeRule.onNodeWithText("Qingxue").assertExists()
-        composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
+        composeRule.onNodeWithText("LearnHarness").assertExists()
+        composeRule.onNodeWithText("非官方二创版").assertExists()
+        composeRule.onNodeWithContentDescription("LearnHarness 非官方二创版").assertExists()
+        composeRule.onNodeWithText("Qingxue").assertDoesNotExist()
+        composeRule.onNodeWithText("轻学").assertDoesNotExist()
         composeRule.onNodeWithText("尚未配置模型服务").assertExists()
         composeRule.onNodeWithText("还没有学习记录").assertExists()
         composeRule.onNodeWithText("开始学习").assertExists()
