@@ -300,7 +300,7 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 - `gradle :app:testDebugUnitTest :app:assembleDebug`：**BUILD SUCCESSFUL**，**393 个测试全部通过**（0 failures / 0 errors；阶段 1 为 238、阶段 2 为 287；阶段 3/4 新增 101 个账号/同步/保险库/UI/存储测试；双端 canonical 删除边界回归修复新增 5 个），debug APK 已重建（含 Supabase 构建配置；本地配置不入库）。上述为阶段 3/4 的验证记录；品牌回退后仅复跑单元测试（见下条），最终 APK 由发布负责人统一构建。
   - 逻辑与网络（JVM）：`ProtocolParserTest` 33、`PromptAssemblerTest` 22、`SseStreamDecoderTest` 26、`OpenAiClientTest` 22（MockWebServer）、`LearnRepositoryTest` 20、`SessionLogicTest` 17、`SyncEngineTest` 18、`DeepSeekAsrClientTest` 16（MockWebServer）、`SupabaseHttpTest` 15（MockWebServer）、`WavEncoderTest` 13、`ApiHelpersTest` 12、`SettingsAndUrlTest` 11、`QuestionGraderTest` 10、`VaultManagerTest` 10、`VaultCryptoTest` 7、`SyncTimeAndHashTest` 6、`MarkdownInlineLatexTest` 4；`MainViewModelTest` 21、`VoiceViewModelTest` 12、`AccountManagerTest` 15（真实 OkHttp + 内存 Supabase）、`CanonicalConversationTest` 11。
   - UI / Robolectric：`AccountScreenTest` 16、`ChatScreenTest` 12、`SettingsScreenTest` 10、`QuestionCardTest` 8、`ChatScreenVoiceTest` 7、`HomeScreenTest` 6、`NotesScreenTest` 5、`AccountEntryTest` 4、`AndroidStoresTest` 4（token/vault 包装与元数据存储）。
-- **品牌回退（LearnHarness 非官方二创版）验证**：仅改用户可见文案、首页品牌区布局、README/docs 与测试期望；`gradle :app:testDebugUnitTest --console=plain` → **BUILD SUCCESSFUL**，**393 tests / 0 failures / 0 errors / 0 skipped**（`HomeScreenTest` 6、`SettingsScreenTest` 10、`AccountEntryTest` 4、`PromptAssemblerTest` 22 等全部通过；提示词测试新增身份断言）。技术身份（applicationId、namespace、versionName/versionCode、`qingxue_*` prefs、`learnharness-data`、vault/同步协议）未变。**本步未重新构建/签名 APK**（按分工由发布负责人统一构建、签名与截图）；最终 APK 冒烟、SHA-256 与截图待回填。
+- **品牌回退（LearnHarness 非官方二创版）验证**：仅改用户可见文案、首页品牌区布局、README/docs 与测试期望；`gradle :app:testDebugUnitTest --console=plain` → **BUILD SUCCESSFUL**，**393 tests / 0 failures / 0 errors / 0 skipped**（`HomeScreenTest` 6、`SettingsScreenTest` 10、`AccountEntryTest` 4、`PromptAssemblerTest` 22 等全部通过；提示词测试新增身份断言）。技术身份（applicationId、namespace、versionName/versionCode、`qingxue_*` prefs、`learnharness-data`、vault/同步协议）未变。**最终 APK 构建、签名、模拟器覆盖安装冒烟、截图重拍与 SHA-256 回填已由发布负责人完成**（见下方发布清单与「安装」节）。
 - `gradle :app:assembleRelease`：**BUILD SUCCESSFUL** → `app/build/outputs/apk/release/app-release.apk`（debug 签名，待重签）。
 - Android Lint：未作为验收门槛运行（`lint { abortOnError = false }`）。
 - **正式发布包**：已用独立发布密钥重签为 `LearnHarness-1.0.0-release.apk` 并通过 `apksigner verify --print-certs`（v2/v3）；在 Android 16 模拟器上卸载 debug 版后全新安装并启动到首页（无配置状态）。该 APK 通过 GitHub Release 分发，见 [Release v1.0.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.0.0)（SHA-256 `993B10ADFF8630B0C7B35F6DF2A94B222C85195E00F440E4010727D46DFA0BD0`）。
@@ -346,7 +346,7 @@ learnharness-android/
 │   ├── DESIGN_DECISIONS.md         # 设计决策、实现坑与已知限制
 │   ├── THIRD_PARTY_LICENSES.md     # 第三方组件许可说明
 │   ├── ACCOUNT_SYNC_ANDROID.md     # 账号/云同步/保险库实现、语义与验收清单
-│   └── screenshots/                # v1.1.0 截图（品牌回退后待重拍覆盖同名文件）
+│   └── screenshots/                # v1.1.0 截图（已按新品牌重拍）
 ├── settings.gradle.kts
 ├── build.gradle.kts
 ├── gradle.properties
