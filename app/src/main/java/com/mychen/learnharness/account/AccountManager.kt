@@ -51,11 +51,11 @@ class AccountManager(
     /** 同步采用/删除远端 review 数据（或采用推送返回行）后回调：调用方刷新 Review UI 并重排提醒。 */
     private val onReviewApplied: () -> Unit = {},
     httpClient: OkHttpClient = SupabaseHttp.defaultHttpClient(),
-) {
+) : ProAuth {
     private val http = SupabaseHttp(config, httpClient, clock, ioDispatcher)
 
     private val _account = MutableStateFlow(AccountUiState(configured = config.isConfigured))
-    val account: StateFlow<AccountUiState> = _account.asStateFlow()
+    override val account: StateFlow<AccountUiState> = _account.asStateFlow()
 
     private val _sync = MutableStateFlow(SyncUiState())
     val sync: StateFlow<SyncUiState> = _sync.asStateFlow()
@@ -203,6 +203,12 @@ class AccountManager(
         _account.update { it.copy(error = null, notice = null) }
         vaultManager.dismissMessages()
     }
+
+    /**
+     * 在登录态下执行账号级扩展请求（如理阶 Pro 状态/兑换）；自动处理 token 刷新与 401 重试一次。
+     * 未登录返回 401 失败；不打印 token/请求体。
+     */
+    override suspend fun <T> withAccessToken(call: suspend (String) -> ApiOutcome<T>): ApiOutcome<T> = authed(call)
 
     // ---- Vault 操作（登录后可用；由 opsMutex 与同步串行） ----
 

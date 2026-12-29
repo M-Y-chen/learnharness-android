@@ -1,0 +1,142 @@
+# 理阶 Pro（Android）— 发布者托管的 DeepSeek 高级模型
+
+> 状态：2026-12-29 深夜 · `1.5.0-preview`（versionCode 6）· **未正式发布**。
+> 支付尚未接入；当前以**兑换码内测**开通，按账号绑定、按 30 天滚动周期限额。
+> 服务端实现、部署、额度与实测见桌面仓库 [`docs/pro-tier.md`](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md) 与 [`supabase/`](https://github.com/M-Y-chen/learnharness/tree/main/supabase)。
+
+## 1. 与免费体验 / 自带 Key 的关系
+
+| 档位 | 模型 | 谁付 API 成本 | 客户端配置 | 说明 |
+| --- | --- | --- | --- | --- |
+| 免费体验 | 智谱 GLM-4.5-Flash（经发布者 `free-llm` 代理，每日限额） | 发布者 | 新安装自动配置（CUSTOM + 代理 Base URL + 空 API Key） | 1.3.0 起保留，未改动 |
+| 理阶 Pro | DeepSeek `deepseek-v4-pro`（经发布者 `pro-llm` 代理，按账号额度） | 发布者（内测由发布者承担） | 账号兑换/开通后切换到 Pro 设置；Pro 凭证保存在独立 ProStore | 1.5.0-preview 新增；需登录账号 |
+| 自带 Key（BYOK） | 用户自选的 OpenAI 兼容服务 | 用户 | 服务商预设 + Base URL + API Key | 始终免费保留；与 Pro 互不覆盖：启用 Pro 前会保存 BYOK 设置作为回退 |
+
+Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 BYOK Key、免费体验配置或账号数据；切回原设置时恢复 ProStore 中保存的回退快照。
+
+## 2. 用户流程（Android）
+
+1. 安装 1.5.0-preview → 设置页顶部出现「理阶 Pro」卡片；未登录时显示「未登录」与「去登录账号」。
+2. 登录 Supabase 账号（设置 → 账号与同步，或 Pro 卡片的「去登录账号」）。登录后 ProManager 自动读取 `pro-account` 状态。
+3. 内测兑换码：输入 `LJPRO-XXXX-XXXX-XXXX` →「兑换并启用 Pro」。
+   - 成功：保存 Pro 凭证、保存原模型设置作为回退、切换当前模型为 `CUSTOM` + 发布者 Pro 代理 Base URL + `deepseek-v4-pro`（apiKey 留空），首页提示变为「理阶 Pro · deepseek-v4-pro（经发布者代理）」。
+   - 失败：界面显示服务端中文提示（如「兑换码无效或已被使用。」）；当前模型设置不变。
+4. 设置 → 理阶 Pro 显示：状态（未开通/已开通/使用中/已失效）、方案名、有效期、输入/输出 tokens 与请求次数用量、缓存命中 tokens 提示。
+5. 已开通但当前不是 Pro 模型 →「使用 Pro 模型」（内部用 `issue_token` 获取凭证并切换）；已是 Pro →「切回原设置」。
+6. 新设备/重装/设置同步后当前模型指向 Pro 但本机无凭证 → 卡片显示「当前模型设置指向 Pro，但本机还没有 Pro 凭证…」，提供「获取 Pro 凭证并启用」。
+7. 退出登录/会话失效：清除本机 Pro 凭证、回退原设置（若当前指向 Pro）；Pro 权益仍绑定账号，重新登录后可再获取。
+8. 「清空本地数据」/切换账号：清除 Pro 凭证、回退快照与 Pro 状态（不删除云端权益/用量）。
+
+> Pro 只影响模型服务设置，不影响本地会话、知识要点、复习队列与免费体验配置。
+
+## 3. 客户端实现位置
+
+| 文件 | 职责 |
+| --- | --- |
+| `domain/ProTier.kt` | Pro 模型常量（`deepseek-v4-pro`）、Base URL/账号接口路径、`isProBaseUrl`/`isPro(settings)`、受管设置构造 |
+| `data/store/ProStore.kt` | 接口 + `SharedPreferencesProStore`（私有 `qingxue_pro`）+ `InMemoryProStore`；保存 Pro 凭证与启用 Pro 前的模型设置回退快照 |
+| `account/ProModels.kt` | `ProLimits`/`ProUsage`/`ProStatus`（与 `pro-account` JSON 对齐）与 `ProUiState` |
+| `account/ProApi.kt` | `ProService` 接口 + `ProApi`（`pro-account` GET/POST；Bearer 用户 access token + apikey anon key；401 标记 `authExpired` 交给账号刷新重试） |
+| `account/ProAuth.kt` | ProManager 依赖的登录态/认证调用接口；`AccountManager` 实现（`withAccessToken` 复用 401 刷新一次逻辑） |
+| `account/ProManager.kt` | 状态机：登录后刷新状态、兑换、获取凭证/启用、切回、退出清理；保存回退快照；生成 Pro 设置 |
+| `network/OpenAiClient.kt` | 请求时若 Base URL 是受管 Pro 地址，则使用注入的 Pro 凭证（而非 `settings.apiKey`）；普通 Base URL 绝不使用 Pro 凭证 |
+| `AppContainer.kt` | 创建共享 `proStore`；构造 `OpenAiClient` 时仅对当前构建配置的 Supabase Pro 地址注入凭证（精确匹配，防误发到其它主机） |
+| `ui/MainViewModel.kt` | 创建 `ProManager`、暴露 `proState` 与 `refreshPro/redeemPro/useProModel/stopProModel`；清空数据/换号时 `reset()` |
+| `ui/components/ProSection.kt` | 设置页 Pro 卡片（状态、额度条、兑换、启用/切回、获取凭证、错误/提示） |
+| `ui/screens/SettingsScreen.kt` | 顶部挂载 ProSection；Pro 设置下隐藏 API Key 输入并显示「Pro 凭证由账号管理」；隐私说明新增 Pro 数据流 |
+| `ui/screens/HomeScreen.kt` | 使用 Pro 时在开始按钮下方显示一行「理阶 Pro · deepseek-v4-pro（经发布者代理）」；有 Pro 时不再显示免费体验提示 |
+| `ui/LearnHarnessApp.kt` | 收集 Pro 状态；进入设置页且已登录时刷新一次；传递 `usingProTier` 与 Pro 回调 |
+| `network/ApiErrors.kt` | 对 Pro 的 401/403/429/503 给出 Pro 专用中文引导（同时保留免费体验 429 的原有提示） |
+
+## 4. 网络与安全边界
+
+- **Pro 凭证**：`pro-account` 兑换/签发得到的 `ljpro_<64 hex>` 只保存在本机私有 `SharedPreferences: qingxue_pro`；不进入 `qingxue_settings`、`ModelSettings.apiKey`、账号云同步的 `android.settings` 或 API Key 保险库。
+- **精确注入**：`OpenAiClient` 仅当 Base URL 以 `/functions/v1/pro-llm/v1` 结尾时才向 `proTokenProvider` 询问凭证；`AppContainer` 的 provider 再要求 Base URL 与当前构建配置的 `Supabase URL + Pro PATH` 完全一致。用户把 Base URL 改成其它主机时，Pro 凭证不会随之发送。
+- **Pro 代理鉴权**：`pro-llm` 使用 Pro 凭证的 SHA-256 查表，不依赖可伪造的安装 ID；Pro 代理不持有/不记录用户密码、Supabase access token 或明文 Pro 凭证。
+- **上游 Key**：DeepSeek Key 只在 Supabase Secrets（`PRO_LLM_API_KEY`）；客户端与 APK 不包含。
+- **数据流**：Pro 请求经发布者托管的 `pro-llm` 转发给 DeepSeek，上游会收到完整对话上下文/系统提示/题卡/要点参考；代理记录每次请求的 token 用量（输入、缓存命中、输出、推理 token）用于额度统计与计费核对，**不保存对话正文**。不要发送敏感信息。
+- **撤销**：退出登录/会话失效/清空本地数据/换号时清除本机凭证；服务端撤销/额度由管理员控制。Pro 凭证与 BYOK API Key 一样保存在本机私有存储（未额外加密），请保护设备。
+- **BYOK 不受影响**：Pro 设置使用空 `apiKey`，`onLocalSettingsSaved` 不会把 Pro 凭证写入 `CUSTOM_OPENAI_API_KEY` 保险库；用户原有自定义 Key 在回退快照中保留。
+
+## 5. 初始额度与上限（内测，可服务端调整）
+
+以下为 `pro_plans` 初始行与函数默认值；**客户端不硬编码**，全部从 `pro-account`/`pro-llm` 读取或由服务端执行。实测量见桌面仓库 `docs/pro-tier.md`，可能在本预览后调整：
+
+| 项目 | 初始值 | 说明 |
+| --- | --- | --- |
+| 周期 | 30 天滚动（按账号） | 以 `pro-account` 返回的 `activeUntilMs`/周期为准；兑换时从生效日开始计算；期内再次兑换顺延 |
+| 输入额度 | 2,000,000 tokens / 周期 | 上游 `prompt_tokens`（含缓存命中 + 未命中）；不是“字数” |
+| 输出额度 | 300,000 tokens / 周期 | 上游 `completion_tokens`（含思考模式推理 token） |
+| 请求次数 | 1,500 次 / 周期 | 防刷/公平使用；普通使用通常先受 token 额度约束 |
+| 单次请求输入上限 | 约 131,072 tokens（估算） | 超限返回 413；客户端提示新建会话/缩短内容 |
+| 单次请求输出上限 | 16,384 tokens | 服务端强制（即便客户端未传 `max_tokens`）；思考模式也受此限制，避免默认 64K 造成失控 |
+| 全局上限 | 输入 20,000,000 / 输出 3,000,000 tokens、5,000 请求 / 自然月（北京时间） | 发布者总预算保护；超限 429 |
+| 参考价 | ¥29 / 30 天（内测参考价，尚未收费） | 近成本定价假设；实测后校准（商店分成/税费/退款等尚未计入最终定价） |
+
+免费体验（1.3.0）保持原限额：每设备 50 / 每 IP 150 / 全局 1,000 模型请求/天（北京时间，服务端可调）。
+
+> 价格为内测参考，不构成收费承诺；支付（Google Play Billing / 国内商店 IAP）尚未接入。正式收费前需重新核算成本、商店分成、税费、退款与消费者权益，并公示价格/自动续费/取消规则。
+
+## 6. 测试与验证
+
+### 6.1 自动化（2026-12-29，Android 主机）
+
+`gradle :app:testDebugUnitTest :app:assembleRelease` → **BUILD SUCCESSFUL**。
+**58 个测试套件，649 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 Windows 宿主 Robolectric FileProvider 已知限制；此前 1.4.0-preview 为 621 tests）。
+
+新增/更新测试：
+
+- `ProTierTest`：Pro Base/账号路径、`isPro` 判定、受管设置（空 apiKey / deepseek-v4-pro / savedAt）与免费体验路径不混淆。
+- `ProApiTest`（MockWebServer）：GET/POST 形状、JWT 与 apikey 头、状态/用量解析、兑换码接收、401 `authExpired`、403/429 语义、未配置不发请求。
+- `ProManagerTest`：登录后自动读取、兑换保存凭证与回退快照并切换设置、兑换失败不改设置、issue_token 启用、切回恢复、未登录拒绝、退出清除凭证并恢复、reset 清理。
+- `ProSectionTest`（Robolectric Compose）：未开通兑换、使用中展示额度与切回、未使用时可启用、未登录去登录、无本机凭证获取、忙/错误提示。
+- `ProSettingsUiTest`：Settings 顶部 Pro 区域；Pro 设置下隐藏 API Key 并显示「Pro 凭证由账号管理」；非 Pro 设置显示「使用 Pro 模型」。
+- `OpenAiClientTest`：Pro Base URL 注入 Pro 凭证到 chat/models；普通 Base URL 不查询/不泄漏 Pro 凭证；凭证不进入请求体；BYOK 头保持。
+- `HomeScreenTest`：Pro 提示取代免费提示；`ApiHelpersTest`：Pro 401/403/429（用户/全局）/503 专用中文提示，免费 429 不回归。
+
+### 6.2 模拟器真实联调
+
+设备：AVD `lh_android`（Android 16，1080×2400）；APK：`Lijie-1.5.0-preview.apk`（9,612,240 字节；SHA-256 `cd8a357315185a21c67ae530b3258600d20e11fe5cc22c4b8a7aec179baa94a4`；发布密钥 v2+v3 签名；覆盖安装自 1.4.0-preview）。测试账号 B（内测账号；密码不写入仓库）。
+
+1. **登录**：设置 → 理阶 Pro →「去登录账号」→ 使用测试账号登录 → 确认「合并本机数据并登录」→ 同步成功；返回设置页，Pro 区域自动刷新为「未开通」，并显示服务端默认额度（200 万 / 30 万 / 1,500）。
+2. **兑换码开通**：输入发放码 #12（`LJPRO-MQD4-Z25R-TBPM`，单次；已消耗）→「兑换并启用 Pro」→ 显示「已开通理阶 Pro。」；状态「使用中」；有效期至 2027-01-28；模型服务自动切到 `CUSTOM` + `.../functions/v1/pro-llm/v1` + `deepseek-v4-pro`（API Key 输入框隐藏，显示「Pro 凭证由账号管理」）；首页提示变为「理阶 Pro · deepseek-v4-pro（经发布者代理）」。
+3. **真实学习请求**（`deepseek-v4-pro`，stream=true，thinking 默认 high，服务端未传 max_tokens 时上限 16,384）：
+   - 第 1 次：目标 `Understand`（输入测试时被截断）→ 模型要求补充具体主题；入账 1,714 输入 / 848 输出 / 缓存 0 / 1 请求。
+   - 第 2 次：新会话「Learn Bayes theorem with a simple example」→ 正常生成第 1 道摸底题（条件概率单选、4 个选项，原生题卡）；累计入账 3,440 输入 / 1,694 输出 / 缓存 0 / 2 请求。
+   - 第 3 次：选择 80%（正确）并提交 → 点评 + 第 2 道摸底题（贝叶斯公式单选，4 个选项）；入账增量 1,951 输入 / 911 输出 / 缓存命中 1,280 / 1 请求。累计 **5,391 输入 / 2,605 输出 / 1,280 缓存命中 / 3 请求**。
+   - 设置页刷新后显示：输入 5,391 / 200 万、输出 2,605 / 30 万、请求 3 / 1,500、缓存命中 1,280 tokens，与 DB `pro_usage` 一致。
+4. **切回原设置**：修复 `savedAt` 同步竞争后，点击「切回原设置」→ 状态变为「已开通」、模型服务恢复「免费体验（发布者代理）」、首页 Pro 提示消失；「使用 Pro 模型」再次启用 → 状态回到「使用中」、模型服务回到 Pro、签发新凭证（旧凭证仍有效）。
+5. **聊天头像**：AI 头像由旧 `LH` 改为「理」（无障碍描述「理阶 AI 助手」）；会话页、首页、设置页均无旧品牌大标题/slogan。
+6. **未发现**：崩溃、401/403 误报、额度显示与 DB 不一致、Pro 请求被转给免费代理或漏带凭证。
+
+证据（仓库外）：`F:\Study\qingxue-work\free-llm\`：`android-1.5.0-preview-settings-pro-signedout.png`、`...-loggedin-inactive.png`、`android-1.5.0-preview-pro-redeemed.png`、`android-1.5.0-preview-settings-pro-usage.png`、`android-1.5.0-preview-pro-stopped.png`、`android-1.5.0-preview-pro-reenabled.png`、`pro-session2-progress.png`、`pro-session2-feedback.png`、`android-1.5.0-preview-chat-avatar.png`、`pro-backend-smoke.json`。
+
+**未验证/限制**：未做完整一节学习（只完成 2 个回合）；未做实体真机、弱网、长会话（>100K 输入）、大额度打满、真实上游 429/5xx/超时、支付回调/退款/自动续费；未做并发压测。正式发布前需补。
+
+### 6.3 成本实测摘要
+
+按 DeepSeek 官方价（2026-12-29）与请求时段（北京时间周二 23:54–23:57，空闲）：
+
+- 账号 B 3 次请求模型成本 ≈ **¥0.054**（若全按高峰 ≈ ¥0.108）；单次 ≈ ¥0.015–0.019（空闲）/ ¥0.031–0.038（高峰）。
+- 输出/推理 token 是主要成本：A 账号样本 `reasoning_tokens=840 / completion_tokens=927`（90.6%）。
+- 多轮缓存命中：第 3 次 1,280 / 1,951 输入 token（65.6%）。
+- 按当前样本外推，一次完整学习（10–20 次调用）约 ¥0.2–0.7（空闲）/ ¥0.4–1.4（高峰）；当前 ¥29/30 天、2M+300K 额度在内测样本下偏安全、有毛利，但样本少且未完成完整会话，需 2–4 周真实数据校准（可能下调价格或增加额度/权益，或降低默认思考强度）。完整情景与公式见仓库外 `F:\Study\qingxue-work\free-llm\PRO-COST-MODEL.md`。
+
+## 7. 已知限制与后续
+
+- **支付未接入**：只能兑换码内测；没有订阅、自动续费、退款、发票与商店结算。正式商业化前需接 Google Play Billing / 国内商店 IAP，处理价格公示、自动续费告知、退款与消费者权益，并核算分成/税费。
+- **内测兑换码**：单次、有有效期；由发布者/管理员生成与发放；不是最终购买凭证。后续可加管理端/兑换记录、限制同一账号重复兑换等。
+- **额度口径**：输入 token 为上游 `prompt_tokens`（含缓存命中）；输出含思考模式推理 token；实际计费以 DeepSeek 账单为准。缓存命中会影响实际成本但当前额度按全部输入 token 计，后续可按成本加权或单独计价。
+- **中断/缺失 usage**：流式在客户端中断或上游未返回 usage 时使用估算记账；可能与上游账单有少量差异，需在正式收费前对账。
+- **账号依赖**：Pro 需要登录；验证码/邮箱确认、忘记密码由现有 Supabase Auth 与账号页支持。若账号服务未配置，设置页显示「账号服务未配置」，Pro 不可用，本地/免费/BYOK 不受影响。
+- **品牌临时性**：「理阶」为临时品牌（未做正式商标检索/注册）；正式商业化前需完成 9/41/42/38 类检索与注册。图标/名称变更不影响 Pro 实现（模型 ID、技术标识不变）。
+- **服务端上游 Key**：当前内测使用发布者已有的 DeepSeek Key（由发布者环境配置）；正式上线前建议改用专用 Key、设置 DeepSeek 账户预算/告警并定期轮换。
+- **未做**：实体真机；国内商店/Google Play 审核；生成式 AI 备案/内容审核/未成年人保护等合规；Pro 的 P0 合规整改（AGPL 源码链接现已补本项目链接，但桌面/第三方 notices/JLaTeXMath 等仍在清单）；跨端 Pro（本轮仅 Android）。
+- **未验证**：DeepSeek 长时间高并发/限流、上游 `deepseek-v4-pro` 版本变化、真实支付回调、退款/对账；Pro 的隐私文案需律师/合规确认。
+
+## 8. 相关文档
+
+- [免费体验（Android）](FREE_TIER.md)
+- [账号、云同步与保险库](ACCOUNT_SYNC_ANDROID.md)
+- [桌面仓库 Pro 后端文档](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md)
+- [1.5.0-preview 预览说明](PREVIEW_1.5.0.md)

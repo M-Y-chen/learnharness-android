@@ -52,6 +52,53 @@ class ApiHelpersTest {
     }
 
     @Test
+    fun `pro errors use pro specific guidance`() {
+        val cases = listOf(
+            Triple(
+                401,
+                """{"error":{"message":"Pro 凭证无效或已失效，请在「设置 → 理阶 Pro」重新获取。","code":"pro_token_invalid"}}""",
+                "Pro 凭证无效或已失效",
+            ),
+            Triple(
+                403,
+                """{"error":{"message":"理阶 Pro 尚未开通或已到期，请在「设置 → 理阶 Pro」续费或切回免费体验/自带 Key。","code":"pro_not_active"}}""",
+                "理阶 Pro 尚未开通或已到期",
+            ),
+            Triple(
+                429,
+                """{"error":{"message":"本月 Pro 额度已用完（输入/输出/请求达到上限），下个周期重置；可切回免费体验或自带 Key。","code":"pro_quota_exhausted"}}""",
+                "本月 Pro 额度已用完",
+            ),
+            Triple(
+                429,
+                """{"error":{"message":"本月 Pro 服务总额度已用完，请下月再试或切回免费体验/自带 Key。","code":"pro_global_quota_exhausted"}}""",
+                "本月 Pro 服务总额度已用完",
+            ),
+            Triple(
+                503,
+                """{"error":{"message":"Pro 服务尚未配置，请稍后重试或使用免费体验/自带 Key。","code":"pro_service_not_configured"}}""",
+                "理阶 Pro 服务暂时不可用",
+            ),
+            Triple(
+                429,
+                """{"error":{"message":"Pro 上游模型当前繁忙，请稍后重试。","code":"pro_upstream_busy"}}""",
+                "Pro 上游模型当前繁忙",
+            ),
+        )
+        for ((status, body, expected) in cases) {
+            val error = ApiErrors.fromHttp(status, body)
+            assertTrue("status=$status message=${error.message}", error.message.contains(expected))
+            assertTrue("status=$status should mention Pro guidance", error.message.contains("Pro") || error.message.contains("理阶 Pro"))
+        }
+        // 免费体验 429 仍保持原有引导，不被 Pro 文案覆盖
+        val free = ApiErrors.fromHttp(
+            429,
+            """{"error":{"message":"今日免费体验额度已用完（本设备每日限额），请在设置中配置自己的 API Key 继续使用。","code":"free_quota_exhausted"}}""",
+        )
+        assertTrue(free.message.contains("今日免费体验额度已用完"))
+    }
+
+    @Test
     fun `server summary extraction handles multiple error shapes`() {
         assertEquals("bad key", ApiErrors.extractServerMessage("""{"error":{"message":"bad key"}}"""))
         assertEquals("rate limited", ApiErrors.extractServerMessage("""{"error":"rate limited"}"""))

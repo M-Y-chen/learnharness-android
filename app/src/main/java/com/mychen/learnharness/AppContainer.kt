@@ -6,8 +6,11 @@ import com.mychen.learnharness.account.KeystoreTokenStore
 import com.mychen.learnharness.account.PrefsSyncMetaStore
 import com.mychen.learnharness.account.SupabaseConfig
 import com.mychen.learnharness.data.store.LearnRepository
+import com.mychen.learnharness.data.store.ProStore
 import com.mychen.learnharness.data.store.SettingsStorage
+import com.mychen.learnharness.data.store.SharedPreferencesProStore
 import com.mychen.learnharness.data.store.SharedPreferencesSettingsStorage
+import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.network.ChatService
 import com.mychen.learnharness.network.OpenAiClient
 import com.mychen.learnharness.review.AndroidReviewNotifier
@@ -33,6 +36,9 @@ class AppContainer(context: Context) {
 
     val settingsStorage: SettingsStorage = SharedPreferencesSettingsStorage(appContext)
 
+    /** 理阶 Pro 的本机凭证与回退快照（独立 prefs，不参与设置/账号同步与 API Key 保险库）。 */
+    val proStore: ProStore = SharedPreferencesProStore(appContext)
+
     /**
      * 复习数据（`filesDir/learnharness-data/review/state.json`）：进程内共享实例，
      * ViewModel、SyncEngine、通知 Receiver 通过 [ReviewStore.shared] 读取同一份内存状态 + 同一文件。
@@ -49,7 +55,18 @@ class AppContainer(context: Context) {
         ReviewReminderScheduler(appContext, reviewStore)
     }
 
-    val chatService: ChatService = OpenAiClient()
+    /**
+     * 模型客户端：Pro 托管地址使用 proStore 中的 Pro 凭证，且仅当 Base URL 与当前构建配置的
+     * Supabase Pro 代理地址完全一致时才注入（避免把凭证发到用户自定义的其它地址）。
+     */
+    val chatService: ChatService = run {
+        val proBaseUrl = ProTier.expectedBaseUrl(SupabaseConfig.fromBuildConfig().normalizedUrl)
+        OpenAiClient(
+            proTokenProvider = { baseUrl ->
+                if (proBaseUrl != null && baseUrl.trim().trimEnd('/') == proBaseUrl) proStore.token() else null
+            },
+        )
+    }
 
     /** 应用内语音：Android AudioRecord 录音（不落盘）+ DeepSeek 云端 ASR（不做本地模型）。 */
     val voiceRecorder: VoiceRecorder = AndroidVoiceRecorder()

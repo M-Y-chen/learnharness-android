@@ -25,17 +25,37 @@ object ApiErrors {
 
     fun fromHttp(status: Int, body: String?): ApiError {
         val summary = extractServerMessage(body)
+        val isPro = summary.contains("Pro") || summary.contains("理阶 Pro")
         val prefix = when (status) {
             400 -> "请求参数有误（HTTP 400），请检查模型名称、上下文长度或接口兼容性。"
-            401 -> "API Key 无效或未授权（HTTP 401），请到「设置」检查 API Key。"
-            403 -> "没有权限访问该模型或接口（HTTP 403），请检查账号权限与模型名称。"
+            401 -> if (isPro) {
+                "Pro 凭证无效或已失效（HTTP 401），请在「设置 → 理阶 Pro」重新获取。"
+            } else {
+                "API Key 无效或未授权（HTTP 401），请到「设置」检查 API Key。"
+            }
+            403 -> if (isPro) {
+                "理阶 Pro 尚未开通或已到期（HTTP 403），请在「设置 → 理阶 Pro」续费或切回原设置。"
+            } else {
+                "没有权限访问该模型或接口（HTTP 403），请检查账号权限与模型名称。"
+            }
             404 -> "接口地址或模型不存在（HTTP 404），请检查 Base URL 与模型名。"
             408 -> "模型服务处理超时（HTTP 408），请稍后重试。"
             413 -> "请求内容过长（HTTP 413），请尝试缩短提问或新建会话。"
-            429 -> if (summary.contains("免费体验") || summary.contains("Free usage limit", ignoreCase = true)) {
-                "今日免费体验额度已用完（HTTP 429），请在「设置」配置自己的 API Key 继续使用。"
+            429 -> when {
+                summary.contains("免费体验") || summary.contains("Free usage limit", ignoreCase = true) ->
+                    "今日免费体验额度已用完（HTTP 429），请在「设置」配置自己的 API Key 继续使用。"
+                summary.contains("Pro 服务总额度") ->
+                    "本月 Pro 服务总额度已用完（HTTP 429），请稍后重试或切回免费体验/自带 Key。"
+                summary.contains("Pro 上游模型当前繁忙") ->
+                    "Pro 上游模型当前繁忙（HTTP 429），请稍后重试或切回免费体验/自带 Key。"
+                isPro ->
+                    "本月 Pro 额度已用完或请求过于频繁（HTTP 429），可在「设置 → 理阶 Pro」查看用量，或切回免费体验/自带 Key。"
+                else -> "请求过于频繁或额度不足（HTTP 429），请稍后重试或检查账户余额。"
+            }
+            503 -> if (isPro) {
+                "理阶 Pro 服务暂时不可用（HTTP 503），请稍后重试或切回免费体验/自带 Key。"
             } else {
-                "请求过于频繁或额度不足（HTTP 429），请稍后重试或检查账户余额。"
+                "模型服务暂时异常（HTTP $status），请稍后重试。"
             }
             in 500..599 -> "模型服务暂时异常（HTTP $status），请稍后重试。"
             else -> "请求失败（HTTP $status）。"

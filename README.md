@@ -1,26 +1,33 @@
-# LearnHarness 非官方二创版（Android）
+# 理阶（Android）— 基于 LearnHarness 的非官方社区中文二创版
 
 > 一步一步，把知识真正学会。
 
-「LearnHarness 非官方二创版」是一个**本地优先、无遥测**的安卓学习应用：**新安装默认启用发布者提供的「免费体验」模型（智谱 GLM-4.5-Flash，无需填写 API Key；经发布者 Supabase 代理转发，按设备/IP/全局每日限额）**；也可配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点）。输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；支持按知识点配置**出题设置**（题量与难度），并按 **FSRS-6** 排期进行**复习**（日历/时钟、本地通知提醒、`.ics` 导出）；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**（复习队列与出题设置随账号跨端同步）、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
+> **1.5.0-preview（未正式发布，versionCode 6）**：Android 预览版临时启用「理阶」品牌与原创「阶光」图标，首页做简洁改版，并新增发布者托管的 **理阶 Pro（DeepSeek `deepseek-v4-pro`）** 内测入口（需登录账号；支付尚未接入，当前用兑换码开通）。最近正式发布仍为 **1.3.0**。完整说明见 [docs/PREVIEW_1.5.0.md](docs/PREVIEW_1.5.0.md) 与 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。
+>
+> 本 README 顶部、首页与 Pro 相关说明已更新到 1.5.0-preview；其余章节的部分措辞仍是 1.3.0 发布时的历史描述（例如旧首页布局、旧品牌/图标），品牌与 Pro 以顶部说明和 `docs/PRO_ANDROID.md` 为准。
 
-- **显示名**：LearnHarness 非官方二创版（应用 label、首页、设置/关于与发布标题统一使用）
-- **官网**：<https://m-y-chen.github.io/>（产品介绍、界面预览、下载与账号注册/登录；与 App 账号互通）
-- **版本**：1.3.0（versionCode 4；v1.2.0 为 versionCode 3 的历史版本，v1.1.0 为 versionCode 2）
+「理阶」是一个**本地优先、无遥测**的安卓学习应用：**新安装默认启用发布者提供的「免费体验」模型（智谱 GLM-4.5-Flash，无需填写 API Key；经发布者 Supabase 代理转发，按设备/IP/全局每日限额）**；登录账号后可用兑换码开通 **理阶 Pro（DeepSeek `deepseek-v4-pro`，经发布者 Pro 代理，按账号 30 天周期限额；内测中，支付未接入）**；也可配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点）。输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；支持按知识点配置**出题设置**（题量与难度），并按 **FSRS-6** 排期进行**复习**（日历/时钟、本地通知提醒、`.ics` 导出）；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**（复习队列与出题设置随账号跨端同步）、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
+
+- **显示名**：理阶（**临时品牌**；正式商用前需做 9/41/42/38 类商标检索/注册，若冲突再调整；应用 label、加载页、首页、关于页与 `.ics` 分享文案统一使用）。`LearnHarness` 只在「关于」与文档中作为上游事实性署名。
+- **官网**：<https://m-y-chen.github.io/>（产品介绍、界面预览、下载与账号注册/登录；与 App 账号互通）。**官网尚未同步「理阶」品牌与 Pro，仍为旧品牌页面。**
+- **版本**：`1.5.0-preview`（versionCode 6；**未正式发布**；最近正式发布为 `1.3.0` / versionCode 4；v1.2.0 为 versionCode 3，v1.1.0 为 versionCode 2）
 - **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0/v1.2.0 安装/数据，1.3.0 在同一 applicationId 上覆盖升级，并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
 - **系统要求**：Android 8.0+（minSdk 26）；compileSdk / targetSdk 36
 - **许可**：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 - **可选云服务与默认免费体验**：账号/云同步需你或发布者自建 Supabase 项目（`SUPABASE_URL` + anon/publishable key）；未配置时账号功能显示「未配置」，本地功能全部照常。应用内语音需 DeepSeek Key。详见 [账号、云同步与保险库说明](docs/ACCOUNT_SYNC_ANDROID.md)。**免费体验**是发布者自费提供的默认限免额度（非上游官方服务、不承诺 SLA）：正式发布包在构建时包含发布者 Supabase 项目 URL，新安装/从未保存过设置时自动启用；上游 Key 不在客户端；代理不保存对话正文，但智谱会收到完整上下文。详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。
+- **理阶 Pro（1.5.0-preview 内测）**：需登录账号；当前用兑换码开通（支付/订阅尚未接入）；模型 `deepseek-v4-pro`（发布者 `pro-llm` 代理转发至 DeepSeek），按 30 天滚动周期限额（输入/输出 tokens + 请求次数，初始 2,000,000 / 300,000 / 1,500，可由服务端调整）；Pro 凭证保存于本机独立 `qingxue_pro`，不进入设置云同步/API Key 保险库；不覆盖 BYOK 与免费体验。详见 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。
 - **性质**：**非官方社区中文二创版**。本二创版基于 Amos Blomqvist 的 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）独立实现，与上游项目没有隶属关系，也未获得其背书；上游 LearnHarness 的名称、图标与官方发布归其作者所有。本二创版不是上游官方发布。
-- **图标**：恢复上游原版 LearnHarness 图标 + 「非官方」角标，以明确区分于上游官方应用；启动页底色同步为与图标一致的深色 `#141414`。官方发布请以 Amos Blomqvist 的上游仓库/渠道为准。
+- **图标**：原创「阶光」（深靛渐变底 + 白色三级台阶 + 琥珀光点）；启动页底色为深靛 `#1B174B`。上游 LearnHarness 的螺旋图标不再用于本应用图标/商店素材；上游名称、图标与官方发布归其作者所有。官方发布请以 Amos Blomqvist 的上游仓库/渠道为准。
 
 > 这是社区第三方安卓客户端，不是上游官方 App。本仓库不包含遥测、广告、自动更新或通用的数据导入/导出（复习计划的 `.ics` 快照导出除外）；账号与云同步为可选功能，只在你主动登录后连接你/发布者自建的 Supabase 项目。**免费体验（默认启用，可随时在设置中改用你自己的 Key）会经发布者托管的 Supabase Edge Function `free-llm` 代理转发给智谱 GLM-4.5-Flash**；代理不保存对话内容，且不要求登录。
 >
-> **名称与技术标识（保留不变）**：本二创版撤销了此前「轻学 Qingxue」显示名，恢复上游名称与图标；但为保留现有 v1.1.0 安装数据并与 1.0.0 独立共存，技术身份保持不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、SharedPreferences `qingxue_settings` / `qingxue_account` / `qingxue_vault` / `qingxue_sync_meta`、数据目录 `filesDir/learnharness-data/`、旧测试账号前缀 `qx-*` 均保留。以上是技术标识/测试数据，不是产品显示名，也不表示本二创版重新使用「轻学/Qingxue」作为品牌；历史 E2E 账号 A/C 与 `qx-e2e-...@example.com` 等测试账号同样只是测试数据，无需随显示名更改。1.2.0 新增的复习状态在 `filesDir/learnharness-data/review/state.json`，提醒调度标记使用 SharedPreferences `review_reminder_local`（仅存「今天是否已提醒」与已调度的稍后条目，不参与同步与备份）。1.3.0 的免费体验不改变这些标识：仅在 `savedAt == 0`（从未保存过设置）且构建包含发布者 Supabase URL 时，才会把 `provider=CUSTOM`、带随机安装 ID 的代理 Base URL、模型 `glm-4.5-flash`、空 API Key 写入既有 `qingxue_settings` 并设置 `savedAt`；已有设置不覆盖。
+> **名称与技术标识（保留不变）**：本二创版在 1.5.0-preview 中临时启用「理阶」显示名与原创「阶光」图标（`LearnHarness` 仅作关于页中的上游事实性署名；曾用显示名「轻学 Qingxue」与上游名称/图标均不再作为当前产品品牌）；为保留现有安装数据并与旧版共存，技术身份保持不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、SharedPreferences `qingxue_settings` / `qingxue_account` / `qingxue_vault` / `qingxue_sync_meta` / `qingxue_pro`（Pro 凭证，独立）、数据目录 `filesDir/learnharness-data/`、旧测试账号前缀 `qx-*` 均保留。以上是技术标识/测试数据，不是产品显示名，也不表示本二创版重新使用「轻学/Qingxue」作为品牌；历史 E2E 账号 A/C 与 `qx-e2e-...@example.com` 等测试账号同样只是测试数据，无需随显示名更改。1.2.0 新增的复习状态在 `filesDir/learnharness-data/review/state.json`，提醒调度标记使用 SharedPreferences `review_reminder_local`（仅存「今天是否已提醒」与已调度的稍后条目，不参与同步与备份）。1.3.0 的免费体验不改变这些标识：仅在 `savedAt == 0`（从未保存过设置）且构建包含发布者 Supabase URL 时，才会把 `provider=CUSTOM`、带随机安装 ID 的代理 Base URL、模型 `glm-4.5-flash`、空 API Key 写入既有 `qingxue_settings` 并设置 `savedAt`；已有设置不覆盖。
 >
 > **与 1.0.0 的关系**：旧版 1.0.0（`com.mychen.learnharness`，显示名「轻学 LearnHarness」）与本二创版（`com.mychen.qingxue`）的 applicationId 不同，**本机数据不会自动迁移**；两者可共存，卸载旧版会删除其数据；如需保留旧数据请在卸载前自行备份。本期不提供数据导入/导出（仅复习计划 `.ics` 快照导出）。
 >
 > **1.3.0 新增**：默认「免费体验」模型（无需登录、无需填写 API Key；智谱 GLM-4.5-Flash，经发布者 Supabase Edge Function 代理转发）；每设备 50 次 / 每 IP 150 次 / 全局 1000 次模型请求/天（北京时间；可在服务端调整），超额返回 429 并提示改用自带 Key；代理不保存对话正文；首页提示与设置页隐私说明已更新；已有自己的服务商/Key 不受影响。详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。
+>
+> **1.5.0-preview 新增（未正式发布）**：临时品牌「理阶」+ 原创「阶光」图标；首页简洁版（去大 Logo/slogan/账号入口/空状态，出题设置与最近会话后置，模式切换缩小）；理阶 Pro 内测（账号 + 兑换码，DeepSeek `deepseek-v4-pro`，发布者托管代理，独立 Pro 凭证与回退快照，限额与隐私说明）。详见 [docs/PREVIEW_1.5.0.md](docs/PREVIEW_1.5.0.md)、[docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。
 >
 > **1.2.0 新增**：出题设置（全局默认 + 单知识点覆盖 + 本次会话覆盖）、FSRS-6 复习队列与会话、每日提醒/稍后/明天再提醒、`.ics` 导出，以及 `shared.review_item` / `shared.review_settings` 跨端同步；既有 applicationId、`namespace`、本机存储、同步集合与协议保持兼容（新增集合复用现有 `sync_records`/RLS/RPC，无需 Supabase SQL 迁移）。详见 [docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md)；真实限制与验证范围见本文件「已知限制」与「本机验证结果」。
 
@@ -28,7 +35,9 @@
 
 ## 功能一览
 
-### 0. 免费体验（默认启用）
+### 0. 免费体验（默认启用）与理阶 Pro（内测）
+
+> 1.5.0-preview 更新：首页提示压缩为开始按钮下方一行小字「免费体验 · 智谱 GLM（经发布者代理，每日限额）」；使用理阶 Pro 时改为「理阶 Pro · deepseek-v4-pro（经发布者代理）」。Pro 的开通、额度、切回与隐私边界见 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。以下为免费体验的详细说明（1.3.0 起沿用，限额未变）。
 
 - **何时启用**：新安装 / 从未保存过设置（`savedAt == 0`）且安装包构建时包含发布者 Supabase 项目 URL → 首次启动自动写入「免费体验」配置：服务商 `CUSTOM`、Base URL 为带随机安装 ID 的发布者代理地址、模型 `glm-4.5-flash`、API Key 为空。无需登录、无需填写 Key；首页提示「免费体验已启用（智谱 GLM，经发布者代理）· 每日有限额；可在设置中改用你自己的 Key。」
 - **已有配置不覆盖**：用户已保存的服务商、Key、自定义端点均保持原样；想改用免费体验可先「清空本地数据」再重新启动，或继续使用自己的 Key。
@@ -39,12 +48,12 @@
 
 ### 1. 学习 / 练习（首页 · 学习 tab）
 
-- 顶部品牌区：两行布局——`LearnHarness`（单行粗体）+ 琥珀底「非官方二创版」徽标（完整显示名同时作为品牌区无障碍描述），其下为 tagline「一步一步，把知识真正学会」；右上角账号入口固定显示「账号」，不展示可能被截断的长昵称；未配置模型时显示提示条与「去设置」入口。
-- **免费体验提示**：当前使用免费体验时，品牌区下方显示提示条「免费体验已启用（智谱 GLM，经发布者代理）· 每日有限额；可在设置中改用你自己的 Key。」（`testTag = home_free_tier_notice`）。
-- **学习**：填写学习目标（必填）+「我的基础/补充说明」（可选）；「参考已学知识要点」开关（有点要时默认开启）；开始学习。
-- **练习**：填写练习主题（可选），或从已有知识要点勾选（可多选，至少一项或填主题）；开始练习。
-- **出题设置（本次）**：学习/练习表单下的折叠区，可临时调整本次题量/难度（见「出题设置」）；不改写全局默认。
-- **最近会话**：模式徽标、更新时间、标题、教学进度（如 `进度 2/5`）或练习题目数（如 `已出 3 题`）、后台生成中提示；点击继续；右上菜单或长按可删除（二次确认，提示将同时删除该会话生成的知识要点）；空状态引导。
+- **顶部（1.5.0-preview）**：左上角小号「理阶」+ 右上角紧凑「学习 / 练习」切换；不再显示大 Logo、旧品牌标题、非官方徽标、slogan 或首页账号入口（账号入口保留在「设置 → 账号与同步」）。
+- **主区（1.5.0-preview）**：标题「你想学什么？」（练习为「你想练什么？」）+ 学习目标（必填）+「我的基础 / 补充说明（可选）」+「开始学习」；不再常驻 helper 文案，仅校验失败时显示错误。有已学知识要点时才显示「参考已学知识要点」开关（默认开启）。
+- **免费体验 / Pro 提示**：开始按钮下方一行小字（`home_free_tier_notice` 或 `home_pro_notice`）。
+- **出题设置（本次）**：开始按钮下方的折叠区（`home_quiz_*`），可临时调整本次题量/难度；不改写全局默认。
+- **最近会话**：仅在有会话时显示；标题 + 数量 + 卡片（模式/更新时间/进度/生成中）；点击继续；右上菜单或长按删除（二次确认）。无会话时不再显示空状态。
+- **练习**：填写练习主题（可选），或从已有知识要点勾选（可多选，至少一项或填主题）；无要点时不显示提示条，直接点击开始会提示填写主题。
 - 表单本地校验；错误即时提示；切换 tab 保留未提交的表单内容；旋转/进程恢复草稿。
 
 ### 2. 学习会话
@@ -439,6 +448,8 @@ learnharness-android/
 ├── docs/
 │   ├── DESIGN_DECISIONS.md         # 设计决策、实现坑与已知限制
 │   ├── FREE_TIER.md                # 默认免费体验（发布者代理、限额、隐私、验证与限制，v1.3.0 新增）
+│   ├── PRO_ANDROID.md              # 理阶 Pro（Android 客户端实现、账号/额度、隐私与测试，1.5.0-preview）
+│   ├── PREVIEW_1.5.0.md            # 1.5.0-preview 改动、临时品牌、验证与未完成项
 │   ├── REVIEW_AND_QUIZ.md          # 出题设置、FSRS-6 复习、提醒、.ics 与跨端同步
 │   ├── THIRD_PARTY_LICENSES.md     # 第三方组件许可说明
 │   ├── ACCOUNT_SYNC_ANDROID.md     # 账号/云同步/保险库实现、语义与验收清单

@@ -2,6 +2,7 @@ package com.mychen.learnharness.network
 
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.domain.BaseUrl
+import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.domain.prompt.PromptRequest
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
@@ -30,11 +31,14 @@ import java.util.concurrent.TimeUnit
  *  - 错误统一映射为中文 [ApiError]（保留 HTTP 状态与服务端摘要）；
  *  - 取消时立即 call.cancel()，阻塞读不会泄漏；
  *  - 不打印日志，不记录 API Key；请求头只在 key 非空时携带 Authorization: Bearer。
+ *  - 理阶 Pro 的 Base URL 使用独立 Pro 凭证（由 [proTokenProvider] 提供，仅对匹配的托管地址返回）；
+ *    凭证不进入 ModelSettings.apiKey，也不会发送到其他 Base URL。
  */
 class OpenAiClient(
     private val httpClient: OkHttpClient = defaultHttpClient(),
     private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO,
     private val testTimeoutMs: Long = DEFAULT_TEST_TIMEOUT_MS,
+    private val proTokenProvider: (baseUrl: String) -> String? = { null },
 ) : ChatService {
 
     override fun streamChat(settings: ModelSettings, request: PromptRequest): Flow<StreamEvent> = flow {
@@ -44,8 +48,9 @@ class OpenAiClient(
                 .url(BaseUrl.chatEndpoint(normalized.baseUrl))
                 .post(buildChatBody(normalized.model, request).toRequestBody(JSON_MEDIA_TYPE))
                 .header("Accept", "text/event-stream")
-            if (normalized.apiKey.isNotBlank()) {
-                builder.header("Authorization", "Bearer ${normalized.apiKey}")
+            val authToken = authTokenFor(normalized.baseUrl, normalized.apiKey)
+            if (authToken.isNotBlank()) {
+                builder.header("Authorization", "Bearer $authToken")
             }
             httpClient.newCall(builder.build())
         } catch (_: IllegalArgumentException) {
@@ -105,7 +110,7 @@ class OpenAiClient(
                     message = BaseUrl.validate(baseUrl) ?: "Base URL 格式不正确",
                 )
             }
-            val key = ModelSettings.normalizeApiKey(apiKey)
+            val key = authTokenFor(normalized, apiKey)
             val requestBuilder = Request.Builder()
                 .url(BaseUrl.modelsEndpoint(normalized))
                 .get()
@@ -189,6 +194,18 @@ class OpenAiClient(
             put("stream", true)
             put("messages", messages)
         }.toString()
+    }
+
+    /**
+     * 理阶 Pro 托管地址：使用独立 Pro 凭证；其他地址只使用用户配置的 apiKey。
+     * proTokenProvider 由 AppContainer 注入，并在内部校验 Base URL 与构建配置中的发布者地址一致。
+     */
+    private fun authTokenFor(baseUrl: String, apiKey: String): String {
+        if (ProTier.isProBaseUrl(baseUrl)) {
+            val proToken = runCatching { proTokenProvider(baseUrl) }.getOrNull()?.trim()
+            if (!proToken.isNullOrBlank()) return proToken
+        }
+        return ModelSettings.normalizeApiKey(apiKey)
     }
 
     companion object {

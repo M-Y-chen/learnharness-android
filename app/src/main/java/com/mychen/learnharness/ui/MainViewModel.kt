@@ -7,6 +7,9 @@ import com.mychen.learnharness.account.AccountDeps
 import com.mychen.learnharness.account.AccountManager
 import com.mychen.learnharness.account.AccountUiState
 import com.mychen.learnharness.account.CloudConversation
+import com.mychen.learnharness.account.ProApi
+import com.mychen.learnharness.account.ProManager
+import com.mychen.learnharness.account.ProUiState
 import com.mychen.learnharness.account.SyncPhase
 import com.mychen.learnharness.account.SyncUiState
 import com.mychen.learnharness.account.VaultUiState
@@ -21,6 +24,8 @@ import com.mychen.learnharness.data.model.QuestionKind
 import com.mychen.learnharness.data.model.Session
 import com.mychen.learnharness.data.model.SessionMode
 import com.mychen.learnharness.data.store.LearnRepository
+import com.mychen.learnharness.data.store.InMemoryProStore
+import com.mychen.learnharness.data.store.ProStore
 import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.domain.AnswerMessageFormatter
 import com.mychen.learnharness.domain.BaseUrl
@@ -126,6 +131,8 @@ class MainViewModel(
     private val reviewNotifier: ReviewNotifier? = null,
     /** 发布者 Supabase 项目 URL；非空且首次启动未配置服务商时自动启用「免费体验」代理。 */
     private val freeTierSupabaseUrl: String = "",
+    /** 理阶 Pro 本机凭证与回退快照存储（生产由 AppContainer 注入；测试默认内存实现）。 */
+    private val proStore: ProStore = InMemoryProStore(),
 ) : ViewModel() {
 
     val sessions: StateFlow<List<Session>> = repository.sessions
@@ -193,6 +200,28 @@ class MainViewModel(
 
     private val _emptyAccount = MutableStateFlow(AccountUiState())
     val accountState: StateFlow<AccountUiState> = accountManager?.account ?: _emptyAccount.asStateFlow()
+
+    /**
+     * 理阶 Pro 状态机（账号配置与 AccountManager 均存在时启用）。
+     * 账号登录后自动读取 Pro 状态；凭证与回退设置由 proStore 管理，不进入 ModelSettings/云同步/保险库。
+     */
+    private val proManager: ProManager? = accountManager?.let { manager ->
+        val deps = accountDeps ?: return@let null
+        ProManager(
+            auth = manager,
+            config = deps.config,
+            service = ProApi(deps.config, deps.httpClient, deps.ioDispatcher),
+            store = proStore,
+            settingsProvider = { _settings.value },
+            applySettings = { next -> applyManagedSettings(next) },
+            scope = viewModelScope,
+            ioDispatcher = deps.ioDispatcher,
+            clock = clock,
+        )
+    }
+
+    private val _emptyPro = MutableStateFlow(ProUiState(available = accountDeps?.config?.isConfigured == true))
+    val proState: StateFlow<ProUiState> = proManager?.state ?: _emptyPro.asStateFlow()
 
     private val _emptySync = MutableStateFlow(SyncUiState())
     val syncState: StateFlow<SyncUiState> = accountManager?.sync ?: _emptySync.asStateFlow()
@@ -412,6 +441,36 @@ class MainViewModel(
         }
     }
 
+    // -----------------------------------------------------------------------
+    // 理阶 Pro
+    // -----------------------------------------------------------------------
+
+    fun refreshPro() {
+        proManager?.refresh()
+    }
+
+    fun redeemPro(code: String) {
+        proManager?.redeem(code)
+    }
+
+    fun useProModel() {
+        proManager?.usePro()
+    }
+
+    fun stopProModel() {
+        proManager?.stopPro()
+    }
+
+    /** 应用 Pro 或回退设置：保存、更新状态、清测试结果，并触发账号设置同步（设置记录不含 API Key/Pro 凭证）。 */
+    private fun applyManagedSettings(next: ModelSettings) {
+        settingsStorage.save(next)
+        _settings.value = next
+        testJob?.cancel()
+        testJob = null
+        _connectionTest.value = ConnectionTestState.Idle
+        accountManager?.onLocalSettingsSaved()
+    }
+
     /** 用户在设置页修改了 Base URL / API Key 时清掉旧的测试结果（并取消进行中的测试）。 */
     fun clearConnectionTest() {
         testJob?.cancel()
@@ -438,6 +497,7 @@ class MainViewModel(
             }
             _settings.value = ModelSettings()
             _review.value = ReviewUiState()
+            proManager?.reset()
             withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
             // 清空本地数据同时解除本机账号绑定、token 与保险库本地信封；不删除云端数据（重新登录可恢复）。
             accountManager?.onLocalDataCleared()
@@ -957,6 +1017,7 @@ class MainViewModel(
         runCatching { reviewStore?.clearAll() }
         runCatching { reminderScheduling?.scheduleAll() }
         _settings.value = ModelSettings()
+        proManager?.reset()
         _selectedNoteIds.value = emptyList()
     }
 
@@ -1613,6 +1674,7 @@ class MainViewModel(
         private val reminderScheduling: ReviewReminderScheduling? = null,
         private val reviewNotifier: ReviewNotifier? = null,
         private val freeTierSupabaseUrl: String = "",
+        private val proStore: ProStore = InMemoryProStore(),
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
@@ -1628,6 +1690,7 @@ class MainViewModel(
                     reminderScheduling = reminderScheduling,
                     reviewNotifier = reviewNotifier,
                     freeTierSupabaseUrl = freeTierSupabaseUrl,
+                    proStore = proStore,
                 ) as T
             }
             throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")

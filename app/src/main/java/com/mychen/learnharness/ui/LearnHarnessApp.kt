@@ -46,6 +46,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.ui.screens.AccountScreen
 import com.mychen.learnharness.ui.screens.ChatScreen
 import com.mychen.learnharness.ui.screens.HomeScreen
@@ -87,6 +88,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     val selectedNoteIds by viewModel.selectedNoteIds.collectAsStateWithLifecycle()
     val voiceState by viewModel.voiceState.collectAsStateWithLifecycle()
     val account by viewModel.accountState.collectAsStateWithLifecycle()
+    val pro by viewModel.proState.collectAsStateWithLifecycle()
     val syncState by viewModel.syncState.collectAsStateWithLifecycle()
     val vaultState by viewModel.vaultState.collectAsStateWithLifecycle()
     val cloudConversations by viewModel.cloudConversations.collectAsStateWithLifecycle()
@@ -100,6 +102,13 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     // 仅设置 currentTabName 不够（已在复习 tab 的设置子页或进程重建恢复该子页时不会变化）。
     var reviewOpenRequest by rememberSaveable { mutableStateOf(0) }
     val snackbarHostState = remember { SnackbarHostState() }
+
+    // 进入设置页且已登录时刷新一次 Pro 状态（额度/有效期）；未登录时不主动请求。
+    LaunchedEffect(currentTabName, account.signedIn) {
+        if (MainTab.fromName(currentTabName) == MainTab.SETTINGS && account.signedIn) {
+            viewModel.refreshPro()
+        }
+    }
 
     LaunchedEffect(viewModel) {
         viewModel.events.collect { message ->
@@ -253,6 +262,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                         notes = notes,
                         configured = settings.isConfigured,
                         usingFreeTier = com.mychen.learnharness.domain.FreeTier.isFree(settings),
+                        usingProTier = ProTier.isPro(settings),
                         generatingSessionId = generation.sessionId.takeIf { generation.isGenerating },
                         quizDefaults = review.settings.quiz,
                         overrides = review.settings.overrides,
@@ -404,6 +414,11 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                         onSaveReviewSettings = { draft -> viewModel.updateReviewSettings(draft) },
                         onTestReviewNotification = { viewModel.sendTestReviewNotification() },
                         onRescheduleReviewReminders = { viewModel.rescheduleReviewReminders() },
+                        proState = pro,
+                        onRefreshPro = { viewModel.refreshPro() },
+                        onRedeemPro = { code -> viewModel.redeemPro(code) },
+                        onUsePro = { viewModel.useProModel() },
+                        onStopPro = { viewModel.stopProModel() },
                     )
                 }
             }

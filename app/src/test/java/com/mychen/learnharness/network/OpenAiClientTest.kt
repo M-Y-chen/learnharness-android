@@ -471,4 +471,73 @@ class OpenAiClientTest {
         assertEquals(listOf("ok"), contentTexts(events))
         assertEquals("/v1/chat/completions", server.takeRequest().path)
     }
+
+    // -----------------------------------------------------------------------
+    // 理阶 Pro：独立 Pro 凭证注入（不读取/不修改 ModelSettings.apiKey）
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `pro managed base url uses injected pro token for chat and models`() = runBlocking {
+        val proBase = server.url("/functions/v1/pro-llm/v1").toString().trimEnd('/')
+        val http = OkHttpClient.Builder()
+            .connectTimeout(3, TimeUnit.SECONDS)
+            .readTimeout(5, TimeUnit.SECONDS)
+            .writeTimeout(3, TimeUnit.SECONDS)
+            .build()
+        val proClient = OpenAiClient(
+            httpClient = http,
+            ioDispatcher = Dispatchers.IO,
+            testTimeoutMs = 2_000,
+            proTokenProvider = { baseUrl -> if (baseUrl == proBase) "ljpro_injected_token" else null },
+        )
+        val proSettings = ModelSettings(
+            provider = ProviderPreset.CUSTOM,
+            baseUrl = proBase,
+            model = "deepseek-v4-pro",
+            apiKey = "",
+        )
+        enqueueSse("""{"choices":[{"delta":{"content":"Pro 回复"},"finish_reason":"stop"}]}""")
+        server.enqueue(MockResponse().setResponseCode(200).setBody("""{"data":[{"id":"deepseek-v4-pro"}]}"""))
+
+        val events = proClient.streamChat(proSettings, promptRequest()).toList()
+        assertEquals(listOf("Pro 回复"), contentTexts(events))
+        val chatRequest = server.takeRequest()
+        assertEquals("POST", chatRequest.method)
+        assertEquals("/functions/v1/pro-llm/v1/chat/completions", chatRequest.path)
+        assertEquals("Bearer ljpro_injected_token", chatRequest.getHeader("Authorization"))
+        val rawBody = chatRequest.body.readUtf8()
+        assertEquals("deepseek-v4-pro", json.parseToJsonElement(rawBody).jsonObject["model"]!!.jsonPrimitive.content)
+        assertFalse("Pro token must not leak into the request body", rawBody.contains("ljpro_injected_token"))
+
+        val testResult = proClient.testConnection(proBase, "")
+        assertTrue(testResult.success)
+        val modelsRequest = server.takeRequest()
+        assertEquals("/functions/v1/pro-llm/v1/models", modelsRequest.path)
+        assertEquals("Bearer ljpro_injected_token", modelsRequest.getHeader("Authorization"))
+    }
+
+    @Test
+    fun `pro token provider is never consulted for non-managed base urls`() = runBlocking {
+        enqueueSse("""{"choices":[{"delta":{"content":"普通"},"finish_reason":"stop"}]}""")
+        val http = OkHttpClient.Builder()
+            .connectTimeout(3, TimeUnit.SECONDS)
+            .readTimeout(5, TimeUnit.SECONDS)
+            .writeTimeout(3, TimeUnit.SECONDS)
+            .build()
+        var providerCalls = 0
+        val byokClient = OpenAiClient(
+            httpClient = http,
+            ioDispatcher = Dispatchers.IO,
+            testTimeoutMs = 2_000,
+            proTokenProvider = {
+                providerCalls++
+                "ljpro_should_not_be_used"
+            },
+        )
+
+        val events = byokClient.streamChat(settings(apiKey = "sk-byok"), promptRequest()).toList()
+        assertEquals(listOf("普通"), contentTexts(events))
+        assertEquals("Bearer sk-byok", server.takeRequest().getHeader("Authorization"))
+        assertEquals(0, providerCalls)
+    }
 }

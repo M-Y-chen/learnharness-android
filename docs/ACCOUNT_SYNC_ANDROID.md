@@ -1,6 +1,8 @@
-# 账号、云同步与端到端保险库（LearnHarness 非官方二创版 · Android 实现说明）
+# 账号、云同步与端到端保险库（理阶 / 基于 LearnHarness 的非官方社区中文二创版 · Android 实现说明）
 
 本文说明「LearnHarness 非官方二创版」（Android）的可选账号/云同步与 API Key 端到端加密保险库（vault）的实现、配置、数据语义与验证边界。本二创版恢复上游显示名与图标，但技术身份不变：applicationId `com.mychen.qingxue`、`qingxue_*` 本机存储名、数据目录 `learnharness-data` 等均为技术标识，不是产品显示名；账号/同步契约不变。跨端契约以项目后端的 `docs/account-sync-architecture.md`、`supabase/schema.sql`、`tests/fixtures/account-vault-vectors.json` 为准；安卓实现遵循该契约（同步集合见 §3；**不读取**桌面原生 `desktop.chat`/`desktop.settings`/`desktop.graph`，但 `shared.review_item` 中包含桌面来源的复习条目；不引入 Supabase SDK）。v1.2.0 的出题设置、FSRS-6 复习、提醒与跨端复习同步细节见 [docs/REVIEW_AND_QUIZ.md](REVIEW_AND_QUIZ.md)。
+
+> **1.5.0-preview 更新（未正式发布）**：显示名临时启用「理阶」（旧文中的“恢复上游显示名与图标”已过时）；新增独立本机存储 `qingxue_pro` 保存 Pro 凭证与启用 Pro 前的模型设置回退快照，**不参与** `android.settings` 云同步与 API Key 保险库（`account.secrets`）。退出登录/会话失效/清空本地数据/换号时清除 Pro 凭证并回退 Pro 设置；账号/同步契约本身不变。详见 [docs/PRO_ANDROID.md](PRO_ANDROID.md)。
 
 ## 1. 配置（可选功能）
 

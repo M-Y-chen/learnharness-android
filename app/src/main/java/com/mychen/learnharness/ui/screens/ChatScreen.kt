@@ -962,13 +962,14 @@ private fun AssistantAvatar() {
         modifier = Modifier
             .size(26.dp)
             .clip(CircleShape)
-            .background(colors.primary),
+            .background(colors.primary)
+            .semantics { contentDescription = "理阶 AI 助手" },
         contentAlignment = Alignment.Center,
     ) {
         Text(
-            text = "LH",
+            text = "理",
             color = colors.onPrimary,
-            fontSize = 12.sp,
+            fontSize = 13.sp,
             fontWeight = FontWeight.Bold,
         )
     }

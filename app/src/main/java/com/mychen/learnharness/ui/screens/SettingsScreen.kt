@@ -69,15 +69,18 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mychen.learnharness.BuildConfig
 import com.mychen.learnharness.R
+import com.mychen.learnharness.account.ProUiState
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.domain.BaseUrl
 import com.mychen.learnharness.domain.FreeTier
+import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.SettingsValidator
 import com.mychen.learnharness.review.ReviewSettings
 import com.mychen.learnharness.ui.ConnectionTestState
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.InfoBanner
+import com.mychen.learnharness.ui.components.ProSection
 import com.mychen.learnharness.ui.components.ReviewPermissionsSection
 import com.mychen.learnharness.ui.components.ReviewSettingsEditor
 import com.mychen.learnharness.ui.theme.LocalLearnColors
@@ -85,7 +88,7 @@ import com.mychen.learnharness.ui.theme.LocalLearnColors
 private const val UPSTREAM_URL = "https://github.com/amosblomqvist/learnharness"
 
 /**
- * 设置页：模型服务预设 / Base URL / 模型 / API Key / 测试连接 / 保存校验；
+ * 设置页：理阶 Pro 账号/额度/兑换码、模型服务预设 / Base URL / 模型 / API Key / 测试连接 / 保存校验；
  * 关于（版本、原创品牌与图标、非官方社区二创与上游致谢声明、本项目/上游源码链接、技术标识说明、AGPL-3.0、第三方许可、隐私说明）；清空本地数据（二次确认）。
  */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -108,6 +111,12 @@ fun SettingsScreen(
     onTestReviewNotification: (() -> Boolean)? = null,
     /** 通知/精确闹钟权限授予或从系统设置返回后重排提醒（调用 ViewModel.rescheduleReviewReminders）。 */
     onRescheduleReviewReminders: () -> Unit = {},
+    /** 理阶 Pro 状态与操作（账号登录后由 MainViewModel/ProManager 提供；默认值保持既有测试/调用兼容）。 */
+    proState: ProUiState = ProUiState(),
+    onRefreshPro: () -> Unit = {},
+    onRedeemPro: (String) -> Unit = {},
+    onUsePro: () -> Unit = {},
+    onStopPro: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -131,6 +140,8 @@ fun SettingsScreen(
 
     val provider = ProviderPreset.fromName(providerName)
     val freeDraft = provider == ProviderPreset.CUSTOM && FreeTier.isFreeBaseUrl(baseUrl)
+    val proDraft = provider == ProviderPreset.CUSTOM && ProTier.isProBaseUrl(baseUrl)
+    val usingProApplied = ProTier.isPro(settings)
     val appliedKey = buildString {
         append(settings.provider.name).append('|').append(settings.baseUrl).append('|')
             .append(settings.model).append('|').append(settings.apiKey).append('|')
@@ -219,6 +230,18 @@ fun SettingsScreen(
                 .padding(horizontal = 20.dp)
                 .padding(top = 6.dp, bottom = 30.dp),
         ) {
+            // ---------------- 理阶 Pro ----------------
+            ProSection(
+                proState = proState,
+                usingPro = usingProApplied,
+                onOpenAccount = onOpenAccount,
+                onRefresh = onRefreshPro,
+                onRedeem = onRedeemPro,
+                onUsePro = onUsePro,
+                onStopPro = onStopPro,
+            )
+            Spacer(Modifier.height(20.dp))
+
             // ---------------- 模型服务 ----------------
             Text(
                 text = "模型服务",
@@ -227,10 +250,10 @@ fun SettingsScreen(
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                text = if (freeDraft) {
-                    "当前使用免费体验（智谱 GLM）：请求会经发布者代理转发给模型提供方，受每日限额约束；代理不保存对话内容。可在下方改用你自己的服务商与 Key。"
-                } else {
-                    "所有请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口）。发布者代理仅在「免费体验」开启时参与转发。"
+                text = when {
+                    proDraft -> "当前使用理阶 Pro（DeepSeek ${ProTier.MODEL}）：请求会经发布者代理转发给 DeepSeek，并记录 token 用量用于额度统计（不保存对话正文）。可在上方「理阶 Pro」查看额度或切回原设置。"
+                    freeDraft -> "当前使用免费体验（智谱 GLM）：请求会经发布者代理转发给模型提供方，受每日限额约束；代理不保存对话内容。可在下方改用你自己的服务商与 Key。"
+                    else -> "所有请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口）。发布者代理仅在「免费体验」「理阶 Pro」开启时参与转发。"
                 },
                 style = MaterialTheme.typography.bodySmall,
                 color = colors.onSurfaceVariant,
@@ -259,7 +282,11 @@ fun SettingsScreen(
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Text(
-                            text = if (freeDraft) "免费体验（发布者代理）" else provider.label,
+                            text = when {
+                                proDraft -> "理阶 Pro（发布者代理）"
+                                freeDraft -> "免费体验（发布者代理）"
+                                else -> provider.label
+                            },
                             style = MaterialTheme.typography.bodyLarge,
                             color = colors.onSurface,
                             modifier = Modifier.weight(1f),
@@ -393,44 +420,53 @@ fun SettingsScreen(
             }
 
             Spacer(Modifier.height(14.dp))
-            OutlinedTextField(
-                value = apiKey,
-                onValueChange = {
-                    apiKey = it
-                    apiKeyError = ""
-                    onClearTestResult()
-                },
-                modifier = Modifier.fillMaxWidth().testTag("settings_api_key"),
-                label = { Text("API Key") },
-                placeholder = {
-                    Text(
-                        when {
-                            freeDraft -> "免费体验无需填写 API Key（由发布者代理）"
-                            provider.isCustom -> "本地免鉴权服务可留空"
-                            else -> "粘贴你的 API Key"
-                        },
-                    )
-                },
-                isError = apiKeyError.isNotEmpty(),
-                supportingText = {
-                    Text(apiKeyError.ifEmpty { "仅保存在本机应用私有存储，不写入日志，也不会随备份上传" })
-                },
-                singleLine = true,
-                shape = RoundedCornerShape(14.dp),
-                visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
-                trailingIcon = {
-                    TextButton(
-                        onClick = { showKey = !showKey },
-                        modifier = Modifier.testTag("settings_toggle_key"),
-                    ) {
-                        Text(if (showKey) "隐藏" else "显示")
-                    }
-                },
-                keyboardOptions = KeyboardOptions(
-                    keyboardType = KeyboardType.Password,
-                    imeAction = ImeAction.Done,
-                ),
-            )
+            if (proDraft) {
+                Text(
+                    text = "Pro 凭证由账号管理，无需填写 API Key；当前模型为 ${ProTier.MODEL}。",
+                    modifier = Modifier.testTag("settings_pro_api_note"),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+            } else {
+                OutlinedTextField(
+                    value = apiKey,
+                    onValueChange = {
+                        apiKey = it
+                        apiKeyError = ""
+                        onClearTestResult()
+                    },
+                    modifier = Modifier.fillMaxWidth().testTag("settings_api_key"),
+                    label = { Text("API Key") },
+                    placeholder = {
+                        Text(
+                            when {
+                                freeDraft -> "免费体验无需填写 API Key（由发布者代理）"
+                                provider.isCustom -> "本地免鉴权服务可留空"
+                                else -> "粘贴你的 API Key"
+                            },
+                        )
+                    },
+                    isError = apiKeyError.isNotEmpty(),
+                    supportingText = {
+                        Text(apiKeyError.ifEmpty { "仅保存在本机应用私有存储，不写入日志，也不会随备份上传" })
+                    },
+                    singleLine = true,
+                    shape = RoundedCornerShape(14.dp),
+                    visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
+                    trailingIcon = {
+                        TextButton(
+                            onClick = { showKey = !showKey },
+                            modifier = Modifier.testTag("settings_toggle_key"),
+                        ) {
+                            Text(if (showKey) "隐藏" else "显示")
+                        }
+                    },
+                    keyboardOptions = KeyboardOptions(
+                        keyboardType = KeyboardType.Password,
+                        imeAction = ImeAction.Done,
+                    ),
+                )
+            }
 
             Spacer(Modifier.height(16.dp))
             Text(
@@ -703,6 +739,7 @@ fun SettingsScreen(
                     PrivacyBullet("应用内语音使用 DeepSeek 云端识别：录音会先上传到 DeepSeek 云端转写（按量计费，受 DeepSeek 服务条款与隐私政策约束）；应用不把录音写入磁盘或日志、不保留音频，识别结果只写入输入框草稿、不会自动发送。不配置 DeepSeek 语音 Key 时不会录音，可继续使用系统输入法的语音输入（由输入法处理）。")
                     PrivacyBullet("安卓版不提供应用内本地语音识别（无 SenseVoice 等本地模型）；系统输入法语音与 DeepSeek 云端语音均为可选方式，不会自动替代系统输入法。")
                     PrivacyBullet("对话内容会发送给你配置的模型服务商，其数据处理方式受该服务商的隐私政策约束。使用免费体验时，内容会经发布者代理转发给智谱 GLM，适用智谱的条款与隐私政策；代理本身不保存对话内容。")
+                    PrivacyBullet("使用理阶 Pro 时，对话内容会经发布者托管的 Pro 代理转发给 DeepSeek（模型 deepseek-v4-pro），适用 DeepSeek 的条款与隐私政策；Pro 代理会记录每次请求的 token 用量（含输入、缓存命中、输出与推理 token）用于额度统计与计费核对，不保存对话正文。Pro 凭证只保存在本机应用私有存储，不进入设置云同步与 API Key 保险库。")
                 }
             }
 

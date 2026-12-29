@@ -1,6 +1,8 @@
 # 免费体验模型（Android，发布者代理）
 
 > 版本：Android 1.3.0（2026-12-29）· 桌面端同源实现见 [桌面端 free-tier 文档](https://github.com/M-Y-chen/learnharness/blob/main/docs/free-tier.md)。
+>
+> **1.5.0-preview 更新（未正式发布）**：免费体验代理、模型与限额（50/150/1000）**未改动**；首页提示压缩为开始按钮下方一行小字「免费体验 · 智谱 GLM（经发布者代理，每日限额）」。新增需要登录账号的 **理阶 Pro**（DeepSeek `deepseek-v4-pro`，发布者 Pro 代理，内测兑换码）——Pro 生效时首页改为显示 Pro 提示，额度/切回/隐私见 [docs/PRO_ANDROID.md](PRO_ANDROID.md)。下文描述 1.3.0 的旧首页提示条与设置页文案，其余语义仍适用。
 
 ## 用户行为
 

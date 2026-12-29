@@ -113,6 +113,8 @@ fun HomeScreen(
     onStartPracticeWithOverrides: ((topic: String, noteIds: List<String>, overrides: StudyOverrides?) -> Boolean)? = null,
     /** 当前是否使用发布者代理的「免费体验」模型；用于首页透明提示与限额说明。 */
     usingFreeTier: Boolean = false,
+    /** 当前是否使用理阶 Pro（发布者托管的 deepseek-v4-pro）；用于首页一行小字提示。 */
+    usingProTier: Boolean = false,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -335,7 +337,10 @@ fun HomeScreen(
                     Spacer(Modifier.width(6.dp))
                     Text("开始学习", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                 }
-                if (configured && usingFreeTier) {
+                if (configured && usingProTier) {
+                    Spacer(Modifier.height(10.dp))
+                    ProNotice()
+                } else if (configured && usingFreeTier) {
                     Spacer(Modifier.height(10.dp))
                     FreeTierNotice()
                 }
@@ -479,7 +484,10 @@ fun HomeScreen(
                     Spacer(Modifier.width(6.dp))
                     Text("开始练习", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                 }
-                if (configured && usingFreeTier) {
+                if (configured && usingProTier) {
+                    Spacer(Modifier.height(10.dp))
+                    ProNotice()
+                } else if (configured && usingFreeTier) {
                     Spacer(Modifier.height(10.dp))
                     FreeTierNotice()
                 }
@@ -591,6 +599,29 @@ private fun FreeTierNotice() {
         Spacer(Modifier.width(6.dp))
         Text(
             text = "免费体验 · 智谱 GLM（经发布者代理，每日限额）",
+            style = MaterialTheme.typography.bodySmall,
+            color = colors.onSurfaceVariant,
+        )
+    }
+}
+
+/** 理阶 Pro 披露：与免费体验一样只占开始按钮下方一行；额度/有效期/切回入口在设置页。 */
+@Composable
+private fun ProNotice() {
+    val colors = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier.fillMaxWidth().testTag("home_pro_notice"),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = Icons.Default.Info,
+            contentDescription = null,
+            modifier = Modifier.size(14.dp),
+            tint = colors.onSurfaceVariant,
+        )
+        Spacer(Modifier.width(6.dp))
+        Text(
+            text = "理阶 Pro · deepseek-v4-pro（经发布者代理）",
             style = MaterialTheme.typography.bodySmall,
             color = colors.onSurfaceVariant,
         )

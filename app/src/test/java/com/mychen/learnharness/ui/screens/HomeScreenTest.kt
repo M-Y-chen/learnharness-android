@@ -59,6 +59,7 @@ class HomeScreenTest {
         learningResult: Boolean = true,
         practiceResult: Boolean = true,
         usingFreeTier: Boolean = false,
+        usingProTier: Boolean = false,
     ) {
         composeRule.setContent {
             LearnHarnessTheme(darkTheme = false) {
@@ -79,6 +80,7 @@ class HomeScreenTest {
                     onDeleteSession = { deletedSession = it },
                     onOpenSettings = { settingsOpened++ },
                     usingFreeTier = usingFreeTier,
+                    usingProTier = usingProTier,
                 )
             }
         }
@@ -121,6 +123,16 @@ class HomeScreenTest {
 
         composeRule.onNodeWithTag("home_free_tier_notice").performScrollTo().assertExists()
         composeRule.onNodeWithText("经发布者代理，每日限额", substring = true).assertExists()
+        composeRule.onNodeWithText("你想学什么？").assertExists()
+    }
+
+    @Test
+    fun `pro notice replaces free notice when using pro model`() {
+        setHome(configured = true, usingFreeTier = true, usingProTier = true)
+
+        composeRule.onNodeWithTag("home_pro_notice").performScrollTo().assertExists()
+        composeRule.onNodeWithTag("home_free_tier_notice").assertDoesNotExist()
+        composeRule.onNodeWithText("deepseek-v4-pro", substring = true).assertExists()
         composeRule.onNodeWithText("你想学什么？").assertExists()
     }
 
