@@ -2,23 +2,25 @@
 
 > 一步一步，把知识真正学会。
 
-「LearnHarness 非官方二创版」是一个**本地优先、无遥测**的安卓学习应用：你配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点），输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；支持按知识点配置**出题设置**（题量与难度），并按 **FSRS-6** 排期进行**复习**（日历/时钟、本地通知提醒、`.ics` 导出）；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**（复习队列与出题设置随账号跨端同步）、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
+「LearnHarness 非官方二创版」是一个**本地优先、无遥测**的安卓学习应用：**新安装默认启用发布者提供的「免费体验」模型（智谱 GLM-4.5-Flash，无需填写 API Key；经发布者 Supabase 代理转发，按设备/IP/全局每日限额）**；也可配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点）。输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；支持按知识点配置**出题设置**（题量与难度），并按 **FSRS-6** 排期进行**复习**（日历/时钟、本地通知提醒、`.ics` 导出）；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**（复习队列与出题设置随账号跨端同步）、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
 
 - **显示名**：LearnHarness 非官方二创版（应用 label、首页、设置/关于与发布标题统一使用）
 - **官网**：<https://m-y-chen.github.io/>（产品介绍、界面预览、下载与账号注册/登录；与 App 账号互通）
-- **版本**：1.2.0（versionCode 3；v1.1.0 为 versionCode 2 的历史版本）
-- **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0 安装/数据，1.2.0 在同一 applicationId 上覆盖升级，并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
+- **版本**：1.3.0（versionCode 4；v1.2.0 为 versionCode 3 的历史版本，v1.1.0 为 versionCode 2）
+- **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0/v1.2.0 安装/数据，1.3.0 在同一 applicationId 上覆盖升级，并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
 - **系统要求**：Android 8.0+（minSdk 26）；compileSdk / targetSdk 36
 - **许可**：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
-- **可选云服务**：账号/云同步需你或发布者自建 Supabase 项目（`SUPABASE_URL` + anon/publishable key）；未配置时账号功能显示「未配置」，本地功能全部照常。应用内语音需 DeepSeek Key。详见 [账号、云同步与保险库说明](docs/ACCOUNT_SYNC_ANDROID.md)。
+- **可选云服务与默认免费体验**：账号/云同步需你或发布者自建 Supabase 项目（`SUPABASE_URL` + anon/publishable key）；未配置时账号功能显示「未配置」，本地功能全部照常。应用内语音需 DeepSeek Key。详见 [账号、云同步与保险库说明](docs/ACCOUNT_SYNC_ANDROID.md)。**免费体验**是发布者自费提供的默认限免额度（非上游官方服务、不承诺 SLA）：正式发布包在构建时包含发布者 Supabase 项目 URL，新安装/从未保存过设置时自动启用；上游 Key 不在客户端；代理不保存对话正文，但智谱会收到完整上下文。详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。
 - **性质**：**非官方社区中文二创版**。本二创版基于 Amos Blomqvist 的 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）独立实现，与上游项目没有隶属关系，也未获得其背书；上游 LearnHarness 的名称、图标与官方发布归其作者所有。本二创版不是上游官方发布。
 - **图标**：恢复上游原版 LearnHarness 图标 + 「非官方」角标，以明确区分于上游官方应用；启动页底色同步为与图标一致的深色 `#141414`。官方发布请以 Amos Blomqvist 的上游仓库/渠道为准。
 
-> 这是社区第三方安卓客户端，不是上游官方 App。本仓库不包含遥测、广告、自动更新或通用的数据导入/导出（复习计划的 `.ics` 快照导出除外）；账号与云同步为可选功能，只在你主动登录后连接你/发布者自建的 Supabase 项目（本项目本身不运营任何服务器）。
+> 这是社区第三方安卓客户端，不是上游官方 App。本仓库不包含遥测、广告、自动更新或通用的数据导入/导出（复习计划的 `.ics` 快照导出除外）；账号与云同步为可选功能，只在你主动登录后连接你/发布者自建的 Supabase 项目。**免费体验（默认启用，可随时在设置中改用你自己的 Key）会经发布者托管的 Supabase Edge Function `free-llm` 代理转发给智谱 GLM-4.5-Flash**；代理不保存对话内容，且不要求登录。
 >
-> **名称与技术标识（保留不变）**：本二创版撤销了此前「轻学 Qingxue」显示名，恢复上游名称与图标；但为保留现有 v1.1.0 安装数据并与 1.0.0 独立共存，技术身份保持不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、SharedPreferences `qingxue_settings` / `qingxue_account` / `qingxue_vault` / `qingxue_sync_meta`、数据目录 `filesDir/learnharness-data/`、旧测试账号前缀 `qx-*` 均保留。以上是技术标识/测试数据，不是产品显示名，也不表示本二创版重新使用「轻学/Qingxue」作为品牌；历史 E2E 账号 A/C 与 `qx-e2e-...@example.com` 等测试账号同样只是测试数据，无需随显示名更改。1.2.0 新增的复习状态在 `filesDir/learnharness-data/review/state.json`，提醒调度标记使用 SharedPreferences `review_reminder_local`（仅存「今天是否已提醒」与已调度的稍后条目，不参与同步与备份）。
+> **名称与技术标识（保留不变）**：本二创版撤销了此前「轻学 Qingxue」显示名，恢复上游名称与图标；但为保留现有 v1.1.0 安装数据并与 1.0.0 独立共存，技术身份保持不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、SharedPreferences `qingxue_settings` / `qingxue_account` / `qingxue_vault` / `qingxue_sync_meta`、数据目录 `filesDir/learnharness-data/`、旧测试账号前缀 `qx-*` 均保留。以上是技术标识/测试数据，不是产品显示名，也不表示本二创版重新使用「轻学/Qingxue」作为品牌；历史 E2E 账号 A/C 与 `qx-e2e-...@example.com` 等测试账号同样只是测试数据，无需随显示名更改。1.2.0 新增的复习状态在 `filesDir/learnharness-data/review/state.json`，提醒调度标记使用 SharedPreferences `review_reminder_local`（仅存「今天是否已提醒」与已调度的稍后条目，不参与同步与备份）。1.3.0 的免费体验不改变这些标识：仅在 `savedAt == 0`（从未保存过设置）且构建包含发布者 Supabase URL 时，才会把 `provider=CUSTOM`、带随机安装 ID 的代理 Base URL、模型 `glm-4.5-flash`、空 API Key 写入既有 `qingxue_settings` 并设置 `savedAt`；已有设置不覆盖。
 >
 > **与 1.0.0 的关系**：旧版 1.0.0（`com.mychen.learnharness`，显示名「轻学 LearnHarness」）与本二创版（`com.mychen.qingxue`）的 applicationId 不同，**本机数据不会自动迁移**；两者可共存，卸载旧版会删除其数据；如需保留旧数据请在卸载前自行备份。本期不提供数据导入/导出（仅复习计划 `.ics` 快照导出）。
+>
+> **1.3.0 新增**：默认「免费体验」模型（无需登录、无需填写 API Key；智谱 GLM-4.5-Flash，经发布者 Supabase Edge Function 代理转发）；每设备 50 次 / 每 IP 150 次 / 全局 1000 次模型请求/天（北京时间；可在服务端调整），超额返回 429 并提示改用自带 Key；代理不保存对话正文；首页提示与设置页隐私说明已更新；已有自己的服务商/Key 不受影响。详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。
 >
 > **1.2.0 新增**：出题设置（全局默认 + 单知识点覆盖 + 本次会话覆盖）、FSRS-6 复习队列与会话、每日提醒/稍后/明天再提醒、`.ics` 导出，以及 `shared.review_item` / `shared.review_settings` 跨端同步；既有 applicationId、`namespace`、本机存储、同步集合与协议保持兼容（新增集合复用现有 `sync_records`/RLS/RPC，无需 Supabase SQL 迁移）。详见 [docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md)；真实限制与验证范围见本文件「已知限制」与「本机验证结果」。
 
@@ -26,9 +28,19 @@
 
 ## 功能一览
 
+### 0. 免费体验（默认启用）
+
+- **何时启用**：新安装 / 从未保存过设置（`savedAt == 0`）且安装包构建时包含发布者 Supabase 项目 URL → 首次启动自动写入「免费体验」配置：服务商 `CUSTOM`、Base URL 为带随机安装 ID 的发布者代理地址、模型 `glm-4.5-flash`、API Key 为空。无需登录、无需填写 Key；首页提示「免费体验已启用（智谱 GLM，经发布者代理）· 每日有限额；可在设置中改用你自己的 Key。」
+- **已有配置不覆盖**：用户已保存的服务商、Key、自定义端点均保持原样；想改用免费体验可先「清空本地数据」再重新启动，或继续使用自己的 Key。
+- **用户可见**：设置页服务商显示「免费体验（发布者代理）」，API Key 占位提示「免费体验无需填写 API Key（由发布者代理）」；仍可正常切换到 DeepSeek/通义/Kimi/智谱/OpenAI/自定义等服务商并填写自己的 Key。
+- **限额**：每设备 50 次 / 每 IP 150 次 / 全局 1000 次模型请求/天（北京时间；服务端可调）；一次工具循环内的每次模型请求都计数；超额时返回 429，界面会展示服务端提示「今日免费体验额度已用完…请在设置中配置自己的 API Key」。
+- **数据边界**：免费体验的请求经发布者 Supabase Edge Function `free-llm` 转发给智谱 GLM；代理不保存对话正文，但上游会收到完整上下文；不要发送敏感信息。首页与设置页隐私说明已明确告知。
+- **不承诺 SLA**：上游模型、限额与可用性由发布者与智谱政策决定；免费模型的质量/工具遵循度弱于顶级付费模型；额度用尽或不可用时可改用自己的 Key。实现与限制详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。
+
 ### 1. 学习 / 练习（首页 · 学习 tab）
 
 - 顶部品牌区：两行布局——`LearnHarness`（单行粗体）+ 琥珀底「非官方二创版」徽标（完整显示名同时作为品牌区无障碍描述），其下为 tagline「一步一步，把知识真正学会」；右上角账号入口固定显示「账号」，不展示可能被截断的长昵称；未配置模型时显示提示条与「去设置」入口。
+- **免费体验提示**：当前使用免费体验时，品牌区下方显示提示条「免费体验已启用（智谱 GLM，经发布者代理）· 每日有限额；可在设置中改用你自己的 Key。」（`testTag = home_free_tier_notice`）。
 - **学习**：填写学习目标（必填）+「我的基础/补充说明」（可选）；「参考已学知识要点」开关（有点要时默认开启）；开始学习。
 - **练习**：填写练习主题（可选），或从已有知识要点勾选（可多选，至少一项或填主题）；开始练习。
 - **出题设置（本次）**：学习/练习表单下的折叠区，可临时调整本次题量/难度（见「出题设置」）；不改写全局默认。
@@ -107,6 +119,7 @@
 
 ### 8. 设置与关于（设置 tab）
 
+- **免费体验（默认）**：新安装显示「免费体验（发布者代理）」，API Key 可留空；顶部说明写明请求经发布者代理转发给智谱、每日限额且代理不保存对话正文；可在服务商下拉中选择其他预设/自定义并填写自己的 Key 覆盖。切回自己的服务商后，首页免费体验提示消失。
 - 模型服务预设：**DeepSeek、通义千问、Kimi / 月之暗面、智谱 GLM、硅基流动、OpenAI、自定义**；选择后自动填 Base URL 与常用模型建议（建议模型可点击填入，模型名可手动编辑）。
 - Base URL、模型名、API Key（默认密码掩码，可切换显示/隐藏）。
 - **DeepSeek 语音识别（可选）**：独立「DeepSeek 语音识别 Key」输入框（同样默认掩码、可切换显示/隐藏）；说明「云端识别、录音会上传 DeepSeek、按量计费、不配置可用系统输入法语音；当前模型为 DeepSeek 时复用上方 API Key」。页面明确不提供本地识别、不自动替代系统输入法。
@@ -120,6 +133,7 @@
 ### 9. 模型请求
 
 - OpenAI 兼容 `POST {base}/chat/completions`，`stream=true`；请求体只含 `model`、`stream`、`messages`。
+- **免费体验时**：`base` 为发布者代理地址 `https://<发布者 Supabase 项目>/functions/v1/free-llm/v1/dev/<32 位随机安装 ID>`（`/chat/completions` 与 `/models`），不带 `Authorization`；`model` 固定 `glm-4.5-flash`，服务端强制映射到其配置的上游模型（当前智谱 GLM-4.5-Flash）；响应为 OpenAI 兼容 SSE（含 `reasoning_content`），响应头带 `x-lh-free-{device,ip,global}-remaining` 配额余量（当前客户端不展示）。代理由 Supabase Edge Function 实现，超时/限额/上游故障会以 429/5xx/流内错误展示中文提示；429 时提示改用自带 Key。
 - SSE 解析：`data:` 行、多行 `data`、注释/keep-alive、`event:`/`id:`/`retry:`、`[DONE]`、`choices[0].delta.content`、`reasoning_content`（兼容 `reasoning` 别名）、`finish_reason`、usage-only 帧、缺失 usage、流内错误事件；兼容偶发**非流式完整 JSON** 响应与 `message` 字段。
 - 取消：点停止/删除会话/清空数据时立即 `call.cancel()`，不泄漏连接；超时（连接/读/写/测试连接）有中文提示。
 - 错误中文映射并保留服务端摘要（≤300 字符）：401 密钥无效/未授权、403 无权限、404 地址或模型错误、429 频率/额度、5xx 服务异常、400/408/413、超时、DNS、连接失败、TLS 等。**任何错误信息都不包含 API Key。**
@@ -184,9 +198,9 @@
 
 ## 安装
 
-**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0)**：[`LearnHarness-unofficial-1.2.0-release.apk`](https://github.com/M-Y-chen/learnharness-android/releases/download/v1.2.0/LearnHarness-unofficial-1.2.0-release.apk)（9,604,191 字节，约 9.16 MB；SHA-256 `509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F`）。本仓库不提交构建产物；APK 已用独立发布密钥重签（APK Signature Scheme v2 + v3，证书指纹 `18d2dc8989a7ba50d9d189aa47257fdcae3de4ff07a36de9f7647348850e0191`，与 v1.0.0/v1.1.0 相同）。v1.2.0（versionName 1.2.0 / versionCode 3）新增出题设置、FSRS-6 复习提醒与跨端复习同步，详见 [docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md) 与 [Release v1.2.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0)。
+**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.3.0)**：[`LearnHarness-unofficial-1.3.0-release.apk`](https://github.com/M-Y-chen/learnharness-android/releases/download/v1.3.0/LearnHarness-unofficial-1.3.0-release.apk)（9,583,512 字节，约 9.14 MB；SHA-256 `460C1B6E6EBE324C23CD52F046CBB4D4E1B0D8C2A6F79743B2C9F32886AC3F99`）。本仓库不提交构建产物；APK 已用独立发布密钥重签（APK Signature Scheme v2 + v3，证书指纹 `18d2dc8989a7ba50d9d189aa47257fdcae3de4ff07a36de9f7647348850e0191`，与 v1.0.0/v1.1.0/v1.2.0 相同）。v1.3.0（versionName 1.3.0 / versionCode 4）新增默认「免费体验」模型（智谱 GLM-4.5-Flash，无需登录/无需 Key，经发布者代理转发，每设备 50 / 每 IP 150 / 全局 1000 次模型请求/天）以及首页提示、设置页与服务隐私说明更新；既有出题设置、FSRS-6 复习提醒与跨端复习同步保留。详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)、[docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md) 与 [Release v1.3.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.3.0)。
 
-> 升级说明：v1.2.0 与 v1.1.0 使用同一 applicationId 与发布签名密钥，可覆盖安装；覆盖前建议确认已有登录与数据可用。v1.1.0 历史 Release 与资产仍保留供回退（`LearnHarness-unofficial-1.1.0-release.apk`，9,337,761 字节；SHA-256 `9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369`）。旧「轻学 Qingxue」品牌 v1.1.0 构建及其 Release 已撤下，不再提供 `Qingxue-1.1.0-release.apk`。
+> 升级说明：v1.3.0、v1.2.0 与 v1.1.0 使用同一 applicationId 与发布签名密钥，可覆盖安装；已有自己的服务商/Key/自定义端点不会被免费体验覆盖，只有新安装/从未保存过设置才默认启用免费体验。覆盖前建议确认已有登录与数据可用。v1.2.0 历史 Release 与资产仍保留供回退（`LearnHarness-unofficial-1.2.0-release.apk`，9,604,191 字节；SHA-256 `509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F`）；v1.1.0 历史 Release 与资产仍保留供回退（`LearnHarness-unofficial-1.1.0-release.apk`，9,337,761 字节；SHA-256 `9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369`）。旧「轻学 Qingxue」品牌 v1.1.0 构建及其 Release 已撤下，不再提供 `Qingxue-1.1.0-release.apk`。
 
 > 历史 Release 中的 v1.0.0 安装包使用旧显示名「轻学 LearnHarness」与应用标识 `com.mychen.learnharness`；本二创版使用 `com.mychen.qingxue`，**两者可共存但数据不互通、不自动迁移**。请勿把旧版数据当作本二创版数据继续使用。
 
@@ -206,13 +220,16 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 首次启动说明：
 
-1. 打开「设置」，选择服务商预设（或「自定义」），确认 Base URL 与模型名，粘贴 API Key。
-2. 点「测试连接」确认可访问（可选，但推荐）。
-3. 点「保存设置」；回到「学习」输入目标开始。
+1. **新安装无需任何配置**：正式发布包首次启动会自动启用「免费体验」（智谱 GLM-4.5-Flash，经发布者代理），首页显示免费体验提示；直接输入学习目标即可开始。若构建未包含发布者 Supabase 项目（如自建构建），需按下面步骤配置自己的模型服务。
+2. 想使用自己的模型：打开「设置」，选择服务商预设（或「自定义」），确认 Base URL 与模型名，粘贴 API Key。
+3. 点「测试连接」确认可访问（可选，但推荐）。
+4. 点「保存设置」；回到「学习」输入目标开始。
 
 ---
 
 ## 模型服务配置与预设
+
+> **默认（新安装）**：正式发布包内置「免费体验」代理配置，无需填写 Key：Base URL 为发布者 Supabase 的 `.../functions/v1/free-llm/v1/dev/<随机安装ID>`，模型 `glm-4.5-flash`，API Key 留空，服务预设为「自定义」。设置页显示「免费体验（发布者代理）」；代理不保存正文、按每日限额，详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。下表的预设用于自带 Key 或切换服务商。
 
 | 预设 | 默认 Base URL | 建议模型（可在下拉/胶囊中选择，也可手动输入） |
 | --- | --- | --- |
@@ -258,9 +275,9 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## 隐私与安全
 
-- **本机 API Key**：默认保存在应用私有 `SharedPreferences`（`qingxue_settings`，MODE_PRIVATE），不会被本项目上传（本项目没有服务器）、不写日志、不随系统备份/设备迁移（`allowBackup=false` + 排除规则）。本机沙箱内仍为明文（未额外加密），设备被 root 或应用数据被备份工具读取时可能泄露；请妥善保管设备与 Key。
+- **本机 API Key**：默认保存在应用私有 `SharedPreferences`（`qingxue_settings`，MODE_PRIVATE），不会被本项目上传、不写日志、不随系统备份/设备迁移（`allowBackup=false` + 排除规则）。本机沙箱内仍为明文（未额外加密），设备被 root 或应用数据被备份工具读取时可能泄露；请妥善保管设备与 Key。
 - **API Key 离开本机**：仅当你主动在「账号与同步」设置同步口令并解锁保险库后，本机非空 API Key 才会以 **AES-256-GCM 密文**（同步口令端到端加密，云端无法解密）上传到你/发布者的 Supabase 项目；同步口令、派生密钥与明文 Key 不会上传或写入日志。解锁缓存用 Android Keystore 包装；退出登录/切换账号/清空数据会清除。
-- **仅与你配置的服务及你主动使用的云端服务通信**：没有遥测、广告、自动更新、统计 SDK 或自建中转。对话/题卡/要点会发送给你配置的模型服务商；仅当你主动使用应用内语音时录音才上传 DeepSeek 云端转写；仅当你主动登录并同步时才会连接你/发布者配置的 Supabase 账号服务（Auth、profiles、sync_records、push_sync_records）。**复习提醒由本机 AlarmManager 与系统通知实现，不经过本项目或 Supabase 服务器**；`.ics` 导出只写入应用缓存，仅在你通过系统分享面板选择目标应用时交由其处理。这些外部服务的数据处理受各自隐私政策/服务条款约束。
+- **仅与你配置的服务及你主动使用的云端服务通信**：没有遥测、广告、自动更新、统计 SDK。使用自带 Key 时，对话/题卡/要点会发送给你配置的模型服务商；**使用默认免费体验时，请求会经发布者托管的 Supabase Edge Function `free-llm` 转发给智谱（GLM-4.5-Flash）**，上游会收到完整对话上下文/系统提示/题卡与要点参考（受智谱条款与隐私政策约束；代理不保存对话正文，但限额表会保存加盐哈希后的安装 ID/IP/计数 7 天，Supabase 平台可能保留短期请求元数据/运行日志）；仅当你主动使用应用内语音时录音才上传 DeepSeek 云端转写；仅当你主动登录并同步时才会连接你/发布者配置的 Supabase 账号服务（Auth、profiles、sync_records、push_sync_records）。**复习提醒由本机 AlarmManager 与系统通知实现，不经过本项目或 Supabase 服务器**；`.ics` 导出只写入应用缓存，仅在你通过系统分享面板选择目标应用时交由其处理。这些外部服务的数据处理受各自隐私政策/服务条款约束。
 - **登录与同步数据**：登录密码仅发送给 Supabase Auth 校验，本机不保存；access/refresh token 以 Keystore 包装密文存本机。登录并同步后，会话（含草稿）、知识要点、非敏感设置、只读 canonical、**复习条目与复习设置**会以**明文**保存到你/发布者的 Supabase `sync_records`（RLS 仅本人可读写；项目所有者可在控制台查看）；`api_keys` 仅以加密信封保存。同步元数据仅在本机（`qingxue_sync_meta`，不上传）。
 - **本地数据**：会话与要点仅存于应用私有目录（`filesDir/learnharness-data/`），复习状态在 `filesDir/learnharness-data/review/state.json`（原子写 + `.bak`），提醒调度标记在私有 SharedPreferences `review_reminder_local`（仅存今天是否已提醒与已调度的稍后条目）；卸载应用或在「设置 → 清空本地数据」会删除全部本机数据（会话、要点、设置与 API Key、复习队列/复习设置/抑制列表/映射与提醒标记），并解除本机账号绑定、清除 token、保险库本地信封/缓存与同步元数据。**清空本地数据不会删除云端数据**；重新登录同一账号可再次拉取会话/要点/设置/复习队列（API Key 需解锁保险库或重新填写）。切换账号需确认并清理本机旧账号数据，云端旧账号数据不受影响；退出登录保留本机数据与绑定，仅清登录状态与保险库解锁缓存。复习数据不包含 API Key；通知权限、精确闹钟状态与「今天是否已提醒」仅有本机状态、不参与同步。
 - **权限**：申请 `INTERNET`、`RECORD_AUDIO`、`POST_NOTIFICATIONS`（Android 13+ 运行时通知权限，仅用于复习提醒）、`RECEIVE_BOOT_COMPLETED` 与 `SCHEDULE_EXACT_ALARM`（Android 12+ 特殊权限，用于按时提醒；未授权时回退为非精确闹钟；开机/时间/时区变化后重排本地提醒）。不申请存储、相册、位置、通讯录等权限；应用内不做文件或图片上传。`RECORD_AUDIO` 只在用户主动点击麦克风时请求，用于应用内 DeepSeek 云端语音转写；拒绝或未配置 Key 时不会录音。通知与精确闹钟权限均可拒绝，拒绝只影响系统通知/精确度，应用内复习、日历、自评与 `.ics` 导出照常。`.ics` 经 `FileProvider` 只暴露 `cache/review-exports/` 的只读 URI，不申请存储权限。
@@ -273,6 +290,7 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
 ## 已知限制
 
 - **仅支持 OpenAI 兼容的 Chat Completions 接口**（`/chat/completions` 与 `/models`）；不支持 Anthropic Messages、Gemini 原生协议或需要特殊鉴权签名的服务（可通过兼容网关/自定义端点接入）。
+- **免费体验**：由发布者自费提供、非上游官方服务，不承诺 SLA/长期可用；当前上游为智谱 GLM-4.5-Flash，受智谱条款与政策约束，模型/限额/可用性可能随时调整或不可用。限额按匿名设备（随机安装 ID）+ IP + 全局每日统计，可被清数据/换 IP 绕过；额度用尽返回 429，次日（北京时间）重置；共享 IP 下多设备共享 IP 额度；免费模型的质量/工具遵循度弱于付费模型，复杂教学可能需要切换到自己的 Key。免费体验请求经发布者 Supabase 代理转发，**上游会收到完整对话上下文**，不要发送敏感信息；代理不保存正文，但 Supabase 平台可能保留短期请求元数据/日志。应用本身不内置上游 Key；自建构建未配置发布者 Supabase URL 时不自动启用免费体验。
 - **无文件/图片/知识图谱可视化/插件/自动更新；不提供通用的数据导入/导出**（仅复习计划 `.ics` 快照导出）；账号与云同步为可选功能，需自建 Supabase；应用内语音仅支持 DeepSeek 云端 ASR，无本地语音模型。
 - **账号/云同步**：同步集合为 `android.session`/`android.note`/`android.settings`/`shared.conversation`/`shared.review_item`/`shared.review_settings` 与加密保险库；**仍忽略** `desktop.chat`/`desktop.settings`/`desktop.graph` 原生集合（桌面复习条目通过 `shared.review_*` 共享）。除复习条目与自评外，不提供跨端继续作答/编辑会话，互操作仅限只读云端会话；云端会话只读、无输入框。无定时轮询同步（登录后、本地变更去抖、手动、可重试失败退避）；同一时刻只跑一个同步周期；切换账号需先退出再登录其他账号并确认清理；忘记密码需管理员在 Supabase 控制台处理，无自助改密；若项目开启 Confirm email，注册后需管理员关闭或查收邮件，不视为已登录。Vault 整包 LWW：两台设备离线各自新增不同 Key 时后写者可能覆盖先写者的新增键（写前先拉取合并可降低风险，极端并发仍可能丢失一次新增）。
 - **出题设置与复习**：题量/难度通过提示词与进度约束，App 不硬截断模型输出，模型可能不严格遵循题量/难度；**未用真实模型验证遵循度**——本轮 Android E2E 使用本地 OpenAI 兼容 mock 模型（非真实模型），只证明请求注入与 UI/流程。Android 复习会话为 `lh-question` 题卡，桌面复习为开放题（problem）。`shared.review_item`/`shared.review_settings` 为记录级 LWW；真实跨端仅验证了单端先后操作，**未验证真实并发 LWW**。`dueDay` 以排期设备本地日历日为准，跨时区时另一端可能显示不同日期。旧复习状态不迁移；现有 Flashcards 插件保持独立。
@@ -349,6 +367,14 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 
 ### 本机验证结果（按版本，最新在前）
 
+- **v1.3.0（默认免费体验，2026-12-29，lead/根代理执行）**：
+  - **自动化**：`gradle :app:testDebugUnitTest :app:assembleRelease` → **BUILD SUCCESSFUL**；**620 tests / 0 failures / 0 errors / 2 skipped（53 suites）**（2 skipped 为 Windows 宿主 Robolectric + androidx FileProvider 路径限制）。新增 `FreeTierTest` 4 项、`MainViewModelReviewTest` 新安装默认种子/已有设置不覆盖 2 项、`ApiHelpersTest` 免费体验 429 提示 1 项；`SettingsScreenTest` 更新隐私文案与版本断言。
+  - **全新安装（已签名 release 包，先卸载旧包）**：自动写入 `provider=CUSTOM`、免费代理 Base URL（随机 32 位十六进制安装 ID）、`model=glm-4.5-flash`、空 API Key；首页显示「免费体验已启用（智谱 GLM，经发布者代理）…」提示；设置页显示「免费体验（发布者代理）」、免费体验说明、代理 URL、`glm-4.5-flash`、隐私说明（含发布者代理与上游智谱、不保存正文），关于显示「版本 1.3.0（4）」。
+  - **真实 GLM-4.5-Flash**：新安装直接开始学习 → 真实会话生成可解析的 `lh-question` 单选题卡（显示思考过程、单选题、题号 q1、知识点、我的思路、提交答案）；GLM-4-Flash 之前因 LaTeX 反斜杠未转义导致 JSON 解析失败，因此默认改用 GLM-4.5-Flash。
+  - **切换自带 Key**：设置中改选 DeepSeek、填测试用假 Key 保存 → 提示「设置已保存」、首页免费提示消失；`am force-stop` 后冷启动仍为 DeepSeek + 掩码 Key（未被免费体验覆盖）；未调用真实 DeepSeek。
+  - **真实覆盖升级**：安装 v1.2.0 发布包并保存 DeepSeek 假 Key → `adb install -r` v1.3.0 发布包成功；启动后首页无免费提示、设置仍为 DeepSeek + 原 Key、未启用免费体验。
+  - **后端/限额**：真实 GLM-4.5-Flash 探针（`/models`、正文、工具调用、SSE 81 chunk）、设备 50 / IP 150 / 全局 1000 边界与 429、并发原子计数、7 天前计数清理与 anon 权限拒绝共 **28/28 项通过**（见桌面仓库 `docs/free-tier.md` §6）；测试后 `free_llm_usage` 清零。Android 端 429 文案由单元测试覆盖，未在 App 内真实耗尽限额复现 429。
+  - **限制**：未用真实模型验证高难度题量/难度遵循度；切 Key/升级使用假 Key；免费模型受智谱条款、额度与 Supabase 墙钟限制，不承诺 SLA。
 - **v1.2.0（出题设置 + FSRS-6 复习提醒）最终验证（2026-12-29，lead/根代理执行）**：
   - **自动化**：`gradle :app:testDebugUnitTest :app:assembleDebug` → **BUILD SUCCESSFUL**；**613 tests / 0 failures / 0 errors / 2 skipped（52 suites）**；debug APK 构建成功。2 个 skipped 均为 Windows 宿主上 Robolectric + androidx FileProvider 的路径/URI 限制（`ReviewFileProviderTest`、`ReviewIcsShareTest`），不是生产缺陷。新增/扩展覆盖：FSRS-6 共享向量（41 组；另在 UTC / America/New_York / Asia/Shanghai 三时区重跑）、ReviewStore/排期/自评/`.ics`、出题配置与提示注入、复习同步（LWW/tombstone/suppressed/settings/损坏恢复）、账号合并提示/清空/切号清理、提醒时间计算/Alarm 调度/权限/FileProvider、复习 UI（日历/时钟/任务/自评/Home 本次设置/设置页/Chat 复习条/通知导航）与启动通知竞态回归等。v1.1.0 记录的 393 个测试为历史基线。
   - **模拟器实测**（Android 16 模拟器 1080×2400；真实 Supabase 账号 D + **本地 OpenAI 兼容 mock 模型，非真实模型**）：本地知识要点自动收录并分散到期；全局/会话出题设置对话框可用（2 题·自适应）；复习会话首条 prompt 带「共 2 题，难度：自适应」；答一题/两题后复习条已答数实时刷新；自评预选「记得」；`n_derivative` 1 题 → due 2026-12-31 / reps 1 / history questionCount 1 / correctCount 1；`n1` 2 题 → questionCount 2 / correctCount 1（简答题不可自动判分）/ due 2026-12-31；自评后聊天页实时显示「已完成 · 下次 2026-12-31」、按钮消失。
@@ -387,6 +413,7 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 
 ### 测试覆盖概览
 
+- **免费体验（v1.3.0）**：`FreeTierTest`（代理 URL 拼接/安装 ID 校验/免费端点判定、新安装种子、已有设置不覆盖、32 位十六进制安装 ID）；`MainViewModelReviewTest`（首次启动注入 Supabase URL → 自动写入免费体验设置并保存；已有保存设置不被覆盖）；`SettingsScreenTest`（免费体验的隐私文案与版本 1.3.0（4））。后端限额/代理边界见桌面仓库 `tests/free-tier.test.ts` 与桌面 `docs/free-tier.md`。
 - **复习/出题（v1.2.0）**：FSRS-6 共享向量 41 组（三时区重跑）、新卡 1/1/2/8 天、跨月/跨年/闰年、本地日历日与本地午夜；ReviewStore 存量/新卡排期、自动收录/来源更新与移除、suppressed、手动加入/移除、暂停、snooze、明天再提醒、四档自评预览/至少一题/重复评分/历史 50 条、题量/难度覆盖与优先级、远端应用、损坏恢复、清空；`PromptAssembler`「本次出题配置」/进度/难度语义与旧会话兼容、`ConversationStart`；`SyncEngine` 的 review 集合 LWW/tombstone/suppressed/settings 门槛/坏 payload/隔离、`AccountManager` 合并提示/切号/清空与 review；`ReviewIcs` 转义/CRLF/全天/VALARM/UID；提醒计划（每日/稍后/逾期/无任务）、AlarmManager 精确/非精确回退/权限/开机与时区 Receiver、通知导航（冷/热、设置子页关闭）、FileProvider；Compose UI（复习 tab/日历/时钟/任务/自评对话框/Home 本次设置/设置页/Chat 复习条/窄屏 360dp）与启动通知竞态回归。
 - **协议**：多块顺序、多个题卡、嵌套代码围栏、普通代码/行内代码保留、~ 围栏与 info 后缀、CRLF、JSON 夹带说明文字、无效 JSON、缺字段、非法 kind/answer/options、multi 校验、short 需 reference、plan 多个 active/重复 id/非法 status、notes 缺字段、未闭合块、未知 `lh-*` 标签、流式隐藏（含未成形围栏如 `` ```lh-q ``、`` `` ``）、普通代码围栏不误伤、中断模式隐藏、连续协议块合并、历史清理、代码块围栏转义。
 - **领域**：单选/多选判分、选项规范化、作答消息格式、计划进度、标题、中文时间、题号派生、简答反馈推导（等待/失败/停止/完成/旧回复）、加载恢复（STREAMING→ERROR、题号重算、幂等）、Base URL 规范化/校验/端点拼接、预设完整性、设置校验/规范化/Bearer 前缀。
@@ -411,6 +438,7 @@ learnharness-android/
 ├── LICENSE                         # AGPL-3.0（复制自上游）
 ├── docs/
 │   ├── DESIGN_DECISIONS.md         # 设计决策、实现坑与已知限制
+│   ├── FREE_TIER.md                # 默认免费体验（发布者代理、限额、隐私、验证与限制，v1.3.0 新增）
 │   ├── REVIEW_AND_QUIZ.md          # 出题设置、FSRS-6 复习、提醒、.ics 与跨端同步
 │   ├── THIRD_PARTY_LICENSES.md     # 第三方组件许可说明
 │   ├── ACCOUNT_SYNC_ANDROID.md     # 账号/云同步/保险库实现、语义与验收清单
@@ -431,7 +459,7 @@ learnharness-android/
 │       │   │   ├── data/model/Models.kt
 │       │   │   ├── data/store/{JsonFileStore,LearnRepository,SettingsStorage}.kt
 │       │   │   ├── account/…（AccountManager、SupabaseHttp、SyncEngine、CanonicalConversation、TokenStore、SyncMetaStore、Config/Models）
-│       │   │   ├── domain/…（protocol、prompt、判分、进度、恢复、BaseUrl、预设、校验、时间、标题）
+│       │   │   ├── domain/…（protocol、prompt、判分、进度、恢复、BaseUrl、预设、校验、时间、标题、FreeTier（默认免费体验））
 │       │   │   ├── network/…（OpenAiClient、SSE/Chunk 解析、错误映射、模型列表）
 │       │   │   ├── voice/…（VoiceModels、WavEncoder、VoiceRecorder、DeepSeekAsrClient）
 │       │   │   ├── vault/…（VaultCrypto、VaultModels、VaultStore、SecretCipher、VaultManager、ApiKeyNames）
@@ -451,12 +479,27 @@ learnharness-android/
 - 本应用以 **GNU AGPL-3.0** 发布。你可自由使用、修改、分发，但分发修改版本时须遵守 AGPL-3.0（包括向网络用户提供对应源代码等义务）。完整许可见 [LICENSE](LICENSE)。
 - **上游致谢**：**LearnHarness 非官方二创版**（Android）是基于 **Amos Blomqvist** 的开源项目 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）的**独立衍生作品**：沿用其教学理念与 AGPL-3.0 许可，Android 端为独立实现，**未包含**上游桌面版代码；与上游项目没有隶属关系，也未获得其背书。上游 LearnHarness 的名称、图标、Logo/banner 与官方发布归其作者所有；本二创版恢复使用上游原版 LearnHarness 图标并叠加「非官方」角标，以明确区分于上游官方应用，不冒充官方发布。官方发布请以 Amos Blomqvist 的上游仓库/渠道为准。
 - **第三方组件**：见 [docs/THIRD_PARTY_LICENSES.md](docs/THIRD_PARTY_LICENSES.md)。重点：Markwon（Apache-2.0）、CommonMark（BSD-2-Clause）、OkHttp/Okio（Apache-2.0）、Kotlin/kotlinx（Apache-2.0）、AndroidX/Compose（Apache-2.0）；**JLaTeXMath / jlatexmath-android 0.2.0 为 GPL-2.0**（上游 JLaTeXMath 为 GPLv2 with Classpath Exception），作为独立库随 APK 原样分发，未修改。应用内「设置 → 关于 → 开源许可与第三方声明」亦列出。
-- **外部服务（非内置 SDK）**：DeepSeek 云端语音/模型服务、用户自配模型服务、可选的自建 Supabase 账号服务均由应用通过 HTTPS 直接调用；APK 不内置其 SDK、模型或服务端代码，也不含任何真实 Key。使用时须遵守对应服务的条款与隐私政策；相关名称/商标归其所有者所有，本项目与之无官方关联或背书。详见 [docs/THIRD_PARTY_LICENSES.md](docs/THIRD_PARTY_LICENSES.md) 的「外部服务」一节。
+- **外部服务（非内置 SDK）**：DeepSeek 云端语音/模型服务、用户自配模型服务、可选的自建 Supabase 账号服务均由应用通过 HTTPS 直接调用；**免费体验**则会经发布者托管的 Supabase Edge Function `free-llm` 代理转发给智谱 GLM（上游会收到完整对话上下文，代理不保存正文）；APK 不内置其 SDK、模型或服务端代码，也不含任何真实上游 Key。使用时须遵守对应服务的条款与隐私政策；相关名称/商标归其所有者所有，本项目与之无官方关联或背书。详见 [docs/THIRD_PARTY_LICENSES.md](docs/THIRD_PARTY_LICENSES.md) 的「外部服务」一节。
 - 发布者若对 AGPL-3.0 与 GPL-2.0(+Classpath Exception) 组件的组合分发有额外合规要求，请在发布前自行复核。
 
 ---
 
 ## 发布清单（给发布负责人）
+
+### v1.3.0（默认免费体验）发布清单
+
+> 当前状态（2026-12-29）：功能实现、自动化测试（**620 tests / 0 failures / 0 errors / 2 skipped，53 suites**）、release 构建、签名校验（v2+v3）、Android 16 模拟器 E2E（全新安装默认免费、真实 GLM-4.5-Flash 学习会话、切换 DeepSeek 假 Key、从 v1.2.0 覆盖升级保留 BYOK）与文档更新已完成。正式 APK 为 **9,583,512 字节（约 9.14 MB；SHA-256 `460C1B6E6EBE324C23CD52F046CBB4D4E1B0D8C2A6F79743B2C9F32886AC3F99`）**。
+
+- [x] 默认免费体验：新安装/从未保存设置（`savedAt==0`）且构建含发布者 Supabase URL 时自动启用；无需登录/Key；已有 BYOK/订阅/自定义端点不覆盖。
+- [x] 免费体验 UI：首页提示（`home_free_tier_notice`）、设置页「免费体验（发布者代理）」/API Key 占位/顶部说明、隐私说明更新为经发布者代理→智谱、不保存正文；免费体验 429 使用专用中文提示（附原服务端信息）。
+- [x] 既有 1.2.0 功能保留：出题设置、FSRS-6 复习提醒、`.ics`、账号/云同步与保险库；1.3.0 的 `provider=CUSTOM` 按既有 `android.settings` 规则同步；上游 Key 不在客户端。
+- [x] 自动化：`gradle :app:testDebugUnitTest :app:assembleRelease` → BUILD SUCCESSFUL；620 tests / 0 failures / 0 errors / 2 skipped（53 suites）；`FreeTierTest` 4、`MainViewModelReviewTest` 2 新项、`ApiHelpersTest` 1 新项，`SettingsScreenTest` 更新。
+- [x] 模拟器实测（Android 16，1080×2400；已签名 release 包）：全新安装自动免费 + 首页新提示；设置页标签/URL/模型/隐私/版本；真实 GLM-4.5-Flash 学习会话生成合法单选题卡；切换 DeepSeek 假 Key 保存、提示消失、冷启动保持；v1.2.0 发布包（已保存假 Key）覆盖安装 v1.3.0 成功且保留 BYOK。
+- [x] 文档：README、`docs/FREE_TIER.md`、`docs/DESIGN_DECISIONS.md` 更新；如实记录未验证项。
+- [x] 发布负责人：版本 `versionName = "1.3.0"`、`versionCode = 4`；`gradle :app:testDebugUnitTest :app:assembleRelease` 成功；用既有发布密钥重签 `app-release.apk`，`apksigner verify --verbose --print-certs` 通过 v2+v3，证书指纹 `18d2dc8989a7ba50d9d189aa47257fdcae3de4ff07a36de9f7647348850e0191`（与 v1.0.0/v1.1.0/v1.2.0 一致）；输出 `LearnHarness-unofficial-1.3.0-release.apk`（9,583,512 字节；SHA-256 `460C1B6E6EBE324C23CD52F046CBB4D4E1B0D8C2A6F79743B2C9F32886AC3F99`）；模拟器全新安装/升级验证通过。
+- [ ] 发布负责人：上传 `LearnHarness-unofficial-1.3.0-release.apk` 与 `SHA256SUMS.txt` 至 GitHub Release [v1.3.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.3.0)；README 下载链接/大小/SHA-256 已回填。
+- [ ] 人工清理：测试账号 D 与历史 A/B/C 等测试账号/测试数据；模拟器测试数据/假 Key；不涉及生产账号，凭据不入库。
+- [ ] 可选：实体真机、真实 DeepSeek 连接（切 Key 测试用假 Key）、真实模型题量/难度遵循度、深色主题。
 
 ### v1.2.0（出题设置 + FSRS-6 复习提醒）发布清单
 

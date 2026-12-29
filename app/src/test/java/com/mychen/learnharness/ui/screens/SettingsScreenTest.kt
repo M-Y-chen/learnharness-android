@@ -1,4 +1,4 @@
-﻿package com.mychen.learnharness.ui.screens
+package com.mychen.learnharness.ui.screens
 
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.semantics.SemanticsProperties
@@ -91,7 +91,7 @@ class SettingsScreenTest {
 
         // 关于：显示名、版本、非官方社区二创声明、上游链接、技术标识、AGPL 与隐私说明
         composeRule.onNodeWithText("LearnHarness 非官方二创版").assertExists()
-        composeRule.onNodeWithText("版本 1.2.0（3）").performScrollTo().assertExists()
+        composeRule.onNodeWithText("版本 1.3.0（4）").performScrollTo().assertExists()
         composeRule.onNodeWithText("非官方社区中文二创版", substring = true).assertExists()
         composeRule.onNodeWithText("LearnHarness（AGPL-3.0）", substring = true).assertExists()
         composeRule.onNodeWithText("与上游项目没有隶属关系，也未获得其背书", substring = true).assertExists()
@@ -106,7 +106,7 @@ class SettingsScreenTest {
         composeRule.onNodeWithText("Qingxue", substring = true).assertDoesNotExist()
         composeRule.onNodeWithText("隐私说明").performScrollTo().assertExists()
         composeRule.onNodeWithText("API Key 保存在本机应用私有存储", substring = true).assertExists()
-        composeRule.onNodeWithText("应用只与你配置的模型服务地址、你主动使用的 DeepSeek 云端语音", substring = true).assertExists()
+        composeRule.onNodeWithText("应用只与你配置的模型服务地址（或默认「免费体验」的发布者代理转发服务）、你主动使用的 DeepSeek 云端语音", substring = true).assertExists()
         composeRule.onNodeWithText("为支持本地/局域网模型服务", substring = true).assertExists()
         composeRule.onNodeWithText("清空本地数据").performScrollTo().assertExists()
     }

@@ -25,6 +25,7 @@ import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.domain.AnswerMessageFormatter
 import com.mychen.learnharness.domain.BaseUrl
 import com.mychen.learnharness.domain.ConversationStart
+import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.QuestionGrader
 import com.mychen.learnharness.domain.SettingsValidator
 import com.mychen.learnharness.domain.Titles
@@ -123,6 +124,8 @@ class MainViewModel(
     private val reminderScheduling: ReviewReminderScheduling? = null,
     /** 通知发送（测试通知；真实实现 = AndroidReviewNotifier）。 */
     private val reviewNotifier: ReviewNotifier? = null,
+    /** 发布者 Supabase 项目 URL；非空且首次启动未配置服务商时自动启用「免费体验」代理。 */
+    private val freeTierSupabaseUrl: String = "",
 ) : ViewModel() {
 
     val sessions: StateFlow<List<Session>> = repository.sessions
@@ -211,7 +214,19 @@ class MainViewModel(
     init {
         viewModelScope.launch {
             val loadedSettings = runCatching { settingsStorage.load() }.getOrDefault(ModelSettings())
-            _settings.value = loadedSettings
+            // 默认免费体验（发布者代理）：仅新安装、从未保存过设置且构建含 Supabase 地址时启用。
+            // 已有配置（包括用户自己的 Key 或其他服务商）永不被覆盖；测试注入空 URL 时不触发。
+            val seededSettings = if (freeTierSupabaseUrl.isNotBlank()) {
+                runCatching { FreeTier.provision(loadedSettings, freeTierSupabaseUrl, clock()) }.getOrNull()
+            } else {
+                null
+            }
+            if (seededSettings != null) {
+                runCatching { settingsStorage.save(seededSettings) }
+                _settings.value = seededSettings
+            } else {
+                _settings.value = loadedSettings
+            }
             withContext(ioDispatcher) {
                 val repoLoaded = runCatching { repository.load() }.isSuccess
                 repositoryLoaded.value = repoLoaded
@@ -1597,6 +1612,7 @@ class MainViewModel(
         private val reviewStore: ReviewStore? = null,
         private val reminderScheduling: ReviewReminderScheduling? = null,
         private val reviewNotifier: ReviewNotifier? = null,
+        private val freeTierSupabaseUrl: String = "",
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
@@ -1611,6 +1627,7 @@ class MainViewModel(
                     reviewStore = reviewStore,
                     reminderScheduling = reminderScheduling,
                     reviewNotifier = reviewNotifier,
+                    freeTierSupabaseUrl = freeTierSupabaseUrl,
                 ) as T
             }
             throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")

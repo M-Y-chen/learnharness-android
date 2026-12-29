@@ -43,6 +43,15 @@ class ApiHelpersTest {
     }
 
     @Test
+    fun `free tier quota 429 points users to their own API key`() {
+        val body = """{"error":{"message":"今日免费体验额度已用完（本设备每日限额），请在设置中配置自己的 API Key 继续使用。 Free usage limit reached; add your own API key in Settings to continue.","type":"learnharness_free_llm","code":"free_quota_exhausted"}}"""
+        val error = ApiErrors.fromHttp(429, body)
+        assertTrue(error.message.contains("今日免费体验额度已用完"))
+        assertTrue(error.message.contains("配置自己的 API Key"))
+        assertFalse(error.message.contains("检查账户余额"))
+    }
+
+    @Test
     fun `server summary extraction handles multiple error shapes`() {
         assertEquals("bad key", ApiErrors.extractServerMessage("""{"error":{"message":"bad key"}}"""))
         assertEquals("rate limited", ApiErrors.extractServerMessage("""{"error":"rate limited"}"""))

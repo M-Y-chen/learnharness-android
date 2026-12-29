@@ -32,7 +32,11 @@ object ApiErrors {
             404 -> "接口地址或模型不存在（HTTP 404），请检查 Base URL 与模型名。"
             408 -> "模型服务处理超时（HTTP 408），请稍后重试。"
             413 -> "请求内容过长（HTTP 413），请尝试缩短提问或新建会话。"
-            429 -> "请求过于频繁或额度不足（HTTP 429），请稍后重试或检查账户余额。"
+            429 -> if (summary.contains("免费体验") || summary.contains("Free usage limit", ignoreCase = true)) {
+                "今日免费体验额度已用完（HTTP 429），请在「设置」配置自己的 API Key 继续使用。"
+            } else {
+                "请求过于频繁或额度不足（HTTP 429），请稍后重试或检查账户余额。"
+            }
             in 500..599 -> "模型服务暂时异常（HTTP $status），请稍后重试。"
             else -> "请求失败（HTTP $status）。"
         }

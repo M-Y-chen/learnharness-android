@@ -252,6 +252,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                         sessions = sessions,
                         notes = notes,
                         configured = settings.isConfigured,
+                        usingFreeTier = com.mychen.learnharness.domain.FreeTier.isFree(settings),
                         generatingSessionId = generation.sessionId.takeIf { generation.isGenerating },
                         quizDefaults = review.settings.quiz,
                         overrides = review.settings.overrides,

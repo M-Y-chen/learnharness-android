@@ -117,6 +117,8 @@ fun HomeScreen(
     onStartLearningWithOverrides: ((goal: String, background: String, useNotes: Boolean, overrides: StudyOverrides?) -> Boolean)? = null,
     /** 带“本次出题覆盖”的开始会话回调（练习），回退到旧的 [onStartPractice]。 */
     onStartPracticeWithOverrides: ((topic: String, noteIds: List<String>, overrides: StudyOverrides?) -> Boolean)? = null,
+    /** 当前是否使用发布者代理的「免费体验」模型；用于首页透明提示与限额说明。 */
+    usingFreeTier: Boolean = false,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -289,6 +291,27 @@ fun HomeScreen(
                 }
             }
             Spacer(Modifier.height(16.dp))
+        }
+        if (configured && usingFreeTier) {
+            Surface(
+                modifier = Modifier.fillMaxWidth().testTag("home_free_tier_notice"),
+                shape = RoundedCornerShape(14.dp),
+                color = colors.secondaryContainer,
+                contentColor = colors.onSecondaryContainer,
+            ) {
+                Row(
+                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Icon(Icons.Default.Info, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(8.dp))
+                    Text(
+                        text = "免费体验已启用（智谱 GLM，经发布者代理）· 每日有限额；可在设置中改用你自己的 Key。",
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
+            }
+            Spacer(Modifier.height(12.dp))
         }
 
         ModeToggle(selected = mode, onSelect = { modeName = it.name })

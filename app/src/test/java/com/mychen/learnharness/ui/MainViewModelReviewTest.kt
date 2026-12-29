@@ -5,6 +5,7 @@ import com.mychen.learnharness.data.model.NotePointInput
 import com.mychen.learnharness.data.model.SessionMode
 import com.mychen.learnharness.data.store.LearnRepository
 import com.mychen.learnharness.data.store.SettingsStorage
+import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.protocol.MessageParser
 import com.mychen.learnharness.domain.protocol.ParseMode
@@ -788,6 +789,63 @@ class MainViewModelReviewTest {
         assertEquals(2, viewModel.review.value.items.size)
         assertTrue(viewModel.review.value.items.all { it.id.startsWith("android:note:") })
         assertTrue(reviewStore.currentState().suppressedIds.isEmpty())
+    }
+
+    @Test
+    fun `fresh install seeds the free tier when Supabase URL is available`() = runTest(dispatcher) {
+        storage.settings = ModelSettings()
+        viewModel = MainViewModel(
+            repository = repository,
+            settingsStorage = storage,
+            chatService = chat,
+            ioDispatcher = dispatcher,
+            clock = { now },
+            idGenerator = { "id-${++idCounter}" },
+            streamPersistIntervalMs = 0L,
+            reviewStore = reviewStore,
+            reminderScheduling = reminder,
+            reviewNotifier = notifier,
+            freeTierSupabaseUrl = "https://example.supabase.co",
+        )
+        advanceUntilIdle()
+
+        val settings = viewModel.settings.value
+        assertTrue(settings.isConfigured)
+        assertEquals(ProviderPreset.CUSTOM, settings.provider)
+        assertEquals(FreeTier.MODEL, settings.model)
+        assertTrue(FreeTier.isFreeBaseUrl(settings.baseUrl))
+        assertEquals(now, settings.savedAt)
+        assertEquals(settings, storage.settings)
+    }
+
+    @Test
+    fun `existing saved provider settings are not overwritten by free tier bootstrap`() = runTest(dispatcher) {
+        storage.settings = ModelSettings(
+            provider = ProviderPreset.DEEPSEEK,
+            baseUrl = ProviderPreset.DEEPSEEK.defaultBaseUrl,
+            model = "deepseek-chat",
+            apiKey = "sk-user-key",
+            savedAt = 123L,
+        )
+        viewModel = MainViewModel(
+            repository = repository,
+            settingsStorage = storage,
+            chatService = chat,
+            ioDispatcher = dispatcher,
+            clock = { now },
+            idGenerator = { "id-${++idCounter}" },
+            streamPersistIntervalMs = 0L,
+            reviewStore = reviewStore,
+            reminderScheduling = reminder,
+            reviewNotifier = notifier,
+            freeTierSupabaseUrl = "https://example.supabase.co",
+        )
+        advanceUntilIdle()
+
+        assertEquals(ProviderPreset.DEEPSEEK, viewModel.settings.value.provider)
+        assertEquals("sk-user-key", viewModel.settings.value.apiKey)
+        assertEquals(123L, viewModel.settings.value.savedAt)
+        assertEquals("sk-user-key", storage.settings.apiKey)
     }
 }
 

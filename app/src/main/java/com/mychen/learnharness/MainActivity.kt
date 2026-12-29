@@ -7,6 +7,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import com.mychen.learnharness.account.SupabaseConfig
 import com.mychen.learnharness.ui.LearnHarnessApp
 import com.mychen.learnharness.ui.MainViewModel
 import com.mychen.learnharness.ui.theme.LearnHarnessTheme
@@ -36,6 +37,7 @@ class MainActivity : ComponentActivity() {
             reviewStore = app.container.reviewStore,
             reminderScheduling = app.container.reviewReminderScheduler,
             reviewNotifier = app.container.reviewNotifier,
+            freeTierSupabaseUrl = SupabaseConfig.fromBuildConfig().url,
         )
     }
 

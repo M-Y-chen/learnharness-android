@@ -71,6 +71,7 @@ import com.mychen.learnharness.BuildConfig
 import com.mychen.learnharness.R
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.domain.BaseUrl
+import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.SettingsValidator
 import com.mychen.learnharness.review.ReviewSettings
@@ -129,6 +130,7 @@ fun SettingsScreen(
     var showAgplDialog by rememberSaveable { mutableStateOf(false) }
 
     val provider = ProviderPreset.fromName(providerName)
+    val freeDraft = provider == ProviderPreset.CUSTOM && FreeTier.isFreeBaseUrl(baseUrl)
     val appliedKey = buildString {
         append(settings.provider.name).append('|').append(settings.baseUrl).append('|')
             .append(settings.model).append('|').append(settings.apiKey).append('|')
@@ -225,7 +227,11 @@ fun SettingsScreen(
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                text = "所有请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口），不经过任何中间服务器。",
+                text = if (freeDraft) {
+                    "当前使用免费体验（智谱 GLM）：请求会经发布者代理转发给模型提供方，受每日限额约束；代理不保存对话内容。可在下方改用你自己的服务商与 Key。"
+                } else {
+                    "所有请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口）。发布者代理仅在「免费体验」开启时参与转发。"
+                },
                 style = MaterialTheme.typography.bodySmall,
                 color = colors.onSurfaceVariant,
             )
@@ -253,7 +259,7 @@ fun SettingsScreen(
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Text(
-                            text = provider.label,
+                            text = if (freeDraft) "免费体验（发布者代理）" else provider.label,
                             style = MaterialTheme.typography.bodyLarge,
                             color = colors.onSurface,
                             modifier = Modifier.weight(1f),
@@ -397,7 +403,13 @@ fun SettingsScreen(
                 modifier = Modifier.fillMaxWidth().testTag("settings_api_key"),
                 label = { Text("API Key") },
                 placeholder = {
-                    Text(if (provider.isCustom) "本地免鉴权服务可留空" else "粘贴你的 API Key")
+                    Text(
+                        when {
+                            freeDraft -> "免费体验无需填写 API Key（由发布者代理）"
+                            provider.isCustom -> "本地免鉴权服务可留空"
+                            else -> "粘贴你的 API Key"
+                        },
+                    )
                 },
                 isError = apiKeyError.isNotEmpty(),
                 supportingText = {
@@ -676,7 +688,7 @@ fun SettingsScreen(
                     )
                     Spacer(Modifier.height(8.dp))
                     PrivacyBullet("API Key 保存在本机应用私有存储（SharedPreferences，未额外加密），不参与系统备份，不会发送给除你配置的模型服务之外的任何一方——除非你主动在「账号与同步」设置同步口令并解锁保险库后保存设置，此时 API Key 仅以 AES-256-GCM 密文上传到你的 Supabase 账号；同步口令与明文 Key 不会上传。")
-                    PrivacyBullet("应用只与你配置的模型服务地址、你主动使用的 DeepSeek 云端语音、以及可选的（你/发布者自建）Supabase 账号服务通信。没有遥测、广告、自动更新或自建中转服务器。")
+                    PrivacyBullet("应用只与你配置的模型服务地址（或默认「免费体验」的发布者代理转发服务）、你主动使用的 DeepSeek 云端语音、以及可选的 Supabase 账号服务通信。没有遥测、广告或自动更新；免费体验代理只保存加盐哈希后的限额计数，不保存对话内容。")
                     PrivacyBullet("会话、知识要点、出题/复习设置、复习队列与复习历史默认只保存在本机应用私有目录（其中通知权限、精确闹钟状态与“今天是否已提醒”标记仅存本机、不参与同步）；若你登录并同步，会话、知识要点、设置与复习数据会以明文保存到你的 Supabase 项目中（RLS 仅本人可读写；项目所有者可在控制台查看）。云端不保存登录密码、同步口令、派生密钥或明文 API Key。")
                     PrivacyBullet("不登录时全部功能仍在本机使用，不会创建账号绑定或触碰云同步元数据。退出登录保留本机数据；「清空本地数据」会解除本机账号绑定并清除登录状态、保险库本地信封与缓存，但不会删除云端数据（重新登录可恢复）。切换账号需确认并清理本机旧账号数据。")
                     PrivacyBullet("卸载应用或在下方「清空本地数据」会删除全部本机会话、要点、设置与 API Key。")
@@ -684,7 +696,7 @@ fun SettingsScreen(
                     PrivacyBullet("应用申请网络权限（INTERNET）、录音权限（RECORD_AUDIO，仅在你主动点击麦克风开始应用内语音时请求），以及仅用于复习提醒的通知权限（POST_NOTIFICATIONS）、开机/时间变更后重排提醒所需的 RECEIVE_BOOT_COMPLETED 与精确闹钟特殊权限（SCHEDULE_EXACT_ALARM，Android 12+）。通知与精确闹钟权限可拒绝，拒绝后只是不发送系统提醒，应用内复习不受影响；不含存储、相册、位置等其他权限，也不做文件/图片上传（导出的 .ics 仅写入应用缓存并经系统分享面板交给你选择的应用）。")
                     PrivacyBullet("应用内语音使用 DeepSeek 云端识别：录音会先上传到 DeepSeek 云端转写（按量计费，受 DeepSeek 服务条款与隐私政策约束）；应用不把录音写入磁盘或日志、不保留音频，识别结果只写入输入框草稿、不会自动发送。不配置 DeepSeek 语音 Key 时不会录音，可继续使用系统输入法的语音输入（由输入法处理）。")
                     PrivacyBullet("安卓版不提供应用内本地语音识别（无 SenseVoice 等本地模型）；系统输入法语音与 DeepSeek 云端语音均为可选方式，不会自动替代系统输入法。")
-                    PrivacyBullet("对话内容会发送给你配置的模型服务商，其数据处理方式受该服务商的隐私政策约束。")
+                    PrivacyBullet("对话内容会发送给你配置的模型服务商，其数据处理方式受该服务商的隐私政策约束。使用免费体验时，内容会经发布者代理转发给智谱 GLM，适用智谱的条款与隐私政策；代理本身不保存对话内容。")
                 }
             }
 
