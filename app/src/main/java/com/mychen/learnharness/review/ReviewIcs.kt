@@ -15,7 +15,7 @@ import java.time.format.DateTimeFormatter
  */
 object ReviewIcs {
 
-    const val PRODID = "-//Qingxue//Review//ZH"
+    const val PRODID = "-//Lijie//Review//ZH"
     const val CALENDAR_NAME = "复习计划"
     private const val CRLF = "\r\n"
     private const val MAX_LINE_OCTETS = 75

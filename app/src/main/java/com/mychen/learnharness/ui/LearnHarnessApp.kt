@@ -428,7 +428,7 @@ private fun LoadingScreen() {
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
-                    text = "LH",
+                    text = "理",
                     color = Color.White,
                     fontSize = 24.sp,
                     fontWeight = FontWeight.Bold,
@@ -436,7 +436,7 @@ private fun LoadingScreen() {
             }
             Spacer(Modifier.height(14.dp))
             Text(
-                text = "LearnHarness 非官方二创版",
+                text = "理阶",
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 color = colors.onSurface,

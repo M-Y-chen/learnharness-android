@@ -86,7 +86,7 @@ private const val UPSTREAM_URL = "https://github.com/amosblomqvist/learnharness"
 
 /**
  * 设置页：模型服务预设 / Base URL / 模型 / API Key / 测试连接 / 保存校验；
- * 关于（版本、非官方社区二创声明、上游致谢、技术标识说明、AGPL-3.0、第三方许可、隐私说明）；清空本地数据（二次确认）。
+ * 关于（版本、原创品牌与图标、非官方社区二创与上游致谢声明、本项目/上游源码链接、技术标识说明、AGPL-3.0、第三方许可、隐私说明）；清空本地数据（二次确认）。
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -611,7 +611,7 @@ fun SettingsScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp)) {
                     Text(
-                        text = "LearnHarness 非官方二创版",
+                        text = "理阶",
                         style = MaterialTheme.typography.titleMedium,
                         color = colors.onSurface,
                     )
@@ -623,13 +623,19 @@ fun SettingsScreen(
                     )
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        text = "LearnHarness 非官方二创版是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品，属非官方社区中文二创版；与上游项目没有隶属关系，也未获得其背书。上游 LearnHarness 的名称、图标与官方发布归其作者所有；本二创版恢复使用上游原版图标并叠加「非官方」角标以示区分。",
+                        text = "理阶是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品，属非官方社区中文二创版；与上游项目没有隶属关系，也未获得其背书。上游 LearnHarness 的名称、图标与官方发布归其作者所有；本应用使用独立的「理阶」品牌与原创图标，特此致谢上游。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = colors.onSurface,
                     )
                     Spacer(Modifier.height(6.dp))
                     Text(
                         text = "上游项目：$UPSTREAM_URL",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        text = "本项目源码（对应版本的完整源码与修改）：https://github.com/M-Y-chen/learnharness-android",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -872,7 +878,7 @@ private fun LicensesDialog(onDismiss: () -> Unit) {
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 Text(
-                    text = "LearnHarness 非官方二创版（非官方社区中文二创版）以 GNU AGPL-3.0 许可发布，是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品。完整许可见「AGPL-3.0 全文」、仓库 LICENSE 文件，或 https://www.gnu.org/licenses/agpl-3.0.html。",
+                    text = "理阶（基于 LearnHarness 的非官方社区中文二创版）以 GNU AGPL-3.0 许可发布，是基于 Amos Blomqvist 的 LearnHarness（AGPL-3.0）的独立衍生作品。完整许可见「AGPL-3.0 全文」、仓库 LICENSE 文件，或 https://www.gnu.org/licenses/agpl-3.0.html。",
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurface,
                 )

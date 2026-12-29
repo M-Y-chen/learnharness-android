@@ -47,7 +47,7 @@ class ReviewIcsTest {
         )
         val ics = ReviewIcs.build(items, defaultSettings, now)
 
-        assertTrue(ics.startsWith("BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Qingxue//Review//ZH\r\n"))
+        assertTrue(ics.startsWith("BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Lijie//Review//ZH\r\n"))
         assertTrue(ics.contains("CALSCALE:GREGORIAN\r\n"))
         assertTrue(ics.contains("METHOD:PUBLISH\r\n"))
         assertTrue(ics.contains("X-WR-CALNAME:复习计划\r\n"))

@@ -58,6 +58,7 @@ class HomeScreenTest {
         generatingSessionId: String? = null,
         learningResult: Boolean = true,
         practiceResult: Boolean = true,
+        usingFreeTier: Boolean = false,
     ) {
         composeRule.setContent {
             LearnHarnessTheme(darkTheme = false) {
@@ -77,24 +78,33 @@ class HomeScreenTest {
                     onOpenSession = { openedSession = it },
                     onDeleteSession = { deletedSession = it },
                     onOpenSettings = { settingsOpened++ },
+                    usingFreeTier = usingFreeTier,
                 )
             }
         }
     }
 
     @Test
-    fun `shows brand empty state and configuration guidance when unconfigured`() {
+    fun `shows simplified brand and hides empty states when unconfigured`() {
         setHome(configured = false)
 
-        composeRule.onNodeWithText("LearnHarness").assertExists()
-        composeRule.onNodeWithText("非官方二创版").assertExists()
-        composeRule.onNodeWithContentDescription("LearnHarness 非官方二创版").assertExists()
+        composeRule.onNodeWithText("理阶").assertExists()
+        composeRule.onNodeWithContentDescription("理阶").assertExists()
+        composeRule.onNodeWithText("你想学什么？").assertExists()
+        composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
+        composeRule.onNodeWithText("非官方二创版").assertDoesNotExist()
         composeRule.onNodeWithText("Qingxue").assertDoesNotExist()
         composeRule.onNodeWithText("轻学").assertDoesNotExist()
-        composeRule.onNodeWithText("尚未配置模型服务").assertExists()
-        composeRule.onNodeWithText("还没有学习记录").assertExists()
-        composeRule.onNodeWithText("开始学习").assertExists()
+        composeRule.onNodeWithText("账号").assertDoesNotExist()
+        // 没有知识要点时不显示参考要点开关；没有会话时不显示「最近会话」与空状态。
+        composeRule.onNodeWithTag("home_use_notes").assertDoesNotExist()
+        composeRule.onNodeWithText("参考已学知识要点").assertDoesNotExist()
+        composeRule.onNodeWithText("最近会话").assertDoesNotExist()
+        composeRule.onNodeWithText("还没有学习记录").assertDoesNotExist()
         composeRule.onNodeWithText("共 0 个").assertDoesNotExist()
+        // 首次使用的配置引导仍然保留。
+        composeRule.onNodeWithText("尚未配置模型服务").assertExists()
+        composeRule.onNodeWithText("开始学习").assertExists()
 
         composeRule.onNodeWithTag("home_open_settings").performScrollTo().performClick()
         composeRule.runOnIdle { assertEquals(1, settingsOpened) }
@@ -103,6 +113,15 @@ class HomeScreenTest {
         composeRule.onNodeWithTag("home_start_learning").performScrollTo().performClick()
         composeRule.onNodeWithText("请输入学习目标").assertExists()
         composeRule.runOnIdle { assertNull(startedLearning) }
+    }
+
+    @Test
+    fun `compact free tier notice is shown only when free tier is active`() {
+        setHome(configured = true, usingFreeTier = true)
+
+        composeRule.onNodeWithTag("home_free_tier_notice").performScrollTo().assertExists()
+        composeRule.onNodeWithText("经发布者代理，每日限额", substring = true).assertExists()
+        composeRule.onNodeWithText("你想学什么？").assertExists()
     }
 
     @Test
@@ -151,6 +170,7 @@ class HomeScreenTest {
         )
 
         composeRule.onNodeWithTag("home_mode_practice").performScrollTo().performClick()
+        composeRule.onNodeWithText("你想练什么？").assertExists()
         composeRule.onNodeWithText("练习主题（可选）").assertExists()
         composeRule.onNodeWithText("选择知识要点").assertExists()
 

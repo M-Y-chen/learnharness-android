@@ -2,7 +2,6 @@ package com.mychen.learnharness.ui.screens
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
@@ -24,7 +23,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.PlayArrow
@@ -51,7 +49,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
@@ -61,7 +58,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.data.model.Session
 import com.mychen.learnharness.review.Override
@@ -70,8 +66,6 @@ import com.mychen.learnharness.review.StudyOverrides
 import com.mychen.learnharness.domain.SessionProgress
 import com.mychen.learnharness.domain.TimeFormat
 import com.mychen.learnharness.ui.components.ConfirmDialog
-import com.mychen.learnharness.ui.components.EmptyState
-import com.mychen.learnharness.ui.components.InfoBanner
 import com.mychen.learnharness.ui.components.ModeBadge
 import com.mychen.learnharness.ui.components.QuizOverrideDraft
 import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
@@ -81,12 +75,12 @@ import com.mychen.learnharness.ui.components.isEmptyOverride
 import com.mychen.learnharness.ui.components.learningOverrides
 import com.mychen.learnharness.ui.components.plainText
 import com.mychen.learnharness.ui.components.practiceOverrides
-import com.mychen.learnharness.ui.theme.LocalLearnColors
 
 enum class HomeMode { LEARN, PRACTICE }
 
 /**
- * 首页（学习 tab）：品牌头部、未配置提示、学习/练习切换、各自表单与最近会话列表。
+ * 首页（学习 tab）简洁版：顶栏小号品牌名 + 紧凑模式切换、目标/基础表单、开始按钮，
+ * 出题设置与最近会话后置；未配置模型服务时才显示配置引导。
  * 表单校验在界面完成；返回 true 表示会话已创建（用于清空表单）。
  */
 @Composable
@@ -101,8 +95,8 @@ fun HomeScreen(
     onDeleteSession: (String) -> Unit,
     onOpenSettings: () -> Unit,
     /**
-     * 首页品牌区账号入口（可选；为 null 时不显示，保持既有调用/测试兼容）。
-     * 入口固定显示「账号」，不使用此标签，避免长昵称被截断；该参数保留用于兼容既有调用。
+     * 账号入口已从首页移至「设置 → 账号与同步」。这两个参数仅为兼容既有调用而保留，
+     * 首页不再渲染账号入口。
      */
     accountLabel: String? = null,
     onOpenAccount: (() -> Unit)? = null,
@@ -122,7 +116,6 @@ fun HomeScreen(
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
-    val extended = LocalLearnColors.current
     val sortedSessions = remember(sessions) { sessions.sortedByDescending { it.updatedAt } }
     val sortedNotes = remember(notes) { notes.sortedByDescending { it.updatedAt } }
     val notesAvailable = notes.isNotEmpty()
@@ -180,79 +173,33 @@ fun HomeScreen(
             .padding(horizontal = 20.dp)
             .padding(top = 16.dp, bottom = 28.dp),
     ) {
-        // 品牌头部：有意设计成两行品牌区——第一行 LearnHarness（单行不折行），
-        // 第二行「非官方二创版」琥珀徽标，其下 tagline；整个品牌区提供完整显示名的无障碍描述。
-        // 账号入口固定显示「账号」，不展示可能被截断的长昵称。
+        // 顶栏：只保留小号品牌名与紧凑的模式切换；账号入口收进「设置 → 账号与同步」。
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Box(
+            Text(
+                text = "理阶",
                 modifier = Modifier
-                    .size(44.dp)
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(Brush.linearGradient(extended.brandGradient)),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(
-                    text = "LH",
-                    color = Color.White,
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold,
-                )
-            }
-            Spacer(Modifier.width(12.dp))
-            Column(
-                modifier = Modifier
-                    .weight(1f)
-                    .semantics { contentDescription = "LearnHarness 非官方二创版" },
-            ) {
-                Text(
-                    text = "LearnHarness",
-                    style = MaterialTheme.typography.headlineSmall,
-                    fontWeight = FontWeight.Bold,
-                    color = colors.onSurface,
-                    maxLines = 1,
-                    softWrap = false,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                Spacer(Modifier.height(4.dp))
-                Surface(
-                    color = Color(0xFFF59E0B),
-                    contentColor = Color(0xFF111827),
-                    shape = RoundedCornerShape(6.dp),
-                ) {
-                    Text(
-                        text = "非官方二创版",
-                        modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.dp),
-                        style = MaterialTheme.typography.labelSmall,
-                        fontWeight = FontWeight.Bold,
-                        fontSize = 12.sp,
-                        lineHeight = 16.sp,
-                        color = Color(0xFF111827),
-                        maxLines = 1,
-                        softWrap = false,
-                    )
-                }
-                Spacer(Modifier.height(4.dp))
-                Text(
-                    text = "一步一步，把知识真正学会",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = colors.onSurfaceVariant,
-                )
-            }
-            if (onOpenAccount != null) {
-                TextButton(
-                    onClick = onOpenAccount,
-                    modifier = Modifier.testTag("home_account"),
-                ) {
-                    Text(
-                        text = "账号",
-                        style = MaterialTheme.typography.labelLarge,
-                        maxLines = 1,
-                    )
-                }
-            }
+                    .testTag("home_brand")
+                    .semantics { contentDescription = "理阶" },
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold,
+                color = colors.primary,
+                maxLines = 1,
+            )
+            Spacer(Modifier.weight(1f))
+            ModeToggle(selected = mode, onSelect = { modeName = it.name })
         }
 
-        Spacer(Modifier.height(18.dp))
+        Spacer(Modifier.height(24.dp))
+
+        Text(
+            text = if (mode == HomeMode.LEARN) "你想学什么？" else "你想练什么？",
+            modifier = Modifier.testTag("home_heading"),
+            style = MaterialTheme.typography.headlineSmall,
+            fontWeight = FontWeight.Bold,
+            color = colors.onSurface,
+        )
+
+        Spacer(Modifier.height(14.dp))
 
         if (!configured) {
             Surface(
@@ -292,32 +239,6 @@ fun HomeScreen(
             }
             Spacer(Modifier.height(16.dp))
         }
-        if (configured && usingFreeTier) {
-            Surface(
-                modifier = Modifier.fillMaxWidth().testTag("home_free_tier_notice"),
-                shape = RoundedCornerShape(14.dp),
-                color = colors.secondaryContainer,
-                contentColor = colors.onSecondaryContainer,
-            ) {
-                Row(
-                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Icon(Icons.Default.Info, contentDescription = null, modifier = Modifier.size(18.dp))
-                    Spacer(Modifier.width(8.dp))
-                    Text(
-                        text = "免费体验已启用（智谱 GLM，经发布者代理）· 每日有限额；可在设置中改用你自己的 Key。",
-                        style = MaterialTheme.typography.bodySmall,
-                    )
-                }
-            }
-            Spacer(Modifier.height(12.dp))
-        }
-
-        ModeToggle(selected = mode, onSelect = { modeName = it.name })
-
-        Spacer(Modifier.height(16.dp))
-
         when (mode) {
             HomeMode.LEARN -> {
                 OutlinedTextField(
@@ -330,8 +251,10 @@ fun HomeScreen(
                     label = { Text("学习目标") },
                     placeholder = { Text("例如：理解贝叶斯定理，并能解决实际问题") },
                     isError = goalError.isNotEmpty(),
-                    supportingText = {
-                        Text(goalError.ifEmpty { "必填 · 想学什么、学到什么程度，越具体越好" })
+                    supportingText = if (goalError.isNotEmpty()) {
+                        { Text(goalError) }
+                    } else {
+                        null
                     },
                     minLines = 2,
                     maxLines = 4,
@@ -350,40 +273,35 @@ fun HomeScreen(
                     shape = RoundedCornerShape(14.dp),
                     textStyle = MaterialTheme.typography.bodyMedium,
                 )
-                Spacer(Modifier.height(10.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = "参考已学知识要点",
-                            style = MaterialTheme.typography.titleSmall,
-                            color = colors.onSurface,
-                        )
-                        Text(
-                            text = if (notesAvailable) {
-                                "共 ${notes.size} 条要点会带入本次学习，AI 会按需参考"
-                            } else {
-                                "还没有知识要点，完成一次学习后会自动积累"
-                            },
-                            style = MaterialTheme.typography.bodySmall,
-                            color = colors.onSurfaceVariant,
+                if (notesAvailable) {
+                    Spacer(Modifier.height(6.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "参考已学知识要点",
+                                style = MaterialTheme.typography.titleSmall,
+                                color = colors.onSurface,
+                            )
+                            Text(
+                                text = "共 ${notes.size} 条要点会带入本次学习，AI 会按需参考",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        Spacer(Modifier.width(8.dp))
+                        Switch(
+                            checked = useNotes,
+                            onCheckedChange = { useNotes = it },
+                            modifier = Modifier
+                                .testTag("home_use_notes")
+                                .semantics { contentDescription = "参考已学知识要点" },
                         )
                     }
-                    Spacer(Modifier.width(8.dp))
-                    Switch(
-                        checked = useNotes && notesAvailable,
-                        onCheckedChange = { useNotes = it },
-                        enabled = notesAvailable,
-                        modifier = Modifier
-                            .testTag("home_use_notes")
-                            .semantics { contentDescription = "参考已学知识要点" },
-                    )
                 }
                 Spacer(Modifier.height(16.dp))
-                quizSection()
-                Spacer(Modifier.height(12.dp))
                 Button(
                     onClick = {
                         if (goal.isBlank()) {
@@ -417,6 +335,12 @@ fun HomeScreen(
                     Spacer(Modifier.width(6.dp))
                     Text("开始学习", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                 }
+                if (configured && usingFreeTier) {
+                    Spacer(Modifier.height(10.dp))
+                    FreeTierNotice()
+                }
+                Spacer(Modifier.height(18.dp))
+                quizSection()
             }
 
             HomeMode.PRACTICE -> {
@@ -430,8 +354,10 @@ fun HomeScreen(
                     label = { Text("练习主题（可选）") },
                     placeholder = { Text("例如：贝叶斯公式的应用") },
                     isError = practiceError.isNotEmpty(),
-                    supportingText = {
-                        Text(practiceError.ifEmpty { "填写主题，或在下方勾选知识要点（至少一项）" })
+                    supportingText = if (practiceError.isNotEmpty()) {
+                        { Text(practiceError) }
+                    } else {
+                        null
                     },
                     singleLine = true,
                     shape = RoundedCornerShape(14.dp),
@@ -516,15 +442,8 @@ fun HomeScreen(
                         }
                     }
                     Spacer(Modifier.height(6.dp))
-                } else {
-                    InfoBanner(
-                        text = "还没有知识要点：可以先完成一次学习，或只填写练习主题开始练习。",
-                    )
-                    Spacer(Modifier.height(6.dp))
                 }
 
-                Spacer(Modifier.height(12.dp))
-                quizSection()
                 Spacer(Modifier.height(12.dp))
                 Button(
                     onClick = {
@@ -560,38 +479,36 @@ fun HomeScreen(
                     Spacer(Modifier.width(6.dp))
                     Text("开始练习", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                 }
+                if (configured && usingFreeTier) {
+                    Spacer(Modifier.height(10.dp))
+                    FreeTierNotice()
+                }
+                Spacer(Modifier.height(18.dp))
+                quizSection()
             }
         }
 
-        Spacer(Modifier.height(30.dp))
+        if (sortedSessions.isNotEmpty()) {
+            Spacer(Modifier.height(30.dp))
 
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(
-                text = "最近会话",
-                style = MaterialTheme.typography.titleMedium,
-                color = colors.onSurface,
-            )
-            Spacer(Modifier.weight(1f))
-            if (sortedSessions.isNotEmpty()) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    text = "最近会话",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = colors.onSurface,
+                )
+                Spacer(Modifier.weight(1f))
                 Text(
                     text = "共 ${sortedSessions.size} 个",
                     style = MaterialTheme.typography.labelMedium,
                     color = colors.onSurfaceVariant,
                 )
             }
-        }
-        Spacer(Modifier.height(10.dp))
+            Spacer(Modifier.height(10.dp))
 
-        if (sortedSessions.isEmpty()) {
-            EmptyState(
-                icon = Icons.Default.Edit,
-                title = "还没有学习记录",
-                message = "在上方输入学习目标或练习主题，开始你的第一课。",
-            )
-        } else {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 sortedSessions.forEach { session ->
                     SessionCard(
@@ -624,38 +541,59 @@ fun HomeScreen(
 private fun ModeToggle(selected: HomeMode, onSelect: (HomeMode) -> Unit) {
     val colors = MaterialTheme.colorScheme
     Surface(
-        modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(14.dp),
+        shape = RoundedCornerShape(10.dp),
         color = colors.surfaceContainerHigh,
     ) {
-        Row(modifier = Modifier.fillMaxWidth().padding(4.dp)) {
+        Row(modifier = Modifier.padding(3.dp)) {
             HomeMode.entries.forEach { mode ->
                 val isSelected = mode == selected
                 val label = if (mode == HomeMode.LEARN) "学习" else "练习"
                 Surface(
                     modifier = Modifier
-                        .weight(1f)
-                        .clip(RoundedCornerShape(10.dp))
+                        .clip(RoundedCornerShape(8.dp))
                         .selectable(
                             selected = isSelected,
                             role = Role.Tab,
                             onClick = { onSelect(mode) },
                         )
                         .testTag(if (mode == HomeMode.LEARN) "home_mode_learn" else "home_mode_practice"),
-                    shape = RoundedCornerShape(10.dp),
+                    shape = RoundedCornerShape(8.dp),
                     color = if (isSelected) colors.primary else Color.Transparent,
                     contentColor = if (isSelected) colors.onPrimary else colors.onSurfaceVariant,
                 ) {
                     Text(
                         text = label,
-                        modifier = Modifier.fillMaxWidth().padding(vertical = 10.dp),
-                        style = MaterialTheme.typography.labelLarge,
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
+                        style = MaterialTheme.typography.labelMedium,
                         fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Medium,
                         textAlign = TextAlign.Center,
                     )
                 }
             }
         }
+    }
+}
+
+/** 免费体验披露：保留透明说明，但压缩为开始按钮下方的一行小字，不再占用首屏大块区域。 */
+@Composable
+private fun FreeTierNotice() {
+    val colors = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier.fillMaxWidth().testTag("home_free_tier_notice"),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = Icons.Default.Info,
+            contentDescription = null,
+            modifier = Modifier.size(14.dp),
+            tint = colors.onSurfaceVariant,
+        )
+        Spacer(Modifier.width(6.dp))
+        Text(
+            text = "免费体验 · 智谱 GLM（经发布者代理，每日限额）",
+            style = MaterialTheme.typography.bodySmall,
+            color = colors.onSurfaceVariant,
+        )
     }
 }
 

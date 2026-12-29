@@ -45,8 +45,8 @@ object ReviewIcsShare {
         val send = Intent(Intent.ACTION_SEND).apply {
             type = MIME_TYPE
             putExtra(Intent.EXTRA_STREAM, uri)
-            putExtra(Intent.EXTRA_SUBJECT, "LearnHarness 复习计划")
-            putExtra(Intent.EXTRA_TEXT, "由 LearnHarness 导出的复习计划快照（.ics）。后续计划变化需重新导出。")
+            putExtra(Intent.EXTRA_SUBJECT, "理阶 复习计划")
+            putExtra(Intent.EXTRA_TEXT, "由理阶导出的复习计划快照（.ics）。后续计划变化需重新导出。")
             clipData = ClipData.newRawUri(FILE_NAME, uri)
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }

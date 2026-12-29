@@ -17,7 +17,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
-/** 账号入口：首页品牌区（固定显示「账号」）+ 设置页「账号与同步」；未传入入口回调时不显示（兼容旧行为）。 */
+/** 账号入口：首页已移除（HomeScreen 的账号参数仅保留调用兼容）；设置页「账号与同步」在传入回调时显示。 */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class AccountEntryTest {
@@ -67,29 +67,29 @@ class AccountEntryTest {
     }
 
     @Test
-    fun `home brand header shows account entry when provided and invokes callback`() {
+    fun `home no longer shows account entry even when callback is provided`() {
         setHome(
             accountLabel = "一个非常长的账号昵称用于测试截断",
             onOpenAccount = { accountClicks++ },
         )
-        composeRule.onNodeWithText("LearnHarness").assertExists()
-        composeRule.onNodeWithText("非官方二创版").assertExists()
-        composeRule.onNodeWithContentDescription("LearnHarness 非官方二创版").assertExists()
-        composeRule.onNodeWithTag("home_account").assertExists()
-        composeRule.onNodeWithText("账号").assertExists()
+        composeRule.onNodeWithText("理阶").assertExists()
+        composeRule.onNodeWithContentDescription("理阶").assertExists()
+        composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
+        composeRule.onNodeWithText("非官方二创版").assertDoesNotExist()
+        composeRule.onNodeWithTag("home_account").assertDoesNotExist()
+        composeRule.onNodeWithText("账号").assertDoesNotExist()
         composeRule.onNodeWithText("一个非常长的账号昵称用于测试截断").assertDoesNotExist()
-        composeRule.onNodeWithTag("home_account").performClick()
-        composeRule.waitForIdle()
-        assertEquals(1, accountClicks)
+        composeRule.runOnIdle { assertEquals(0, accountClicks) }
     }
 
     @Test
-    fun `home hides account entry when callback is absent`() {
+    fun `home uses the new brand and has no account entry when callback is absent`() {
         setHome(accountLabel = null, onOpenAccount = null)
         composeRule.onNodeWithTag("home_account").assertDoesNotExist()
-        composeRule.onNodeWithText("LearnHarness").assertExists()
-        composeRule.onNodeWithText("非官方二创版").assertExists()
-        composeRule.onNodeWithContentDescription("LearnHarness 非官方二创版").assertExists()
+        composeRule.onNodeWithText("理阶").assertExists()
+        composeRule.onNodeWithContentDescription("理阶").assertExists()
+        composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
+        composeRule.onNodeWithText("非官方二创版").assertDoesNotExist()
     }
 
     @Test
