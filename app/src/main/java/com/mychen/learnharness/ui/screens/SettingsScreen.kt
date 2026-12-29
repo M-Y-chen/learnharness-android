@@ -73,9 +73,12 @@ import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.domain.BaseUrl
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.SettingsValidator
+import com.mychen.learnharness.review.ReviewSettings
 import com.mychen.learnharness.ui.ConnectionTestState
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.InfoBanner
+import com.mychen.learnharness.ui.components.ReviewPermissionsSection
+import com.mychen.learnharness.ui.components.ReviewSettingsEditor
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 
 private const val UPSTREAM_URL = "https://github.com/amosblomqvist/learnharness"
@@ -96,6 +99,14 @@ fun SettingsScreen(
     /** 账号与同步入口（可选；为 null 时不显示入口，保持既有调用/测试兼容）。 */
     accountLabel: String? = null,
     onOpenAccount: (() -> Unit)? = null,
+    /** 出题与复习默认设置（`viewModel.review.settings`）。 */
+    reviewSettings: ReviewSettings = ReviewSettings(),
+    /** 保存出题与复习设置（调用 ViewModel.updateReviewSettings）；返回 false 时界面提示失败。 */
+    onSaveReviewSettings: ((ReviewSettings) -> Boolean)? = null,
+    /** 发送测试通知（调用 ViewModel.sendTestReviewNotification）；为 null 时不显示测试按钮。 */
+    onTestReviewNotification: (() -> Boolean)? = null,
+    /** 通知/精确闹钟权限授予或从系统设置返回后重排提醒（调用 ViewModel.rescheduleReviewReminders）。 */
+    onRescheduleReviewReminders: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -187,7 +198,7 @@ fun SettingsScreen(
                 Column {
                     Text("设置", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
                     Text(
-                        text = "模型服务与本地数据",
+                        text = "模型服务 · 出题与复习 · 本地数据",
                         style = MaterialTheme.typography.labelSmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -554,6 +565,22 @@ fun SettingsScreen(
                 )
             }
 
+            // ---------------- 出题与复习 ----------------
+            Spacer(Modifier.height(26.dp))
+            HorizontalDivider(color = colors.outlineVariant)
+            Spacer(Modifier.height(18.dp))
+            ReviewSettingsEditor(
+                settings = reviewSettings,
+                onSave = { draft -> onSaveReviewSettings?.invoke(draft) ?: true },
+            )
+            Spacer(Modifier.height(20.dp))
+            HorizontalDivider(color = colors.outlineVariant)
+            Spacer(Modifier.height(16.dp))
+            ReviewPermissionsSection(
+                onTestNotification = onTestReviewNotification,
+                onReschedule = onRescheduleReviewReminders,
+            )
+
             // ---------------- 关于 ----------------
             Spacer(Modifier.height(26.dp))
             HorizontalDivider(color = colors.outlineVariant)
@@ -650,11 +677,11 @@ fun SettingsScreen(
                     Spacer(Modifier.height(8.dp))
                     PrivacyBullet("API Key 保存在本机应用私有存储（SharedPreferences，未额外加密），不参与系统备份，不会发送给除你配置的模型服务之外的任何一方——除非你主动在「账号与同步」设置同步口令并解锁保险库后保存设置，此时 API Key 仅以 AES-256-GCM 密文上传到你的 Supabase 账号；同步口令与明文 Key 不会上传。")
                     PrivacyBullet("应用只与你配置的模型服务地址、你主动使用的 DeepSeek 云端语音、以及可选的（你/发布者自建）Supabase 账号服务通信。没有遥测、广告、自动更新或自建中转服务器。")
-                    PrivacyBullet("会话、知识要点与设置默认只保存在本机应用私有目录；若你登录并同步，这些内容会以明文保存到你的 Supabase 项目中（RLS 仅本人可读写；项目所有者可在控制台查看）。云端不保存登录密码、同步口令、派生密钥或明文 API Key。")
+                    PrivacyBullet("会话、知识要点、出题/复习设置、复习队列与复习历史默认只保存在本机应用私有目录（其中通知权限、精确闹钟状态与“今天是否已提醒”标记仅存本机、不参与同步）；若你登录并同步，会话、知识要点、设置与复习数据会以明文保存到你的 Supabase 项目中（RLS 仅本人可读写；项目所有者可在控制台查看）。云端不保存登录密码、同步口令、派生密钥或明文 API Key。")
                     PrivacyBullet("不登录时全部功能仍在本机使用，不会创建账号绑定或触碰云同步元数据。退出登录保留本机数据；「清空本地数据」会解除本机账号绑定并清除登录状态、保险库本地信封与缓存，但不会删除云端数据（重新登录可恢复）。切换账号需确认并清理本机旧账号数据。")
                     PrivacyBullet("卸载应用或在下方「清空本地数据」会删除全部本机会话、要点、设置与 API Key。")
                     PrivacyBullet("为支持本地/局域网模型服务，自定义 Base URL 允许 http://。使用 http 时 API Key 与对话内容会以明文经过网络，请仅在可信网络中使用，并优先选择 https。")
-                    PrivacyBullet("应用仅申请网络权限（INTERNET）与录音权限（RECORD_AUDIO）。录音权限只在你主动点击麦克风开始应用内语音时请求；不含存储、相册、位置等其他权限，也不做文件/图片上传。")
+                    PrivacyBullet("应用申请网络权限（INTERNET）、录音权限（RECORD_AUDIO，仅在你主动点击麦克风开始应用内语音时请求），以及仅用于复习提醒的通知权限（POST_NOTIFICATIONS）、开机/时间变更后重排提醒所需的 RECEIVE_BOOT_COMPLETED 与精确闹钟特殊权限（SCHEDULE_EXACT_ALARM，Android 12+）。通知与精确闹钟权限可拒绝，拒绝后只是不发送系统提醒，应用内复习不受影响；不含存储、相册、位置等其他权限，也不做文件/图片上传（导出的 .ics 仅写入应用缓存并经系统分享面板交给你选择的应用）。")
                     PrivacyBullet("应用内语音使用 DeepSeek 云端识别：录音会先上传到 DeepSeek 云端转写（按量计费，受 DeepSeek 服务条款与隐私政策约束）；应用不把录音写入磁盘或日志、不保留音频，识别结果只写入输入框草稿、不会自动发送。不配置 DeepSeek 语音 Key 时不会录音，可继续使用系统输入法的语音输入（由输入法处理）。")
                     PrivacyBullet("安卓版不提供应用内本地语音识别（无 SenseVoice 等本地模型）；系统输入法语音与 DeepSeek 云端语音均为可选方式，不会自动替代系统输入法。")
                     PrivacyBullet("对话内容会发送给你配置的模型服务商，其数据处理方式受该服务商的隐私政策约束。")

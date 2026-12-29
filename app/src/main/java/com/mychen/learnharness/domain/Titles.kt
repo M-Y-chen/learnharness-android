@@ -11,6 +11,12 @@ object Titles {
         return title.ifEmpty { "学习会话" }
     }
 
+    /** 复习会话标题：“复习：<知识点标题>”。 */
+    fun forReview(itemTitle: String): String {
+        val title = collapse(itemTitle).ifEmpty { "未命名知识点" }
+        return "复习：" + shorten(title, MAX_TITLE_LENGTH)
+    }
+
     fun forPractice(topic: String, selectedNotes: List<NotePoint>): String {
         val topicText = collapse(topic)
         if (topicText.isNotEmpty()) return shorten(topicText, MAX_TITLE_LENGTH)

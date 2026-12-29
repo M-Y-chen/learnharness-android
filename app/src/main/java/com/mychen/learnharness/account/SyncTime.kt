@@ -22,4 +22,17 @@ object SyncTime {
 
     /** epoch ms → ISO-8601 UTC（`Z`）。 */
     fun iso(ms: Long): String = Instant.ofEpochMilli(ms).toString()
+
+    /**
+     * 固定 3 位毫秒的 ISO-8601 UTC（`yyyy-MM-dd'T'HH:mm:ss.SSS'Z'`），与 JS `toISOString()` 及桌面 review payload 一致。
+     * `Instant.toString()` 在整秒时会省略 `.000`；`shared.review_*` 的 `client_updated_at` 用本格式，
+     * 保证与 payload.updatedAt（ReviewTime.iso）字符串完全相等（SPEC §2.1）。
+     */
+    fun isoMillis(ms: Long): String {
+        val instant = Instant.ofEpochMilli(ms)
+        val utc = java.time.format.DateTimeFormatter
+            .ofPattern("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'")
+            .withZone(java.time.ZoneOffset.UTC)
+        return utc.format(instant)
+    }
 }

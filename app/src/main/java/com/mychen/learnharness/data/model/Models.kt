@@ -2,6 +2,7 @@ package com.mychen.learnharness.data.model
 
 import com.mychen.learnharness.domain.BaseUrl
 import com.mychen.learnharness.domain.ProviderPreset
+import com.mychen.learnharness.review.StudyConfig
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -99,6 +100,10 @@ data class Session(
     val draft: String = "",
     /** 本会话已出过的题号（按出现顺序去重）；用于练习题目数与状态注入。 */
     val questionIds: List<String> = emptyList(),
+    /** 会话创建时解析并冻结的出题配置（SPEC §5.1）；旧会话为 null → 保持旧行为。 */
+    val study: StudyConfig? = null,
+    /** 复习会话对应的复习条目 id（`android:note:*` / `desktop:graph:*`）；非复习会话为 null。 */
+    val reviewItemId: String? = null,
 )
 
 // ---------------------------------------------------------------------------

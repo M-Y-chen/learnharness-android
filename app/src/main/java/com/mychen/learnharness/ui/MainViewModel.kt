@@ -7,6 +7,7 @@ import com.mychen.learnharness.account.AccountDeps
 import com.mychen.learnharness.account.AccountManager
 import com.mychen.learnharness.account.AccountUiState
 import com.mychen.learnharness.account.CloudConversation
+import com.mychen.learnharness.account.SyncPhase
 import com.mychen.learnharness.account.SyncUiState
 import com.mychen.learnharness.account.VaultUiState
 import com.mychen.learnharness.data.model.AnswerRecord
@@ -36,6 +37,23 @@ import com.mychen.learnharness.network.ApiErrors
 import com.mychen.learnharness.network.ChatService
 import com.mychen.learnharness.network.ConnectionTestResult
 import com.mychen.learnharness.network.StreamEvent
+import com.mychen.learnharness.review.Override
+import com.mychen.learnharness.review.ReviewIcs
+import com.mychen.learnharness.review.ReviewLimits
+import com.mychen.learnharness.review.ReviewNotifier
+import com.mychen.learnharness.review.ReviewRatingOutcome
+import com.mychen.learnharness.review.ReviewReminderScheduling
+import com.mychen.learnharness.review.ReviewSelfAssessment
+import com.mychen.learnharness.review.ReviewSessionInfo
+import com.mychen.learnharness.review.ReviewSettings
+import com.mychen.learnharness.review.ReviewSources
+import com.mychen.learnharness.review.ReviewState
+import com.mychen.learnharness.review.ReviewStore
+import com.mychen.learnharness.review.ReviewStudy
+import com.mychen.learnharness.review.ReviewUiState
+import com.mychen.learnharness.review.ReviewUiStates
+import com.mychen.learnharness.review.StudyConfig
+import com.mychen.learnharness.review.StudyOverrides
 import com.mychen.learnharness.voice.AsrError
 import com.mychen.learnharness.voice.AsrKeys
 import com.mychen.learnharness.voice.AsrResult
@@ -59,6 +77,8 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -97,6 +117,12 @@ class MainViewModel(
     private val voiceRecorder: VoiceRecorder = NoOpVoiceRecorder(),
     private val asrService: AsrService = NoOpAsrService(),
     private val accountDeps: AccountDeps? = null,
+    /** 复习数据存储（AppContainer 传入共享实例；为 null 时复习功能禁用，既有本地/账号功能不受影响）。 */
+    private val reviewStore: ReviewStore? = null,
+    /** 提醒调度（真实实现 = AlarmManager；测试可注入假实现）。 */
+    private val reminderScheduling: ReviewReminderScheduling? = null,
+    /** 通知发送（测试通知；真实实现 = AndroidReviewNotifier）。 */
+    private val reviewNotifier: ReviewNotifier? = null,
 ) : ViewModel() {
 
     val sessions: StateFlow<List<Session>> = repository.sessions
@@ -104,6 +130,9 @@ class MainViewModel(
 
     private val _loaded = MutableStateFlow(false)
     val loaded: StateFlow<Boolean> = _loaded.asStateFlow()
+
+    /** 首次本地数据加载（会话/知识要点）是否成功完成；未完成前绝不用空 notes 做复习来源对账。 */
+    private val repositoryLoaded = MutableStateFlow(false)
 
     private val _settings = MutableStateFlow(ModelSettings())
     val settings: StateFlow<ModelSettings> = _settings.asStateFlow()
@@ -153,6 +182,8 @@ class MainViewModel(
             ioDispatcher = deps.ioDispatcher,
             clock = clock,
             syncAllowed = { !_generation.value.isGenerating },
+            reviewStore = reviewStore,
+            onReviewApplied = { onReviewAppliedFromSync() },
             httpClient = deps.httpClient,
         )
     }
@@ -169,14 +200,136 @@ class MainViewModel(
     private val _emptyCloud = MutableStateFlow<List<CloudConversation>>(emptyList())
     val cloudConversations: StateFlow<List<CloudConversation>> = accountManager?.cloudConversations ?: _emptyCloud.asStateFlow()
 
+    /** 复习 UI 状态（items/settings/sources/today/dueCount/overdueCount…）；reviewStore 为 null 时保持默认未加载。 */
+    private val _review = MutableStateFlow(ReviewUiState())
+    val review: StateFlow<ReviewUiState> = _review.asStateFlow()
+
+    /** 通知点击“打开复习页”事件（MainActivity 读 Intent extra 后调用 [requestOpenReview]；UI 处理后调用 [consumeOpenReview]）。 */
+    private val _openReview = MutableStateFlow(false)
+    val openReview: StateFlow<Boolean> = _openReview.asStateFlow()
+
     init {
         viewModelScope.launch {
             val loadedSettings = runCatching { settingsStorage.load() }.getOrDefault(ModelSettings())
             _settings.value = loadedSettings
             withContext(ioDispatcher) {
-                runCatching { repository.load() }
+                val repoLoaded = runCatching { repository.load() }.isSuccess
+                repositoryLoaded.value = repoLoaded
+                reviewStore?.let { store ->
+                    runCatching { store.load() }
+                    consumeRecoveryIfLocalOnly(store)
+                    // 首次/启动 reconcile（存量入队或新知识点入队）+ 清理已过期 snooze（不补发）。
+                    // 只有本地知识要点确实加载成功才对账：否则空 notes 会把 Android 来源条目误判为“来源已删除”。
+                    if (repoLoaded) {
+                        runCatching { store.reconcileWithSources(repository.notes.value, clock()) }
+                    }
+                    runCatching { store.clearExpiredSnoozes(clock()) }
+                }
             }
+            publishReview()
+            reviewStore?.let { store ->
+                // review state 变化（本机操作/同步应用/提醒清除 snooze）→ 刷新 UI + 重排提醒。
+                launch {
+                    store.state.collect { state ->
+                        publishReview(state)
+                        withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
+                    }
+                }
+                // 知识要点变化（生成、删除、同步应用）→ reconcile（自动收录/更新/删除）。
+                //  - reconcile 执行时读取“当前最新 notes”（不是触发时的旧快照），避免换号清空/同步并发时用旧空 notes 误删；
+                //  - 若正在拉取/推送同步（SYNCING）：等本轮同步结束后再 reconcile，避免在同步拉取 review 条目之前
+                //    就为本机/远端新要点按 stock 新建条目，进而以更新的 updatedAt 覆盖远端已有 FSRS/历史。
+                launch {
+                    repository.notes.drop(1).collect { reconcileReviewFromNotes() }
+                }
+            }
+            withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
+            if (reviewStore != null) onLocalDataChanged()
             _loaded.value = true
+        }
+    }
+
+    /** 由 review state + 当前 notes 构建并发布 [ReviewUiState]（UI 立即看到最新 items/dueCount）。 */
+    private fun publishReview(state: ReviewState? = null) {
+        val store = reviewStore ?: return
+        val resolved = state ?: runCatching { store.currentState() }.getOrNull() ?: return
+        _review.value = runCatching {
+            ReviewUiStates.build(resolved, repository.notes.value, clock())
+        }.getOrElse { _review.value.copy(items = resolved.items.values.toList(), settings = resolved.settings) }
+    }
+
+    /**
+     * 按当前 notes 做一次 reconcile 并发布；有变化时触发同步去抖。
+     * 若正在同步（SYNCING）：先等本轮同步结束（在 IO 线程执行前再检查一次，防止“检查后同步才启动”的竞态），
+     * 避免在同步拉取 review 条目之前为本机/远端新要点按 stock 新建条目，以更新的 updatedAt 覆盖远端已有 FSRS/历史。
+     */
+    /**
+     * 无账号/纯本地模式（accountManager == null）：不存在云端 review 数据可被 tombstone/覆盖，
+     * 损坏恢复标记可直接消费，让 reconcile 重新为现有 sources 按 new 排期补建条目。
+     * 有账号时必须由 SyncEngine 先“忘旧快照 + 重拉云端”后再消费，避免新条目以更新的 updatedAt 覆盖远端 FSRS。
+     */
+    private fun consumeRecoveryIfLocalOnly(store: ReviewStore) {
+        if (accountManager != null) return
+        if (runCatching { store.hasRecoveryPending() }.getOrDefault(false)) {
+            runCatching { store.consumeRecoveryPending() }
+        }
+    }
+
+    private suspend fun reconcileReviewFromNotes() {
+        val store = reviewStore ?: return
+        while (true) {
+            if (syncState.value.phase == SyncPhase.SYNCING) {
+                syncState.first { it.phase != SyncPhase.SYNCING }
+            }
+            var retry = false
+            val changed = withContext(ioDispatcher) {
+                if (syncState.value.phase == SyncPhase.SYNCING) {
+                    retry = true
+                    false
+                } else {
+                    runCatching { store.reconcileWithSources(repository.notes.value, clock()).changed }
+                        .getOrDefault(false)
+                }
+            }
+            if (retry) continue
+            publishReview()
+            if (changed) onLocalDataChanged()
+            return
+        }
+    }
+
+    /** 本机 review 数据变化后：重排提醒 + 触发账号同步去抖。 */
+    private fun onReviewDataLocallyChanged() {
+        viewModelScope.launch {
+            withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
+        }
+        onLocalDataChanged()
+    }
+
+    /**
+     * 同步采用/删除远端 review 数据后（AccountManager 的 IO 协程回调）：
+     * 刷新 UI + reconcile（例如远端把 autoEnroll 从关改开 → 现有 sources 按 stock 入队）+ 重排提醒；
+     * reconcile 若新增了本机条目则触发同步去抖把这些条目上传。
+     */
+    private fun onReviewAppliedFromSync() {
+        publishReview()
+        viewModelScope.launch {
+            // 启动时同步与本地加载并行：若同步先完成（例如登录恢复后立即同步），必须等首次
+            // 本地加载结束再 reconcile，否则空 notes 会被当作“Android 来源全部删除”，
+            // 误删本机复习条目并把 tombstone 推上云端（2026-12-29 实测复现）。
+            _loaded.first { it }
+            if (!repositoryLoaded.value) return@launch
+            val added = withContext(ioDispatcher) {
+                val changed = runCatching {
+                    reviewStore?.reconcileWithSources(repository.notes.value, clock())?.changed
+                }.getOrDefault(false) == true
+                runCatching { reminderScheduling?.scheduleAll() }
+                changed
+            }
+            if (added) {
+                publishReview()
+                onLocalDataChanged()
+            }
         }
     }
 
@@ -265,8 +418,12 @@ class MainViewModel(
             withContext(ioDispatcher) {
                 repository.clearAll()
                 runCatching { settingsStorage.clear() }
+                // 账号清空/换号：复习计划（含设置、条目、suppressed、会话映射）一并清空；不触碰云端。
+                runCatching { reviewStore?.clearAll() }
             }
             _settings.value = ModelSettings()
+            _review.value = ReviewUiState()
+            withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
             // 清空本地数据同时解除本机账号绑定、token 与保险库本地信封；不删除云端数据（重新登录可恢复）。
             accountManager?.onLocalDataCleared()
             notifyUser("已清空本地数据")
@@ -280,8 +437,14 @@ class MainViewModel(
     /**
      * 创建学习会话并立即开始第一轮生成。成功返回新会话 id；校验失败/未配置返回 null。
      * 参考要点：开关打开时记录当前要点库中最近的至多 30 条（按更新时间倒序）。
+     * @param overrides 本次临时覆盖（难度/摸底题量/检查题量）；null = 全用全局默认。解析结果冻结进 [Session.study]。
      */
-    fun startLearning(goal: String, background: String, useNotes: Boolean): String? {
+    fun startLearning(
+        goal: String,
+        background: String,
+        useNotes: Boolean,
+        overrides: StudyOverrides? = null,
+    ): String? {
         if (!_loaded.value) {
             notifyUser("正在加载本地数据，请稍候")
             return null
@@ -305,6 +468,9 @@ class MainViewModel(
         } else {
             emptyList()
         }
+        // 全局默认 + 本次覆盖 → 冻结进会话（SPEC §1.1 / §5.1）。
+        val reviewSettings = runCatching { reviewStore?.currentState()?.settings }.getOrNull() ?: ReviewSettings()
+        val study = ReviewStudy.resolveLearning(reviewSettings, overrides)
         val session = Session(
             id = idGenerator(),
             mode = SessionMode.LEARN,
@@ -318,11 +484,17 @@ class MainViewModel(
                 ChatMessage(
                     id = idGenerator(),
                     role = MessageRole.USER,
-                    content = ConversationStart.learningMessage(goalText, background),
+                    content = ConversationStart.learningMessage(
+                        goal = goalText,
+                        background = background,
+                        probeCount = study.probeCount,
+                        checkCount = study.checkCount,
+                    ),
                     createdAt = now,
                     status = MessageStatus.COMPLETE,
                 ),
             ),
+            study = study,
         )
         if (!repository.addSession(session, persist = false)) {
             notifyUser("保存会话失败，请检查存储空间")
@@ -335,8 +507,13 @@ class MainViewModel(
     /**
      * 创建练习会话。主题与所选要点至少提供一项；所选要点按传入顺序注入参考上下文。
      * 成功返回新会话 id；校验失败/未配置返回 null。
+     * @param overrides 本次临时覆盖（统一每知识点题量 / 总题量 / 难度）；解析结果冻结进 [Session.study]。
      */
-    fun startPractice(topic: String, noteIds: List<String>): String? {
+    fun startPractice(
+        topic: String,
+        noteIds: List<String>,
+        overrides: StudyOverrides? = null,
+    ): String? {
         if (!_loaded.value) {
             notifyUser("正在加载本地数据，请稍候")
             return null
@@ -356,6 +533,10 @@ class MainViewModel(
         cancelVoice()
         _selectedNoteIds.value = emptyList()
         val now = clock()
+        // 全局默认 + 单点 overrides + 本次覆盖 → 冻结进会话（SPEC §1.1 / §5.1）。
+        val reviewSettings = runCatching { reviewStore?.currentState()?.settings }.getOrNull() ?: ReviewSettings()
+        val study = ReviewStudy.resolvePractice(reviewSettings, selected, overrides)
+        val targetCount = ReviewStudy.targetCount(study)
         val session = Session(
             id = idGenerator(),
             mode = SessionMode.PRACTICE,
@@ -368,11 +549,17 @@ class MainViewModel(
                 ChatMessage(
                     id = idGenerator(),
                     role = MessageRole.USER,
-                    content = ConversationStart.practiceMessage(topicText, selected.size),
+                    content = ConversationStart.practiceMessage(
+                        topic = topicText,
+                        noteCount = selected.size,
+                        targetCount = targetCount.takeIf { it > 0 },
+                        difficulty = study.difficulty,
+                    ),
                     createdAt = now,
                     status = MessageStatus.COMPLETE,
                 ),
             ),
+            study = study,
         )
         if (!repository.addSession(session, persist = false)) {
             notifyUser("保存会话失败，请检查存储空间")
@@ -751,9 +938,372 @@ class MainViewModel(
         draftPersistJob = null
         repository.clearAll()
         runCatching { settingsStorage.clear() }
+        // 换号/清空：review 数据一并清空（不同账号不串复习计划）。
+        runCatching { reviewStore?.clearAll() }
+        runCatching { reminderScheduling?.scheduleAll() }
         _settings.value = ModelSettings()
         _selectedNoteIds.value = emptyList()
     }
+
+    // -----------------------------------------------------------------------
+    // 复习（ReviewStore / 提醒调度 / 自评 / 同步去抖）
+    // -----------------------------------------------------------------------
+
+    /**
+     * 重新读取 review state、reconcile notes、清理过期 snooze，刷新 UI 并重排提醒。
+     * 进入复习页 / 通知点击 / 应用回到前台时可调用；notes 变更与同步应用也会自动触发。
+     */
+    fun refreshReview() {
+        val store = reviewStore ?: return
+        viewModelScope.launch {
+            // 通知冷启动时 MainActivity 会在本地数据加载前调用 requestOpenReview() → refreshReview()。
+            // 必须等首次加载完成再对账；否则此刻 repository.notes 还是空列表，会把 Android 来源条目
+            // 全部当作“来源已删除”移除并推 tombstone（2026-12-29 实测复现）。
+            _loaded.first { it }
+            if (!repositoryLoaded.value) return@launch
+            val changed = withContext(ioDispatcher) {
+                runCatching {
+                    store.load()
+                    consumeRecoveryIfLocalOnly(store)
+                    // 过期的 snooze 清空（不做补发）也属于本地变更，需要触发同步。
+                    val snoozeCleared = store.clearExpiredSnoozes(clock())
+                    val reconciled = store.reconcileWithSources(repository.notes.value, clock()).changed
+                    snoozeCleared || reconciled
+                }.getOrDefault(false)
+            }
+            publishReview()
+            withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
+            if (changed) onLocalDataChanged()
+        }
+    }
+
+    /** 保存完整出题/复习设置（规范化、savedAt=now、autoEnroll 关→开重置 reconcile；保存后 reconcile + 重排 + 同步去抖）。 */
+    fun updateReviewSettings(settings: ReviewSettings): Boolean {
+        val store = reviewStore ?: return false
+        val saved = runCatching { store.saveSettings(settings, clock()) }.getOrNull()
+        if (saved == null) {
+            notifyUser("保存复习设置失败，请重试")
+            return false
+        }
+        runCatching { store.reconcileWithSources(repository.notes.value, clock()) }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return true
+    }
+
+    /** 设置/清除单个知识点的出题覆盖（题量/难度）。null 或空覆盖 = 清除。 */
+    fun setReviewOverride(itemId: String, override: Override?): Boolean {
+        val store = reviewStore ?: return false
+        val ok = runCatching { store.setOverride(itemId, override, clock()) }.getOrDefault(false)
+        if (!ok) {
+            notifyUser("设置该知识点的出题覆盖失败")
+            return false
+        }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return true
+    }
+
+    /**
+     * 手动加入一个 Android 知识要点来源（忽略 suppressed/autoEnroll；按 new 排期；清除 suppressed）。
+     * @param sourceId 接受 note.id 或完整 `android:note:<noteId>`。
+     */
+    fun addReviewItem(sourceId: String): Boolean {
+        val store = reviewStore ?: return false
+        val noteId = ReviewSources.noteIdOf(sourceId)
+        val note = repository.notes.value.firstOrNull { it.id == noteId }
+        if (note == null) {
+            notifyUser("未找到该知识要点，无法加入复习")
+            return false
+        }
+        val item = runCatching { store.addManual(note, clock()) }.getOrNull()
+        if (item == null) {
+            notifyUser("加入复习失败，请重试")
+            return false
+        }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return true
+    }
+
+    /** 手动移除复习条目（记入 suppressedIds，防止自动收录再次创建）。 */
+    fun removeReviewItem(itemId: String): Boolean {
+        val store = reviewStore ?: return false
+        val ok = runCatching { store.removeItem(itemId) }.getOrDefault(false)
+        if (!ok) {
+            notifyUser("移除失败：未找到该复习条目")
+            return false
+        }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return true
+    }
+
+    /** 暂停/恢复复习条目（保留状态与历史；暂停项不进入到期/提醒/统计）。 */
+    fun setReviewSuspended(itemId: String, suspended: Boolean): Boolean {
+        val store = reviewStore ?: return false
+        val ok = runCatching { store.setSuspended(itemId, suspended, clock()) }.getOrDefault(false)
+        if (!ok) {
+            notifyUser("操作失败：未找到该复习条目")
+            return false
+        }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return true
+    }
+
+    /** 稍后提醒（10 分钟 / 1 小时等；写 snoozeUntil=now+minutes 并重排一次性闹钟）。 */
+    fun snoozeReviewItem(itemId: String, minutes: Int): Boolean {
+        val store = reviewStore ?: return false
+        if (minutes !in ReviewLimits.SNOOZE_MINUTES) {
+            notifyUser("稍后提醒时间无效")
+            return false
+        }
+        val ok = runCatching { store.snooze(itemId, minutes, clock()) }.getOrDefault(false)
+        if (!ok) {
+            notifyUser("设置稍后提醒失败：未找到该复习条目")
+            return false
+        }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return true
+    }
+
+    /** 明天再提醒：把已到期条目的 dueDay 改到本地明天（清 snooze；不改 FSRS 记忆参数/历史；不产生一次性提醒）。 */
+    fun remindReviewTomorrow(itemId: String): Boolean {
+        val store = reviewStore ?: return false
+        val ok = runCatching { store.remindTomorrow(itemId, clock()) }.getOrDefault(false)
+        if (!ok) {
+            notifyUser("明天再提醒设置失败（仅对已到期的未暂停知识点生效）")
+            return false
+        }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return true
+    }
+
+    /**
+     * 开始一个复习会话：创建 practice 模式会话（首条用户消息含知识点标题+内容快照+目标题量/难度），
+     * 写入 `Session.study`（kind=review）与 `Session.reviewItemId`，记录本地映射并自动生成第一题；返回 sessionId。
+     * 每次开始新建会话；同一会话评分后才算完成（不可重复评分）。进行中生成时拒绝。
+     */
+    fun startReview(itemId: String, overrides: StudyOverrides? = null): String? {
+        if (!_loaded.value) {
+            notifyUser("正在加载本地数据，请稍候")
+            return null
+        }
+        if (_generation.value.isGenerating) {
+            notifyUser("正在生成回复，请稍候或先停止")
+            return null
+        }
+        if (!_settings.value.isConfigured) {
+            notifyUser("请先到「设置」配置模型服务")
+            return null
+        }
+        val store = reviewStore ?: return null
+        val state = runCatching { store.currentState() }.getOrNull() ?: return null
+        val item = state.items[itemId] ?: run {
+            notifyUser("未找到该复习条目")
+            return null
+        }
+        val study = ReviewStudy.resolveReview(state.settings, item, overrides)
+        val targetCount = ReviewStudy.targetCount(study)
+        val difficulty = study.difficulty
+        cancelGeneration()
+        cancelVoice()
+        val now = clock()
+        val referenceNoteIds = if (item.origin == ReviewLimits.ORIGIN_ANDROID) {
+            val noteId = item.sourceId
+            if (repository.notes.value.any { it.id == noteId }) listOf(noteId) else emptyList()
+        } else {
+            emptyList()
+        }
+        val sessionId = idGenerator()
+        val session = Session(
+            id = sessionId,
+            mode = SessionMode.PRACTICE,
+            title = Titles.forReview(item.title),
+            goal = item.title,
+            referenceNoteIds = referenceNoteIds,
+            createdAt = now,
+            updatedAt = now,
+            messages = listOf(
+                ChatMessage(
+                    id = idGenerator(),
+                    role = MessageRole.USER,
+                    content = ConversationStart.reviewMessage(
+                        itemTitle = item.title,
+                        content = item.content,
+                        targetCount = targetCount,
+                        difficulty = difficulty,
+                    ),
+                    createdAt = now,
+                    status = MessageStatus.COMPLETE,
+                ),
+            ),
+            study = study,
+            reviewItemId = item.id,
+        )
+        if (!repository.addSession(session, persist = false)) {
+            notifyUser("保存会话失败，请检查存储空间")
+        }
+        runCatching { store.recordSessionStart(sessionId, item.id, targetCount, difficulty, now) }
+        publishReview()
+        persistSessionsAsync()
+        generateAssistant(session.id)
+        return session.id
+    }
+
+    /**
+     * 提交复习自评（SPEC §4）：由调用方传入实际作答题数/可判定答对数（`rateReviewSession` 会自动从 answers 计算）。
+     * 校验：rating 1..4、至少答一题、同一会话不可重复评分；成功后清 snooze、更新 FSRS/history/updatedAt，
+     * 立即刷新 [review]、重排提醒并触发同步去抖。失败返回 null 并提示用户。
+     */
+    fun rateReview(
+        sessionId: String,
+        rating: Int,
+        questionCount: Int,
+        correctCount: Int,
+    ): ReviewRatingOutcome? {
+        val store = reviewStore ?: return null
+        val session = repository.session(sessionId) ?: run {
+            notifyUser("未找到复习会话，无法评分")
+            return null
+        }
+        val itemId = session.reviewItemId ?: run {
+            notifyUser("该会话不是复习会话，无法评分")
+            return null
+        }
+        val state = runCatching { store.currentState() }.getOrNull() ?: return null
+        val item = state.items[itemId] ?: run {
+            notifyUser("复习条目不存在，无法评分")
+            return null
+        }
+        if (runCatching { store.isSessionRated(sessionId, item) }.getOrDefault(false)) {
+            notifyUser("该复习会话已评分，无需重复提交")
+            return null
+        }
+        if (rating !in ReviewSelfAssessment.RATING_RANGE) {
+            notifyUser("请选择掌握程度后再提交")
+            return null
+        }
+        val stats = ReviewSelfAssessment.stats(session)
+        if (stats.answered <= 0) {
+            notifyUser("请先完成至少一题再自评")
+            return null
+        }
+        // history.questionCount = 本次已作答题数（不能超过 session.answers 实际记录）；
+        // correctCount = 可判定答对数（不超过已答数与该会话可判定正确数）。
+        val answered = if (questionCount in 1..stats.answered) questionCount else stats.answered
+        val correct = correctCount.coerceIn(0, minOf(answered, stats.knownCorrect))
+        val targetCount = session.study?.let { ReviewStudy.targetCount(it) }?.takeIf { it > 0 }
+        val difficulty = session.study?.difficulty
+        val result = runCatching {
+            store.rate(
+                itemId = itemId,
+                rating = rating,
+                questionCount = answered,
+                correctCount = correct,
+                sessionId = sessionId,
+                targetCount = targetCount,
+                difficulty = difficulty,
+                nowMs = clock(),
+            )
+        }.getOrNull() ?: run {
+            notifyUser("评分失败，请重试")
+            return null
+        }
+        publishReview()
+        onReviewDataLocallyChanged()
+        return ReviewRatingOutcome(
+            item = result.item,
+            preview = result.preview,
+            nextDueDay = result.nextDueDay,
+        )
+    }
+
+    /** 自评（推荐 UI 使用）：由 session.answers 自动计算已作答题数/可判定答对数并校验至少答一题。 */
+    fun rateReviewSession(sessionId: String, rating: Int): ReviewRatingOutcome? {
+        val session = repository.session(sessionId) ?: run {
+            notifyUser("未找到复习会话，无法评分")
+            return null
+        }
+        val stats = ReviewSelfAssessment.stats(session)
+        return rateReview(sessionId, rating, stats.answered, stats.knownCorrect)
+    }
+
+    /** 兼容别名（android-ui 提案命名）。 */
+    fun submitReviewRating(sessionId: String, rating: Int): ReviewRatingOutcome? = rateReviewSession(sessionId, rating)
+
+    /** 兼容重载：按 sessionId + itemId + rating 评分（校验 itemId 与会话一致）；返回是否成功。 */
+    fun rateReview(sessionId: String, itemId: String, rating: Int): Boolean {
+        val session = repository.session(sessionId) ?: return false
+        if (session.reviewItemId != itemId) {
+            notifyUser("复习条目与会话不一致，无法评分")
+            return false
+        }
+        return rateReviewSession(sessionId, rating) != null
+    }
+
+    /** 复习会话条信息（标题/目标题量/已答/可判定正确/建议自评/是否已完成/下次到期日）；非复习会话返回 null。 */
+    fun reviewSessionInfo(sessionId: String): ReviewSessionInfo? {
+        val store = reviewStore ?: return null
+        val session = repository.session(sessionId) ?: return null
+        val itemId = session.reviewItemId ?: return null
+        val item = runCatching { store.currentState().items[itemId] }.getOrNull() ?: return null
+        val completed = runCatching { store.isSessionRated(sessionId, item) }.getOrDefault(false)
+        return ReviewUiStates.sessionInfo(session, item, completed)
+    }
+
+    /** 自评预览：item 当前 FSRS 卡四档下次到期日（key 1..4 → "YYYY-MM-DD"）；用于自评对话框“下次：…”。 */
+    fun reviewPreview(itemId: String): Map<Int, String> {
+        val item = runCatching { reviewStore?.currentState()?.items?.get(itemId) }.getOrNull() ?: return emptyMap()
+        return ReviewUiStates.preview(item, clock())
+    }
+
+    /** 发送一条测试通知（设置页）；无通知权限/失败返回 false（不影响 in-app 提醒状态）。 */
+    fun sendTestReviewNotification(): Boolean =
+        runCatching { reviewNotifier?.showTest() == true }.getOrDefault(false)
+
+    /** 导出 .ics 文本（全部未暂停条目；无条目/失败返回 null；UI 负责写 cache 并 ACTION_SEND）。 */
+    fun buildReviewIcs(): String? {
+        val store = reviewStore ?: return null
+        val state = runCatching { store.currentState() }.getOrNull() ?: return null
+        val exportable = state.items.values.filter { !it.suspended }
+        if (exportable.isEmpty()) return null
+        return runCatching { ReviewIcs.build(exportable, state.settings, clock()) }.getOrNull()
+    }
+
+    /** 重排提醒（通知权限授予后/回到前台时由 UI 调用；数据变更内部会自动重排）。 */
+    fun rescheduleReviewReminders() {
+        if (reviewStore == null) return
+        viewModelScope.launch {
+            withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
+        }
+    }
+
+    /** 通知点击/外部打开复习页：置位 [openReview] 并刷新 review state（MainActivity 读 `open_review` extra 后调用）。 */
+    fun requestOpenReview() {
+        _openReview.value = true
+        refreshReview()
+    }
+
+    /** UI 消费 [openReview] 事件后调用。 */
+    fun consumeOpenReview() {
+        _openReview.value = false
+    }
+
+    // ---- 兼容别名（android-ui 提案命名；语义与上面一致） ----
+
+    fun saveReviewSettings(settings: ReviewSettings): Boolean = updateReviewSettings(settings)
+
+    fun saveReviewOverride(itemId: String, override: Override?): Boolean = setReviewOverride(itemId, override)
+
+    fun enrollReviewSource(sourceId: String): Boolean = addReviewItem(sourceId)
+
+    fun setReviewItemSuspended(itemId: String, suspended: Boolean): Boolean = setReviewSuspended(itemId, suspended)
+
+    fun remindReviewItemTomorrow(itemId: String): Boolean = remindReviewTomorrow(itemId)
 
     // -----------------------------------------------------------------------
     // 要点与删除
@@ -1044,6 +1594,9 @@ class MainViewModel(
         private val voiceRecorder: VoiceRecorder = NoOpVoiceRecorder(),
         private val asrService: AsrService = NoOpAsrService(),
         private val accountDeps: AccountDeps? = null,
+        private val reviewStore: ReviewStore? = null,
+        private val reminderScheduling: ReviewReminderScheduling? = null,
+        private val reviewNotifier: ReviewNotifier? = null,
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
@@ -1055,6 +1608,9 @@ class MainViewModel(
                     voiceRecorder = voiceRecorder,
                     asrService = asrService,
                     accountDeps = accountDeps,
+                    reviewStore = reviewStore,
+                    reminderScheduling = reminderScheduling,
+                    reviewNotifier = reviewNotifier,
                 ) as T
             }
             throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")

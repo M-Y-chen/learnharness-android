@@ -6,6 +6,11 @@ import com.mychen.learnharness.data.model.Session
 import com.mychen.learnharness.data.store.LearnRepository
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.SessionRecovery
+import com.mychen.learnharness.review.ReviewItem
+import com.mychen.learnharness.review.ReviewLimits
+import com.mychen.learnharness.review.ReviewSettings
+import com.mychen.learnharness.review.ReviewStore
+import com.mychen.learnharness.review.ReviewTime
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -15,6 +20,7 @@ import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.intOrNull
+import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.put
 import kotlinx.serialization.json.putJsonObject
 
@@ -29,6 +35,8 @@ data class SyncRunResult(
     val remoteVaultPresent: Boolean = false,
     val remoteVaultPayload: JsonElement? = null,
     val remoteVaultClientUpdatedAtMs: Long? = null,
+    /** 本轮是否应用/删除了远端 review 数据（或采用推送返回的 review 行）：调用方据此刷新 Review UI 并重排提醒。 */
+    val reviewChanged: Boolean = false,
 )
 
 /**
@@ -55,6 +63,8 @@ class SyncEngine(
     private val applySettings: (ModelSettings) -> Unit,
     private val clock: () -> Long = System::currentTimeMillis,
     private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO,
+    /** 复习数据存储（可选；为 null 时忽略 shared.review_* 集合，既有行为不变）。 */
+    private val reviewStore: ReviewStore? = null,
 ) {
     private val json = Json {
         ignoreUnknownKeys = true
@@ -62,11 +72,24 @@ class SyncEngine(
         explicitNulls = true
     }
 
+    /** 复习设置 payload：overrides 中未设置的字段省略（与桌面一致，不写 null）。 */
+    private val settingsJson = Json {
+        ignoreUnknownKeys = true
+        encodeDefaults = true
+        explicitNulls = false
+    }
+
     private data class LocalRecord(val ts: Long, val payload: JsonElement, val hash: String)
 
     private data class LocalEffective(val ts: Long, val dirty: Boolean)
 
-    private data class Applied(val ok: Boolean, val hash: String = "", val error: String = "")
+    private data class Applied(
+        val ok: Boolean,
+        val hash: String = "",
+        val error: String = "",
+        /** 是否真的改变了本地状态（用于 reviewChanged：同内容重复采用不触发 UI 刷新/提醒重排）。 */
+        val changed: Boolean = true,
+    )
 
     suspend fun sync(api: SyncApi, expectedUserId: String): SyncRunResult = withContext(ioDispatcher) {
         val loadedMeta = metaStore.load() ?: SyncMeta()
@@ -82,6 +105,18 @@ class SyncEngine(
         var pulled = 0
         var pushed = 0
         var deleted = 0
+        var reviewChanged = false
+
+        // 损坏恢复（review state.json 与 .bak 同时不可读）：不能把空状态当成“本地全部删除”。
+        // 与桌面 syncReset 对齐：忘掉旧 review 快照（不推 tombstone），本轮从云端重新拉取回填；
+        // 成功落盘新元数据后消费恢复标记（若 pull 失败/元数据保存失败则保留标记，下轮继续保护）。
+        var reviewRecoveryPending = reviewStore != null &&
+            runCatching { reviewStore!!.hasRecoveryPending() }.getOrDefault(false)
+        if (reviewRecoveryPending) {
+            meta = meta.copy(
+                records = meta.records - SyncCollections.SHARED_REVIEW_ITEM - SyncCollections.SHARED_REVIEW_SETTINGS,
+            )
+        }
 
         // 1) 拉取全量
         val pull = api.pullAll()
@@ -104,8 +139,9 @@ class SyncEngine(
 
         val now = clock()
 
-        // 2) 合并远端（在推送之前）：会话 → 要点 → 云端只读会话
+        // 2) 合并远端（在推送之前）：会话 → 要点 → 云端只读会话 → 复习条目
         for (collection in DELETABLE_ORDER) {
+            if (collection == SyncCollections.SHARED_REVIEW_ITEM && reviewStore == null) continue
             val remote = remoteMap[collection].orEmpty()
             if (remote.isEmpty()) continue
             var snapshots = meta.records[collection].orEmpty().toMutableMap()
@@ -134,7 +170,8 @@ class SyncEngine(
                     (row.clientUpdatedAtMs == effective.ts && (!effective.dirty || sameContent))
                 if (!adopt) continue
                 if (row.deleted) {
-                    applyTombstone(collection, id)
+                    val tombstoneChanged = applyTombstone(collection, id)
+                    if (collection == SyncCollections.SHARED_REVIEW_ITEM && tombstoneChanged) reviewChanged = true
                     snapshots[id] = RecordSnapshot(row.clientUpdatedAtMs, SyncHashing.DELETED_HASH, true)
                     deleted++
                 } else {
@@ -147,6 +184,7 @@ class SyncEngine(
                     if (applied.ok) {
                         snapshots[id] = RecordSnapshot(row.clientUpdatedAtMs, applied.hash, false)
                         pulled++
+                        if (collection == SyncCollections.SHARED_REVIEW_ITEM && applied.changed) reviewChanged = true
                     } else {
                         errors += "云端${SyncCollections.label(collection)}记录无法应用（${applied.error}），已跳过，下轮会重试。"
                     }
@@ -200,9 +238,64 @@ class SyncEngine(
             }
         }
 
+        // 复习设置（settings 类）：与 android.settings 同语义——无本地保存只拉不推；
+        // 远端 tombstone 忽略且不覆盖本地（记录元数据，不自动回推）。
+        val remoteReviewSettings = remoteMap[SyncCollections.SHARED_REVIEW_SETTINGS]?.get(SyncCollections.SETTINGS_RECORD_ID)
+        if (reviewStore != null && remoteReviewSettings != null) {
+            val reviewState = runCatching { reviewStore.currentState() }.getOrNull()
+            val localReviewAlive = if (reviewState != null && reviewState.settingsSavedAt > 0L) {
+                val payload = reviewSettingsPayload(reviewState.settings)
+                LocalRecord(reviewState.settingsSavedAt, payload, SyncHashing.hashElement(payload))
+            } else {
+                null
+            }
+            val reviewSnapshot = meta.records[SyncCollections.SHARED_REVIEW_SETTINGS]?.get(SyncCollections.SETTINGS_RECORD_ID)
+            if (remoteReviewSettings.deleted) {
+                meta = withSnapshot(
+                    meta,
+                    SyncCollections.SHARED_REVIEW_SETTINGS,
+                    SyncCollections.SETTINGS_RECORD_ID,
+                    RecordSnapshot(remoteReviewSettings.clientUpdatedAtMs, SyncHashing.DELETED_HASH, true),
+                )
+            } else {
+                val effective = effectiveLocal(localReviewAlive, reviewSnapshot, now, deletable = false)
+                val adopt = effective == null ||
+                    remoteReviewSettings.clientUpdatedAtMs > effective.ts ||
+                    (remoteReviewSettings.clientUpdatedAtMs == effective.ts && !effective.dirty)
+                if (adopt) {
+                    val payload = remoteReviewSettings.payload
+                    if (payload == null) {
+                        errors += "云端复习设置记录缺少内容，已跳过（不会覆盖本地）。"
+                    } else {
+                        val applied = applyRemoteReviewSettings(payload, remoteReviewSettings.clientUpdatedAtMs)
+                        if (applied.ok) {
+                            meta = withSnapshot(
+                                meta,
+                                SyncCollections.SHARED_REVIEW_SETTINGS,
+                                SyncCollections.SETTINGS_RECORD_ID,
+                                RecordSnapshot(remoteReviewSettings.clientUpdatedAtMs, applied.hash, false),
+                            )
+                            pulled++
+                            if (applied.changed) reviewChanged = true
+                        } else {
+                            errors += "云端复习设置记录无法应用（${applied.error}），已跳过。"
+                        }
+                    }
+                }
+            }
+        }
+
         // 合并结果先落盘（即使随后推送失败，已采用的远端/已删除的本地不会重复处理）。
-        if (!metaStore.save(meta)) {
+        val metaSavedAfterPull = metaStore.save(meta)
+        if (!metaSavedAfterPull) {
             errors += "无法保存同步元数据，本次仍会尝试上传；若失败请检查存储空间。"
+        }
+        if (reviewRecoveryPending && metaSavedAfterPull) {
+            // 旧 review 快照已在 meta 中遗忘并落盘、远端 review 条目/设置已在 pull 阶段尝试回填 → 消费恢复标记。
+            runCatching { reviewStore?.consumeRecoveryPending() }
+            reviewRecoveryPending = false
+            // 视为一次 review 状态变化：通知调用方刷新 UI + reconcile（回填后为尚未同步过的新来源补建条目）+ 重排提醒。
+            reviewChanged = true
         }
 
         // 3) 推送本地脏记录
@@ -212,6 +305,7 @@ class SyncEngine(
         val returnedCanonical = HashMap<String, JsonElement>()
 
         for (collection in DELETABLE_ORDER) {
+            if (collection == SyncCollections.SHARED_REVIEW_ITEM && reviewStore == null) continue
             val alive = collectLocalAliveMap(collection, meta, pushTs)
             val snapshots = meta.records[collection].orEmpty()
             for ((id, record) in alive) {
@@ -264,6 +358,30 @@ class SyncEngine(
             }
         }
 
+        // 复习设置：仅本地显式保存过（settingsSavedAt > 0）才上传；不产生 tombstone。
+        if (reviewStore != null) {
+            val reviewState = runCatching { reviewStore.currentState() }.getOrNull()
+            if (reviewState != null && reviewState.settingsSavedAt > 0L) {
+                val payload = reviewSettingsPayload(reviewState.settings)
+                val hash = SyncHashing.hashElement(payload)
+                val snapshot = meta.records[SyncCollections.SHARED_REVIEW_SETTINGS]?.get(SyncCollections.SETTINGS_RECORD_ID)
+                val suppressedByRemoteTombstone = snapshot != null && snapshot.deleted &&
+                    reviewState.settingsSavedAt <= snapshot.clientUpdatedAt
+                val dirty = snapshot == null || snapshot.hash != hash ||
+                    (snapshot.deleted && reviewState.settingsSavedAt > snapshot.clientUpdatedAt)
+                if (dirty && !suppressedByRemoteTombstone) {
+                    candidates += PushRecord(
+                        SyncCollections.SHARED_REVIEW_SETTINGS,
+                        SyncCollections.SETTINGS_RECORD_ID,
+                        payload,
+                        false,
+                        reviewState.settingsSavedAt,
+                    )
+                    expectedHashes[SyncCollections.SHARED_REVIEW_SETTINGS to SyncCollections.SETTINGS_RECORD_ID] = hash
+                }
+            }
+        }
+
         candidates.sortWith(
             compareBy<PushRecord>({ collectionOrder(it.collection) }, { it.recordId }),
         )
@@ -308,9 +426,10 @@ class SyncEngine(
                         } else {
                             // 被拒（远端较新）或状态不一致：采用返回行。
                             if (row.deleted) {
-                                if (coll != SyncCollections.ANDROID_SETTINGS) {
-                                    applyTombstone(coll, candidate.recordId)
+                                if (coll != SyncCollections.ANDROID_SETTINGS && coll != SyncCollections.SHARED_REVIEW_SETTINGS) {
+                                    val tombstoneChanged = applyTombstone(coll, candidate.recordId)
                                     deleted++
+                                    if (coll == SyncCollections.SHARED_REVIEW_ITEM && tombstoneChanged) reviewChanged = true
                                 }
                                 meta = withSnapshot(
                                     meta,
@@ -341,6 +460,11 @@ class SyncEngine(
                                     if (coll == SyncCollections.SHARED_CONVERSATION) {
                                         returnedCanonical[candidate.recordId] = payload
                                     }
+                                    if ((coll == SyncCollections.SHARED_REVIEW_ITEM || coll == SyncCollections.SHARED_REVIEW_SETTINGS) &&
+                                        applied.changed
+                                    ) {
+                                        reviewChanged = true
+                                    }
                                 } else {
                                     errors += "云端返回的${SyncCollections.label(coll)}记录无法应用（${applied.error}），未更新同步状态，下轮重试。"
                                 }
@@ -369,6 +493,7 @@ class SyncEngine(
                 remoteVaultPresent = vaultPresent,
                 remoteVaultPayload = vaultPayload,
                 remoteVaultClientUpdatedAtMs = vaultTs,
+                reviewChanged = reviewChanged,
             )
         }
 
@@ -391,6 +516,7 @@ class SyncEngine(
             remoteVaultPresent = vaultPresent,
             remoteVaultPayload = vaultPayload,
             remoteVaultClientUpdatedAtMs = vaultTs,
+            reviewChanged = reviewChanged,
         )
     }
 
@@ -459,6 +585,27 @@ class SyncEngine(
                 }
             }
 
+            SyncCollections.SHARED_REVIEW_ITEM -> {
+                val store = reviewStore ?: return out
+                val state = runCatching { store.currentState() }.getOrNull() ?: return out
+                for (item in state.items.values) {
+                    // 本地记录时间取 payload.updatedAt；本地每次修改保证 updatedAt = client_updated_at（单调递增）。
+                    val ts = SyncTime.parseMillis(item.updatedAt)
+                    val payload = json.encodeToJsonElement(ReviewItem.serializer(), item)
+                    out[item.id] = LocalRecord(ts ?: 0L, payload, SyncHashing.hashElement(payload))
+                }
+            }
+
+            SyncCollections.SHARED_REVIEW_SETTINGS -> {
+                val store = reviewStore ?: return out
+                val state = runCatching { store.currentState() }.getOrNull() ?: return out
+                if (state.settingsSavedAt > 0L) {
+                    val payload = reviewSettingsPayload(state.settings)
+                    out[SyncCollections.SETTINGS_RECORD_ID] =
+                        LocalRecord(state.settingsSavedAt, payload, SyncHashing.hashElement(payload))
+                }
+            }
+
             else -> Unit
         }
         return out
@@ -499,6 +646,9 @@ class SyncEngine(
                 meta.records[SyncCollections.ANDROID_SESSION]?.containsKey(sessionId) == true
         }
 
+        // 复习条目两端均可写/可删：本地缺失 + 非删除快照 → 推 tombstone（tombstone 快照保留，空设备不复活）。
+        SyncCollections.SHARED_REVIEW_ITEM -> true
+
         else -> false
     }
 
@@ -506,21 +656,34 @@ class SyncEngine(
     // 应用远端 / 删除本地
     // -----------------------------------------------------------------------
 
-    private fun applyTombstone(collection: String, id: String) {
+    /** 应用远端 tombstone；返回是否真的改变了本地状态（review 用：仅实际删除/新 suppress 才算变化）。 */
+    private fun applyTombstone(collection: String, id: String): Boolean {
         when (collection) {
             SyncCollections.ANDROID_SESSION -> {
                 if (repository.session(id) != null) {
                     // 本机逻辑：删除会话级联删除其知识要点（这些要点会在本轮或下轮按「本地缺失 + 旧快照」推送 tombstone）。
                     repository.deleteSession(id)
                 }
+                return true
             }
 
             SyncCollections.ANDROID_NOTE -> {
                 if (repository.notes.value.any { it.id == id }) repository.deleteNote(id)
+                return true
             }
 
-            // canonical 不改本机原生会话；settings 远端 tombstone 忽略（仅记元数据）。
-            else -> Unit
+            SyncCollections.SHARED_REVIEW_ITEM -> {
+                // 远端 tombstone 采用：移除本地条目并加 suppressedIds（防止自动收录再次创建）。
+                val store = reviewStore ?: return false
+                val before = runCatching { store.currentState() }.getOrNull() ?: return false
+                val hadItem = before.items.containsKey(id)
+                val wasSuppressed = id in before.suppressedIds
+                val ok = runCatching { store.applyRemoteTombstone(id) }.getOrDefault(false)
+                return ok && (hadItem || !wasSuppressed)
+            }
+
+            // canonical 不改本机原生会话；settings 类远端 tombstone 忽略（仅记元数据）；review 设置不在 DELETABLE_ORDER。
+            else -> return false
         }
     }
 
@@ -530,6 +693,8 @@ class SyncEngine(
             SyncCollections.ANDROID_NOTE -> applyRemoteNote(id, payload, rowTs)
             SyncCollections.ANDROID_SETTINGS -> applyRemoteSettings(payload, rowTs)
             SyncCollections.SHARED_CONVERSATION -> applyRemoteCanonical(id, payload)
+            SyncCollections.SHARED_REVIEW_ITEM -> applyRemoteReviewItem(id, payload, rowTs)
+            SyncCollections.SHARED_REVIEW_SETTINGS -> applyRemoteReviewSettings(payload, rowTs)
             else -> Applied(false, error = "未知集合")
         }
 
@@ -604,6 +769,68 @@ class SyncEngine(
     }
 
     // -----------------------------------------------------------------------
+    // 复习数据（shared.review_item / shared.review_settings）
+    // -----------------------------------------------------------------------
+
+    /**
+     * 应用远端复习条目：校验 id/schemaVersion/updatedAt 后**原样保存 payload**（不改写字段/updatedAt）。
+     * 返回本地实际保存的规范化 JSON 哈希（与本地推送时的编码一致，避免重复推送）。
+     */
+    private fun applyRemoteReviewItem(id: String, payload: JsonElement, rowTs: Long): Applied {
+        val store = reviewStore ?: return Applied(false, error = "复习数据存储不可用")
+        val parsed = runCatching { json.decodeFromJsonElement(ReviewItem.serializer(), payload) }.getOrNull()
+            ?: return Applied(false, error = "复习条目数据无法解析")
+        if (parsed.id != id) return Applied(false, error = "复习条目 id 与记录不一致")
+        if (parsed.schemaVersion > ReviewLimits.SCHEMA_VERSION) {
+            return Applied(false, error = "复习条目版本过高（schemaVersion>1），需要升级应用")
+        }
+        if (parsed.title.isBlank()) return Applied(false, error = "复习条目标题为空")
+        if (SyncTime.parseMillis(parsed.updatedAt) == null) {
+            return Applied(false, error = "复习条目 updatedAt 无效")
+        }
+        val before = runCatching { store.currentState().items[id] }.getOrNull()
+        if (!runCatching { store.applyRemoteItem(parsed) }.getOrDefault(false)) {
+            return Applied(false, error = "写入本地复习数据失败")
+        }
+        val stored = runCatching { store.currentState().items[id] }.getOrNull() ?: parsed
+        val localPayload = json.encodeToJsonElement(ReviewItem.serializer(), stored)
+        return Applied(
+            ok = true,
+            hash = SyncHashing.hashElement(localPayload),
+            changed = before != stored,
+        )
+    }
+
+    /** 应用远端复习设置：规范化后保存，settingsSavedAt = 远端时间；不覆盖更新/未保存的本机设置（LWW 由调用方判断）。 */
+    private fun applyRemoteReviewSettings(payload: JsonElement, rowTs: Long): Applied {
+        val store = reviewStore ?: return Applied(false, error = "复习数据存储不可用")
+        val parsed = runCatching { json.decodeFromJsonElement(ReviewSettings.serializer(), payload) }.getOrNull()
+            ?: return Applied(false, error = "复习设置数据无法解析")
+        if (parsed.schemaVersion > ReviewLimits.SCHEMA_VERSION) {
+            return Applied(false, error = "复习设置版本过高（schemaVersion>1），需要升级应用")
+        }
+        val normalized = parsed.normalized()
+        val before = runCatching { store.currentState() }.getOrNull()
+        if (!runCatching { store.applyRemoteSettings(normalized, rowTs) }.getOrDefault(false)) {
+            return Applied(false, error = "写入本地复习设置失败")
+        }
+        val after = runCatching { store.currentState() }.getOrNull()
+        val stored = after?.settings ?: normalized
+        val localPayload = reviewSettingsPayload(stored)
+        val changed = before == null || after == null ||
+            before.settings != after.settings || before.settingsSavedAt != after.settingsSavedAt
+        return Applied(
+            ok = true,
+            hash = SyncHashing.hashElement(localPayload),
+            changed = changed,
+        )
+    }
+
+    /** 复习设置 payload（完整字段；overrides 未设置字段省略）。 */
+    private fun reviewSettingsPayload(settings: ReviewSettings): JsonObject =
+        settingsJson.encodeToJsonElement(ReviewSettings.serializer(), settings.normalized()).jsonObject
+
+    // -----------------------------------------------------------------------
     // 云端只读会话列表
     // -----------------------------------------------------------------------
 
@@ -669,6 +896,8 @@ class SyncEngine(
         SyncCollections.ANDROID_NOTE -> 1
         SyncCollections.SHARED_CONVERSATION -> 2
         SyncCollections.ANDROID_SETTINGS -> 3
+        SyncCollections.SHARED_REVIEW_ITEM -> 4
+        SyncCollections.SHARED_REVIEW_SETTINGS -> 5
         else -> 9
     }
 
@@ -678,6 +907,7 @@ class SyncEngine(
             SyncCollections.ANDROID_SESSION,
             SyncCollections.ANDROID_NOTE,
             SyncCollections.SHARED_CONVERSATION,
+            SyncCollections.SHARED_REVIEW_ITEM,
         )
     }
 }

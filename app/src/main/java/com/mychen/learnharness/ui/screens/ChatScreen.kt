@@ -50,6 +50,7 @@ import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
@@ -113,10 +114,15 @@ import com.mychen.learnharness.domain.protocol.MessageParser
 import com.mychen.learnharness.domain.protocol.MessageSegment
 import com.mychen.learnharness.domain.protocol.ParseMode
 import com.mychen.learnharness.domain.protocol.wrapAsCodeBlock
+import com.mychen.learnharness.review.ReviewSessionInfo
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.InfoBanner
 import com.mychen.learnharness.ui.components.MarkdownText
 import com.mychen.learnharness.ui.components.QuestionCard
+import com.mychen.learnharness.ui.components.ReviewRatingChoice
+import com.mychen.learnharness.ui.components.ReviewRatingDialog
+import com.mychen.learnharness.ui.components.ratingHint
+import com.mychen.learnharness.ui.components.ratingLabel
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 import com.mychen.learnharness.voice.VoiceState
 import com.mychen.learnharness.voice.VoiceText
@@ -149,6 +155,18 @@ fun ChatScreen(
     onCancelVoice: () -> Unit = {},
     onCancelTranscription: () -> Unit = {},
     onVoiceInfo: (String) -> Unit = {},
+    /**
+     * 复习会话条信息：仅 review session（`session.reviewItemId != null`）由 LearnHarnessApp 传入
+     * `viewModel.reviewSessionInfo(session.id)`；非复习会话为 null → 不显示复习条/自评。
+     */
+    reviewInfo: ReviewSessionInfo? = null,
+    /** 自评四档的下次日期预览（key 1..4 → `YYYY-MM-DD`，来自 `viewModel.reviewPreview(itemId)`）。 */
+    reviewPreview: Map<Int, String> = emptyMap(),
+    /**
+     * 确认自评：调用 `viewModel.rateReviewSession(session.id, rating)`，返回是否成功。
+     * 成功后 ViewModel 刷新 review 状态，上层传入的 [reviewInfo] 变为 completed，复习条显示“已完成 · 下次 YYYY-MM-DD”。
+     */
+    onRateReview: ((rating: Int) -> Boolean)? = null,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -164,6 +182,25 @@ fun ChatScreen(
     var showNotesDialog by rememberSaveable { mutableStateOf(false) }
     var showDeleteDialog by rememberSaveable { mutableStateOf(false) }
     var micDenied by rememberSaveable { mutableStateOf(false) }
+    var showRatingDialog by rememberSaveable { mutableStateOf(false) }
+    var ratingError by rememberSaveable { mutableStateOf<String?>(null) }
+    val ratingChoices = remember(reviewPreview) {
+        listOf(1, 2, 3, 4).map { rating ->
+            ReviewRatingChoice(
+                rating = rating,
+                label = ratingLabel(rating),
+                hint = ratingHint(rating),
+                nextDueDay = reviewPreview[rating],
+            )
+        }
+    }
+    // 会话已完成（例如已评分/外部同步）时关闭自评框，避免重复提交。
+    LaunchedEffect(reviewInfo?.completed) {
+        if (reviewInfo?.completed == true) {
+            showRatingDialog = false
+            ratingError = null
+        }
+    }
 
     // 运行时麦克风权限：仅在用户主动点麦克风时请求；拒绝后给出明确提示，不静默失败。
     val permissionLauncher = rememberLauncherForActivityResult(
@@ -323,6 +360,15 @@ fun ChatScreen(
         },
     ) { innerPadding ->
         Column(modifier = Modifier.fillMaxSize().padding(innerPadding)) {
+            if (reviewInfo != null) {
+                ReviewSessionBar(
+                    info = reviewInfo,
+                    onRateClick = {
+                        ratingError = null
+                        showRatingDialog = true
+                    },
+                )
+            }
             if (session.mode == SessionMode.LEARN && planProgress != null) {
                 PlanProgressRow(progress = planProgress)
             }
@@ -368,6 +414,130 @@ fun ChatScreen(
             },
             onDismiss = { showDeleteDialog = false },
         )
+    }
+    if (showRatingDialog && reviewInfo != null) {
+        ReviewRatingDialog(
+            title = reviewInfo.itemTitle,
+            answeredCount = reviewInfo.answeredCount,
+            targetCount = reviewInfo.targetCount,
+            choices = ratingChoices,
+            suggestedRating = reviewInfo.suggestedRating,
+            errorMessage = ratingError,
+            onDismiss = {
+                showRatingDialog = false
+                ratingError = null
+            },
+            onConfirm = { rating ->
+                val callback = onRateReview
+                if (callback == null) {
+                    ratingError = "当前无法提交自评，请稍后重试"
+                } else {
+                    val ok = runCatching { callback(rating) }.getOrDefault(false)
+                    if (ok) {
+                        showRatingDialog = false
+                        ratingError = null
+                    } else {
+                        ratingError = "自评保存失败，请重试"
+                    }
+                }
+            },
+        )
+    }
+}
+
+/**
+ * 会话内复习条（仅复习会话）：
+ * - 未完成：知识点标题、目标/已答、难度、“完成并自评”按钮；未答题时提示先作答；
+ * - 已完成：对勾 + “已完成 · 下次 YYYY-MM-DD”，不再显示按钮（同一会话防重复评分）。
+ */
+@Composable
+private fun ReviewSessionBar(
+    info: ReviewSessionInfo,
+    onRateClick: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    val extended = LocalLearnColors.current
+    val completed = info.completed
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 8.dp)
+            .testTag("review_bar"),
+        shape = RoundedCornerShape(14.dp),
+        color = if (completed) extended.correctContainer else colors.secondaryContainer,
+        contentColor = if (completed) extended.onCorrectContainer else colors.onSecondaryContainer,
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(start = 12.dp, end = 8.dp, top = 8.dp, bottom = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                imageVector = if (completed) Icons.Default.CheckCircle else Icons.Default.Star,
+                contentDescription = null,
+                tint = if (completed) extended.correct else colors.secondary,
+                modifier = Modifier.size(20.dp),
+            )
+            Spacer(Modifier.width(8.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = info.itemTitle,
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.testTag("review_bar_title"),
+                )
+                if (completed) {
+                    Text(
+                        text = "已完成 · 下次 ${info.nextDueDay ?: "—"}",
+                        style = MaterialTheme.typography.labelLarge,
+                        fontWeight = FontWeight.SemiBold,
+                        modifier = Modifier.testTag("review_bar_completed"),
+                    )
+                    Text(
+                        text = "目标 ${info.targetCount} 题 · 已答 ${info.answeredCount} 题 · 难度 ${info.difficulty.label}",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = extended.onCorrectContainer.copy(alpha = 0.85f),
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                } else {
+                    Text(
+                        text = "目标 ${info.targetCount} 题 · 已答 ${info.answeredCount} 题 · 难度 ${info.difficulty.label}",
+                        style = MaterialTheme.typography.labelMedium,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.testTag("review_bar_meta"),
+                    )
+                    if (info.answeredCount == 0) {
+                        Text(
+                            text = "先作答至少一题，再完成并自评",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = colors.onSecondaryContainer.copy(alpha = 0.8f),
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.testTag("review_bar_hint"),
+                        )
+                    }
+                }
+            }
+            if (!completed) {
+                Spacer(Modifier.width(6.dp))
+                Button(
+                    onClick = onRateClick,
+                    modifier = Modifier.height(38.dp).testTag("review_bar_rate"),
+                    shape = RoundedCornerShape(12.dp),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
+                ) {
+                    Text(
+                        text = "完成并自评",
+                        style = MaterialTheme.typography.labelLarge,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 1,
+                    )
+                }
+            }
+        }
     }
 }
 

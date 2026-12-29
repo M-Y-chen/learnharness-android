@@ -5,6 +5,11 @@
          录音只在内存中暂存并上传 DeepSeek 云端转写，不写磁盘、不记录日志；无存储、相册、位置等其他权限。 -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- 复习提醒（本地通知）：Android 13+ 运行时通知权限；开机/时区/时间变化后重排本地闹钟；
+         精确闹钟仅在系统允许时使用（否则自动降级为非精确 setAndAllowWhileIdle）。 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
 
     <application
         android:name=".LearnHarnessApplication"
@@ -22,6 +27,7 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
+            android:launchMode="singleTop"
             android:theme="@style/Theme.LearnHarness.Splash"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -29,6 +35,36 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- 复习提醒：每日摘要/稍后提醒闹钟触发（仅显式 PendingIntent 调用，不对外暴露）。 -->
+        <receiver
+            android:name=".review.ReviewNotificationReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- 开机/时间/时区/应用更新后重排本地提醒（系统受保护广播；只读本地 review state，不依赖 UI 存活）。 -->
+        <receiver
+            android:name=".review.ReviewRescheduleReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- .ics 导出分享：cacheDir/review-exports/ 经 FileProvider 授权给目标应用。 -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/review_file_paths" />
+        </provider>
     </application>
 
 </manifest>

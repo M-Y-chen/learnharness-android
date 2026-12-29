@@ -8,6 +8,9 @@ import com.mychen.learnharness.data.model.SessionMode
 import com.mychen.learnharness.domain.SessionAnalysis
 import com.mychen.learnharness.domain.protocol.MessageParser
 import com.mychen.learnharness.domain.protocol.ParseMode
+import com.mychen.learnharness.review.Difficulty
+import com.mychen.learnharness.review.ReviewStudy
+import com.mychen.learnharness.review.StudyConfig
 
 /** 发给模型的一条对话消息。 */
 data class ChatTurn(
@@ -56,7 +59,13 @@ object PromptAssembler {
             append("- 学习者的基础/补充说明：").append(session.background.trim().ifEmpty { "（未填写）" }).append('\n')
             val plan = session.plan
             if (plan == null) {
-                append("- 当前学习计划：暂无。若尚未摸底，请先摸底 1–3 题；摸底结束后用 lh-plan 制定完整计划。\n")
+                val probe = session.study?.takeIf { it.isLearn }?.probeCount?.takeIf { it > 0 }
+                if (probe != null) {
+                    append("- 当前学习计划：暂无。若尚未摸底，请先摸底 ").append(probe)
+                        .append(" 道有诊断价值的摸底题；摸底结束后用 lh-plan 制定完整计划。\n")
+                } else {
+                    append("- 当前学习计划：暂无。若尚未摸底，请先摸底 1–3 题；摸底结束后用 lh-plan 制定完整计划。\n")
+                }
             } else {
                 append("- 当前学习计划（App 已保存的快照）：\n")
                 plan.steps.take(PLAN_SNAPSHOT_LIMIT).forEach { step ->
@@ -100,10 +109,87 @@ object PromptAssembler {
             append("- 学习者已提交简答题 ").append(awaiting.joinToString("、"))
                 .append("，但尚未收到你的点评。请先针对该题作答给出点评（并结合参考答案），再继续。\n")
         }
+        val study = session.study
         if (session.mode == SessionMode.PRACTICE) {
-            append("- 练习进度：已出 ").append(all.size)
-                .append(" 题。默认共 5 题（可按学习者要求调整）；达到题量或学习者说结束时，点评并简短总结，不再出题。\n")
+            if (study != null) {
+                val target = ReviewStudy.targetCount(study)
+                val label = if (study.isReview) "复习" else "练习"
+                append("- ").append(label).append("进度：已出 ").append(all.size)
+                    .append(" 题 / 目标 ").append(target).append(" 题。")
+                if (target > 0 && all.size >= target) {
+                    append("已达到目标题量，请点评并总结，不再出题。\n")
+                } else {
+                    append("达到目标题量或学习者说结束时，先点评最后一题并简短总结，不再出题。\n")
+                }
+            } else {
+                append("- 练习进度：已出 ").append(all.size)
+                    .append(" 题。默认共 5 题（可按学习者要求调整）；达到题量或学习者说结束时，点评并简短总结，不再出题。\n")
+            }
         }
+        // 学习模式（有本次配置）：摸底阶段（plan 尚未存在）注入摸底目标进度。
+        if (session.mode == SessionMode.LEARN && study != null && study.isLearn && session.plan == null) {
+            val probeTarget = study.probeCount
+            if (probeTarget > 0) {
+                append("- 摸底进度：已出 ").append(all.size).append(" 题 / 目标 ").append(probeTarget).append(" 题。")
+                if (all.size >= probeTarget) {
+                    append("已达到目标题量，请点评并总结，不再出题；随后用 lh-plan 制定完整学习计划。\n")
+                } else {
+                    append("完成 ").append(probeTarget).append(" 道有诊断价值的摸底题后再结束摸底。\n")
+                }
+            }
+        }
+        // 本次出题配置块放在动态上下文末尾（系统提示词末尾，优先级最高，不被静态默认值覆盖）。
+        if (study != null) {
+            append("\n").append(studyConfigSection(session, study))
+        }
+    }
+
+    /**
+     * SPEC §5.2 的“本次出题配置”块（App 生成；优先级高于静态提示词里的默认题量/难度）。
+     * 旧会话 `session.study == null` 时不注入，保持旧行为。
+     */
+    fun studyConfigSection(session: Session, study: StudyConfig): String = buildString {
+        append("## 本次出题配置（App 生成；优先级高于其它默认题量/难度规则）\n")
+        append("- 难度：").append(study.difficulty.label).append("。")
+            .append(difficultySemantics(study.difficulty)).append('\n')
+        if (study.isLearn) {
+            append("- 摸底题量：").append(study.probeCount).append(" 题；完成 ").append(study.probeCount)
+                .append(" 道有诊断价值的摸底题后再结束摸底。\n")
+            append("- 每次讲解后的检查题量：").append(study.checkCount).append(" 题；每步讲解完成后围绕该步进行 ")
+                .append(study.checkCount).append(" 道检查题，全部完成并反馈后再进入下一步。\n")
+        }
+        if (study.isPractice || study.isReview) {
+            val target = ReviewStudy.targetCount(study)
+            append("- 练习/复习目标：共 ").append(target).append(" 题；")
+            if (study.points.isNotEmpty()) {
+                append(study.points.joinToString("；") { point ->
+                    "${point.title} 需要 ${point.count} 题、难度 ${point.difficulty.label}"
+                })
+                append("。\n")
+            } else {
+                append("未限定具体知识点，请围绕练习主题/参考知识要点出题。\n")
+            }
+            if (study.isReview) {
+                append("- 本次为复习会话：只围绕上述复习知识点出题与点评，覆盖该知识点的关键内容，不引入无关知识点。\n")
+            }
+            append("- 知识点覆盖优先级：先覆盖 points 中的知识点；不得为了凑数重复已掌握或与这些知识点无关的题。\n")
+        }
+        append("- 达到目标题量或学习者明确要求结束时：先点评最后一题并简短总结；不再出题。\n")
+        append("- 摸底/检查/练习的目标题量由本配置覆盖静态提示里的默认数量；除此之外仍遵守现有教学、出题、反馈与安全规则。\n")
+    }
+
+    private fun difficultySemantics(difficulty: Difficulty): String = when (difficulty) {
+        Difficulty.ADAPTIVE ->
+            "自适应：沿用现有自适应策略（摸底二分定位、检查按表现调节）。"
+
+        Difficulty.BASIC ->
+            "基础：直接回忆与单步理解，干扰项明显但不荒谬。固定难度下不因答对自动提升或答错自动降档；可对错因补讲，再用同档题检查。"
+
+        Difficulty.STANDARD ->
+            "标准：理解与应用，1–2 步推理。固定难度下不因答对自动提升或答错自动降档；可对错因补讲，再用同档题检查。"
+
+        Difficulty.CHALLENGE ->
+            "挑战：多步应用/迁移、易混概念辨别，干扰项更具迷惑性但仍公平可解。固定难度下不因答对自动提升或答错自动降档；可对错因补讲，再用同档题检查。"
     }
 
     /**

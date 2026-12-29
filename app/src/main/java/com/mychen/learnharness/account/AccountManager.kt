@@ -2,6 +2,7 @@ package com.mychen.learnharness.account
 
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.data.store.LearnRepository
+import com.mychen.learnharness.review.ReviewStore
 import com.mychen.learnharness.vault.VaultManager
 import com.mychen.learnharness.vault.VaultStore
 import kotlinx.coroutines.CancellationException
@@ -45,6 +46,10 @@ class AccountManager(
     private val clock: () -> Long = System::currentTimeMillis,
     /** 返回 false 时本轮同步跳过（例如本机正在流式生成，避免远端会话覆盖进行中的内容）；生成结束后会再次触发。 */
     private val syncAllowed: () -> Boolean = { true },
+    /** 复习数据存储（可选；为 null 时同步忽略 shared.review_*，旧测试不受影响）。 */
+    private val reviewStore: ReviewStore? = null,
+    /** 同步采用/删除远端 review 数据（或采用推送返回行）后回调：调用方刷新 Review UI 并重排提醒。 */
+    private val onReviewApplied: () -> Unit = {},
     httpClient: OkHttpClient = SupabaseHttp.defaultHttpClient(),
 ) {
     private val http = SupabaseHttp(config, httpClient, clock, ioDispatcher)
@@ -65,6 +70,7 @@ class AccountManager(
         applySettings = applySettings,
         clock = clock,
         ioDispatcher = ioDispatcher,
+        reviewStore = reviewStore,
     )
 
     private val syncApi: SyncApi = object : SyncApi {
@@ -637,6 +643,10 @@ class AccountManager(
                 clientUpdatedAtMs = result.remoteVaultClientUpdatedAtMs,
             )
         }
+        // 远端 review 数据被采用/删除（即使随后推送失败）：先刷新 UI 并重排提醒，再返回失败状态。
+        if (result.reviewChanged) {
+            runCatching { onReviewApplied() }
+        }
         if (!result.success) {
             _sync.update {
                 it.copy(phase = SyncPhase.FAILED, error = result.error ?: "同步失败，请稍后重试。")
@@ -674,11 +684,16 @@ class AccountManager(
     // 小工具
     // -----------------------------------------------------------------------
 
-    private fun localDataSummary(): LocalDataSummary = LocalDataSummary(
-        sessions = repository.sessions.value.size,
-        notes = repository.notes.value.size,
-        settingsSaved = settingsProvider().savedAt > 0L,
-    )
+    private fun localDataSummary(): LocalDataSummary {
+        val reviewState = runCatching { reviewStore?.currentState() }.getOrNull()
+        return LocalDataSummary(
+            sessions = repository.sessions.value.size,
+            notes = repository.notes.value.size,
+            settingsSaved = settingsProvider().savedAt > 0L,
+            reviewItems = reviewState?.items?.size ?: 0,
+            reviewSettingsSaved = (reviewState?.settingsSavedAt ?: 0L) > 0L,
+        )
+    }
 
     private fun requireConfiguredLocked(): Boolean {
         if (config.isConfigured) return true

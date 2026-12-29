@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Settings
@@ -49,6 +50,7 @@ import com.mychen.learnharness.ui.screens.AccountScreen
 import com.mychen.learnharness.ui.screens.ChatScreen
 import com.mychen.learnharness.ui.screens.HomeScreen
 import com.mychen.learnharness.ui.screens.NotesScreen
+import com.mychen.learnharness.ui.screens.ReviewScreen
 import com.mychen.learnharness.ui.screens.SettingsScreen
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 import com.mychen.learnharness.voice.AsrKeys
@@ -57,6 +59,7 @@ import com.mychen.learnharness.voice.VoiceState
 enum class MainTab(val label: String, val icon: ImageVector) {
     HOME("学习", Icons.Default.Home),
     NOTES("要点", Icons.Default.List),
+    REVIEW("复习", Icons.Default.DateRange),
     SETTINGS("设置", Icons.Default.Settings),
     ;
 
@@ -66,8 +69,12 @@ enum class MainTab(val label: String, val icon: ImageVector) {
 }
 
 /**
- * 应用根组件：加载态 → 会话页（打开会话时，隐藏底部导航）或主标签页（学习 / 要点 / 设置）。
+ * 应用根组件：加载态 → 会话页（打开会话时，隐藏底部导航）或主标签页（学习 / 要点 / 复习 / 设置）。
  * 使用单一 Activity + 状态驱动导航；当前标签与会话 id 通过 rememberSaveable 恢复。
+ *
+ * 通知点击打开复习：MainActivity 读取 `open_review=true` 后调用 `viewModel.requestOpenReview()`；
+ * 这里收集 `viewModel.openReview` 后切到「复习」tab（若正在会话页/账号页则退出到复习页）并消费事件，
+ * 冷启动与 onNewIntent 均适用。
  */
 @Composable
 fun LearnHarnessApp(viewModel: MainViewModel) {
@@ -83,10 +90,15 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     val syncState by viewModel.syncState.collectAsStateWithLifecycle()
     val vaultState by viewModel.vaultState.collectAsStateWithLifecycle()
     val cloudConversations by viewModel.cloudConversations.collectAsStateWithLifecycle()
+    val review by viewModel.review.collectAsStateWithLifecycle()
+    val openReview by viewModel.openReview.collectAsStateWithLifecycle()
 
     var currentTabName by rememberSaveable { mutableStateOf(MainTab.HOME.name) }
     var openSessionId by rememberSaveable { mutableStateOf<String?>(null) }
     var showAccount by rememberSaveable { mutableStateOf(false) }
+    // 通知点击的复习页“回到根页面”请求：自增一次，ReviewScreen 收到后关闭设置子页/弹窗。
+    // 仅设置 currentTabName 不够（已在复习 tab 的设置子页或进程重建恢复该子页时不会变化）。
+    var reviewOpenRequest by rememberSaveable { mutableStateOf(0) }
     val snackbarHostState = remember { SnackbarHostState() }
 
     LaunchedEffect(viewModel) {
@@ -108,6 +120,19 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
         }
     }
 
+    // 通知点击（冷启动 onCreate / 已运行 onNewIntent）：切到复习 tab；退出会话/账号页；会话草稿立即落盘；
+    // 处理完立即消费事件，避免返回其它 tab 或重建后再次强制跳转。
+    LaunchedEffect(openReview) {
+        if (openReview) {
+            if (openSessionId != null) viewModel.onChatClosed()
+            openSessionId = null
+            showAccount = false
+            currentTabName = MainTab.REVIEW.name
+            reviewOpenRequest += 1
+            viewModel.consumeOpenReview()
+        }
+    }
+
     if (!loaded) {
         LoadingScreen()
         return
@@ -117,6 +142,20 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     val openSession = openSessionId?.let { id -> sessions.firstOrNull { it.id == id } }
 
     if (openSession != null) {
+        // 复习会话条数据：仅 review session（reviewItemId != null）从 ViewModel 取会话信息与四档预览。
+        // 必须以 session 与已收集的 review 状态为 key：作答会更新 session.answers（已答数），
+        // 自评写入 ReviewStore 后会发布新的 review 状态（完成态/下次到期）。若只按 session.id 缓存，
+        // 两者变化时进度条不会刷新（已答数停在 0，或完成后仍显示“完成并自评”）。
+        val reviewInfo = if (openSession.reviewItemId != null) {
+            remember(openSession, review) { viewModel.reviewSessionInfo(openSession.id) }
+        } else {
+            null
+        }
+        val reviewPreview = if (reviewInfo != null) {
+            remember(reviewInfo.itemId, review) { viewModel.reviewPreview(reviewInfo.itemId) }
+        } else {
+            emptyMap()
+        }
         BackHandler {
             openSessionId = null
             viewModel.onChatClosed()
@@ -145,6 +184,9 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
             onCancelVoice = { viewModel.cancelVoiceRecording() },
             onCancelTranscription = { viewModel.cancelVoiceTranscription() },
             onVoiceInfo = { message -> viewModel.notifyUser(message) },
+            reviewInfo = reviewInfo,
+            reviewPreview = reviewPreview,
+            onRateReview = { rating -> viewModel.rateReviewSession(openSession.id, rating) != null },
             onDelete = {
                 openSessionId = null
                 viewModel.deleteSession(openSession.id)
@@ -211,6 +253,38 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                         notes = notes,
                         configured = settings.isConfigured,
                         generatingSessionId = generation.sessionId.takeIf { generation.isGenerating },
+                        quizDefaults = review.settings.quiz,
+                        overrides = review.settings.overrides,
+                        onStartLearningWithOverrides = { goal, background, useNotes, studyOverrides ->
+                            if (!settings.isConfigured) {
+                                viewModel.notifyUser("请先配置模型服务：在「设置」填写 Base URL、模型名与 API Key 并保存")
+                                currentTabName = MainTab.SETTINGS.name
+                                false
+                            } else {
+                                val id = viewModel.startLearning(goal, background, useNotes, studyOverrides)
+                                if (id != null) {
+                                    openSessionId = id
+                                    true
+                                } else {
+                                    false
+                                }
+                            }
+                        },
+                        onStartPracticeWithOverrides = { topic, noteIds, studyOverrides ->
+                            if (!settings.isConfigured) {
+                                viewModel.notifyUser("请先配置模型服务：在「设置」填写 Base URL、模型名与 API Key 并保存")
+                                currentTabName = MainTab.SETTINGS.name
+                                false
+                            } else {
+                                val id = viewModel.startPractice(topic, noteIds, studyOverrides)
+                                if (id != null) {
+                                    openSessionId = id
+                                    true
+                                } else {
+                                    false
+                                }
+                            }
+                        },
                         onStartLearning = { goal, background, useNotes ->
                             if (!settings.isConfigured) {
                                 viewModel.notifyUser("请先配置模型服务：在「设置」填写 Base URL、模型名与 API Key 并保存")
@@ -278,6 +352,37 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                         onClearSelection = { viewModel.clearNoteSelection() },
                     )
 
+                    MainTab.REVIEW -> ReviewScreen(
+                        review = review,
+                        openRequest = reviewOpenRequest,
+                        onRefresh = { viewModel.refreshReview() },
+                        onStartReview = { itemId, studyOverrides ->
+                            if (!settings.isConfigured) {
+                                viewModel.notifyUser("请先配置模型服务：在「设置」填写 Base URL、模型名与 API Key 并保存")
+                                currentTabName = MainTab.SETTINGS.name
+                                false
+                            } else {
+                                val id = viewModel.startReview(itemId, studyOverrides)
+                                if (id != null) {
+                                    openSessionId = id
+                                    true
+                                } else {
+                                    false
+                                }
+                            }
+                        },
+                        onEnrollSource = { sourceId -> viewModel.addReviewItem(sourceId) },
+                        onRemoveItem = { itemId -> viewModel.removeReviewItem(itemId) },
+                        onSetSuspended = { itemId, suspended -> viewModel.setReviewSuspended(itemId, suspended) },
+                        onSnooze = { itemId, minutes -> viewModel.snoozeReviewItem(itemId, minutes) },
+                        onRemindTomorrow = { itemId -> viewModel.remindReviewTomorrow(itemId) },
+                        onSaveOverride = { itemId, override -> viewModel.setReviewOverride(itemId, override) },
+                        onSaveSettings = { next -> viewModel.updateReviewSettings(next) },
+                        onTestNotification = { viewModel.sendTestReviewNotification() },
+                        onBuildIcs = { viewModel.buildReviewIcs() },
+                        onRescheduleReminders = { viewModel.rescheduleReviewReminders() },
+                    )
+
                     MainTab.SETTINGS -> SettingsScreen(
                         settings = settings,
                         connectionTest = connectionTest,
@@ -294,6 +399,10 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                             viewModel.accountDismissMessages()
                             showAccount = true
                         },
+                        reviewSettings = review.settings,
+                        onSaveReviewSettings = { draft -> viewModel.updateReviewSettings(draft) },
+                        onTestReviewNotification = { viewModel.sendTestReviewNotification() },
+                        onRescheduleReviewReminders = { viewModel.rescheduleReviewReminders() },
                     )
                 }
             }

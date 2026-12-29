@@ -49,6 +49,19 @@ class SyncTimeAndHashTest {
     }
 
     @Test
+    fun `isoMillis always formats three millisecond digits like js toISOString`() {
+        // 整秒：iso 省略 .000；isoMillis 固定 .000（review payload.updatedAt 与 client_updated_at 需字符串相等）
+        val wholeSecond = Instant.parse("2026-12-29T01:02:03Z").toEpochMilli()
+        assertEquals("2026-12-29T01:02:03Z", SyncTime.iso(wholeSecond))
+        assertEquals("2026-12-29T01:02:03.000Z", SyncTime.isoMillis(wholeSecond))
+        assertEquals(wholeSecond, SyncTime.parseMillis(SyncTime.isoMillis(wholeSecond)))
+        // 毫秒非零：与 iso 相同
+        val withMillis = Instant.parse("2026-12-29T01:02:03.456Z").toEpochMilli()
+        assertEquals("2026-12-29T01:02:03.456Z", SyncTime.isoMillis(withMillis))
+        assertEquals(SyncTime.iso(withMillis), SyncTime.isoMillis(withMillis))
+    }
+
+    @Test
     fun `hash is independent of object key order like Postgres jsonb`() {
         val a = Json.parseToJsonElement("{\"id\":\"s1\",\"title\":\"标题\",\"nested\":{\"b\":2,\"a\":1},\"messages\":[{\"role\":\"user\",\"content\":\"hi\"}]}")
         val b = Json.parseToJsonElement("{\"messages\":[{\"content\":\"hi\",\"role\":\"user\"}],\"nested\":{\"a\":1,\"b\":2},\"title\":\"标题\",\"id\":\"s1\"}")

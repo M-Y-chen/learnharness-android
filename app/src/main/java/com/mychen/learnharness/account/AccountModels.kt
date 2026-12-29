@@ -38,15 +38,22 @@ data class LocalDataSummary(
     val sessions: Int = 0,
     val notes: Int = 0,
     val settingsSaved: Boolean = false,
+    /** 本地复习队列条目数（review/state.json）。 */
+    val reviewItems: Int = 0,
+    /** 是否保存过复习/出题设置（review/state.json settingsSavedAt > 0）。 */
+    val reviewSettingsSaved: Boolean = false,
 ) {
-    val hasLocalData: Boolean get() = sessions > 0 || notes > 0 || settingsSaved
+    val hasLocalData: Boolean
+        get() = sessions > 0 || notes > 0 || settingsSaved || reviewItems > 0 || reviewSettingsSaved
 
-    /** 例如「3 个会话、5 条知识要点、已保存的模型设置」。 */
+    /** 例如「3 个会话、5 条知识要点、2 个复习知识点、已保存的模型设置」。 */
     val description: String
         get() = buildList {
             if (sessions > 0) add("$sessions 个会话")
             if (notes > 0) add("$notes 条知识要点")
+            if (reviewItems > 0) add("$reviewItems 个复习知识点")
             if (settingsSaved) add("已保存的模型设置")
+            if (reviewSettingsSaved) add("已保存的复习设置")
         }.joinToString("、").ifEmpty { "本机暂无学习数据" }
 }
 

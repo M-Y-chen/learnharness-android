@@ -36,6 +36,12 @@
 
 > 发布者若对 AGPL-3.0 与 GPL-2.0(+Classpath Exception) 组件的组合分发有额外合规要求，请在发布前自行复核；本仓库已如实保留该库的原始许可信息与来源链接。
 
+### FSRS-6 间隔重复调度核心（ts-fsrs，MIT）
+
+- `app/src/main/java/com/mychen/learnharness/review/Fsrs.kt` 的 FSRS-6 权重、公式、`round8` 取整与钳制逻辑改编自 **ts-fsrs@5.2.3**（含 5.3.1 / PR #315 学习步骤修正），经由桌面版内置 Flashcards 插件的 `plugins/flashcards/src/scheduler.cjs` 移植；桌面版对应实现为 `src/review/fsrs.ts`。
+- ts-fsrs 以 **MIT License** 发布，Copyright (c) 2025 Open Spaced Repetition，来源：https://github.com/open-spaced-repetition/ts-fsrs
+- 完整 MIT 许可文本随应用资源保存于 `app/src/main/assets/licenses/FSRS-LICENSE.txt`（同时保留在桌面仓库 `src/review/FSRS-LICENSE.txt`）；本应用按 SPEC 固定 `retention=0.9、learningSteps=[]、relearningSteps=[]、dayStart=0`，未修改权重或公式。
+
 ## 仅用于构建 / 测试、不随 APK 分发的组件
 
 | 组件 | 版本 | 许可 | 用途 |

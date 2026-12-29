@@ -342,7 +342,7 @@ class SupabaseHttp(
                             put("payload", record.payload ?: JsonNull)
                         }
                         put("deleted", record.deleted)
-                        put("client_updated_at", SyncTime.iso(record.clientUpdatedAtMs))
+                        put("client_updated_at", clientUpdatedAt(record))
                     }
                 }
             })
@@ -356,6 +356,19 @@ class SupabaseHttp(
             ?: return ApiOutcome.Failure("账号服务返回了无法解析的数据，请稍后重试", retryable = true)
         return ApiOutcome.Success(array.mapNotNull { parseRemoteRecord(it) })
     }
+
+    /**
+     * 推送时的 `client_updated_at`：`shared.review_*` 使用固定 3 位毫秒格式，
+     * 与 payload.updatedAt（`ReviewTime.iso` / 桌面 `toISOString()`）字符串完全相等；
+     * 其它集合保持既有 `Instant.toString()` 行为不变。
+     */
+    private fun clientUpdatedAt(record: PushRecord): String =
+        when (record.collection) {
+            SyncCollections.SHARED_REVIEW_ITEM, SyncCollections.SHARED_REVIEW_SETTINGS ->
+                SyncTime.isoMillis(record.clientUpdatedAtMs)
+
+            else -> SyncTime.iso(record.clientUpdatedAtMs)
+        }
 
     private fun parseRemoteRecord(element: JsonElement): RemoteRecord? {
         val obj = element as? JsonObject ?: return null

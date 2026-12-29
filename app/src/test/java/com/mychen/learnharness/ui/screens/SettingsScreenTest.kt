@@ -1,4 +1,4 @@
-package com.mychen.learnharness.ui.screens
+﻿package com.mychen.learnharness.ui.screens
 
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.semantics.SemanticsProperties
@@ -91,7 +91,7 @@ class SettingsScreenTest {
 
         // 关于：显示名、版本、非官方社区二创声明、上游链接、技术标识、AGPL 与隐私说明
         composeRule.onNodeWithText("LearnHarness 非官方二创版").assertExists()
-        composeRule.onNodeWithText("版本 1.1.0（2）").performScrollTo().assertExists()
+        composeRule.onNodeWithText("版本 1.2.0（3）").performScrollTo().assertExists()
         composeRule.onNodeWithText("非官方社区中文二创版", substring = true).assertExists()
         composeRule.onNodeWithText("LearnHarness（AGPL-3.0）", substring = true).assertExists()
         composeRule.onNodeWithText("与上游项目没有隶属关系，也未获得其背书", substring = true).assertExists()

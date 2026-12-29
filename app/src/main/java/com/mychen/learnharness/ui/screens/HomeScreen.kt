@@ -64,13 +64,23 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.data.model.Session
+import com.mychen.learnharness.review.Override
+import com.mychen.learnharness.review.QuizPrefs
+import com.mychen.learnharness.review.StudyOverrides
 import com.mychen.learnharness.domain.SessionProgress
 import com.mychen.learnharness.domain.TimeFormat
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.EmptyState
 import com.mychen.learnharness.ui.components.InfoBanner
 import com.mychen.learnharness.ui.components.ModeBadge
+import com.mychen.learnharness.ui.components.QuizOverrideDraft
+import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
+import com.mychen.learnharness.ui.components.QuizOverridesSection
+import com.mychen.learnharness.ui.components.errors
+import com.mychen.learnharness.ui.components.isEmptyOverride
+import com.mychen.learnharness.ui.components.learningOverrides
 import com.mychen.learnharness.ui.components.plainText
+import com.mychen.learnharness.ui.components.practiceOverrides
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 
 enum class HomeMode { LEARN, PRACTICE }
@@ -96,6 +106,17 @@ fun HomeScreen(
      */
     accountLabel: String? = null,
     onOpenAccount: (() -> Unit)? = null,
+    /** 全局出题默认（来自 `review.settings.quiz`）；用于“本次设置”占位与默认值展示。 */
+    quizDefaults: QuizPrefs = QuizPrefs(),
+    /** 单点覆盖（`review.settings.overrides`，key 为 `android:note:<noteId>`）；练习选了要点时用于默认展示。 */
+    overrides: Map<String, Override> = emptyMap(),
+    /**
+     * 带“本次出题覆盖”的开始会话回调（学习）。为 null 时回退到旧的 [onStartLearning]（保持既有调用/测试兼容）。
+     * LearnHarnessApp 接 `viewModel.startLearning(goal, background, useNotes, overrides)`。
+     */
+    onStartLearningWithOverrides: ((goal: String, background: String, useNotes: Boolean, overrides: StudyOverrides?) -> Boolean)? = null,
+    /** 带“本次出题覆盖”的开始会话回调（练习），回退到旧的 [onStartPractice]。 */
+    onStartPracticeWithOverrides: ((topic: String, noteIds: List<String>, overrides: StudyOverrides?) -> Boolean)? = null,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -115,6 +136,27 @@ fun HomeScreen(
     var practiceError by rememberSaveable { mutableStateOf("") }
     var practiceSelected by rememberSaveable { mutableStateOf(ArrayList<String>()) }
     var pendingDelete by remember { mutableStateOf<Session?>(null) }
+    // 出题设置（本次）：草稿通过 Saver 保存，切换 tab 后仍保留；折叠状态同样保留。
+    var overrideDraft by rememberSaveable(stateSaver = QuizOverrideDraftSaver) { mutableStateOf(QuizOverrideDraft.EMPTY) }
+    var quizExpanded by rememberSaveable { mutableStateOf(false) }
+    var quizSubmitError by rememberSaveable { mutableStateOf("") }
+
+    // 学习/练习表单共用同一“出题设置（本次）”折叠区。
+    val quizSection: @Composable () -> Unit = {
+        QuizOverridesSection(
+            practice = mode == HomeMode.PRACTICE,
+            hasSelectedNotes = practiceSelected.isNotEmpty(),
+            selectedNoteIds = practiceSelected.toList(),
+            draft = overrideDraft,
+            onDraftChange = { overrideDraft = it },
+            quiz = quizDefaults,
+            overrides = overrides,
+            expanded = quizExpanded,
+            onExpandedChange = { quizExpanded = it },
+            submitError = quizSubmitError,
+            onClearSubmitError = { quizSubmitError = "" },
+        )
+    }
 
     // 要点库发生变化时：首次出现要点默认开启“参考已学知识要点”；清理已不存在的勾选。
     LaunchedEffect(notesAvailable, notes) {
@@ -317,16 +359,31 @@ fun HomeScreen(
                     )
                 }
                 Spacer(Modifier.height(16.dp))
+                quizSection()
+                Spacer(Modifier.height(12.dp))
                 Button(
                     onClick = {
                         if (goal.isBlank()) {
                             goalError = "请输入学习目标"
                         } else {
-                            goalError = ""
-                            if (onStartLearning(goal, background, useNotes && notesAvailable)) {
-                                goal = ""
-                                background = ""
+                            val overrideErrors = overrideDraft.errors(practice = false, hasSelectedNotes = false)
+                            if (overrideErrors.hasAny) {
+                                quizSubmitError = "请先修正出题设置中的输入"
+                                quizExpanded = true
+                            } else {
                                 goalError = ""
+                                quizSubmitError = ""
+                                val rawOverrides = overrideDraft.learningOverrides()
+                                val studyOverrides = if (rawOverrides.isEmptyOverride()) null else rawOverrides
+                                val started = onStartLearningWithOverrides
+                                    ?.invoke(goal, background, useNotes && notesAvailable, studyOverrides)
+                                    ?: onStartLearning(goal, background, useNotes && notesAvailable)
+                                if (started) {
+                                    goal = ""
+                                    background = ""
+                                    goalError = ""
+                                    overrideDraft = QuizOverrideDraft.EMPTY
+                                }
                             }
                         }
                     },
@@ -444,16 +501,32 @@ fun HomeScreen(
                 }
 
                 Spacer(Modifier.height(12.dp))
+                quizSection()
+                Spacer(Modifier.height(12.dp))
                 Button(
                     onClick = {
                         if (topic.isBlank() && practiceSelected.isEmpty()) {
                             practiceError = "请输入练习主题，或至少选择一条知识要点"
                         } else {
-                            practiceError = ""
-                            if (onStartPractice(topic, practiceSelected.toList())) {
-                                topic = ""
-                                practiceSelected = ArrayList()
+                            val hasSelectedNotes = practiceSelected.isNotEmpty()
+                            val overrideErrors = overrideDraft.errors(practice = true, hasSelectedNotes = hasSelectedNotes)
+                            if (overrideErrors.hasAny) {
+                                quizSubmitError = "请先修正出题设置中的输入"
+                                quizExpanded = true
+                            } else {
                                 practiceError = ""
+                                quizSubmitError = ""
+                                val rawOverrides = overrideDraft.practiceOverrides(hasSelectedNotes)
+                                val studyOverrides = if (rawOverrides.isEmptyOverride()) null else rawOverrides
+                                val started = onStartPracticeWithOverrides
+                                    ?.invoke(topic, practiceSelected.toList(), studyOverrides)
+                                    ?: onStartPractice(topic, practiceSelected.toList())
+                                if (started) {
+                                    topic = ""
+                                    practiceSelected = ArrayList()
+                                    practiceError = ""
+                                    overrideDraft = QuizOverrideDraft.EMPTY
+                                }
                             }
                         }
                     },

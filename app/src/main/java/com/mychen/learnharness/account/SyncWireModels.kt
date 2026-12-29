@@ -13,23 +13,33 @@ object SyncCollections {
     const val SECRETS_RECORD_ID = "api_keys"
     const val SETTINGS_RECORD_ID = "settings"
 
+    /** 复习条目（两端可写、可 tombstone；record_id = item.id）。跨端契约见 SPEC §2。 */
+    const val SHARED_REVIEW_ITEM = "shared.review_item"
+
+    /** 复习/出题设置（settings 类：record_id = settings；仅本地显式保存后推送；远端 tombstone 忽略）。 */
+    const val SHARED_REVIEW_SETTINGS = "shared.review_settings"
+
     /** 安卓端处理的集合；desktop.chat / desktop.settings / desktop.graph 全部忽略。 */
     val ANDROID_COLLECTIONS = setOf(
         ANDROID_SESSION,
         ANDROID_NOTE,
         ANDROID_SETTINGS,
         SHARED_CONVERSATION,
+        SHARED_REVIEW_ITEM,
+        SHARED_REVIEW_SETTINGS,
         ACCOUNT_SECRETS,
     )
 
-    /** 可删除（tombstone）集合。settings / secrets 永不产生 tombstone。 */
-    val DELETABLE = setOf(ANDROID_SESSION, ANDROID_NOTE, SHARED_CONVERSATION)
+    /** 可删除（tombstone）集合。settings 类（android.settings / shared.review_settings）与 secrets 永不产生 tombstone。 */
+    val DELETABLE = setOf(ANDROID_SESSION, ANDROID_NOTE, SHARED_CONVERSATION, SHARED_REVIEW_ITEM)
 
     fun label(collection: String): String = when (collection) {
         ANDROID_SESSION -> "会话"
         ANDROID_NOTE -> "知识要点"
         ANDROID_SETTINGS -> "设置"
         SHARED_CONVERSATION -> "云端会话"
+        SHARED_REVIEW_ITEM -> "复习计划"
+        SHARED_REVIEW_SETTINGS -> "复习设置"
         ACCOUNT_SECRETS -> "API Key 保险库"
         else -> collection
     }

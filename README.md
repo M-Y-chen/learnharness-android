@@ -2,23 +2,25 @@
 
 > 一步一步，把知识真正学会。
 
-「LearnHarness 非官方二创版」是一个**本地优先、无遥测**的安卓学习应用：你配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点），输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
+「LearnHarness 非官方二创版」是一个**本地优先、无遥测**的安卓学习应用：你配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点），输入学习目标，AI 教练会先摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。也可以基于已学要点或自定义主题进行**练习**；支持按知识点配置**出题设置**（题量与难度），并按 **FSRS-6** 排期进行**复习**（日历/时钟、本地通知提醒、`.ics` 导出）；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**（复习队列与出题设置随账号跨端同步）、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
 
 - **显示名**：LearnHarness 非官方二创版（应用 label、首页、设置/关于与发布标题统一使用）
 - **官网**：<https://m-y-chen.github.io/>（产品介绍、界面预览、下载与账号注册/登录；与 App 账号互通）
-- **版本**：1.1.0（versionCode 2）
-- **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0 安装/数据并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
+- **版本**：1.2.0（versionCode 3；v1.1.0 为 versionCode 2 的历史版本）
+- **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0 安装/数据，1.2.0 在同一 applicationId 上覆盖升级，并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
 - **系统要求**：Android 8.0+（minSdk 26）；compileSdk / targetSdk 36
 - **许可**：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
 - **可选云服务**：账号/云同步需你或发布者自建 Supabase 项目（`SUPABASE_URL` + anon/publishable key）；未配置时账号功能显示「未配置」，本地功能全部照常。应用内语音需 DeepSeek Key。详见 [账号、云同步与保险库说明](docs/ACCOUNT_SYNC_ANDROID.md)。
 - **性质**：**非官方社区中文二创版**。本二创版基于 Amos Blomqvist 的 [LearnHarness](https://github.com/amosblomqvist/learnharness)（AGPL-3.0）独立实现，与上游项目没有隶属关系，也未获得其背书；上游 LearnHarness 的名称、图标与官方发布归其作者所有。本二创版不是上游官方发布。
 - **图标**：恢复上游原版 LearnHarness 图标 + 「非官方」角标，以明确区分于上游官方应用；启动页底色同步为与图标一致的深色 `#141414`。官方发布请以 Amos Blomqvist 的上游仓库/渠道为准。
 
-> 这是社区第三方安卓客户端，不是上游官方 App。本仓库不包含遥测、广告、自动更新或导入导出；账号与云同步为可选功能，只在你主动登录后连接你/发布者自建的 Supabase 项目（本项目本身不运营任何服务器）。
+> 这是社区第三方安卓客户端，不是上游官方 App。本仓库不包含遥测、广告、自动更新或通用的数据导入/导出（复习计划的 `.ics` 快照导出除外）；账号与云同步为可选功能，只在你主动登录后连接你/发布者自建的 Supabase 项目（本项目本身不运营任何服务器）。
 >
-> **名称与技术标识（保留不变）**：本二创版撤销了此前「轻学 Qingxue」显示名，恢复上游名称与图标；但为保留现有 v1.1.0 安装数据并与 1.0.0 独立共存，技术身份保持不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、SharedPreferences `qingxue_settings` / `qingxue_account` / `qingxue_vault` / `qingxue_sync_meta`、数据目录 `filesDir/learnharness-data/`、旧测试账号前缀 `qx-*` 均保留。以上是技术标识/测试数据，不是产品显示名，也不表示本二创版重新使用「轻学/Qingxue」作为品牌；历史 E2E 账号 A/C 与 `qx-e2e-...@example.com` 等测试账号同样只是测试数据，无需随显示名更改。
+> **名称与技术标识（保留不变）**：本二创版撤销了此前「轻学 Qingxue」显示名，恢复上游名称与图标；但为保留现有 v1.1.0 安装数据并与 1.0.0 独立共存，技术身份保持不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、SharedPreferences `qingxue_settings` / `qingxue_account` / `qingxue_vault` / `qingxue_sync_meta`、数据目录 `filesDir/learnharness-data/`、旧测试账号前缀 `qx-*` 均保留。以上是技术标识/测试数据，不是产品显示名，也不表示本二创版重新使用「轻学/Qingxue」作为品牌；历史 E2E 账号 A/C 与 `qx-e2e-...@example.com` 等测试账号同样只是测试数据，无需随显示名更改。1.2.0 新增的复习状态在 `filesDir/learnharness-data/review/state.json`，提醒调度标记使用 SharedPreferences `review_reminder_local`（仅存「今天是否已提醒」与已调度的稍后条目，不参与同步与备份）。
 >
-> **与 1.0.0 的关系**：旧版 1.0.0（`com.mychen.learnharness`，显示名「轻学 LearnHarness」）与本二创版（`com.mychen.qingxue`）的 applicationId 不同，**本机数据不会自动迁移**；两者可共存，卸载旧版会删除其数据；如需保留旧数据请在卸载前自行备份。本期不提供导入/导出。
+> **与 1.0.0 的关系**：旧版 1.0.0（`com.mychen.learnharness`，显示名「轻学 LearnHarness」）与本二创版（`com.mychen.qingxue`）的 applicationId 不同，**本机数据不会自动迁移**；两者可共存，卸载旧版会删除其数据；如需保留旧数据请在卸载前自行备份。本期不提供数据导入/导出（仅复习计划 `.ics` 快照导出）。
+>
+> **1.2.0 新增**：出题设置（全局默认 + 单知识点覆盖 + 本次会话覆盖）、FSRS-6 复习队列与会话、每日提醒/稍后/明天再提醒、`.ics` 导出，以及 `shared.review_item` / `shared.review_settings` 跨端同步；既有 applicationId、`namespace`、本机存储、同步集合与协议保持兼容（新增集合复用现有 `sync_records`/RLS/RPC，无需 Supabase SQL 迁移）。详见 [docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md)；真实限制与验证范围见本文件「已知限制」与「本机验证结果」。
 
 ---
 
@@ -29,6 +31,7 @@
 - 顶部品牌区：两行布局——`LearnHarness`（单行粗体）+ 琥珀底「非官方二创版」徽标（完整显示名同时作为品牌区无障碍描述），其下为 tagline「一步一步，把知识真正学会」；右上角账号入口固定显示「账号」，不展示可能被截断的长昵称；未配置模型时显示提示条与「去设置」入口。
 - **学习**：填写学习目标（必填）+「我的基础/补充说明」（可选）；「参考已学知识要点」开关（有点要时默认开启）；开始学习。
 - **练习**：填写练习主题（可选），或从已有知识要点勾选（可多选，至少一项或填主题）；开始练习。
+- **出题设置（本次）**：学习/练习表单下的折叠区，可临时调整本次题量/难度（见「出题设置」）；不改写全局默认。
 - **最近会话**：模式徽标、更新时间、标题、教学进度（如 `进度 2/5`）或练习题目数（如 `已出 3 题`）、后台生成中提示；点击继续；右上菜单或长按可删除（二次确认，提示将同时删除该会话生成的知识要点）；空状态引导。
 - 表单本地校验；错误即时提示；切换 tab 保留未提交的表单内容；旋转/进程恢复草稿。
 
@@ -36,7 +39,8 @@
 
 - 顶部：返回、标题与模式/进度、教学进度条（`第 2/5 步 · 当前：…` + 百分比）；更多菜单（查看学习计划 / 查看本课要点 / 删除会话）。
 - 消息区：学习者消息气泡、AI Markdown（流式）、可折叠「思考过程」（模型返回 `reasoning_content` 或 `reasoning` 时）、原生题卡、计划/要点提示卡片、错误重试、停止标记。
-- 教学流程由系统提示词引导：**摸底 1–3 题 → `lh-plan` 学习计划 → 分步讲解 → 每步用 `lh-question` 检查理解 → 点评反馈纠错 → 总结并用 `lh-notes` 生成要点**。App 不强制步骤，只解析协议并展示。
+- 教学流程由系统提示词引导：**摸底（默认 3 题，可配 1–8 题）→ `lh-plan` 学习计划 → 分步讲解 → 每步用 `lh-question` 检查理解（默认 1 题，可配 1–5 题）→ 点评反馈纠错 → 总结并用 `lh-notes` 生成要点**。App 不强制步骤，只解析协议并展示；题量/难度由提示词末尾的「本次出题配置」约束（见「出题设置」），默认值可在设置中修改。
+- 会话创建时把当次出题配置冻结在 `Session.study`；旧会话没有该字段时保持旧行为。提示词同时注入摸底/检查进度，达标后要求点评总结、不再出题。
 - 可随时在底部输入框自由追问（多行）；生成中发送按钮变为停止按钮；停止后保留已生成内容。
 - 自动滚动到底部；用户上滑阅读时，流式增长不会强行拉回。
 - 会话、计划、作答状态、草稿与流式已完成内容持久化；重新打开可恢复。后台生成在离开会话页后继续，回到会话页可继续查看。
@@ -44,10 +48,33 @@
 ### 3. 练习会话
 
 - 复用同一聊天界面；顶部不显示计划进度条，更多菜单不提供学习计划入口。
-- 系统提示词约定：**一次只出一题（`lh-question`）→ 收到作答先点评再出下一题 → 默认共 5 题，达到题量或用户说「结束/停止」后简短总结**；用户要求可增减题量；App 不强制限制、可无限继续。
+- 系统提示词约定：**一次只出一题（`lh-question`）→ 收到作答先点评再出下一题 → 达到目标题量或用户说「结束/停止」后简短总结**；默认总题量 5 题（可在设置中改为 1–20 题，或按知识点/本次会话覆盖）；提示词要求达标后不再出题，App 不做硬性截断，实际题量取决于模型遵循度（见「已知限制」）。
 - 基于所选知识要点和/或练习主题出题；所选要点注入系统提示词参考上下文。
+- 首条消息与提示注入带上目标题量/难度（实测复习会话首条 prompt 含「共 2 题，难度：自适应」），并随进度提示已出/已答题数（见「出题设置」）。
 
-### 4. 原生题卡
+### 4. 出题设置
+
+- **全局默认**（设置 → 出题与复习，或复习 tab → 提醒与出题设置 → 出题与复习）：
+
+  | 设置 | 默认 | 范围 |
+  | --- | --- | --- |
+  | 默认难度 | 自适应 | 自适应 / 基础 / 标准 / 挑战 |
+  | 摸底题量 | 3 | 1–8 |
+  | 每步检查题量 | 1 | 1–5 |
+  | 每知识点题量 | 2 | 1–10 |
+  | 自由练习总题量 | 5 | 1–20 |
+  | 自动收录新知识点 | 开 | — |
+  | 每日新任务上限 | 20 | 1–100 |
+  | 每日提醒 | 开 | 本地时间，默认 20:00 |
+
+- **单知识点覆盖**：每个知识要点可单独设置练习题量（1–10）与难度；难度可留空跟随全局。用于「用所选要点练习」与复习；不影响学习模式的摸底/每步检查。
+- **本次会话覆盖**：首页「出题设置（本次）」折叠区——学习可调摸底题量、每步检查题量、难度；练习选了要点时调「每知识点题量 + 难度」，未选要点时调「练习总题量 + 难度」；复习 tab 的「开始本次复习」对话框可调本次题量（1–10）与难度。默认跟随单点覆盖/全局，仅对本次新会话生效，不写入设置。
+- **优先级**：本次会话 > 单知识点覆盖 > 全局默认；学习模式只有「本次 > 全局」两级。
+- **冻结与提示注入**：会话创建时解析为 `StudyConfig` 冻结进 `Session.study`（含知识点目标/题量/难度）；系统提示词末尾追加「本次出题配置（App 生成；优先级高于其它默认题量/难度规则）」，覆盖静态默认的摸底/检查/练习题量与难度，并注入已出/已答进度、逐知识点题量与难度、达标后停止出题；旧会话没有 `study` 时保持旧行为。静态提示词中的「摸底 1–3 题 / 默认共 5 题」改为可被本次配置覆盖的默认表述。
+- **难度语义**：自适应沿用原策略（摸底定位、检查按表现调节）；基础=直接回忆/单步理解；标准=理解与应用 1–2 步；挑战=多步应用/迁移、更近的干扰项但仍公平可解。固定难度不因答对自动升档、答错自动降档（提示词规则）。
+- **题量是提示词约束而非硬截断**：达标由提示词 + 进度引导，App 不截断模型输出；据实说明：本轮 E2E 使用本地 mock 模型，**未用真实模型验证题量/难度遵循度**（见「已知限制」与 [docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md)）。
+
+### 5. 原生题卡
 
 - 解析 AI 消息中的 ```` ```lh-question ```` JSON 块并以原生 Compose 卡片渲染；支持 **单选 / 多选 / 简答**；题干、选项、解析、参考答案均支持 Markdown（含 LaTeX）。
 - 作答前可填写「我的思路」（可选、多行）；答案、解析、参考要点在提交前**不展示**。
@@ -56,14 +83,29 @@
 - **同一题只作答一次**（按题号）；生成中不可作答；选项整行可点（包括点文字），带无障碍描述与选中/对错状态。
 - 流式期间隐藏未闭合的 `lh-*` 块并显示「正在整理…」，不会裸露 JSON；无效/未闭合协议块在消息完成后降级为可读代码块并给出提示，不崩溃。
 
-### 5. 知识要点库（要点 tab）
+### 6. 知识要点库（要点 tab）
 
 - 按来源会话分组（来源标题 + 日期 + 条数），展示要点标题与 Markdown 内容。
 - 搜索（标题或内容）、删除单条要点（二次确认，不影响来源会话）、空状态、无结果状态。
 - 勾选多条要点后点「用所选要点练习」→ 直接开始练习会话（若未配置模型服务则提示并跳转设置）。
 - 要点来自 `lh-notes` 块，自动保存并按「`sessionId` + 协议 `id` / 标题 / 序号」去重更新（同一要点更新内容保留创建时间）。
+- 新知识要点默认自动进入复习队列（首次启用时已有要点按存量分散排期；之后新要点次日首次到期并按每日新任务上限顺延）；可在设置/复习设置中关闭自动收录，或在复习 tab 手动加入/移除/暂停。删除要点或来源会话会移除对应复习条目并抑制自动重建（见「复习与提醒」）。
 
-### 6. 设置与关于（设置 tab）
+### 7. 复习与提醒（FSRS-6）
+
+- **入口**：底部导航新增「复习」（学习 / 要点 / 复习 / 设置）。顶部为实时时钟、下次提醒、今日待复习/已逾期/今日已复习统计、提醒开关与提醒设置入口；月历（周一开头 6×7，上月/下月/今天、每日到期数与完成标记、今天含全部逾期）；选中日期任务列表；「全部知识点」列表（含未入队来源可手动加入、暂停/恢复、题量难度、移除）；「提醒与出题设置」子页（出题与复习默认、权限状态、测试通知、导出 `.ics`；单点覆盖在任务菜单/「全部知识点」的「题量/难度」中设置）。
+- **来源与收录**：Android 本机知识要点（`android:note:<noteId>`）默认自动收录进队列；首次启用（或自动收录关→开）时已有要点按存量在 `max(7, N/每日上限)` 天的窗口内分散排期（每日不超上限），之后新学要点次日首次到期并按上限顺延；可在「全部知识点」手动加入/移除、暂停/恢复。移除写 `suppressedIds`，自动收录不会重建；手动重新加入会清除 suppress 并新建条目（新 FSRS、重新排期）。删除知识要点或来源会话会移除对应复习条目并抑制自动重建。
+- **桌面来源**：桌面复习条目（`desktop:graph:<nodeId>`）随 `shared.review_item` 同步到 Android 后保留：Android 只对 `android:note:*` 做来源对账，不修改桌面来源的标题/内容；桌面条目可在 Android 参与复习、自评、暂停/稍后/移除，移除会推 tombstone；Android 不提供重新加入桌面来源的入口（由桌面端管理其来源）。现有 Flashcards 插件保持独立，不并入此队列。
+- **FSRS-6 排期**：与桌面共用 FSRS-6 公式、权重、8 位小数取整与 41 组共享测试向量（17 组整理场景 + 24 组确定性扫描；`review/Fsrs.kt` 对应桌面 `src/review/fsrs.ts`），固定 `retention=0.9`、`learningSteps=[]`、`relearningSteps=[]`、`dayStart=0`；按本地日历日排期（`dueDay`；`due` 为该日本地 00:00）。新卡 Again/Hard/Good/Easy = 1/1/2/8 天（自评界面为 忘记/模糊/记得/轻松）；之后按 FSRS-6 计算间隔。旧复习状态不迁移。
+- **复习会话**：从任务/日历开始，复用 practice 模式与 `lh-question` 题卡（单选/多选/简答；一次一个知识点）；首条用户消息包含知识点标题 + 内容快照，系统提示写入 `Session.study`（kind=review）并注入目标题量/难度与进度；会话条显示知识点标题、已答/目标题量、难度与「完成并自评」，作答/自评后实时刷新。桌面复习为开放题（problem），两端题型不同，但题量/难度/自评/FSRS 规则一致。
+- **自评（1–4）**：忘记=1、模糊=2、记得=3、轻松=4；对话框用 `Fsrs.preview` 显示四档各自的下次日期，并按本次答题情况预选（无错→记得；有可判定错误且答对 + 不可判定多于错误→模糊，否则→忘记）；至少作答一题才可提交，可改选；同一会话不可重复评分。确认后更新条目 FSRS/`dueDay`、追加历史（最多 50 条）、清空 snooze、更新 `updatedAt`，触发同步与提醒重排，聊天页显示「已完成 · 下次 YYYY-MM-DD」、按钮消失。历史记录 `questionCount`=已作答题数、`correctCount`=可判定答对数（简答未获明确判定时仅计入已答，不计入正确）。
+- **每日提醒**：本地固定时刻（默认 20:00，HH:mm）一个本地通知摘要；仅在存在到期、未暂停、且不在 snooze 窗口的条目时发送，**无任务不通知**；摘要标题「该复习了 · N 个知识点」，正文最多列 3 个标题并注明逾期数量（实测如「· 导数的定义 / 其中 1 个已逾期」）；逾期条目次日仍在摘要与今日列表中。通知渠道 `review_reminders`；Android 13+ 需运行时通知权限；拒绝授权只影响系统通知，应用内复习照常。可在复习/设置页查看权限并跳转系统设置，也可发送测试通知。
+- **稍后/明天**：任务菜单支持「稍后 10 分钟」「稍后 1 小时」（写 `snoozeUntil`，AlarmManager 一次性闹钟，到点发送该条摘要后清空；snooze 期间不进入每日摘要）与「明天再提醒」（仅对已到期未暂停条目，把 `dueDay`/`due` 改到本地明天并清 snooze，不改 FSRS 参数/历史，不另发一次性通知）。
+- **调度与权限**：每日闹钟 + 每个未来 snooze 单独闹钟；`canScheduleExactAlarms()` 为真用 `setExactAndAllowWhileIdle`，否则回退 `setAndAllowWhileIdle`（可能被系统延迟）；`BOOT_COMPLETED`、时间/时区变化、应用更新后重排（重排 Receiver 只读本地复习状态，不依赖界面存活）；`POST_NOTIFICATIONS`、`RECEIVE_BOOT_COMPLETED`、`SCHEDULE_EXACT_ALARM` 已声明。通知点击（`open_review=true`，`singleTop` + `onCreate`/`onNewIntent`）打开 App 并进入复习根页面（若曾停在设置子页/弹窗会关闭）。**系统「强制停止」会清除 AlarmManager 闹钟**，重新打开应用会重排；部分厂商省电策略可能延迟通知。
+- **`.ics` 导出**：导出全部未暂停条目（按到期日；含已到期/逾期/未来）的 RFC 5545 快照（全天 VEVENT、`VALARM` 按提醒时刻、提醒关闭时不写；UID 稳定、CRLF、文本转义）；写入 `cache/review-exports/review.ics`，经 `FileProvider`（authority `com.mychen.qingxue.fileprovider`）以 `ACTION_SEND` 交给系统分享面板。仅快照，不写系统日历、不做系统日历双向同步；计划变化需重新导出。
+- **本地数据与同步**：复习状态在 `filesDir/learnharness-data/review/state.json`（原子写 + `.bak`；损坏时保守恢复；主/备均坏时不会当作本地全部删除，而是忘掉旧复习快照并从云端回拉）；提醒调度标记在 `review_reminder_local`（本地不同步）。登录后 `shared.review_item`（条目含 FSRS/历史/暂停/snooze）与 `shared.review_settings`（出题/复习默认与单点覆盖）按记录级 LWW 同步；无需 Supabase SQL 迁移（复用现有 `sync_records`/RLS/RPC）。删除条目→tombstone；远端 tombstone→删除本机条目并记 suppressed 防重建；`review_settings` 仅显式保存过才上传、不产生 tombstone。首次登录合并提示包含复习条目与已保存的复习设置；切换账号/清空本地数据会清理本机复习状态并重排提醒；详见 [docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md) 与 [docs/ACCOUNT_SYNC_ANDROID.md](docs/ACCOUNT_SYNC_ANDROID.md)。
+
+### 8. 设置与关于（设置 tab）
 
 - 模型服务预设：**DeepSeek、通义千问、Kimi / 月之暗面、智谱 GLM、硅基流动、OpenAI、自定义**；选择后自动填 Base URL 与常用模型建议（建议模型可点击填入，模型名可手动编辑）。
 - Base URL、模型名、API Key（默认密码掩码，可切换显示/隐藏）。
@@ -72,9 +114,10 @@
 - 「保存设置」校验：Base URL 合法、模型名非空、非自定义服务必须有 API Key（自定义/本地免鉴权可留空）；保存时规范化 Base URL、模型名与 Key（去掉误粘贴的 `Bearer ` 前缀）。
 - 关于：应用名/版本、非官方社区二创声明（基于上游 LearnHarness、无隶属关系、未获背书、上游名称/图标/官方发布归属）、上游致谢/链接、技术标识说明、AGPL-3.0 全文、第三方许可声明、隐私说明。
 - 「账号与同步」入口（显示未配置 / 未登录 · 本地模式 / 已登录昵称 / 登录已过期等摘要）→ 账号页。
-- 「清空本地数据」：二次确认后清空本机会话、知识要点、设置与 API Key，取消进行中的生成/测试连接，并解除本机账号绑定、清除登录状态、保险库本地信封/缓存与同步元数据；**不会删除云端数据**（重新登录可恢复云端会话/要点/设置，API Key 需解锁保险库或重新填写）。
+- 「出题与复习」：默认难度、摸底/每步检查/每知识点/自由练习题量、自动收录、每日新任务上限、每日提醒开关/时间；通知权限/精确闹钟状态与引导、测试通知（与复习 tab 的「提醒与出题设置」子页共用组件；导出 `.ics` 位于复习 tab 的「提醒与出题设置」子页）。
+- 「清空本地数据」：二次确认后清空本机会话、知识要点、设置与 API Key、**复习队列/复习设置/抑制列表/会话映射**，取消进行中的生成/测试连接并重排提醒，并解除本机账号绑定、清除登录状态、保险库本地信封/缓存与同步元数据；**不会删除云端数据**（重新登录可恢复云端会话/要点/设置/复习队列/出题与复习设置，API Key 需解锁保险库或重新填写）。
 
-### 7. 模型请求
+### 9. 模型请求
 
 - OpenAI 兼容 `POST {base}/chat/completions`，`stream=true`；请求体只含 `model`、`stream`、`messages`。
 - SSE 解析：`data:` 行、多行 `data`、注释/keep-alive、`event:`/`id:`/`retry:`、`[DONE]`、`choices[0].delta.content`、`reasoning_content`（兼容 `reasoning` 别名）、`finish_reason`、usage-only 帧、缺失 usage、流内错误事件；兼容偶发**非流式完整 JSON** 响应与 `message` 字段。
@@ -82,7 +125,7 @@
 - 错误中文映射并保留服务端摘要（≤300 字符）：401 密钥无效/未授权、403 无权限、404 地址或模型错误、429 频率/额度、5xx 服务异常、400/408/413、超时、DNS、连接失败、TLS 等。**任何错误信息都不包含 API Key。**
 - 应用不写网络日志，不使用日志拦截器。
 
-### 8. 云端语音输入（DeepSeek ASR，可选）
+### 10. 云端语音输入（DeepSeek ASR，可选）
 
 - **入口**：会话页底部输入栏左侧的麦克风按钮。仅在用户主动点击时请求 `RECORD_AUDIO` 权限并开始录音；拒绝授权会给出明确提示（不会静默失败）。
 - **录音**：`AudioRecord` 采集 16 kHz / 单声道 / PCM16，**仅保存在内存**，约每 200 ms 刷新录音时长（`录音中 m:ss / 最长 2:00`）；可随时「停止」转写或「取消」放弃。到达 **120 秒**上限自动停止并进入识别；≥ 8 MiB 同样本地拦截；低于 200 ms 视为误触，不上传。
@@ -93,19 +136,19 @@
 - **隐私**：录音只在内存暂存并上传 DeepSeek 云端转写，**不写磁盘、不写日志、不保留音频**；识别文本只写入本地草稿（若开启云同步，草稿属于会话内容）。按量计费，受 DeepSeek 服务条款与隐私政策约束。
 - **不做本地识别、不替代系统输入法**：安卓版不内置 SenseVoice 等本地语音模型；不配置 DeepSeek 语音 Key 时仍可使用系统键盘自带的语音输入。两种方式互不自动替代。
 
-### 9. 账号与云同步（可选，自建 Supabase）
+### 11. 账号与云同步（可选，自建 Supabase）
 
 - **入口**：设置页「账号与同步」卡片与首页品牌区账号按钮（账号页为全屏子页）。未配置 Supabase 时只显示说明与隐私卡片，不显示表单、不发请求。
 - **登录/注册**：邮箱 + 密码（掩码可切换）；注册昵称 1–30 字；本地校验邮箱格式与密码 ≥6 位；错误中文提示（已注册、密码错误、未验证、密码太弱、频率限制、未初始化等）；忘记密码给管理员重置指引（本期无短信/自助找回）；若项目仍开 Confirm email，注册成功但无 session 时**不视为已登录**。
-- **首次合并 / 切换账号确认**：本机有数据且未绑定时弹「合并本机数据并登录？」（列出会话/要点/设置数量）；绑定另一个账号时弹「切换账号？」，确认后清除本机旧账号的全部会话、要点、设置、API Key 与保险库缓存（云端旧账号数据不受影响）；待确认期间**不持久化 token、不绑定、不上传任何数据**；取消保持未登录与原数据/绑定不变。
+- **首次合并 / 切换账号确认**：本机有数据且未绑定时弹「合并本机数据并登录？」（列出会话/知识要点/已保存设置/**复习知识点数/已保存的复习设置**）；绑定另一个账号时弹「切换账号？」，确认后清除本机旧账号的全部会话、要点、设置、API Key、复习数据与保险库缓存（云端旧账号数据不受影响）；待确认期间**不持久化 token、不绑定、不上传任何数据**；取消保持未登录与原数据/绑定不变。
 - **登录后**：昵称首字头像、昵称与邮箱、内联编辑昵称（PATCH profiles）；同步状态（尚未同步/同步中/已同步/失败）、上次成功同步时间、本次上传/采用远端/删除/云端会话摘要与警告；「立即同步」；「云端会话（N）」；退出登录（二次确认，保留本机数据与绑定）；切换账号需先退出再登录其他邮箱（会再次要求确认清理）。
-- **同步内容**：`android.session`（含草稿）、`android.note`、`android.settings`（仅 `{provider, base_url, model, asr:{engine}}`，仅显式保存过才上传、绝不含 Key）、`shared.conversation`（只读 canonical，手机与电脑会话）、`account.secrets`（加密 API Key 保险库）。**忽略** `desktop.chat`/`desktop.settings`/`desktop.graph` 及未知集合。
-- **同步时机与算法**：登录后、本地变更约 1.5 秒去抖、手动「立即同步」、可重试失败的 3 次退避（3s/6s/12s）；每轮 **拉取全量（分页 500）→ 合并（LWW）→ 推送本地脏记录（≤200/批）→ 采用被拒/较新的返回行 → 记录 lastSyncedAt**；同时间戳来者覆盖，本地删除先保留旧快照作为待推信号、tombstone 推送成功后才写 deleted 快照并保留（新设备空数据不复活）；远端 payload 不可解析/版本过高不覆盖本地、不标同步、下轮重试；账号绑定不一致时引擎拒绝运行。
+- **同步内容**：`android.session`（含草稿）、`android.note`、`android.settings`（仅 `{provider, base_url, model, asr:{engine}}`，仅显式保存过才上传、绝不含 Key）、`shared.conversation`（只读 canonical，手机与电脑会话）、`shared.review_item`（复习条目：含 FSRS/到期/历史/暂停/snooze；桌面来源 `desktop:graph:*` 与 Android 来源 `android:note:*` 两端均可写可删）、`shared.review_settings`（出题/复习默认与单点覆盖；仅显式保存过才上传）、`account.secrets`（加密 API Key 保险库）。**仍忽略** `desktop.chat`/`desktop.settings`/`desktop.graph` 及未知集合；桌面复习条目通过 `shared.review_*` 共享，不经由 `desktop.graph`。**无需 Supabase SQL 迁移**（复用既有 `sync_records`/RLS/`push_sync_records`）。
+- **同步时机与算法**：登录后、本地变更约 1.5 秒去抖、手动「立即同步」、可重试失败的 3 次退避（3s/6s/12s）；每轮 **拉取全量（分页 500）→ 合并（LWW）→ 推送本地脏记录（≤200/批）→ 采用被拒/较新的返回行 → 记录 lastSyncedAt**；同时间戳来者覆盖，本地删除先保留旧快照作为待推信号、tombstone 推送成功后才写 deleted 快照并保留（新设备空数据不复活）；远端 payload 不可解析/版本过高不覆盖本地、不标同步、下轮重试；账号绑定不一致时引擎拒绝运行。**复习数据补充**：复习队列/设置的本机变更同样触发约 1.5 秒去抖；采用/删除远端复习数据后刷新复习状态、对账并重排提醒；`shared.review_item` 为两端均可删集合（本地删除推 tombstone；远端 tombstone 采用→删除并记 `suppressedIds` 防来源重建）；`shared.review_settings` 为 settings 类（不产生 tombstone、仅显式保存过才上传、远端 tombstone 忽略）；review 记录级 LWW，`updatedAt`/`settingsSavedAt` 本机写入单调递增。
 - **401/过期**：access token 过期前主动刷新；收到 401 刷新一次后重试原请求；刷新失败标记「登录已过期」，清 token 与保险库缓存，**保留本机数据、同步元数据与绑定**，重新登录后继续上传待同步修改。
 - **云端会话（只读）**：列表显示标题、来源（电脑/手机）、模式、更新时间、消息/要点数；详情按角色标注并用 Markdown 渲染 canonical 正文与要点；**无输入框，不能继续作答/提问**；不修改对方平台原生会话；未知字段忽略、`schemaVersion > 1` 不崩溃不覆盖。
-- **清空本地数据**：解除账号绑定、清 token、保险库本地信封与缓存、同步元数据与云端会话列表；**不删除云端数据**，重新登录可拉取恢复。
+- **清空本地数据**：解除账号绑定、清 token、保险库本地信封与缓存、同步元数据与云端会话列表，并清空本机复习状态、重排提醒；**不删除云端数据**，重新登录可拉取恢复会话/要点/设置/复习队列。
 
-### 10. API Key 端到端加密保险库（同步口令）
+### 12. API Key 端到端加密保险库（同步口令）
 
 - **同步口令**：在账号页单独设置（≥8 位，与登录密码不同）；首次设置生成随机 16B salt 与 12B IV，`PBKDF2-HMAC-SHA256 600000` 次派生 256-bit key，`AES-256-GCM`（128-bit tag，AAD 固定 `learnharness-api-keys-v1`）加密本机当前 API Key 后上传；云端只保存 7 字段密文信封 `{v,alg,kdf,iterations,salt,iv,ciphertext}`，**口令、派生密钥、明文 Key 永不上传、不写日志、不写明文磁盘**。
 - **三态与操作**：未设置（设置口令）/ 已锁定（输入口令解锁；忘记口令可重设，旧密文不可恢复）/ 已解锁（显示保管的 Key 数量、锁定、修改口令）；云端已有保险库时「首次设置」不覆盖；未知 `v/alg/kdf` 或异常 iterations 不覆盖并提示升级。
@@ -119,7 +162,7 @@
 
 ## 界面截图
 
-> 以下为 v1.1.0（LearnHarness 非官方二创版）的 8 张界面截图（文件名固定；发布负责人按新品牌重拍并覆盖同名文件，状态见文末「发布清单」），使用一次性测试账号与测试数据。旧「轻学 Qingxue」品牌 Release 已撤下，旧品牌截图可在 git 历史中查看；截图清单见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
+> 以下为 Android 16（API 36）模拟器实拍：8 张 v1.1.0 既有界面 + 4 张 v1.2.0 新增的复习中心、复习会话、自评与通知界面。v1.1.0 截图使用一次性测试账号与测试数据；v1.2.0 截图使用测试账号 D 与本地 mock 模型（非真实模型），通知截图已裁切为应用通知卡片。旧「轻学 Qingxue」品牌 Release 已撤下，旧品牌截图可在 git 历史中查看；截图清单与来源见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
 
 | 首页 · 学习（LearnHarness 非官方二创版） | 题卡作答、计划与要点 |
 | --- | --- |
@@ -130,16 +173,20 @@
 | <img src="docs/screenshots/09-account-sync.png" width="300" alt="账号与同步"> | <img src="docs/screenshots/12-vault-unlocked.png" width="300" alt="保险库"> |
 | **云端会话（只读：手机 + 电脑）** | **云端会话只读详情** |
 | <img src="docs/screenshots/10-cloud-conversations.png" width="300" alt="云端会话"> | <img src="docs/screenshots/11-cloud-read-only.png" width="300" alt="云端只读详情"> |
+| **复习中心：到期/逾期、月历与今日任务（v1.2.0）** | **复习会话：自评完成后复习条实时更新（v1.2.0）** |
+| <img src="docs/screenshots/13-review.png" width="300" alt="复习中心与月历"> | <img src="docs/screenshots/14-review-chat.png" width="300" alt="复习会话完成并自评"> |
+| **完成并自评：四档与下次日期（v1.2.0）** | **每日复习通知（v1.2.0）** |
+| <img src="docs/screenshots/15-review-rating.png" width="300" alt="复习自评对话框"> | <img src="docs/screenshots/16-reminder.png" width="300" alt="每日复习通知"> |
 
-> 截图数据：seed 的安卓学习会话、桌面端 mock 会话与两个假 API Key；真实账号邮箱已在截图裁切中隐去。账号 A/C、`qx-*` 测试账号与测试邮箱仅为历史/自动化测试数据，不作为产品名，也无需随显示名更改。真实 DeepSeek 云端语音与真机录音尚未验证（见「已知限制」）。
+> 截图数据：seed 的安卓学习会话、桌面端 mock 会话、两个假 API Key 与复习 E2E 测试数据；真实账号邮箱已在截图裁切中隐去。账号 A/C/D、`qx-*` 测试账号与测试邮箱仅为历史/自动化测试数据，不作为产品名，也无需随显示名更改。真实 DeepSeek 云端语音与真机录音尚未验证（见「已知限制」）。
 
 ---
 
 ## 安装
 
-**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.1.0)**：[`LearnHarness-unofficial-1.1.0-release.apk`](https://github.com/M-Y-chen/learnharness-android/releases/download/v1.1.0/LearnHarness-unofficial-1.1.0-release.apk)（9,337,761 字节，约 8.90 MB；SHA-256 `9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369`）。本仓库不提交构建产物；APK 已用独立发布密钥重签（v2+v3，证书指纹与 v1.0.0 相同）。旧「轻学 Qingxue」品牌 v1.1.0 构建及其 Release 已撤下，不再提供 `Qingxue-1.1.0-release.apk`。
+**[从 GitHub Releases 下载 APK](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0)**：[`LearnHarness-unofficial-1.2.0-release.apk`](https://github.com/M-Y-chen/learnharness-android/releases/download/v1.2.0/LearnHarness-unofficial-1.2.0-release.apk)（9,604,191 字节，约 9.16 MB；SHA-256 `509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F`）。本仓库不提交构建产物；APK 已用独立发布密钥重签（APK Signature Scheme v2 + v3，证书指纹 `18d2dc8989a7ba50d9d189aa47257fdcae3de4ff07a36de9f7647348850e0191`，与 v1.0.0/v1.1.0 相同）。v1.2.0（versionName 1.2.0 / versionCode 3）新增出题设置、FSRS-6 复习提醒与跨端复习同步，详见 [docs/REVIEW_AND_QUIZ.md](docs/REVIEW_AND_QUIZ.md) 与 [Release v1.2.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0)。
 
-> 发布状态：`v1.1.0` 已重新发布——旧「轻学 Qingxue」资产与 Release 已撤下，新资产 `LearnHarness-unofficial-1.1.0-release.apk` 已上传（见上列大小与 SHA-256）。状态见文末「发布清单」。
+> 升级说明：v1.2.0 与 v1.1.0 使用同一 applicationId 与发布签名密钥，可覆盖安装；覆盖前建议确认已有登录与数据可用。v1.1.0 历史 Release 与资产仍保留供回退（`LearnHarness-unofficial-1.1.0-release.apk`，9,337,761 字节；SHA-256 `9CA0D6B5953FE0374A79C877634DA1285719B3E3149B9DCCFE877704B1254369`）。旧「轻学 Qingxue」品牌 v1.1.0 构建及其 Release 已撤下，不再提供 `Qingxue-1.1.0-release.apk`。
 
 > 历史 Release 中的 v1.0.0 安装包使用旧显示名「轻学 LearnHarness」与应用标识 `com.mychen.learnharness`；本二创版使用 `com.mychen.qingxue`，**两者可共存但数据不互通、不自动迁移**。请勿把旧版数据当作本二创版数据继续使用。
 
@@ -203,8 +250,8 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
 - 只填 Project URL 与 anon/publishable key；**绝不要**把 `service_role`、`sb_secret_...` 或数据库密码放进客户端/仓库/日志。
-- 不提供时构建仍成功；账号页显示「未配置」，本地学习、语音与设置不受影响。
-- 云端保存：邮箱/昵称（Supabase Auth + profiles）、会话（含草稿）、要点、非敏感设置、只读云端会话 canonical、加密的 API Key 保险库；RLS 仅本人可读写，项目所有者可在 Supabase 控制台查看明文同步数据。云端**不保存**登录密码（仅由 Supabase Auth 校验）、同步口令、派生密钥、明文 API Key 或明文 token。
+- 不提供时构建仍成功；账号页显示「未配置」，本地学习、复习与提醒、语音与设置不受影响。
+- 云端保存：邮箱/昵称（Supabase Auth + profiles）、会话（含草稿）、要点、非敏感设置、只读云端会话 canonical、复习条目与复习设置、加密的 API Key 保险库；RLS 仅本人可读写，项目所有者可在 Supabase 控制台查看明文同步数据。云端**不保存**登录密码（仅由 Supabase Auth 校验）、同步口令、派生密钥、明文 API Key 或明文 token。
 - 账号页内含「账号、数据与隐私」说明与退出/切换/清空语义；完整实现说明与验收清单见 [docs/ACCOUNT_SYNC_ANDROID.md](docs/ACCOUNT_SYNC_ANDROID.md)。
 
 ---
@@ -213,10 +260,10 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
 
 - **本机 API Key**：默认保存在应用私有 `SharedPreferences`（`qingxue_settings`，MODE_PRIVATE），不会被本项目上传（本项目没有服务器）、不写日志、不随系统备份/设备迁移（`allowBackup=false` + 排除规则）。本机沙箱内仍为明文（未额外加密），设备被 root 或应用数据被备份工具读取时可能泄露；请妥善保管设备与 Key。
 - **API Key 离开本机**：仅当你主动在「账号与同步」设置同步口令并解锁保险库后，本机非空 API Key 才会以 **AES-256-GCM 密文**（同步口令端到端加密，云端无法解密）上传到你/发布者的 Supabase 项目；同步口令、派生密钥与明文 Key 不会上传或写入日志。解锁缓存用 Android Keystore 包装；退出登录/切换账号/清空数据会清除。
-- **仅与你配置的服务及你主动使用的云端服务通信**：没有遥测、广告、自动更新、统计 SDK 或自建中转。对话/题卡/要点会发送给你配置的模型服务商；仅当你主动使用应用内语音时录音才上传 DeepSeek 云端转写；仅当你主动登录并同步时才会连接你/发布者配置的 Supabase 账号服务（Auth、profiles、sync_records、push_sync_records）。这些外部服务的数据处理受各自隐私政策/服务条款约束。
-- **登录与同步数据**：登录密码仅发送给 Supabase Auth 校验，本机不保存；access/refresh token 以 Keystore 包装密文存本机。登录并同步后，会话（含草稿）、知识要点、非敏感设置与只读 canonical 会以**明文**保存到你/发布者的 Supabase `sync_records`（RLS 仅本人可读写；项目所有者可在控制台查看）；`api_keys` 仅以加密信封保存。同步元数据仅在本机（`qingxue_sync_meta`，不上传）。
-- **本地数据**：会话与要点仅存于应用私有目录（`filesDir/learnharness-data/`）；卸载应用或在「设置 → 清空本地数据」会删除全部本机数据（会话、要点、设置与 API Key），并解除本机账号绑定、清除 token、保险库本地信封/缓存与同步元数据。**清空本地数据不会删除云端数据**；重新登录同一账号可再次拉取会话/要点/设置（API Key 需解锁保险库或重新填写）。切换账号需确认并清理本机旧账号数据，云端旧账号数据不受影响；退出登录保留本机数据与绑定，仅清登录状态与保险库解锁缓存。
-- **权限**：仅申请 `INTERNET` 与 `RECORD_AUDIO`。不申请存储、相册、位置、通讯录等权限；应用内不做文件或图片上传。`RECORD_AUDIO` 只在用户主动点击麦克风时请求，用于应用内 DeepSeek 云端语音转写；拒绝或未配置 Key 时不会录音。
+- **仅与你配置的服务及你主动使用的云端服务通信**：没有遥测、广告、自动更新、统计 SDK 或自建中转。对话/题卡/要点会发送给你配置的模型服务商；仅当你主动使用应用内语音时录音才上传 DeepSeek 云端转写；仅当你主动登录并同步时才会连接你/发布者配置的 Supabase 账号服务（Auth、profiles、sync_records、push_sync_records）。**复习提醒由本机 AlarmManager 与系统通知实现，不经过本项目或 Supabase 服务器**；`.ics` 导出只写入应用缓存，仅在你通过系统分享面板选择目标应用时交由其处理。这些外部服务的数据处理受各自隐私政策/服务条款约束。
+- **登录与同步数据**：登录密码仅发送给 Supabase Auth 校验，本机不保存；access/refresh token 以 Keystore 包装密文存本机。登录并同步后，会话（含草稿）、知识要点、非敏感设置、只读 canonical、**复习条目与复习设置**会以**明文**保存到你/发布者的 Supabase `sync_records`（RLS 仅本人可读写；项目所有者可在控制台查看）；`api_keys` 仅以加密信封保存。同步元数据仅在本机（`qingxue_sync_meta`，不上传）。
+- **本地数据**：会话与要点仅存于应用私有目录（`filesDir/learnharness-data/`），复习状态在 `filesDir/learnharness-data/review/state.json`（原子写 + `.bak`），提醒调度标记在私有 SharedPreferences `review_reminder_local`（仅存今天是否已提醒与已调度的稍后条目）；卸载应用或在「设置 → 清空本地数据」会删除全部本机数据（会话、要点、设置与 API Key、复习队列/复习设置/抑制列表/映射与提醒标记），并解除本机账号绑定、清除 token、保险库本地信封/缓存与同步元数据。**清空本地数据不会删除云端数据**；重新登录同一账号可再次拉取会话/要点/设置/复习队列（API Key 需解锁保险库或重新填写）。切换账号需确认并清理本机旧账号数据，云端旧账号数据不受影响；退出登录保留本机数据与绑定，仅清登录状态与保险库解锁缓存。复习数据不包含 API Key；通知权限、精确闹钟状态与「今天是否已提醒」仅有本机状态、不参与同步。
+- **权限**：申请 `INTERNET`、`RECORD_AUDIO`、`POST_NOTIFICATIONS`（Android 13+ 运行时通知权限，仅用于复习提醒）、`RECEIVE_BOOT_COMPLETED` 与 `SCHEDULE_EXACT_ALARM`（Android 12+ 特殊权限，用于按时提醒；未授权时回退为非精确闹钟；开机/时间/时区变化后重排本地提醒）。不申请存储、相册、位置、通讯录等权限；应用内不做文件或图片上传。`RECORD_AUDIO` 只在用户主动点击麦克风时请求，用于应用内 DeepSeek 云端语音转写；拒绝或未配置 Key 时不会录音。通知与精确闹钟权限均可拒绝，拒绝只影响系统通知/精确度，应用内复习、日历、自评与 `.ics` 导出照常。`.ics` 经 `FileProvider` 只暴露 `cache/review-exports/` 的只读 URI，不申请存储权限。
 - **语音输入**：应用内语音为**可选的 DeepSeek 云端识别**：录音只在内存暂存并上传 DeepSeek 云端转写，按量计费；不写入磁盘或日志、不保留音频、识别结果只写入草稿不自动发送。也可继续使用**系统键盘自带的语音输入**（由输入法处理，与 App 无关）。安卓版不提供本地语音识别（无 SenseVoice 等本地模型），两种方式互不自动替代。
 - **明文 HTTP 风险**：见上；README、设置页与关于页均已提示。
 - **备份**：`AndroidManifest` 声明 `allowBackup=false`，并通过 `res/xml/backup_rules.xml`、`res/xml/data_extraction_rules.xml` 排除 sharedpref/file/database/external 的云备份与设备迁移。
@@ -226,9 +273,12 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
 ## 已知限制
 
 - **仅支持 OpenAI 兼容的 Chat Completions 接口**（`/chat/completions` 与 `/models`）；不支持 Anthropic Messages、Gemini 原生协议或需要特殊鉴权签名的服务（可通过兼容网关/自定义端点接入）。
-- **无文件/图片/知识图谱可视化/插件/导入导出/自动更新**；账号与云同步为可选功能，需自建 Supabase；应用内语音仅支持 DeepSeek 云端 ASR，无本地语音模型。
-- **账号/云同步**：只同步安卓集合（`android.session`/`android.note`/`android.settings`/`shared.conversation`）与加密保险库；**忽略** `desktop.chat`/`desktop.settings`/`desktop.graph`，互操作仅限只读云端会话；不提供跨端继续作答/编辑。云端会话只读、无输入框。无定时轮询同步（登录后、本地变更去抖、手动、可重试失败退避）；同一时刻只跑一个同步周期；切换账号需先退出再登录其他账号并确认清理；忘记密码需管理员在 Supabase 控制台处理，无自助改密；若项目开启 Confirm email，注册后需管理员关闭或查收邮件，不视为已登录。Vault 整包 LWW：两台设备离线各自新增不同 Key 时后写者可能覆盖先写者的新增键（写前先拉取合并可降低风险，极端并发仍可能丢失一次新增）。
-- **真实云服务与 Keystore 验证**：本仓库的自动化测试使用 MockWebServer/内存 Supabase 与内存 cipher 替身；真实双端 E2E（lead：真实 Supabase + Android 16 模拟器 + 桌面端）已验证真实登录、首次合并、`android.session/note/settings` 上传、桌面只读 canonical 拉取、真实 Android Keystore 登录态与 Vault 解锁恢复 Key；首轮发现并已修复「首次合并误 tombstone 桌面 canonical」阻塞 bug（`1c0d47d`），修复后以新账号 C 复验：桌面 canonical 保留、删除 0 条、双端云端会话互见、再次同步与重启均不 tombstone。**仍待补**：A/B 切号/隔离、Vault 重设/跨设备 salt 变化、离线/401 真机场景、实体真机与深色主题；真实 DeepSeek ASR 待 Key。若设备 Keystore 不可用：token 无法持久化（重启需重新登录）、vault 缓存不落盘（每次需重新输入同步口令），不会回退明文。完整验收步骤见 [docs/ACCOUNT_SYNC_ANDROID.md](docs/ACCOUNT_SYNC_ANDROID.md) §9。
+- **无文件/图片/知识图谱可视化/插件/自动更新；不提供通用的数据导入/导出**（仅复习计划 `.ics` 快照导出）；账号与云同步为可选功能，需自建 Supabase；应用内语音仅支持 DeepSeek 云端 ASR，无本地语音模型。
+- **账号/云同步**：同步集合为 `android.session`/`android.note`/`android.settings`/`shared.conversation`/`shared.review_item`/`shared.review_settings` 与加密保险库；**仍忽略** `desktop.chat`/`desktop.settings`/`desktop.graph` 原生集合（桌面复习条目通过 `shared.review_*` 共享）。除复习条目与自评外，不提供跨端继续作答/编辑会话，互操作仅限只读云端会话；云端会话只读、无输入框。无定时轮询同步（登录后、本地变更去抖、手动、可重试失败退避）；同一时刻只跑一个同步周期；切换账号需先退出再登录其他账号并确认清理；忘记密码需管理员在 Supabase 控制台处理，无自助改密；若项目开启 Confirm email，注册后需管理员关闭或查收邮件，不视为已登录。Vault 整包 LWW：两台设备离线各自新增不同 Key 时后写者可能覆盖先写者的新增键（写前先拉取合并可降低风险，极端并发仍可能丢失一次新增）。
+- **出题设置与复习**：题量/难度通过提示词与进度约束，App 不硬截断模型输出，模型可能不严格遵循题量/难度；**未用真实模型验证遵循度**——本轮 Android E2E 使用本地 OpenAI 兼容 mock 模型（非真实模型），只证明请求注入与 UI/流程。Android 复习会话为 `lh-question` 题卡，桌面复习为开放题（problem）。`shared.review_item`/`shared.review_settings` 为记录级 LWW；真实跨端仅验证了单端先后操作，**未验证真实并发 LWW**。`dueDay` 以排期设备本地日历日为准，跨时区时另一端可能显示不同日期。旧复习状态不迁移；现有 Flashcards 插件保持独立。
+- **复习提醒（真实验证范围）**：仅在 Android 16 模拟器（1080×2400）验证，未上实体真机，未验证厂商省电/延迟。应用「关闭」用 HOME 后 `am kill` 模拟（进程被杀、AlarmManager 保留），**未用系统「强制停止」后等待通知**——平台会清除闹钟，重新打开应用会重排。开机/时间/时区/应用更新后的重排仅由单元测试/Robolectric 覆盖，未真实重启或改时区。**稍后 10 分钟已实测真实到点送达并清空 snooze**；稍后 1 小时档由同一调度路径与单元/注入测试覆盖，未单独等待到点；「明天再提醒」已通过 UI 实测（`dueDay` 2026-12-28 → 2026-12-30、snooze 清空），不另发一次性通知由实现/单测覆盖。无任务不通知、拒绝通知权限、测试通知的应用内行为主要单测覆盖；有任务时的每日通知、10 分钟稍后通知与权限状态显示已在模拟器实测。`.ics` 已验证生成、系统分享与缓存文件内容，未验证第三方日历 App 实际导入，也不做系统日历双向同步。
+- **复习跨端同步验证范围**：真实同步在真实 Supabase 账号 D + Android 16 模拟器 + 桌面端完成登录合并与单端先后操作；**测试中发现并修复**冷启动通知路径在首次本地加载完成前用空 notes 对账、误删 Android 复习条目并推 tombstone 的竞态（日志实证；修复后连续 3 次 force-stop 冷启动保留 7 条；最终冷启动 `--ez open_review true` 从设置子页回到复习根页面且 7 条保留、0 suppressed、云端 7 live / 0 tombstone）。账号切换/清空对复习状态的清理、桌面来源条目移除等仅自动化覆盖，未在真实环境走查。测试账号 D 与历史 A/B/C 等测试数据仍待人工清理；凭据不入库。
+- **真实云服务与 Keystore 验证（v1.1.0 记录）**：本仓库的自动化测试使用 MockWebServer/内存 Supabase 与内存 cipher 替身；真实双端 E2E（lead：真实 Supabase + Android 16 模拟器 + 桌面端）已验证真实登录、首次合并、`android.session/note/settings` 上传、桌面只读 canonical 拉取、真实 Android Keystore 登录态与 Vault 解锁恢复 Key；首轮发现并已修复「首次合并误 tombstone 桌面 canonical」阻塞 bug（`1c0d47d`），修复后以新账号 C 复验：桌面 canonical 保留、删除 0 条、双端云端会话互见、再次同步与重启均不 tombstone。**仍待补**：A/B 切号/隔离、Vault 重设/跨设备 salt 变化、离线/401 真机场景、实体真机与深色主题；真实 DeepSeek ASR 待 Key。若设备 Keystore 不可用：token 无法持久化（重启需重新登录）、vault 缓存不落盘（每次需重新输入同步口令），不会回退明文。完整验收步骤见 [docs/ACCOUNT_SYNC_ANDROID.md](docs/ACCOUNT_SYNC_ANDROID.md) §9。
 - **应用内语音**：仅 DeepSeek 云端识别（需 DeepSeek 模型 Key 或独立 DeepSeek 语音 Key；无 Key 时请用系统输入法语音）；单次最长 120 秒、文件 ≤ 8 MiB、请求 30 秒超时且不自动重试；识别成功只追加到草稿，不自动发送；不保留音频与历史；不支持多段拼接以外的编辑；模拟器通常没有可用麦克风输入，真机/带宿主音频路由的模拟器才可实际录音（自动化测试使用假录音器与 MockWebServer）。
 - **LaTeX**：使用 JLaTeXMath 支持的 TeX 子集（行内 `$...$`、独立 `$$...$$`；`$...$` 会在渲染前规范化为 Markwon 行内处理器认识的 `$$...$$`，代码块/行内代码/转义美元符与普通货币金额不受影响）；复杂宏包、TikZ、部分环境可能无法渲染（会显示错误占位或原文），不影响消息其他部分。完整 LaTeX 视觉保真度有限，不保证与 KaTeX/MathJax 完全一致。
 - **Markdown**：支持标题、列表、表格、引用、行内/围栏代码、粗体/斜体、链接、自动链接、换行；不支持 HTML 内嵌渲染、删除线（已移除未生效的扩展）、任务清单、脚注等 GFM 扩展；代码块采用自动换行而不是横向滚动；图片仅显示占位/不可加载（不请求图片）。
@@ -240,7 +290,7 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
 - **测试连接** 只验证 `GET {base}/models`，不代表 Chat 模型一定可用；部分网关不实现 `/models` 时会提示成功但未返回模型列表。
 - **性能**：Markdown 在 AndroidView 中渲染并按约 60ms 节流；超长消息（数万字）连续流式时可能出现轻微掉帧；LaTeX 公式由共享后台线程异步排版，首次出现可能有短暂占位。
 - **Release 未开启 R8/资源压缩**；仓库构建使用 debug 签名、Release 发布包使用独立发布密钥重签（见上）；未做 ABI 拆分；APK 内含 LaTeX 字体资源。
-- **模拟器验证范围**：已在 Android 16 模拟器完成真实安装与端到端验证（配置→测试连接→学习摸底→题卡判分→计划→讲解/公式→简答反馈与要点→要点库→练习→重启恢复）；未在实体真机上验证长会话性能、软键盘/IME 兼容性与深色主题观感；自动化测试使用 Robolectric SDK 35（当前 JDK 17 下 Robolectric 的 SDK 36 需要 Java 21；compileSdk/targetSdk 为 36）。
+- **模拟器验证范围**：v1.1.0 已在 Android 16 模拟器完成真实安装与端到端验证（配置→测试连接→学习摸底→题卡判分→计划→讲解/公式→简答反馈与要点→要点库→练习→重启恢复）；v1.2.0 的复习/提醒/同步验证见上；未在实体真机上验证长会话性能、软键盘/IME 兼容性与深色主题观感；自动化测试使用 Robolectric SDK 35（当前 JDK 17 下 Robolectric 的 SDK 36 需要 Java 21；compileSdk/targetSdk 为 36）。
 
 ---
 
@@ -281,6 +331,7 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
   --tests "com.mychen.learnharness.account.*" \
   --tests "com.mychen.learnharness.vault.*" \
   --tests "com.mychen.learnharness.voice.*" \
+  --tests "com.mychen.learnharness.review.*" \
   --tests "com.mychen.learnharness.ui.MainViewModelTest"
 
 # 仅 UI 测试（Robolectric）
@@ -296,12 +347,26 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 
 > Gradle wrapper 首次运行会从 `services.gradle.org` 下载 Gradle 8.14.3；若网络受限，可改用本机同版本 Gradle 或配置镜像。首次构建还会下载 AGP/Kotlin/Compose/Robolectric 等依赖，可能耗时数分钟；Robolectric 首次运行会下载 Android SDK 35 的 android-all jar。
 
-### 本机验证结果（最终交付时）
+### 本机验证结果（按版本，最新在前）
 
-- `gradle :app:testDebugUnitTest :app:assembleDebug`：**BUILD SUCCESSFUL**，**393 个测试全部通过**（0 failures / 0 errors；阶段 1 为 238、阶段 2 为 287；阶段 3/4 新增 101 个账号/同步/保险库/UI/存储测试；双端 canonical 删除边界回归修复新增 5 个），debug APK 已重建（含 Supabase 构建配置；本地配置不入库）。上述为阶段 3/4 的验证记录；品牌回退后仅复跑单元测试（见下条），最终 APK 由发布负责人统一构建。
+- **v1.2.0（出题设置 + FSRS-6 复习提醒）最终验证（2026-12-29，lead/根代理执行）**：
+  - **自动化**：`gradle :app:testDebugUnitTest :app:assembleDebug` → **BUILD SUCCESSFUL**；**613 tests / 0 failures / 0 errors / 2 skipped（52 suites）**；debug APK 构建成功。2 个 skipped 均为 Windows 宿主上 Robolectric + androidx FileProvider 的路径/URI 限制（`ReviewFileProviderTest`、`ReviewIcsShareTest`），不是生产缺陷。新增/扩展覆盖：FSRS-6 共享向量（41 组；另在 UTC / America/New_York / Asia/Shanghai 三时区重跑）、ReviewStore/排期/自评/`.ics`、出题配置与提示注入、复习同步（LWW/tombstone/suppressed/settings/损坏恢复）、账号合并提示/清空/切号清理、提醒时间计算/Alarm 调度/权限/FileProvider、复习 UI（日历/时钟/任务/自评/Home 本次设置/设置页/Chat 复习条/通知导航）与启动通知竞态回归等。v1.1.0 记录的 393 个测试为历史基线。
+  - **模拟器实测**（Android 16 模拟器 1080×2400；真实 Supabase 账号 D + **本地 OpenAI 兼容 mock 模型，非真实模型**）：本地知识要点自动收录并分散到期；全局/会话出题设置对话框可用（2 题·自适应）；复习会话首条 prompt 带「共 2 题，难度：自适应」；答一题/两题后复习条已答数实时刷新；自评预选「记得」；`n_derivative` 1 题 → due 2026-12-31 / reps 1 / history questionCount 1 / correctCount 1；`n1` 2 题 → questionCount 2 / correctCount 1（简答题不可自动判分）/ due 2026-12-31；自评后聊天页实时显示「已完成 · 下次 2026-12-31」、按钮消失。
+  - **跨端真实同步**：登录合并提示列出 2 条知识要点/2 个复习点；云端同时存在 `desktop.graph` 6、`android.note` 2、`shared.review_item` 7（桌面 5 + Android 2）、`shared.review_settings` 1；Android 采用桌面提醒时间并改为 11:09；桌面拉取到 Android 自评（due 12/31、reps 1）与 Android 两条复习条目；测试后两端最终 7 条 live、0 tombstone。真实并发 LWW 与账号切换/清空后的复习清理未做真机走查（自动化覆盖）。
+  - **真实通知**：在 UI 将提醒时间设为 11:09，权限显示通知已开启/精确闹钟已允许；按 HOME 后 `am kill` 杀进程（pid 为空、AlarmManager 保留），到点收到每日通知：标题「该复习了 · 1 个知识点」、正文「· 导数的定义 / 其中 1 个已逾期」；`review_reminder_local.xml` 记录 `daily_sent_day=2026-12-29`；下次闹钟顺延到明天 11:09；点击通知打开 App 并落在复习页（含从提醒设置子页冷/热启动回到复习根页面，修复后验证）。
+  - **稍后/明天再提醒（真实 UI 实测）**：给 `n2`「导数的定义」点「更多操作 → 稍后 10 分钟」后，`state.json` 写入 `snoozeUntil=2026-12-29T04:07:51.583Z`（本地 12:07:51），UI 显示「已稍后至 12:07」，AlarmManager 出现对应一次性闹钟；到 **12:07:51 实际收到稍后通知**（notification id 7326，标题「该复习了 · 1 个知识点」、正文「· 导数的定义 / 其中 1 个已逾期」），随后 `snoozeUntil` 被清空、`daily_sent_day` 仍为 2026-12-29。给 `n1`「极限的 ε-δ 定义」点「明天再提醒」后，`dueDay` 从 2026-12-28 变为 2026-12-30、`snoozeUntil` 清空。**稍后 1 小时**与 10 分钟走同一调度路径，由单元/注入测试覆盖，本轮未单独等待到点。
+  - **`.ics`**：点击导出后系统分享面板显示 Sharing 1 file / `review.ics`；读取 `cache/review-exports/review.ics` 为 RFC 5545（含 VEVENT/VALARM、转义、全天事件）。导出时因测试数据一度只剩 5 条桌面条目，随后恢复为 7 条；未写系统日历双向同步，未验证第三方日历 App 实际导入。
+  - **测试中发现并修复的真实缺陷**：
+    1. **聊天页复习条不刷新**：自评/作答后「已答数/完成态」不更新（`reviewSessionInfo` 以不可观察 key 计算并被缓存）→ 改为以 `openSession` + 复习状态 `review` 为 key 重新计算；模拟器复测：答一题/两题后已答数实时刷新，自评后显示「已完成 · 下次 2026-12-31」、按钮消失。
+    2. **通知点击未回到复习根页面**：App 曾停在提醒设置子页时，点击通知只切 tab、子页不关闭 → 增加 `reviewOpenRequest` 序号，通知打开时关闭设置子页/弹窗；冷/热启动均在模拟器复测回到复习根页面。
+    3. **冷启动通知路径误删 Android 来源条目并推 tombstone（严重，测试中发现）**：`requestOpenReview() → refreshReview()` 在首次本地数据加载完成前用空 notes 对账，误把两个 Android 来源条目当「来源已删除」移除并推 tombstone（日志实证：`refreshReview notes=2 removed=2` 先于启动 reconcile；云端出现 tombstone）。修复：`refreshReview` 等待本地加载完成（`_loaded`）、`onReviewAppliedFromSync` 等待加载、启动对账受 `repositoryLoaded` 保护；修复后最终冷启动 `--ez open_review true`（从设置子页保存态）实测回到复习根页面且 7 条条目保留、0 suppressed、云端 7 live / 0 tombstone；连续 3 次 force-stop 后冷启动均保留 7 条。该竞态**确曾发生**，回归由 `MainViewModelReviewTest` 的 `requestOpenReview during startup keeps android items and does not suppress them` 等覆盖。
+
+> **以下为 v1.1.0 历史验证记录（保留原貌，不代表 v1.2.0 当前结果）：**
+
+- `gradle :app:testDebugUnitTest :app:assembleDebug`（v1.1.0 最终交付时）：**BUILD SUCCESSFUL**，**393 个测试全部通过**（0 failures / 0 errors；阶段 1 为 238、阶段 2 为 287；阶段 3/4 新增 101 个账号/同步/保险库/UI/存储测试；双端 canonical 删除边界回归修复新增 5 个），debug APK 已重建（含 Supabase 构建配置；本地配置不入库）。上述为阶段 3/4 的验证记录；品牌回退后仅复跑单元测试（见下条），最终 APK 由发布负责人统一构建。
   - 逻辑与网络（JVM）：`ProtocolParserTest` 33、`PromptAssemblerTest` 22、`SseStreamDecoderTest` 26、`OpenAiClientTest` 22（MockWebServer）、`LearnRepositoryTest` 20、`SessionLogicTest` 17、`SyncEngineTest` 18、`DeepSeekAsrClientTest` 16（MockWebServer）、`SupabaseHttpTest` 15（MockWebServer）、`WavEncoderTest` 13、`ApiHelpersTest` 12、`SettingsAndUrlTest` 11、`QuestionGraderTest` 10、`VaultManagerTest` 10、`VaultCryptoTest` 7、`SyncTimeAndHashTest` 6、`MarkdownInlineLatexTest` 4；`MainViewModelTest` 21、`VoiceViewModelTest` 12、`AccountManagerTest` 15（真实 OkHttp + 内存 Supabase）、`CanonicalConversationTest` 11。
   - UI / Robolectric：`AccountScreenTest` 16、`ChatScreenTest` 12、`SettingsScreenTest` 10、`QuestionCardTest` 8、`ChatScreenVoiceTest` 7、`HomeScreenTest` 6、`NotesScreenTest` 5、`AccountEntryTest` 4、`AndroidStoresTest` 4（token/vault 包装与元数据存储）。
-- **品牌回退（LearnHarness 非官方二创版）验证**：仅改用户可见文案、首页品牌区布局、README/docs 与测试期望；`gradle :app:testDebugUnitTest --console=plain` → **BUILD SUCCESSFUL**，**393 tests / 0 failures / 0 errors / 0 skipped**（`HomeScreenTest` 6、`SettingsScreenTest` 10、`AccountEntryTest` 4、`PromptAssemblerTest` 22 等全部通过；提示词测试新增身份断言）。技术身份（applicationId、namespace、versionName/versionCode、`qingxue_*` prefs、`learnharness-data`、vault/同步协议）未变。**最终 APK 构建、签名、模拟器覆盖安装冒烟、截图重拍与 SHA-256 回填已由发布负责人完成**（见下方发布清单与「安装」节）。
+- **品牌回退（LearnHarness 非官方二创版，v1.1.0 历史）验证**：仅改用户可见文案、首页品牌区布局、README/docs 与测试期望；`gradle :app:testDebugUnitTest --console=plain` → **BUILD SUCCESSFUL**，**393 tests / 0 failures / 0 errors / 0 skipped**（`HomeScreenTest` 6、`SettingsScreenTest` 10、`AccountEntryTest` 4、`PromptAssemblerTest` 22 等全部通过；提示词测试新增身份断言）。技术身份（applicationId、namespace、versionName/versionCode、`qingxue_*` prefs、`learnharness-data`、vault/同步协议）未变。**最终 APK 构建、签名、模拟器覆盖安装冒烟、截图重拍与 SHA-256 回填已由发布负责人完成**（见下方发布清单与「安装」节）。
 - `gradle :app:assembleRelease`：**BUILD SUCCESSFUL** → `app/build/outputs/apk/release/app-release.apk`（debug 签名，待重签）。
 - Android Lint：未作为验收门槛运行（`lint { abortOnError = false }`）。
 - **正式发布包**：已用独立发布密钥重签为 `LearnHarness-1.0.0-release.apk` 并通过 `apksigner verify --print-certs`（v2/v3）；在 Android 16 模拟器上卸载 debug 版后全新安装并启动到首页（无配置状态）。该 APK 通过 GitHub Release 分发，见 [Release v1.0.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.0.0)（SHA-256 `993B10ADFF8630B0C7B35F6DF2A94B222C85195E00F440E4010727D46DFA0BD0`）。
@@ -318,10 +383,11 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
   - **模拟器冒烟（未配置构建）**：在 Android 16 模拟器（AVD `lh_android`，API 36，1080×2400）实际安装 debug APK 并验证：首页显示当时的构建显示名「轻学 Qingxue」（该轮为品牌回退前的构建；当前显示名为「LearnHarness 非官方二创版」）、账号入口、未配置模型提示；点击账号入口进入「账号与同步」子页，显示「账号服务未配置（构建时未提供 SUPABASE_URL / SUPABASE_ANON_KEY）」、本地功能不受影响说明与「账号、数据与隐私」全部条目；设置页显示 DeepSeek 语音识别（可选）说明/Key 字段、账号与同步入口与更新后的隐私说明。冒烟截图与 UI dump 保存在仓库外的 `F:\Study\qingxue-work\android-v11-smoke\` 供发布负责人参考。
   - **真实双端 E2E（lead 执行，首轮）**：真实 Supabase 项目 + Android 16 模拟器（真实 Chrome/桌面端共享账号 A）已验证：Android 登录成功、首次合并「合并并同步」成功、`android.session`（seed 1 个）/`android.note`（2 条）/`android.settings` 上传、桌面只读 canonical 拉取、真实 Android Keystore 登录态与 Vault 解锁（约 10–20 秒 PBKDF2 600k 属正常；云端保险库 2 个 API Key；解锁后本机 `qingxue_settings` 的 `api_key` 恢复为测试 Key）。**首轮发现并已修复阻塞 bug**：安卓首次合并把只读拉取到的 `desktop:*` canonical 误推为 tombstone（根因：推送阶段把「元数据有非删除快照 + 本地缺失」一律当成本地删除，未区分记录是否本机拥有；合并阶段也对非本机拥有的 canonical 误用 `L.ts=now`）。修复：仅本机拥有的 `android:<sessionId>`（且元数据存在对应 `android.session` 快照）才允许 canonical tombstone；`desktop:*` 与仅远端拉取的他机 `android:*` canonical 本地缺失视为「无本地状态」，首次合并/新设备/重启重同步均保留且后续桌面更新可被采用；新增 `SyncEngineTest` 4 项 + `AccountManagerTest` 1 项回归（含「首次合并后 desktop 仍在、再次同步不 tombstone」「删除本机会话仅 tombstone android:*」「远端 desktop canonical 更新被采用」）。**修复后真机复验（新账号 C，避开账号 A 云端旧 tombstone）**：重装修复版 debug APK 并清空/seed 后登录 C、选「合并并同步」→「上传 5 条 · 采用远端 1 条 · 删除 0 条 · 云端会话 2 条」；云端 14 条记录 **0 tombstone**，桌面 canonical 内容/时间戳不变；再次手动同步与强杀重启自动同步均为「上传 0 条 · 删除 0 条 · 云端会话 2 条」；安卓「云端会话（2）」与桌面端「云端会话 2 个会话」互见对方会话，桌面端打开安卓来源只读详情时题卡作答/解析渲染正确。真实账号 A 云端已被旧版标 tombstone 的 `desktop:*` 不会自动复活，需桌面端重新发布更新的 canonical 或重置测试账号/云端数据。
   - **品牌回退说明（本次）**：上述真实双端 E2E 与模拟器冒烟使用 v1.1.0 的技术身份（applicationId `com.mychen.qingxue`、`qingxue_settings` 等 `qingxue_*` prefs、`learnharness-data` 数据目录、vault 参数与同步集合/ID/协议均未变）；其后仅撤销「轻学 Qingxue」显示名、恢复「LearnHarness 非官方二创版」与上游原版图标 + 「非官方」角标，技术结论保留有效。账号 A/C 与 `qx-*` 测试账号仅作历史测试数据，不作为产品名。新品牌包的最终构建、全新安装冒烟、截图与 SHA-256 由发布负责人回填（见「发布清单」）。
-- **未在真实环境验证/待补**：A/B 账号切换与本机旧账号隔离的真机走查、离线/401 真机场景、Vault 重设口令新 salt 与跨设备 salt 变化提示、取消合并等 UI 流程、真实 DeepSeek ASR（需 Key + 可用麦克风）、实体真机与深色主题；云端只读会话详情真机渲染已由新账号 C 复验覆盖（安卓只读列表与详情、桌面端打开安卓来源详情）。真实 Android Keystore 已在模拟器上经登录会话持久化与 Vault 解锁间接验证，但尚未在实体真机上验证。完整验收步骤见 [docs/ACCOUNT_SYNC_ANDROID.md](docs/ACCOUNT_SYNC_ANDROID.md) §9。
+- **未在真实环境验证/待补（v1.1.0 历史记录）**：A/B 账号切换与本机旧账号隔离的真机走查、离线/401 真机场景、Vault 重设口令新 salt 与跨设备 salt 变化提示、取消合并等 UI 流程、真实 DeepSeek ASR（需 Key + 可用麦克风）、实体真机与深色主题；云端只读会话详情真机渲染已由新账号 C 复验覆盖（安卓只读列表与详情、桌面端打开安卓来源详情）。真实 Android Keystore 已在模拟器上经登录会话持久化与 Vault 解锁间接验证，但尚未在实体真机上验证。完整验收步骤见 [docs/ACCOUNT_SYNC_ANDROID.md](docs/ACCOUNT_SYNC_ANDROID.md) §9。
 
 ### 测试覆盖概览
 
+- **复习/出题（v1.2.0）**：FSRS-6 共享向量 41 组（三时区重跑）、新卡 1/1/2/8 天、跨月/跨年/闰年、本地日历日与本地午夜；ReviewStore 存量/新卡排期、自动收录/来源更新与移除、suppressed、手动加入/移除、暂停、snooze、明天再提醒、四档自评预览/至少一题/重复评分/历史 50 条、题量/难度覆盖与优先级、远端应用、损坏恢复、清空；`PromptAssembler`「本次出题配置」/进度/难度语义与旧会话兼容、`ConversationStart`；`SyncEngine` 的 review 集合 LWW/tombstone/suppressed/settings 门槛/坏 payload/隔离、`AccountManager` 合并提示/切号/清空与 review；`ReviewIcs` 转义/CRLF/全天/VALARM/UID；提醒计划（每日/稍后/逾期/无任务）、AlarmManager 精确/非精确回退/权限/开机与时区 Receiver、通知导航（冷/热、设置子页关闭）、FileProvider；Compose UI（复习 tab/日历/时钟/任务/自评对话框/Home 本次设置/设置页/Chat 复习条/窄屏 360dp）与启动通知竞态回归。
 - **协议**：多块顺序、多个题卡、嵌套代码围栏、普通代码/行内代码保留、~ 围栏与 info 后缀、CRLF、JSON 夹带说明文字、无效 JSON、缺字段、非法 kind/answer/options、multi 校验、short 需 reference、plan 多个 active/重复 id/非法 status、notes 缺字段、未闭合块、未知 `lh-*` 标签、流式隐藏（含未成形围栏如 `` ```lh-q ``、`` `` ``）、普通代码围栏不误伤、中断模式隐藏、连续协议块合并、历史清理、代码块围栏转义。
 - **领域**：单选/多选判分、选项规范化、作答消息格式、计划进度、标题、中文时间、题号派生、简答反馈推导（等待/失败/停止/完成/旧回复）、加载恢复（STREAMING→ERROR、题号重算、幂等）、Base URL 规范化/校验/端点拼接、预设完整性、设置校验/规范化/Bearer 前缀。
 - **提示词**：学习/练习模式差异、目标/基础/计划快照/参考要点/题目状态/待点评提示、参考要点顺序/去重/跳过已删除、≤30 条且 ≤4000 字符、历史裁剪（旧消息丢弃、最新必留、未作答题卡保护、已作答可裁、ERROR/STREAMING 排除、STOPPED 清理保留、reasoning 不回传）、首条用户消息。
@@ -345,9 +411,10 @@ learnharness-android/
 ├── LICENSE                         # AGPL-3.0（复制自上游）
 ├── docs/
 │   ├── DESIGN_DECISIONS.md         # 设计决策、实现坑与已知限制
+│   ├── REVIEW_AND_QUIZ.md          # 出题设置、FSRS-6 复习、提醒、.ics 与跨端同步
 │   ├── THIRD_PARTY_LICENSES.md     # 第三方组件许可说明
 │   ├── ACCOUNT_SYNC_ANDROID.md     # 账号/云同步/保险库实现、语义与验收清单
-│   └── screenshots/                # v1.1.0 截图（已按新品牌重拍）
+│   └── screenshots/                # v1.1.0 既有 8 张 + v1.2.0 复习/自评/通知 4 张截图
 ├── settings.gradle.kts
 ├── build.gradle.kts
 ├── gradle.properties
@@ -368,11 +435,12 @@ learnharness-android/
 │       │   │   ├── network/…（OpenAiClient、SSE/Chunk 解析、错误映射、模型列表）
 │       │   │   ├── voice/…（VoiceModels、WavEncoder、VoiceRecorder、DeepSeekAsrClient）
 │       │   │   ├── vault/…（VaultCrypto、VaultModels、VaultStore、SecretCipher、VaultManager、ApiKeyNames）
-│       │   │   └── ui/…（MainViewModel、LearnHarnessApp、screens 含 AccountScreen/CloudConversationsScreen、components、theme）
-│       │   └── res/（主题、颜色、字符串、图标、启动页、AGPL 原文、备份规则）
+│       │   │   ├── review/…（Fsrs、ReviewModels/Store/QueuePlanner/SelfAssessment/Study/Ics/Reminder*/Notifications、ReviewTime/Ui）
+│       │   │   └── ui/…（MainViewModel、LearnHarnessApp、screens 含 AccountScreen/CloudConversationsScreen/ReviewScreen、components 含 Review*/QuizOverridesSection、theme）
+│       │   └── res/（主题、颜色、字符串、图标、启动页、AGPL 原文、备份规则、`xml/review_file_paths.xml`）
 │       └── test/
 │           ├── java/…（JVM 单测 + Robolectric UI/存储测试，见上；TestSupport/FakeSupabaseServer 为测试替身）
-│           └── resources/{robolectric.properties(sdk=35), account-vault-vectors.json（与桌面共享的公开测试夹具，假 Key）}
+│           └── resources/{robolectric.properties(sdk=35), account-vault-vectors.json（与桌面共享的公开测试夹具，假 Key）, review-fsrs-vectors.json（与桌面共享的 FSRS-6 向量）}
 └── .gitignore                      # 排除 build/、.gradle/、local.properties、keystore、*.apk、*.log 等
 ```
 
@@ -390,7 +458,25 @@ learnharness-android/
 
 ## 发布清单（给发布负责人）
 
-### v1.1.0（LearnHarness 非官方二创版）发布清单
+### v1.2.0（出题设置 + FSRS-6 复习提醒）发布清单
+
+> 当前状态（2026-12-29）：功能实现、自动化测试（**613 tests / 0 failures / 0 errors / 2 skipped，52 suites**）、debug/release 构建、README/docs 更新、Android 16 模拟器 E2E（真实账号 D + 本地 mock 模型）、v1.2.0 截图、正式 APK 构建/重签与签名校验、GitHub Release 上传和 README 回填均已完成。正式 APK 为 **9,604,191 字节（约 9.16 MB；SHA-256 `509AD7CB0B44A15172088340C88AA91E3888992AFF3190F5C88EC0C72489F79F`）**，已上传 [Release v1.2.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0)。测试账号 D 与历史 A/B/C 等数据仍待维护者人工清理。
+
+- [x] 出题设置：全局默认 + 单知识点覆盖 + 本次会话覆盖（摸底/每步检查/每知识点题量、自由练习总题量、难度）；提示词末尾注入「本次出题配置」；旧会话无 `study` 保持旧行为。
+- [x] FSRS-6 核心与 41 组共享向量；自评 1/2/3/4=忘记/模糊/记得/轻松，按作答表现预选、可改、同一会话不可重复评分；新卡 Again/Hard/Good/Easy=1/1/2/8 天。
+- [x] 复习来源：Android 本地知识要点（`android:note:<noteId>`）自动收录/手动加入/移除/暂停；桌面来源条目（`desktop:graph:*`）同步后保留、可手动移除；现有 Flashcards 保持独立。
+- [x] 提醒：每日固定时刻摘要（默认 20:00）、无任务不通知、逾期重复进入次日摘要；稍后 10 分钟/1 小时、明天再提醒；精确/非精确闹钟回退；通知点击打开复习页；通知权限与精确闹钟引导；开机/时间/时区/更新后重排；`.ics` 经 FileProvider/`ACTION_SEND` 分享。
+- [x] 账号同步：`shared.review_item` 与 `shared.review_settings` 记录级 LWW；无需 Supabase SQL 迁移；首次登录合并提示包含复习条目；删除为 tombstone、来源缺失抑制防重建；账号切换/清空清理本地复习状态；真实账号 D 复验后云端 7 live / 0 tombstone。
+- [x] 自动化：`gradle :app:testDebugUnitTest :app:assembleDebug` → **BUILD SUCCESSFUL**，613 tests / 0 failures / 0 errors / 2 skipped（52 suites；2 skipped 为 Windows 宿主 Robolectric FileProvider 限制），debug APK 构建成功。
+- [x] 模拟器实测（Android 16，1080×2400）：出题设置对话框、复习会话、自评与下次日期、复习条实时刷新、每日通知与 10 分钟稍后通知（HOME + `am kill` 后到点送达）、明天再提醒、通知点击回复习根页面、`.ics` 分享；真实 Supabase 跨端同步（账号 D）；最终冷启动 7 条保留、0 suppressed、云端 7 live / 0 tombstone；测试发现并修复的 3 个缺陷已记录（见「本机验证结果」）。
+- [x] 文档：README、`docs/REVIEW_AND_QUIZ.md`、`docs/ACCOUNT_SYNC_ANDROID.md`、`docs/DESIGN_DECISIONS.md` 更新；如实记录未用真实模型、未上真机、稍后 1 小时档未单独等待到点、开机/时区重排仅自动化覆盖等限制。
+- [x] 发布负责人：`versionName = "1.2.0"`、`versionCode = 3`；`gradle :app:testDebugUnitTest :app:assembleRelease` 成功；用既有发布密钥重签 `app-release.apk`，`apksigner verify --verbose --print-certs` 通过 v2+v3，证书指纹 `18d2dc8989a7ba50d9d189aa47257fdcae3de4ff07a36de9f7647348850e0191`（与 v1.1.0 一致）。在 Android 16 模拟器先安装 v1.1.0 发布包、再 `adb install -r` v1.2.0 发布包成功并启动（`versionName=1.2.0`、`versionCode=3`）；未单独构造 v1.1.0 用户数据验证升级后的数据保留（applicationId、签名密钥、数据目录与存储键未变）。发布后再次用最终签名包在干净数据上启动验证（出题设置入口可见）。
+- [x] 发布负责人：上传 GitHub Release 资产 `LearnHarness-unofficial-1.2.0-release.apk` 与 `SHA256SUMS.txt` 至 [v1.2.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.2.0)，下载 URL 与 SHA-256 已回填本 README；发布说明含非官方二创、AGPL-3.0、真实限制与未验证范围（见 Release）。
+- [x] 发布负责人：补拍 4 张 v1.2.0 界面并加入 `docs/screenshots/13-review.png`、`14-review-chat.png`、`15-review-rating.png`、`16-reminder.png`；README 截图区与 `docs/screenshots/README.md` 已更新。提醒设置/权限/ICS 分享界面未单独入图，实拍证据在仓库外 `review-feature/evidence/`。
+- [ ] 人工清理：测试账号 D 与历史 A/B/C 等测试账号/测试数据；不涉及生产账号，凭据不入库。
+- [ ] 可选：实体真机通知与厂商省电、稍后 1 小时档真实到点、真实模型题量/难度遵循度抽样、真实跨端并发 LWW、实体真机与深色主题。
+
+### v1.1.0（LearnHarness 非官方二创版，历史）发布清单
 
 > 当前状态：品牌回退的文案、README/docs、图标、测试、APK 构建/签名、模拟器验证、8 张截图重拍、Release 重建与 SHA-256 回填均已完成（2026-12-28，lead 执行）。旧「轻学 Qingxue」品牌 Release 已撤下；新 Release 使用 tag `v1.1.0`。
 

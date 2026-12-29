@@ -10,6 +10,11 @@ import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.data.store.SharedPreferencesSettingsStorage
 import com.mychen.learnharness.network.ChatService
 import com.mychen.learnharness.network.OpenAiClient
+import com.mychen.learnharness.review.AndroidReviewNotifier
+import com.mychen.learnharness.review.ReviewNotifier
+import com.mychen.learnharness.review.ReviewReminderScheduler
+import com.mychen.learnharness.review.ReviewReminderScheduling
+import com.mychen.learnharness.review.ReviewStore
 import com.mychen.learnharness.voice.AndroidVoiceRecorder
 import com.mychen.learnharness.voice.AsrService
 import com.mychen.learnharness.voice.DeepSeekAsrClient
@@ -27,6 +32,22 @@ class AppContainer(context: Context) {
     )
 
     val settingsStorage: SettingsStorage = SharedPreferencesSettingsStorage(appContext)
+
+    /**
+     * 复习数据（`filesDir/learnharness-data/review/state.json`）：进程内共享实例，
+     * ViewModel、SyncEngine、通知 Receiver 通过 [ReviewStore.shared] 读取同一份内存状态 + 同一文件。
+     * 首次访问时才加载；不触碰 Keystore，Robolectric UI 测试可安全创建。
+     */
+    val reviewStore: ReviewStore by lazy {
+        ReviewStore.shared(ReviewReminderScheduler.reviewDirectory(appContext))
+    }
+
+    /** 通知点击/测试通知 + 提醒调度（AlarmManager；Receiver 独立读取 state 文件，不依赖 UI 存活）。 */
+    val reviewNotifier: ReviewNotifier by lazy { AndroidReviewNotifier(appContext) }
+
+    val reviewReminderScheduler: ReviewReminderScheduling by lazy {
+        ReviewReminderScheduler(appContext, reviewStore)
+    }
 
     val chatService: ChatService = OpenAiClient()
 

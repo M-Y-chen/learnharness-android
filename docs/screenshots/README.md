@@ -1,10 +1,10 @@
-# 截图（v1.1.0 LearnHarness 非官方二创版）
+# 截图（v1.1.0 / v1.2.0 LearnHarness 非官方二创版）
 
-本目录放置 v1.1.0（LearnHarness 非官方二创版）在 Android 16（API 36）模拟器上的 8 张界面截图，用于 README 展示。2026-12-28 已按新品牌重拍并覆盖同名文件（见 README「发布清单」）；旧「轻学 Qingxue」品牌 Release 已撤下，品牌回退前的截图历史可在 git 历史中查看。
+本目录放置 LearnHarness 非官方二创版在 Android 16（API 36）模拟器上的界面截图，用于 README 展示：8 张 v1.1.0 既有界面（2026-12-28 按新品牌重拍并覆盖同名文件）与 4 张 v1.2.0 新增的复习/自评/通知界面（2026-12-29，测试账号 D + 本地 mock 模型）。旧「轻学 Qingxue」品牌 Release 已撤下，品牌回退前的截图历史可在 git 历史中查看。
 
 本二创版恢复上游显示名「LearnHarness 非官方二创版」，并恢复上游原版 LearnHarness 图标 + 「非官方」角标；技术身份不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、`qingxue_*` 本机存储名、数据目录 `learnharness-data` 等。
 
-截图使用一次性测试账号（`@example.com`）与测试数据：seed 的学习会话、桌面端 mock 会话、假 API Key；真实账号邮箱在裁切时已隐去，不含真实 API Key、Supabase key、密码或同步口令。账号 A/C 与 `qx-*` 测试账号/邮箱仅作历史测试数据，不作为产品名，也无需随显示名更改。
+截图使用测试账号（`@example.com`）与测试数据：seed 的学习会话、桌面端 mock 会话、假 API Key 与复习 E2E 数据；真实账号邮箱在裁切时已隐去，不含真实 API Key、Supabase key、密码或同步口令。账号 A/C/D 与 `qx-*` 测试账号/邮箱仅作历史/测试数据，不作为产品名，也无需随显示名更改。
 
 | 文件 | 内容 |
 | --- | --- |
@@ -16,7 +16,13 @@
 | `10-cloud-conversations.png` | 云端会话只读列表（来源：手机 / 电脑） |
 | `11-cloud-read-only.png` | 云端会话只读详情（电脑来源会话，Markdown/公式渲染，无输入框） |
 | `12-vault-unlocked.png` | 同步口令与 API Key 保险库：已解锁（云端 2 个 Key） |
+| `13-review.png` | v1.2.0 复习中心：今日待复习/逾期/今日已复习、下次提醒、月历与今日任务（测试数据，含逾期任务） |
+| `14-review-chat.png` | v1.2.0 复习会话：完成并自评后复习条实时显示「已完成 · 下次 2026-12-31」、自评按钮消失 |
+| `15-review-rating.png` | v1.2.0 完成并自评对话框：四档（忘记/模糊/记得/轻松）、预选「记得」与各档下次日期预览 |
+| `16-reminder.png` | v1.2.0 每日复习通知（系统通知栏实拍，已裁切为应用通知卡片）：到期/逾期摘要 |
 
 当前截图来源（仓库外证据目录 `F:\Study\qingxue-work\`，2026-12-28 新品牌已签名构建 + 账号 C 真实数据）：`android-new-home-fixed.png`、`android-new-chat-fixed.png`、`android-new-notes-fixed.png`、`android-new-settings-voice2.png`、`android-new-vault.png`（裁切为 09/12）、`android-new-cloud-list.png`、`android-new-cloud-reader.png`。首轮旧显示名证据文件保留在 `F:\Study\qingxue-work\` 供追溯。新品牌重拍后以本目录同名文件为准。
 
-尚未补拍的截图：登录/注册表单、录音/识别中状态、Vault 未设置/锁定/重设态、深色主题、实体真机截图。真实 DeepSeek 云端 ASR 未调用（无测试 Key）。
+v1.2.0 截图来源（2026-12-29 Android 16 模拟器 + 账号 D + 本地 mock 模型，debug 测试构建）：`F:\Study\qingxue-work\review-feature\evidence\` 的 `android-review-overdue.png`、`android-review-completed-fixed.png`、`android-self-rating-dialog.png`、`android-notification-shade.png`（裁切为 16）；复习中心与自评截图含测试阶段产生的数据。系统通知截图仅保留应用通知卡片。
+
+尚未补拍的截图：登录/注册表单、录音/识别中状态、Vault 未设置/锁定/重设态、深色主题、实体真机截图；提醒设置/权限/ICS 分享界面未单独入图（实拍证据在仓库外 `review-feature/evidence/`）。真实 DeepSeek 云端 ASR 未调用（无测试 Key）。

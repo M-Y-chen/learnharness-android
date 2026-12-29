@@ -20,6 +20,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.mychen.learnharness.data.model.SessionMode
@@ -133,7 +134,8 @@ fun InfoBanner(
     icon: ImageVector? = null,
 ) {
     Surface(
-        modifier = modifier.fillMaxWidth(),
+        // 合并子级文本：无障碍一次读出完整提示，也便于测试以 testTag + 文本断言整条提示。
+        modifier = modifier.fillMaxWidth().semantics(mergeDescendants = true) {},
         shape = RoundedCornerShape(14.dp),
         color = containerColor,
         contentColor = contentColor,

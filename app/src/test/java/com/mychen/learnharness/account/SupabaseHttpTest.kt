@@ -414,6 +414,26 @@ class SupabaseHttpTest {
     }
 
     @Test
+    fun `pushRecords uses fixed millisecond ISO for shared review collections`() = runBlocking {
+        enqueue(200, "[]")
+        val payload = buildJsonObject { put("schemaVersion", 1) }
+        val records = listOf(
+            PushRecord(SyncCollections.SHARED_REVIEW_ITEM, "android:note:n1", payload, false, 1_798_365_900_000L),
+            PushRecord(SyncCollections.SHARED_REVIEW_SETTINGS, "settings", payload, false, 1_798_365_900_000L),
+            // 其它集合保持 Instant.toString()（整秒省略 .000）不变
+            PushRecord(SyncCollections.ANDROID_NOTE, "n1", payload, false, 1_798_365_900_000L),
+        )
+        val result = http().pushRecords("access-1", records)
+        assertTrue(result is ApiOutcome.Success)
+
+        val request = server.takeRequest()
+        val array = Json.parseToJsonElement(request.body.readUtf8()).jsonObject["p_records"]!!.jsonArray
+        assertEquals("2026-12-27T10:05:00.000Z", array[0].jsonObject["client_updated_at"]!!.jsonPrimitive.content)
+        assertEquals("2026-12-27T10:05:00.000Z", array[1].jsonObject["client_updated_at"]!!.jsonPrimitive.content)
+        assertEquals("2026-12-27T10:05:00Z", array[2].jsonObject["client_updated_at"]!!.jsonPrimitive.content)
+    }
+
+    @Test
     fun `pushRecords empty list makes no request`() = runBlocking {
         val result = http().pushRecords("access-1", emptyList())
         assertTrue(result is ApiOutcome.Success)
