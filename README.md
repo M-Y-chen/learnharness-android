@@ -497,7 +497,7 @@ learnharness-android/
 - [x] 模拟器实测（Android 16，1080×2400；已签名 release 包）：全新安装自动免费 + 首页新提示；设置页标签/URL/模型/隐私/版本；真实 GLM-4.5-Flash 学习会话生成合法单选题卡；切换 DeepSeek 假 Key 保存、提示消失、冷启动保持；v1.2.0 发布包（已保存假 Key）覆盖安装 v1.3.0 成功且保留 BYOK。
 - [x] 文档：README、`docs/FREE_TIER.md`、`docs/DESIGN_DECISIONS.md` 更新；如实记录未验证项。
 - [x] 发布负责人：版本 `versionName = "1.3.0"`、`versionCode = 4`；`gradle :app:testDebugUnitTest :app:assembleRelease` 成功；用既有发布密钥重签 `app-release.apk`，`apksigner verify --verbose --print-certs` 通过 v2+v3，证书指纹 `18d2dc8989a7ba50d9d189aa47257fdcae3de4ff07a36de9f7647348850e0191`（与 v1.0.0/v1.1.0/v1.2.0 一致）；输出 `LearnHarness-unofficial-1.3.0-release.apk`（9,583,512 字节；SHA-256 `460C1B6E6EBE324C23CD52F046CBB4D4E1B0D8C2A6F79743B2C9F32886AC3F99`）；模拟器全新安装/升级验证通过。
-- [ ] 发布负责人：上传 `LearnHarness-unofficial-1.3.0-release.apk` 与 `SHA256SUMS.txt` 至 GitHub Release [v1.3.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.3.0)；README 下载链接/大小/SHA-256 已回填。
+- [x] 发布负责人：已上传 `LearnHarness-unofficial-1.3.0-release.apk`（9,583,512 字节）与 `SHA256SUMS.txt`（108 字节）至 GitHub Release [v1.3.0](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.3.0)；Release API 核对 `state=uploaded`、`digest=sha256:460c1b6e…3f99` 与页面/README/发布说明一致；README 下载链接/大小/SHA-256 已回填。发布标签指向提交 `c9a0ed2807c1401ab2940136bf6a97abb79dc525`。
 - [ ] 人工清理：测试账号 D 与历史 A/B/C 等测试账号/测试数据；模拟器测试数据/假 Key；不涉及生产账号，凭据不入库。
 - [ ] 可选：实体真机、真实 DeepSeek 连接（切 Key 测试用假 Key）、真实模型题量/难度遵循度、深色主题。
 
