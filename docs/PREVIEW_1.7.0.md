@@ -17,7 +17,7 @@
 - 顶部：「设置 / 老师 · 账号 · 学习」。
 - **选择老师**：
   - **初级教师** ——「免费 · 日常学习够用」，使用发布者免费体验模型；状态「免费 / 使用中」。
-  - **高级教师** ——「更强模型 · 适合难题与深度讲解」，使用理阶 Pro；状态「内测中 / 已开通 / 使用中 / 读取中 / 暂不可用」。
+  - **高级教师** ——「更强模型 · 适合难题与深度讲解」，使用理阶 Pro；状态「内测中 / 未开通 / 已开通 / 使用中 / 读取中 / 已失效 / 暂不可用」。只有状态已读取且确实未开通/到期时才显示「已失效」，避免启动读取中误报。
   - 当前选择一行：「当前：初级教师 / 高级教师 / 自定义老师」。
 - **高级设置** 入口（菜单项/子页）——副标题「开通高级教师 · 查看用量 · 接入自己的模型」；普通使用无需打开。
 - 账号与同步、出题与复习、提醒权限、关于/隐私/清空本地数据保留在主设置页（未收进高级设置）。
@@ -43,6 +43,7 @@
   - 当前已是高级教师：no-op（管理用量/凭证请进高级设置）；
   - 已开通但未使用：调用 `onUsePro` 切换；成功后主卡片显示「使用中」；
   - 未开通/未登录/账号服务不可用：直接进入高级设置，在「高级教师」卡片里登录、兑换或查看错误。
+  - 已到期但仍指向高级教师（状态已读取、未开通）：显示「已失效」，点卡片进入高级设置续期或切回。
 - 点击「高级设置」：进入高级设置子页。
 - `ProManager.stopPro()`（「切回原设置」）语义不变：恢复启用 Pro 前的设置（可能是自定义老师或初级教师），保留权益与凭证。
 - 自定义老师（BYOK）配置被覆盖的行为与以前切换服务商一致：点击初级/高级教师会写入新的模型设置；API Key 会从当前设置中移除。独立的 DeepSeek 语音 Key 在 `useFree` 时保留。BYOK 用户若需保留原 Key，请先记录或使用「切回原设置」而非直接点初级教师。
@@ -60,10 +61,10 @@
 
 `gradle :app:testDebugUnitTest :app:assembleRelease --console=plain` → **BUILD SUCCESSFUL**：
 
-- **62 个测试套件 / 673 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 为 Windows 宿主 Robolectric FileProvider 限制；1.6.0-preview 为 665 tests）。
+- **62 个测试套件 / 674 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 为 Windows 宿主 Robolectric FileProvider 限制；1.6.0-preview 为 665 tests）。
 - 新增/更新：
   - `SettingsScreenTest`：主设置显示选择老师/高级入口、不显示 Base URL/API Key/tokens；模型表单、测试连接、保存、语音 Key 改在高级设置中验证；免费层显示为初级教师；版本 1.7.0-preview（8）。
-  - `ProSettingsUiTest`：主设置显示初级/高级教师、隐藏 Pro 用量与连接细节；点初级教师调用 `onUseFree`；未开通高级教师点入高级设置；高级设置返回主设置。
+  - `ProSettingsUiTest`：主设置显示初级/高级教师、隐藏 Pro 用量与连接细节；点初级教师调用 `onUseFree`；未开通高级教师点入高级设置；高级设置返回主设置；过期但仍指向 Pro 时显示「已失效」并点入高级设置。
   - `ProManagerTest`：`useFree` 切换到免费体验、保留权益/凭证/回退快照、保留语音 Key、无网络请求；已是免费时不重复写入。
   - `MainViewModelTest`：无账号管理器时 `useFreeModel` 直接应用免费设置并持久化。
   - `ProSectionTest`：按钮「兑换并启用高级教师」。
@@ -74,7 +75,7 @@
 
 ### 3.2 模拟器实测（Android 16，1080×2400，账号 B，高级教师/Pro 使用中）
 
-APK：`F:\Study\learnharness-release\Lijie-1.7.0-preview.apk`（9,645,008 字节；SHA-256 `1ef3a43034f6d7e5ef18c6d4c042cb25cef016a7cbe1a2d2a8bcf6495e37fdd3`；发布密钥 v2+v3；证书指纹同前 `18d2dc89…0e0191`）；从 1.6.0-preview 覆盖安装，数据/登录/Pro 保留。
+APK：`F:\Study\learnharness-release\Lijie-1.7.0-preview.apk`（9,645,008 字节；SHA-256 `3c30c0ff1ca26bc8ea559d9021c3c0b000fd5b127e415f8be8d6dfe67e1cb2ce`；发布密钥 v2+v3；证书指纹同前 `18d2dc89…0e0191`）；从 1.6.0-preview 覆盖安装，数据/登录/Pro 保留。
 
 1. **主设置**：显示「选择老师」、初级教师（免费）、高级教师（使用中）、当前：高级教师、高级设置入口；无 tokens/请求次数/Base URL/API Key/兑换码。
 2. **高级设置**：显示高级教师状态、输入/输出 tokens（8,930/4,610）、请求次数 5/1,500、缓存命中 3,840、有效期；下方显示自定义老师、服务预设、Base URL 等；顶部返回可回主设置。

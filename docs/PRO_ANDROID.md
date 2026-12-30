@@ -87,7 +87,7 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 ### 6.1 自动化（2026-12-30，Android 主机）
 
 `gradle :app:testDebugUnitTest :app:assembleRelease` → **BUILD SUCCESSFUL**。
-**62 个测试套件，673 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 Windows 宿主 Robolectric FileProvider 已知限制；1.6.0-preview 为 665 tests，1.5.0-preview 为 649 tests。1.7.0-preview 新增/更新老师选择、`useFree` 与高级设置测试，见 [PREVIEW_1.7.0.md](PREVIEW_1.7.0.md)）。
+**62 个测试套件，674 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 Windows 宿主 Robolectric FileProvider 已知限制；1.6.0-preview 为 665 tests，1.5.0-preview 为 649 tests。1.7.0-preview 新增/更新老师选择、`useFree` 与高级设置测试，见 [PREVIEW_1.7.0.md](PREVIEW_1.7.0.md)）。
 
 新增/更新测试：
 
@@ -114,7 +114,7 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 5. **聊天头像**：AI 头像由旧 `LH` 改为「理」（无障碍描述「理阶 AI 助手」）；会话页、入口、设置页均无旧品牌大标题/slogan。
 6. **未发现**：崩溃、401/403 误报、额度显示与 DB 不一致、Pro 请求被转给免费代理或漏带凭证。
 7. **1.6.0-preview 回归（2026-12-30，同一账号 B）**：从新入口发送英文目标原话 → 首轮 `deepseek-v4-pro` 仅确认目标/提问（无题卡/计划/要点）；回复后生成第 1 道摸底题（医学检测/全概率公式，4 选项），题卡居中。新增 2 次请求，B 累计 **8,930 输入 / 4,610 输出 / 3,840 缓存命中 / 5 请求**（DB 与设置页一致；增量 +3,539/+2,005/+2,560/+2）。切回原设置 → 入口显示免费体验披露；重新启用 Pro → 恢复 Pro 披露。历史 3 个会话、Pro 凭证与旧数据保留。截图见 `docs/screenshots/17`–`23`。
-8. **1.7.0-preview 设置回归（2026-12-30，同一账号 B，Pro 使用中）**：主设置页显示「选择老师」——初级教师（免费）/ 高级教师（使用中）、当前：高级教师、高级设置入口；不显示 tokens/请求/Base URL/Key/兑换码。高级设置显示高级教师用量（8,930 输入 / 4,610 输出 / 3,840 缓存 / 5 请求）、有效期、自定义老师与 Base URL 等；返回可回主设置。点初级教师 → 初级使用中、高级已开通、当前初级教师；点高级教师 → 恢复使用中、当前高级教师；DB 用量保持 8,930/4,610/3,840/5（切换无模型请求）。入口小字为「高级教师 · 经发布者代理（内测）」，抽屉底部为「当前：高级教师」。截图见 `docs/screenshots/17`、`18`、`24`–`26`。
+8. **1.7.0-preview 设置回归（2026-12-30，同一账号 B，Pro 使用中）**：主设置页显示「选择老师」——初级教师（免费）/ 高级教师（使用中）、当前：高级教师、高级设置入口；不显示 tokens/请求/Base URL/Key/兑换码。高级设置显示高级教师用量（8,930 输入 / 4,610 输出 / 3,840 缓存 / 5 请求）、有效期、自定义老师与 Base URL 等；返回可回主设置。点初级教师 → 初级使用中、高级已开通、当前初级教师；点高级教师 → 恢复使用中、当前高级教师；DB 用量保持 8,930/4,610/3,840/5（切换无模型请求）。入口小字为「高级教师 · 经发布者代理（内测）」，抽屉底部为「当前：高级教师」。截图见 `docs/screenshots/17`、`18`、`24`–`26`。**过期但仍指向 Pro** 的「已失效 + 点入高级设置」由 `ProSettingsUiTest` 单测覆盖（本轮未真机耗尽权益）。
 
 证据（仓库外）：`F:\Study\qingxue-work\free-llm\`：`android-1.5.0-preview-settings-pro-signedout.png`、`...-loggedin-inactive.png`、`android-1.5.0-preview-pro-redeemed.png`、`android-1.5.0-preview-settings-pro-usage.png`、`android-1.5.0-preview-pro-stopped.png`、`android-1.5.0-preview-pro-reenabled.png`、`pro-session2-progress.png`、`pro-session2-feedback.png`、`android-1.5.0-preview-chat-avatar.png`、`pro-backend-smoke.json`。
 

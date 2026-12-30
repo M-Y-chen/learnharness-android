@@ -155,4 +155,16 @@ class ProSettingsUiTest {
         composeRule.onNodeWithText("当前：高级教师").assertExists()
         composeRule.onNodeWithTag("pro_section").assertDoesNotExist()
     }
+
+    @Test
+    fun `expired pro still on advanced teacher shows expired and opens advanced setup`() {
+        setSettings(active = false, usingPro = true, enterAdvanced = false)
+
+        composeRule.onNodeWithText("当前：高级教师").assertExists()
+        composeRule.onNodeWithText("已失效").performScrollTo().assertExists()
+        composeRule.onNodeWithTag("settings_teacher_advanced").performScrollTo().performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("settings_advanced_back").assertExists()
+        composeRule.onNodeWithTag("pro_section").assertExists()
+    }
 }

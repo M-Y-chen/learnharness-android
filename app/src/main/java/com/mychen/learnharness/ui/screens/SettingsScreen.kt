@@ -876,10 +876,14 @@ private fun TeacherPicker(
     )
     Spacer(Modifier.height(10.dp))
     val advancedStatus = when {
-        usingProTier -> "使用中"
-        proState.busy -> "读取中"
-        proState.active -> "已开通"
         !proState.available -> "暂不可用"
+        usingProTier && proState.active -> "使用中"
+        proState.busy -> "读取中"
+        // 只有状态已读取且确实未开通/已到期时才提示已失效，避免启动读取中误报。
+        usingProTier && proState.loaded -> "已失效"
+        usingProTier -> "使用中"
+        proState.active -> "已开通"
+        proState.signedIn && proState.loaded -> "未开通"
         else -> "内测中"
     }
     TeacherOption(
@@ -891,6 +895,9 @@ private fun TeacherPicker(
         onClick = {
             if (!usingProTier) {
                 if (proState.active) onUsePro() else onOpenAdvanced()
+            } else if (!proState.active) {
+                // 已到期但仍指向高级教师：进入高级设置续期或切回。
+                onOpenAdvanced()
             }
         },
     )
