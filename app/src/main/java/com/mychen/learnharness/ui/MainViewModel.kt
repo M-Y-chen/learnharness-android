@@ -31,6 +31,7 @@ import com.mychen.learnharness.domain.AnswerMessageFormatter
 import com.mychen.learnharness.domain.BaseUrl
 import com.mychen.learnharness.domain.ConversationStart
 import com.mychen.learnharness.domain.FreeTier
+import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.QuestionGrader
 import com.mychen.learnharness.domain.SettingsValidator
 import com.mychen.learnharness.domain.Titles
@@ -461,6 +462,34 @@ class MainViewModel(
         proManager?.stopPro()
     }
 
+    /**
+     * 切换到初级教师（免费体验）：保留高级教师权益与凭证。
+     * 有 ProManager 时复用其免费设置构造（保持账号态/回退快照一致）；
+     * 没有 ProManager（未配置账号或纯本地）时直接应用免费体验设置。
+     */
+    fun useFreeModel() {
+        if (FreeTier.isFree(_settings.value)) return
+        val manager = proManager
+        if (manager != null) {
+            manager.useFree()
+            return
+        }
+        if (freeTierSupabaseUrl.isBlank()) {
+            notifyUser("当前构建未配置初级教师（免费体验）服务")
+            return
+        }
+        val next = ModelSettings(
+            provider = ProviderPreset.CUSTOM,
+            baseUrl = FreeTier.baseUrl(freeTierSupabaseUrl, FreeTier.newInstallId()),
+            model = FreeTier.MODEL,
+            apiKey = "",
+            deepseekAsrKey = _settings.value.deepseekAsrKey,
+            savedAt = clock(),
+        )
+        applyManagedSettings(next)
+        notifyUser("已切换到初级教师（免费体验）")
+    }
+
     /** 应用 Pro 或回退设置：保存、更新状态、清测试结果，并触发账号设置同步（设置记录不含 API Key/Pro 凭证）。 */
     private fun applyManagedSettings(next: ModelSettings) {
         settingsStorage.save(next)
@@ -831,7 +860,7 @@ class MainViewModel(
         if (_voiceState.value != VoiceState.Idle) return
         if (repository.session(sessionId) == null) return
         if (AsrKeys.resolve(_settings.value) == null) {
-            notifyUser("请先在「设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
+            notifyUser("请先在「设置 → 高级设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
             return
         }
         cancelVoice()
@@ -867,7 +896,7 @@ class MainViewModel(
                         _voiceState.value = VoiceState.Transcribing
                         val key = AsrKeys.resolve(_settings.value)
                         if (key == null) {
-                            notifyUser("请先在「设置」配置 DeepSeek 语音识别 Key。")
+                            notifyUser("请先在「设置 → 高级设置」配置 DeepSeek 语音识别 Key。")
                             _voiceState.value = VoiceState.Idle
                             return@launch
                         }

@@ -5,6 +5,7 @@ import com.mychen.learnharness.data.model.NotePointInput
 import com.mychen.learnharness.data.store.LearnRepository
 import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.domain.ProviderPreset
+import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.SessionAnalysis
 import com.mychen.learnharness.domain.SessionProgress
 import com.mychen.learnharness.domain.protocol.MessageParser
@@ -289,6 +290,32 @@ class MainViewModelTest {
         assertTrue(second.systemPrompt.contains("摸底进度：已出 0 题 / 目标 3 题"))
         assertEquals(raw, second.messages.first().content)
         assertEquals("我学过概率论，想能读懂实际案例", second.messages.last().content)
+    }
+
+    @Test
+    fun `useFreeModel switches to basic teacher when no account manager is available`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        val freeVm = MainViewModel(
+            repository = repository,
+            settingsStorage = storage,
+            chatService = chat,
+            ioDispatcher = dispatcher,
+            clock = { now },
+            idGenerator = { "free-${++idCounter}" },
+            streamPersistIntervalMs = 0L,
+            freeTierSupabaseUrl = "https://proj.supabase.co",
+        )
+        advanceUntilIdle()
+
+        freeVm.useFreeModel()
+        advanceUntilIdle()
+
+        val next = freeVm.settings.value
+        assertTrue("应切换到免费体验", FreeTier.isFree(next))
+        assertEquals(FreeTier.MODEL, next.model)
+        assertEquals("", next.apiKey)
+        // 设置已持久化：重新读取存储仍是免费体验。
+        assertTrue(FreeTier.isFree(storage.load()))
     }
 
     // -----------------------------------------------------------------------

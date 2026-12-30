@@ -89,7 +89,7 @@ class ProManager(
             return
         }
         if (!auth.account.value.signedIn) {
-            _state.update { it.copy(signedIn = false, error = "请先登录账号，再查看或开通理阶 Pro。") }
+            _state.update { it.copy(signedIn = false, error = "请先登录账号，再查看或开通高级教师。") }
             return
         }
         if (_state.value.busy) return
@@ -119,7 +119,7 @@ class ProManager(
             return
         }
         if (!auth.account.value.signedIn) {
-            _state.update { it.copy(error = "请先登录账号，再开通或使用理阶 Pro。") }
+            _state.update { it.copy(error = "请先登录账号，再开通或使用高级教师。") }
             return
         }
         if (_state.value.busy) return
@@ -140,9 +140,9 @@ class ProManager(
                         val next = ProTier.settings(config.normalizedUrl, clock())
                         val applied = runCatching { applySettings(next) }
                         if (applied.isFailure) {
-                            _state.update { it.copy(busy = false, error = "Pro 凭证已保存，但切换模型设置失败，请重试。") }
+                            _state.update { it.copy(busy = false, error = "高级教师凭证已保存，但切换模型设置失败，请重试。") }
                         } else {
-                            applyOutcome(ApiOutcome.Success(status), successNotice = status.message ?: "已切换到理阶 Pro 模型。")
+                            applyOutcome(ApiOutcome.Success(status), successNotice = status.message ?: "已切换到高级教师模型。")
                         }
                     }
                 }
@@ -160,7 +160,27 @@ class ProManager(
         val next = (fallback ?: freeFallback()).copy(savedAt = clock())
         runCatching { applySettings(next) }
         // 保留回退快照直到下次启用 Pro：若同步/网络异常导致设置被远端覆盖，用户可再次切回。
-        _state.update { it.copy(notice = "已切回原设置；Pro 权益仍保留，可随时再次启用。", error = null) }
+        _state.update { it.copy(notice = "已切回原设置；高级教师权益仍保留，可随时再次启用。", error = null) }
+    }
+
+    /**
+     * 切换到初级教师（免费体验）：保留高级教师权益、凭证与回退快照；不做网络请求。
+     * 与 [stopPro] 不同，这里明确使用免费体验，而不是恢复启用 Pro 前的自定义设置。
+     */
+    fun useFree() {
+        if (FreeTier.isFree(settingsProvider())) return
+        if (!config.isConfigured) {
+            _state.update { it.copy(error = "当前构建未配置初级教师（免费体验）服务。", busy = false) }
+            return
+        }
+        // 保留独立的 DeepSeek 语音识别 Key：切到初级教师不应丢掉用户已保存的语音配置。
+        val next = freeFallback().copy(savedAt = clock(), deepseekAsrKey = settingsProvider().deepseekAsrKey)
+        val applied = runCatching { applySettings(next) }
+        if (applied.isFailure) {
+            _state.update { it.copy(error = "切换到初级教师失败，请重试。", busy = false) }
+        } else {
+            _state.update { it.copy(notice = "已切换到初级教师（免费体验）；高级教师权益仍保留。", error = null, busy = false) }
+        }
     }
 
     private fun freeFallback(): ModelSettings {

@@ -74,7 +74,7 @@ class ProSectionTest {
             activeState().copy(active = false, loaded = true, usage = ProUsage(), hasToken = false),
         )
 
-        composeRule.onNodeWithText("兑换并启用 Pro").assertExists()
+        composeRule.onNodeWithText("兑换并启用高级教师").assertExists()
         composeRule.onNodeWithTag("pro_code_input").performTextInput("ljpro-abcd")
         composeRule.onNodeWithTag("pro_redeem").performClick()
         composeRule.runOnIdle { assertEquals("LJPRO-ABCD", redeemed) }

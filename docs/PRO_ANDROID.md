@@ -1,7 +1,7 @@
 # 理阶 Pro（Android）— 发布者托管的 DeepSeek 高级模型
 
-> 状态：2026-12-30 · `1.6.0-preview`（versionCode 7）· **未正式发布**。
-> 1.5.0-preview 落地 Pro 客户端与真实联调；1.6.0-preview 仅做 UI/交互重构（对话优先入口、隐藏菜单、题卡居中），Pro 实现、额度与后端未改。1.6.0 的实测补充见 §6.2 第 7 项。
+> 状态：2026-12-30 · `1.7.0-preview`（versionCode 8）· **未正式发布**。
+> 1.5.0-preview 落地 Pro 客户端与真实联调；1.6.0-preview 做 UI/交互重构（对话优先入口、隐藏菜单、题卡居中）；1.7.0-preview 把设置里的 Pro 改名为「高级教师」，Pro 状态/额度/兑换码/切回与自定义模型统一收进「设置 → 高级设置」。Pro 后端、额度与协议未改；1.7.0 的实测补充见 §6.2 第 8 项。
 > 支付尚未接入；当前以**兑换码内测**开通，按账号绑定、按 30 天滚动周期限额。
 > 服务端实现、部署、额度与实测见桌面仓库 [`docs/pro-tier.md`](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md) 与 [`supabase/`](https://github.com/M-Y-chen/learnharness/tree/main/supabase)。
 
@@ -17,16 +17,19 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 
 ## 2. 用户流程（Android）
 
-1. 安装 1.5.0-preview → 设置页顶部出现「理阶 Pro」卡片；未登录时显示「未登录」与「去登录账号」。
-2. 登录 Supabase 账号（设置 → 账号与同步，或 Pro 卡片的「去登录账号」）。登录后 ProManager 自动读取 `pro-account` 状态。
-3. 内测兑换码：输入 `LJPRO-XXXX-XXXX-XXXX` →「兑换并启用 Pro」。
-   - 成功：保存 Pro 凭证、保存原模型设置作为回退、切换当前模型为 `CUSTOM` + 发布者 Pro 代理 Base URL + `deepseek-v4-pro`（apiKey 留空），首页提示变为「理阶 Pro · deepseek-v4-pro（经发布者代理）」。
+> 1.7.0-preview 起：设置首页把 Pro 显示为**高级教师**，入口在「设置 → 选择老师 → 高级教师」或「设置 → 高级设置」；原「理阶 Pro」卡片与额度/兑换码/自定义模型配置都在高级设置里。以下步骤中的入口按新版写，旧名称仅作历史说明。
+
+1. 设置 → 高级设置 →「高级教师」卡片；未登录时显示「未登录」与「去登录账号」。
+2. 登录 Supabase 账号（设置 → 账号与同步，或高级设置卡片的「去登录账号」）。登录后 ProManager 自动读取 `pro-account` 状态。
+3. 内测兑换码：输入 `LJPRO-XXXX-XXXX-XXXX` →「兑换并启用高级教师」。
+   - 成功：保存 Pro 凭证、保存原模型设置作为回退、切换当前模型为 `CUSTOM` + 发布者 Pro 代理 Base URL + `deepseek-v4-pro`（apiKey 留空），入口披露变为「高级教师 · 经发布者代理（内测）」。
    - 失败：界面显示服务端中文提示（如「兑换码无效或已被使用。」）；当前模型设置不变。
-4. 设置 → 理阶 Pro 显示：状态（未开通/已开通/使用中/已失效）、方案名、有效期、输入/输出 tokens 与请求次数用量、缓存命中 tokens 提示。
-5. 已开通但当前不是 Pro 模型 →「使用 Pro 模型」（内部用 `issue_token` 获取凭证并切换）；已是 Pro →「切回原设置」。
-6. 新设备/重装/设置同步后当前模型指向 Pro 但本机无凭证 → 卡片显示「当前模型设置指向 Pro，但本机还没有 Pro 凭证…」，提供「获取 Pro 凭证并启用」。
+4. 设置 → 高级设置 → 高级教师显示：状态（未开通/已开通/使用中/已失效）、方案名、有效期、输入/输出 tokens 与请求次数用量、缓存命中 tokens 提示（主设置页不显示这些技术信息）。
+5. 已开通但当前不是 Pro 模型 →「使用高级教师」（内部用 `issue_token` 获取凭证并切换）；已是 Pro →「切回原设置」。
+6. 新设备/重装/设置同步后当前模型指向 Pro 但本机无凭证 → 卡片显示「当前模型设置指向高级教师，但本机还没有高级教师凭证…」，提供「获取高级教师凭证并启用」。
 7. 退出登录/会话失效：清除本机 Pro 凭证、回退原设置（若当前指向 Pro）；Pro 权益仍绑定账号，重新登录后可再获取。
 8. 「清空本地数据」/切换账号：清除 Pro 凭证、回退快照与 Pro 状态（不删除云端权益/用量）。
+9. 1.7.0-preview 主设置点「初级教师」→ `useFree()`：明确切到免费体验（不恢复旧自定义设置），保留 Pro 权益/凭证/回退快照与独立语音 Key；点「高级教师」且已开通 → `usePro()`；未开通/未登录 → 打开高级设置。主设置不展示 tokens/Base URL/Key。
 
 > Pro 只影响模型服务设置，不影响本地会话、知识要点、复习队列与免费体验配置。
 
@@ -42,12 +45,13 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 | `account/ProManager.kt` | 状态机：登录后刷新状态、兑换、获取凭证/启用、切回、退出清理；保存回退快照；生成 Pro 设置 |
 | `network/OpenAiClient.kt` | 请求时若 Base URL 是受管 Pro 地址，则使用注入的 Pro 凭证（而非 `settings.apiKey`）；普通 Base URL 绝不使用 Pro 凭证 |
 | `AppContainer.kt` | 创建共享 `proStore`；构造 `OpenAiClient` 时仅对当前构建配置的 Supabase Pro 地址注入凭证（精确匹配，防误发到其它主机） |
-| `ui/MainViewModel.kt` | 创建 `ProManager`、暴露 `proState` 与 `refreshPro/redeemPro/useProModel/stopProModel`；清空数据/换号时 `reset()` |
-| `ui/components/ProSection.kt` | 设置页 Pro 卡片（状态、额度条、兑换、启用/切回、获取凭证、错误/提示） |
-| `ui/screens/SettingsScreen.kt` | 顶部挂载 ProSection；Pro 设置下隐藏 API Key 输入并显示「Pro 凭证由账号管理」；隐私说明新增 Pro 数据流 |
-| `ui/screens/HomeScreen.kt` | 使用 Pro 时在开始按钮下方显示一行「理阶 Pro · deepseek-v4-pro（经发布者代理）」；有 Pro 时不再显示免费体验提示 |
-| `ui/LearnHarnessApp.kt` | 收集 Pro 状态；进入设置页且已登录时刷新一次；传递 `usingProTier` 与 Pro 回调 |
-| `network/ApiErrors.kt` | 对 Pro 的 401/403/429/503 给出 Pro 专用中文引导（同时保留免费体验 429 的原有提示） |
+| `ui/MainViewModel.kt` | 创建 `ProManager`、暴露 `proState` 与 `refreshPro/redeemPro/useProModel/stopProModel/useFreeModel`；清空数据/换号时 `reset()` |
+| `ui/components/ProSection.kt` | 高级设置里的「高级教师」卡片（状态、额度条、兑换、启用/切回、获取凭证、错误/提示；保留 Pro 套餐名） |
+| `ui/screens/SettingsScreen.kt` | 主设置显示老师选择 + 高级设置入口；高级设置挂载 ProSection 与自定义老师表单；Pro 设置下隐藏 API Key 输入并显示「高级教师凭证由账号管理」 |
+| `ui/screens/LandingScreen.kt` | 入口只显示老师名称与发布者代理披露（高级教师 · 经发布者代理（内测）），不显示模型名 |
+| `ui/LearnHarnessApp.kt` | 收集 Pro 状态；进入设置页且已登录时刷新一次；传递 `usingProTier`、Pro/免费切换回调；抽屉底部显示当前老师 |
+| `account/ProManager.kt` | 新增 `useFree()`：明确切到免费体验，保留权益/凭证/回退快照；切换提示改为高级教师/初级教师 |
+| `network/ApiErrors.kt` | 对高级教师（Pro）的 401/403/429/503 给出专用中文引导；设置路径改为「设置 → 高级设置」；免费体验 429 保留并指向高级设置 |
 
 ## 4. 网络与安全边界
 
@@ -83,7 +87,7 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 ### 6.1 自动化（2026-12-30，Android 主机）
 
 `gradle :app:testDebugUnitTest :app:assembleRelease` → **BUILD SUCCESSFUL**。
-**62 个测试套件，665 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 Windows 宿主 Robolectric FileProvider 已知限制；1.5.0-preview 为 58 suites / 649 tests，1.6.0-preview 新增/替换了入口、抽屉、首轮目标确认与题卡居中测试，见 [PREVIEW_1.6.0.md](PREVIEW_1.6.0.md)）。
+**62 个测试套件，673 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 Windows 宿主 Robolectric FileProvider 已知限制；1.6.0-preview 为 665 tests，1.5.0-preview 为 649 tests。1.7.0-preview 新增/更新老师选择、`useFree` 与高级设置测试，见 [PREVIEW_1.7.0.md](PREVIEW_1.7.0.md)）。
 
 新增/更新测试：
 
@@ -110,6 +114,7 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 5. **聊天头像**：AI 头像由旧 `LH` 改为「理」（无障碍描述「理阶 AI 助手」）；会话页、入口、设置页均无旧品牌大标题/slogan。
 6. **未发现**：崩溃、401/403 误报、额度显示与 DB 不一致、Pro 请求被转给免费代理或漏带凭证。
 7. **1.6.0-preview 回归（2026-12-30，同一账号 B）**：从新入口发送英文目标原话 → 首轮 `deepseek-v4-pro` 仅确认目标/提问（无题卡/计划/要点）；回复后生成第 1 道摸底题（医学检测/全概率公式，4 选项），题卡居中。新增 2 次请求，B 累计 **8,930 输入 / 4,610 输出 / 3,840 缓存命中 / 5 请求**（DB 与设置页一致；增量 +3,539/+2,005/+2,560/+2）。切回原设置 → 入口显示免费体验披露；重新启用 Pro → 恢复 Pro 披露。历史 3 个会话、Pro 凭证与旧数据保留。截图见 `docs/screenshots/17`–`23`。
+8. **1.7.0-preview 设置回归（2026-12-30，同一账号 B，Pro 使用中）**：主设置页显示「选择老师」——初级教师（免费）/ 高级教师（使用中）、当前：高级教师、高级设置入口；不显示 tokens/请求/Base URL/Key/兑换码。高级设置显示高级教师用量（8,930 输入 / 4,610 输出 / 3,840 缓存 / 5 请求）、有效期、自定义老师与 Base URL 等；返回可回主设置。点初级教师 → 初级使用中、高级已开通、当前初级教师；点高级教师 → 恢复使用中、当前高级教师；DB 用量保持 8,930/4,610/3,840/5（切换无模型请求）。入口小字为「高级教师 · 经发布者代理（内测）」，抽屉底部为「当前：高级教师」。截图见 `docs/screenshots/17`、`18`、`24`–`26`。
 
 证据（仓库外）：`F:\Study\qingxue-work\free-llm\`：`android-1.5.0-preview-settings-pro-signedout.png`、`...-loggedin-inactive.png`、`android-1.5.0-preview-pro-redeemed.png`、`android-1.5.0-preview-settings-pro-usage.png`、`android-1.5.0-preview-pro-stopped.png`、`android-1.5.0-preview-pro-reenabled.png`、`pro-session2-progress.png`、`pro-session2-feedback.png`、`android-1.5.0-preview-chat-avatar.png`、`pro-backend-smoke.json`。
 

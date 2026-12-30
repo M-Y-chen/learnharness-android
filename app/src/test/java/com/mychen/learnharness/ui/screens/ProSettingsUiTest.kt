@@ -1,6 +1,7 @@
 package com.mychen.learnharness.ui.screens
 
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -30,8 +31,9 @@ class ProSettingsUiTest {
 
     private var stopClicks = 0
     private var useClicks = 0
+    private var freeClicks = 0
 
-    private fun setSettings(active: Boolean, usingPro: Boolean) {
+    private fun setSettings(active: Boolean, usingPro: Boolean, enterAdvanced: Boolean = true) {
         val settings = if (usingPro) {
             ProTier.settings("https://proj.supabase.co", 1L)
         } else {
@@ -72,10 +74,15 @@ class ProSettingsUiTest {
                     onRedeemPro = {},
                     onUsePro = { useClicks++ },
                     onStopPro = { stopClicks++ },
+                    onUseFree = { freeClicks++ },
                 )
             }
         }
         composeRule.waitForIdle()
+        if (enterAdvanced) {
+            composeRule.onNodeWithTag("settings_open_advanced").performScrollTo().performClick()
+            composeRule.waitForIdle()
+        }
     }
 
     @Test
@@ -86,10 +93,10 @@ class ProSettingsUiTest {
         composeRule.onNodeWithTag("pro_usage_input").assertExists()
         composeRule.onNodeWithTag("pro_stop").performClick()
         composeRule.runOnIdle { assertEquals(1, stopClicks) }
-        composeRule.onNodeWithText("理阶 Pro（发布者代理）").assertExists()
+        composeRule.onNodeWithText("高级教师（发布者代理）").assertExists()
         composeRule.onNodeWithTag("settings_api_key").assertDoesNotExist()
         composeRule.onNodeWithTag("settings_pro_api_note").performScrollTo().assertExists()
-        composeRule.onNodeWithText("Pro 凭证由账号管理，无需填写 API Key", substring = true).assertExists()
+        composeRule.onNodeWithText("高级教师凭证由账号管理，无需填写 API Key", substring = true).assertExists()
     }
 
     @Test
@@ -100,5 +107,52 @@ class ProSettingsUiTest {
         composeRule.onNodeWithTag("pro_use").performClick()
         composeRule.runOnIdle { assertEquals(1, useClicks) }
         composeRule.onNodeWithTag("pro_stop").assertDoesNotExist()
+    }
+
+    @Test
+    fun `main settings shows friendly teacher choices and hides pro usage and connection details`() {
+        setSettings(active = true, usingPro = true, enterAdvanced = false)
+
+        composeRule.onNodeWithText("选择老师").assertExists()
+        composeRule.onNodeWithText("当前：高级教师").assertExists()
+        composeRule.onNodeWithTag("settings_teacher_advanced").assertIsSelected()
+        composeRule.onNodeWithTag("settings_teacher_basic").assertExists()
+        composeRule.onNodeWithTag("settings_open_advanced").performScrollTo().assertExists()
+
+        // 高级教师用量、兑换码、Base URL、API Key 等只在高级设置里出现。
+        composeRule.onNodeWithTag("pro_section").assertDoesNotExist()
+        composeRule.onNodeWithTag("pro_usage_input").assertDoesNotExist()
+        composeRule.onNodeWithText("输入 tokens").assertDoesNotExist()
+        composeRule.onNodeWithTag("settings_base_url").assertDoesNotExist()
+        composeRule.onNodeWithTag("settings_api_key").assertDoesNotExist()
+    }
+
+    @Test
+    fun `tapping basic teacher from pro asks to switch to free`() {
+        setSettings(active = true, usingPro = true, enterAdvanced = false)
+
+        composeRule.onNodeWithTag("settings_teacher_basic").performScrollTo().performClick()
+        composeRule.runOnIdle { assertEquals(1, freeClicks) }
+    }
+
+    @Test
+    fun `tapping inactive advanced teacher opens advanced setup to activate`() {
+        setSettings(active = false, usingPro = false, enterAdvanced = false)
+
+        composeRule.onNodeWithTag("settings_teacher_advanced").performScrollTo().performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("settings_advanced_back").assertExists()
+        composeRule.onNodeWithTag("pro_section").assertExists()
+    }
+
+    @Test
+    fun `advanced settings back button returns to friendly teacher choices`() {
+        setSettings(active = true, usingPro = true, enterAdvanced = true)
+
+        composeRule.onNodeWithTag("settings_advanced_back").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithText("选择老师").assertExists()
+        composeRule.onNodeWithText("当前：高级教师").assertExists()
+        composeRule.onNodeWithTag("pro_section").assertDoesNotExist()
     }
 }

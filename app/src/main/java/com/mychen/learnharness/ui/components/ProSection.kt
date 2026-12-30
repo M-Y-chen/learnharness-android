@@ -40,7 +40,7 @@ import java.time.ZoneId
 import java.util.Locale
 
 /**
- * 设置页「理阶 Pro」区域：账号状态、有效期、月度额度、兑换码开通与启用/切回原设置。
+ * 设置页「高级设置」里的「高级教师（理阶 Pro）」区域：账号状态、有效期、月度额度、兑换码开通与启用/切回原设置。
  *
  * 支付尚未接入；内测期用兑换码开通。Pro 请求经发布者代理转发给 DeepSeek deepseek-v4-pro，
  * 代理记录 token 用量用于额度统计，不保存对话正文。
@@ -78,7 +78,7 @@ internal fun ProSection(
         Column(modifier = Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    text = "理阶 Pro",
+                    text = "高级教师",
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.SemiBold,
                     color = colors.onSurface,
@@ -131,7 +131,7 @@ internal fun ProSection(
             when {
                 !proState.available -> {
                     Text(
-                        text = "账号服务未配置，暂时无法开通理阶 Pro；本地学习、免费体验与自带 Key 不受影响。",
+                        text = "账号服务未配置，暂时无法开通高级教师；本地学习、初级教师与自定义老师不受影响。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -139,14 +139,14 @@ internal fun ProSection(
 
                 !proState.signedIn -> {
                     Text(
-                        text = "Pro 按账号开通：登录后可用兑换码开通（支付接入前为内测）。免费体验与自带 Key 不受影响。",
+                        text = "高级教师按账号开通：登录后可用兑换码开通（内测中）。初级教师与自定义老师不受影响。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
                     if (usingPro) {
                         Spacer(Modifier.height(8.dp))
                         Text(
-                            text = "当前模型设置仍指向 Pro；若本机凭证仍有效可继续使用。登录后可查看额度或重新获取凭证。",
+                        text = "当前模型设置仍指向高级教师；若本机凭证仍有效可继续使用。登录后可查看额度或重新获取凭证。",
                             style = MaterialTheme.typography.bodySmall,
                             color = colors.onSurfaceVariant,
                         )
@@ -173,7 +173,7 @@ internal fun ProSection(
 
                 else -> {
                     Text(
-                        text = "Pro 使用 deepseek-v4-pro（发布者代理转发至 DeepSeek），按 30 天周期限额；请求仅记录 token 用量用于额度统计，不保存对话正文。",
+                        text = "高级教师（理阶 Pro）使用 deepseek-v4-pro（发布者代理转发至 DeepSeek），按 30 天周期限额；请求仅记录 token 用量用于额度统计，不保存对话正文。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -226,7 +226,7 @@ internal fun ProSection(
                         if (usingPro) {
                             if (proState.hasLocalToken) {
                                 Text(
-                                    text = "当前模型：deepseek-v4-pro（理阶 Pro）。",
+                                    text = "当前模型：deepseek-v4-pro（高级教师）。",
                                     modifier = Modifier.testTag("pro_using"),
                                     style = MaterialTheme.typography.bodySmall,
                                     fontWeight = FontWeight.SemiBold,
@@ -237,11 +237,11 @@ internal fun ProSection(
                                     enabled = !proState.busy,
                                     modifier = Modifier.testTag("pro_reissue"),
                                 ) {
-                                    Text("凭证失效？重新获取 Pro 凭证")
+                                    Text("凭证失效？重新获取高级教师凭证")
                                 }
                             } else {
                                 Text(
-                                    text = "当前模型设置指向 Pro，但本机还没有 Pro 凭证（可能来自设置同步或旧数据）。请先获取凭证，或切回原设置。",
+                                    text = "当前模型设置指向高级教师，但本机还没有高级教师凭证（可能来自设置同步或旧数据）。请先获取凭证，或切回原设置。",
                                     modifier = Modifier.testTag("pro_missing_token"),
                                     style = MaterialTheme.typography.bodySmall,
                                     color = colors.error,
@@ -253,7 +253,7 @@ internal fun ProSection(
                                     modifier = Modifier.fillMaxWidth().testTag("pro_use"),
                                     shape = RoundedCornerShape(12.dp),
                                 ) {
-                                    Text(if (proState.busy) "处理中…" else "获取 Pro 凭证并启用")
+                                    Text(if (proState.busy) "处理中…" else "获取高级教师凭证并启用")
                                 }
                             }
                             Spacer(Modifier.height(8.dp))
@@ -271,14 +271,14 @@ internal fun ProSection(
                                 modifier = Modifier.fillMaxWidth().testTag("pro_use"),
                                 shape = RoundedCornerShape(12.dp),
                             ) {
-                                Text(if (proState.busy) "处理中…" else "使用 Pro 模型")
+                                Text(if (proState.busy) "处理中…" else "使用高级教师")
                             }
                         }
                     } else {
                         if (usingPro) {
                             Spacer(Modifier.height(8.dp))
                             Text(
-                                text = "Pro 已到期或未开通，但当前模型设置仍指向 Pro；请切回原设置，或重新兑换后再使用。",
+                                text = "高级教师已到期或未开通，但当前模型设置仍指向高级教师；请切回原设置，或重新兑换后再使用。",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = colors.error,
                             )
@@ -311,7 +311,7 @@ internal fun ProSection(
                             value = code,
                             onValueChange = { input -> code = input.uppercase(Locale.ROOT).take(40) },
                             modifier = Modifier.fillMaxWidth().testTag("pro_code_input"),
-                            label = { Text("Pro 兑换码") },
+                            label = { Text("高级教师兑换码") },
                             placeholder = { Text("LJPRO-XXXX-XXXX-XXXX") },
                             singleLine = true,
                             shape = RoundedCornerShape(14.dp),
@@ -333,7 +333,7 @@ internal fun ProSection(
                             modifier = Modifier.fillMaxWidth().testTag("pro_redeem"),
                             shape = RoundedCornerShape(12.dp),
                         ) {
-                            Text(if (proState.busy) "处理中…" else "兑换并启用 Pro")
+                            Text(if (proState.busy) "处理中…" else "兑换并启用高级教师")
                         }
                     }
                 }
@@ -342,7 +342,7 @@ internal fun ProSection(
             if (proState.active || proState.signedIn) {
                 Spacer(Modifier.height(10.dp))
                 Text(
-                    text = "说明：Pro 为发布者托管的付费模型服务；内测期以兑换码开通，支付（应用商店订阅/内购）尚未接入。免费体验与自带 Key 始终保留。",
+                    text = "说明：高级教师为发布者托管的付费模型服务；内测期以兑换码开通，支付（应用商店订阅/内购）尚未接入。初级教师与自定义老师始终保留。",
                     style = MaterialTheme.typography.labelSmall,
                     color = colors.onSurfaceVariant,
                 )

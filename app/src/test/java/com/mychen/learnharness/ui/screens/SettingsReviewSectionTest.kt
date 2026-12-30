@@ -131,7 +131,9 @@ class SettingsReviewSectionTest {
         // 权限分组使用同一套组件
         composeRule.onNodeWithTag("review_permissions").performScrollTo().assertExists()
         composeRule.onNodeWithText("系统通知与权限").assertExists()
-        // 旧的模型设置保存按钮仍在，互不影响
+        // 模型设置保存按钮仍在高级设置里，与复习分组互不影响
+        composeRule.onNodeWithTag("settings_open_advanced").performScrollTo().performClick()
+        composeRule.waitForIdle()
         composeRule.onNodeWithTag("settings_save").performScrollTo().assertExists()
     }
 
@@ -286,7 +288,9 @@ class SettingsReviewSectionTest {
         composeRule.onNodeWithTag("review_perm_exact_hint").assertTextContains("应用内复习与自评不受影响", substring = true)
         composeRule.onNodeWithTag("review_perm_exact_action").assertExists()
         composeRule.onNodeWithTag("review_perm_test_notification").assertDoesNotExist()
-        // 原有模型设置保存仍可用（未被新分组影响）
+        // 原有模型设置保存仍可用（在高级设置里，未被新分组影响）
+        composeRule.onNodeWithTag("settings_open_advanced").performScrollTo().performClick()
+        composeRule.waitForIdle()
         composeRule.onNodeWithTag("settings_save").performScrollTo().assertExists()
     }
 }

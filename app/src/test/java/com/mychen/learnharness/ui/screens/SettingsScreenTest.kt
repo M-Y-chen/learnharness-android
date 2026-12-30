@@ -4,6 +4,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithTag
@@ -14,6 +15,7 @@ import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTextReplacement
 import com.mychen.learnharness.data.model.ModelSettings
+import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.network.ConnectionTestResult
 import com.mychen.learnharness.ui.ConnectionTestState
@@ -42,6 +44,7 @@ class SettingsScreenTest {
         initial: ModelSettings = ModelSettings(apiKey = "sk-old"),
         initialState: ConnectionTestState = ConnectionTestState.Idle,
         saveResult: Boolean = true,
+        enterAdvanced: Boolean = false,
     ) {
         val settingsState = mutableStateOf(initial)
         val connectionState = mutableStateOf(initialState)
@@ -64,6 +67,11 @@ class SettingsScreenTest {
                 )
             }
         }
+        composeRule.waitForIdle()
+        if (enterAdvanced) {
+            composeRule.onNodeWithTag("settings_open_advanced").performScrollTo().performClick()
+            composeRule.waitForIdle()
+        }
     }
 
     private fun fieldText(tag: String): String =
@@ -74,24 +82,25 @@ class SettingsScreenTest {
     // -----------------------------------------------------------------------
 
     @Test
-    fun `shows model form about attribution privacy and clear data entry`() {
+    fun `shows teacher choices about attribution privacy and clear data entry on main settings`() {
         setSettings()
 
         composeRule.onNodeWithText("设置").assertExists()
-        composeRule.onNodeWithText("模型服务").assertExists()
-        composeRule.onNodeWithText("DeepSeek").assertExists()
-        composeRule.onNodeWithTag("settings_base_url").performScrollTo().assertExists()
-
-        assertEquals("https://api.deepseek.com", fieldText("settings_base_url"))
-        assertEquals("deepseek-chat", fieldText("settings_model"))
-        // API Key 默认以密码样式显示（6 个字符 → 6 个掩码点）
-        assertEquals("••••••", fieldText("settings_api_key"))
-        composeRule.onNodeWithText("测试连接").assertExists()
-        composeRule.onNodeWithText("保存设置").assertExists()
+        composeRule.onNodeWithText("选择老师").assertExists()
+        composeRule.onNodeWithText("初级教师").assertExists()
+        composeRule.onNodeWithText("高级教师").performScrollTo().assertExists()
+        composeRule.onNodeWithText("当前：自定义老师").assertExists()
+        composeRule.onNodeWithText("高级设置").performScrollTo().assertExists()
+        // 模型技术配置与高级教师用量不在主设置页展示。
+        composeRule.onNodeWithTag("settings_base_url").assertDoesNotExist()
+        composeRule.onNodeWithTag("settings_api_key").assertDoesNotExist()
+        composeRule.onNodeWithTag("pro_section").assertDoesNotExist()
+        composeRule.onNodeWithText("输入 tokens").assertDoesNotExist()
+        composeRule.onNodeWithText("Base URL").assertDoesNotExist()
 
         // 关于：显示名、版本、原创品牌/图标声明、非官方社区二创声明、本项目/上游源码、技术标识、AGPL 与隐私说明
         composeRule.onNodeWithText("理阶").assertExists()
-        composeRule.onNodeWithText("版本 1.6.0-preview（7）").performScrollTo().assertExists()
+        composeRule.onNodeWithText("版本 1.7.0-preview（8）").performScrollTo().assertExists()
         composeRule.onNodeWithText("非官方社区中文二创版", substring = true).assertExists()
         composeRule.onNodeWithText("LearnHarness（AGPL-3.0）", substring = true).assertExists()
         composeRule.onNodeWithText("与上游项目没有隶属关系，也未获得其背书", substring = true).assertExists()
@@ -115,7 +124,7 @@ class SettingsScreenTest {
 
     @Test
     fun `api key visibility can be toggled`() {
-        setSettings()
+        setSettings(enterAdvanced = true)
         composeRule.onNodeWithTag("settings_api_key").performScrollTo()
 
         composeRule.onNodeWithTag("settings_toggle_key").performClick()
@@ -129,8 +138,25 @@ class SettingsScreenTest {
     }
 
     @Test
+    fun `free tier is shown as the primary teacher without technical details`() {
+        setSettings(
+            initial = ModelSettings(
+                provider = ProviderPreset.CUSTOM,
+                baseUrl = FreeTier.baseUrl("https://proj.supabase.co", "1234567890abcdef"),
+                model = FreeTier.MODEL,
+                apiKey = "",
+                savedAt = 1L,
+            ),
+        )
+
+        composeRule.onNodeWithText("当前：初级教师").assertExists()
+        composeRule.onNodeWithTag("settings_teacher_basic").assertIsSelected()
+        composeRule.onNodeWithTag("settings_base_url").assertDoesNotExist()
+    }
+
+    @Test
     fun `selecting a preset fills base url and model suggestions remain editable`() {
-        setSettings()
+        setSettings(enterAdvanced = true)
 
         composeRule.onNodeWithTag("settings_provider").performScrollTo().performClick()
         composeRule.onNodeWithText("OpenAI").performClick()
@@ -157,6 +183,7 @@ class SettingsScreenTest {
     fun `save validates required fields and normalizes values`() {
         setSettings(
             initial = ModelSettings(provider = ProviderPreset.DEEPSEEK, baseUrl = "", model = "", apiKey = ""),
+            enterAdvanced = true,
         )
 
         // 空表单：三个字段都报错，不调用保存
@@ -195,7 +222,7 @@ class SettingsScreenTest {
 
     @Test
     fun `custom provider allows saving without api key`() {
-        setSettings()
+        setSettings(enterAdvanced = true)
 
         composeRule.onNodeWithTag("settings_provider").performScrollTo().performClick()
         composeRule.onNodeWithText("自定义").performClick()
@@ -219,7 +246,7 @@ class SettingsScreenTest {
 
     @Test
     fun `test connection shows model count names success and failure with http status`() {
-        setSettings()
+        setSettings(enterAdvanced = true)
 
         nextTestState = ConnectionTestState.Success(
             ConnectionTestResult(
@@ -241,7 +268,7 @@ class SettingsScreenTest {
         composeRule.onNodeWithText("deepseek-chat、deepseek-reasoner、deepseek-coder").assertExists()
 
         nextTestState = ConnectionTestState.Failure(
-            "API Key 无效或未授权（HTTP 401），请到「设置」检查 API Key。 服务端信息：invalid key",
+            "API Key 无效或未授权（HTTP 401），请到「设置 → 高级设置」检查 API Key。 服务端信息：invalid key",
             httpStatus = 401,
         )
         composeRule.onNodeWithTag("settings_test").performScrollTo().performClick()
@@ -268,7 +295,7 @@ class SettingsScreenTest {
 
     @Test
     fun `loading state disables test button and shows progress text`() {
-        setSettings(initialState = ConnectionTestState.Loading)
+        setSettings(initialState = ConnectionTestState.Loading, enterAdvanced = true)
 
         composeRule.onNodeWithTag("settings_test").performScrollTo().assertIsNotEnabled()
         composeRule.onNodeWithText("测试中…").performScrollTo().assertExists()
@@ -310,12 +337,15 @@ class SettingsScreenTest {
 
     @Test
     fun `deepseek asr key is optional masked and saved separately from model key`() {
-        setSettings(initial = ModelSettings(apiKey = "sk-old", deepseekAsrKey = "sk-asr"))
+        setSettings(
+            initial = ModelSettings(apiKey = "sk-old", deepseekAsrKey = "sk-asr"),
+            enterAdvanced = true,
+        )
 
         composeRule.onNodeWithText("DeepSeek 语音识别（可选）").performScrollTo().assertExists()
         composeRule.onNodeWithText("DeepSeek 语音识别 Key").assertExists()
-        // 页面上两处说明“按量计费”：ASR 设置说明 + 隐私说明
-        composeRule.onAllNodesWithText("按量计费", substring = true).assertCountEquals(2)
+        // 高级设置页只有 ASR 设置说明提到“按量计费”；隐私说明在主设置页，不在当前页。
+        composeRule.onAllNodesWithText("按量计费", substring = true).assertCountEquals(1)
         composeRule.onNodeWithText("当前模型服务为 DeepSeek 时直接复用上方 API Key", substring = true).assertExists()
 
         // 独立语音 Key 同样默认掩码显示

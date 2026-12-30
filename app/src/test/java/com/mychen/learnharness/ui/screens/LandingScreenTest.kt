@@ -102,20 +102,24 @@ class LandingScreenTest {
     @Test
     fun `free and pro disclosures are shown in the plan hint`() {
         setLanding(configured = true, usingFreeTier = true)
-        composeRule.onNodeWithText("免费体验 · 智谱 GLM（经发布者代理，每日限额）").assertExists()
+        composeRule.onNodeWithText("初级教师 · 免费体验（经发布者代理，每日限额）").assertExists()
+        // 入口只显示易懂的老师名称，不展示底层模型细节（在设置 → 高级设置里）。
+        composeRule.onNodeWithText("智谱", substring = true).assertDoesNotExist()
     }
 
     @Test
     fun `pro disclosure replaces free disclosure`() {
         setLanding(configured = true, usingFreeTier = true, usingProTier = true)
-        composeRule.onNodeWithText("理阶 Pro · deepseek-v4-pro（经发布者代理）").assertExists()
-        composeRule.onNodeWithText("免费体验 · 智谱 GLM（经发布者代理，每日限额）").assertDoesNotExist()
+        composeRule.onNodeWithText("高级教师 · 经发布者代理（内测）").assertExists()
+        composeRule.onNodeWithText("初级教师 · 免费体验（经发布者代理，每日限额）").assertDoesNotExist()
+        composeRule.onNodeWithText("deepseek-v4-pro", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithText("理阶 Pro", substring = true).assertDoesNotExist()
     }
 
     @Test
     fun `own model is disclosed when neither free nor pro`() {
         setLanding(configured = true, currentModel = "deepseek-chat")
-        composeRule.onNodeWithText("当前模型：deepseek-chat").assertExists()
+        composeRule.onNodeWithText("自定义老师 · deepseek-chat").assertExists()
     }
 
     @Test

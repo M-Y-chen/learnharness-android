@@ -2,6 +2,7 @@ package com.mychen.learnharness.account
 
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.data.store.InMemoryProStore
+import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.domain.ProviderPreset
 import kotlinx.coroutines.CoroutineScope
@@ -215,6 +216,53 @@ class ProManagerTest {
         assertEquals(byok, store.fallbackSettings())
         assertNotNull(manager.state.value.notice)
         assertTrue(manager.state.value.notice!!.contains("已切回原设置"))
+    }
+
+    @Test
+    fun `use free switches to basic teacher and keeps pro entitlement credentials and fallback`() {
+        val auth = FakeAuth(signedIn = true)
+        val service = FakeService()
+        val store = InMemoryProStore(initialToken = "ljpro_keep", initialFallback = byok)
+        val applied = mutableListOf<ModelSettings>()
+        val proSettings = ProTier.settings(config.normalizedUrl, 500L)
+        val manager = manager(service, store, auth, { proSettings }, applied)
+
+        manager.useFree()
+
+        val next = applied.last()
+        assertTrue("应切换为免费体验", FreeTier.isFree(next))
+        assertEquals(FreeTier.MODEL, next.model)
+        assertEquals(ProviderPreset.CUSTOM, next.provider)
+        assertEquals("", next.apiKey)
+        // 更新时间戳，避免云同步用旧时间覆盖
+        assertEquals(999L, next.savedAt)
+        // 高级教师权益/凭证/回退快照保留
+        assertEquals("ljpro_keep", store.token())
+        assertEquals(byok, store.fallbackSettings())
+        assertTrue(manager.state.value.notice!!.contains("已切换到初级教师"))
+        assertNull(manager.state.value.error)
+        // useFree 不做网络请求
+        assertEquals(0, service.redeemCalls + service.issueCalls)
+    }
+
+    @Test
+    fun `use free is no-op when already using free tier`() {
+        val auth = FakeAuth(signedIn = false)
+        val service = FakeService()
+        val store = InMemoryProStore()
+        val applied = mutableListOf<ModelSettings>()
+        val free = ModelSettings(
+            provider = ProviderPreset.CUSTOM,
+            baseUrl = FreeTier.baseUrl(config.normalizedUrl, "1234567890abcdef"),
+            model = FreeTier.MODEL,
+            apiKey = "",
+            savedAt = 1L,
+        )
+        val manager = manager(service, store, auth, { free }, applied)
+
+        manager.useFree()
+
+        assertTrue("已是初级教师时不重复写入", applied.isEmpty())
     }
 
     @Test

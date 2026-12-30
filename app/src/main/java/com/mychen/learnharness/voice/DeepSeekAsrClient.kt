@@ -63,7 +63,7 @@ object AsrErrors {
         val summary = ApiErrors.extractServerMessage(body)
         val prefix = when (status) {
             400 -> "音频无效或格式不受支持（HTTP 400），请重新录音后再试。"
-            401, 403 -> "DeepSeek 语音识别 Key 无效或没有权限（HTTP $status），请到「设置」检查语音识别 Key。"
+            401, 403 -> "DeepSeek 语音识别 Key 无效或没有权限（HTTP $status），请到「设置 → 高级设置」检查语音识别 Key。"
             402 -> "DeepSeek 账户余额不足（HTTP 402），请充值后重试。"
             404 -> "语音识别接口不存在（HTTP 404），请检查语音服务地址后重试。"
             408 -> "DeepSeek 语音识别处理超时（HTTP 408），请稍后重试。"

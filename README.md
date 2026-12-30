@@ -2,15 +2,15 @@
 
 > 一步一步，把知识真正学会。
 
-> **1.6.0-preview（未正式发布，versionCode 7）**：**对话优先入口**——启动后只有「你想学什么？」和对话框；发送后先通过第一次对话确认目标与基础，再开始摸底；原来的底部「学习 / 要点 / 复习 / 设置」收进左上角隐藏菜单（新的学习 / 历史对话 / 知识要点 / 复习 / 开始练习 / 本次学习选项 / 设置）；**题卡与输入栏在画面中对称居中**。1.5.0-preview 的临时品牌「理阶」、原创「阶光」图标与发布者托管的 **理阶 Pro（DeepSeek `deepseek-v4-pro`）** 内测保留（需登录账号；支付尚未接入，当前用兑换码开通）。最近正式发布仍为 **1.3.0**。完整说明见 [docs/PREVIEW_1.6.0.md](docs/PREVIEW_1.6.0.md)、[docs/PREVIEW_1.5.0.md](docs/PREVIEW_1.5.0.md) 与 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。
+> **1.7.0-preview（未正式发布，versionCode 8）**：设置更简单——模型服务改成具象的 **「初级教师（免费体验）/ 高级教师（理阶 Pro）」**，入口与菜单只显示老师名称；**输入输出 tokens、请求次数、兑换码、Base URL、API Key、语音 Key、连接测试与细节说明全部收进「设置 → 高级设置」**，普通使用无需打开。1.6.0-preview 的**对话优先入口**（启动只有「你想学什么？」+ 对话框、首轮对话确认目标后再摸底）、隐藏菜单与题卡居中保留；临时品牌「理阶」、原创「阶光」图标、发布者托管的 **理阶 Pro（DeepSeek `deepseek-v4-pro`）** 内测保留（需登录账号；支付尚未接入，当前用兑换码开通）。最近正式发布仍为 **1.3.0**。完整说明见 [docs/PREVIEW_1.7.0.md](docs/PREVIEW_1.7.0.md)、[docs/PREVIEW_1.6.0.md](docs/PREVIEW_1.6.0.md)、[docs/PREVIEW_1.5.0.md](docs/PREVIEW_1.5.0.md) 与 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。
 >
-> 本 README 顶部、入口/会话/导航与 Pro 相关说明已更新到 1.6.0-preview；其余章节的部分措辞仍是 1.3.0 发布时的历史描述（例如旧首页布局、旧品牌/图标），入口、导航、会话布局与 Pro 以顶部说明和 `docs/PREVIEW_1.6.0.md`、`docs/PRO_ANDROID.md` 为准。
+> 本 README 顶部、入口/会话/导航、设置分层与 Pro 相关说明已更新到 1.7.0-preview；其余章节的部分措辞仍是 1.3.0 发布时的历史描述（例如旧首页布局、旧品牌/图标），入口、导航、会话布局、老师选择与 Pro 以顶部说明和 `docs/PREVIEW_1.7.0.md`、`docs/PREVIEW_1.6.0.md`、`docs/PRO_ANDROID.md` 为准。
 
 「理阶」是一个**本地优先、无遥测**的安卓学习应用：**新安装默认启用发布者提供的「免费体验」模型（智谱 GLM-4.5-Flash，无需填写 API Key；经发布者 Supabase 代理转发，按设备/IP/全局每日限额）**；登录账号后可用兑换码开通 **理阶 Pro（DeepSeek `deepseek-v4-pro`，经发布者 Pro 代理，按账号 30 天周期限额；内测中，支付未接入）**；也可配置自己的 OpenAI 兼容模型服务（DeepSeek、通义千问、Kimi、智谱 GLM、硅基流动、OpenAI 或任意自定义端点）。进入后先说出想学的内容，通过第一次对话确认目标与基础，AI 教练再摸底、制定学习计划、分步讲解、用**原生题卡**检查理解、给出反馈，并在课程节点自动整理**知识要点**。以往的学习对话与复习收在左上角隐藏菜单；也可以基于已学要点或自定义主题进行**练习**；支持按知识点配置**出题设置**（题量与难度），并按 **FSRS-6** 排期进行**复习**（日历/时钟、本地通知提醒、`.ics` 导出）；还可选开启**应用内 DeepSeek 云端语音输入**、**自建 Supabase 账号云同步**（复习队列与出题设置随账号跨端同步）、**跨端只读云端会话**与**端到端加密 API Key 保险库**。
 
 - **显示名**：理阶（**临时品牌**；正式商用前需做 9/41/42/38 类商标检索/注册，若冲突再调整；应用 label、加载页、入口页、关于页与 `.ics` 分享文案统一使用）。`LearnHarness` 只在「关于」与文档中作为上游事实性署名。
 - **官网**：<https://m-y-chen.github.io/>（产品介绍、界面预览、下载与账号注册/登录；与 App 账号互通）。**官网尚未同步「理阶」品牌与 Pro，仍为旧品牌页面。**
-- **版本**：`1.6.0-preview`（versionCode 7；**未正式发布**；最近正式发布为 `1.3.0` / versionCode 4；v1.2.0 为 versionCode 3，v1.1.0 为 versionCode 2）
+- **版本**：`1.7.0-preview`（versionCode 8；**未正式发布**；最近正式发布为 `1.3.0` / versionCode 4；v1.2.0 为 versionCode 3，v1.1.0 为 versionCode 2）
 - **应用标识**：`com.mychen.qingxue`（applicationId；保留既有 v1.1.0/v1.2.0 安装/数据，1.3.0 在同一 applicationId 上覆盖升级，并与 v1.0.0 独立共存）；namespace / 代码包保留 `com.mychen.learnharness`（内部标识）
 - **系统要求**：Android 8.0+（minSdk 26）；compileSdk / targetSdk 36
 - **许可**：GNU AGPL-3.0（见 [LICENSE](LICENSE)）
@@ -27,6 +27,8 @@
 >
 > **1.3.0 新增**：默认「免费体验」模型（无需登录、无需填写 API Key；智谱 GLM-4.5-Flash，经发布者 Supabase Edge Function 代理转发）；每设备 50 次 / 每 IP 150 次 / 全局 1000 次模型请求/天（北京时间；可在服务端调整），超额返回 429 并提示改用自带 Key；代理不保存对话正文；首页提示与设置页隐私说明已更新；已有自己的服务商/Key 不受影响。详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。
 >
+> **1.7.0-preview 新增（未正式发布）**：设置首页改为「选择老师」——初级教师（免费体验）/ 高级教师（Pro），带「高级设置」子页；高级教师开通/用量/兑换码与自定义老师（Base URL、模型、API Key、语音 Key、连接测试）全部移入高级设置；入口/菜单只显示老师名称，不显示底层模型名；新增明确的「切到初级教师」动作（保留高级教师权益），点高级教师时未开通则进入高级设置。详见 [docs/PREVIEW_1.7.0.md](docs/PREVIEW_1.7.0.md)。
+>
 > **1.6.0-preview 新增（未正式发布）**：对话优先入口（启动只见「你想学什么？」+ 对话框；发送后首条用户消息即用户原话，首轮只确认/澄清目标与基础，回复后才开始摸底）；移除底部导航，改为左上角隐藏抽屉（新的学习 / 历史对话 / 知识要点 / 复习 / 开始练习 / 本次学习选项 / 设置）；题卡、助手正文与输入栏放入对称居中内容列（最大 720dp）；原「参考已学要点」「本次出题设置」收进「本次学习选项」，练习收进「开始练习」。Pro 后端/额度、免费体验、自带 Key、账号同步协议不变。详见 [docs/PREVIEW_1.6.0.md](docs/PREVIEW_1.6.0.md)。
 >
 > **1.5.0-preview 新增（未正式发布）**：临时品牌「理阶」+ 原创「阶光」图标；首页简洁版（去大 Logo/slogan/账号入口/空状态，出题设置与最近会话后置，模式切换缩小）；理阶 Pro 内测（账号 + 兑换码，DeepSeek `deepseek-v4-pro`，发布者托管代理，独立 Pro 凭证与回退快照，限额与隐私说明）。详见 [docs/PREVIEW_1.5.0.md](docs/PREVIEW_1.5.0.md)、[docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。
@@ -39,11 +41,11 @@
 
 ### 0. 免费体验（默认启用）与理阶 Pro（内测）
 
-> 1.6.0-preview 更新：模型披露移到新入口对话框下方一行小字（并同步显示在隐藏菜单底部）：免费体验为「免费体验 · 智谱 GLM（经发布者代理，每日限额）」，理阶 Pro 为「理阶 Pro · deepseek-v4-pro（经发布者代理）」，自带模型显示当前模型名。Pro 的开通、额度、切回与隐私边界见 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。以下为免费体验的详细说明（1.3.0 起沿用，限额未变）。
+> 1.7.0-preview 更新：普通用户只需在「设置 → 选择老师」里选「初级教师（免费体验）」或「高级教师（理阶 Pro）」；入口对话框下方一行小字与隐藏菜单底部只显示老师名称（「初级教师 · 免费体验（经发布者代理，每日限额）」「高级教师 · 经发布者代理（内测）」「自定义老师 · 模型名」），不再展示底层模型名。tokens、请求次数、Base URL、Key 与详细说明统一在「设置 → 高级设置」。Pro 的开通、额度、切回与隐私边界见 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。以下为免费体验的详细说明（1.3.0 起沿用，限额未变）。
 
 - **何时启用**：新安装 / 从未保存过设置（`savedAt == 0`）且安装包构建时包含发布者 Supabase 项目 URL → 首次启动自动写入「免费体验」配置：服务商 `CUSTOM`、Base URL 为带随机安装 ID 的发布者代理地址、模型 `glm-4.5-flash`、API Key 为空。无需登录、无需填写 Key；首页提示「免费体验已启用（智谱 GLM，经发布者代理）· 每日有限额；可在设置中改用你自己的 Key。」
 - **已有配置不覆盖**：用户已保存的服务商、Key、自定义端点均保持原样；想改用免费体验可先「清空本地数据」再重新启动，或继续使用自己的 Key。
-- **用户可见**：设置页服务商显示「免费体验（发布者代理）」，API Key 占位提示「免费体验无需填写 API Key（由发布者代理）」；仍可正常切换到 DeepSeek/通义/Kimi/智谱/OpenAI/自定义等服务商并填写自己的 Key。
+- **用户可见**：设置首页显示为「初级教师」（免费）；高级设置里服务商显示「初级教师（免费体验）」，API Key 占位提示「免费体验无需填写 API Key（由发布者代理）」；仍可正常切换到 DeepSeek/通义/Kimi/智谱/OpenAI/自定义等服务商并填写自己的 Key。
 - **限额**：每设备 50 次 / 每 IP 150 次 / 全局 1000 次模型请求/天（北京时间；服务端可调）；一次工具循环内的每次模型请求都计数；超额时返回 429，界面会展示服务端提示「今日免费体验额度已用完…请在设置中配置自己的 API Key」。
 - **数据边界**：免费体验的请求经发布者 Supabase Edge Function `free-llm` 转发给智谱 GLM；代理不保存对话正文，但上游会收到完整上下文；不要发送敏感信息。入口/菜单与设置页隐私说明已明确告知。
 - **不承诺 SLA**：上游模型、限额与可用性由发布者与智谱政策决定；免费模型的质量/工具遵循度弱于顶级付费模型；额度用尽或不可用时可改用自己的 Key。实现与限制详见 [docs/FREE_TIER.md](docs/FREE_TIER.md)。
@@ -133,12 +135,15 @@
 
 ### 8. 设置与关于（菜单 → 设置）
 
-- **免费体验（默认）**：新安装显示「免费体验（发布者代理）」，API Key 可留空；顶部说明写明请求经发布者代理转发给智谱、每日限额且代理不保存对话正文；可在服务商下拉中选择其他预设/自定义并填写自己的 Key 覆盖。切回自己的服务商后，入口/菜单的免费体验提示消失。
-- 模型服务预设：**DeepSeek、通义千问、Kimi / 月之暗面、智谱 GLM、硅基流动、OpenAI、自定义**；选择后自动填 Base URL 与常用模型建议（建议模型可点击填入，模型名可手动编辑）。
-- Base URL、模型名、API Key（默认密码掩码，可切换显示/隐藏）。
-- **DeepSeek 语音识别（可选）**：独立「DeepSeek 语音识别 Key」输入框（同样默认掩码、可切换显示/隐藏）；说明「云端识别、录音会上传 DeepSeek、按量计费、不配置可用系统输入法语音；当前模型为 DeepSeek 时复用上方 API Key」。页面明确不提供本地识别、不自动替代系统输入法。
-- 「测试连接」：`GET {base}/models`，有 Key 带 `Authorization: Bearer`，无 Key 不带；成功显示模型数量与名称；失败显示中文错误与 HTTP 状态；**不保存、不记录 Key 内容**。
-- 「保存设置」校验：Base URL 合法、模型名非空、非自定义服务必须有 API Key（自定义/本地免鉴权可留空）；保存时规范化 Base URL、模型名与 Key（去掉误粘贴的 `Bearer ` 前缀）。
+- **设置首页（1.7.0-preview）**：只显示「选择老师」——初级教师（免费）/ 高级教师（Pro）及当前选择；下方是「高级设置」入口。高级教师用量/兑换码、自定义老师与连接参数都在高级设置里，普通使用无需打开。主设置页仍保留账号与同步、出题与复习、提醒权限、关于/隐私与清空本地数据。
+- **高级设置内的「高级教师」**：状态/有效期、输入/输出 tokens、请求次数、缓存命中、套餐、兑换码开通、刷新、重新获取凭证、启用/切回原设置；具体见 [docs/PRO_ANDROID.md](docs/PRO_ANDROID.md)。
+- **免费体验（默认）= 初级教师**：新安装自动启用（设置首页显示为初级教师）；高级设置里服务商显示「初级教师（免费体验）」，API Key 可留空；说明写明请求经发布者代理转发给智谱、每日限额且代理不保存对话正文；可在服务商下拉中选择其他预设/自定义并填写自己的 Key 覆盖。切到自己的服务商/自定义老师后，入口/菜单的免费体验提示消失。
+- **高级设置 → 自定义老师（自带模型）**：模型服务预设：**DeepSeek、通义千问、Kimi / 月之暗面、智谱 GLM、硅基流动、OpenAI、自定义**；选择后自动填 Base URL 与常用模型建议（建议模型可点击填入，模型名可手动编辑）。
+- 高级设置 → 自定义老师：Base URL、模型名、API Key（默认密码掩码，可切换显示/隐藏）。
+- **DeepSeek 语音识别（可选，高级设置内）**：独立「DeepSeek 语音识别 Key」输入框（同样默认掩码、可切换显示/隐藏）；说明「云端识别、录音会上传 DeepSeek、按量计费、不配置可用系统输入法语音；当前模型为 DeepSeek 时复用上方 API Key」。页面明确不提供本地识别、不自动替代系统输入法。
+- 高级设置 → 自定义老师 →「测试连接」：`GET {base}/models`，有 Key 带 `Authorization: Bearer`，无 Key 不带；成功显示模型数量与名称；失败显示中文错误与 HTTP 状态；**不保存、不记录 Key 内容**。
+- 高级设置 → 自定义老师 →「保存设置」校验：Base URL 合法、模型名非空、非自定义服务必须有 API Key（自定义/本地免鉴权可留空）；保存时规范化 Base URL、模型名与 Key（去掉误粘贴的 `Bearer ` 前缀）。
+- **切换老师**：点初级教师会明确切到免费体验（保留高级教师权益/凭证与独立语音 Key，但会用免费设置覆盖当前自定义 Base URL/模型/API Key）；点高级教师时，已开通则直接启用，未开通/未登录则进入高级设置去登录或兑换。「切回原设置」仍恢复启用 Pro 前的设置。
 - 关于：应用名/版本、非官方社区二创声明（基于上游 LearnHarness、无隶属关系、未获背书、上游名称/图标/官方发布归属）、上游致谢/链接、技术标识说明、AGPL-3.0 全文、第三方许可声明、隐私说明。
 - 「账号与同步」入口（显示未配置 / 未登录 · 本地模式 / 已登录昵称 / 登录已过期等摘要）→ 账号页。
 - 「出题与复习」：默认难度、摸底/每步检查/每知识点/自由练习题量、自动收录、每日新任务上限、每日提醒开关/时间；通知权限/精确闹钟状态与引导、测试通知（与菜单 → 复习的「提醒与出题设置」子页共用组件；导出 `.ics` 位于该子页）。
@@ -190,7 +195,7 @@
 
 ## 界面截图
 
-> 以下为 Android 16（API 36）模拟器实拍。**17–23 为 1.6.0-preview 新界面**（2026-12-30；测试账号 B、真实 `deepseek-v4-pro`）：对话优先入口、隐藏菜单、首轮目标确认、居中题卡、历史对话、本次学习选项、练习设置。其后 8 张 v1.1.0 既有界面 + 4 张 v1.2.0 复习/自评/通知界面为历史截图（旧布局/旧品牌），用于对照。v1.2.0 截图使用测试账号 D 与本地 mock 模型（非真实模型），通知截图已裁切为应用通知卡片。旧「轻学 Qingxue」品牌 Release 已撤下，旧品牌截图可在 git 历史中查看；截图清单与来源见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
+> 以下为 Android 16（API 36）模拟器实拍。**17–26 为 1.6.0 / 1.7.0-preview 新界面**（2026-12-30；测试账号 B、真实 `deepseek-v4-pro`）：对话优先入口、隐藏菜单、首轮目标确认、居中题卡、历史对话、本次学习选项、练习设置，以及 1.7.0 的设置选老师/高级设置/切换。其后 8 张 v1.1.0 既有界面 + 4 张 v1.2.0 复习/自评/通知界面为历史截图（旧布局/旧品牌），用于对照。v1.2.0 截图使用测试账号 D 与本地 mock 模型（非真实模型），通知截图已裁切为应用通知卡片。旧「轻学 Qingxue」品牌 Release 已撤下，旧品牌截图可在 git 历史中查看；截图清单与来源见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
 
 ### 1.6.0-preview：对话优先入口与隐藏菜单（真实 Pro）
 
@@ -201,6 +206,14 @@
 | <img src="docs/screenshots/19-goal-confirm.png" width="300" alt="首轮目标确认"> | <img src="docs/screenshots/20-question-centered.png" width="300" alt="居中题卡"> |
 | **历史对话收进菜单（21）** | **本次学习选项（22） / 练习设置（23）** |
 | <img src="docs/screenshots/21-history.png" width="300" alt="历史对话"> | <img src="docs/screenshots/22-learning-options.png" width="300" alt="本次学习选项"> <img src="docs/screenshots/23-practice-setup.png" width="300" alt="练习设置"> |
+
+### 1.7.0-preview：选择老师 + 高级设置
+
+| **设置首页：初级教师 / 高级教师（24）** | **高级设置：用量与自定义老师（25）** |
+| --- | --- |
+| <img src="docs/screenshots/24-settings-teachers.png" width="300" alt="选择老师"> | <img src="docs/screenshots/25-settings-advanced.png" width="300" alt="高级设置"> |
+| **切到初级教师（26）：高级教师权益保留，显示已开通** | |
+| <img src="docs/screenshots/26-settings-switch-basic.png" width="300" alt="切到初级教师"> | |
 
 ### 历史界面（v1.1.0 / v1.2.0）
 
@@ -315,6 +328,7 @@ SUPABASE_ANON_KEY=sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## 已知限制
 
+- **老师选择与高级设置（1.7.0-preview）**：主设置页只保留初级/高级教师与高级入口；高级教师用量、tokens/请求次数、兑换码、Base URL、API Key、语音 Key、连接测试与细节说明在「设置 → 高级设置」。直接点初级教师会明确切到免费体验并覆盖当前自定义老师的 Base URL/模型/API Key（保留独立语音 Key、高级教师权益/凭证/回退快照）；要保留原自定义配置请先记录或使用「切回原设置」。服务端套餐名/部分错误摘要仍可能显示「理阶 Pro」；「未开通高级教师 → 登录/兑换」真机全程与深色主题未验证；出题与复习、提醒、关于/隐私仍在主设置页。
 - **新入口首轮目标确认（1.6.0-preview）**：由系统提示词约束首轮只确认目标/基础；实测一次通过，但 App 不硬拦截模型异常输出（若模型仍输出题卡/计划，协议会照常解析展示）。首轮回复失败/中断会停留在确认阶段。对话中澄清后的最终目标不会写回 `Session.goal`/标题（历史完整保留，AI 每轮可见）。居中列最大 720dp，在 411dp 手机与 Robolectric 验证，未在平板/折叠屏实测；未上实体真机。
 - **仅支持 OpenAI 兼容的 Chat Completions 接口**（`/chat/completions` 与 `/models`）；不支持 Anthropic Messages、Gemini 原生协议或需要特殊鉴权签名的服务（可通过兼容网关/自定义端点接入）。
 - **免费体验**：由发布者自费提供、非上游官方服务，不承诺 SLA/长期可用；当前上游为智谱 GLM-4.5-Flash，受智谱条款与政策约束，模型/限额/可用性可能随时调整或不可用。限额按匿名设备（随机安装 ID）+ IP + 全局每日统计，可被清数据/换 IP 绕过；额度用尽返回 429，次日（北京时间）重置；共享 IP 下多设备共享 IP 额度；免费模型的质量/工具遵循度弱于付费模型，复杂教学可能需要切换到自己的 Key。免费体验请求经发布者 Supabase 代理转发，**上游会收到完整对话上下文**，不要发送敏感信息；代理不保存正文，但 Supabase 平台可能保留短期请求元数据/日志。应用本身不内置上游 Key；自建构建未配置发布者 Supabase URL 时不自动启用免费体验。
@@ -394,6 +408,11 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 
 ### 本机验证结果（按版本，最新在前）
 
+- **v1.7.0-preview（选择老师 + 高级设置，2026-12-30，lead/根代理执行）**：
+  - **自动化**：`gradle :app:testDebugUnitTest :app:assembleRelease` → **BUILD SUCCESSFUL**；**62 suites / 673 tests / 0 failures / 0 errors / 2 skipped**。新增 `ProManagerTest` 的 `useFree` 2 项、`MainViewModelTest` 的无账号免费切换 1 项、`ProSettingsUiTest` 的主设置/切换/高级页返回 4 项、`SettingsScreenTest` 的免费层主卡片与主/高级分离断言，并更新设置、ProSection、Landing、ApiErrors 与版本断言。
+  - **模拟器实测（Android 16，1080×2400；账号 B、高级教师/Pro 使用中、真实 DeepSeek 上一轮数据）**：主设置显示选择老师（初级免费 / 高级使用中）与当前选择，不显示 tokens/请求/Base URL/Key/兑换码；高级设置显示 8,930 输入 / 4,610 输出 / 3,840 缓存 / 5 请求、有效期与自定义老师配置；返回可回主设置。点初级教师 → 初级使用中、高级已开通、当前初级教师；点高级教师 → 恢复使用中、当前高级教师；Pro 用量保持 8,930/4,610/3,840/5（切换不发起模型请求）。入口小字为「高级教师 · 经发布者代理（内测）」，抽屉底部为「当前：高级教师」。
+  - **限制**：未上实体真机；未验证「未开通高级教师 → 登录/兑换」真机全程与深色主题；未再发真实模型请求；直接点初级教师会用免费设置覆盖自定义老师的 Base URL/模型/API Key（保留独立语音 Key 与高级教师权益）；出题与复习、提醒、关于/隐私仍在主设置页。APK：`Lijie-1.7.0-preview.apk`（9,645,008 字节；SHA-256 `1ef3a43034f6d7e5ef18c6d4c042cb25cef016a7cbe1a2d2a8bcf6495e37fdd3`；发布密钥 v2+v3；覆盖安装自 1.6.0-preview，数据/Pro 保留）。详见 [docs/PREVIEW_1.7.0.md](docs/PREVIEW_1.7.0.md)。
+
 - **v1.6.0-preview（对话优先入口 + 隐藏菜单 + 题卡居中，2026-12-30，lead/根代理执行）**：
   - **自动化**：`gradle :app:testDebugUnitTest :app:assembleRelease` → **BUILD SUCCESSFUL**；**62 suites / 665 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 为 Windows 宿主 Robolectric FileProvider 限制）。新增 `PromptGoalSetupTest`、`LandingScreenTest`、`HistoryScreenTest`、`PracticeSetupScreenTest`、`LearningOptionsDialogTest`、`ChatScreenLayoutTest`，以及 `MainViewModelTest` 首轮原话/阶段切换 2 项；更新导航、账号入口、设置版本断言。
   - **模拟器实测（Android 16，1080×2400；账号 B、理阶 Pro、真实 `deepseek-v4-pro`）**：启动只见「你想学什么？」+ 对话框；发送原话后首轮 AI 仅复述目标并问 2 个问题（无题卡/计划/要点）；回复基础与用途后生成第 1 道摸底单选题；题卡与输入栏左右对称居中（20dp 边距）。抽屉 7 个入口、历史 3 个会话、从会话返回历史/入口、从练习/历史返回入口、知识要点/复习/设置、本次学习选项（无要点时开关禁用）、开始练习均正常。切回原设置后入口显示免费体验披露；重新启用 Pro 后恢复 Pro 披露。
@@ -446,6 +465,7 @@ Windows 下用 `gradlew.bat`。本机使用已安装的 Gradle 也可：`gradle 
 
 ### 测试覆盖概览
 
+- **设置简化与老师选择（v1.7.0-preview）**：`SettingsScreenTest`（主设置只显示选择老师与高级入口、不显示 Base URL/API Key/tokens；模型表单/测试连接/保存/语音 Key 在高级设置中；免费层显示为初级教师且默认选中；无/有要点/版本断言更新）；`ProSettingsUiTest`（主设置显示初级/高级教师、当前老师与高级入口，隐藏 Pro 用量与连接细节；点初级教师调用 `onUseFree`；未开通高级教师点入高级设置；高级设置返回主设置）；`ProManagerTest`（`useFree` 明确切到免费体验、保留权益/凭证/回退快照/独立语音 Key、不做网络请求；已免费时 no-op）；`MainViewModelTest`（无账号管理器时 `useFreeModel` 直接应用免费设置并落盘）；`ProSectionTest`（高级教师兑换按钮文案）；`LandingScreenTest`（入口只显示老师名称，不露模型名/厂商标识）；`SettingsReviewSectionTest`（模型设置移入高级设置后仍可达）；`ApiHelpersTest`（Pro/Base URL 指引改为「设置 → 高级设置」，用户可见 Pro 文案改为高级教师）。`ProManager.stopPro`（切回原设置）语义未变。
 - **对话入口、隐藏菜单与布局（v1.6.0-preview）**：`PromptGoalSetupTest`（首轮最高优先级规则、不注入摸底/本次配置、首轮完成/失败/流式阶段切换、旧会话不受影响）；`MainViewModelTest` 2 项（`goalSetup=true` 原话首条消息与首轮提示、落盘恢复；首轮回复后第二轮恢复摸底+本次配置并保留问答历史）；`LandingScreenTest`（只显示对话框、无底栏/旧表单/最近会话、空白禁用、发送原文、失败保留输入、免费/Pro/自带模型披露、菜单）；`HistoryScreenTest`（空态/新学习、模式/时间/进度/生成中、继续、菜单+长按删除）；`PracticeSetupScreenTest`（主题/要点校验、非法/合法覆盖、选点默认、窄屏 360dp）；`LearningOptionsDialogTest`（要点开关、保存/取消、校验、无要点禁用、难度）；`ChatScreenLayoutTest`（助手消息/题卡/输入栏对称居中、菜单按钮与返回 fallback）；`ReviewNavigationTest`（无底栏、抽屉全部入口、通知冷/热启动与子页关闭、历史/复习往返）；`AccountEntryTest`（新入口无账号入口）。旧 `HomeScreenTest`/`HomeReviewOverridesTest` 由这些测试替代。`Session.goalSetup` 为可选序列化字段（默认 false），不改变 Android↔桌面 canonical 只读格式。
 - **免费体验（v1.3.0）**：`FreeTierTest`（代理 URL 拼接/安装 ID 校验/免费端点判定、新安装种子、已有设置不覆盖、32 位十六进制安装 ID）；`MainViewModelReviewTest`（首次启动注入 Supabase URL → 自动写入免费体验设置并保存；已有保存设置不被覆盖）；`SettingsScreenTest`（免费体验的隐私文案与版本 1.3.0（4））。后端限额/代理边界见桌面仓库 `tests/free-tier.test.ts` 与桌面 `docs/free-tier.md`。
 - **复习/出题（v1.2.0）**：FSRS-6 共享向量 41 组（三时区重跑）、新卡 1/1/2/8 天、跨月/跨年/闰年、本地日历日与本地午夜；ReviewStore 存量/新卡排期、自动收录/来源更新与移除、suppressed、手动加入/移除、暂停、snooze、明天再提醒、四档自评预览/至少一题/重复评分/历史 50 条、题量/难度覆盖与优先级、远端应用、损坏恢复、清空；`PromptAssembler`「本次出题配置」/进度/难度语义与旧会话兼容、`ConversationStart`；`SyncEngine` 的 review 集合 LWW/tombstone/suppressed/settings 门槛/坏 payload/隔离、`AccountManager` 合并提示/切号/清空与 review；`ReviewIcs` 转义/CRLF/全天/VALARM/UID；提醒计划（每日/稍后/逾期/无任务）、AlarmManager 精确/非精确回退/权限/开机与时区 Receiver、通知导航（冷/热、设置子页关闭）、FileProvider；Compose UI（复习 tab/日历/时钟/任务/自评对话框/Home 本次设置/设置页/Chat 复习条/窄屏 360dp）与启动通知竞态回归。
@@ -474,12 +494,13 @@ learnharness-android/
 │   ├── DESIGN_DECISIONS.md         # 设计决策、实现坑与已知限制
 │   ├── FREE_TIER.md                # 默认免费体验（发布者代理、限额、隐私、验证与限制，v1.3.0 新增）
 │   ├── PRO_ANDROID.md              # 理阶 Pro（Android 客户端实现、账号/额度、隐私与测试，1.5.0-preview）
+│   ├── PREVIEW_1.7.0.md            # 1.7.0-preview 老师选择、高级设置与验证
 │   ├── PREVIEW_1.6.0.md            # 1.6.0-preview 对话优先入口、隐藏菜单、题卡居中与验证
 │   ├── PREVIEW_1.5.0.md            # 1.5.0-preview 改动、临时品牌、验证与未完成项
 │   ├── REVIEW_AND_QUIZ.md          # 出题设置、FSRS-6 复习、提醒、.ics 与跨端同步
 │   ├── THIRD_PARTY_LICENSES.md     # 第三方组件许可说明
 │   ├── ACCOUNT_SYNC_ANDROID.md     # 账号/云同步/保险库实现、语义与验收清单
-│   └── screenshots/                # v1.6.0-preview 新界面 7 张 + 历史 v1.1.0 8 张 / v1.2.0 4 张
+│   └── screenshots/                # v1.6.0/v1.7.0-preview 新界面 10 张 + 历史 v1.1.0 8 张 / v1.2.0 4 张
 ├── settings.gradle.kts
 ├── build.gradle.kts
 ├── gradle.properties

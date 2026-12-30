@@ -223,7 +223,7 @@ fun ChatScreen(
 
     fun onMicClick() {
         if (!asrKeyAvailable) {
-            onVoiceInfo("请先在「设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
+            onVoiceInfo("请先在「设置 → 高级设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
             return
         }
         if (voiceState != VoiceState.Idle) return

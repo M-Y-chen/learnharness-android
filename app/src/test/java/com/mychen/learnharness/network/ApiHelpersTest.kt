@@ -57,12 +57,12 @@ class ApiHelpersTest {
             Triple(
                 401,
                 """{"error":{"message":"Pro 凭证无效或已失效，请在「设置 → 理阶 Pro」重新获取。","code":"pro_token_invalid"}}""",
-                "Pro 凭证无效或已失效",
+                "高级教师凭证无效或已失效",
             ),
             Triple(
                 403,
                 """{"error":{"message":"理阶 Pro 尚未开通或已到期，请在「设置 → 理阶 Pro」续费或切回免费体验/自带 Key。","code":"pro_not_active"}}""",
-                "理阶 Pro 尚未开通或已到期",
+                "高级教师尚未开通或已到期",
             ),
             Triple(
                 429,
@@ -77,7 +77,7 @@ class ApiHelpersTest {
             Triple(
                 503,
                 """{"error":{"message":"Pro 服务尚未配置，请稍后重试或使用免费体验/自带 Key。","code":"pro_service_not_configured"}}""",
-                "理阶 Pro 服务暂时不可用",
+                "高级教师服务暂时不可用",
             ),
             Triple(
                 429,
@@ -166,7 +166,7 @@ class ApiHelpersTest {
 
     @Test
     fun `static error helpers are Chinese and non-empty`() {
-        assertEquals("Base URL 格式不正确，请到「设置」检查后重试。", ApiErrors.invalidBaseUrl().message)
+        assertEquals("Base URL 格式不正确，请到「设置 → 高级设置」检查后重试。", ApiErrors.invalidBaseUrl().message)
         assertTrue(ApiErrors.emptyResponse().message.contains("空响应"))
         assertTrue(ApiErrors.emptyContent().message.contains("没有返回可显示的内容"))
         assertTrue(ApiErrors.unparseableStream().message.contains("无法识别"))

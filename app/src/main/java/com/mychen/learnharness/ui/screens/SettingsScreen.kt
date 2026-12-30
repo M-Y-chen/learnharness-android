@@ -1,5 +1,6 @@
 package com.mychen.learnharness.ui.screens
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -16,17 +17,21 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -41,6 +46,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -90,7 +96,8 @@ import com.mychen.learnharness.ui.theme.LocalLearnColors
 private const val UPSTREAM_URL = "https://github.com/amosblomqvist/learnharness"
 
 /**
- * 设置页：理阶 Pro 账号/额度/兑换码、模型服务预设 / Base URL / 模型 / API Key / 测试连接 / 保存校验；
+ * 设置页：默认只展示易懂的「初级教师 / 高级教师」选择、账号与同步、学习偏好和关于；
+ * 高级教师开通/用量/兑换码与自定义模型（Base URL、API Key、语音 Key、连接测试等）收进「高级设置」子页。
  * 关于（版本、原创品牌与图标、非官方社区二创与上游致谢声明、本项目/上游源码链接、技术标识说明、AGPL-3.0、第三方许可、隐私说明）；清空本地数据（二次确认）。
  */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -119,6 +126,8 @@ fun SettingsScreen(
     onRedeemPro: (String) -> Unit = {},
     onUsePro: () -> Unit = {},
     onStopPro: () -> Unit = {},
+    /** 切换到初级教师（免费体验）；默认空实现，保持既有调用/测试兼容。 */
+    onUseFree: () -> Unit = {},
     /** 打开隐藏菜单（根组件传入）；为 null 时不显示菜单按钮，兼容既有调用/测试。 */
     onOpenMenu: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
@@ -141,6 +150,13 @@ fun SettingsScreen(
     var showClearDialog by rememberSaveable { mutableStateOf(false) }
     var showLicensesDialog by rememberSaveable { mutableStateOf(false) }
     var showAgplDialog by rememberSaveable { mutableStateOf(false) }
+    // 高级设置为页面内子页：离开设置再回来默认回到易懂的主设置；旋转/进程重建也回到主设置。
+    var showAdvanced by remember { mutableStateOf(false) }
+    val scrollState = rememberScrollState()
+
+    // 主设置 ↔ 高级设置切换时回到顶部；高级页内系统返回先回主设置。
+    LaunchedEffect(showAdvanced) { scrollState.scrollTo(0) }
+    BackHandler(enabled = showAdvanced) { showAdvanced = false }
 
     val provider = ProviderPreset.fromName(providerName)
     val freeDraft = provider == ProviderPreset.CUSTOM && FreeTier.isFreeBaseUrl(baseUrl)
@@ -212,7 +228,18 @@ fun SettingsScreen(
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
             navigationIcon = {
-                if (onOpenMenu != null) {
+                if (showAdvanced) {
+                    IconButton(
+                        onClick = { showAdvanced = false },
+                        modifier = Modifier.testTag("settings_advanced_back"),
+                    ) {
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = "返回设置",
+                            tint = colors.onSurface,
+                        )
+                    }
+                } else if (onOpenMenu != null) {
                     IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("settings_open_menu")) {
                         Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
                     }
@@ -220,9 +247,13 @@ fun SettingsScreen(
             },
             title = {
                 Column {
-                    Text("设置", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
                     Text(
-                        text = "模型服务 · 出题与复习 · 本地数据",
+                        text = if (showAdvanced) "高级设置" else "设置",
+                        style = MaterialTheme.typography.titleLarge,
+                        color = colors.onSurface,
+                    )
+                    Text(
+                        text = if (showAdvanced) "高级教师开通与用量 · 自定义老师与连接参数" else "老师 · 账号 · 学习",
                         style = MaterialTheme.typography.labelSmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -237,39 +268,40 @@ fun SettingsScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .verticalScroll(rememberScrollState())
+                .verticalScroll(scrollState)
                 .padding(horizontal = 20.dp)
                 .padding(top = 6.dp, bottom = 30.dp),
         ) {
-            // ---------------- 理阶 Pro ----------------
-            ProSection(
-                proState = proState,
-                usingPro = usingProApplied,
-                onOpenAccount = onOpenAccount,
-                onRefresh = onRefreshPro,
-                onRedeem = onRedeemPro,
-                onUsePro = onUsePro,
-                onStopPro = onStopPro,
-            )
-            Spacer(Modifier.height(20.dp))
+            if (showAdvanced) {
+                // ---------------- 高级教师（理阶 Pro） ----------------
+                ProSection(
+                    proState = proState,
+                    usingPro = usingProApplied,
+                    onOpenAccount = onOpenAccount,
+                    onRefresh = onRefreshPro,
+                    onRedeem = onRedeemPro,
+                    onUsePro = onUsePro,
+                    onStopPro = onStopPro,
+                )
+                Spacer(Modifier.height(20.dp))
 
-            // ---------------- 模型服务 ----------------
-            Text(
-                text = "模型服务",
-                style = MaterialTheme.typography.titleMedium,
-                color = colors.onSurface,
-            )
-            Spacer(Modifier.height(4.dp))
-            Text(
-                text = when {
-                    proDraft -> "当前使用理阶 Pro（DeepSeek ${ProTier.MODEL}）：请求会经发布者代理转发给 DeepSeek，并记录 token 用量用于额度统计（不保存对话正文）。可在上方「理阶 Pro」查看额度或切回原设置。"
-                    freeDraft -> "当前使用免费体验（智谱 GLM）：请求会经发布者代理转发给模型提供方，受每日限额约束；代理不保存对话内容。可在下方改用你自己的服务商与 Key。"
-                    else -> "所有请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口）。发布者代理仅在「免费体验」「理阶 Pro」开启时参与转发。"
-                },
-                style = MaterialTheme.typography.bodySmall,
-                color = colors.onSurfaceVariant,
-            )
-            Spacer(Modifier.height(12.dp))
+                // ---------------- 自定义老师（自带模型服务） ----------------
+                Text(
+                    text = "自定义老师（自带模型）",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = colors.onSurface,
+                )
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    text = when {
+                        proDraft -> "当前使用高级教师（理阶 Pro，DeepSeek ${ProTier.MODEL}）：请求经发布者代理转发，凭证由账号管理。要改用自定义老师，可在下方选择其它服务商并保存。"
+                        freeDraft -> "当前使用初级教师（免费体验，智谱 GLM）。要改用自定义老师，可在下方选择其它服务商并保存。"
+                        else -> "当前使用自定义老师：请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口）。"
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(12.dp))
 
             Text(
                 text = "服务预设",
@@ -294,8 +326,8 @@ fun SettingsScreen(
                     ) {
                         Text(
                             text = when {
-                                proDraft -> "理阶 Pro（发布者代理）"
-                                freeDraft -> "免费体验（发布者代理）"
+                                proDraft -> "高级教师（发布者代理）"
+                                freeDraft -> "初级教师（免费体验）"
                                 else -> provider.label
                             },
                             style = MaterialTheme.typography.bodyLarge,
@@ -433,7 +465,7 @@ fun SettingsScreen(
             Spacer(Modifier.height(14.dp))
             if (proDraft) {
                 Text(
-                    text = "Pro 凭证由账号管理，无需填写 API Key；当前模型为 ${ProTier.MODEL}。",
+                    text = "高级教师凭证由账号管理，无需填写 API Key；当前模型为 ${ProTier.MODEL}。",
                     modifier = Modifier.testTag("settings_pro_api_note"),
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurfaceVariant,
@@ -572,8 +604,18 @@ fun SettingsScreen(
 
             Spacer(Modifier.height(10.dp))
             ConnectionTestResultCard(state = connectionTest)
+            } else {
+                TeacherPicker(
+                    usingFreeTier = FreeTier.isFree(settings),
+                    usingProTier = usingProApplied,
+                    proState = proState,
+                    onUseFree = onUseFree,
+                    onUsePro = onUsePro,
+                    onOpenAdvanced = { showAdvanced = true },
+                )
+            }
 
-            if (onOpenAccount != null && accountLabel != null) {
+            if (!showAdvanced && onOpenAccount != null && accountLabel != null) {
                 Spacer(Modifier.height(20.dp))
                 HorizontalDivider(color = colors.outlineVariant)
                 Spacer(Modifier.height(18.dp))
@@ -624,6 +666,7 @@ fun SettingsScreen(
                 )
             }
 
+            if (!showAdvanced) {
             // ---------------- 出题与复习 ----------------
             Spacer(Modifier.height(26.dp))
             HorizontalDivider(color = colors.outlineVariant)
@@ -772,6 +815,7 @@ fun SettingsScreen(
                 style = MaterialTheme.typography.bodySmall,
                 color = colors.onSurfaceVariant,
             )
+            }
         }
     }
 
@@ -796,6 +840,183 @@ fun SettingsScreen(
             context = context,
             onDismiss = { showAgplDialog = false },
         )
+    }
+}
+
+@Composable
+private fun TeacherPicker(
+    usingFreeTier: Boolean,
+    usingProTier: Boolean,
+    proState: ProUiState,
+    onUseFree: () -> Unit,
+    onUsePro: () -> Unit,
+    onOpenAdvanced: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    Text(
+        text = "选择老师",
+        style = MaterialTheme.typography.titleMedium,
+        color = colors.onSurface,
+    )
+    Spacer(Modifier.height(4.dp))
+    Text(
+        text = "日常学习用初级教师就够了；遇到难题或想学得更深，可以选高级教师。",
+        style = MaterialTheme.typography.bodySmall,
+        color = colors.onSurfaceVariant,
+    )
+    Spacer(Modifier.height(12.dp))
+
+    TeacherOption(
+        name = "初级教师",
+        description = "免费 · 日常学习够用",
+        status = if (usingFreeTier) "使用中" else "免费",
+        selected = usingFreeTier,
+        tag = "settings_teacher_basic",
+        onClick = { if (!usingFreeTier) onUseFree() },
+    )
+    Spacer(Modifier.height(10.dp))
+    val advancedStatus = when {
+        usingProTier -> "使用中"
+        proState.busy -> "读取中"
+        proState.active -> "已开通"
+        !proState.available -> "暂不可用"
+        else -> "内测中"
+    }
+    TeacherOption(
+        name = "高级教师",
+        description = "更强模型 · 适合难题与深度讲解",
+        status = advancedStatus,
+        selected = usingProTier,
+        tag = "settings_teacher_advanced",
+        onClick = {
+            if (!usingProTier) {
+                if (proState.active) onUsePro() else onOpenAdvanced()
+            }
+        },
+    )
+
+    Spacer(Modifier.height(8.dp))
+    val current = when {
+        usingProTier -> "高级教师"
+        usingFreeTier -> "初级教师"
+        else -> "自定义老师"
+    }
+    Text(
+        text = "当前：$current",
+        style = MaterialTheme.typography.labelMedium,
+        color = colors.primary,
+        modifier = Modifier.testTag("settings_current_teacher"),
+    )
+
+    Spacer(Modifier.height(14.dp))
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(18.dp))
+            .clickable(role = Role.Button, onClick = onOpenAdvanced)
+            .testTag("settings_open_advanced"),
+        shape = RoundedCornerShape(18.dp),
+        color = colors.surfaceContainerLow,
+        border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                imageVector = Icons.Default.Settings,
+                contentDescription = null,
+                tint = colors.onSurfaceVariant,
+                modifier = Modifier.size(20.dp),
+            )
+            Spacer(Modifier.width(12.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = "高级设置",
+                    style = MaterialTheme.typography.titleSmall,
+                    color = colors.onSurface,
+                )
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    text = "开通高级教师 · 查看用量 · 接入自己的模型",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+            }
+            Icon(
+                imageVector = Icons.Default.KeyboardArrowRight,
+                contentDescription = "进入高级设置",
+                tint = colors.onSurfaceVariant,
+            )
+        }
+    }
+    Spacer(Modifier.height(6.dp))
+    Text(
+        text = "普通使用无需打开；要开通高级教师、查看用量或接入自己的模型时再进入。",
+        style = MaterialTheme.typography.labelSmall,
+        color = colors.onSurfaceVariant,
+    )
+}
+
+@Composable
+private fun TeacherOption(
+    name: String,
+    description: String,
+    status: String,
+    selected: Boolean,
+    tag: String,
+    onClick: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    val shape = RoundedCornerShape(18.dp)
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(shape)
+            .selectable(selected = selected, role = Role.RadioButton, onClick = onClick)
+            .testTag(tag),
+        shape = shape,
+        color = if (selected) colors.primaryContainer.copy(alpha = 0.65f) else colors.surfaceContainerLow,
+        border = BorderStroke(
+            width = if (selected) 1.5.dp else 1.dp,
+            color = if (selected) colors.primary else colors.outlineVariant.copy(alpha = 0.7f),
+        ),
+    ) {
+        Row(
+            modifier = Modifier.padding(start = 16.dp, end = 10.dp, top = 12.dp, bottom = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        text = name,
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.SemiBold,
+                        color = colors.onSurface,
+                    )
+                    Spacer(Modifier.width(8.dp))
+                    Surface(
+                        shape = RoundedCornerShape(7.dp),
+                        color = if (selected) colors.primary else colors.surfaceContainerHigh,
+                        contentColor = if (selected) colors.onPrimary else colors.onSurfaceVariant,
+                    ) {
+                        Text(
+                            text = status,
+                            style = MaterialTheme.typography.labelSmall,
+                            fontWeight = FontWeight.SemiBold,
+                            modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.dp),
+                        )
+                    }
+                }
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    text = description,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+            }
+            RadioButton(selected = selected, onClick = null)
+        }
     }
 }
 

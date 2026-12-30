@@ -218,9 +218,9 @@ fun LandingScreen(
                         Text(
                             text = when {
                                 !configured -> "尚未配置模型服务"
-                                usingProTier -> "理阶 Pro · deepseek-v4-pro（经发布者代理）"
-                                usingFreeTier -> "免费体验 · 智谱 GLM（经发布者代理，每日限额）"
-                                currentModel.isNotBlank() -> "当前模型：$currentModel"
+                                usingProTier -> "高级教师 · 经发布者代理（内测）"
+                                usingFreeTier -> "初级教师 · 免费体验（经发布者代理，每日限额）"
+                                currentModel.isNotBlank() -> "自定义老师 · $currentModel"
                                 else -> "已配置模型服务"
                             },
                             style = MaterialTheme.typography.bodySmall,

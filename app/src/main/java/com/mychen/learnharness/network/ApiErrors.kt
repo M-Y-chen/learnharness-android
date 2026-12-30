@@ -28,13 +28,13 @@ object ApiErrors {
         val isPro = summary.contains("Pro") || summary.contains("理阶 Pro")
         val prefix = when (status) {
             400 -> "请求参数有误（HTTP 400），请检查模型名称、上下文长度或接口兼容性。"
-            401 -> if (isPro) {
-                "Pro 凭证无效或已失效（HTTP 401），请在「设置 → 理阶 Pro」重新获取。"
+           401 -> if (isPro) {
+                "高级教师凭证无效或已失效（HTTP 401），请在「设置 → 高级设置」重新获取。"
             } else {
-                "API Key 无效或未授权（HTTP 401），请到「设置」检查 API Key。"
+                "API Key 无效或未授权（HTTP 401），请到「设置 → 高级设置」检查 API Key。"
             }
             403 -> if (isPro) {
-                "理阶 Pro 尚未开通或已到期（HTTP 403），请在「设置 → 理阶 Pro」续费或切回原设置。"
+                "高级教师尚未开通或已到期（HTTP 403），请在「设置 → 高级设置」续费或切回原设置。"
             } else {
                 "没有权限访问该模型或接口（HTTP 403），请检查账号权限与模型名称。"
             }
@@ -43,17 +43,17 @@ object ApiErrors {
             413 -> "请求内容过长（HTTP 413），请尝试缩短提问或新建会话。"
             429 -> when {
                 summary.contains("免费体验") || summary.contains("Free usage limit", ignoreCase = true) ->
-                    "今日免费体验额度已用完（HTTP 429），请在「设置」配置自己的 API Key 继续使用。"
+                    "今日免费体验额度已用完（HTTP 429），请在「设置 → 高级设置」改用自定义老师（配置自己的 API Key）继续使用。"
                 summary.contains("Pro 服务总额度") ->
-                    "本月 Pro 服务总额度已用完（HTTP 429），请稍后重试或切回免费体验/自带 Key。"
+                    "本月高级教师服务总额度已用完（HTTP 429），请稍后重试或切回初级教师/自定义老师。"
                 summary.contains("Pro 上游模型当前繁忙") ->
-                    "Pro 上游模型当前繁忙（HTTP 429），请稍后重试或切回免费体验/自带 Key。"
+                    "高级教师上游模型当前繁忙（HTTP 429），请稍后重试或切回初级教师/自定义老师。"
                 isPro ->
-                    "本月 Pro 额度已用完或请求过于频繁（HTTP 429），可在「设置 → 理阶 Pro」查看用量，或切回免费体验/自带 Key。"
+                    "本月高级教师额度已用完或请求过于频繁（HTTP 429），可在「设置 → 高级设置」查看用量，或切回初级教师/自定义老师。"
                 else -> "请求过于频繁或额度不足（HTTP 429），请稍后重试或检查账户余额。"
             }
             503 -> if (isPro) {
-                "理阶 Pro 服务暂时不可用（HTTP 503），请稍后重试或切回免费体验/自带 Key。"
+                "高级教师服务暂时不可用（HTTP 503），请稍后重试或切回初级教师/自定义老师。"
             } else {
                 "模型服务暂时异常（HTTP $status），请稍后重试。"
             }
@@ -77,7 +77,7 @@ object ApiErrors {
     }
 
     fun invalidBaseUrl(): ApiError =
-        ApiError("Base URL 格式不正确，请到「设置」检查后重试。")
+        ApiError("Base URL 格式不正确，请到「设置 → 高级设置」检查后重试。")
 
     fun unparseableStream(): ApiError =
         ApiError("模型返回的数据无法识别，请确认 Base URL 兼容 OpenAI 的 /chat/completions 流式接口。")

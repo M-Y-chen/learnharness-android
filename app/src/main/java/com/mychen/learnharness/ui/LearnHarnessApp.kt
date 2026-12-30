@@ -501,6 +501,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                     onRedeemPro = { code -> viewModel.redeemPro(code) },
                                     onUsePro = { viewModel.useProModel() },
                                     onStopPro = { viewModel.stopProModel() },
+                                    onUseFree = { viewModel.useFreeModel() },
                                     onOpenMenu = { scope.launch { drawerState.open() } },
                                 )
                             }
@@ -549,9 +550,9 @@ private fun DrawerContent(
     val extended = LocalLearnColors.current
     val planHint = when {
         !configured -> "尚未配置模型服务"
-        usingProTier -> "理阶 Pro · deepseek-v4-pro"
-        usingFreeTier -> "免费体验 · 智谱 GLM"
-        currentModel.isNotBlank() -> "自带模型 · $currentModel"
+        usingProTier -> "高级教师"
+        usingFreeTier -> "初级教师 · 免费体验"
+        currentModel.isNotBlank() -> "自定义老师 · $currentModel"
         else -> "已配置模型服务"
     }
     Column(modifier = Modifier.fillMaxSize().padding(horizontal = 12.dp)) {
