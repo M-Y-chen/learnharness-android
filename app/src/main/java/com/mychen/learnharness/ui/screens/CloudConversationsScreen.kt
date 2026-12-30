@@ -20,14 +20,8 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -47,8 +41,9 @@ import com.mychen.learnharness.account.CloudConversation
 import com.mychen.learnharness.domain.TimeFormat
 import com.mychen.learnharness.ui.components.EmptyState
 import com.mychen.learnharness.ui.components.InfoBanner
+import com.mychen.learnharness.ui.components.LearnIconButton
 import com.mychen.learnharness.ui.components.MarkdownText
-import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 /**
  * 云端会话只读列表：读取 `shared.conversation` 全部（电脑 + 手机），带来源标识；不提供跨端继续作答/提问。
@@ -68,29 +63,23 @@ fun CloudConversationsScreen(
     val sorted = conversations.sortedByDescending { it.updatedAtMs }
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
-            title = {
-                Column {
-                    Text("云端会话", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
-                    Text(
-                        text = "只读 · 来自电脑与手机",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
-                }
-            },
+            title = { Text("云端会话", style = MaterialTheme.typography.titleLarge, color = colors.onSurface) },
             navigationIcon = {
-                IconButton(onClick = onBack, modifier = Modifier.testTag("cloud_back")) {
-                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "返回")
-                }
+                LearnIconButton(
+                    icon = LearnIcons.Back,
+                    contentDescription = "返回",
+                    onClick = onBack,
+                    modifier = Modifier.testTag("cloud_back"),
+                )
             },
             actions = {
-                IconButton(
+                LearnIconButton(
+                    icon = LearnIcons.Refresh,
+                    contentDescription = "刷新云端会话",
                     onClick = onRefresh,
                     enabled = !syncing,
                     modifier = Modifier.testTag("cloud_refresh"),
-                ) {
-                    Icon(Icons.Default.Refresh, contentDescription = "刷新云端会话")
-                }
+                )
             },
             colors = TopAppBarDefaults.topAppBarColors(
                 containerColor = colors.background,
@@ -116,7 +105,7 @@ fun CloudConversationsScreen(
                     modifier = Modifier.testTag("cloud_info"),
                 )
                 EmptyState(
-                    icon = Icons.Default.List,
+                    icon = LearnIcons.List,
                     title = "还没有云端会话",
                     message = "点击右上角刷新，或先在设备上开始学习并完成一次同步。云端会话只读，不会改动本机会话。",
                 )
@@ -145,21 +134,20 @@ fun CloudConversationsScreen(
 @Composable
 private fun CloudConversationCard(conversation: CloudConversation, onClick: () -> Unit) {
     val colors = MaterialTheme.colorScheme
-    val extended = LocalLearnColors.current
     Surface(
         modifier = Modifier
             .fillMaxWidth()
             .testTag("cloud_item_${conversation.id}")
             .clickable(role = Role.Button, onClick = onClick),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                TagChip(text = conversation.sourceLabel, color = extended.brandGradient.first())
+                TagChip(text = conversation.sourceLabel)
                 Spacer(Modifier.width(6.dp))
-                TagChip(text = conversation.modeLabel, color = colors.primary)
+                TagChip(text = conversation.modeLabel)
                 Spacer(Modifier.weight(1f))
                 Text(
                     text = TimeFormat.formatUpdatedAt(conversation.updatedAtMs),
@@ -187,15 +175,17 @@ private fun CloudConversationCard(conversation: CloudConversation, onClick: () -
 }
 
 @Composable
-private fun TagChip(text: String, color: androidx.compose.ui.graphics.Color) {
+private fun TagChip(text: String) {
+    val colors = MaterialTheme.colorScheme
     Surface(
         shape = RoundedCornerShape(8.dp),
-        color = color.copy(alpha = 0.12f),
+        color = colors.surfaceContainerHigh,
+        contentColor = colors.onSurfaceVariant,
+        border = BorderStroke(1.dp, colors.outlineVariant),
     ) {
         Text(
             text = text,
             style = MaterialTheme.typography.labelSmall,
-            color = color,
             modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
         )
     }
@@ -216,25 +206,21 @@ fun CloudConversationDetailScreen(
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
             title = {
-                Column {
-                    Text(
-                        text = conversation.title,
-                        style = MaterialTheme.typography.titleMedium,
-                        color = colors.onSurface,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
-                    Text(
-                        text = "只读 · 来自${conversation.sourceLabel} · ${conversation.modeLabel}",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
-                }
+                Text(
+                    text = conversation.title,
+                    style = MaterialTheme.typography.titleMedium,
+                    color = colors.onSurface,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
             },
             navigationIcon = {
-                IconButton(onClick = onBack, modifier = Modifier.testTag("cloud_detail_back")) {
-                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "返回")
-                }
+                LearnIconButton(
+                    icon = LearnIcons.Back,
+                    contentDescription = "返回",
+                    onClick = onBack,
+                    modifier = Modifier.testTag("cloud_detail_back"),
+                )
             },
             colors = TopAppBarDefaults.topAppBarColors(
                 containerColor = colors.background,
@@ -250,7 +236,7 @@ fun CloudConversationDetailScreen(
                 .testTag("cloud_detail"),
         ) {
             InfoBanner(
-                text = "只读：这是来自${conversation.sourceLabel}的云端会话，不能在此继续作答或提问；更新于 " +
+                text = "只读：这是来自${conversation.sourceLabel}的云端会话（${conversation.modeLabel}），不能在此继续作答或提问；更新于 " +
                     TimeFormat.formatUpdatedAt(conversation.updatedAtMs) + "。",
             )
             Spacer(Modifier.height(10.dp))
@@ -265,7 +251,7 @@ fun CloudConversationDetailScreen(
                 Spacer(Modifier.height(12.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text = if (message.role == "assistant") "AI 助手" else "你",
+                text = if (message.role == "assistant") "老师" else "你",
                         style = MaterialTheme.typography.labelMedium,
                         color = if (message.role == "assistant") colors.primary else colors.onSurfaceVariant,
                         fontWeight = FontWeight.SemiBold,

@@ -530,7 +530,7 @@ class MainViewModel(
         if (!_loaded.value) return
         if (discoverAiJob?.isActive == true) return
         if (!_settings.value.isConfigured) {
-            val message = "请先到「设置」配置老师，AI 才能生成发现卡"
+            val message = "请先到「设置」配置老师，才能生成推荐"
             _discover.value = _discover.value.copy(aiError = message)
             notifyUser(message)
             return
@@ -561,7 +561,7 @@ class MainViewModel(
         runCatching {
             discoverStore.saveAiSnapshot(nextSnapshot)
             if (nextFavorites != current.favorites) discoverStore.saveFavorites(nextFavorites)
-        }.onFailure { notifyUser("移除 AI 卡失败，请重试") }
+        }.onFailure { notifyUser("移除卡片失败，请重试") }
     }
 
     private fun discoverCardPool(): List<DiscoverCard> = discoverAiSnapshot.cards + DiscoverCatalog.cards
@@ -582,7 +582,7 @@ class MainViewModel(
     private fun persistDiscoverAiSnapshot(snapshot: DiscoverAiSnapshot) {
         discoverAiSnapshot = snapshot
         runCatching { discoverStore.saveAiSnapshot(snapshot) }
-            .onFailure { notifyUser("保存 AI 发现卡失败，请重试") }
+            .onFailure { notifyUser("保存推荐卡片失败，请重试") }
     }
 
     private fun startDiscoverAiGeneration(
@@ -625,7 +625,7 @@ class MainViewModel(
                 if (streamError != null) {
                     failure = streamError.message
                 } else if (content.isBlank()) {
-                    failure = "AI 没有返回内容，请重试或换一位老师"
+                    failure = "没有返回内容，请重试或换一位老师"
                 } else {
                     val safeId = idGenerator().filter { it.isLetterOrDigit() }.take(8).ifBlank { "gen" }
                     val result = DiscoverAi.parseResponse(
@@ -638,7 +638,7 @@ class MainViewModel(
             } catch (e: kotlinx.coroutines.CancellationException) {
                 throw e
             } catch (e: DiscoverAiException) {
-                failure = e.message ?: "AI 返回的内容无法解析，请重试"
+                failure = e.message ?: "返回的内容无法解析，请重试"
             } catch (e: Exception) {
                 failure = e.message?.take(80)?.ifBlank { "未知错误" } ?: "未知错误"
             }
@@ -682,9 +682,9 @@ class MainViewModel(
             )
             if (manual) {
                 val message = if (generated.size < DiscoverAi.MAX_BATCH) {
-                    "AI 已生成 ${generated.size} 张发现卡，不足部分用基础卡补位"
+                    "已生成 ${generated.size} 张推荐卡片，不足部分用基础卡补位"
                 } else {
-                    "AI 已生成 ${generated.size} 张发现卡"
+                    "已生成 ${generated.size} 张推荐卡片"
                 }
                 notifyUser(message)
             }

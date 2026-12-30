@@ -239,8 +239,8 @@ class QuestionCardTest {
 
         // 提交前不展示参考答案 / 点评状态；空答案不能提交
         composeRule.onNodeWithText("参考答案").assertDoesNotExist()
-        composeRule.onNodeWithText("AI 已点评").assertDoesNotExist()
-        composeRule.onNodeWithText("已提交，等待 AI 点评…").assertDoesNotExist()
+        composeRule.onNodeWithText("老师已点评").assertDoesNotExist()
+        composeRule.onNodeWithText("已提交，等待老师点评…").assertDoesNotExist()
         composeRule.onNodeWithTag("question_submit").performScrollTo().assertIsNotEnabled()
 
         composeRule.onNodeWithTag("question_answer").performScrollTo().performTextInput("我的回答内容")
@@ -254,8 +254,8 @@ class QuestionCardTest {
         assertEquals(emptyList<String>(), submissions.single().selected)
 
         // 已提交但 AI 还没回复：显示等待点评，不展示参考答案
-        composeRule.onNodeWithText("已提交，等待 AI 点评…").assertExists()
-        composeRule.onNodeWithText("AI 已点评").assertDoesNotExist()
+        composeRule.onNodeWithText("已提交，等待老师点评…").assertExists()
+        composeRule.onNodeWithText("老师已点评").assertDoesNotExist()
         composeRule.onNodeWithText("参考答案").assertDoesNotExist()
         composeRule.onNodeWithTag("question_answer").assertDoesNotExist()
         composeRule.onNodeWithTag("question_submit").assertDoesNotExist()
@@ -266,10 +266,10 @@ class QuestionCardTest {
         composeRule.runOnIdle { markFeedbackReceived() }
         composeRule.waitForIdle()
 
-        composeRule.onNodeWithText("AI 已点评").assertExists()
+        composeRule.onNodeWithText("老师已点评").assertExists()
         composeRule.onNodeWithText("参考答案").assertExists()
         composeRule.onNodeWithText("补充解析").assertExists()
-        composeRule.onNodeWithText("已提交，等待 AI 点评…").assertDoesNotExist()
+        composeRule.onNodeWithText("已提交，等待老师点评…").assertDoesNotExist()
         composeRule.onNodeWithText("已反馈").assertExists()
     }
 
@@ -291,7 +291,7 @@ class QuestionCardTest {
 
         composeRule.onNodeWithTag("question_submit").performScrollTo().assertIsNotEnabled()
         composeRule.onNodeWithTag("question_reasoning").assertIsNotEnabled()
-        composeRule.onNodeWithText("AI 正在回复中，请稍候再作答。").assertExists()
+        composeRule.onNodeWithText("老师正在回复中，请稍候再作答。").assertExists()
         // 仍可选择，但不能提交
         composeRule.onNodeWithContentDescription("选项 B：2").performScrollTo().performClick()
         composeRule.onNodeWithTag("question_submit").assertIsNotEnabled()

@@ -16,11 +16,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowLeft
-import androidx.compose.material.icons.filled.KeyboardArrowRight
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -38,9 +33,9 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.mychen.learnharness.review.ReviewItem
 import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.ui.theme.LearnIcons
 import java.time.LocalDate
 import java.time.YearMonth
 
@@ -67,7 +62,7 @@ internal fun ReviewCalendarCard(
     }
     Surface(
         modifier = modifier.fillMaxWidth().testTag("review_calendar"),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -76,16 +71,14 @@ internal fun ReviewCalendarCard(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                IconButton(
+                LearnIconButton(
+                    icon = LearnIcons.ChevronLeft,
+                    contentDescription = "上个月",
                     onClick = onPrevMonth,
-                    modifier = Modifier.size(36.dp).testTag("review_calendar_prev"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.KeyboardArrowLeft,
-                        contentDescription = "上个月",
-                        tint = colors.onSurfaceVariant,
-                    )
-                }
+                    tint = colors.onSurfaceVariant,
+                    buttonSize = 36.dp,
+                    modifier = Modifier.testTag("review_calendar_prev"),
+                )
                 Text(
                     text = "${month.year}年${month.monthValue}月",
                     style = MaterialTheme.typography.titleMedium,
@@ -101,16 +94,14 @@ internal fun ReviewCalendarCard(
                 ) {
                     Text("今天", style = MaterialTheme.typography.labelLarge)
                 }
-                IconButton(
+                LearnIconButton(
+                    icon = LearnIcons.ChevronRight,
+                    contentDescription = "下个月",
                     onClick = onNextMonth,
-                    modifier = Modifier.size(36.dp).testTag("review_calendar_next"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.KeyboardArrowRight,
-                        contentDescription = "下个月",
-                        tint = colors.onSurfaceVariant,
-                    )
-                }
+                    tint = colors.onSurfaceVariant,
+                    buttonSize = 36.dp,
+                    modifier = Modifier.testTag("review_calendar_next"),
+                )
             }
             Spacer(Modifier.height(2.dp))
             Row(modifier = Modifier.fillMaxWidth()) {
@@ -189,7 +180,7 @@ private fun CalendarDayCell(
     Box(
         modifier = modifier
             .height(44.dp)
-            .padding(2.dp)
+            .padding(1.dp)
             .clip(shape)
             .background(background)
             .then(
@@ -211,35 +202,34 @@ private fun CalendarDayCell(
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 text = day.date.dayOfMonth.toString(),
+                style = MaterialTheme.typography.labelSmall,
                 color = dayNumberColor,
-                fontSize = 13.sp,
                 fontWeight = if (day.isToday || day.isSelected) FontWeight.Bold else FontWeight.Normal,
-                lineHeight = 16.sp,
                 maxLines = 1,
             )
             if (day.completedCount > 0 || day.dueCount > 0) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(2.dp),
+                    horizontalArrangement = Arrangement.spacedBy(1.dp),
                 ) {
                     if (day.completedCount > 0) {
                         Text(
                             text = "✓${day.completedCount.coerceAtMost(9)}",
+                            style = MaterialTheme.typography.labelSmall,
                             color = correctColor,
-                            fontSize = 9.sp,
-                            lineHeight = 11.sp,
                             fontWeight = FontWeight.SemiBold,
                             maxLines = 1,
+                            softWrap = false,
                         )
                     }
                     if (day.dueCount > 0) {
                         Text(
                             text = if (day.dueCount > 99) "99+" else day.dueCount.toString(),
+                            style = MaterialTheme.typography.labelSmall,
                             color = if (day.overdueCount > 0) colors.error else colors.primary,
-                            fontSize = 9.sp,
-                            lineHeight = 11.sp,
                             fontWeight = FontWeight.SemiBold,
                             maxLines = 1,
+                            softWrap = false,
                         )
                     }
                 }

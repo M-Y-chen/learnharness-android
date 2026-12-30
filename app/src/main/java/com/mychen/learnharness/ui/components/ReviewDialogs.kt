@@ -16,13 +16,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -40,12 +34,12 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.review.Override
 import com.mychen.learnharness.review.ReviewItem
 import com.mychen.learnharness.review.ReviewSettings
 import com.mychen.learnharness.review.StudyOverrides
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 // ---------------------------------------------------------------------------
 // 自评对话框（ReviewScreen 规格与 ChatScreen 共用）
@@ -82,7 +76,7 @@ internal fun ReviewRatingDialog(
     var selected by rememberSaveable(title, suggestedRating, canAnswer) { mutableStateOf(suggestedRating) }
     val canSubmit = canAnswer && selected != null && !submitting
 
-    AlertDialog(
+    LearnAlertDialog(
         modifier = Modifier.testTag("review_rating_dialog"),
         onDismissRequest = { if (!submitting) onDismiss() },
         title = {
@@ -116,12 +110,12 @@ internal fun ReviewRatingDialog(
                 when {
                     !canAnswer -> InfoBanner(
                         text = "至少作答一题后才能完成自评；可先关闭本框继续作答，完成后随时再点「完成并自评」。",
-                        icon = Icons.Default.Info,
+                        icon = LearnIcons.Info,
                         modifier = Modifier.testTag("review_rating_need_answer"),
                     )
 
                     suggestedRating != null -> Text(
-                        text = "已根据答题表现预选「${ratingLabel(suggestedRating)}」，可改选；下次复习日期随评分自动计算（FSRS-6）。",
+                        text = "已根据答题表现预选「${ratingLabel(suggestedRating)}」，可改选。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.primary,
                         modifier = Modifier.testTag("review_rating_suggestion"),
@@ -144,9 +138,9 @@ internal fun ReviewRatingDialog(
                             .testTag("review_rating_${choice.rating}"),
                         verticalAlignment = Alignment.Top,
                     ) {
-                        RadioButton(
+                        LearnRadioButton(
                             selected = isSelected,
-                            onClick = null,
+                            onClick = { selected = choice.rating },
                             enabled = canAnswer && !submitting,
                         )
                         Spacer(Modifier.width(4.dp))
@@ -183,7 +177,7 @@ internal fun ReviewRatingDialog(
                     Spacer(Modifier.height(8.dp))
                     InfoBanner(
                         text = errorMessage,
-                        icon = Icons.Default.Info,
+                        icon = LearnIcons.Info,
                         containerColor = colors.errorContainer,
                         contentColor = colors.onErrorContainer,
                         modifier = Modifier.testTag("review_rating_error"),
@@ -231,17 +225,16 @@ private fun CountStepper(
         modifier = modifier,
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        OutlinedButton(
+        LearnOutlinedButton(
             onClick = { onCountChange((count - 1).coerceAtLeast(1)) },
             enabled = count > 1,
             modifier = Modifier
                 .height(40.dp)
                 .testTag(decTag)
                 .semantics { contentDescription = "减少题量" },
-            shape = RoundedCornerShape(12.dp),
             contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
         ) {
-            Text("−", style = MaterialTheme.typography.titleMedium, fontSize = 18.sp)
+            Text("−", style = MaterialTheme.typography.titleMedium)
         }
         Text(
             text = "$count 题",
@@ -250,17 +243,16 @@ private fun CountStepper(
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.padding(horizontal = 16.dp).testTag(valueTag),
         )
-        OutlinedButton(
+        LearnOutlinedButton(
             onClick = { onCountChange((count + 1).coerceAtMost(10)) },
             enabled = count < 10,
             modifier = Modifier
                 .height(40.dp)
                 .testTag(incTag)
                 .semantics { contentDescription = "增加题量" },
-            shape = RoundedCornerShape(12.dp),
             contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
         ) {
-            Text("+", style = MaterialTheme.typography.titleMedium, fontSize = 18.sp)
+            Text("+", style = MaterialTheme.typography.titleMedium)
         }
     }
 }
@@ -284,7 +276,7 @@ private fun ChoiceRow(
             .testTag(tag),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        RadioButton(selected = selected, onClick = null)
+        LearnRadioButton(selected = selected, onClick = onClick)
         Spacer(Modifier.width(4.dp))
         Column(modifier = Modifier.weight(1f)) {
             Text(
@@ -319,8 +311,8 @@ private fun ChoiceChip(
             .selectable(selected = selected, role = Role.RadioButton, onClick = onClick)
             .testTag(tag),
         shape = RoundedCornerShape(10.dp),
-        color = if (selected) colors.primaryContainer else colors.surfaceContainerLow,
-        contentColor = if (selected) colors.onPrimaryContainer else colors.onSurfaceVariant,
+        color = if (selected) colors.primary else colors.surfaceContainerLow,
+        contentColor = if (selected) colors.onPrimary else colors.onSurfaceVariant,
         border = BorderStroke(1.dp, if (selected) colors.primary else colors.outlineVariant),
     ) {
         Text(
@@ -369,7 +361,7 @@ internal fun ReviewStartDialog(
         }
     }
 
-    AlertDialog(
+    LearnAlertDialog(
         modifier = Modifier.testTag("review_start_dialog"),
         onDismissRequest = onDismiss,
         title = { Text("开始本次复习") },
@@ -483,7 +475,7 @@ internal fun ReviewOverrideDialog(
         }
     }
 
-    AlertDialog(
+    LearnAlertDialog(
         modifier = Modifier.testTag("review_override_dialog"),
         onDismissRequest = onDismiss,
         title = { Text("题量与难度设置") },

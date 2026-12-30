@@ -1,10 +1,15 @@
 package com.mychen.learnharness.ui.screens
 
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTouchInput
 import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.review.FsrsCard
 import com.mychen.learnharness.review.ReviewHistoryEntry
@@ -14,6 +19,7 @@ import com.mychen.learnharness.review.ReviewSources
 import com.mychen.learnharness.review.ReviewUiState
 import com.mychen.learnharness.ui.theme.LearnHarnessTheme
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -106,7 +112,10 @@ class KnowledgeMapScreenTest {
     @Test
     fun `shows mastery counts and cloud nodes`() {
         setMap()
-        composeRule.onNodeWithTag("map_summary").assertTextContains("已掌握 1 · 学习中 1 · 未开始 1", substring = true)
+        composeRule.onNodeWithTag("map_summary").assertExists()
+        composeRule.onNodeWithText("已掌握 1").assertExists()
+        composeRule.onNodeWithText("学习中 1").assertExists()
+        composeRule.onNodeWithText("未开始 1").assertExists()
         composeRule.onNodeWithTag("map_cloud_list").assertExists()
         composeRule.onNodeWithTag("map_node_android:note:n1").assertExists()
         composeRule.onNodeWithTag("map_node_android:note:n2").assertExists()
@@ -155,7 +164,10 @@ class KnowledgeMapScreenTest {
     @Test
     fun `not yet enrolled note has no review action and can open notes library`() {
         setMap(mapNotes = listOf(note("n3", "全概率公式")), items = emptyList())
-        composeRule.onNodeWithTag("map_summary").assertTextContains("已掌握 0 · 学习中 0 · 未开始 1", substring = true)
+        composeRule.onNodeWithTag("map_summary").assertExists()
+        composeRule.onNodeWithText("已掌握 0").assertExists()
+        composeRule.onNodeWithText("学习中 0").assertExists()
+        composeRule.onNodeWithText("未开始 1").assertExists()
         composeRule.onNodeWithTag("map_node_android:note:n3").performClick()
         composeRule.waitForIdle()
 
@@ -174,4 +186,65 @@ class KnowledgeMapScreenTest {
         composeRule.onNodeWithTag("map_empty_notes").performClick()
         composeRule.runOnIdle { assertEquals(1, notesCalls) }
     }
+
+    @Test
+    fun `map rules live in the info dialog instead of the main canvas`() {
+        setMap()
+        // 1.9.3：主界面不再有说明段与重复图例；说明收进顶栏 ⓘ。
+        composeRule.onNodeWithText("点开节点看知识点与掌握程度", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithText("不会伪造 AI 推理链", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithTag("map_info").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("map_info_dialog").assertExists()
+        composeRule.onNodeWithText("掌握规则", substring = true).assertExists()
+        composeRule.onNodeWithText("不会伪造推理链", substring = true).assertExists()
+        composeRule.onNodeWithTag("map_info_close").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("map_info_dialog").assertDoesNotExist()
+    }
+
+    @Test
+    fun `cloud band supports pinch zoom pan and reset while tap still opens node detail`() {
+        setMap()
+        val canvas = composeRule.onAllNodesWithTag("map_cloud_canvas").onFirst()
+        canvas.assertExists()
+        assertEquals("缩放 1.0 倍", zoomState())
+
+        // 双指张开：放大该聚类画布。
+        canvas.performTouchInput {
+            val c = center
+            down(0, c + Offset(-30f, 0f))
+            down(1, c + Offset(30f, 0f))
+            moveTo(0, c + Offset(-90f, 0f), delayMillis = 64L)
+            moveTo(1, c + Offset(90f, 0f), delayMillis = 64L)
+            moveTo(0, c + Offset(-150f, 0f), delayMillis = 64L)
+            moveTo(1, c + Offset(150f, 0f), delayMillis = 64L)
+            up(0)
+            up(1)
+        }
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("map_cloud_reset").assertExists()
+        val zoomed = zoomValue()
+        assertTrue("双指张开后应放大（实际 $zoomed 倍）", zoomed > 1.15f)
+
+        // 重置视图：回到初始比例。
+        composeRule.onNodeWithTag("map_cloud_reset").assertExists().performClick()
+        composeRule.waitForIdle()
+        assertEquals("缩放 1.0 倍", zoomState())
+        composeRule.onNodeWithTag("map_cloud_reset").assertDoesNotExist()
+
+        // 缩放后点按节点仍能打开知识点内容。
+        composeRule.onNodeWithTag("map_node_android:note:n1").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("map_node_detail").assertExists()
+        composeRule.onNodeWithText("复习稳定度 12 天", substring = true).assertExists()
+    }
+
+    private fun zoomState(): String {
+        val node = composeRule.onAllNodesWithTag("map_cloud_canvas").onFirst().fetchSemanticsNode()
+        return node.config[SemanticsProperties.StateDescription]
+    }
+
+    private fun zoomValue(): Float =
+        zoomState().removePrefix("缩放 ").removeSuffix(" 倍").toFloatOrNull() ?: -1f
 }

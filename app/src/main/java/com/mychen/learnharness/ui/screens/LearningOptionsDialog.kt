@@ -1,5 +1,7 @@
 package com.mychen.learnharness.ui.screens
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -13,10 +15,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -35,10 +35,15 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.mychen.learnharness.review.Override
 import com.mychen.learnharness.review.QuizPrefs
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnIconButton
+import com.mychen.learnharness.ui.components.LearnSwitch
 import com.mychen.learnharness.ui.components.QuizOverrideDraft
 import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
 import com.mychen.learnharness.ui.components.QuizOverridesSection
 import com.mychen.learnharness.ui.components.errors
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 /**
  * 隐藏菜单里的「本次学习选项」：参考已学知识要点 + 本次出题设置（摸底/检查题量、难度）。
@@ -60,6 +65,7 @@ fun LearningOptionsDialog(
     var useNotesDraft by rememberSaveable { mutableStateOf(useNotes) }
     var expanded by rememberSaveable { mutableStateOf(true) }
     var submitError by rememberSaveable { mutableStateOf("") }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
 
     Dialog(
         onDismissRequest = onDismiss,
@@ -74,23 +80,31 @@ fun LearningOptionsDialog(
                     .fillMaxWidth()
                     .heightIn(max = 720.dp)
                     .testTag("learning_options_dialog"),
-                shape = RoundedCornerShape(28.dp),
-                color = colors.surface,
-                tonalElevation = 6.dp,
+                shape = RoundedCornerShape(14.dp),
+                color = colors.surfaceContainerHigh,
+                tonalElevation = 0.dp,
+                border = BorderStroke(1.dp, colors.outlineVariant),
             ) {
                 Column(modifier = Modifier.padding(horizontal = 20.dp, vertical = 18.dp)) {
-                    Text(
-                        text = "本次学习选项",
-                        style = MaterialTheme.typography.titleLarge,
-                        fontWeight = FontWeight.Bold,
-                        color = colors.onSurface,
-                    )
-                    Spacer(Modifier.height(4.dp))
-                    Text(
-                        text = "只影响接下来开始的新学习；保存后生效，可随时从菜单回来调整。",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = colors.onSurfaceVariant,
-                    )
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = "本次学习选项",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold,
+                            color = colors.onSurface,
+                            modifier = Modifier.weight(1f),
+                        )
+                        LearnIconButton(
+                            icon = LearnIcons.Info,
+                            contentDescription = "本次学习选项说明",
+                            onClick = { showHelp = true },
+                            modifier = Modifier.testTag("learning_options_help"),
+                            tint = colors.onSurfaceVariant,
+                        )
+                    }
                     Spacer(Modifier.height(12.dp))
 
                     Column(
@@ -110,7 +124,7 @@ fun LearningOptionsDialog(
                                 )
                                 Text(
                                     text = if (notesAvailable) {
-                                        "共 $noteCount 条要点会带入本次学习，AI 会按需参考"
+            "共 $noteCount 条要点会带入本次学习，老师会按需参考"
                                     } else {
                                         "暂无已学要点；完成学习后会自动出现在这里"
                                     },
@@ -119,7 +133,7 @@ fun LearningOptionsDialog(
                                 )
                             }
                             Spacer(Modifier.width(8.dp))
-                            Switch(
+                            LearnSwitch(
                                 checked = notesAvailable && useNotesDraft,
                                 onCheckedChange = {
                                     useNotesDraft = it
@@ -159,7 +173,7 @@ fun LearningOptionsDialog(
                             Text("取消")
                         }
                         Spacer(Modifier.weight(1f))
-                        Button(
+                        LearnButton(
                             onClick = {
                                 val errors = draft.errors(practice = false, hasSelectedNotes = false)
                                 if (errors.hasAny) {
@@ -171,7 +185,6 @@ fun LearningOptionsDialog(
                                 }
                             },
                             modifier = Modifier.testTag("learning_options_apply"),
-                            shape = RoundedCornerShape(14.dp),
                         ) {
                             Text("保存")
                         }
@@ -180,4 +193,38 @@ fun LearningOptionsDialog(
             }
         }
     }
+
+    if (showHelp) {
+        LearningOptionsHelpDialog(onDismiss = { showHelp = false })
+    }
+}
+
+/** 「本次学习选项」的说明弹窗：原先铺在弹窗顶部的解释文字收进信息按钮。 */
+@Composable
+private fun LearningOptionsHelpDialog(onDismiss: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    val notes = listOf(
+        "只影响接下来开始的新学习；保存后生效，可随时从菜单回来调整。",
+            "「参考已学知识要点」关闭后，本次学习不会带入已学要点；开启时老师会按需参考。",
+        "出题设置留空即跟随默认；本次覆盖只影响当前新会话，不会修改全局或知识点的单点设置。要长期生效请到「设置 → 出题与复习」。",
+    )
+    LearnAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("learning_options_help_dialog"),
+        title = { Text("本次学习选项说明", style = MaterialTheme.typography.titleLarge) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                notes.forEach { note ->
+                    Text(
+                        text = note,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = colors.onSurface,
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) { Text("关闭") }
+        },
+    )
 }

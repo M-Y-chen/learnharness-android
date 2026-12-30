@@ -22,31 +22,14 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.ArrowDropDown
-import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.KeyboardArrowRight
-import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Warning
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -88,9 +71,16 @@ import com.mychen.learnharness.review.ReviewSettings
 import com.mychen.learnharness.ui.ConnectionTestState
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.InfoBanner
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnDropdownMenu
+import com.mychen.learnharness.ui.components.LearnIconButton
+import com.mychen.learnharness.ui.components.LearnOutlinedButton
+import com.mychen.learnharness.ui.components.LearnRadioButton
 import com.mychen.learnharness.ui.components.ProSection
 import com.mychen.learnharness.ui.components.ReviewPermissionsSection
 import com.mychen.learnharness.ui.components.ReviewSettingsEditor
+import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 
 private const val UPSTREAM_URL = "https://github.com/amosblomqvist/learnharness"
@@ -150,6 +140,8 @@ fun SettingsScreen(
     var showClearDialog by rememberSaveable { mutableStateOf(false) }
     var showLicensesDialog by rememberSaveable { mutableStateOf(false) }
     var showAgplDialog by rememberSaveable { mutableStateOf(false) }
+    var moreMenuOpen by remember { mutableStateOf(false) }
+    var showHelpDialog by rememberSaveable { mutableStateOf(false) }
     // 高级设置为页面内子页：离开设置再回来默认回到易懂的主设置；旋转/进程重建也回到主设置。
     var showAdvanced by remember { mutableStateOf(false) }
     val scrollState = rememberScrollState()
@@ -162,6 +154,12 @@ fun SettingsScreen(
     val freeDraft = provider == ProviderPreset.CUSTOM && FreeTier.isFreeBaseUrl(baseUrl)
     val proDraft = provider == ProviderPreset.CUSTOM && ProTier.isProBaseUrl(baseUrl)
     val usingProApplied = ProTier.isPro(settings)
+    // 当前老师模式的边界说明：主界面不再常驻，收进顶栏「更多 → 说明」。
+    val modeNote = when {
+        proDraft -> "当前使用高级教师（理阶 Pro，DeepSeek ${ProTier.MODEL}）：请求经发布者代理转发，凭证由账号管理。要改用自定义老师，可在下方选择其它服务商并保存。"
+        freeDraft -> "当前使用初级教师（免费体验，智谱 GLM）。要改用自定义老师，可在下方选择其它服务商并保存。"
+        else -> "当前使用自定义老师：请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口）。"
+    }
     val appliedKey = buildString {
         append(settings.provider.name).append('|').append(settings.baseUrl).append('|')
             .append(settings.model).append('|').append(settings.apiKey).append('|')
@@ -229,34 +227,49 @@ fun SettingsScreen(
         TopAppBar(
             navigationIcon = {
                 if (showAdvanced) {
-                    IconButton(
+                    LearnIconButton(
+                        icon = LearnIcons.Back,
+                        contentDescription = "返回设置",
                         onClick = { showAdvanced = false },
                         modifier = Modifier.testTag("settings_advanced_back"),
-                    ) {
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = "返回设置",
-                            tint = colors.onSurface,
-                        )
-                    }
+                    )
                 } else if (onOpenMenu != null) {
-                    IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("settings_open_menu")) {
-                        Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
-                    }
+                    LearnIconButton(
+                        icon = LearnIcons.Menu,
+                        contentDescription = "打开菜单",
+                        onClick = onOpenMenu,
+                        modifier = Modifier.testTag("settings_open_menu"),
+                    )
                 }
             },
             title = {
-                Column {
-                    Text(
-                        text = if (showAdvanced) "高级设置" else "设置",
-                        style = MaterialTheme.typography.titleLarge,
-                        color = colors.onSurface,
+                Text(
+                    text = if (showAdvanced) "高级设置" else "设置",
+                    style = MaterialTheme.typography.titleLarge,
+                    color = colors.onSurface,
+                )
+            },
+            actions = {
+                Box {
+                    LearnIconButton(
+                        icon = LearnIcons.More,
+                        contentDescription = "更多",
+                        onClick = { moreMenuOpen = true },
+                        modifier = Modifier.testTag("settings_more"),
                     )
-                    Text(
-                        text = if (showAdvanced) "高级教师开通与用量 · 自定义老师与连接参数" else "老师 · 账号 · 学习",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
+                    LearnDropdownMenu(
+                        expanded = moreMenuOpen,
+                        onDismissRequest = { moreMenuOpen = false },
+                    ) {
+                        DropdownMenuItem(
+                            text = { Text("说明", style = MaterialTheme.typography.bodyMedium) },
+                            onClick = {
+                                moreMenuOpen = false
+                                showHelpDialog = true
+                            },
+                            modifier = Modifier.testTag("settings_help_item"),
+                        )
+                    }
                 }
             },
             colors = TopAppBarDefaults.topAppBarColors(
@@ -290,16 +303,6 @@ fun SettingsScreen(
                     text = "自定义老师（自带模型）",
                     style = MaterialTheme.typography.titleMedium,
                     color = colors.onSurface,
-                )
-                Spacer(Modifier.height(4.dp))
-                Text(
-                    text = when {
-                        proDraft -> "当前使用高级教师（理阶 Pro，DeepSeek ${ProTier.MODEL}）：请求经发布者代理转发，凭证由账号管理。要改用自定义老师，可在下方选择其它服务商并保存。"
-                        freeDraft -> "当前使用初级教师（免费体验，智谱 GLM）。要改用自定义老师，可在下方选择其它服务商并保存。"
-                        else -> "当前使用自定义老师：请求从本机直接发送到你配置的模型服务（需兼容 OpenAI 接口）。"
-                    },
-                    style = MaterialTheme.typography.bodySmall,
-                    color = colors.onSurfaceVariant,
                 )
                 Spacer(Modifier.height(12.dp))
 
@@ -335,13 +338,13 @@ fun SettingsScreen(
                             modifier = Modifier.weight(1f),
                         )
                         Icon(
-                            imageVector = Icons.Default.ArrowDropDown,
+                            imageVector = LearnIcons.ChevronDown,
                             contentDescription = "选择模型服务预设",
                             tint = colors.onSurfaceVariant,
                         )
                     }
                 }
-                DropdownMenu(
+                LearnDropdownMenu(
                     expanded = presetMenuOpen,
                     onDismissRequest = { presetMenuOpen = false },
                 ) {
@@ -379,12 +382,6 @@ fun SettingsScreen(
                     }
                 }
             }
-            Text(
-                text = "选择预设会自动填入 Base URL 与常用模型，模型名仍可手动修改。",
-                style = MaterialTheme.typography.bodySmall,
-                color = colors.onSurfaceVariant,
-                modifier = Modifier.padding(top = 6.dp),
-            )
 
             Spacer(Modifier.height(14.dp))
             OutlinedTextField(
@@ -398,12 +395,10 @@ fun SettingsScreen(
                 label = { Text("Base URL") },
                 placeholder = { Text("https://api.example.com/v1") },
                 isError = baseUrlError.isNotEmpty(),
-                supportingText = {
-                    Text(
-                        baseUrlError.ifEmpty {
-                            "兼容 OpenAI 接口，无需填写 /chat/completions；本地/局域网服务可用 http://"
-                        },
-                    )
+                supportingText = if (baseUrlError.isNotEmpty()) {
+                    { Text(baseUrlError) }
+                } else {
+                    null
                 },
                 singleLine = true,
                 shape = RoundedCornerShape(14.dp),
@@ -424,8 +419,10 @@ fun SettingsScreen(
                 label = { Text("模型名称") },
                 placeholder = { Text("例如：deepseek-chat") },
                 isError = modelError.isNotEmpty(),
-                supportingText = {
-                    Text(modelError.ifEmpty { "模型名可手动输入；可点击下方建议快速填入" })
+                supportingText = if (modelError.isNotEmpty()) {
+                    { Text(modelError) }
+                } else {
+                    null
                 },
                 singleLine = true,
                 shape = RoundedCornerShape(14.dp),
@@ -490,8 +487,10 @@ fun SettingsScreen(
                         )
                     },
                     isError = apiKeyError.isNotEmpty(),
-                    supportingText = {
-                        Text(apiKeyError.ifEmpty { "仅保存在本机应用私有存储，不写入日志，也不会随备份上传" })
+                    supportingText = if (apiKeyError.isNotEmpty()) {
+                        { Text(apiKeyError) }
+                    } else {
+                        null
                     },
                     singleLine = true,
                     shape = RoundedCornerShape(14.dp),
@@ -519,7 +518,7 @@ fun SettingsScreen(
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                text = "应用内语音输入使用 DeepSeek 云端识别（非本地识别）：录音会先上传到 DeepSeek 云端转写，并按量计费；不配置时仍可使用系统输入法自带的语音输入。当前模型服务为 DeepSeek 时直接复用上方 API Key；其他服务商请在此单独填写。",
+                text = "应用内语音输入使用 DeepSeek 云端识别（非本地识别）：录音会上传到 DeepSeek 云端转写并按量计费；当前模型服务为 DeepSeek 时直接复用上方 API Key，其他服务商请在此单独填写。不配置时仍可使用系统输入法自带的语音输入。",
                 style = MaterialTheme.typography.bodySmall,
                 color = colors.onSurfaceVariant,
             )
@@ -565,11 +564,10 @@ fun SettingsScreen(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
-                OutlinedButton(
+                LearnOutlinedButton(
                     onClick = { testConnection() },
                     enabled = connectionTest !is ConnectionTestState.Loading,
                     modifier = Modifier.weight(1f).height(48.dp).testTag("settings_test"),
-                    shape = RoundedCornerShape(14.dp),
                 ) {
                     if (connectionTest is ConnectionTestState.Loading) {
                         CircularProgressIndicator(
@@ -579,30 +577,22 @@ fun SettingsScreen(
                         Spacer(Modifier.width(6.dp))
                         Text("测试中…")
                     } else {
-                        Icon(Icons.Default.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Icon(LearnIcons.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
                         Text("测试连接")
                     }
                 }
-                Button(
+                LearnButton(
                     onClick = { validateAndSave() },
                     modifier = Modifier.weight(1f).height(48.dp).testTag("settings_save"),
-                    shape = RoundedCornerShape(14.dp),
                 ) {
-                    Icon(Icons.Default.Check, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Icon(LearnIcons.Check, contentDescription = null, modifier = Modifier.size(18.dp))
                     Spacer(Modifier.width(6.dp))
                     Text("保存设置")
                 }
             }
 
-            Spacer(Modifier.height(8.dp))
-            Text(
-                text = "「测试连接」使用当前填写的 Base URL 与 API Key 请求 {base}/models，不会保存或记录 Key。",
-                style = MaterialTheme.typography.bodySmall,
-                color = colors.onSurfaceVariant,
-            )
-
-            Spacer(Modifier.height(10.dp))
+            Spacer(Modifier.height(12.dp))
             ConnectionTestResultCard(state = connectionTest)
             } else {
                 TeacherPicker(
@@ -630,7 +620,7 @@ fun SettingsScreen(
                         .fillMaxWidth()
                         .testTag("settings_account")
                         .clickable(role = Role.Button, onClick = onOpenAccount),
-                    shape = RoundedCornerShape(18.dp),
+                    shape = RoundedCornerShape(12.dp),
                     color = colors.surfaceContainerLow,
                     border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
                 ) {
@@ -660,7 +650,7 @@ fun SettingsScreen(
                 }
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    text = "可选功能：登录后可同步会话、要点与设置；API Key 仅在设置同步口令后以加密形式上传。不登录不影响本地使用。",
+                    text = "可选功能：登录后可同步会话、要点与设置；API Key 仅在设置同步口令后以密文上传。不登录不影响本地使用。",
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurfaceVariant,
                 )
@@ -695,7 +685,7 @@ fun SettingsScreen(
             Spacer(Modifier.height(10.dp))
             Surface(
                 modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(18.dp),
+                shape = RoundedCornerShape(12.dp),
                 color = colors.surfaceContainerLow,
                 border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
             ) {
@@ -772,7 +762,7 @@ fun SettingsScreen(
             Spacer(Modifier.height(14.dp))
             Surface(
                 modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(18.dp),
+                shape = RoundedCornerShape(12.dp),
                 color = colors.surfaceContainerLow,
                 border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
             ) {
@@ -798,23 +788,16 @@ fun SettingsScreen(
             }
 
             Spacer(Modifier.height(20.dp))
-            OutlinedButton(
+            LearnOutlinedButton(
                 onClick = { showClearDialog = true },
                 modifier = Modifier.fillMaxWidth().height(48.dp).testTag("settings_clear"),
-                shape = RoundedCornerShape(14.dp),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = colors.error),
                 border = BorderStroke(1.dp, colors.error.copy(alpha = 0.6f)),
             ) {
-                Icon(Icons.Default.Delete, contentDescription = null, modifier = Modifier.size(18.dp))
+                Icon(LearnIcons.Trash, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(Modifier.width(6.dp))
                 Text("清空本地数据")
             }
-            Spacer(Modifier.height(6.dp))
-            Text(
-                text = "将删除本机保存的全部会话、知识要点、设置与 API Key，并解除本机账号绑定、清除登录状态与保险库缓存；不会删除云端数据（重新登录可恢复）。",
-                style = MaterialTheme.typography.bodySmall,
-                color = colors.onSurfaceVariant,
-            )
             }
         }
     }
@@ -841,6 +824,13 @@ fun SettingsScreen(
             onDismiss = { showAgplDialog = false },
         )
     }
+    if (showHelpDialog) {
+        SettingsHelpDialog(
+            showAdvanced = showAdvanced,
+            modeNote = modeNote,
+            onDismiss = { showHelpDialog = false },
+        )
+    }
 }
 
 @Composable
@@ -857,12 +847,6 @@ private fun TeacherPicker(
         text = "选择老师",
         style = MaterialTheme.typography.titleMedium,
         color = colors.onSurface,
-    )
-    Spacer(Modifier.height(4.dp))
-    Text(
-        text = "日常学习用初级教师就够了；遇到难题或想学得更深，可以选高级教师。",
-        style = MaterialTheme.typography.bodySmall,
-        color = colors.onSurfaceVariant,
     )
     Spacer(Modifier.height(12.dp))
 
@@ -919,10 +903,10 @@ private fun TeacherPicker(
     Surface(
         modifier = Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(18.dp))
+            .clip(RoundedCornerShape(12.dp))
             .clickable(role = Role.Button, onClick = onOpenAdvanced)
             .testTag("settings_open_advanced"),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(12.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -931,7 +915,7 @@ private fun TeacherPicker(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Icon(
-                imageVector = Icons.Default.Settings,
+                imageVector = LearnIcons.Sliders,
                 contentDescription = null,
                 tint = colors.onSurfaceVariant,
                 modifier = Modifier.size(20.dp),
@@ -951,18 +935,12 @@ private fun TeacherPicker(
                 )
             }
             Icon(
-                imageVector = Icons.Default.KeyboardArrowRight,
+                imageVector = LearnIcons.ChevronRight,
                 contentDescription = "进入高级设置",
                 tint = colors.onSurfaceVariant,
             )
         }
     }
-    Spacer(Modifier.height(6.dp))
-    Text(
-        text = "普通使用无需打开；要开通高级教师、查看用量或接入自己的模型时再进入。",
-        style = MaterialTheme.typography.labelSmall,
-        color = colors.onSurfaceVariant,
-    )
 }
 
 @Composable
@@ -975,7 +953,7 @@ private fun TeacherOption(
     onClick: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val shape = RoundedCornerShape(18.dp)
+    val shape = RoundedCornerShape(12.dp)
     Surface(
         modifier = Modifier
             .fillMaxWidth()
@@ -1022,7 +1000,7 @@ private fun TeacherOption(
                     color = colors.onSurfaceVariant,
                 )
             }
-            RadioButton(selected = selected, onClick = null)
+            LearnRadioButton(selected = selected, onClick = onClick)
         }
     }
 }
@@ -1056,7 +1034,7 @@ private fun ConnectionTestResultCard(state: ConnectionTestState) {
         is ConnectionTestState.Idle -> Unit
         is ConnectionTestState.Loading -> InfoBanner(
             text = "正在请求 {base}/models 测试连接…",
-            icon = Icons.Default.Refresh,
+            icon = LearnIcons.Refresh,
             modifier = Modifier.testTag("settings_test_result"),
         )
 
@@ -1071,7 +1049,7 @@ private fun ConnectionTestResultCard(state: ConnectionTestState) {
                 Column(modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(
-                            imageVector = Icons.Default.CheckCircle,
+                            imageVector = LearnIcons.CheckCircle,
                             contentDescription = null,
                             tint = extended.correct,
                             modifier = Modifier.size(18.dp),
@@ -1116,7 +1094,7 @@ private fun ConnectionTestResultCard(state: ConnectionTestState) {
             ) {
                 Row(modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
                     Icon(
-                        imageVector = Icons.Default.Warning,
+                        imageVector = LearnIcons.Warning,
                         contentDescription = null,
                         tint = colors.onErrorContainer,
                         modifier = Modifier.size(18.dp),
@@ -1143,9 +1121,9 @@ private fun ConnectionTestResultCard(state: ConnectionTestState) {
 @Composable
 private fun LicensesDialog(onDismiss: () -> Unit) {
     val colors = MaterialTheme.colorScheme
-    AlertDialog(
+    LearnAlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("开源许可与第三方声明") },
+        title = { Text("开源许可与第三方声明", style = MaterialTheme.typography.titleLarge) },
         text = {
             Column(
                 modifier = Modifier
@@ -1238,21 +1216,73 @@ private fun AgplDialog(context: android.content.Context, onDismiss: () -> Unit) 
                 .use { it.readText() }
         }.getOrDefault("无法加载许可全文，请查看仓库中的 LICENSE 文件。")
     }
-    AlertDialog(
+    LearnAlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("GNU AGPL-3.0 许可全文") },
+        title = { Text("GNU AGPL-3.0 许可全文", style = MaterialTheme.typography.titleLarge) },
         text = {
             SelectionContainer {
                 Text(
                     text = licenseText,
                     style = MaterialTheme.typography.bodySmall.copy(
                         fontFamily = FontFamily.Monospace,
-                        lineHeight = 18.sp,
+                        lineHeight = 20.sp,
                     ),
                     modifier = Modifier
                         .heightIn(max = 460.dp)
                         .verticalScroll(rememberScrollState()),
                 )
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) { Text("关闭") }
+        },
+    )
+}
+
+/**
+ * 顶栏「更多 → 说明」：原先常驻在表单里的解释性小字集中到这里，
+ * 保留当前老师模式、连接与存储边界；正文 15sp，不再把说明铺在主界面。
+ */
+@Composable
+private fun SettingsHelpDialog(
+    showAdvanced: Boolean,
+    modeNote: String,
+    onDismiss: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    val notes = if (showAdvanced) {
+        listOf(
+            modeNote,
+            "服务预设：选择预设会自动填入 Base URL 与常用模型，模型名仍可手动修改。",
+            "Base URL：兼容 OpenAI 接口，无需填写 /chat/completions；本地或局域网服务可用 http://。",
+            "模型名称：可手动输入，也可点击下方建议快速填入。",
+            "API Key：仅保存在本机应用私有存储，不写入日志，也不会随备份上传。",
+            "测试连接：使用当前填写的 Base URL 与 API Key 请求 {base}/models，不会保存或记录 Key。",
+        )
+    } else {
+        listOf(
+            "日常学习用初级教师就够了；遇到难题或想学得更深，可以选高级教师。",
+            "高级设置里可开通高级教师、查看用量或接入自己的模型；普通使用无需打开。",
+        )
+    }
+    LearnAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("settings_help_dialog"),
+        title = { Text("说明", style = MaterialTheme.typography.titleLarge) },
+        text = {
+            Column(
+                modifier = Modifier
+                    .heightIn(max = 460.dp)
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                notes.forEach { note ->
+                    Text(
+                        text = note,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = colors.onSurface,
+                    )
+                }
             }
         },
         confirmButton = {

@@ -346,13 +346,13 @@ object DiscoverAi {
         val prefix = idPrefix.trim().ifBlank { "ai" }
         val strict = runCatching {
             val jsonText = extractJson(raw)
-                ?: throw DiscoverAiException("AI 返回的内容无法解析，请重试")
+            ?: throw DiscoverAiException("模型返回的内容无法解析，请重试")
             val root = runCatching { lenientJson.parseToJsonElement(jsonText) }
-                .getOrElse { throw DiscoverAiException("AI 返回的内容无法解析，请重试") }
-            val objects = root as? JsonObject ?: throw DiscoverAiException("AI 返回的内容无法解析，请重试")
+            .getOrElse { throw DiscoverAiException("模型返回的内容无法解析，请重试") }
+        val objects = root as? JsonObject ?: throw DiscoverAiException("模型返回的内容无法解析，请重试")
             val array = objects["cards"] as? JsonArray
-                ?: throw DiscoverAiException("AI 没有返回知识卡列表，请重试")
-            if (array.isEmpty()) throw DiscoverAiException("AI 没有返回可用的知识卡，请重试")
+            ?: throw DiscoverAiException("模型没有返回知识卡列表，请重试")
+            if (array.isEmpty()) throw DiscoverAiException("模型没有返回可用的知识卡，请重试")
             cardsFromObjects(array.mapNotNull { it as? JsonObject }, prefix, existingTitles, maxCards)
         }
         if (strict.isSuccess) return strict.getOrThrow()
@@ -360,7 +360,7 @@ object DiscoverAi {
         // 按字段挽救其中完整的卡片，避免整批作废（仍经过 draftToCard 的全部校验）。
         val tolerant = runCatching { parseTolerantCards(raw, prefix, existingTitles, maxCards) }.getOrNull()
         if (tolerant != null && tolerant.cards.isNotEmpty()) return tolerant
-        throw strict.exceptionOrNull() ?: DiscoverAiException("AI 返回的内容无法解析，请重试")
+                throw strict.exceptionOrNull() ?: DiscoverAiException("模型返回的内容无法解析，请重试")
     }
 
     private fun cardsFromObjects(
@@ -389,7 +389,7 @@ object DiscoverAi {
             }
             cards += card
         }
-        if (cards.isEmpty()) throw DiscoverAiException("AI 返回的知识卡不符合格式，请重试")
+                    if (cards.isEmpty()) throw DiscoverAiException("模型返回的知识卡不符合格式，请重试")
         return ParseResult(cards = cards, dropped = dropped)
     }
 

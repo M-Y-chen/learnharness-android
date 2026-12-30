@@ -14,9 +14,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -35,6 +33,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.mychen.learnharness.account.ProUiState
+import com.mychen.learnharness.ui.theme.LearnIcons
 import java.time.Instant
 import java.time.ZoneId
 import java.util.Locale
@@ -58,6 +57,7 @@ internal fun ProSection(
 ) {
     val colors = MaterialTheme.colorScheme
     var code by rememberSaveable { mutableStateOf("") }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
     val status = when {
         !proState.available -> "未配置"
         !proState.signedIn -> "未登录"
@@ -71,7 +71,7 @@ internal fun ProSection(
 
     Surface(
         modifier = modifier.fillMaxWidth().testTag("pro_section"),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(12.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -98,6 +98,13 @@ internal fun ProSection(
                     )
                 }
                 Spacer(Modifier.weight(1f))
+                LearnIconButton(
+                    icon = LearnIcons.Info,
+                    contentDescription = "高级教师说明",
+                    onClick = { showHelp = true },
+                    modifier = Modifier.testTag("pro_help"),
+                    tint = colors.onSurfaceVariant,
+                )
                 TextButton(
                     onClick = onRefresh,
                     enabled = proState.signedIn && !proState.busy,
@@ -139,7 +146,7 @@ internal fun ProSection(
 
                 !proState.signedIn -> {
                     Text(
-                        text = "高级教师按账号开通：登录后可用兑换码开通（内测中）。初级教师与自定义老师不受影响。",
+                        text = "登录后可用兑换码开通（内测中）；初级教师与自定义老师不受影响。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -151,20 +158,18 @@ internal fun ProSection(
                             color = colors.onSurfaceVariant,
                         )
                         Spacer(Modifier.height(8.dp))
-                        OutlinedButton(
+                        LearnOutlinedButton(
                             onClick = onStopPro,
                             modifier = Modifier.fillMaxWidth().testTag("pro_stop"),
-                            shape = RoundedCornerShape(12.dp),
                         ) {
                             Text("切回原设置")
                         }
                     }
                     if (onOpenAccount != null) {
                         Spacer(Modifier.height(8.dp))
-                        Button(
+                        LearnButton(
                             onClick = onOpenAccount,
                             modifier = Modifier.fillMaxWidth().testTag("pro_open_account"),
-                            shape = RoundedCornerShape(12.dp),
                         ) {
                             Text("去登录账号")
                         }
@@ -172,14 +177,7 @@ internal fun ProSection(
                 }
 
                 else -> {
-                    Text(
-                        text = "高级教师（理阶 Pro）使用 deepseek-v4-pro（发布者代理转发至 DeepSeek），按 30 天周期限额；请求仅记录 token 用量用于额度统计，不保存对话正文。",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = colors.onSurfaceVariant,
-                    )
-
                     if (proState.active) {
-                        Spacer(Modifier.height(10.dp))
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(
                                 text = proState.planName,
@@ -247,29 +245,26 @@ internal fun ProSection(
                                     color = colors.error,
                                 )
                                 Spacer(Modifier.height(8.dp))
-                                Button(
+                                LearnButton(
                                     onClick = onUsePro,
                                     enabled = !proState.busy,
                                     modifier = Modifier.fillMaxWidth().testTag("pro_use"),
-                                    shape = RoundedCornerShape(12.dp),
                                 ) {
                                     Text(if (proState.busy) "处理中…" else "获取高级教师凭证并启用")
                                 }
                             }
                             Spacer(Modifier.height(8.dp))
-                            OutlinedButton(
+                            LearnOutlinedButton(
                                 onClick = onStopPro,
                                 modifier = Modifier.fillMaxWidth().testTag("pro_stop"),
-                                shape = RoundedCornerShape(12.dp),
                             ) {
                                 Text("切回原设置")
                             }
                         } else {
-                            Button(
+                            LearnButton(
                                 onClick = onUsePro,
                                 enabled = !proState.busy,
                                 modifier = Modifier.fillMaxWidth().testTag("pro_use"),
-                                shape = RoundedCornerShape(12.dp),
                             ) {
                                 Text(if (proState.busy) "处理中…" else "使用高级教师")
                             }
@@ -283,10 +278,9 @@ internal fun ProSection(
                                 color = colors.error,
                             )
                             Spacer(Modifier.height(8.dp))
-                            OutlinedButton(
+                            LearnOutlinedButton(
                                 onClick = onStopPro,
                                 modifier = Modifier.fillMaxWidth().testTag("pro_stop"),
-                                shape = RoundedCornerShape(12.dp),
                             ) {
                                 Text("切回原设置")
                             }
@@ -327,28 +321,51 @@ internal fun ProSection(
                             ),
                         )
                         Spacer(Modifier.height(10.dp))
-                        Button(
+                        LearnButton(
                             onClick = { onRedeem(code.trim()) },
                             enabled = !proState.busy && code.isNotBlank(),
                             modifier = Modifier.fillMaxWidth().testTag("pro_redeem"),
-                            shape = RoundedCornerShape(12.dp),
                         ) {
                             Text(if (proState.busy) "处理中…" else "兑换并启用高级教师")
                         }
                     }
                 }
             }
-
-            if (proState.active || proState.signedIn) {
-                Spacer(Modifier.height(10.dp))
-                Text(
-                    text = "说明：高级教师为发布者托管的付费模型服务；内测期以兑换码开通，支付（应用商店订阅/内购）尚未接入。初级教师与自定义老师始终保留。",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = colors.onSurfaceVariant,
-                )
-            }
         }
     }
+
+    if (showHelp) {
+        ProHelpDialog(onDismiss = { showHelp = false })
+    }
+}
+
+/** 「高级教师」说明弹窗：代理边界、限额口径与内测期开通方式收进信息按钮，不常驻设置表单。 */
+@Composable
+private fun ProHelpDialog(onDismiss: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    val notes = listOf(
+        "高级教师（理阶 Pro）使用 deepseek-v4-pro（发布者代理转发至 DeepSeek），按 30 天周期限额；请求仅记录 token 用量用于额度统计，不保存对话正文。",
+        "高级教师为发布者托管的付费模型服务；内测期以兑换码开通，支付（应用商店订阅/内购）尚未接入。初级教师与自定义老师始终保留。",
+    )
+    LearnAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("pro_help_dialog"),
+        title = { Text("高级教师说明", style = MaterialTheme.typography.titleLarge) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                notes.forEach { note ->
+                    Text(
+                        text = note,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = colors.onSurface,
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) { Text("关闭") }
+        },
+    )
 }
 
 @Composable

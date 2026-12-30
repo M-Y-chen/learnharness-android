@@ -5,6 +5,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -28,16 +29,9 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.KeyboardArrowRight
-import androidx.compose.material.icons.filled.Star
-import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -51,14 +45,16 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -75,8 +71,14 @@ import com.mychen.learnharness.domain.knowledge.KnowledgeMastery
 import com.mychen.learnharness.domain.knowledge.KnowledgeNode
 import com.mychen.learnharness.review.ReviewUiState
 import com.mychen.learnharness.ui.components.EmptyState
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnIconButton
+import com.mychen.learnharness.ui.components.LearnOutlinedButton
 import com.mychen.learnharness.ui.components.MarkdownText
 import com.mychen.learnharness.ui.components.PrimaryTabHeader
+import com.mychen.learnharness.ui.theme.LearnIcons
+import com.mychen.learnharness.ui.theme.LearnPalette
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 import kotlin.math.cos
 import kotlin.math.roundToInt
@@ -84,15 +86,6 @@ import kotlin.math.sin
 import kotlin.math.sqrt
 
 private enum class KnowledgeViewMode { CLOUD, BLOCK }
-
-private val ClusterAccents = listOf(
-    Color(0xFF6C5CE7),
-    Color(0xFF00897B),
-    Color(0xFFD98B1F),
-    Color(0xFFC2185B),
-    Color(0xFF2D7FF9),
-    Color(0xFF7B61FF),
-)
 
 /**
  * 知识云图（云图 / 框图 两种视图）+ 节点详情。
@@ -117,6 +110,7 @@ fun KnowledgeMapScreen(
     var modeName by rememberSaveable { mutableStateOf(KnowledgeViewMode.CLOUD.name) }
     val mode = runCatching { KnowledgeViewMode.valueOf(modeName) }.getOrDefault(KnowledgeViewMode.CLOUD)
     var selectedNodeId by rememberSaveable { mutableStateOf<String?>(null) }
+    var showInfo by rememberSaveable { mutableStateOf(false) }
 
     val masteredCount = data.nodes.count { it.mastery == KnowledgeMastery.MASTERED }
     val learningCount = data.nodes.count { it.mastery == KnowledgeMastery.LEARNING }
@@ -128,21 +122,15 @@ fun KnowledgeMapScreen(
             onOpenMenu = onOpenMenu,
             menuTag = "map_open_menu",
             modifier = Modifier.statusBarsPadding(),
-            title = {
-                Text(
-                    text = if (data.nodes.isEmpty()) {
-                        "还没有知识要点"
-                    } else {
-                        "已掌握 $masteredCount · 学习中 $learningCount · 未开始 $notStartedCount"
-                    },
-                    style = MaterialTheme.typography.labelMedium,
-                    color = colors.onSurfaceVariant,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.testTag("map_summary"),
-                )
-            },
-        )
+        ) {
+            LearnIconButton(
+                icon = LearnIcons.Info,
+                contentDescription = "云图说明",
+                onClick = { showInfo = true },
+                tint = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.testTag("map_info"),
+            )
+        }
 
         if (data.nodes.isEmpty()) {
             Column(
@@ -151,23 +139,21 @@ fun KnowledgeMapScreen(
                 verticalArrangement = Arrangement.Center,
             ) {
                 EmptyState(
-                    icon = Icons.Default.Star,
+                    icon = LearnIcons.Map,
                     title = "知识云图还在等第一颗星",
-                    message = "完成一次学习并生成知识要点后，它们会在这里按主题组成云图；已掌握、学习中和未开始会用颜色区分。",
+                    message = "完成一次学习并生成知识要点后，会在这里按主题组成云图。",
                 )
                 Spacer(Modifier.height(8.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Button(
+                    LearnButton(
                         onClick = onStartLearning,
                         modifier = Modifier.testTag("map_empty_start"),
-                        shape = RoundedCornerShape(14.dp),
                     ) {
                         Text("去对话学习")
                     }
-                    OutlinedButton(
+                    LearnOutlinedButton(
                         onClick = onOpenNotes,
                         modifier = Modifier.testTag("map_empty_notes"),
-                        shape = RoundedCornerShape(14.dp),
                     ) {
                         Text("查看知识要点")
                     }
@@ -178,13 +164,13 @@ fun KnowledgeMapScreen(
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 2.dp, bottom = 2.dp),
             ) {
                 Row(
-                    modifier = Modifier.fillMaxWidth(),
+                    modifier = Modifier.fillMaxWidth().testTag("map_summary"),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     val correct = LocalLearnColors.current.correct
                     MasteryLegendDot(color = correct, label = "已掌握", count = masteredCount)
                     Spacer(Modifier.width(10.dp))
-                    MasteryLegendDot(color = colors.tertiary, label = "学习中", count = learningCount)
+                    MasteryLegendDot(color = LearnPalette.Warning, label = "学习中", count = learningCount)
                     Spacer(Modifier.width(10.dp))
                     MasteryLegendDot(color = colors.outline, label = "未开始", count = notStartedCount)
                     Spacer(Modifier.weight(1f))
@@ -193,14 +179,6 @@ fun KnowledgeMapScreen(
                         onSelect = { modeName = it.name },
                     )
                 }
-                Spacer(Modifier.height(4.dp))
-                Text(
-                    text = "点开节点看知识点与掌握程度；连线表示同一来源/主题（AI 推理链抽取后续接入）。",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = colors.onSurfaceVariant,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
             }
 
             if (mode == KnowledgeViewMode.CLOUD) {
@@ -247,16 +225,53 @@ fun KnowledgeMapScreen(
             },
         )
     }
+
+    if (showInfo) {
+        LearnAlertDialog(
+            onDismissRequest = { showInfo = false },
+            modifier = Modifier.testTag("map_info_dialog"),
+            title = { Text("云图说明", style = MaterialTheme.typography.titleLarge) },
+            text = {
+                Column {
+                    Text(
+                        text = "每个聚类可双指缩放、拖动平移；点按节点查看知识点与掌握程度。连线只表示同一来源/主题。",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        text = "掌握规则：最近一次自评「记得/轻松」且复习稳定度 ≥ 7 天为「已掌握」；有复习记录但未达到为「学习中」；未入队或尚未复习为「未开始」。",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        text = "云图只按知识要点与复习记录聚类，当前不包含自动推理链，也不会伪造推理链。",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = { showInfo = false },
+                    modifier = Modifier.testTag("map_info_close"),
+                ) {
+                    Text("知道了")
+                }
+            },
+        )
+    }
 }
 
 @Composable
 private fun MasteryLegendDot(color: Color, label: String, count: Int) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Box(modifier = Modifier.size(8.dp).clip(CircleShape).background(color))
-        Spacer(Modifier.width(4.dp))
+        Spacer(Modifier.width(5.dp))
         Text(
             text = "$label $count",
-            style = MaterialTheme.typography.labelSmall,
+            style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             maxLines = 1,
         )
@@ -308,20 +323,24 @@ private fun ClusterCloudBand(
 ) {
     val colors = MaterialTheme.colorScheme
     val correct = LocalLearnColors.current.correct
-    val accent = ClusterAccents[(cluster.id.hashCode() and 0x7fffffff) % ClusterAccents.size]
+    val accent = colors.onSurfaceVariant
     val nodes = cluster.nodes
     val gridRows = if (nodes.size > 8) (nodes.size + 2) / 3 else 0
     val bandHeight = when {
-        nodes.size <= 4 -> 188.dp
-        nodes.size <= 8 -> 232.dp
-        else -> maxOf(286.dp, (gridRows * 74 + 8).dp)
+        nodes.size <= 4 -> 206.dp
+        nodes.size <= 8 -> 256.dp
+        else -> maxOf(312.dp, (gridRows * 86 + 8).dp)
     }
-    val shape = RoundedCornerShape(24.dp)
+    val shape = RoundedCornerShape(12.dp)
+    // 1.9.3：每个聚类卡片内可双指缩放 / 拖动平移（0.7×–3.5×）；点按节点仍打开详情。
+    var zoom by rememberSaveable(cluster.id) { mutableStateOf(1f) }
+    var panX by rememberSaveable(cluster.id) { mutableStateOf(0f) }
+    var panY by rememberSaveable(cluster.id) { mutableStateOf(0f) }
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = shape,
         color = colors.surfaceContainerLow,
-        border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.65f)),
+        border = BorderStroke(1.dp, colors.outlineVariant),
     ) {
         Column(modifier = Modifier.fillMaxWidth().padding(top = 10.dp, bottom = 4.dp)) {
             Row(
@@ -337,7 +356,7 @@ private fun ClusterCloudBand(
                 Spacer(Modifier.width(7.dp))
                 Text(
                     text = cluster.title,
-                    style = MaterialTheme.typography.labelLarge,
+                    style = MaterialTheme.typography.titleSmall,
                     color = colors.onSurface,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
@@ -349,9 +368,34 @@ private fun ClusterCloudBand(
                     color = colors.onSurfaceVariant,
                 )
             }
-            BoxWithConstraints(modifier = Modifier.fillMaxWidth().height(bandHeight)) {
-                val nodeWidth = 88.dp
-                val nodeHeight = 64.dp
+            BoxWithConstraints(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(bandHeight)
+                    .clip(RoundedCornerShape(10.dp))
+                    .testTag("map_cloud_canvas")
+                    .semantics {
+                        // 无障碍：读出当前缩放倍数（也便于自动化验证双指缩放）。
+                        stateDescription = "缩放 ${(zoom * 10).roundToInt() / 10f} 倍"
+                    }
+                    .pointerInput(cluster.id) {
+                        detectTransformGestures { centroid, pan, gestureZoom, _ ->
+                            val newZoom = (zoom * gestureZoom).coerceIn(0.7f, 3.5f)
+                            val factor = newZoom / zoom
+                            val center = Offset(size.width / 2f, size.height / 2f)
+                            var next = (centroid - center) * (1f - factor) + Offset(panX, panY) * factor + pan
+                            val maxX = size.width * newZoom * 0.6f
+                            val maxY = size.height * newZoom * 0.6f
+                            next = Offset(next.x.coerceIn(-maxX, maxX), next.y.coerceIn(-maxY, maxY))
+                            zoom = newZoom
+                            panX = next.x
+                            panY = next.y
+                        }
+                    },
+            ) {
+                // 108dp：7–8 个汉字的 14sp 标题可在一行内放下（如「条件概率的定义」），避免单字换行。
+                val nodeWidth = 108.dp
+                val nodeHeight = 76.dp
                 val positions = remember(nodes, cluster.id, maxWidth, maxHeight) {
                     cloudPositions(
                         count = nodes.size,
@@ -365,29 +409,22 @@ private fun ClusterCloudBand(
                 val centerX = maxWidth / 2
                 val centerY = maxHeight / 2
                 val starSeed = cluster.id.hashCode() and 0x7fffffff
+                Box(
+                    modifier = Modifier.fillMaxSize().graphicsLayer {
+                        scaleX = zoom
+                        scaleY = zoom
+                        translationX = panX
+                        translationY = panY
+                        transformOrigin = TransformOrigin(0.5f, 0.5f)
+                    },
+                ) {
                 Canvas(modifier = Modifier.matchParentSize()) {
-                    // 柔和星云光晕
-                    drawCircle(
-                        brush = Brush.radialGradient(
-                            colors = listOf(accent.copy(alpha = 0.22f), Color.Transparent),
-                            center = Offset(centerX.toPx(), centerY.toPx()),
-                            radius = size.minDimension * 0.62f,
-                        ),
-                        radius = size.minDimension * 0.62f,
-                        center = Offset(centerX.toPx(), centerY.toPx()),
-                    )
-                    // 细环与散落星点
-                    drawCircle(
-                        color = accent.copy(alpha = 0.18f),
-                        radius = size.minDimension * 0.38f,
-                        center = Offset(centerX.toPx(), centerY.toPx()),
-                        style = Stroke(width = 1.dp.toPx()),
-                    )
+                    // 极淡的中性星点（对齐桌面版云图的星野气质；不再有彩色光晕/大圆）
                     for (i in 0 until 14) {
                         val angle = ((starSeed + i * 53) % 360) * Math.PI / 180.0
                         val r = size.minDimension * (0.22f + 0.24f * ((i * 7) % 5) / 5f)
                         drawCircle(
-                            color = accent.copy(alpha = 0.24f),
+                            color = accent.copy(alpha = 0.30f),
                             radius = (1.1f + (i % 3) * 0.35f).dp.toPx(),
                             center = Offset(
                                 centerX.toPx() + (cos(angle) * r).toFloat(),
@@ -404,7 +441,7 @@ private fun ClusterCloudBand(
                             val next = centers.getOrNull(i + 1)
                             if (next != null) {
                                 drawLine(
-                                    color = accent.copy(alpha = 0.34f),
+                                    color = accent.copy(alpha = 0.42f),
                                     start = centers[i],
                                     end = next,
                                     strokeWidth = 1.1.dp.toPx(),
@@ -412,7 +449,7 @@ private fun ClusterCloudBand(
                             }
                             if (i + 2 < centers.size) {
                                 drawLine(
-                                    color = accent.copy(alpha = 0.14f),
+                                    color = accent.copy(alpha = 0.20f),
                                     start = centers[i],
                                     end = centers[i + 2],
                                     strokeWidth = 0.9.dp.toPx(),
@@ -426,7 +463,7 @@ private fun ClusterCloudBand(
                     val density = LocalDensity.current
                     val left = with(density) { x.roundToPx() }
                     val top = with(density) { y.roundToPx() }
-                    val masteryColor = masteryColor(node.mastery, correct, colors.tertiary, colors.outline)
+                    val masteryColor = masteryColor(node.mastery, correct, LearnPalette.Warning, colors.outline)
                     Column(
                         modifier = Modifier
                             .width(nodeWidth)
@@ -444,7 +481,7 @@ private fun ClusterCloudBand(
                             modifier = Modifier
                                 .size(22.dp)
                                 .clip(CircleShape)
-                                .background(colors.surface)
+                                    .background(colors.surfaceContainerLow)
                                 .border(2.dp, masteryColor, CircleShape),
                             contentAlignment = Alignment.Center,
                         ) {
@@ -458,15 +495,33 @@ private fun ClusterCloudBand(
                         Spacer(Modifier.height(3.dp))
                         Text(
                             text = node.title,
-                            style = MaterialTheme.typography.labelSmall,
+                            style = MaterialTheme.typography.bodySmall,
                             color = colors.onSurface,
                             textAlign = TextAlign.Center,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
-                            lineHeight = 13.sp,
                             modifier = Modifier.fillMaxWidth(),
                         )
                     }
+                }
+                }
+                if (zoom != 1f || panX != 0f || panY != 0f) {
+                    LearnIconButton(
+                        icon = LearnIcons.Refresh,
+                        contentDescription = "重置视图",
+                        onClick = {
+                            zoom = 1f
+                            panX = 0f
+                            panY = 0f
+                        },
+                        tint = colors.onSurfaceVariant,
+                        iconSize = 18.dp,
+                        buttonSize = 40.dp,
+                        modifier = Modifier
+                            .align(Alignment.TopEnd)
+                            .padding(4.dp)
+                            .testTag("map_cloud_reset"),
+                    )
                 }
             }
         }
@@ -480,13 +535,13 @@ private fun ClusterBlockDiagram(
 ) {
     val colors = MaterialTheme.colorScheme
     val correct = LocalLearnColors.current.correct
-    val accent = ClusterAccents[(cluster.id.hashCode() and 0x7fffffff) % ClusterAccents.size]
-    val shape = RoundedCornerShape(22.dp)
+    val accent = colors.onSurfaceVariant
+    val shape = RoundedCornerShape(12.dp)
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = shape,
         color = colors.surfaceContainerLow,
-        border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.65f)),
+        border = BorderStroke(1.dp, colors.outlineVariant),
     ) {
         Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -530,14 +585,14 @@ private fun ClusterBlockDiagram(
                             strokeWidth = 2.dp.toPx(),
                         )
                     }
-                    val masteryColor = masteryColor(node.mastery, correct, colors.tertiary, colors.outline)
+                    val masteryColor = masteryColor(node.mastery, correct, LearnPalette.Warning, colors.outline)
                     Surface(
                         modifier = Modifier
                             .weight(1f)
                             .clip(RoundedCornerShape(14.dp))
                             .clickable(role = Role.Button) { onNodeClick(node) }
                             .testTag("block_node_${node.id}"),
-                        shape = RoundedCornerShape(14.dp),
+                        shape = RoundedCornerShape(10.dp),
                         color = colors.surface,
                         border = BorderStroke(1.dp, masteryColor.copy(alpha = 0.45f)),
                     ) {
@@ -570,7 +625,7 @@ private fun ClusterBlockDiagram(
                                 )
                             }
                             Icon(
-                                imageVector = Icons.Default.KeyboardArrowRight,
+                                imageVector = LearnIcons.ChevronRight,
                                 contentDescription = "查看 ${node.title}",
                                 tint = colors.onSurfaceVariant.copy(alpha = 0.7f),
                                 modifier = Modifier.size(18.dp),
@@ -592,7 +647,7 @@ private fun KnowledgeNodeDialog(
 ) {
     val colors = MaterialTheme.colorScheme
     val correct = LocalLearnColors.current.correct
-    val masteryColor = masteryColor(node.mastery, correct, colors.tertiary, colors.outline)
+    val masteryColor = masteryColor(node.mastery, correct, LearnPalette.Warning, colors.outline)
     Dialog(
         onDismissRequest = onDismiss,
         properties = DialogProperties(usePlatformDefaultWidth = false),
@@ -603,9 +658,9 @@ private fun KnowledgeNodeDialog(
         ) {
             Surface(
                 modifier = Modifier.fillMaxWidth().fillMaxHeight(0.78f).testTag("map_node_detail"),
-                shape = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp),
-                color = colors.surface,
-                tonalElevation = 8.dp,
+                shape = RoundedCornerShape(topStart = 18.dp, topEnd = 18.dp),
+                color = colors.background,
+                tonalElevation = 0.dp,
             ) {
                 Column(modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -622,9 +677,13 @@ private fun KnowledgeNodeDialog(
                             )
                         }
                         Spacer(Modifier.weight(1f))
-                        IconButton(onClick = onDismiss, modifier = Modifier.testTag("map_detail_close")) {
-                            Icon(Icons.Default.Close, contentDescription = "关闭", tint = colors.onSurfaceVariant)
-                        }
+                        LearnIconButton(
+                            icon = LearnIcons.Close,
+                            contentDescription = "关闭",
+                            onClick = onDismiss,
+                            tint = colors.onSurfaceVariant,
+                            modifier = Modifier.testTag("map_detail_close"),
+                        )
                     }
                     Spacer(Modifier.height(4.dp))
                     Text(
@@ -668,17 +727,11 @@ private fun KnowledgeNodeDialog(
                                 }
                             } else {
                                 Text(
-                                    text = "还没有进入复习计划；完成学习并生成知识要点后会自动加入复习队列。",
+                                    text = "尚未加入复习计划。",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = colors.onSurfaceVariant,
                                 )
                             }
-                            Spacer(Modifier.height(4.dp))
-                            Text(
-                                text = "掌握规则：最近一次自评「记得/轻松」且复习稳定度 ≥ 7 天；有复习记录但未达到为「学习中」。",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = colors.onSurfaceVariant,
-                            )
                         }
                     }
 
@@ -702,28 +755,20 @@ private fun KnowledgeNodeDialog(
                         horizontalArrangement = Arrangement.spacedBy(10.dp),
                     ) {
                         if (node.inReview && node.reviewItemId != null) {
-                            Button(
+                            LearnButton(
                                 onClick = { onStartReview(node.reviewItemId) },
                                 modifier = Modifier.weight(1f).height(48.dp).testTag("map_detail_review"),
-                                shape = RoundedCornerShape(14.dp),
                             ) {
                                 Text("去复习")
                             }
                         }
-                        OutlinedButton(
+                        LearnOutlinedButton(
                             onClick = onOpenNotes,
                             modifier = Modifier.weight(1f).height(48.dp).testTag("map_detail_notes"),
-                            shape = RoundedCornerShape(14.dp),
                         ) {
                             Text("查看知识要点")
                         }
                     }
-                    Spacer(Modifier.height(6.dp))
-                    Text(
-                        text = "云图当前只按知识要点与复习记录聚类，连线表示同源/同组；不会伪造 AI 推理链。",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
                 }
             }
         }

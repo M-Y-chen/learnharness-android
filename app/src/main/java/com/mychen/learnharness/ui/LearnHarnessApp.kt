@@ -2,31 +2,25 @@ package com.mychen.learnharness.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.Send
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.DateRange
-import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -35,8 +29,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalDrawerSheet
 import androidx.compose.material3.ModalNavigationDrawer
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationDrawerItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarDuration
@@ -56,11 +48,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -85,20 +77,20 @@ import com.mychen.learnharness.ui.screens.NotesScreen
 import com.mychen.learnharness.ui.screens.PracticeSetupScreen
 import com.mychen.learnharness.ui.screens.ReviewScreen
 import com.mychen.learnharness.ui.screens.SettingsScreen
-import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.voice.AsrKeys
 import com.mychen.learnharness.voice.VoiceState
 import kotlinx.coroutines.launch
 
 /** 主页面（均从隐藏菜单进入；不再有底部导航）。 */
 enum class MainTab(val label: String, val icon: ImageVector) {
-    DISCOVER("发现", Icons.Default.Home),
-    MAP("云图", Icons.Default.Star),
-    CHAT("对话", Icons.AutoMirrored.Filled.Send),
-    HISTORY("历史对话", Icons.Default.List),
-    NOTES("知识要点", Icons.Default.Star),
-    REVIEW("复习", Icons.Default.DateRange),
-    SETTINGS("设置", Icons.Default.Settings),
+    DISCOVER("发现", LearnIcons.Discover),
+    MAP("云图", LearnIcons.Map),
+    CHAT("对话", LearnIcons.Chat),
+    HISTORY("历史对话", LearnIcons.History),
+    NOTES("知识要点", LearnIcons.Book),
+    REVIEW("复习", LearnIcons.Calendar),
+    SETTINGS("设置", LearnIcons.Sliders),
     ;
 
     companion object {
@@ -602,19 +594,54 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
 
 @Composable
 private fun PrimaryNavBar(current: MainTab, onSelect: (MainTab) -> Unit) {
+    val colors = MaterialTheme.colorScheme
     val tabs = listOf(MainTab.DISCOVER, MainTab.MAP, MainTab.CHAT)
-    NavigationBar(
-        containerColor = MaterialTheme.colorScheme.surfaceContainer,
-        tonalElevation = 0.dp,
-    ) {
-        tabs.forEach { tab ->
-            NavigationBarItem(
-                selected = current == tab,
-                onClick = { onSelect(tab) },
-                icon = { Icon(tab.icon, contentDescription = null) },
-                label = { Text(tab.label) },
-                modifier = Modifier.testTag("primary_tab_${tab.name.lowercase()}"),
-            )
+    // 自绘底栏（不用 Material NavigationBar 的胶囊选中态）：细顶线 + 三枚自绘图标 + 13sp 标签，
+    // 选中=文字/图标高亮 + 2dp 下划线，未选中=次要灰；配色随 Default / Ivory 中性色。
+    Column(modifier = Modifier.fillMaxWidth().background(colors.background)) {
+        HorizontalDivider(color = colors.outlineVariant)
+        Row(
+            modifier = Modifier.fillMaxWidth().navigationBarsPadding().height(64.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            tabs.forEach { tab ->
+                val selected = current == tab
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxHeight()
+                        .selectable(
+                            selected = selected,
+                            role = Role.Tab,
+                            onClick = { onSelect(tab) },
+                        )
+                        .testTag("primary_tab_${tab.name.lowercase()}"),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center,
+                ) {
+                    Icon(
+                        imageVector = tab.icon,
+                        contentDescription = null,
+                        tint = if (selected) colors.onSurface else colors.onSurfaceVariant,
+                        modifier = Modifier.size(24.dp),
+                    )
+                    Spacer(Modifier.height(3.dp))
+                    Text(
+                        text = tab.label,
+                        style = MaterialTheme.typography.labelSmall,
+                        fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+                        color = if (selected) colors.onSurface else colors.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Box(
+                        modifier = Modifier
+                            .width(16.dp)
+                            .height(2.dp)
+                            .clip(RoundedCornerShape(1.dp))
+                            .background(if (selected) colors.onSurface else Color.Transparent),
+                    )
+                }
+            }
         }
     }
 }
@@ -639,7 +666,6 @@ private fun DrawerContent(
     onSettings: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val extended = LocalLearnColors.current
     val planHint = when {
         !configured -> "尚未配置模型服务"
         usingProTier -> "高级教师"
@@ -654,14 +680,14 @@ private fun DrawerContent(
         ) {
             Box(
                 modifier = Modifier
-                    .size(42.dp)
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(Brush.linearGradient(extended.brandGradient)),
+                    .size(40.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(colors.primary),
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
                     text = "理",
-                    color = Color.White,
+                    color = colors.onPrimary,
                     fontSize = 20.sp,
                     fontWeight = FontWeight.Bold,
                 )
@@ -676,7 +702,7 @@ private fun DrawerContent(
                 )
                 Text(
                     text = "先聊目标，再开始学",
-                    style = MaterialTheme.typography.labelSmall,
+                    style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurfaceVariant,
                 )
             }
@@ -691,42 +717,42 @@ private fun DrawerContent(
         ) {
             DrawerItem(
                 label = "发现",
-                icon = Icons.Default.Home,
+                icon = LearnIcons.Discover,
                 selected = !showPractice && !hasOpenSession && currentTab == MainTab.DISCOVER,
                 tag = "drawer_discover",
                 onClick = onDiscover,
             )
             DrawerItem(
                 label = "云图",
-                icon = Icons.Default.Star,
+                icon = LearnIcons.Map,
                 selected = !showPractice && !hasOpenSession && currentTab == MainTab.MAP,
                 tag = "drawer_map",
                 onClick = onMap,
             )
             DrawerItem(
                 label = "对话",
-                icon = Icons.AutoMirrored.Filled.Send,
+                icon = LearnIcons.Chat,
                 selected = !showPractice && !hasOpenSession && currentTab == MainTab.CHAT,
                 tag = "drawer_chat",
                 onClick = onChat,
             )
             DrawerItem(
                 label = "历史对话",
-                icon = Icons.Default.List,
+                icon = LearnIcons.History,
                 selected = !showPractice && !hasOpenSession && currentTab == MainTab.HISTORY,
                 tag = "drawer_history",
                 onClick = onHistory,
             )
             DrawerItem(
                 label = "知识要点",
-                icon = Icons.Default.Star,
+                icon = LearnIcons.Book,
                 selected = !showPractice && !hasOpenSession && currentTab == MainTab.NOTES,
                 tag = "drawer_notes",
                 onClick = onNotes,
             )
             DrawerItem(
                 label = "复习",
-                icon = Icons.Default.DateRange,
+                icon = LearnIcons.Calendar,
                 selected = !showPractice && !hasOpenSession && currentTab == MainTab.REVIEW,
                 tag = "drawer_review",
                 onClick = onReview,
@@ -736,21 +762,21 @@ private fun DrawerContent(
             Spacer(Modifier.height(6.dp))
             DrawerItem(
                 label = "开始练习",
-                icon = Icons.Default.PlayArrow,
+                icon = LearnIcons.Practice,
                 selected = showPractice,
                 tag = "drawer_practice",
                 onClick = onPractice,
             )
             DrawerItem(
                 label = "本次学习选项",
-                icon = Icons.Default.CheckCircle,
+                icon = LearnIcons.CheckCircle,
                 selected = false,
                 tag = "drawer_learning_options",
                 onClick = onLearningOptions,
             )
             DrawerItem(
                 label = "设置",
-                icon = Icons.Default.Settings,
+                icon = LearnIcons.Sliders,
                 selected = !showPractice && !hasOpenSession && currentTab == MainTab.SETTINGS,
                 tag = "drawer_settings",
                 onClick = onSettings,
@@ -760,7 +786,7 @@ private fun DrawerContent(
         HorizontalDivider(color = colors.outlineVariant.copy(alpha = 0.5f))
         Text(
             text = "当前：$planHint",
-            style = MaterialTheme.typography.labelSmall,
+            style = MaterialTheme.typography.bodySmall,
             color = colors.onSurfaceVariant,
             modifier = Modifier
                 .fillMaxWidth()
@@ -791,13 +817,13 @@ private fun DrawerItem(
         onClick = onClick,
         icon = { Icon(icon, contentDescription = null) },
         modifier = Modifier.testTag(tag),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(8.dp),
         colors = androidx.compose.material3.NavigationDrawerItemDefaults.colors(
-            selectedContainerColor = colors.primaryContainer,
-            selectedIconColor = colors.onPrimaryContainer,
-            selectedTextColor = colors.onPrimaryContainer,
+            selectedContainerColor = colors.surfaceContainerHigh,
+            selectedIconColor = colors.onSurface,
+            selectedTextColor = colors.onSurface,
             unselectedIconColor = colors.onSurfaceVariant,
-            unselectedTextColor = colors.onSurface,
+            unselectedTextColor = colors.onSurfaceVariant,
         ),
     )
 }
@@ -805,7 +831,6 @@ private fun DrawerItem(
 @Composable
 private fun LoadingScreen() {
     val colors = MaterialTheme.colorScheme
-    val extended = LocalLearnColors.current
     Box(
         modifier = Modifier.fillMaxSize().background(colors.background),
         contentAlignment = Alignment.Center,
@@ -814,13 +839,13 @@ private fun LoadingScreen() {
             Box(
                 modifier = Modifier
                     .size(56.dp)
-                    .clip(RoundedCornerShape(18.dp))
-                    .background(Brush.linearGradient(extended.brandGradient)),
+                    .clip(RoundedCornerShape(16.dp))
+                    .background(colors.primary),
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
                     text = "理",
-                    color = Color.White,
+                    color = colors.onPrimary,
                     fontSize = 24.sp,
                     fontWeight = FontWeight.Bold,
                 )

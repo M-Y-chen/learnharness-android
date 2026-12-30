@@ -9,6 +9,7 @@ import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import android.graphics.Path
 import android.graphics.Rect
 import android.graphics.RectF
 import android.graphics.Typeface
@@ -26,7 +27,7 @@ import java.io.File
 import java.io.FileOutputStream
 
 /**
- * 发现卡「分享图」：把卡片绘制成一张 1080px 宽的 PNG（插画 + 分类/难度 + 标题 + 导语 + 正文 + 来源），
+ * 发现卡「分享图」：把卡片绘制成一张 1080px 宽的 PNG（Ivory 暖白卡片：小插画 + 分类/难度 + 衬线标题 + 导语 + 正文 + 来源），
  * 写入 cacheDir/discover-shares/，经 FileProvider 只读 URI 交给系统分享面板，可分享到支持图片的 App / 社交媒体。
  * 不保存“发布”状态，不写公共存储，不申请存储权限。
  */
@@ -37,14 +38,16 @@ object DiscoverShareImage {
     const val SHARE_TITLE = "分享这张知识卡"
     const val WIDTH = 1080
 
-    private const val PAD = 72
-    private const val ART_HEIGHT = 600
-    private val BG = 0xFFFFF9F1.toInt()
-    private val INK = 0xFF241F3D.toInt()
-    private val MUTED = 0xFF6F6785.toInt()
-    private val PRIMARY = 0xFF4F46E5.toInt()
-    private val DISCLAIMER = 0xFFB42318.toInt()
-    private val DIVIDER = 0xFFE6DFD2.toInt()
+    private const val PAD = 76
+    private const val ART_TOP = 64
+    private const val ART_HEIGHT = 380
+    private const val ART_RADIUS = 28f
+    private val BG = 0xFFFAF9F5.toInt()
+    private val INK = 0xFF3D3D3A.toInt()
+    private val MUTED = 0xFF6B6962.toInt()
+    private val DISCLAIMER = 0xFF6B6962.toInt()
+    private val DIVIDER = 0xFFE0DDD2.toInt()
+    private val CARD_BORDER = 0xFFE0DDD2.toInt()
 
     internal fun authority(): String = "${BuildConfig.APPLICATION_ID}.fileprovider"
 
@@ -52,14 +55,16 @@ object DiscoverShareImage {
     fun render(context: Context, card: DiscoverCard): Bitmap {
         val contentWidth = WIDTH - PAD * 2
         val metaPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
-            color = PRIMARY
-            textSize = 32f
-            typeface = Typeface.create("sans-serif", Typeface.BOLD)
+            color = MUTED
+            textSize = 30f
+            letterSpacing = 0.02f
+            typeface = Typeface.create("sans-serif", Typeface.NORMAL)
         }
         val titlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = INK
             textSize = 66f
-            typeface = Typeface.create("sans-serif", Typeface.BOLD)
+            // 对齐桌面版衬线标题（Android 自带 Noto Serif CJK）。
+            typeface = Typeface.create("serif", Typeface.BOLD)
         }
         val summaryPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = MUTED
@@ -82,6 +87,7 @@ object DiscoverShareImage {
             typeface = Typeface.create("sans-serif", Typeface.NORMAL)
         }
 
+        // 1.9.3 起界面不强调 AI：封面只保留分类/难度/时长；AI 声明仅在文末免责句中出现。
         val meta = "${card.category.label} · ${card.level.label} · 约 ${card.readMinutes} 分钟"
         val titleLayout = textLayout(card.title.trim(), titlePaint, contentWidth, spacing = 8f)
         val summaryLayout = textLayout(card.summary.trim(), summaryPaint, contentWidth, spacing = 8f)
@@ -92,11 +98,11 @@ object DiscoverShareImage {
             null
         }
 
-        var y = ART_HEIGHT + 52
+        var y = ART_TOP + ART_HEIGHT + 44
         val metaTop = y
         y += 44
         val titleTop = y
-        y += titleLayout.height + 22
+        y += titleLayout.height + 20
         val summaryTop = y
         y += summaryLayout.height + 30
         val bodyTop = y
@@ -112,20 +118,25 @@ object DiscoverShareImage {
         y += 30
         val footerTop = y
         y += 40
-        val height = y + 60
+        val height = y + 64
 
         val bitmap = Bitmap.createBitmap(WIDTH, height, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
         canvas.drawColor(BG)
 
-        // 顶部插画（centerCrop 到 1080×600）。
+        // 顶部小插画：内缩圆角（centerCrop 到 928×380），不再通栏满铺。
         val artBmp = runCatching { BitmapFactory.decodeResource(context.resources, artRes(card.art)) }.getOrNull()
         if (artBmp != null) {
-            drawCenterCrop(canvas, artBmp, RectF(0f, 0f, WIDTH.toFloat(), ART_HEIGHT.toFloat()))
+            val artRect = RectF(PAD.toFloat(), ART_TOP.toFloat(), (WIDTH - PAD).toFloat(), (ART_TOP + ART_HEIGHT).toFloat())
+            canvas.save()
+            val clip = Path().apply { addRoundRect(artRect, ART_RADIUS, ART_RADIUS, Path.Direction.CW) }
+            canvas.clipPath(clip)
+            drawCenterCrop(canvas, artBmp, artRect)
+            canvas.restore()
             artBmp.recycle()
         }
 
-        canvas.drawText(meta, PAD.toFloat(), (metaTop + 34).toFloat(), metaPaint)
+        canvas.drawText(meta, PAD.toFloat(), (metaTop + 30).toFloat(), metaPaint)
         drawLayout(canvas, titleLayout, titleTop)
         drawLayout(canvas, summaryLayout, summaryTop)
         drawLayout(canvas, bodyLayout, bodyTop)
@@ -138,6 +149,14 @@ object DiscoverShareImage {
         val brand = "LearnHarness 非官方二创版"
         val brandWidth = footerPaint.measureText(brand)
         canvas.drawText(brand, (WIDTH - PAD) - brandWidth, (footerTop + 30).toFloat(), footerPaint)
+
+        // 1.9.3：整张图是一张 Ivory 暖白卡片，四周 1dp 细边框（不再有紫色/彩色标签）。
+        val borderPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = CARD_BORDER
+            style = Paint.Style.STROKE
+            strokeWidth = 2f
+        }
+        canvas.drawRoundRect(RectF(24f, 24f, WIDTH - 24f, height - 24f), 32f, 32f, borderPaint)
 
         return bitmap
     }

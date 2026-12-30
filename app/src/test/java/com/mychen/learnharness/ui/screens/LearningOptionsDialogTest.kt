@@ -63,7 +63,7 @@ class LearningOptionsDialogTest {
         setDialog(noteCount = 3, useNotes = true)
 
         composeRule.onNodeWithText("本次学习选项").assertExists()
-        composeRule.onNodeWithText("共 3 条要点会带入本次学习，AI 会按需参考").assertExists()
+        composeRule.onNodeWithText("共 3 条要点会带入本次学习，老师会按需参考").assertExists()
         composeRule.onNodeWithTag("learning_options_use_notes").assertIsOn()
         composeRule.onNodeWithTag("learning_options_use_notes").performClick()
         composeRule.onNodeWithTag("learning_options_use_notes").assertIsOff()

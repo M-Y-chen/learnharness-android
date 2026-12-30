@@ -19,14 +19,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.Search
-import androidx.compose.material.icons.filled.Star
-import androidx.compose.material3.Button
-import androidx.compose.material3.Checkbox
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -58,7 +51,13 @@ import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.domain.TimeFormat
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.EmptyState
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnCheckbox
+import com.mychen.learnharness.ui.components.LearnDropdownMenu
+import com.mychen.learnharness.ui.components.LearnIconButton
 import com.mychen.learnharness.ui.components.MarkdownText
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 /** 要点库中的一个来源分组。 */
 private data class NoteGroup(
@@ -88,6 +87,8 @@ fun NotesScreen(
     val colors = MaterialTheme.colorScheme
     var query by rememberSaveable { mutableStateOf("") }
     var pendingDelete by remember { mutableStateOf<NotePoint?>(null) }
+    var showInfo by rememberSaveable { mutableStateOf(false) }
+    var moreMenuOpen by remember { mutableStateOf(false) }
 
     val filtered = remember(notes, query) {
         val q = query.trim()
@@ -120,9 +121,13 @@ fun NotesScreen(
         TopAppBar(
             navigationIcon = {
                 if (onOpenMenu != null) {
-                    IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("notes_open_menu")) {
-                        Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
-                    }
+                    LearnIconButton(
+                        icon = LearnIcons.Menu,
+                        contentDescription = "打开菜单",
+                        onClick = onOpenMenu,
+                        tint = colors.onSurface,
+                        modifier = Modifier.testTag("notes_open_menu"),
+                    )
                 }
             },
             title = {
@@ -133,6 +138,31 @@ fun NotesScreen(
                         style = MaterialTheme.typography.labelSmall,
                         color = colors.onSurfaceVariant,
                     )
+                }
+            },
+            actions = {
+                Box {
+                    LearnIconButton(
+                        icon = LearnIcons.More,
+                        contentDescription = "更多",
+                        onClick = { moreMenuOpen = true },
+                        tint = colors.onSurface,
+                        modifier = Modifier.testTag("notes_more"),
+                    )
+                    LearnDropdownMenu(
+                        expanded = moreMenuOpen,
+                        onDismissRequest = { moreMenuOpen = false },
+                    ) {
+                        DropdownMenuItem(
+                            text = { Text("说明") },
+                            leadingIcon = { Icon(LearnIcons.Info, contentDescription = null) },
+                            onClick = {
+                                moreMenuOpen = false
+                                showInfo = true
+                            },
+                            modifier = Modifier.testTag("notes_info"),
+                        )
+                    }
                 }
             },
             colors = TopAppBarDefaults.topAppBarColors(
@@ -149,11 +179,11 @@ fun NotesScreen(
                 .padding(horizontal = 16.dp, vertical = 6.dp)
                 .testTag("notes_search"),
             placeholder = { Text("搜索要点标题或内容") },
-            leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+            leadingIcon = { Icon(LearnIcons.Search, contentDescription = null) },
             trailingIcon = {
                 if (query.isNotEmpty()) {
                     IconButton(onClick = { query = "" }) {
-                        Icon(Icons.Default.Close, contentDescription = "清空搜索")
+                        Icon(LearnIcons.Close, contentDescription = "清空搜索")
                     }
                 }
             },
@@ -184,13 +214,13 @@ fun NotesScreen(
         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
             when {
                 notes.isEmpty() -> EmptyState(
-                    icon = Icons.Default.Star,
+                    icon = LearnIcons.Star,
                     title = "还没有知识要点",
-                    message = "完成一次学习后，AI 会在课程节点自动整理要点。也可以在学习会话中点「查看本课要点」查看。",
+                message = "完成一次学习后，课程节点会自动整理要点。也可以在学习会话中点「查看本课要点」查看。",
                 )
 
                 filtered.isEmpty() -> EmptyState(
-                    icon = Icons.Default.Search,
+                    icon = LearnIcons.Search,
                     title = "没有找到匹配的要点",
                     message = "换个关键词试试，或清空搜索。",
                 )
@@ -232,18 +262,12 @@ fun NotesScreen(
                         style = MaterialTheme.typography.titleSmall,
                         color = colors.onSurface,
                     )
-                    Text(
-                        text = if (validSelected.isEmpty()) "可多选；将直接用所选要点开始练习" else "将直接开始练习，AI 会一次一题",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = colors.onSurfaceVariant,
-                    )
                 }
                 Spacer(Modifier.width(8.dp))
-                Button(
+                LearnButton(
                     onClick = onStartPractice,
                     enabled = validSelected.isNotEmpty(),
                     modifier = Modifier.height(44.dp).testTag("notes_start_practice"),
-                    shape = RoundedCornerShape(14.dp),
                 ) {
                     Text("用所选要点练习", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
                 }
@@ -262,6 +286,31 @@ fun NotesScreen(
                 pendingDelete = null
             },
             onDismiss = { pendingDelete = null },
+        )
+    }
+    if (showInfo) {
+        LearnAlertDialog(
+            onDismissRequest = { showInfo = false },
+            modifier = Modifier.testTag("notes_info_dialog"),
+            title = {
+                Text(
+                    text = "知识要点说明",
+                    style = MaterialTheme.typography.titleLarge,
+                    color = colors.onSurface,
+                )
+            },
+            text = {
+                Text(
+                text = "可多选；将直接用所选要点开始练习。\n\n将直接开始练习，一次一题。",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = colors.onSurfaceVariant,
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = { showInfo = false }, modifier = Modifier.testTag("notes_info_close")) {
+                    Text("知道了", style = MaterialTheme.typography.labelLarge)
+                }
+            },
         )
     }
 }
@@ -315,7 +364,7 @@ private fun NoteCard(
     onDeleteRequest: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val shape = RoundedCornerShape(18.dp)
+    val shape = RoundedCornerShape(14.dp)
     Surface(
         modifier = Modifier.fillMaxWidth().testTag("note_card_${note.id}"),
         shape = shape,
@@ -329,7 +378,7 @@ private fun NoteCard(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clip(RoundedCornerShape(topStart = 18.dp, topEnd = 18.dp))
+                    .clip(RoundedCornerShape(topStart = 14.dp, topEnd = 14.dp))
                     .toggleable(
                         value = checked,
                         role = Role.Checkbox,
@@ -338,9 +387,9 @@ private fun NoteCard(
                     .padding(start = 4.dp, top = 4.dp, end = 2.dp, bottom = 2.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Checkbox(
+                LearnCheckbox(
                     checked = checked,
-                    onCheckedChange = null,
+                    onCheckedChange = { onToggleSelect() },
                     modifier = Modifier.semantics { contentDescription = "选择要点：${note.title}" },
                 )
                 Spacer(Modifier.width(2.dp))
@@ -356,7 +405,7 @@ private fun NoteCard(
                     modifier = Modifier.testTag("note_delete_${note.id}"),
                 ) {
                     Icon(
-                        imageVector = Icons.Default.Delete,
+                        imageVector = LearnIcons.Trash,
                         contentDescription = "删除要点：${note.title}",
                         tint = colors.onSurfaceVariant,
                     )

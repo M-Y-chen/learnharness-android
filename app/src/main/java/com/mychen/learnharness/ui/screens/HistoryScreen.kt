@@ -20,18 +20,10 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -53,7 +45,11 @@ import com.mychen.learnharness.domain.SessionProgress
 import com.mychen.learnharness.domain.TimeFormat
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.EmptyState
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnDropdownMenu
+import com.mychen.learnharness.ui.components.LearnIconButton
 import com.mychen.learnharness.ui.components.ModeBadge
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 /**
  * 历史对话（收进隐藏菜单）：以往的学习 / 练习 / 复习会话列表，可继续或删除。
@@ -77,9 +73,13 @@ fun HistoryScreen(
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
             navigationIcon = {
-                IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("history_open_menu")) {
-                    Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
-                }
+                LearnIconButton(
+                    icon = LearnIcons.Menu,
+                    contentDescription = "打开菜单",
+                    onClick = onOpenMenu,
+                    tint = colors.onSurface,
+                    modifier = Modifier.testTag("history_open_menu"),
+                )
             },
             title = {
                 Column {
@@ -104,15 +104,14 @@ fun HistoryScreen(
                 verticalArrangement = Arrangement.Center,
             ) {
                 EmptyState(
-                    icon = Icons.Default.Edit,
+                    icon = LearnIcons.Edit,
                     title = "还没有学习对话",
-                    message = "从「新的学习」开始，和 AI 聊两句确定目标后，对话与复习都会收在这里。",
+            message = "从「新的学习」开始，先聊两句确定目标，对话与复习都会收在这里。",
                 )
                 Spacer(Modifier.height(8.dp))
-                Button(
+                LearnButton(
                     onClick = onNewLearning,
                     modifier = Modifier.testTag("history_new_learning"),
-                    shape = RoundedCornerShape(16.dp),
                 ) {
                     Text("开始新的学习")
                 }
@@ -162,7 +161,7 @@ private fun HistorySessionCard(
 ) {
     val colors = MaterialTheme.colorScheme
     var menuOpen by remember { mutableStateOf(false) }
-    val shape = RoundedCornerShape(18.dp)
+    val shape = RoundedCornerShape(14.dp)
     Surface(
         modifier = Modifier
             .fillMaxWidth()
@@ -217,17 +216,16 @@ private fun HistorySessionCard(
                 )
             }
             Box {
-                IconButton(onClick = { menuOpen = true }) {
-                    Icon(
-                        imageVector = Icons.Default.MoreVert,
-                        contentDescription = "会话更多操作：${session.title}",
-                        tint = colors.onSurfaceVariant,
-                    )
-                }
-                DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+                LearnIconButton(
+                    icon = LearnIcons.More,
+                    contentDescription = "会话更多操作：${session.title}",
+                    onClick = { menuOpen = true },
+                    tint = colors.onSurfaceVariant,
+                )
+                LearnDropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
                     DropdownMenuItem(
                         text = { Text("删除会话") },
-                        leadingIcon = { Icon(Icons.Default.Delete, contentDescription = null) },
+                        leadingIcon = { Icon(LearnIcons.Trash, contentDescription = null) },
                         onClick = {
                             menuOpen = false
                             onDeleteRequest()

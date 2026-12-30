@@ -34,34 +34,11 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.automirrored.filled.Send
-import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.KeyboardArrowUp
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.filled.Star
-import androidx.compose.material.icons.filled.Warning
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -89,7 +66,6 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -98,7 +74,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
-import com.mychen.learnharness.R
 import com.mychen.learnharness.data.model.ChatMessage
 import com.mychen.learnharness.data.model.LearningPlan
 import com.mychen.learnharness.data.model.LearningQuestion
@@ -119,12 +94,17 @@ import com.mychen.learnharness.domain.protocol.wrapAsCodeBlock
 import com.mychen.learnharness.review.ReviewSessionInfo
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.InfoBanner
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnDropdownMenu
+import com.mychen.learnharness.ui.components.LearnIconButton
 import com.mychen.learnharness.ui.components.MarkdownText
 import com.mychen.learnharness.ui.components.QuestionCard
 import com.mychen.learnharness.ui.components.ReviewRatingChoice
 import com.mychen.learnharness.ui.components.ReviewRatingDialog
 import com.mychen.learnharness.ui.components.ratingHint
 import com.mychen.learnharness.ui.components.ratingLabel
+import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 import com.mychen.learnharness.voice.VoiceState
 import com.mychen.learnharness.voice.VoiceText
@@ -287,43 +267,40 @@ fun ChatScreen(
                 },
                 navigationIcon = {
                     if (onOpenMenu != null) {
-                        IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("chat_open_menu")) {
-                            Icon(
-                                imageVector = Icons.Default.Menu,
-                                contentDescription = "打开菜单",
-                                tint = colors.onSurface,
-                            )
-                        }
+                        LearnIconButton(
+                            icon = LearnIcons.Menu,
+                            contentDescription = "打开菜单",
+                            onClick = onOpenMenu,
+                            tint = colors.onSurface,
+                            modifier = Modifier.testTag("chat_open_menu"),
+                        )
                     } else {
-                        IconButton(onClick = onBack, modifier = Modifier.testTag("chat_back")) {
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                                contentDescription = "返回",
-                                tint = colors.onSurface,
-                            )
-                        }
+                        LearnIconButton(
+                            icon = LearnIcons.Back,
+                            contentDescription = "返回",
+                            onClick = onBack,
+                            tint = colors.onSurface,
+                            modifier = Modifier.testTag("chat_back"),
+                        )
                     }
                 },
                 actions = {
                     Box {
-                        IconButton(
+                        LearnIconButton(
+                            icon = LearnIcons.More,
+                            contentDescription = "更多操作",
                             onClick = { menuExpanded = true },
+                            tint = colors.onSurface,
                             modifier = Modifier.testTag("chat_menu"),
-                        ) {
-                            Icon(
-                                imageVector = Icons.Default.MoreVert,
-                                contentDescription = "更多操作",
-                                tint = colors.onSurface,
-                            )
-                        }
-                        DropdownMenu(
+                        )
+                        LearnDropdownMenu(
                             expanded = menuExpanded,
                             onDismissRequest = { menuExpanded = false },
                         ) {
                             if (session.mode == SessionMode.LEARN) {
                                 DropdownMenuItem(
                                     text = { Text("查看学习计划") },
-                                    leadingIcon = { Icon(Icons.Default.List, contentDescription = null) },
+                                    leadingIcon = { Icon(LearnIcons.List, contentDescription = null) },
                                     modifier = Modifier.testTag("chat_menu_plan"),
                                     onClick = {
                                         menuExpanded = false
@@ -333,7 +310,7 @@ fun ChatScreen(
                             }
                             DropdownMenuItem(
                                 text = { Text("查看本课要点") },
-                                leadingIcon = { Icon(Icons.Default.Star, contentDescription = null) },
+                                leadingIcon = { Icon(LearnIcons.Book, contentDescription = null) },
                                 modifier = Modifier.testTag("chat_menu_notes"),
                                 onClick = {
                                     menuExpanded = false
@@ -342,7 +319,7 @@ fun ChatScreen(
                             )
                             DropdownMenuItem(
                                 text = { Text("删除会话") },
-                                leadingIcon = { Icon(Icons.Default.Delete, contentDescription = null) },
+                                leadingIcon = { Icon(LearnIcons.Trash, contentDescription = null) },
                                 modifier = Modifier.testTag("chat_menu_delete"),
                                 onClick = {
                                     menuExpanded = false
@@ -491,7 +468,7 @@ private fun ReviewSessionBar(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Icon(
-                imageVector = if (completed) Icons.Default.CheckCircle else Icons.Default.Star,
+                imageVector = if (completed) LearnIcons.CheckCircle else LearnIcons.Calendar,
                 contentDescription = null,
                 tint = if (completed) extended.correct else colors.secondary,
                 modifier = Modifier.size(20.dp),
@@ -515,7 +492,7 @@ private fun ReviewSessionBar(
                     )
                     Text(
                         text = "目标 ${info.targetCount} 题 · 已答 ${info.answeredCount} 题 · 难度 ${info.difficulty.label}",
-                        style = MaterialTheme.typography.labelSmall,
+                        style = MaterialTheme.typography.labelMedium,
                         color = extended.onCorrectContainer.copy(alpha = 0.85f),
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis,
@@ -531,7 +508,7 @@ private fun ReviewSessionBar(
                     if (info.answeredCount == 0) {
                         Text(
                             text = "先作答至少一题，再完成并自评",
-                            style = MaterialTheme.typography.labelSmall,
+                            style = MaterialTheme.typography.bodySmall,
                             color = colors.onSecondaryContainer.copy(alpha = 0.8f),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
@@ -542,10 +519,9 @@ private fun ReviewSessionBar(
             }
             if (!completed) {
                 Spacer(Modifier.width(6.dp))
-                Button(
+                LearnButton(
                     onClick = onRateClick,
                     modifier = Modifier.height(38.dp).testTag("review_bar_rate"),
-                    shape = RoundedCornerShape(12.dp),
                     contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
                 ) {
                     Text(
@@ -623,7 +599,7 @@ private fun ChatInputBar(
     onCancelTranscription: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    Surface(color = colors.surface, tonalElevation = 2.dp) {
+    Surface(color = colors.background, tonalElevation = 0.dp) {
         Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
             Column(
                 modifier = Modifier
@@ -643,7 +619,7 @@ private fun ChatInputBar(
             if (micDenied && voiceState == VoiceState.Idle) {
                 InfoBanner(
                     text = "未授予麦克风权限，无法使用应用内语音；可在系统设置中开启，或使用输入法语音输入。",
-                    icon = Icons.Default.Info,
+                    icon = LearnIcons.Info,
                     modifier = Modifier.padding(bottom = 6.dp).testTag("voice_permission_hint"),
                 )
             }
@@ -674,24 +650,23 @@ private fun ChatInputBar(
                             )
                         }
                         Spacer(Modifier.width(4.dp))
-                        IconButton(
+                        LearnIconButton(
+                            icon = LearnIcons.Close,
+                            contentDescription = "取消录音",
                             onClick = onCancelVoice,
-                            modifier = Modifier
-                                .testTag("chat_record_cancel")
-                                .semantics { contentDescription = "取消录音" },
-                        ) {
-                            Icon(Icons.Default.Close, contentDescription = null, tint = colors.onSurfaceVariant)
-                        }
-                        FilledIconButton(
+                            tint = colors.onSurfaceVariant,
+                            modifier = Modifier.testTag("chat_record_cancel"),
+                        )
+                        LearnIconButton(
+                            icon = LearnIcons.Check,
+                            contentDescription = "停止录音并识别",
                             onClick = onStopVoice,
+                            tint = colors.onPrimary,
+                            iconSize = 22.dp,
                             modifier = Modifier
-                                .size(48.dp)
                                 .testTag("chat_record_stop")
-                                .semantics { contentDescription = "停止录音并识别" },
-                            shape = CircleShape,
-                        ) {
-                            Icon(Icons.Default.Check, contentDescription = null, modifier = Modifier.size(22.dp))
-                        }
+                                .background(colors.primary, RoundedCornerShape(10.dp)),
+                        )
                     }
                 }
 
@@ -719,33 +694,26 @@ private fun ChatInputBar(
                                 color = colors.onSurfaceVariant,
                             )
                         }
-                        IconButton(
+                        LearnIconButton(
+                            icon = LearnIcons.Close,
+                            contentDescription = "取消语音识别",
                             onClick = onCancelTranscription,
-                            modifier = Modifier
-                                .testTag("chat_transcribe_cancel")
-                                .semantics { contentDescription = "取消语音识别" },
-                        ) {
-                            Icon(Icons.Default.Close, contentDescription = null, tint = colors.onSurfaceVariant)
-                        }
+                            tint = colors.onSurfaceVariant,
+                            modifier = Modifier.testTag("chat_transcribe_cancel"),
+                        )
                     }
                 }
 
                 VoiceState.Idle -> Row(verticalAlignment = Alignment.Bottom) {
-                    IconButton(
+                    LearnIconButton(
+                        icon = LearnIcons.Mic,
+                        contentDescription = "语音输入（DeepSeek 云端识别）",
                         onClick = onMicClick,
                         enabled = !isAnyGenerating,
-                        modifier = Modifier
-                            .size(48.dp)
-                            .testTag("chat_mic")
-                            .semantics { contentDescription = "语音输入（DeepSeek 云端识别）" },
-                    ) {
-                        Icon(
-                            painter = painterResource(R.drawable.ic_mic),
-                            contentDescription = null,
-                            tint = if (isAnyGenerating) colors.onSurface.copy(alpha = 0.38f) else colors.primary,
-                            modifier = Modifier.size(22.dp),
-                        )
-                    }
+                        tint = if (isAnyGenerating) colors.onSurface.copy(alpha = 0.38f) else colors.onSurfaceVariant,
+                        iconSize = 22.dp,
+                        modifier = Modifier.testTag("chat_mic"),
+                    )
                     Spacer(Modifier.width(4.dp))
                     OutlinedTextField(
                         value = draft,
@@ -755,49 +723,68 @@ private fun ChatInputBar(
                             Text(if (isThisSessionGenerating) "生成中…可先输入下一句" else "输入消息或追问…")
                         },
                         maxLines = 5,
-                        shape = RoundedCornerShape(22.dp),
+                        shape = RoundedCornerShape(12.dp),
                         textStyle = MaterialTheme.typography.bodyLarge,
+                        colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+                            focusedBorderColor = LocalLearnColors.current.focus,
+                            cursorColor = LocalLearnColors.current.focus,
+                        ),
                     )
                     Spacer(Modifier.width(8.dp))
                     if (isThisSessionGenerating) {
-                        FilledIconButton(
-                            onClick = onStop,
-                            modifier = Modifier
-                                .size(48.dp)
-                                .testTag("chat_stop")
-                                .semantics { contentDescription = "停止生成" },
-                            shape = CircleShape,
-                            colors = IconButtonDefaults.filledIconButtonColors(
-                                containerColor = colors.errorContainer,
-                                contentColor = colors.onErrorContainer,
-                            ),
-                        ) {
-                            Box(
-                                modifier = Modifier
-                                    .size(14.dp)
-                                    .clip(RoundedCornerShape(3.dp))
-                                    .background(colors.onErrorContainer),
-                            )
-                        }
+                        ChatStopButton(onClick = onStop)
                     } else {
-                        FilledIconButton(
-                            onClick = onSend,
+                        ChatSendButton(
                             enabled = draft.isNotBlank() && !isAnyGenerating,
-                            modifier = Modifier.size(48.dp).testTag("chat_send"),
-                            shape = CircleShape,
-                        ) {
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Filled.Send,
-                                contentDescription = "发送",
-                                modifier = Modifier.size(20.dp),
-                            )
-                        }
+                            onClick = onSend,
+                        )
                     }
                 }
             }
         }
     }
 }
+}
+
+/** 自绘发送按钮：白/深色主按钮底 + 自绘箭头；与输入栏、发现页保持同一语言。 */
+@Composable
+private fun ChatSendButton(enabled: Boolean, onClick: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    Box(
+        modifier = Modifier
+            .size(48.dp)
+            .clip(RoundedCornerShape(10.dp))
+            .background(if (enabled) colors.primary else colors.surfaceContainerHighest)
+            .clickable(enabled = enabled, role = Role.Button, onClick = onClick)
+            .testTag("chat_send")
+            .semantics { contentDescription = "发送" },
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(
+            imageVector = LearnIcons.Send,
+            contentDescription = null,
+            tint = if (enabled) colors.onPrimary else colors.onSurfaceVariant.copy(alpha = 0.55f),
+            modifier = Modifier.size(20.dp),
+        )
+    }
+}
+
+/** 自绘停止按钮：中性底 + 方形停止符号（不再用 Material FilledIconButton 的红色圆钮）。 */
+@Composable
+private fun ChatStopButton(onClick: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    Box(
+        modifier = Modifier
+            .size(48.dp)
+            .clip(RoundedCornerShape(10.dp))
+            .background(colors.surfaceContainerHigh)
+            .clickable(role = Role.Button, onClick = onClick)
+            .testTag("chat_stop")
+            .semantics { contentDescription = "停止生成" },
+        contentAlignment = Alignment.Center,
+    ) {
+        Box(Modifier.size(14.dp).clip(RoundedCornerShape(3.dp)).background(colors.onSurface))
+    }
 }
 
 @Composable
@@ -878,19 +865,7 @@ private fun AssistantMessage(
     }
 
     Column(modifier = Modifier.fillMaxWidth().testTag("assistant_message")) {
-        // 头像只作为内容上方的一枚小标识，不再占据左侧列宽：正文、题卡与底部输入栏左右对称居中。
-        Row(
-            modifier = Modifier.padding(bottom = 8.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            AssistantAvatar()
-            Spacer(Modifier.width(8.dp))
-            Text(
-                text = "理阶 AI 助手",
-                style = MaterialTheme.typography.labelSmall,
-                color = colors.onSurfaceVariant,
-            )
-        }
+            // 对齐桌面版阅读排版：AI 正文直接开始，不再有头像/名称小字行。
             if (message.reasoning.isNotBlank()) {
                 ReasoningSection(
                     reasoning = message.reasoning,
@@ -929,7 +904,7 @@ private fun AssistantMessage(
                             is MessageSegment.PlanNotice -> {
                                 if (session.mode == SessionMode.LEARN) {
                                     NoticeCard(
-                                        icon = Icons.Default.List,
+                                        icon = LearnIcons.List,
                                         title = "学习计划已更新",
                                         subtitle = "共 ${segment.plan.steps.size} 步 · 点击查看完整计划",
                                         onClick = onShowPlan,
@@ -940,7 +915,7 @@ private fun AssistantMessage(
                             }
 
                             is MessageSegment.NotesNotice -> NoticeCard(
-                                icon = Icons.Default.Star,
+                                icon = LearnIcons.Book,
                                 title = "知识要点已保存",
                                 subtitle = "共 ${segment.points.size} 条 · 点击查看本课要点",
                                 onClick = onShowNotes,
@@ -976,33 +951,13 @@ private fun AssistantMessage(
                     Spacer(Modifier.height(6.dp))
                     Text(
                         text = "已停止生成",
-                        style = MaterialTheme.typography.labelSmall,
+                        style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
                 }
 
                 else -> Unit
             }
-    }
-}
-
-@Composable
-private fun AssistantAvatar() {
-    val colors = MaterialTheme.colorScheme
-    Box(
-        modifier = Modifier
-            .size(26.dp)
-            .clip(CircleShape)
-            .background(colors.primary)
-            .semantics { contentDescription = "理阶 AI 助手" },
-        contentAlignment = Alignment.Center,
-    ) {
-        Text(
-            text = "理",
-            color = colors.onPrimary,
-            fontSize = 13.sp,
-            fontWeight = FontWeight.Bold,
-        )
     }
 }
 
@@ -1039,7 +994,7 @@ private fun ReasoningSection(
             }
             Spacer(Modifier.weight(1f))
             Icon(
-                imageVector = if (expanded) Icons.Default.KeyboardArrowUp else Icons.Default.KeyboardArrowDown,
+                imageVector = if (expanded) LearnIcons.ChevronUp else LearnIcons.ChevronDown,
                 contentDescription = if (expanded) "收起思考过程" else "展开思考过程",
                 tint = colors.onSurfaceVariant,
                 modifier = Modifier.size(20.dp),
@@ -1056,7 +1011,7 @@ private fun ReasoningSection(
                     markdown = reasoning,
                     modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp),
                     textColor = colors.onSurfaceVariant,
-                    fontSize = 13.sp,
+                    fontSize = 14.sp,
                     lineHeightMultiplier = 1.35f,
                     throttleMs = 80L,
                 )
@@ -1119,7 +1074,7 @@ private fun PendingBlockRow(label: String, streaming: Boolean) {
             )
         } else {
             Icon(
-                imageVector = Icons.Default.Info,
+                imageVector = LearnIcons.Info,
                 contentDescription = null,
                 tint = colors.onSurfaceVariant,
                 modifier = Modifier.size(16.dp),
@@ -1136,7 +1091,7 @@ private fun InvalidBlockView(block: MessageSegment.InvalidBlock) {
     Column(modifier = Modifier.fillMaxWidth()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Icon(
-                imageVector = Icons.Default.Warning,
+                imageVector = LearnIcons.Warning,
                 contentDescription = null,
                 tint = colors.error,
                 modifier = Modifier.size(15.dp),
@@ -1196,7 +1151,7 @@ private fun ErrorCard(
         Column(modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(
-                    imageVector = Icons.Default.Warning,
+                    imageVector = LearnIcons.Warning,
                     contentDescription = null,
                     tint = colors.onErrorContainer,
                     modifier = Modifier.size(18.dp),
@@ -1222,7 +1177,7 @@ private fun ErrorCard(
                         disabledContentColor = colors.onErrorContainer.copy(alpha = 0.5f),
                     ),
                 ) {
-                    Icon(Icons.Default.Refresh, contentDescription = null, modifier = Modifier.size(16.dp))
+                    Icon(LearnIcons.Refresh, contentDescription = null, modifier = Modifier.size(16.dp))
                     Spacer(Modifier.width(4.dp))
                     Text("重试", fontWeight = FontWeight.SemiBold)
                 }
@@ -1234,13 +1189,13 @@ private fun ErrorCard(
 @Composable
 private fun PlanDialog(plan: LearningPlan?, onDismiss: () -> Unit) {
     val colors = MaterialTheme.colorScheme
-    AlertDialog(
+    LearnAlertDialog(
         onDismissRequest = onDismiss,
         title = { Text("学习计划") },
         text = {
             if (plan == null || plan.steps.isEmpty()) {
                 Text(
-                    text = "还没有学习计划。完成摸底后，AI 会用 lh-plan 制定学习计划。",
+                    text = "还没有学习计划。完成摸底后，老师会制定学习计划。",
                     style = MaterialTheme.typography.bodyMedium,
                 )
             } else {
@@ -1294,7 +1249,7 @@ private fun StepStatusBadge(status: PlanStatus) {
             contentAlignment = Alignment.Center,
         ) {
             Icon(
-                imageVector = Icons.Default.Check,
+                imageVector = LearnIcons.Check,
                 contentDescription = "已完成",
                 tint = extended.correct,
                 modifier = Modifier.size(14.dp),
@@ -1306,7 +1261,7 @@ private fun StepStatusBadge(status: PlanStatus) {
             contentAlignment = Alignment.Center,
         ) {
             Icon(
-                imageVector = Icons.Default.PlayArrow,
+                imageVector = LearnIcons.Play,
                 contentDescription = "进行中",
                 tint = colors.onPrimary,
                 modifier = Modifier.size(14.dp),
@@ -1328,13 +1283,13 @@ private fun StepStatusBadge(status: PlanStatus) {
 @Composable
 private fun NotesDialog(notes: List<NotePoint>, onDismiss: () -> Unit) {
     val colors = MaterialTheme.colorScheme
-    AlertDialog(
+    LearnAlertDialog(
         onDismissRequest = onDismiss,
         title = { Text("本课知识要点") },
         text = {
             if (notes.isEmpty()) {
                 Text(
-                    text = "本课还没有生成知识要点。完成学习节点或课程结束时，AI 会自动整理要点。",
+                    text = "本课还没有生成知识要点。完成学习节点或课程结束时会自动整理。",
                     style = MaterialTheme.typography.bodyMedium,
                 )
             } else {

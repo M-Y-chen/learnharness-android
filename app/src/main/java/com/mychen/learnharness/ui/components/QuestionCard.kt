@@ -17,15 +17,10 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Button
-import androidx.compose.material3.Checkbox
-import androidx.compose.material3.CheckboxDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.RadioButton
-import androidx.compose.material3.RadioButtonDefaults
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -51,11 +46,8 @@ import com.mychen.learnharness.data.model.LearningQuestion
 import com.mychen.learnharness.data.model.QuestionKind
 import com.mychen.learnharness.data.model.QuestionOption
 import com.mychen.learnharness.domain.QuestionGrader
+import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LocalLearnColors
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Info
 
 /**
  * 原生题卡：支持单选 / 多选 / 简答。
@@ -101,7 +93,7 @@ fun QuestionCard(
 
     Surface(
         modifier = modifier.fillMaxWidth().testTag("question_card_${question.id}"),
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant),
     ) {
@@ -122,7 +114,7 @@ fun QuestionCard(
                         else -> "已作答"
                     }
                     Icon(
-                        imageVector = Icons.Default.CheckCircle,
+                        imageVector = LearnIcons.CheckCircle,
                         contentDescription = null,
                         tint = colors.primary,
                         modifier = Modifier.size(14.dp),
@@ -162,7 +154,7 @@ fun QuestionCard(
                     modifier = Modifier.fillMaxWidth().testTag("question_reasoning"),
                     enabled = canAnswer,
                     label = { Text("我的思路（可选）") },
-                    placeholder = { Text("写下你的分析过程或还不确定的地方，AI 会据此反馈") },
+                    placeholder = { Text("写下你的分析过程或还不确定的地方，老师会据此反馈") },
                     textStyle = MaterialTheme.typography.bodyMedium,
                     minLines = 2,
                     maxLines = 4,
@@ -205,7 +197,7 @@ fun QuestionCard(
                 if (!enabled && !locked) {
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "AI 正在回复中，请稍候再作答。",
+                text = "老师正在回复中，请稍候再作答。",
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
                     )
@@ -219,11 +211,10 @@ fun QuestionCard(
                 }
 
                 Spacer(Modifier.height(12.dp))
-                Button(
+                LearnButton(
                     onClick = { onSubmit(question, selected.toList(), answerText, reasoning) },
                     enabled = canAnswer && submittable,
                     modifier = Modifier.fillMaxWidth().height(48.dp).testTag("question_submit"),
-                    shape = RoundedCornerShape(14.dp),
                 ) {
                     Text("提交答案", style = MaterialTheme.typography.labelLarge)
                 }
@@ -332,12 +323,14 @@ fun QuestionCard(
                             throttleMs = 0L,
                         )
                     }
-                    Spacer(Modifier.height(10.dp))
-                    Text(
-                        text = if (isGenerating) "AI 正在针对你的作答给出反馈…" else "AI 的个性化反馈见下方对话。",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = colors.onSurfaceVariant,
-                    )
+                    if (isGenerating) {
+                        Spacer(Modifier.height(10.dp))
+                        Text(
+                text = "老师正在针对你的作答给出反馈…",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = colors.onSurfaceVariant,
+                        )
+                    }
                 }
             }
         }
@@ -347,12 +340,17 @@ fun QuestionCard(
 @Composable
 private fun KindBadge(kind: QuestionKind) {
     val colors = MaterialTheme.colorScheme
-    val (label, background, foreground) = when (kind) {
-        QuestionKind.SINGLE -> Triple("单选题", colors.primaryContainer, colors.onPrimaryContainer)
-        QuestionKind.MULTI -> Triple("多选题", colors.secondaryContainer, colors.onSecondaryContainer)
-        QuestionKind.SHORT -> Triple("简答题", colors.tertiaryContainer, colors.onTertiaryContainer)
+    val label = when (kind) {
+        QuestionKind.SINGLE -> "单选题"
+        QuestionKind.MULTI -> "多选题"
+        QuestionKind.SHORT -> "简答题"
     }
-    Surface(shape = RoundedCornerShape(8.dp), color = background, contentColor = foreground) {
+    Surface(
+        shape = RoundedCornerShape(8.dp),
+        color = colors.surfaceContainerHigh,
+        contentColor = colors.onSurfaceVariant,
+        border = BorderStroke(1.dp, colors.outlineVariant),
+    ) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,
@@ -386,13 +384,6 @@ private fun OptionRow(
         isWrongSelected -> extended.onWrongContainer
         else -> colors.onSurface
     }
-    val checkedTint: Color = when {
-        isWrongSelected -> extended.wrong
-        isCorrectOption -> extended.correct
-        else -> colors.primary
-    }
-    val uncheckedTint: Color = if (isCorrectOption) extended.correct else colors.outline
-
     val accessibility = buildString {
         append("选项 ").append(option.id).append("：").append(plainText(option.text))
         when {
@@ -430,22 +421,16 @@ private fun OptionRow(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             if (question.kind == QuestionKind.MULTI) {
-                Checkbox(
+                LearnCheckbox(
                     checked = selected,
-                    onCheckedChange = null,
-                    colors = CheckboxDefaults.colors(
-                        checkedColor = checkedTint,
-                        uncheckedColor = uncheckedTint,
-                    ),
+                    onCheckedChange = { onClick() },
+                    enabled = enabled,
                 )
             } else {
-                RadioButton(
+                LearnRadioButton(
                     selected = selected,
-                    onClick = null,
-                    colors = RadioButtonDefaults.colors(
-                        selectedColor = checkedTint,
-                        unselectedColor = uncheckedTint,
-                    ),
+                    onClick = onClick,
+                    enabled = enabled,
                 )
             }
             Spacer(Modifier.width(6.dp))
@@ -461,7 +446,7 @@ private fun OptionRow(
             if (showResult && (isCorrectOption || isWrongSelected)) {
                 Spacer(Modifier.width(6.dp))
                 Icon(
-                    imageVector = if (isCorrectOption) Icons.Default.CheckCircle else Icons.Default.Close,
+                    imageVector = if (isCorrectOption) LearnIcons.CheckCircle else LearnIcons.Close,
                     contentDescription = if (isCorrectOption) "正确答案" else "你的选择（错误）",
                     tint = if (isCorrectOption) extended.correct else extended.wrong,
                     modifier = Modifier.size(20.dp),
@@ -502,7 +487,7 @@ private fun ChoiceResultBanner(correct: Boolean, userAnswer: String, correctAnsw
     ) {
         Row(modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
             Icon(
-                imageVector = if (correct) Icons.Default.CheckCircle else Icons.Default.Close,
+                imageVector = if (correct) LearnIcons.CheckCircle else LearnIcons.Close,
                 contentDescription = null,
                 tint = accent,
                 modifier = Modifier.size(20.dp),
@@ -549,11 +534,11 @@ private fun WaitingFeedbackBadge(isGenerating: Boolean) {
                     color = colors.primary,
                 )
             } else {
-                Icon(Icons.Default.Info, contentDescription = null, modifier = Modifier.size(18.dp))
+                Icon(LearnIcons.Info, contentDescription = null, modifier = Modifier.size(18.dp))
             }
             Spacer(Modifier.width(8.dp))
             Text(
-                text = "已提交，等待 AI 点评…",
+                text = "已提交，等待老师点评…",
                 style = MaterialTheme.typography.bodySmall,
             )
         }
@@ -574,21 +559,16 @@ private fun FeedbackBadge() {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Icon(
-                imageVector = Icons.Default.CheckCircle,
+                imageVector = LearnIcons.CheckCircle,
                 contentDescription = null,
                 tint = extended.correct,
                 modifier = Modifier.size(18.dp),
             )
             Spacer(Modifier.width(8.dp))
             Text(
-                text = "AI 已点评",
+                text = "老师已点评",
                 style = MaterialTheme.typography.titleSmall,
                 fontWeight = FontWeight.SemiBold,
-            )
-            Spacer(Modifier.width(8.dp))
-            Text(
-                text = "参考答案与点评见下方",
-                style = MaterialTheme.typography.bodySmall,
             )
         }
     }

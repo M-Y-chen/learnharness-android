@@ -253,7 +253,7 @@ object CanonicalConversation {
                     builder.append("\n\n**解析：** ").append(question.explanation.trim())
                 }
             } else {
-                builder.append("\n\n（简答题已提交，等待 AI 点评；参考答案与解析将在点评后显示。）")
+        builder.append("\n\n（简答题已提交，等待老师点评；参考答案与解析将在点评后显示。）")
             }
             return builder.toString()
         }

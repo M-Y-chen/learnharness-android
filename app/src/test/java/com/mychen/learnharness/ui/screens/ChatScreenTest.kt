@@ -396,7 +396,7 @@ class ChatScreenTest {
         composeRule.onNodeWithTag("chat_send").assertIsNotEnabled()
         composeRule.onNodeWithTag("chat_stop").assertDoesNotExist()
         // 非生成中的会话仍展示题卡，但处于等待状态
-        composeRule.onNodeWithText("AI 正在回复中，请稍候再作答。").assertExists()
+        composeRule.onNodeWithText("老师正在回复中，请稍候再作答。").assertExists()
         assertTrue(deleteCalls == 0 && submitCalls == 0)
     }
 

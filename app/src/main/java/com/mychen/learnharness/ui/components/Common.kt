@@ -1,5 +1,6 @@
 package com.mychen.learnharness.ui.components
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -10,7 +11,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -25,7 +25,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.mychen.learnharness.data.model.SessionMode
 
-/** 二次确认对话框（删除会话、删除要点、清空数据等）。 */
+/** 二次确认对话框（删除会话、删除要点、清空数据等）；自绘 14dp 圆角中性对话框。 */
 @Composable
 fun ConfirmDialog(
     title: String,
@@ -36,9 +36,9 @@ fun ConfirmDialog(
     onConfirm: () -> Unit,
     onDismiss: () -> Unit,
 ) {
-    AlertDialog(
+    LearnAlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(title) },
+        title = { Text(title, style = MaterialTheme.typography.titleLarge) },
         text = { Text(text, style = MaterialTheme.typography.bodyMedium) },
         confirmButton = {
             TextButton(onClick = onConfirm) {
@@ -54,19 +54,20 @@ fun ConfirmDialog(
     )
 }
 
-/** 模式标签：学习 / 练习。 */
+/** 模式标签：学习 / 练习。中性细边框，不再使用紫/青容器色。 */
 @Composable
 fun ModeBadge(mode: SessionMode, modifier: Modifier = Modifier) {
     val colors = MaterialTheme.colorScheme
-    val (label, background, foreground) = when (mode) {
-        SessionMode.LEARN -> Triple("学习", colors.primaryContainer, colors.onPrimaryContainer)
-        SessionMode.PRACTICE -> Triple("练习", colors.secondaryContainer, colors.onSecondaryContainer)
+    val label = when (mode) {
+        SessionMode.LEARN -> "学习"
+        SessionMode.PRACTICE -> "练习"
     }
     Surface(
         modifier = modifier,
-        shape = RoundedCornerShape(8.dp),
-        color = background,
-        contentColor = foreground,
+        shape = RoundedCornerShape(6.dp),
+        color = colors.surfaceContainerHigh,
+        contentColor = colors.onSurfaceVariant,
+        border = BorderStroke(1.dp, colors.outlineVariant),
     ) {
         Text(
             text = label,
@@ -76,7 +77,7 @@ fun ModeBadge(mode: SessionMode, modifier: Modifier = Modifier) {
     }
 }
 
-/** 空状态占位。 */
+/** 空状态占位：中性图标容器 + 衬线标题 + 14sp 说明。 */
 @Composable
 fun EmptyState(
     icon: ImageVector,
@@ -84,14 +85,16 @@ fun EmptyState(
     message: String,
     modifier: Modifier = Modifier,
 ) {
+    val colors = MaterialTheme.colorScheme
     Column(
         modifier = modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 32.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
     ) {
         Surface(
-            shape = RoundedCornerShape(20.dp),
-            color = MaterialTheme.colorScheme.surfaceContainerHigh,
+            shape = RoundedCornerShape(16.dp),
+            color = colors.surfaceContainerLow,
+            border = BorderStroke(1.dp, colors.outlineVariant),
             modifier = Modifier.size(64.dp),
         ) {
             Column(
@@ -102,8 +105,8 @@ fun EmptyState(
                 Icon(
                     imageVector = icon,
                     contentDescription = null,
-                    tint = MaterialTheme.colorScheme.primary,
-                    modifier = Modifier.size(30.dp),
+                    tint = colors.onSurface,
+                    modifier = Modifier.size(28.dp),
                 )
             }
         }
@@ -111,34 +114,35 @@ fun EmptyState(
         Text(
             text = title,
             style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onSurface,
+            color = colors.onSurface,
             textAlign = TextAlign.Center,
         )
         Spacer(Modifier.height(6.dp))
         Text(
             text = message,
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            style = MaterialTheme.typography.bodySmall,
+            color = colors.onSurfaceVariant,
             textAlign = TextAlign.Center,
         )
     }
 }
 
-/** 信息提示条（错误重试、状态说明等）。 */
+/** 信息提示条（错误重试、状态说明等）：中性底 + 14sp 正文。 */
 @Composable
 fun InfoBanner(
     text: String,
     modifier: Modifier = Modifier,
-    containerColor: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.surfaceVariant,
+    containerColor: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.surfaceContainerLow,
     contentColor: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.onSurfaceVariant,
     icon: ImageVector? = null,
 ) {
     Surface(
         // 合并子级文本：无障碍一次读出完整提示，也便于测试以 testTag + 文本断言整条提示。
         modifier = modifier.fillMaxWidth().semantics(mergeDescendants = true) {},
-        shape = RoundedCornerShape(14.dp),
+        shape = RoundedCornerShape(10.dp),
         color = containerColor,
         contentColor = contentColor,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
         Row(
             modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),

@@ -199,7 +199,7 @@ class CanonicalConversationTest {
         assertFalse(waitingMd.contains("简答参考答案秘密"))
         assertFalse(waitingMd.contains("简答解析秘密"))
         assertFalse(waitingMd.contains("**参考答案：**"))
-        assertTrue(waitingMd.contains("等待 AI 点评"))
+        assertTrue(waitingMd.contains("等待老师点评"))
 
         // 失败/停止的 AI 回复不算已点评
         val stoppedReply = session(
@@ -226,7 +226,7 @@ class CanonicalConversationTest {
         val feedbackMd = assistantMarkdownFor(canonical(feedback), "a1")
         assertTrue(feedbackMd.contains("**参考答案：** 简答参考答案秘密"))
         assertTrue(feedbackMd.contains("**解析：** 简答解析秘密"))
-        assertFalse(feedbackMd.contains("等待 AI 点评"))
+        assertFalse(feedbackMd.contains("等待老师点评"))
     }
 
     @Test

@@ -13,12 +13,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowDropDown
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.KeyboardArrowUp
-import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -46,6 +40,7 @@ import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.review.Override
 import com.mychen.learnharness.review.QuizPrefs
 import com.mychen.learnharness.review.StudyOverrides
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 /**
  * 「出题设置（本次）」折叠区的草稿状态（全部为空 = 跟随默认）。
@@ -167,6 +162,7 @@ internal fun QuizOverridesSection(
 ) {
     val colors = MaterialTheme.colorScheme
     var difficultyMenuOpen by remember { mutableStateOf(false) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
     val errors = draft.errors(practice, hasSelectedNotes)
 
     // 练习选要点时：每知识点默认可能来自该要点的单点覆盖；未选要点/学习则来自全局。
@@ -208,7 +204,7 @@ internal fun QuizOverridesSection(
 
     Surface(
         modifier = modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(12.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -239,7 +235,7 @@ internal fun QuizOverridesSection(
                 }
                 Spacer(Modifier.width(8.dp))
                 Icon(
-                    imageVector = if (expanded) Icons.Default.KeyboardArrowUp else Icons.Default.KeyboardArrowDown,
+                    imageVector = if (expanded) LearnIcons.ChevronUp else LearnIcons.ChevronDown,
                     contentDescription = if (expanded) "收起出题设置" else "展开出题设置",
                     tint = colors.onSurfaceVariant,
                 )
@@ -248,15 +244,9 @@ internal fun QuizOverridesSection(
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(start = 12.dp, end = 12.dp, bottom = 12.dp)
+                        .padding(start = 12.dp, top = 8.dp, end = 12.dp, bottom = 12.dp)
                         .testTag("home_quiz_section"),
                 ) {
-                    Text(
-                        text = "留空即跟随默认；只影响本次会话，不会修改全局或知识点的单点设置。",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = colors.onSurfaceVariant,
-                    )
-                    Spacer(Modifier.height(8.dp))
                     Text(
                         text = "难度",
                         style = MaterialTheme.typography.labelLarge,
@@ -286,13 +276,13 @@ internal fun QuizOverridesSection(
                                     overflow = TextOverflow.Ellipsis,
                                 )
                                 Icon(
-                                    imageVector = Icons.Default.ArrowDropDown,
+                                    imageVector = LearnIcons.ChevronDown,
                                     contentDescription = "选择本次难度",
                                     tint = colors.onSurfaceVariant,
                                 )
                             }
                         }
-                        DropdownMenu(
+                        LearnDropdownMenu(
                             expanded = difficultyMenuOpen,
                             onDismissRequest = { difficultyMenuOpen = false },
                         ) {
@@ -369,7 +359,7 @@ internal fun QuizOverridesSection(
                             },
                             label = "每知识点题量",
                             placeholder = "跟随默认：$perPointDefaultLabel",
-                            hint = "1–10 题/知识点；单点覆盖优先于全局",
+                            hint = "1–10 题/知识点",
                             error = errors.perPoint,
                             tag = "home_quiz_per_point",
                             modifier = Modifier.fillMaxWidth(),
@@ -389,26 +379,19 @@ internal fun QuizOverridesSection(
                             modifier = Modifier.fillMaxWidth(),
                         )
                     }
-                    if (practice && hasSelectedNotes) {
-                        Spacer(Modifier.height(4.dp))
-                        Text(
-                            text = "已选要点的默认题量：$perPointDefaultLabel；默认难度：$difficultyDefaultLabel（有单点设置时优先生效）。",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = colors.onSurfaceVariant,
-                            modifier = Modifier.testTag("home_quiz_practice_hint"),
-                        )
-                    }
-                    Spacer(Modifier.height(6.dp))
+                    Spacer(Modifier.height(10.dp))
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Text(
-                            text = "本次覆盖只影响当前新会话；要长期生效请到「设置 → 出题与复习」。",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = colors.onSurfaceVariant,
-                            modifier = Modifier.weight(1f),
+                        LearnIconButton(
+                            icon = LearnIcons.Info,
+                            contentDescription = "出题设置说明",
+                            onClick = { showHelp = true },
+                            modifier = Modifier.testTag("home_quiz_help"),
+                            tint = colors.onSurfaceVariant,
                         )
+                        Spacer(Modifier.weight(1f))
                         TextButton(
                             onClick = {
                                 onDraftChange(QuizOverrideDraft.EMPTY)
@@ -423,7 +406,7 @@ internal fun QuizOverridesSection(
                     if (submitError.isNotEmpty()) {
                         InfoBanner(
                             text = submitError,
-                            icon = Icons.Default.Info,
+                            icon = LearnIcons.Info,
                             containerColor = colors.errorContainer,
                             contentColor = colors.onErrorContainer,
                             modifier = Modifier.testTag("home_quiz_error"),
@@ -433,6 +416,59 @@ internal fun QuizOverridesSection(
             }
         }
     }
+
+    if (showHelp) {
+        QuizOverridesHelpDialog(
+            practice = practice,
+            hasSelectedNotes = hasSelectedNotes,
+            onDismiss = { showHelp = false },
+        )
+    }
+}
+
+/** 「出题设置（本次）」的说明弹窗：原先铺在展开区的规则文字收进信息按钮。 */
+@Composable
+private fun QuizOverridesHelpDialog(
+    practice: Boolean,
+    hasSelectedNotes: Boolean,
+    onDismiss: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    val notes = buildList {
+        add("留空即跟随默认；只影响本次会话，不会修改全局或知识点的单点设置。")
+        add("本次覆盖只影响当前新会话；要长期生效请到「设置 → 出题与复习」。")
+        if (practice) {
+            add(
+                if (hasSelectedNotes) {
+                    "已选要点时按每知识点题量生效；单点设置优先于全局，未单独设置的要点跟随全局。"
+                } else {
+                    "未选要点时为自由练习，使用总题量。"
+                },
+            )
+        } else {
+            add("学习使用摸底题量与每步检查题量；难度可跟随默认或为本次单独选择。")
+        }
+        add("固定难度下不会因答对自动升档或答错降档。")
+    }
+    LearnAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("home_quiz_help_dialog"),
+        title = { Text("出题设置说明", style = MaterialTheme.typography.titleLarge) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                notes.forEach { note ->
+                    Text(
+                        text = note,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = colors.onSurface,
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) { Text("关闭") }
+        },
+    )
 }
 
 @Composable

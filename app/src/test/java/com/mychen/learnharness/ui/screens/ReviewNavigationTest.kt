@@ -72,10 +72,10 @@ class ReviewNavigationTest {
 
     private fun waitForMap() {
         composeRule.waitUntil(timeoutMillis = 20_000) {
-            composeRule.onAllNodesWithTag("map_summary").fetchSemanticsNodes().isNotEmpty()
+            composeRule.onAllNodesWithTag("map_summary").fetchSemanticsNodes().isNotEmpty() ||
+                composeRule.onAllNodesWithTag("map_empty_start").fetchSemanticsNodes().isNotEmpty()
         }
         composeRule.waitForIdle()
-        composeRule.onNodeWithTag("map_summary").assertExists()
     }
 
     private fun waitForReview() {

@@ -20,13 +20,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -48,6 +43,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 /** 通知权限当前是否允许（Android 13+ 看 POST_NOTIFICATIONS；更低版本看系统通知总开关）。 */
 internal fun notificationsPermissionGranted(context: Context): Boolean =
@@ -119,6 +115,7 @@ internal fun ReviewPermissionsSection(
     var deniedOnce by remember { mutableStateOf(false) }
     var testResult by remember { mutableStateOf<String?>(null) }
     var testOk by remember { mutableStateOf(true) }
+    var showHelp by remember { mutableStateOf(false) }
 
     val permissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission(),
@@ -162,18 +159,24 @@ internal fun ReviewPermissionsSection(
     }
 
     Column(modifier = modifier.fillMaxWidth().testTag("review_permissions")) {
-        Text(
-            text = "系统通知与权限",
-            style = MaterialTheme.typography.titleSmall,
-            fontWeight = FontWeight.SemiBold,
-            color = colors.onSurface,
-        )
-        Spacer(Modifier.height(4.dp))
-        Text(
-            text = "提醒依赖系统通知；未授权时仅应用内可见，不影响复习、日历、自评与导出。",
-            style = MaterialTheme.typography.bodySmall,
-            color = colors.onSurfaceVariant,
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = "系统通知与权限",
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.SemiBold,
+                color = colors.onSurface,
+                modifier = Modifier.weight(1f),
+            )
+            LearnIconButton(
+                icon = LearnIcons.Info,
+                contentDescription = "说明",
+                onClick = { showHelp = true },
+                iconSize = 20.dp,
+                buttonSize = 40.dp,
+                tint = colors.onSurfaceVariant,
+                modifier = Modifier.testTag("review_perm_help"),
+            )
+        }
         Spacer(Modifier.height(10.dp))
 
         PermissionStatusCard(
@@ -199,7 +202,7 @@ internal fun ReviewPermissionsSection(
                 } else {
                     "未开启通知权限：系统不会发送复习提醒（每日摘要与稍后提醒）；应用内复习功能仍可正常使用。"
                 },
-                icon = Icons.Default.Warning,
+                icon = LearnIcons.Warning,
                 containerColor = colors.tertiaryContainer,
                 contentColor = colors.onTertiaryContainer,
                 modifier = Modifier.testTag("review_perm_notifications_hint"),
@@ -221,7 +224,7 @@ internal fun ReviewPermissionsSection(
                 Spacer(Modifier.height(6.dp))
                 InfoBanner(
                     text = "未允许精确闹钟时，系统提醒可能延迟（会改用非精确闹钟）；应用内复习与自评不受影响。",
-                    icon = Icons.Default.Info,
+                    icon = LearnIcons.Info,
                     modifier = Modifier.testTag("review_perm_exact_hint"),
                 )
             }
@@ -236,7 +239,7 @@ internal fun ReviewPermissionsSection(
 
         if (onTestNotification != null) {
             Spacer(Modifier.height(12.dp))
-            OutlinedButton(
+            LearnOutlinedButton(
                 onClick = {
                     if (!notificationsAllowed) {
                         testOk = false
@@ -253,7 +256,6 @@ internal fun ReviewPermissionsSection(
                     }
                 },
                 modifier = Modifier.fillMaxWidth().height(46.dp).testTag("review_perm_test_notification"),
-                shape = RoundedCornerShape(14.dp),
             ) {
                 Text("发送测试通知")
             }
@@ -267,6 +269,29 @@ internal fun ReviewPermissionsSection(
                 )
             }
         }
+    }
+
+    if (showHelp) {
+        LearnAlertDialog(
+            onDismissRequest = { showHelp = false },
+            modifier = Modifier.testTag("review_perm_help_dialog"),
+            title = { Text("说明", style = MaterialTheme.typography.titleLarge) },
+            text = {
+                Text(
+                    text = "提醒依赖系统通知；未授权时仅应用内可见，不影响复习、日历、自评与导出。",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = colors.onSurfaceVariant,
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = { showHelp = false },
+                    modifier = Modifier.testTag("review_perm_help_close"),
+                ) {
+                    Text("知道了")
+                }
+            },
+        )
     }
 }
 
@@ -293,7 +318,7 @@ private fun PermissionStatusCard(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Icon(
-                imageVector = if (allowed) Icons.Default.CheckCircle else Icons.Default.Warning,
+                imageVector = if (allowed) LearnIcons.CheckCircle else LearnIcons.Warning,
                 contentDescription = null,
                 tint = if (allowed) extended.correct else colors.error,
                 modifier = Modifier.size(18.dp),

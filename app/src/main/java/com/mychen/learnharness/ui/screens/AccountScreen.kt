@@ -3,6 +3,7 @@ package com.mychen.learnharness.ui.screens
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -12,6 +13,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -20,24 +22,12 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.filled.Warning
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -54,8 +44,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
@@ -65,7 +53,6 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.mychen.learnharness.account.AccountUiState
 import com.mychen.learnharness.account.CloudConversation
 import com.mychen.learnharness.account.PendingKind
@@ -75,7 +62,12 @@ import com.mychen.learnharness.account.VaultStatus
 import com.mychen.learnharness.account.VaultUiState
 import com.mychen.learnharness.domain.TimeFormat
 import com.mychen.learnharness.ui.components.InfoBanner
-import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnDropdownMenu
+import com.mychen.learnharness.ui.components.LearnIconButton
+import com.mychen.learnharness.ui.components.LearnOutlinedButton
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 private enum class AuthMode { LOGIN, REGISTER }
 
@@ -116,6 +108,8 @@ fun AccountScreen(
 
     var showCloud by rememberSaveable { mutableStateOf(false) }
     var openCloudId by rememberSaveable { mutableStateOf<String?>(null) }
+    var showHelpMenu by rememberSaveable { mutableStateOf(false) }
+    var showHelpDialog by rememberSaveable { mutableStateOf(false) }
 
     // 会话过期/退出后自动离开云端会话子页（避免看到空列表或旧账号缓存）。
     LaunchedEffect(account.signedIn, account.pending) {
@@ -199,19 +193,36 @@ fun AccountScreen(
 
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
-            title = {
-                Column {
-                    Text("账号与同步", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
-                    Text(
-                        text = "可选 · 不登录也能在本地使用全部功能",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
-                }
-            },
+            title = { Text("账号与同步", style = MaterialTheme.typography.titleLarge, color = colors.onSurface) },
             navigationIcon = {
-                IconButton(onClick = onBack, modifier = Modifier.testTag("account_back")) {
-                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "返回")
+                LearnIconButton(
+                    icon = LearnIcons.Back,
+                    contentDescription = "返回",
+                    onClick = onBack,
+                    modifier = Modifier.testTag("account_back"),
+                )
+            },
+            actions = {
+                Box {
+                    LearnIconButton(
+                        icon = LearnIcons.More,
+                        contentDescription = "更多",
+                        onClick = { showHelpMenu = true },
+                        modifier = Modifier.testTag("account_more"),
+                    )
+                    LearnDropdownMenu(
+                        expanded = showHelpMenu,
+                        onDismissRequest = { showHelpMenu = false },
+                    ) {
+                        DropdownMenuItem(
+                            text = { Text("说明") },
+                            onClick = {
+                                showHelpMenu = false
+                                showHelpDialog = true
+                            },
+                            modifier = Modifier.testTag("account_help"),
+                        )
+                    }
                 }
             },
             colors = TopAppBarDefaults.topAppBarColors(
@@ -230,13 +241,9 @@ fun AccountScreen(
                 InfoBanner(
                     text = "账号服务未配置（构建时未提供 SUPABASE_URL / SUPABASE_ANON_KEY）。本地学习、语音与设置不受影响。",
                     modifier = Modifier.testTag("account_unconfigured"),
-                    icon = Icons.Default.Warning,
+                    icon = LearnIcons.Warning,
                     containerColor = colors.tertiaryContainer,
                     contentColor = colors.onTertiaryContainer,
-                )
-                Spacer(Modifier.height(12.dp))
-                InfoBanner(
-                    text = "账号与云同步需要发布者或你自建的 Supabase 项目（Project URL + anon/publishable key），并在项目中执行 supabase/schema.sql。应用绝不使用 service_role 或数据库密码。",
                 )
                 Spacer(Modifier.height(18.dp))
                 AccountPrivacyCard()
@@ -415,8 +422,12 @@ fun AccountScreen(
         }
     }
 
+    if (showHelpDialog) {
+        AccountHelpDialog(onDismiss = { showHelpDialog = false })
+    }
+
     if (showForgotDialog) {
-        AlertDialog(
+        LearnAlertDialog(
             onDismissRequest = { showForgotDialog = false },
             title = { Text("忘记密码？") },
             text = {
@@ -433,7 +444,7 @@ fun AccountScreen(
     }
 
     if (showLogoutDialog) {
-        AlertDialog(
+        LearnAlertDialog(
             onDismissRequest = { showLogoutDialog = false },
             title = { Text("退出登录？") },
             text = {
@@ -482,37 +493,33 @@ private fun SignedOutContent(
     onForgotPassword: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    InfoBanner(
-        text = "登录是可选的：不登录时所有功能照常在本机使用。登录后可把会话、知识要点与设置同步到你的云端账号（由你/发布者自建的 Supabase 项目），并在「云端会话」查看电脑端的只读会话。",
-    )
     if (account.sessionExpired) {
-        Spacer(Modifier.height(10.dp))
         InfoBanner(
             text = "登录已过期，请重新登录；本机数据与待同步内容均已保留。",
-            icon = Icons.Default.Warning,
+            icon = LearnIcons.Warning,
             containerColor = colors.errorContainer,
             contentColor = colors.onErrorContainer,
             modifier = Modifier.testTag("account_expired"),
         )
     }
     account.error?.let { message ->
-        Spacer(Modifier.height(10.dp))
+        if (account.sessionExpired) Spacer(Modifier.height(10.dp))
         InfoBanner(
             text = message,
-            icon = Icons.Default.Warning,
+            icon = LearnIcons.Warning,
             containerColor = colors.errorContainer,
             contentColor = colors.onErrorContainer,
             modifier = Modifier.testTag("account_error"),
         )
     }
     account.notice?.let { message ->
-        Spacer(Modifier.height(10.dp))
+        if (account.sessionExpired || account.error != null) Spacer(Modifier.height(10.dp))
         InfoBanner(text = message, modifier = Modifier.testTag("account_notice"))
     }
     Spacer(Modifier.height(16.dp))
     Surface(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -585,29 +592,22 @@ private fun SignedOutContent(
                     shape = RoundedCornerShape(14.dp),
                     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
                 )
-                Spacer(Modifier.height(6.dp))
-                Text(
-                    text = "注册时昵称会写入 profiles.display_name；若项目仍开启 Confirm email，需要管理员在 Supabase 关闭后才能直接登录。",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = colors.onSurfaceVariant,
-                )
             }
             if (localError.isNotEmpty()) {
                 Spacer(Modifier.height(10.dp))
                 InfoBanner(
                     text = localError,
-                    icon = Icons.Default.Warning,
+                    icon = LearnIcons.Warning,
                     containerColor = colors.errorContainer,
                     contentColor = colors.onErrorContainer,
                     modifier = Modifier.testTag("account_form_error"),
                 )
             }
             Spacer(Modifier.height(14.dp))
-            Button(
+            LearnButton(
                 onClick = onSubmit,
                 enabled = !account.busy,
                 modifier = Modifier.fillMaxWidth().height(48.dp).testTag("account_submit"),
-                shape = RoundedCornerShape(14.dp),
             ) {
                 if (account.busy) {
                     CircularProgressIndicator(
@@ -631,12 +631,6 @@ private fun SignedOutContent(
             }
         }
     }
-    Spacer(Modifier.height(12.dp))
-    Text(
-        text = "登录即表示你同意使用所选 Supabase 项目处理邮箱、昵称与同步数据。登录密码只发送给 Supabase Auth；同步口令与明文 API Key 不会上传。",
-        style = MaterialTheme.typography.bodySmall,
-        color = colors.onSurfaceVariant,
-    )
 }
 
 @Composable
@@ -705,12 +699,11 @@ private fun SignedInContent(
     onLogout: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val extended = LocalLearnColors.current
 
     account.error?.let { message ->
         InfoBanner(
             text = message,
-            icon = Icons.Default.Warning,
+            icon = LearnIcons.Warning,
             containerColor = colors.errorContainer,
             contentColor = colors.onErrorContainer,
             modifier = Modifier.testTag("account_error"),
@@ -725,7 +718,7 @@ private fun SignedInContent(
     // 资料卡
     Surface(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -735,13 +728,14 @@ private fun SignedInContent(
                     modifier = Modifier
                         .size(52.dp)
                         .clip(CircleShape)
-                        .background(Brush.linearGradient(extended.brandGradient)),
+                        .background(colors.surfaceContainerHigh)
+                        .border(1.dp, colors.outlineVariant, CircleShape),
                     contentAlignment = Alignment.Center,
                 ) {
                     Text(
                         text = (account.displayName.trim().firstOrNull() ?: 'L').toString(),
-                        color = Color.White,
-                        fontSize = 22.sp,
+                        style = MaterialTheme.typography.titleLarge,
+                        color = colors.onSurface,
                         fontWeight = FontWeight.Bold,
                     )
                 }
@@ -768,7 +762,7 @@ private fun SignedInContent(
                     onClick = onEditName,
                     modifier = Modifier.testTag("account_edit_name"),
                 ) {
-                    Icon(Icons.Default.Edit, contentDescription = null, modifier = Modifier.size(16.dp))
+                    Icon(LearnIcons.Edit, contentDescription = null, modifier = Modifier.size(16.dp))
                     Spacer(Modifier.width(4.dp))
                     Text("编辑昵称")
                 }
@@ -792,11 +786,10 @@ private fun SignedInContent(
                         onClick = onCancelEditName,
                         modifier = Modifier.testTag("account_name_cancel"),
                     ) { Text("取消") }
-                    Button(
+                    LearnButton(
                         onClick = onSaveName,
                         enabled = !account.busy,
                         modifier = Modifier.testTag("account_name_save"),
-                        shape = RoundedCornerShape(12.dp),
                     ) { Text("保存昵称") }
                 }
             }
@@ -808,7 +801,7 @@ private fun SignedInContent(
     // 同步卡
     Surface(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -826,7 +819,7 @@ private fun SignedInContent(
                 Spacer(Modifier.height(8.dp))
                 InfoBanner(
                     text = message,
-                    icon = Icons.Default.Warning,
+                    icon = LearnIcons.Warning,
                     containerColor = colors.errorContainer,
                     contentColor = colors.onErrorContainer,
                     modifier = Modifier.testTag("sync_error"),
@@ -855,7 +848,7 @@ private fun SignedInContent(
                     InfoBanner(
                         text = "部分记录未处理（不会覆盖本地，下轮会重试）：\n" +
                             summary.recordErrors.distinct().take(4).joinToString("\n"),
-                        icon = Icons.Default.Warning,
+                        icon = LearnIcons.Warning,
                         containerColor = colors.tertiaryContainer,
                         contentColor = colors.onTertiaryContainer,
                         modifier = Modifier.testTag("sync_warnings"),
@@ -867,11 +860,10 @@ private fun SignedInContent(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
-                Button(
+                LearnButton(
                     onClick = onSyncNow,
                     enabled = sync.phase != SyncPhase.SYNCING && !account.busy,
                     modifier = Modifier.weight(1f).height(46.dp).testTag("account_sync_now"),
-                    shape = RoundedCornerShape(14.dp),
                 ) {
                     if (sync.phase == SyncPhase.SYNCING) {
                         CircularProgressIndicator(
@@ -882,25 +874,18 @@ private fun SignedInContent(
                         Spacer(Modifier.width(6.dp))
                         Text("同步中…")
                     } else {
-                        Icon(Icons.Default.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Icon(LearnIcons.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
                         Text("立即同步")
                     }
                 }
-                OutlinedButton(
+                LearnOutlinedButton(
                     onClick = onOpenCloud,
                     modifier = Modifier.weight(1f).height(46.dp).testTag("account_cloud_entry"),
-                    shape = RoundedCornerShape(14.dp),
                 ) {
                     Text("云端会话（$cloudCount）")
                 }
             }
-            Spacer(Modifier.height(6.dp))
-            Text(
-                text = "自动同步：登录后、本地会话/要点/设置变化后（约 1.5 秒去抖）与手动点击。云端会话为只读，不会改动本机会话。",
-                style = MaterialTheme.typography.bodySmall,
-                color = colors.onSurfaceVariant,
-            )
         }
     }
 
@@ -930,23 +915,16 @@ private fun SignedInContent(
     )
 
     Spacer(Modifier.height(16.dp))
-    OutlinedButton(
+    LearnOutlinedButton(
         onClick = onLogout,
         modifier = Modifier.fillMaxWidth().height(48.dp).testTag("account_logout"),
-        shape = RoundedCornerShape(14.dp),
         colors = ButtonDefaults.outlinedButtonColors(contentColor = colors.error),
         border = BorderStroke(1.dp, colors.error.copy(alpha = 0.6f)),
     ) {
-        Icon(Icons.Default.Delete, contentDescription = null, modifier = Modifier.size(18.dp))
+        Icon(LearnIcons.Trash, contentDescription = null, modifier = Modifier.size(18.dp))
         Spacer(Modifier.width(6.dp))
         Text("退出登录")
     }
-    Spacer(Modifier.height(8.dp))
-    Text(
-        text = "退出登录保留本机数据与账号绑定；如需切换到其他账号，请先退出再登录其他邮箱，届时会要求确认清理本机旧账号数据。",
-        style = MaterialTheme.typography.bodySmall,
-        color = colors.onSurfaceVariant,
-    )
 }
 
 @Composable
@@ -1007,14 +985,14 @@ private fun SyncVaultCard(
     val colors = MaterialTheme.colorScheme
     Surface(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(
-                    Icons.Default.Lock,
+                    LearnIcons.Lock,
                     contentDescription = null,
                     tint = colors.primary,
                     modifier = Modifier.size(20.dp),
@@ -1027,18 +1005,12 @@ private fun SyncVaultCard(
                     modifier = Modifier.weight(1f),
                 )
             }
-            Spacer(Modifier.height(6.dp))
-            Text(
-                text = "API Key 只在本机用同步口令加密后上传（AES-256-GCM）；云端只保存密文，口令与明文 Key 不会上传，也不会写日志。遗忘口令只能重设（旧密文不可恢复，仅影响 API Key，不影响其他数据）。",
-                style = MaterialTheme.typography.bodySmall,
-                color = colors.onSurfaceVariant,
-            )
             Spacer(Modifier.height(10.dp))
 
             if (vault.error != null) {
                 InfoBanner(
                     text = vault.error,
-                    icon = Icons.Default.Warning,
+                    icon = LearnIcons.Warning,
                     containerColor = colors.errorContainer,
                     contentColor = colors.onErrorContainer,
                     modifier = Modifier.testTag("vault_error"),
@@ -1074,7 +1046,7 @@ private fun SyncVaultCard(
                 VaultStatus.UNSUPPORTED -> {
                     InfoBanner(
                         text = "云端保险库的版本/算法不受支持。应用不会覆盖云端内容，请升级应用后再试；本机 API Key 与其他数据的同步不受影响。",
-                        icon = Icons.Default.Warning,
+                        icon = LearnIcons.Warning,
                         containerColor = colors.tertiaryContainer,
                         contentColor = colors.onTertiaryContainer,
                         modifier = Modifier.testTag("vault_unsupported"),
@@ -1117,11 +1089,10 @@ private fun SyncVaultCard(
                         )
                     }
                     Spacer(Modifier.height(10.dp))
-                    Button(
+                    LearnButton(
                         onClick = onSetPassphrase,
                         enabled = !vault.busy && newPassphrase.length >= 8 && newPassphrase == confirmPassphrase,
                         modifier = Modifier.fillMaxWidth().height(46.dp).testTag("vault_set"),
-                        shape = RoundedCornerShape(14.dp),
                     ) {
                         if (vault.busy) {
                             CircularProgressIndicator(
@@ -1168,11 +1139,10 @@ private fun SyncVaultCard(
                         toggleTag = "vault_toggle_passphrase",
                     )
                     Spacer(Modifier.height(10.dp))
-                    Button(
+                    LearnButton(
                         onClick = onUnlockVault,
                         enabled = !vault.busy && unlockPassphrase.isNotEmpty(),
                         modifier = Modifier.fillMaxWidth().height(46.dp).testTag("vault_unlock"),
-                        shape = RoundedCornerShape(14.dp),
                     ) {
                         if (vault.busy) {
                             CircularProgressIndicator(
@@ -1203,11 +1173,6 @@ private fun SyncVaultCard(
                     ) {
                         Text("重设口令（忘记口令）", color = colors.error)
                     }
-                    Text(
-                        text = "重设后用本机当前 Key 重新加密并替换云端保险库；旧密文不可恢复。",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = colors.onSurfaceVariant,
-                    )
                 }
 
                 VaultStatus.UNLOCKED -> {
@@ -1222,29 +1187,21 @@ private fun SyncVaultCard(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(10.dp),
                     ) {
-                        OutlinedButton(
+                        LearnOutlinedButton(
                             onClick = onOpenResetVault,
                             enabled = !vault.busy,
                             modifier = Modifier.weight(1f).height(46.dp).testTag("vault_open_reset"),
-                            shape = RoundedCornerShape(14.dp),
                         ) {
                             Text("修改口令")
                         }
-                        Button(
+                        LearnButton(
                             onClick = onLockVault,
                             enabled = !vault.busy,
                             modifier = Modifier.weight(1f).height(46.dp).testTag("vault_lock"),
-                            shape = RoundedCornerShape(14.dp),
                         ) {
                             Text("锁定")
                         }
                     }
-                    Spacer(Modifier.height(6.dp))
-                    Text(
-                        text = "锁定会清除本机派生密钥缓存；再次保存 Key 或同步前需重新输入同步口令。修改口令会生成新 salt 与新 IV，其他设备需输入新口令解锁。",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = colors.onSurfaceVariant,
-                    )
                 }
             }
         }
@@ -1323,7 +1280,7 @@ private fun ResetVaultSection(
         } else {
             "忘记口令只能重设：旧密文不可恢复，仅影响 API Key，不影响会话/要点/设置。将用本机当前 Key（若缓存仍可解密则同时保留云端旧键）重新加密并替换云端保险库；其他设备需输入新口令。"
         },
-        icon = Icons.Default.Warning,
+        icon = LearnIcons.Warning,
         containerColor = colors.tertiaryContainer,
         contentColor = colors.onTertiaryContainer,
         modifier = Modifier.testTag("vault_reset_warning"),
@@ -1371,19 +1328,17 @@ private fun ResetVaultSection(
         modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        OutlinedButton(
+        LearnOutlinedButton(
             onClick = onCancel,
             enabled = !busy,
             modifier = Modifier.weight(1f).height(46.dp).testTag("vault_reset_cancel"),
-            shape = RoundedCornerShape(14.dp),
         ) {
             Text("取消")
         }
-        Button(
+        LearnButton(
             onClick = onConfirm,
             enabled = !busy && newPassphrase.length >= 8 && newPassphrase == confirmPassphrase,
             modifier = Modifier.weight(1f).height(46.dp).testTag("vault_reset_confirm_button"),
-            shape = RoundedCornerShape(14.dp),
             colors = ButtonDefaults.buttonColors(containerColor = colors.error, contentColor = colors.onError),
         ) {
             Text(if (changingPassphrase) "确认修改" else "确认重设")
@@ -1400,19 +1355,19 @@ private fun PendingWaitingPanel(
     val colors = MaterialTheme.colorScheme
     InfoBanner(
         text = "登录待确认：请先确认是否合并本机数据 / 切换账号。确认前不会绑定账号、不会上传任何本机数据，也不会持久化登录状态。",
-        icon = Icons.Default.Warning,
+        icon = LearnIcons.Warning,
         containerColor = colors.tertiaryContainer,
         contentColor = colors.onTertiaryContainer,
         modifier = Modifier.testTag("account_pending_waiting"),
     )
     Spacer(Modifier.height(12.dp))
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        OutlinedButton(
+        LearnOutlinedButton(
             onClick = onCancelPending,
             enabled = !account.busy,
             modifier = Modifier.weight(1f).testTag("account_pending_cancel_panel"),
         ) { Text("取消登录") }
-        Button(
+        LearnButton(
             onClick = onConfirmPending,
             enabled = !account.busy,
             modifier = Modifier.weight(1f).testTag("account_pending_confirm_panel"),
@@ -1439,7 +1394,7 @@ private fun ModalPendingDialog(
         "本机当前绑定的是另一个账号。继续将以 ${pending.session.user.email} 登录，并清除本机旧账号的全部会话、知识要点、设置、API Key 与本地保险库缓存；云端旧账号数据不受影响。\n\n" +
             "取消将放弃本次登录，保留本机旧账号数据与绑定。"
     }
-    AlertDialog(
+    LearnAlertDialog(
         onDismissRequest = { if (!account.busy) onCancelPending() },
         title = { Text(title, modifier = Modifier.testTag("account_pending_title")) },
         text = { Text(text, modifier = Modifier.testTag("account_pending_text")) },
@@ -1477,7 +1432,7 @@ private fun AccountPrivacyCard() {
     val colors = MaterialTheme.colorScheme
     Surface(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -1518,6 +1473,42 @@ private fun AccountBullet(text: String) {
             modifier = Modifier.weight(1f),
         )
     }
+}
+
+/** 「说明」隐藏弹层：原先散落在账号页的重复说明与长篇规则统一收进这里（15sp 正文、可滚动）。 */
+@Composable
+private fun AccountHelpDialog(onDismiss: () -> Unit) {
+    LearnAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("account_help_dialog"),
+        title = { Text("账号与同步说明", style = MaterialTheme.typography.titleLarge) },
+        text = {
+            Column(
+                modifier = Modifier.heightIn(max = 420.dp).verticalScroll(rememberScrollState()),
+            ) {
+                Text(
+                    text = "登录是可选的：不登录时所有功能照常在本机使用。登录后可把会话、知识要点与设置同步到你的云端账号（由你/发布者自建的 Supabase 项目），并在「云端会话」查看电脑端的只读会话。\n\n" +
+                        "自动同步：登录后、本地会话/要点/设置变化后（约 1.5 秒去抖）与手动点击「立即同步」。云端会话为只读，不会改动本机会话。\n\n" +
+                        "注册时昵称会写入 profiles.display_name；若项目仍开启 Confirm email，需要管理员在 Supabase 关闭后才能直接登录。\n\n" +
+                        "登录即表示你同意使用所选 Supabase 项目处理邮箱、昵称与同步数据。登录密码只发送给 Supabase Auth；同步口令与明文 API Key 不会上传。\n\n" +
+                        "API Key 只在本机用同步口令加密后上传（AES-256-GCM）；云端只保存密文，口令与明文 Key 不会上传，也不会写日志。遗忘口令只能重设（旧密文不可恢复，仅影响 API Key，不影响其他数据）。\n\n" +
+                        "锁定会清除本机派生密钥缓存；再次保存 Key 或同步前需重新输入同步口令。修改口令会生成新 salt 与新 IV，其他设备需输入新口令解锁。\n\n" +
+                        "退出登录保留本机数据与账号绑定；如需切换到其他账号，请先退出再登录其他邮箱，届时会要求确认清理本机旧账号数据。\n\n" +
+                        "账号与云同步需要发布者或你自建的 Supabase 项目（Project URL + anon/publishable key），并在项目中执行 supabase/schema.sql。应用绝不使用 service_role 或数据库密码。",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        },
+        confirmButton = {
+            TextButton(
+                onClick = onDismiss,
+                modifier = Modifier.testTag("account_help_close"),
+            ) {
+                Text("知道了")
+            }
+        },
+    )
 }
 
 private fun validatePassphrase(passphrase: String, confirm: String): String? = when {

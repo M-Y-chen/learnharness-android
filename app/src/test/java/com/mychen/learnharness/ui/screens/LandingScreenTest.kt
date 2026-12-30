@@ -67,6 +67,7 @@ class LandingScreenTest {
         composeRule.onNodeWithTag("landing_open_menu").assertExists()
         composeRule.onNodeWithText("理阶").assertDoesNotExist()
         composeRule.onNodeWithText("你想学什么？").assertExists()
+        composeRule.onNodeWithText("说说你想学的内容，我们先聊两句，确认起点。").assertExists()
         composeRule.onNodeWithTag("landing_composer").assertExists()
         composeRule.onNodeWithTag("landing_input").assertExists().assertIsEnabled()
         composeRule.onNodeWithTag("landing_send").assertIsNotEnabled()
@@ -83,6 +84,10 @@ class LandingScreenTest {
         composeRule.onNodeWithText("复习").assertDoesNotExist()
         composeRule.onNodeWithText("设置").assertDoesNotExist()
         composeRule.onNodeWithText("要点", substring = false).assertDoesNotExist()
+        // 1.9.3：输入框内小字提示与底部老师/代理说明不再出现在入口页（老师信息在抽屉与设置）。
+        composeRule.onNodeWithText("先聊两句，再开始学习").assertDoesNotExist()
+        composeRule.onNodeWithText("经发布者代理", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithTag("landing_plan_hint").assertDoesNotExist()
 
         composeRule.onNodeWithTag("landing_open_menu").performClick()
         composeRule.runOnIdle { assertEquals(1, menuClicks) }
@@ -94,33 +99,22 @@ class LandingScreenTest {
 
         composeRule.onNodeWithTag("landing_input").assertIsNotEnabled()
         composeRule.onNodeWithTag("landing_send").assertIsNotEnabled()
-        composeRule.onNodeWithText("尚未配置模型服务").assertExists()
+        composeRule.onNodeWithText("尚未配置老师。").assertExists()
         composeRule.onNodeWithTag("landing_open_settings").performClick()
         composeRule.runOnIdle { assertEquals(1, settingsClicks) }
         composeRule.runOnIdle { assertTrue(started.isEmpty()) }
     }
 
     @Test
-    fun `free and pro disclosures are shown in the plan hint`() {
-        setLanding(configured = true, usingFreeTier = true)
-        composeRule.onNodeWithText("初级教师 · 免费体验（经发布者代理，每日限额）").assertExists()
-        // 入口只显示易懂的老师名称，不展示底层模型细节（在设置 → 高级设置里）。
-        composeRule.onNodeWithText("智谱", substring = true).assertDoesNotExist()
-    }
-
-    @Test
-    fun `pro disclosure replaces free disclosure`() {
+    fun `teacher and proxy disclosures are removed from the landing screen`() {
         setLanding(configured = true, usingFreeTier = true, usingProTier = true)
-        composeRule.onNodeWithText("高级教师 · 经发布者代理（内测）").assertExists()
+        composeRule.onNodeWithText("高级教师 · 经发布者代理（内测）").assertDoesNotExist()
         composeRule.onNodeWithText("初级教师 · 免费体验（经发布者代理，每日限额）").assertDoesNotExist()
+        composeRule.onNodeWithText("经发布者代理", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithText("智谱", substring = true).assertDoesNotExist()
         composeRule.onNodeWithText("deepseek-v4-pro", substring = true).assertDoesNotExist()
         composeRule.onNodeWithText("理阶 Pro", substring = true).assertDoesNotExist()
-    }
-
-    @Test
-    fun `own model is disclosed when neither free nor pro`() {
-        setLanding(configured = true, currentModel = "deepseek-chat")
-        composeRule.onNodeWithText("自定义老师 · deepseek-chat").assertExists()
+        composeRule.onNodeWithText("deepseek-chat", substring = true).assertDoesNotExist()
     }
 
     @Test

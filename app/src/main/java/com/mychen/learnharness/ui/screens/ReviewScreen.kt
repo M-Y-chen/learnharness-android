@@ -20,28 +20,12 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.DateRange
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.Notifications
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.Share
-import androidx.compose.material.icons.filled.Warning
-import androidx.compose.material3.Button
-import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
@@ -72,6 +56,12 @@ import com.mychen.learnharness.review.StudyOverrides
 import com.mychen.learnharness.ui.components.ConfirmDialog
 import com.mychen.learnharness.ui.components.EmptyState
 import com.mychen.learnharness.ui.components.InfoBanner
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnDropdownMenu
+import com.mychen.learnharness.ui.components.LearnIconButton
+import com.mychen.learnharness.ui.components.LearnOutlinedButton
+import com.mychen.learnharness.ui.components.LearnSwitch
 import com.mychen.learnharness.ui.components.ReviewCalendarCard
 import com.mychen.learnharness.ui.components.ReviewIcsShare
 import com.mychen.learnharness.ui.components.ReviewOverrideDialog
@@ -92,6 +82,7 @@ import com.mychen.learnharness.ui.components.taskMetaText
 import com.mychen.learnharness.ui.components.taskStatusText
 import com.mychen.learnharness.ui.components.tasksForSelectedDate
 import com.mychen.learnharness.ui.components.todayTasksOf
+import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 import java.time.Instant
 import java.time.LocalDate
@@ -163,6 +154,8 @@ fun ReviewScreen(
     LaunchedEffect(Unit) { onRefresh() }
 
     var showSettings by rememberSaveable { mutableStateOf(false) }
+    var showInfo by rememberSaveable { mutableStateOf(false) }
+    var moreMenuOpen by remember { mutableStateOf(false) }
     var selectedDateText by rememberSaveable { mutableStateOf("") }
     var monthText by rememberSaveable { mutableStateOf("") }
     var startTarget by remember { mutableStateOf<ReviewItem?>(null) }
@@ -175,6 +168,8 @@ fun ReviewScreen(
     LaunchedEffect(openRequest) {
         if (openRequest > 0) {
             showSettings = false
+            showInfo = false
+            moreMenuOpen = false
             startTarget = null
             overrideTarget = null
             removeTarget = null
@@ -244,9 +239,13 @@ fun ReviewScreen(
         TopAppBar(
             navigationIcon = {
                 if (onOpenMenu != null) {
-                    IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("review_open_menu")) {
-                        Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
-                    }
+                    LearnIconButton(
+                        icon = LearnIcons.Menu,
+                        contentDescription = "打开菜单",
+                        onClick = onOpenMenu,
+                        tint = colors.onSurface,
+                        modifier = Modifier.testTag("review_open_menu"),
+                    )
                 }
             },
             title = {
@@ -267,15 +266,35 @@ fun ReviewScreen(
                 }
             },
             actions = {
-                IconButton(
+                LearnIconButton(
+                    icon = LearnIcons.Share,
+                    contentDescription = "导出 .ics",
                     onClick = { exportIcs() },
+                    tint = colors.onSurface,
                     modifier = Modifier.testTag("review_export_ics"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.Share,
-                        contentDescription = "导出 .ics",
+                )
+                Box {
+                    LearnIconButton(
+                        icon = LearnIcons.More,
+                        contentDescription = "更多",
+                        onClick = { moreMenuOpen = true },
                         tint = colors.onSurface,
+                        modifier = Modifier.testTag("review_more"),
                     )
+                    LearnDropdownMenu(
+                        expanded = moreMenuOpen,
+                        onDismissRequest = { moreMenuOpen = false },
+                    ) {
+                        DropdownMenuItem(
+                            text = { Text("说明") },
+                            leadingIcon = { Icon(LearnIcons.Info, contentDescription = null) },
+                            onClick = {
+                                moreMenuOpen = false
+                                showInfo = true
+                            },
+                            modifier = Modifier.testTag("review_info"),
+                        )
+                    }
                 }
             },
             colors = TopAppBarDefaults.topAppBarColors(
@@ -293,7 +312,7 @@ fun ReviewScreen(
                 item(key = "loading") {
                     InfoBanner(
                         text = "正在加载复习计划…",
-                        icon = Icons.Default.Info,
+                        icon = LearnIcons.Info,
                         modifier = Modifier.testTag("review_loading"),
                     )
                 }
@@ -303,7 +322,7 @@ fun ReviewScreen(
                 item(key = "export_error") {
                     InfoBanner(
                         text = message,
-                        icon = Icons.Default.Warning,
+                        icon = LearnIcons.Warning,
                         containerColor = colors.errorContainer,
                         contentColor = colors.onErrorContainer,
                         modifier = Modifier.testTag("review_export_error"),
@@ -393,7 +412,7 @@ fun ReviewScreen(
                         } else {
                             "这一天没有计划到期的任务。"
                         },
-                        icon = Icons.Default.CheckCircle,
+                        icon = LearnIcons.CheckCircle,
                         modifier = Modifier.testTag("review_tasks_empty"),
                     )
                 }
@@ -444,7 +463,7 @@ fun ReviewScreen(
             if (allItems.isEmpty() && unenrolledSources.isEmpty() && review.loaded) {
                 item(key = "all_empty") {
                     EmptyState(
-                        icon = Icons.Default.DateRange,
+                        icon = LearnIcons.Calendar,
                         title = "还没有可复习的知识点",
                         message = "完成一次学习并生成知识要点后，会自动加入复习队列；也可在「设置 → 出题与复习」中调整自动收录。",
                     )
@@ -477,14 +496,6 @@ fun ReviewScreen(
                 )
             }
 
-            item(key = "footer") {
-                Text(
-                    text = "提醒依赖系统通知与（Android 12+）精确闹钟权限；未授权时仅应用内可见。复习队列与出题设置随账号同步，未登录时本地完整可用。",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = colors.onSurfaceVariant,
-                    modifier = Modifier.padding(top = 4.dp, bottom = 8.dp).testTag("review_footer_note"),
-                )
-            }
         }
     }
 
@@ -524,6 +535,9 @@ fun ReviewScreen(
             onDismiss = { removeTarget = null },
         )
     }
+    if (showInfo) {
+        ReviewInfoDialog(onDismiss = { showInfo = false })
+    }
 }
 
 // ---------------------------------------------------------------------------
@@ -540,7 +554,7 @@ private fun TodaySummaryCard(
     val extended = LocalLearnColors.current
     Surface(
         modifier = Modifier.fillMaxWidth().testTag("review_today_summary"),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
@@ -613,14 +627,14 @@ private fun ReminderCard(
     val colors = MaterialTheme.colorScheme
     Surface(
         modifier = Modifier.fillMaxWidth().testTag("review_reminder_card"),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
     ) {
         Column(modifier = Modifier.fillMaxWidth().padding(start = 12.dp, end = 8.dp, top = 10.dp, bottom = 6.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(
-                    imageVector = Icons.Default.Notifications,
+                    imageVector = LearnIcons.Bell,
                     contentDescription = null,
                     tint = if (reminderEnabled) colors.primary else colors.onSurfaceVariant,
                     modifier = Modifier.size(20.dp),
@@ -646,7 +660,7 @@ private fun ReminderCard(
                         )
                     }
                 }
-                Switch(
+                LearnSwitch(
                     checked = reminderEnabled,
                     onCheckedChange = onToggleReminder,
                     modifier = Modifier
@@ -701,7 +715,7 @@ private fun ReviewTaskCard(
 
     Surface(
         modifier = Modifier.fillMaxWidth().testTag("review_task_${item.id}"),
-        shape = RoundedCornerShape(18.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(
             width = 1.dp,
@@ -730,20 +744,17 @@ private fun ReviewTaskCard(
                     )
                 }
                 Box {
-                    IconButton(
+                    LearnIconButton(
+                        icon = LearnIcons.More,
+                        contentDescription = "更多操作：${item.title}",
                         onClick = { menuOpen = true },
-                        modifier = Modifier.size(40.dp).testTag("review_task_more_${item.id}"),
-                    ) {
-                        Icon(
-                            imageVector = Icons.Default.MoreVert,
-                            contentDescription = "更多操作：${item.title}",
-                            tint = colors.onSurfaceVariant,
-                        )
-                    }
-                    DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+                        tint = colors.onSurfaceVariant,
+                        modifier = Modifier.testTag("review_task_more_${item.id}"),
+                    )
+                    LearnDropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
                         DropdownMenuItem(
                             text = { Text("稍后 10 分钟") },
-                            leadingIcon = { Icon(Icons.Default.Notifications, contentDescription = null) },
+                            leadingIcon = { Icon(LearnIcons.Bell, contentDescription = null) },
                             onClick = {
                                 menuOpen = false
                                 onSnooze(10)
@@ -752,7 +763,7 @@ private fun ReviewTaskCard(
                         )
                         DropdownMenuItem(
                             text = { Text("稍后 1 小时") },
-                            leadingIcon = { Icon(Icons.Default.Notifications, contentDescription = null) },
+                            leadingIcon = { Icon(LearnIcons.Bell, contentDescription = null) },
                             onClick = {
                                 menuOpen = false
                                 onSnooze(60)
@@ -761,7 +772,7 @@ private fun ReviewTaskCard(
                         )
                         DropdownMenuItem(
                             text = { Text("明天再提醒") },
-                            leadingIcon = { Icon(Icons.Default.DateRange, contentDescription = null) },
+                            leadingIcon = { Icon(LearnIcons.Calendar, contentDescription = null) },
                             onClick = {
                                 menuOpen = false
                                 onRemindTomorrow()
@@ -770,7 +781,7 @@ private fun ReviewTaskCard(
                         )
                         DropdownMenuItem(
                             text = { Text(if (item.suspended) "恢复复习" else "暂停复习") },
-                            leadingIcon = { Icon(Icons.Default.CheckCircle, contentDescription = null) },
+                            leadingIcon = { Icon(LearnIcons.CheckCircle, contentDescription = null) },
                             onClick = {
                                 menuOpen = false
                                 onToggleSuspend()
@@ -779,7 +790,7 @@ private fun ReviewTaskCard(
                         )
                         DropdownMenuItem(
                             text = { Text("题量与难度设置") },
-                            leadingIcon = { Icon(Icons.Default.Info, contentDescription = null) },
+                            leadingIcon = { Icon(LearnIcons.Info, contentDescription = null) },
                             onClick = {
                                 menuOpen = false
                                 onEditOverride()
@@ -788,7 +799,7 @@ private fun ReviewTaskCard(
                         )
                         DropdownMenuItem(
                             text = { Text("移除") },
-                            leadingIcon = { Icon(Icons.Default.Warning, contentDescription = null) },
+                            leadingIcon = { Icon(LearnIcons.Warning, contentDescription = null) },
                             onClick = {
                                 menuOpen = false
                                 onRemove()
@@ -832,13 +843,12 @@ private fun ReviewTaskCard(
                     )
                 }
                 Spacer(Modifier.weight(1f))
-                Button(
+                LearnButton(
                     onClick = onStart,
                     modifier = Modifier.height(40.dp).testTag("review_task_start_${item.id}"),
-                    shape = RoundedCornerShape(12.dp),
                     contentPadding = PaddingValues(horizontal = 16.dp, vertical = 0.dp),
                 ) {
-                    Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Icon(LearnIcons.Play, contentDescription = null, modifier = Modifier.size(18.dp))
                     Spacer(Modifier.width(4.dp))
                     Text("开始复习", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
                 }
@@ -869,7 +879,7 @@ private fun AllItemRow(
     val meta = taskMetaText(item.id, settings)
     Surface(
         modifier = Modifier.fillMaxWidth().testTag("review_all_item_${item.id}"),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.6f)),
     ) {
@@ -892,7 +902,7 @@ private fun AllItemRow(
                     Text(
                         text = "已暂停",
                         style = MaterialTheme.typography.labelSmall,
-                        color = colors.tertiary,
+                        color = colors.onSurfaceVariant,
                         modifier = Modifier.testTag("review_all_paused_${item.id}"),
                     )
                 }
@@ -913,21 +923,18 @@ private fun AllItemRow(
                 )
             }
             Box {
-                IconButton(
+                LearnIconButton(
+                    icon = LearnIcons.More,
+                    contentDescription = "更多操作：${item.title}",
                     onClick = { menuOpen = true },
-                    modifier = Modifier.size(40.dp).testTag("review_all_more_${item.id}"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.MoreVert,
-                        contentDescription = "更多操作：${item.title}",
-                        tint = colors.onSurfaceVariant,
-                    )
-                }
-                DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+                    tint = colors.onSurfaceVariant,
+                    modifier = Modifier.testTag("review_all_more_${item.id}"),
+                )
+                LearnDropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
                     if (!item.suspended) {
                         DropdownMenuItem(
                             text = { Text("开始复习") },
-                            leadingIcon = { Icon(Icons.Default.PlayArrow, contentDescription = null) },
+                            leadingIcon = { Icon(LearnIcons.Play, contentDescription = null) },
                             onClick = {
                                 menuOpen = false
                                 onStart()
@@ -937,7 +944,7 @@ private fun AllItemRow(
                     }
                     DropdownMenuItem(
                         text = { Text(if (item.suspended) "恢复复习" else "暂停复习") },
-                        leadingIcon = { Icon(Icons.Default.CheckCircle, contentDescription = null) },
+                        leadingIcon = { Icon(LearnIcons.CheckCircle, contentDescription = null) },
                         onClick = {
                             menuOpen = false
                             onToggleSuspend()
@@ -946,7 +953,7 @@ private fun AllItemRow(
                     )
                     DropdownMenuItem(
                         text = { Text("题量与难度设置") },
-                        leadingIcon = { Icon(Icons.Default.Info, contentDescription = null) },
+                        leadingIcon = { Icon(LearnIcons.Info, contentDescription = null) },
                         onClick = {
                             menuOpen = false
                             onEditOverride()
@@ -955,7 +962,7 @@ private fun AllItemRow(
                     )
                     DropdownMenuItem(
                         text = { Text("移除") },
-                        leadingIcon = { Icon(Icons.Default.Warning, contentDescription = null) },
+                        leadingIcon = { Icon(LearnIcons.Warning, contentDescription = null) },
                         onClick = {
                             menuOpen = false
                             onRemove()
@@ -985,7 +992,7 @@ private fun UnenrolledSourceRow(
     }.ifBlank { "来自：知识要点" }
     Surface(
         modifier = Modifier.fillMaxWidth().testTag("review_source_${source.id}"),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(14.dp),
         color = colors.surfaceContainerLow,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.6f)),
     ) {
@@ -1018,10 +1025,9 @@ private fun UnenrolledSourceRow(
                 )
             }
             Spacer(Modifier.width(8.dp))
-            OutlinedButton(
+            LearnOutlinedButton(
                 onClick = onEnroll,
                 modifier = Modifier.height(40.dp).testTag("review_source_join_${source.id}"),
-                shape = RoundedCornerShape(12.dp),
                 contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
             ) {
                 Text("加入复习", style = MaterialTheme.typography.labelLarge)
@@ -1051,27 +1057,20 @@ private fun ReviewSettingsPage(
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
             title = {
-                Column {
-                    Text(
-                        text = "提醒与出题设置",
-                        style = MaterialTheme.typography.titleLarge,
-                        color = colors.onSurface,
-                    )
-                    Text(
-                        text = "出题默认 · 复习默认 · 系统权限",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
-                }
+                Text(
+                    text = "提醒与出题设置",
+                    style = MaterialTheme.typography.titleLarge,
+                    color = colors.onSurface,
+                )
             },
             navigationIcon = {
-                IconButton(onClick = onBack, modifier = Modifier.testTag("review_settings_back")) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = "返回复习",
-                        tint = colors.onSurface,
-                    )
-                }
+                LearnIconButton(
+                    icon = LearnIcons.Back,
+                    contentDescription = "返回复习",
+                    onClick = onBack,
+                    tint = colors.onSurface,
+                    modifier = Modifier.testTag("review_settings_back"),
+                )
             },
             colors = TopAppBarDefaults.topAppBarColors(
                 containerColor = colors.background,
@@ -1109,12 +1108,11 @@ private fun ReviewSettingsPage(
                 color = colors.onSurfaceVariant,
             )
             Spacer(Modifier.height(8.dp))
-            OutlinedButton(
+            LearnOutlinedButton(
                 onClick = onExportIcs,
                 modifier = Modifier.fillMaxWidth().height(48.dp).testTag("review_settings_export"),
-                shape = RoundedCornerShape(14.dp),
             ) {
-                Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(18.dp))
+                Icon(LearnIcons.Share, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(Modifier.width(6.dp))
                 Text("导出 .ics 复习计划")
             }
@@ -1122,7 +1120,7 @@ private fun ReviewSettingsPage(
                 Spacer(Modifier.height(8.dp))
                 InfoBanner(
                     text = message,
-                    icon = Icons.Default.Warning,
+                    icon = LearnIcons.Warning,
                     containerColor = colors.errorContainer,
                     contentColor = colors.onErrorContainer,
                     modifier = Modifier.testTag("review_export_error"),
@@ -1137,6 +1135,37 @@ private fun ReviewSettingsPage(
             )
         }
     }
+}
+
+/** 顶栏「⋯ → 说明」：原主界面底部的提醒权限与同步说明收进 15sp 正文对话框。 */
+@Composable
+private fun ReviewInfoDialog(onDismiss: () -> Unit) {
+    LearnAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("review_info_dialog"),
+        title = {
+            Text(
+                text = "复习说明",
+                style = MaterialTheme.typography.titleLarge,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
+        },
+        text = {
+            Text(
+                text = "提醒依赖系统通知与（Android 12+）精确闹钟权限；未授权时仅应用内可见。\n\n" +
+                    "复习队列与出题设置随账号同步，未登录时本地完整可用。",
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                // 原主界面底部说明的 testTag 随文案一并迁移，保持既有定位方式。
+                modifier = Modifier.testTag("review_footer_note"),
+            )
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss, modifier = Modifier.testTag("review_info_close")) {
+                Text("知道了", style = MaterialTheme.typography.labelLarge)
+            }
+        },
+    )
 }
 
 /** 条目摘要：优先来源标题，其次清洗后的正文；都没有时给兜底文案。 */

@@ -9,26 +9,22 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowDropDown
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material3.Button
-import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -48,6 +44,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.review.ReviewSettings
+import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 
 private val REMINDER_TIME_REGEX = Regex("^([01]\\d|2[0-3]):[0-5]\\d$")
@@ -102,6 +99,7 @@ internal fun ReviewSettingsEditor(
     var formError by rememberSaveable { mutableStateOf("") }
     var savedNotice by rememberSaveable { mutableStateOf(false) }
     var difficultyMenuOpen by remember { mutableStateOf(false) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
 
     var appliedKey by rememberSaveable { mutableStateOf(settingsFormKey(settings)) }
 
@@ -199,17 +197,24 @@ internal fun ReviewSettingsEditor(
     }
 
     Column(modifier = modifier.fillMaxWidth().testTag("review_settings_editor")) {
-        Text(
-            text = "出题与复习",
-            style = MaterialTheme.typography.titleMedium,
-            color = colors.onSurface,
-        )
-        Spacer(Modifier.height(4.dp))
-        Text(
-            text = "出题默认用于新建学习/练习会话；练习与复习还可按知识点单独覆盖，每次开始也可临时调整。复习队列与这些设置会随账号同步。",
-            style = MaterialTheme.typography.bodySmall,
-            color = colors.onSurfaceVariant,
-        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(
+                text = "出题与复习",
+                style = MaterialTheme.typography.titleMedium,
+                color = colors.onSurface,
+                modifier = Modifier.weight(1f),
+            )
+            LearnIconButton(
+                icon = LearnIcons.Info,
+                contentDescription = "出题与复习说明",
+                onClick = { showHelp = true },
+                modifier = Modifier.testTag("review_settings_help"),
+                tint = colors.onSurfaceVariant,
+            )
+        }
         Spacer(Modifier.height(12.dp))
 
         // ---------------- 出题默认 ----------------
@@ -219,12 +224,6 @@ internal fun ReviewSettingsEditor(
             fontWeight = FontWeight.SemiBold,
             color = colors.onSurface,
             modifier = Modifier.testTag("review_settings_quiz_title"),
-        )
-        Spacer(Modifier.height(2.dp))
-        Text(
-            text = "摸底与讲解检查使用全局/本次设置；按知识点的单点覆盖用于练习与复习。",
-            style = MaterialTheme.typography.bodySmall,
-            color = colors.onSurfaceVariant,
         )
         Spacer(Modifier.height(8.dp))
         Text(
@@ -255,13 +254,13 @@ internal fun ReviewSettingsEditor(
                         modifier = Modifier.weight(1f),
                     )
                     Icon(
-                        imageVector = Icons.Default.ArrowDropDown,
+                        imageVector = LearnIcons.ChevronDown,
                         contentDescription = "选择默认难度",
                         tint = colors.onSurfaceVariant,
                     )
                 }
             }
-            DropdownMenu(
+            LearnDropdownMenu(
                 expanded = difficultyMenuOpen,
                 onDismissRequest = { difficultyMenuOpen = false },
             ) {
@@ -287,12 +286,6 @@ internal fun ReviewSettingsEditor(
                 }
             }
         }
-        Spacer(Modifier.height(6.dp))
-        Text(
-            text = "说明：${difficultyHint(Difficulty.entries.firstOrNull { it.name == difficultyName } ?: settings.quiz.difficulty)}；固定难度下不会因答对自动升档或答错降档。",
-            style = MaterialTheme.typography.bodySmall,
-            color = colors.onSurfaceVariant,
-        )
         Spacer(Modifier.height(10.dp))
 
         Row(
@@ -355,17 +348,10 @@ internal fun ReviewSettingsEditor(
             color = colors.onSurface,
             modifier = Modifier.testTag("review_settings_review_title"),
         )
-        Spacer(Modifier.height(2.dp))
-        Text(
-            text = "首次启用会把已有知识要点纳入复习；新学完的知识点次日首次复习，存量分散到未来 7 天并受每日上限限制。",
-            style = MaterialTheme.typography.bodySmall,
-            color = colors.onSurfaceVariant,
-        )
         Spacer(Modifier.height(8.dp))
 
         SettingToggleRow(
             title = "自动收录新知识点",
-            description = "开启后，学习产生的知识要点会自动加入复习队列；关闭后已有项保留，仍可在复习页手动加入。",
             checked = autoEnroll,
             onCheckedChange = { autoEnroll = it; clearStatus() },
             tag = "review_settings_auto_enroll",
@@ -373,7 +359,6 @@ internal fun ReviewSettingsEditor(
         Spacer(Modifier.height(4.dp))
         SettingToggleRow(
             title = "每日提醒",
-            description = "每天在设定时间汇总当天到期与逾期任务；没有到期任务时不打扰。",
             checked = reminderEnabled,
             onCheckedChange = { reminderEnabled = it; clearStatus() },
             tag = "review_settings_reminder_enabled",
@@ -413,12 +398,6 @@ internal fun ReviewSettingsEditor(
                 ),
             )
         }
-        Spacer(Modifier.height(6.dp))
-        Text(
-            text = "提醒时间为本地时间 HH:mm（如 20:00）；修改并保存后会重新安排每日提醒。",
-            style = MaterialTheme.typography.bodySmall,
-            color = colors.onSurfaceVariant,
-        )
 
         Spacer(Modifier.height(14.dp))
         Row(
@@ -426,17 +405,15 @@ internal fun ReviewSettingsEditor(
             horizontalArrangement = Arrangement.spacedBy(10.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            OutlinedButton(
+            LearnOutlinedButton(
                 onClick = { resetDraft() },
                 modifier = Modifier.weight(1f).height(48.dp).testTag("review_settings_reset"),
-                shape = RoundedCornerShape(14.dp),
             ) {
                 Text("还原")
             }
-            Button(
+            LearnButton(
                 onClick = { validateAndSave() },
                 modifier = Modifier.weight(1.6f).height(48.dp).testTag("review_settings_save"),
-                shape = RoundedCornerShape(14.dp),
             ) {
                 Text("保存复习设置")
             }
@@ -445,7 +422,7 @@ internal fun ReviewSettingsEditor(
             Spacer(Modifier.height(8.dp))
             InfoBanner(
                 text = formError,
-                icon = Icons.Default.Info,
+                icon = LearnIcons.Info,
                 containerColor = colors.errorContainer,
                 contentColor = colors.onErrorContainer,
                 modifier = Modifier.testTag("review_settings_error"),
@@ -455,7 +432,7 @@ internal fun ReviewSettingsEditor(
             Spacer(Modifier.height(8.dp))
             Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.testTag("review_settings_saved")) {
                 Icon(
-                    imageVector = Icons.Default.CheckCircle,
+                    imageVector = LearnIcons.CheckCircle,
                     contentDescription = null,
                     tint = extended.correct,
                     modifier = Modifier.size(16.dp),
@@ -470,11 +447,15 @@ internal fun ReviewSettingsEditor(
         }
         Spacer(Modifier.height(10.dp))
         Text(
-            text = "说明：出题设置与复习队列随账号同步；通知权限与精确闹钟由系统管理，不参与同步。不登录时全部本地可用。你自定义的提示词覆盖仍然有效，但本次出题配置用于题量/难度约束。",
+            text = "出题设置与复习队列随账号同步；通知权限与精确闹钟由系统管理，不参与同步。不登录时全部本地可用。你自定义的提示词覆盖仍然有效。",
             style = MaterialTheme.typography.bodySmall,
             color = colors.onSurfaceVariant,
             modifier = Modifier.testTag("review_settings_note"),
         )
+    }
+
+    if (showHelp) {
+        ReviewSettingsHelpDialog(onDismiss = { showHelp = false })
     }
 }
 
@@ -504,7 +485,6 @@ private fun NumberSettingField(
 @Composable
 private fun SettingToggleRow(
     title: String,
-    description: String,
     checked: Boolean,
     onCheckedChange: (Boolean) -> Unit,
     tag: String,
@@ -522,14 +502,9 @@ private fun SettingToggleRow(
                 style = MaterialTheme.typography.titleSmall,
                 color = colors.onSurface,
             )
-            Text(
-                text = description,
-                style = MaterialTheme.typography.bodySmall,
-                color = colors.onSurfaceVariant,
-            )
         }
         Spacer(Modifier.width(8.dp))
-        Switch(
+        LearnSwitch(
             checked = checked,
             onCheckedChange = onCheckedChange,
             modifier = Modifier
@@ -537,4 +512,43 @@ private fun SettingToggleRow(
                 .semantics { contentDescription = title },
         )
     }
+}
+
+/** 「出题与复习」说明弹窗：原本常驻的规则与开关解释集中到这里，主界面只保留控件与限额提示。 */
+@Composable
+private fun ReviewSettingsHelpDialog(onDismiss: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    val notes = listOf(
+        "出题默认用于新建学习/练习会话；练习与复习还可按知识点单独覆盖，每次开始也可临时调整。复习队列与这些设置会随账号同步。",
+        "摸底与讲解检查使用全局/本次设置；按知识点的单点覆盖用于练习与复习。",
+        "自动收录新知识点：开启后，学习产生的知识要点会自动加入复习队列；关闭后已有项保留，仍可在复习页手动加入。",
+        "每日提醒：每天在设定时间汇总当天到期与逾期任务；没有到期任务时不打扰。",
+        "首次启用会把已有知识要点纳入复习；新学完的知识点次日首次复习，存量分散到未来 7 天并受每日上限限制。",
+        "提醒时间为本地时间 HH:mm（如 20:00）；修改并保存后会重新安排每日提醒。",
+        "固定难度下不会因答对自动升档或答错降档；各难度说明见默认难度下拉菜单。",
+    )
+    LearnAlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("review_settings_help_dialog"),
+        title = { Text("出题与复习说明", style = MaterialTheme.typography.titleLarge) },
+        text = {
+            Column(
+                modifier = Modifier
+                    .heightIn(max = 460.dp)
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                notes.forEach { note ->
+                    Text(
+                        text = note,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = colors.onSurface,
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) { Text("关闭") }
+        },
+    )
 }

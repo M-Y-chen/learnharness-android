@@ -15,14 +15,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material3.Button
-import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -46,6 +40,10 @@ import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.review.Override
 import com.mychen.learnharness.review.QuizPrefs
 import com.mychen.learnharness.review.StudyOverrides
+import com.mychen.learnharness.ui.components.LearnAlertDialog
+import com.mychen.learnharness.ui.components.LearnButton
+import com.mychen.learnharness.ui.components.LearnCheckbox
+import com.mychen.learnharness.ui.components.LearnIconButton
 import com.mychen.learnharness.ui.components.QuizOverrideDraft
 import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
 import com.mychen.learnharness.ui.components.QuizOverridesSection
@@ -53,6 +51,7 @@ import com.mychen.learnharness.ui.components.errors
 import com.mychen.learnharness.ui.components.isEmptyOverride
 import com.mychen.learnharness.ui.components.plainText
 import com.mychen.learnharness.ui.components.practiceOverrides
+import com.mychen.learnharness.ui.theme.LearnIcons
 
 /**
  * 练习设置（从隐藏菜单进入）：主题（可选）+ 选择已学要点 + 本次出题设置。
@@ -79,6 +78,7 @@ fun PracticeSetupScreen(
     var overrideDraft by rememberSaveable(stateSaver = QuizOverrideDraftSaver) { mutableStateOf(QuizOverrideDraft.EMPTY) }
     var quizExpanded by rememberSaveable { mutableStateOf(false) }
     var quizSubmitError by rememberSaveable { mutableStateOf("") }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
 
     // 要点库变化时清理已不存在的勾选。
     LaunchedEffect(notes) {
@@ -91,19 +91,23 @@ fun PracticeSetupScreen(
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
             navigationIcon = {
-                IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("practice_open_menu")) {
-                    Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
-                }
+                LearnIconButton(
+                    icon = LearnIcons.Menu,
+                    contentDescription = "打开菜单",
+                    onClick = onOpenMenu,
+                    tint = colors.onSurface,
+                    modifier = Modifier.testTag("practice_open_menu"),
+                )
             },
-            title = {
-                Column {
-                    Text("开始练习", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
-                    Text(
-                        text = "围绕主题或已学要点 · 本次出题设置可调",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
-                }
+            title = { Text("开始练习", style = MaterialTheme.typography.titleLarge, color = colors.onSurface) },
+            actions = {
+                LearnIconButton(
+                    icon = LearnIcons.Info,
+                    contentDescription = "说明",
+                    onClick = { showHelp = true },
+                    tint = colors.onSurface,
+                    modifier = Modifier.testTag("practice_help"),
+                )
             },
             colors = TopAppBarDefaults.topAppBarColors(
                 containerColor = colors.background,
@@ -177,6 +181,16 @@ fun PracticeSetupScreen(
                     sortedNotes.forEach { note ->
                         val checked = note.id in practiceSelected
                         val rowShape = RoundedCornerShape(14.dp)
+                        val onToggle: (Boolean) -> Unit = { nowChecked ->
+                            practiceSelected = ArrayList(practiceSelected).also { list ->
+                                if (nowChecked) {
+                                    if (note.id !in list) list.add(note.id)
+                                } else {
+                                    list.remove(note.id)
+                                }
+                            }
+                            if (practiceError.isNotEmpty()) practiceError = ""
+                        }
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -184,21 +198,12 @@ fun PracticeSetupScreen(
                                 .toggleable(
                                     value = checked,
                                     role = Role.Checkbox,
-                                    onValueChange = { nowChecked ->
-                                        practiceSelected = ArrayList(practiceSelected).also { list ->
-                                            if (nowChecked) {
-                                                if (note.id !in list) list.add(note.id)
-                                            } else {
-                                                list.remove(note.id)
-                                            }
-                                        }
-                                        if (practiceError.isNotEmpty()) practiceError = ""
-                                    },
+                                    onValueChange = onToggle,
                                 )
                                 .padding(horizontal = 4.dp, vertical = 6.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Checkbox(checked = checked, onCheckedChange = null)
+                            LearnCheckbox(checked = checked, onCheckedChange = onToggle)
                             Spacer(Modifier.width(8.dp))
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(
@@ -237,7 +242,7 @@ fun PracticeSetupScreen(
                 }
 
                 Spacer(Modifier.height(12.dp))
-                Button(
+                LearnButton(
                     onClick = {
                         if (topic.isBlank() && practiceSelected.isEmpty()) {
                             practiceError = "请输入练习主题，或至少选择一条知识要点"
@@ -262,9 +267,8 @@ fun PracticeSetupScreen(
                         }
                     },
                     modifier = Modifier.fillMaxWidth().height(52.dp).testTag("home_start_practice"),
-                    shape = RoundedCornerShape(16.dp),
                 ) {
-                    Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(20.dp))
+                    Icon(LearnIcons.Play, contentDescription = null, modifier = Modifier.size(20.dp))
                     Spacer(Modifier.width(6.dp))
                     Text("开始练习", style = MaterialTheme.typography.titleMedium)
                 }
@@ -285,5 +289,29 @@ fun PracticeSetupScreen(
                 )
             }
         }
+    }
+
+    if (showHelp) {
+        LearnAlertDialog(
+            onDismissRequest = { showHelp = false },
+            modifier = Modifier.testTag("practice_help_dialog"),
+            title = { Text("说明", style = MaterialTheme.typography.titleLarge) },
+            text = {
+                Text(
+                    text = "围绕主题或已学要点开始练习，本次出题设置可调。\n\n" +
+                        "可只填练习主题或只选知识要点，两者至少填写/选择一项。",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = colors.onSurfaceVariant,
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = { showHelp = false },
+                    modifier = Modifier.testTag("practice_help_close"),
+                ) {
+                    Text("知道了")
+                }
+            },
+        )
     }
 }

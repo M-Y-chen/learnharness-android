@@ -1,8 +1,8 @@
 package com.mychen.learnharness.ui.screens
 
-import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
@@ -12,9 +12,8 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
-import androidx.compose.ui.test.performTouchInput
-import androidx.compose.ui.test.swipeLeft
 import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.domain.discover.DiscoverArt
 import com.mychen.learnharness.domain.discover.DiscoverBasis
@@ -32,9 +31,8 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
-import kotlin.math.abs
 
-/** 发现页：一屏 2×2 四张卡、收藏筛选、详情、学习与分享回调。 */
+/** 发现页（1.9.3 桌面版风格）：单列列表、分段筛选 + 分类弹层、隐藏「⋯」说明、详情与学习/分享。 */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class DiscoverScreenTest {
@@ -139,24 +137,32 @@ class DiscoverScreenTest {
         composeRule.waitForIdle()
     }
 
+    private fun openOverflowAndDirection() {
+        composeRule.onNodeWithTag("discover_more").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_direction").performClick()
+        composeRule.waitForIdle()
+    }
+
     @Test
-    fun `first page lays out exactly four cards in a two by two grid`() {
+    fun `discover is a single column list with large rows and no pager`() {
         setDiscover()
 
-        val expected = DiscoverRecommender.rank(fixture).take(4).map { it.id }
-        assertEquals(4, expected.size)
+        val expected = DiscoverRecommender.rank(fixture).take(3).map { it.id }
+        assertEquals(3, expected.size)
         val bounds = expected.map { composeRule.onNodeWithTag("discover_card_$it").getUnclippedBoundsInRoot() }
         val root = composeRule.onRoot().getUnclippedBoundsInRoot()
 
-        // 第一行两张、第二行两张；左右两列对齐。
-        assertTrue("第一行两张应顶部对齐", abs(bounds[0].top.value - bounds[1].top.value) <= 2f)
-        assertTrue("第二行两张应顶部对齐", abs(bounds[2].top.value - bounds[3].top.value) <= 2f)
-        assertTrue("第一行应在第二行上方", bounds[0].top.value < bounds[2].top.value)
-        assertTrue("左列应左对齐", abs(bounds[0].left.value - bounds[2].left.value) <= 2f)
-        assertTrue("右列应左对齐", abs(bounds[1].left.value - bounds[3].left.value) <= 2f)
-        assertTrue("第一列在左侧", bounds[0].left.value < bounds[1].left.value)
-        assertTrue("卡片应完整落在页面内", bounds[3].bottom.value <= root.bottom.value + 1f)
+        // 单列：左对齐、从上到下排列；每行比旧 2×2 网格的卡片更高（有衬线标题 + 摘要 + 元信息）。
+        assertTrue("左列应左对齐", kotlin.math.abs(bounds[0].left.value - bounds[1].left.value) <= 2f)
+        assertTrue("第一行应在第二行上方", bounds[0].top.value < bounds[1].top.value)
+        assertTrue("单列行应横跨内容宽度", bounds[0].right.value - bounds[0].left.value > 300f)
+        assertTrue("行高应明显大于旧网格行", bounds[0].bottom.value - bounds[0].top.value >= 100f)
+        assertTrue("卡片应完整落在页面内", bounds[2].bottom.value <= root.bottom.value + 1f)
 
+        composeRule.onNodeWithTag("discover_list").assertExists()
+        composeRule.onNodeWithTag("discover_pager").assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_page_indicator").assertDoesNotExist()
         composeRule.onNodeWithTag("discover_open_menu").assertExists()
         composeRule.onNodeWithText("每天一点，把基础打牢").assertDoesNotExist()
         composeRule.onNodeWithTag("discover_filter_ai").assertExists()
@@ -164,6 +170,15 @@ class DiscoverScreenTest {
         composeRule.onNodeWithTag("discover_open_menu").performClick()
         composeRule.runOnIdle { assertEquals(1, menuClicks) }
         composeRule.runOnIdle { assertEquals(1, autoGenerateCalls) }
+    }
+
+    @Test
+    fun `single column list scrolls to the last card`() {
+        setDiscover()
+        val lastId = DiscoverRecommender.rank(fixture).last().id
+        composeRule.onNodeWithTag("discover_list").performScrollToNode(hasTestTag("discover_card_$lastId"))
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_card_$lastId").assertExists()
     }
 
     @Test
@@ -193,13 +208,15 @@ class DiscoverScreenTest {
         composeRule.onNode(hasTestTag("discover_detail") and hasAnyDescendant(hasText("标题-$firstId")))
             .assertExists()
         composeRule.onNodeWithText("这是正文内容。", substring = true).assertExists()
-        composeRule.onNodeWithText("分享卡片").assertExists()
         composeRule.onNodeWithTag("discover_detail_publish").assertDoesNotExist()
+        // 收藏/分享改为顶栏自绘图标按钮（contentDescription 保留原语义）。
+        composeRule.onNodeWithTag("discover_detail_favorite").assertExists()
+        composeRule.onNodeWithTag("discover_detail_share").assertExists()
 
-        composeRule.onNodeWithTag("discover_detail_favorite").performScrollTo().performClick()
+        composeRule.onNodeWithTag("discover_detail_favorite").performClick()
         composeRule.runOnIdle { assertEquals(listOf(firstId), favorites) }
 
-        composeRule.onNodeWithTag("discover_detail_share").performScrollTo().performClick()
+        composeRule.onNodeWithTag("discover_detail_share").performClick()
         composeRule.runOnIdle { assertEquals(listOf(first), shared) }
 
         composeRule.onNodeWithTag("discover_detail_close").performClick()
@@ -230,7 +247,7 @@ class DiscoverScreenTest {
         composeRule.onNodeWithText("贝叶斯公式").assertExists()
         composeRule.onNodeWithText("出题难度：自适应").assertExists()
 
-        composeRule.onNodeWithTag("discover_detail_learn").performScrollTo().performClick()
+        composeRule.onNodeWithTag("discover_detail_learn").performClick()
         composeRule.waitForIdle()
         composeRule.runOnIdle { assertEquals(listOf(firstId), learned.map { it.id }) }
         composeRule.onNodeWithTag("discover_detail").assertDoesNotExist()
@@ -261,7 +278,7 @@ class DiscoverScreenTest {
         composeRule.onNodeWithText("出题难度：挑战").assertExists()
         composeRule.onNodeWithText("生成时的探索方向：概率在医疗检测中的应用").assertExists()
 
-        composeRule.onNodeWithTag("discover_detail_learn").performScrollTo().performClick()
+        composeRule.onNodeWithTag("discover_detail_learn").performClick()
         composeRule.waitForIdle()
         composeRule.runOnIdle { assertEquals(listOf("ai-1"), learned.map { it.id }) }
         composeRule.onNodeWithTag("discover_detail").assertDoesNotExist()
@@ -275,7 +292,7 @@ class DiscoverScreenTest {
 
         composeRule.onNodeWithText("系统记录 · 当前（生成时未记录）").assertExists()
         composeRule.onNodeWithText("系统暂无学习记录，将从基础入门开始。").assertExists()
-        composeRule.onNodeWithTag("discover_detail_learn").performScrollTo().assertExists()
+        composeRule.onNodeWithTag("discover_detail_learn").assertExists()
     }
 
     @Test
@@ -289,14 +306,15 @@ class DiscoverScreenTest {
     }
 
     @Test
-    fun `favorites filter shows only favorites and empty state can return to recommendations`() {
+    fun `favorites filter shows only favorites`() {
         setDiscover(favoriteIds = setOf("math-bayes"))
         composeRule.onNodeWithTag("discover_filter_favorites").performClick()
         composeRule.waitForIdle()
 
-        composeRule.onNodeWithText("我收藏的知识卡 · 仅保存在本机").assertExists()
         composeRule.onNodeWithTag("discover_card_math-bayes").assertExists()
         composeRule.onNodeWithTag("discover_card_math-triangle").assertDoesNotExist()
+        // 说明性小字不再出现在主界面。
+        composeRule.onNodeWithText("仅保存在本机", substring = true).assertDoesNotExist()
     }
 
     @Test
@@ -322,27 +340,24 @@ class DiscoverScreenTest {
         composeRule.onNodeWithTag("discover_card_$firstId").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("discover_detail_publish").assertDoesNotExist()
-        composeRule.onNodeWithTag("discover_detail_share").performScrollTo().assertExists()
+        composeRule.onNodeWithTag("discover_detail_share").assertExists()
     }
 
     @Test
-    fun `category filter narrows cards`() {
+    fun `category filter lives in a dialog and narrows cards`() {
         setDiscover()
-        composeRule.onNodeWithTag("discover_filter_math").performScrollTo().performClick()
+        // 主界面没有横排的 8 个分类小标签。
+        composeRule.onNodeWithTag("discover_filter_math").assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_filter_category").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_category_dialog").assertExists()
+        composeRule.onNodeWithTag("discover_filter_math").performClick()
         composeRule.waitForIdle()
 
-        composeRule.onNodeWithText("分类 · 数学").assertExists()
+        composeRule.onNodeWithTag("discover_category_dialog").assertDoesNotExist()
+        composeRule.onNodeWithText("数学").assertExists()
         composeRule.onNodeWithTag("discover_card_math-bayes").assertExists()
         composeRule.onNodeWithTag("discover_card_physics-force").assertDoesNotExist()
-    }
-
-    @Test
-    fun `swiping left moves to the next page of cards`() {
-        setDiscover()
-        composeRule.onNodeWithTag("discover_page_indicator").assertExists()
-        composeRule.onNodeWithTag("discover_pager").performTouchInput { swipeLeft() }
-        composeRule.waitForIdle()
-        composeRule.onNodeWithText("2 / 2").assertExists()
     }
 
     @Test
@@ -353,9 +368,12 @@ class DiscoverScreenTest {
 
         composeRule.onNodeWithTag("discover_card_ai-1").assertExists()
         composeRule.onNodeWithTag("discover_card_ai-2").assertExists()
-        composeRule.onNodeWithTag("discover_ai_badge_ai-1", useUnmergedTree = true).assertExists()
-        composeRule.onNodeWithTag("discover_ai_badge_ai-2", useUnmergedTree = true).assertExists()
-        composeRule.onNodeWithText("AI 根据云图生成 · 2 张 · 左右滑动看更多").assertExists()
+        // 1.9.3 起界面不强调 AI：列表中不再有 AI 角标。
+        composeRule.onNodeWithTag("discover_ai_badge_ai-1", useUnmergedTree = true).assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_ai_badge_ai-2", useUnmergedTree = true).assertDoesNotExist()
+        // 旧说明行/页码不再出现。
+        composeRule.onNodeWithText("左右滑动看更多", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_page_indicator").assertDoesNotExist()
         // 不足 4 张的整数页用内置推荐卡补位；内置卡没有 AI 标记。
         composeRule.onNodeWithTag("discover_card_$firstBuiltIn").assertExists()
         composeRule.onNodeWithTag("discover_ai_badge_$firstBuiltIn", useUnmergedTree = true).assertDoesNotExist()
@@ -365,17 +383,16 @@ class DiscoverScreenTest {
 
         composeRule.onNodeWithTag("discover_filter_basic").performClick()
         composeRule.waitForIdle()
-        composeRule.onNodeWithText("内置基础卡 8 张 · 按当前难度与最近学习排序").assertExists()
         composeRule.onNodeWithTag("discover_card_ai-1").assertDoesNotExist()
         composeRule.onNodeWithTag("discover_card_ai-2").assertDoesNotExist()
         composeRule.onNodeWithTag("discover_card_$firstBuiltIn").assertExists()
     }
 
     @Test
-    fun `ai direction dialog forwards the typed direction`() {
+    fun `ai direction dialog forwards the typed direction from the overflow menu`() {
         setDiscover(aiCards = listOf(aiCard("ai-1")))
-        composeRule.onNodeWithTag("discover_ai_direction").performClick()
-        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_direction").assertDoesNotExist()
+        openOverflowAndDirection()
 
         composeRule.onNodeWithTag("discover_ai_dialog").assertExists()
         composeRule.onNodeWithTag("discover_ai_direction_input").performTextInput("概率应用")
@@ -387,9 +404,26 @@ class DiscoverScreenTest {
     }
 
     @Test
+    fun `ai rules and disclaimers live in the hidden info dialog`() {
+        setDiscover(aiCards = listOf(aiCard("ai-1")))
+        // 主界面不再有 AI 说明行或免责声明小字。
+        composeRule.onNodeWithText("AI 生成内容仅供学习参考", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_more").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_info").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_info_dialog").assertExists()
+        composeRule.onNodeWithText("推荐说明").assertExists()
+        composeRule.onNodeWithText("AI 生成内容仅供学习参考", substring = true).assertExists()
+        composeRule.onNodeWithTag("discover_info_close").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_info_dialog").assertDoesNotExist()
+    }
+
+    @Test
     fun `ai loading shows progress and disables refresh while fallback cards remain`() {
         setDiscover(aiCards = emptyList(), aiLoading = true)
-        composeRule.onNodeWithText("AI 正在根据你的云图生成… 可先看基础卡").assertExists()
+        composeRule.onNodeWithText("正在生成…").assertExists()
         composeRule.onNodeWithTag("discover_ai_refresh").assertIsNotEnabled()
         // 生成中仍可浏览内置卡。
         composeRule.onNodeWithTag("discover_card_${DiscoverRecommender.rank(fixture).first().id}").assertExists()
@@ -401,9 +435,8 @@ class DiscoverScreenTest {
     @Test
     fun `ai failure keeps fallback cards and shows the error in the dialog`() {
         setDiscover(aiCards = emptyList(), aiError = "网络连接失败")
-        composeRule.onNodeWithText("AI 生成失败：网络连接失败 · 当前展示基础卡").assertExists()
-        composeRule.onNodeWithTag("discover_ai_direction").performClick()
-        composeRule.waitForIdle()
+        composeRule.onNodeWithText("生成失败：网络连接失败").assertExists()
+        openOverflowAndDirection()
         composeRule.onNodeWithTag("discover_ai_dialog_error").assertExists()
         composeRule.onNodeWithText("上次失败：网络连接失败").assertExists()
         composeRule.onNodeWithTag("discover_ai_dialog_cancel").performClick()
@@ -414,10 +447,9 @@ class DiscoverScreenTest {
     @Test
     fun `unconfigured ai explains requirement and disables generation`() {
         setDiscover(aiCards = emptyList(), aiAvailable = false)
-        composeRule.onNodeWithText("配置老师后，AI 会根据你的云图生成发现卡 · 当前展示基础卡").assertExists()
+        composeRule.onNodeWithText("尚未配置老师，配置后可生成推荐。").assertExists()
         composeRule.onNodeWithTag("discover_ai_refresh").assertIsNotEnabled()
-        composeRule.onNodeWithTag("discover_ai_direction").performClick()
-        composeRule.waitForIdle()
+        openOverflowAndDirection()
         composeRule.onNodeWithTag("discover_ai_dialog_unavailable").assertExists()
         composeRule.onNodeWithTag("discover_ai_generate").assertIsNotEnabled()
         composeRule.onNodeWithTag("discover_ai_dialog_cancel").performClick()
@@ -425,15 +457,28 @@ class DiscoverScreenTest {
     }
 
     @Test
-    fun `ai card detail shows ai badge disclaimer and delete callback`() {
+    fun `ai card detail shows ai badge and disclaimer and delete lives in overflow menu`() {
         setDiscover(aiCards = listOf(aiCard("ai-1", "AI 概率卡")))
         composeRule.onNodeWithTag("discover_card_ai-1").performClick()
         composeRule.waitForIdle()
 
-        composeRule.onNodeWithTag("discover_detail_ai_badge").assertExists()
+        // 1.9.3 起详情也不强调 AI：无 AI 角标；生成说明与移除入口改称「生成说明」「移除这张卡」。
+        composeRule.onNodeWithTag("discover_detail_ai_badge").assertDoesNotExist()
+        // 详情主界面不再显示免责小字；在「⋯」→「AI 生成说明」中查看。
+        composeRule.onNodeWithTag("discover_detail_ai_note").assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_detail_more").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_detail_ai_info").performClick()
+        composeRule.waitForIdle()
         composeRule.onNodeWithTag("discover_detail_ai_note").assertExists()
         composeRule.onNodeWithText("AI 生成内容仅供学习参考，可能有误；请以教材或可靠来源为准。").assertExists()
-        composeRule.onNodeWithTag("discover_detail_delete_ai").performScrollTo().performClick()
+        composeRule.onNodeWithTag("discover_info_close").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_detail_ai_note").assertDoesNotExist()
+
+        composeRule.onNodeWithTag("discover_detail_more").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_detail_delete_ai").performClick()
         composeRule.waitForIdle()
 
         composeRule.runOnIdle { assertEquals(listOf("ai-1"), deletedAi) }
@@ -446,7 +491,7 @@ class DiscoverScreenTest {
         composeRule.onNodeWithTag("discover_filter_favorites").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("discover_card_ai-1").assertExists()
-        composeRule.onNodeWithTag("discover_ai_badge_ai-1", useUnmergedTree = true).assertExists()
+        composeRule.onNodeWithTag("discover_ai_badge_ai-1", useUnmergedTree = true).assertDoesNotExist()
         composeRule.onNodeWithTag("discover_filter_basic").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("discover_card_ai-1").assertDoesNotExist()
