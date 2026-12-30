@@ -30,7 +30,7 @@ class DiscoverAiException(message: String) : Exception(message)
  *
  * 设计约束（1.9.0-preview）：
  *  - 只生成**发现卡**，不修改知识云图（云图仍只展示真实知识要点 + 复习记录）。
- *  - 每批 4 张；参考云图（已掌握/学习中/未开始）、收藏/发布、最近学习、当前难度，
+ *  - 每批 4 张；参考云图（已掌握/学习中/未开始）、收藏、最近学习、当前难度，
  *    并支持一次性「想探索的方向」。
  *  - 插图不调用 AI 生图：由模型从现有 20 个原创插图键中选一个（缺失/非法时按分类兜底）。
  *  - 所有模型输出都经过本地校验/清洗：字段长度、分类、难度、插图键、重复标题；
@@ -63,7 +63,6 @@ object DiscoverAi {
         val learning: List<Point> = emptyList(),
         val notStarted: List<Point> = emptyList(),
         val favoriteTitles: List<String> = emptyList(),
-        val publishedTitles: List<String> = emptyList(),
         val favoriteTags: List<String> = emptyList(),
         val favoriteCategories: List<String> = emptyList(),
         val recentTopics: List<String> = emptyList(),
@@ -83,14 +82,13 @@ object DiscoverAi {
     // ---------------------------------------------------------------------
 
     /**
-     * 从本机知识要点、复习状态、收藏/发布卡、最近会话与难度构造上下文。
+     * 从本机知识要点、复习状态、收藏卡、最近会话与难度构造上下文。
      * 纯函数；不访问网络/存储。无任何学习数据时返回空上下文（仍可生成基础入门卡）。
      */
     fun contextFrom(
         notes: List<NotePoint>,
         review: ReviewUiState,
         favoriteCards: List<DiscoverCard>,
-        publishedCards: List<DiscoverCard>,
         sessions: List<Session>,
         difficulty: Difficulty,
         direction: String = "",
@@ -119,15 +117,13 @@ object DiscoverAi {
             .map { point(it, includeContent = false) }
 
         val favorites = favoriteCards.distinctBy { it.id }
-        val published = publishedCards.distinctBy { it.id }
-        val interestCards = (favorites + published).distinctBy { it.id }
+        val interestCards = favorites
 
         return Context(
             mastered = mastered,
             learning = learning,
             notStarted = notStarted,
             favoriteTitles = favorites.map { clip(cleanInline(it.title), 40) }.filter { it.isNotEmpty() }.distinct().sorted().take(10),
-            publishedTitles = published.map { clip(cleanInline(it.title), 40) }.filter { it.isNotEmpty() }.distinct().sorted().take(10),
             favoriteTags = interestCards.flatMap { it.tags }.map { clip(cleanInline(it), 16) }.filter { it.isNotEmpty() }.distinct().sorted().take(16),
             favoriteCategories = interestCards.map { it.category.label }.distinct().sorted(),
             recentTopics = sessions
@@ -145,8 +141,70 @@ object DiscoverAi {
         )
     }
 
+    // ---------------------------------------------------------------------
+    // 系统记录的基础（卡片展示 + 学习会话自动带入）
+    // ---------------------------------------------------------------------
+
+    /** 把本次生成使用的上下文冻结为卡片/学习会话使用的「基础」快照（最多每组 8 条，与提示词一致）。 */
+    fun basisFrom(context: Context, nowMs: Long): DiscoverBasis = DiscoverBasis(
+        mastered = context.mastered.map { DiscoverBasisPoint(it.title, it.stabilityDays) },
+        learning = context.learning.map { DiscoverBasisPoint(it.title, it.stabilityDays) },
+        notStarted = context.notStarted.map { DiscoverBasisPoint(it.title) },
+        difficulty = context.difficulty,
+        direction = context.direction,
+        recordedAtMs = nowMs,
+    )
+
     /**
-     * 自动生成用的上下文签名：云图节点（标题/正文/来源/掌握度/稳定度）、收藏/发布、
+     * 按当前知识云图与复习记录计算基础（内置卡、旧 AI 卡、以及开始学习时的兜底）。
+     * 纯函数；不访问网络/存储；无学习数据时返回空基础。
+     */
+    fun currentBasis(
+        notes: List<NotePoint>,
+        review: ReviewUiState,
+        difficulty: Difficulty,
+        nowMs: Long = 0L,
+    ): DiscoverBasis {
+        val context = contextFrom(
+            notes = notes,
+            review = review,
+            favoriteCards = emptyList(),
+            sessions = emptyList(),
+            difficulty = difficulty,
+        )
+        return basisFrom(context, nowMs)
+    }
+
+    /** 把基础快照格式化为可读文本（卡片提示与学习会话背景共用）。 */
+    fun basisText(basis: DiscoverBasis): String = buildString {
+        fun group(label: String, points: List<DiscoverBasisPoint>, withStability: Boolean) {
+            append(label).append("（").append(points.size).append("）：")
+            if (points.isEmpty()) {
+                append("（暂无）")
+            } else {
+                append(
+                    points.joinToString("、") { point ->
+                        if (withStability && point.stabilityDays > 0) {
+                            "${point.title}（稳定度 ${point.stabilityDays} 天）"
+                        } else {
+                            point.title
+                        }
+                    },
+                )
+            }
+            append('\n')
+        }
+        group("已掌握", basis.mastered, withStability = false)
+        group("学习中", basis.learning, withStability = true)
+        group("未开始", basis.notStarted, withStability = false)
+        append("出题难度：").append(basis.difficulty.label)
+        if (basis.direction.isNotBlank()) {
+            append("\n生成时的探索方向：").append(basis.direction)
+        }
+    }.trimEnd()
+
+    /**
+     * 自动生成用的上下文签名：云图节点（标题/正文/来源/掌握度/稳定度）、收藏、
      * 兴趣标签/分类、最近学习与难度。**不含临时方向，也不含 AI 卡本身**。
      * 上下文相同 → 签名相同；无需在生成后因新 AI 卡而反复重新生成。
      */
@@ -168,7 +226,6 @@ object DiscoverAi {
             appendPoints("learning", context.learning)
             appendPoints("notStarted", context.notStarted)
             append("favoriteTitles=").append(context.favoriteTitles.sorted().joinToString("|")).append('\n')
-            append("publishedTitles=").append(context.publishedTitles.sorted().joinToString("|")).append('\n')
             append("favoriteTags=").append(context.favoriteTags.sorted().joinToString("|")).append('\n')
             append("favoriteCategories=").append(context.favoriteCategories.sorted().joinToString("|")).append('\n')
             append("recentTopics=").append(context.recentTopics.sorted().joinToString("|")).append('\n')
@@ -193,7 +250,6 @@ object DiscoverAi {
             appendLine(formatPoints(context.notStarted, includeContent = false))
             appendLine("【兴趣与学习记录】")
             appendLine("收藏：" + listOrNone(context.favoriteTitles))
-            appendLine("发布：" + listOrNone(context.publishedTitles))
             appendLine("兴趣标签：" + listOrNone(context.favoriteTags))
             appendLine("兴趣分类：" + listOrNone(context.favoriteCategories))
             appendLine("最近学习主题：" + listOrNone(context.recentTopics))
@@ -518,13 +574,12 @@ object DiscoverAi {
 
     /**
      * 将新一批 AI 卡并入本机快照：新卡在前，按 id 去重，再按标题去重（防止模型忽略提示）。
-     * 最多保留 [maxCards] 张；收藏/发布中的 AI 卡永不被自动淘汰（受保护卡可让总数略超上限）。
+     * 最多保留 [maxCards] 张；收藏中的 AI 卡永不被自动淘汰（受保护卡可让总数略超上限）。
      */
     fun mergeBatch(
         existing: List<DiscoverCard>,
         incoming: List<DiscoverCard>,
         favoriteIds: Set<String>,
-        publishedIds: Set<String>,
         maxCards: Int = MAX_STORED_CARDS,
     ): List<DiscoverCard> {
         if (incoming.isEmpty()) return existing
@@ -534,11 +589,11 @@ object DiscoverAi {
             seenIds.add(card.id) && seenTitles.add(titleKey(card.title))
         }
         if (merged.size <= maxCards) return merged
-        val protectedCount = merged.count { it.id in favoriteIds || it.id in publishedIds }
+        val protectedCount = merged.count { it.id in favoriteIds }
         var room = (maxCards - protectedCount).coerceAtLeast(0)
         return merged.filter { card ->
             when {
-                card.id in favoriteIds || card.id in publishedIds -> true
+                card.id in favoriteIds -> true
                 room > 0 -> {
                     room--
                     true

@@ -2,18 +2,19 @@ package com.mychen.learnharness.domain.discover
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import com.mychen.learnharness.review.Difficulty
 
 /**
  * 「发现」内置知识卡的数据模型。
  *
  * 内容库由 App 内置（离线可用、无需请求模型）；每张卡是一幅原创插图 + 一段
- * 基础知识点文字。卡片可收藏/发布（本机状态）与系统分享；内置卡推荐只在本机完成。
+ * 基础知识点文字。卡片可收藏（本机状态）、直接开始学习，并可生成卡片图片分享；内置卡推荐只在本机完成。
  *
  * 插图由 `res/drawable-nodpi/discover_<art.key>.png` 提供（原创程序化矢量风格绘图），
  * 同一幅插图可在多张同主题卡片间复用。
  *
  * 1.9.0-preview 起还支持 **AI 生成卡**（[DiscoverCard.isAi] = true）：文字由当前老师
- * 根据知识云图生成，插图仍从同一套原创插图库中匹配；AI 卡只保存在本机，可收藏/发布/删除。
+ * 根据知识云图生成，插图仍从同一套原创插图库中匹配；AI 卡只保存在本机，可收藏/直接学习/删除/分享。
  */
 @Serializable
 enum class DiscoverCategory(val id: String, val label: String) {
@@ -125,8 +126,34 @@ enum class DiscoverArt(val key: String) {
 }
 
 @Serializable
+data class DiscoverBasisPoint(
+    val title: String,
+    /** 学习中的稳定度（天）；其他分组为 0。 */
+    val stabilityDays: Double = 0.0,
+)
+
+/**
+ * 一张发现卡对应的「系统记录的基础」：
+ *  - AI 卡：生成该卡时传给模型的云图快照（生成时记录，随卡片保存）；
+ *  - 内置卡 / 旧 AI 卡：打开或开始学习时按当前知识云图与复习记录计算。
+ */
+@Serializable
+data class DiscoverBasis(
+    val mastered: List<DiscoverBasisPoint> = emptyList(),
+    val learning: List<DiscoverBasisPoint> = emptyList(),
+    val notStarted: List<DiscoverBasisPoint> = emptyList(),
+    val difficulty: Difficulty = Difficulty.ADAPTIVE,
+    /** AI 卡生成时的「想探索的方向」；未指定或当前记录为空。 */
+    val direction: String = "",
+    /** AI 卡生成时的时间戳；当前记录为 0。 */
+    val recordedAtMs: Long = 0L,
+) {
+    val isEmpty: Boolean get() = mastered.isEmpty() && learning.isEmpty() && notStarted.isEmpty()
+}
+
+@Serializable
 data class DiscoverCard(
-    /** 稳定 id（kebab-case，如 math-bayes）；收藏/发布/推荐去重都用它。 */
+    /** 稳定 id（kebab-case，如 math-bayes）；收藏/推荐去重都用它。 */
     val id: String,
     val title: String,
     /** 卡片上的一行导语（约 18–32 个汉字）。 */
@@ -141,4 +168,6 @@ data class DiscoverCard(
     val readMinutes: Int = 1,
     /** true = AI 根据云图生成的发现卡（本机保存，带「AI」标记）；false = 内置基础卡。 */
     val isAi: Boolean = false,
+    /** AI 卡生成时的系统记录基础；内置卡与旧版 AI 卡为 null（显示/学习时用当前记录）。 */
+    val basis: DiscoverBasis? = null,
 )

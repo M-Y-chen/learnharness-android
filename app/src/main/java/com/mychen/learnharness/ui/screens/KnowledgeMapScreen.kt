@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -30,7 +31,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.KeyboardArrowRight
-import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -41,8 +41,6 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -78,6 +76,7 @@ import com.mychen.learnharness.domain.knowledge.KnowledgeNode
 import com.mychen.learnharness.review.ReviewUiState
 import com.mychen.learnharness.ui.components.EmptyState
 import com.mychen.learnharness.ui.components.MarkdownText
+import com.mychen.learnharness.ui.components.PrimaryTabHeader
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 import kotlin.math.cos
 import kotlin.math.roundToInt
@@ -125,31 +124,24 @@ fun KnowledgeMapScreen(
     val selectedNode = selectedNodeId?.let { id -> data.nodes.firstOrNull { it.id == id } }
 
     Column(modifier = modifier.fillMaxSize()) {
-        TopAppBar(
-            navigationIcon = {
-                IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("map_open_menu")) {
-                    Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
-                }
-            },
+        PrimaryTabHeader(
+            onOpenMenu = onOpenMenu,
+            menuTag = "map_open_menu",
+            modifier = Modifier.statusBarsPadding(),
             title = {
-                Column {
-                    Text("知识云图", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
-                    Text(
-                        text = if (data.nodes.isEmpty()) {
-                            "还没有知识要点"
-                        } else {
-                            "已掌握 $masteredCount · 学习中 $learningCount · 未开始 $notStartedCount"
-                        },
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                        modifier = Modifier.testTag("map_summary"),
-                    )
-                }
+                Text(
+                    text = if (data.nodes.isEmpty()) {
+                        "还没有知识要点"
+                    } else {
+                        "已掌握 $masteredCount · 学习中 $learningCount · 未开始 $notStartedCount"
+                    },
+                    style = MaterialTheme.typography.labelMedium,
+                    color = colors.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.testTag("map_summary"),
+                )
             },
-            colors = TopAppBarDefaults.topAppBarColors(
-                containerColor = colors.background,
-                scrolledContainerColor = colors.background,
-            ),
         )
 
         if (data.nodes.isEmpty()) {

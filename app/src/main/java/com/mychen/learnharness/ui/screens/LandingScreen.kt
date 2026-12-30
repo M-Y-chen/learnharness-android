@@ -22,10 +22,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
@@ -47,6 +45,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.mychen.learnharness.ui.components.PrimaryTabHeader
 
 /**
  * 新入口页：进入应用只看到一句“你想学什么？”和对话框（外加左上角隐藏菜单）。
@@ -83,30 +82,11 @@ fun LandingScreen(
             .background(colors.background),
     ) {
         Column(modifier = Modifier.fillMaxSize().statusBarsPadding()) {
-            Row(
-                modifier = Modifier.fillMaxWidth().padding(start = 6.dp, end = 20.dp, top = 6.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                IconButton(
-                    onClick = onOpenMenu,
-                    modifier = Modifier.testTag("landing_open_menu"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.Menu,
-                        contentDescription = "打开菜单",
-                        tint = colors.onSurface,
-                    )
-                }
-                Spacer(Modifier.width(4.dp))
-                Text(
-                    text = "理阶",
-                    modifier = Modifier.semantics { contentDescription = "理阶" }.testTag("landing_brand"),
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.Bold,
-                    color = colors.primary,
-                    maxLines = 1,
-                )
-            }
+            // 主 Tab 不重复标题/slogan：保留菜单入口即可（底部导航已标明「对话」）。
+            PrimaryTabHeader(
+                onOpenMenu = onOpenMenu,
+                menuTag = "landing_open_menu",
+            )
 
             Box(
                 modifier = Modifier

@@ -66,8 +66,9 @@ class AccountEntryTest {
     @Test
     fun `landing no longer shows account entry`() {
         setLanding()
-        composeRule.onNodeWithText("理阶").assertExists()
-        composeRule.onNodeWithContentDescription("理阶").assertExists()
+        // 主 Tab 顶栏不再显示品牌/大标题，只保留菜单入口；页面内容仍有「你想学什么？」。
+        composeRule.onNodeWithTag("landing_open_menu").assertExists()
+        composeRule.onNodeWithText("你想学什么？").assertExists()
         composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
         composeRule.onNodeWithText("非官方二创版").assertDoesNotExist()
         composeRule.onNodeWithText("账号").assertDoesNotExist()
@@ -78,10 +79,10 @@ class AccountEntryTest {
     }
 
     @Test
-    fun `unconfigured landing still uses the brand without account entry`() {
+    fun `unconfigured landing still shows composer without account entry`() {
         setLanding(configured = false)
-        composeRule.onNodeWithText("理阶").assertExists()
-        composeRule.onNodeWithContentDescription("理阶").assertExists()
+        composeRule.onNodeWithTag("landing_open_menu").assertExists()
+        composeRule.onNodeWithText("你想学什么？").assertExists()
         composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
         composeRule.onNodeWithText("非官方二创版").assertDoesNotExist()
         composeRule.onNodeWithText("账号").assertDoesNotExist()

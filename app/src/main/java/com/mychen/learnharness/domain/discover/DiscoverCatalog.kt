@@ -8,7 +8,7 @@ package com.mychen.learnharness.domain.discover
  * 插图键对应 `res/drawable-nodpi/discover_<key>.png`，同一幅插图可在同主题
  * 卡片间复用。
  *
- * id 为稳定标识（kebab-case）：收藏、发布、推荐去重与测试都依赖它，请勿
+ * id 为稳定标识（kebab-case）：收藏、推荐去重与测试都依赖它，请勿
  * 随意改动。summary 约 18–32 个汉字，body 约 150–260 个汉字（2–3 段）。
  */
 object DiscoverCatalog {

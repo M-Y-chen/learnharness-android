@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- .ics 导出分享：仅暴露 cacheDir/review-exports/ 给 FileProvider（authority: ${applicationId}.fileprovider）。 -->
+<!-- 文件分享：仅暴露 cacheDir/review-exports/（.ics）与 cacheDir/discover-shares/（发现卡分享图）
+     给 FileProvider（authority: ${applicationId}.fileprovider）。 -->
 <paths xmlns:android="http://schemas.android.com/apk/res/android">
     <cache-path name="review_exports" path="review-exports/" />
+    <cache-path name="discover_shares" path="discover-shares/" />
 </paths>

@@ -1,22 +1,13 @@
 package com.mychen.learnharness.ui
 
 import android.content.Context
-import android.content.Intent
 import com.mychen.learnharness.domain.discover.DiscoverCard
-import com.mychen.learnharness.domain.discover.DiscoverShare
 
 /**
- * 「个人发布」= 标记到本机“我的发布” + 打开系统分享面板。
- * 纯文本分享，不依赖额外存储权限或第三方 SDK；公共社区发布留待后续后端能力。
+ * 分享发现卡：把卡片渲染成一张分享图（插画 + 标题 + 导语 + 正文 + 来源），
+ * 经 FileProvider 只读 URI 交给系统分享面板，可发送到支持图片的 App / 社交媒体。
+ *
+ * 1.9.2 起不再有「个人发布」：分享不保存任何状态、不写公共存储、不申请存储权限。
  */
-fun shareDiscoverCard(context: Context, card: DiscoverCard): Boolean = runCatching {
-    val send = Intent(Intent.ACTION_SEND).apply {
-        type = "text/plain"
-        putExtra(Intent.EXTRA_SUBJECT, DiscoverShare.subject(card))
-        putExtra(Intent.EXTRA_TEXT, DiscoverShare.text(card))
-    }
-    val chooser = Intent.createChooser(send, "分享这张知识卡").apply {
-        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-    }
-    context.startActivity(chooser)
-}.isSuccess
+fun shareDiscoverCard(context: Context, card: DiscoverCard): Boolean =
+    DiscoverShareImage.share(context, card)

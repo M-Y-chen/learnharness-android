@@ -2,6 +2,7 @@ package com.mychen.learnharness.ui
 
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.data.model.NotePointInput
+import com.mychen.learnharness.data.model.SessionMode
 import com.mychen.learnharness.data.store.InMemoryDiscoverStore
 import com.mychen.learnharness.data.store.LearnRepository
 import com.mychen.learnharness.data.store.SettingsStorage
@@ -10,8 +11,15 @@ import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.SessionAnalysis
 import com.mychen.learnharness.domain.SessionProgress
 import com.mychen.learnharness.domain.discover.DiscoverAi
+import com.mychen.learnharness.domain.discover.DiscoverArt
+import com.mychen.learnharness.domain.discover.DiscoverBasis
+import com.mychen.learnharness.domain.discover.DiscoverBasisPoint
+import com.mychen.learnharness.domain.discover.DiscoverCard
+import com.mychen.learnharness.domain.discover.DiscoverCategory
+import com.mychen.learnharness.domain.discover.DiscoverLevel
 import com.mychen.learnharness.domain.protocol.MessageParser
 import com.mychen.learnharness.domain.protocol.ParseMode
+import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.network.ApiError
 import com.mychen.learnharness.network.ChatService
 import com.mychen.learnharness.network.ConnectionTestResult
@@ -342,7 +350,7 @@ class MainViewModelTest {
     }
 
     @Test
-    fun `discover favorites and published persist locally and clear with all data`() = runTest(dispatcher) {
+    fun `discover favorites persist locally and clear with all data`() = runTest(dispatcher) {
         advanceUntilIdle()
         val store = InMemoryDiscoverStore()
         fun newVm() = MainViewModel(
@@ -359,32 +367,25 @@ class MainViewModelTest {
         advanceUntilIdle()
 
         vm.toggleDiscoverFavorite("math-bayes")
-        vm.publishDiscoverCard("math-bayes")
         advanceUntilIdle()
         assertTrue("math-bayes" in vm.discover.value.favorites)
-        assertTrue("math-bayes" in vm.discover.value.published)
         assertTrue("math-bayes" in store.favorites())
-        assertTrue("math-bayes" in store.published())
 
-        // 新的 ViewModel（模拟重启）从同一个本机 store 恢复收藏/发布。
+        // 新的 ViewModel（模拟重启）从同一个本机 store 恢复收藏。
         val vm2 = newVm()
         advanceUntilIdle()
         assertTrue("math-bayes" in vm2.discover.value.favorites)
-        assertTrue("math-bayes" in vm2.discover.value.published)
 
-        // 收藏可取消；发布幂等。
+        // 收藏可取消。
         vm2.toggleDiscoverFavorite("math-bayes")
-        vm2.publishDiscoverCard("math-bayes")
         advanceUntilIdle()
         assertEquals(emptySet<String>(), vm2.discover.value.favorites)
-        assertEquals(setOf("math-bayes"), vm2.discover.value.published)
 
         // 清空本地数据一并清除发现页本机状态。
         vm2.clearAllData()
         advanceUntilIdle()
         assertEquals(DiscoverUiState(), vm2.discover.value)
         assertTrue(store.favorites().isEmpty())
-        assertTrue(store.published().isEmpty())
     }
 
     // -----------------------------------------------------------------------
@@ -476,6 +477,116 @@ class MainViewModelTest {
     }
 
     @Test
+    fun `discover ai stores generation basis on each generated card`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        repository.saveNotesForSession(
+            "s-basis",
+            "贝叶斯学习",
+            1,
+            listOf(NotePointInput("n1", "贝叶斯公式", "用先验概率和似然更新后验概率")),
+        )
+        advanceUntilIdle()
+        val store = InMemoryDiscoverStore()
+        val vm = newDiscoverAiViewModel(store)
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ ->
+            flowOf(
+                StreamEvent.Content(aiResponse("带基础卡一", "带基础卡二", "带基础卡三", "带基础卡四")),
+                StreamEvent.Finished("stop"),
+            )
+        }
+
+        vm.generateDiscoverAi(null)
+        advanceUntilIdle()
+
+        val cards = store.aiSnapshot().cards
+        assertEquals(4, cards.size)
+        val basis = cards.first().basis
+        assertNotNull("AI 卡应保存生成时基础", basis)
+        assertTrue("生成时未开始的知识点应进入基础", basis!!.notStarted.any { it.title == "贝叶斯公式" })
+        assertTrue("同一批卡共享同一份生成时基础", cards.all { it.basis == basis })
+    }
+
+    @Test
+    fun `startLearningFromCard seeds card content and recorded basis without retyping`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        val basis = DiscoverBasis(
+            mastered = listOf(DiscoverBasisPoint("贝叶斯公式", 8.3)),
+            learning = listOf(DiscoverBasisPoint("条件概率的定义", 2.3)),
+            notStarted = listOf(DiscoverBasisPoint("常见误区")),
+            difficulty = Difficulty.CHALLENGE,
+            direction = "概率在医疗检测中的应用",
+            recordedAtMs = 123_456L,
+        )
+        val card = DiscoverCard(
+            id = "ai-card-1",
+            title = "贝叶斯应用",
+            summary = "用贝叶斯公式优化医学检测判断。",
+            body = "贝叶斯公式在医学检测中有重要应用。\n\n先验概率与检测结果共同决定后验概率。",
+            category = DiscoverCategory.MATH,
+            level = DiscoverLevel.ADVANCED,
+            tags = listOf("贝叶斯", "医学检测"),
+            art = DiscoverArt.PROBABILITY,
+            readMinutes = 2,
+            isAi = true,
+            basis = basis,
+        )
+
+        val id = viewModel.startLearningFromCard(card)
+        assertNotNull(id)
+        advanceUntilIdle()
+
+        val session = viewModel.sessions.value.first { it.id == id }
+        assertEquals(SessionMode.LEARN, session.mode)
+        assertEquals("贝叶斯应用", session.goal)
+        assertTrue("首轮应由 AI 确认起点", session.goalSetup)
+        val first = session.messages.first().content
+        assertTrue("首条消息应自动带入卡片内容，无需重输", first.contains("学习这张发现卡") && first.contains("贝叶斯应用"))
+        assertTrue("正文应进入会话", first.contains("先验概率与检测结果共同决定后验概率"))
+        assertTrue("基础来源应说明为生成时记录", first.contains("生成时记录"))
+        assertTrue("基础应进入会话 background", session.background.contains("系统记录的学习基础 · 生成时记录"))
+        assertTrue(session.background.contains("已掌握（1）：贝叶斯公式"))
+        assertTrue(session.background.contains("出题难度：挑战"))
+        assertTrue(session.background.contains("概率在医疗检测中的应用"))
+        assertEquals(1, chat.requests.size)
+        assertFalse("卡内学习沿用当前老师设置，不强制关闭思考", chat.requests.single().disableThinking)
+    }
+
+    @Test
+    fun `startLearningFromCard uses current system basis for built-in card`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        repository.saveNotesForSession(
+            "s-current",
+            "贝叶斯学习",
+            1,
+            listOf(NotePointInput("n1", "贝叶斯公式", "用先验概率和似然更新后验概率")),
+        )
+        advanceUntilIdle()
+        val card = DiscoverCard(
+            id = "math-bayes-built-in",
+            title = "贝叶斯思维",
+            summary = "用概率的眼光看待不确定性。",
+            body = "贝叶斯思维不是追求确定的答案，而是给不同的可能性分配权重。",
+            category = DiscoverCategory.MATH,
+            level = DiscoverLevel.BASIC,
+            tags = listOf("贝叶斯", "概率"),
+            art = DiscoverArt.PROBABILITY,
+            readMinutes = 2,
+        )
+
+        val id = viewModel.startLearningFromCard(card)
+        assertNotNull(id)
+        advanceUntilIdle()
+
+        val session = viewModel.sessions.value.first { it.id == id }
+        assertTrue(session.background.contains("系统记录的学习基础 · 当前记录"))
+        assertTrue("当前知识云图应进入基础", session.background.contains("贝叶斯公式"))
+        assertTrue("未复习要点应标为未开始", session.background.contains("未开始（1）"))
+        assertTrue(session.messages.first().content.contains("当前记录"))
+        assertEquals("贝叶斯思维", session.goal)
+    }
+
+    @Test
     fun `discover ai manual direction is sent and does not trigger auto again`() = runTest(dispatcher) {
         advanceUntilIdle()
         val store = InMemoryDiscoverStore()
@@ -520,10 +631,8 @@ class MainViewModelTest {
         advanceUntilIdle()
         val firstId = vm.discover.value.aiCards.first().id
         vm.toggleDiscoverFavorite(firstId)
-        vm.publishDiscoverCard(firstId)
         advanceUntilIdle()
         assertTrue(firstId in vm.discover.value.favorites)
-        assertTrue(firstId in vm.discover.value.published)
 
         chat.streamHandler = { _, _ ->
             flowOf(
@@ -542,10 +651,8 @@ class MainViewModelTest {
         advanceUntilIdle()
         assertFalse(vm.discover.value.aiCards.any { it.id == firstId })
         assertFalse("删除 AI 卡同时取消收藏", firstId in vm.discover.value.favorites)
-        assertFalse("删除 AI 卡同时取消发布", firstId in vm.discover.value.published)
         assertFalse(store.aiSnapshot().cards.any { it.id == firstId })
         assertTrue(store.favorites().isEmpty())
-        assertTrue(store.published().isEmpty())
         // 未知/内置 id 不会被误删，也不应改变状态。
         vm.deleteDiscoverAiCard("math-bayes")
         advanceUntilIdle()

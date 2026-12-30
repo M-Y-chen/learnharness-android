@@ -101,9 +101,6 @@ class DiscoverAiTest {
         favoriteCards = listOf(
             card("fav-1", "复利与指数增长", DiscoverCategory.ECONOMICS, tags = listOf("复利", "增长")),
         ),
-        publishedCards = listOf(
-            card("pub-1", "概率思维", DiscoverCategory.LEARNING, tags = listOf("概率", "决策")),
-        ),
         sessions = listOf(
             session("s1", "Learn Bayes", "理解贝叶斯公式", day0),
             session("s2", "旧会话", "概率入门", day0 - 10_000),
@@ -150,9 +147,8 @@ class DiscoverAiTest {
         assertTrue("掌握度应来自云图规则", context.mastered.single().stabilityDays >= 7.0)
         assertTrue("学习中稳定度应低于 7", context.learning.single().stabilityDays < 7.0)
         assertEquals(listOf("复利与指数增长"), context.favoriteTitles)
-        assertEquals(listOf("概率思维"), context.publishedTitles)
-        assertEquals(listOf("决策", "增长", "复利", "概率"), context.favoriteTags.sorted())
-        assertEquals(listOf("学习与心理", "经济与决策"), context.favoriteCategories.sorted())
+        assertEquals(listOf("增长", "复利"), context.favoriteTags.sorted())
+        assertEquals(listOf("经济与决策"), context.favoriteCategories.sorted())
         assertTrue(context.recentTopics.contains("理解贝叶斯公式"))
         assertEquals(Difficulty.CHALLENGE, context.difficulty)
         assertEquals("概率在医疗检测中的应用", context.direction)
@@ -165,7 +161,6 @@ class DiscoverAiTest {
             notes = emptyList(),
             review = ReviewUiState(),
             favoriteCards = emptyList(),
-            publishedCards = emptyList(),
             sessions = emptyList(),
             difficulty = Difficulty.ADAPTIVE,
         )
@@ -189,10 +184,60 @@ class DiscoverAiTest {
         assertEquals(signature, DiscoverAi.signature(context.copy()))
         assertEquals("临时方向不参与自动签名", signature, DiscoverAi.signature(context.copy(direction = "完全不同的方向")))
         assertNotEquals("收藏变化应改变签名", signature, DiscoverAi.signature(context.copy(favoriteTitles = listOf("另一张卡"))))
-        assertNotEquals("发布变化应改变签名", signature, DiscoverAi.signature(context.copy(publishedTitles = emptyList())))
         assertNotEquals("难度变化应改变签名", signature, DiscoverAi.signature(context.copy(difficulty = Difficulty.BASIC)))
         assertNotEquals("已掌握内容变化应改变签名", signature, DiscoverAi.signature(context.copy(mastered = emptyList())))
         assertNotEquals("最近学习变化应改变签名", signature, DiscoverAi.signature(context.copy(recentTopics = listOf("新的主题"))))
+    }
+
+    @Test
+    fun `basisFrom freezes context points difficulty and direction`() {
+        val basis = DiscoverAi.basisFrom(baseContext(), nowMs = 123_456L)
+
+        assertEquals(listOf("贝叶斯公式"), basis.mastered.map { it.title })
+        assertEquals(listOf("条件概率的定义"), basis.learning.map { it.title })
+        assertEquals(listOf("常见误区"), basis.notStarted.map { it.title })
+        assertEquals(Difficulty.CHALLENGE, basis.difficulty)
+        assertEquals("概率在医疗检测中的应用", basis.direction)
+        assertEquals(123_456L, basis.recordedAtMs)
+        assertFalse(basis.isEmpty)
+
+        val text = DiscoverAi.basisText(basis)
+        assertTrue(text.contains("已掌握（1）：贝叶斯公式"))
+        assertTrue("学习中应带稳定度", text.contains("学习中（1）：条件概率的定义（稳定度"))
+        assertTrue(text.contains("未开始（1）：常见误区"))
+        assertTrue(text.contains("出题难度：挑战"))
+        assertTrue(text.contains("生成时的探索方向：概率在医疗检测中的应用"))
+    }
+
+    @Test
+    fun `currentBasis computes from notes and review and is empty without data`() {
+        val notes = listOf(
+            note("n1", "贝叶斯公式", "用先验概率和似然更新后验概率"),
+            note("n2", "条件概率的定义", "在事件 B 发生的条件下 A 发生的概率"),
+            note("n3", "常见误区", "忽略基础概率"),
+        )
+        val review = ReviewUiState(
+            items = listOf(
+                reviewItem("n1", "贝叶斯公式", "用先验概率和似然更新后验概率", 4),
+                reviewItem("n2", "条件概率的定义", "在事件 B 发生的条件下 A 发生的概率", 3),
+            ),
+        )
+        val basis = DiscoverAi.currentBasis(notes, review, Difficulty.BASIC)
+
+        assertEquals(listOf("贝叶斯公式"), basis.mastered.map { it.title })
+        assertEquals(listOf("条件概率的定义"), basis.learning.map { it.title })
+        assertEquals(listOf("常见误区"), basis.notStarted.map { it.title })
+        assertEquals(Difficulty.BASIC, basis.difficulty)
+        assertEquals("", basis.direction)
+        assertEquals(0L, basis.recordedAtMs)
+
+        val empty = DiscoverAi.currentBasis(emptyList(), ReviewUiState(), Difficulty.ADAPTIVE)
+        assertTrue(empty.isEmpty)
+        val text = DiscoverAi.basisText(empty)
+        assertTrue(text.contains("已掌握（0）：（暂无）"))
+        assertTrue(text.contains("学习中（0）：（暂无）"))
+        assertTrue(text.contains("未开始（0）：（暂无）"))
+        assertTrue(text.contains("出题难度：自适应"))
     }
 
     // -----------------------------------------------------------------------
@@ -383,7 +428,7 @@ class DiscoverAiTest {
     // -----------------------------------------------------------------------
 
     @Test
-    fun `mergeBatch prepends new cards dedupes and protects favorites and published`() {
+    fun `mergeBatch prepends new cards dedupes and protects favorites`() {
         val existing = (1..6).map { card("old-$it", title = "旧卡$it", isAi = true) }
         val incoming = listOf(
             card("new-1", title = "新卡1", isAi = true),
@@ -392,19 +437,17 @@ class DiscoverAiTest {
             card("new-4", title = "新卡4", isAi = true),
         )
         val favorites = setOf("old-6")
-        val published = setOf("old-5")
-        val merged = DiscoverAi.mergeBatch(existing, incoming, favorites, published, maxCards = 8)
+        val merged = DiscoverAi.mergeBatch(existing, incoming, favorites, maxCards = 8)
 
         assertEquals("最多保留 8 张", 8, merged.size)
         assertEquals(
-            listOf("new-1", "new-2", "new-3", "new-4", "old-1", "old-2", "old-5", "old-6"),
+            listOf("new-1", "new-2", "new-3", "new-4", "old-1", "old-2", "old-3", "old-6"),
             merged.map { it.id },
         )
         assertTrue("收藏的旧卡不能被淘汰", merged.any { it.id == "old-6" })
-        assertTrue("发布的旧卡不能被淘汰", merged.any { it.id == "old-5" })
 
-        val small = DiscoverAi.mergeBatch(existing, incoming, favorites, published, maxCards = 3)
-        assertTrue("受保护卡超过上限时仍保留", small.any { it.id == "old-5" } && small.any { it.id == "old-6" })
+        val small = DiscoverAi.mergeBatch(existing, incoming, favorites, maxCards = 3)
+        assertTrue("受保护卡超过上限时仍保留", small.any { it.id == "old-6" })
         assertTrue("新卡优先", small.first().id == "new-1")
     }
 
@@ -412,7 +455,7 @@ class DiscoverAiTest {
     fun `mergeBatch dedupes incoming and existing by title`() {
         val existing = listOf(card("old-1", title = "概率思维", isAi = true))
         val incoming = listOf(card("new-1", title = "概率 思维", isAi = true), card("new-2", title = "新主题", isAi = true))
-        val merged = DiscoverAi.mergeBatch(existing, incoming, emptySet(), emptySet())
+        val merged = DiscoverAi.mergeBatch(existing, incoming, emptySet())
         assertEquals(listOf("new-1", "new-2"), merged.map { it.id })
     }
 

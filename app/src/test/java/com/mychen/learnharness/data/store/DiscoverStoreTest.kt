@@ -4,10 +4,14 @@ import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import com.mychen.learnharness.domain.discover.DiscoverAiSnapshot
 import com.mychen.learnharness.domain.discover.DiscoverArt
+import com.mychen.learnharness.domain.discover.DiscoverBasis
+import com.mychen.learnharness.domain.discover.DiscoverBasisPoint
 import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCategory
 import com.mychen.learnharness.domain.discover.DiscoverLevel
+import com.mychen.learnharness.review.Difficulty
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -18,7 +22,11 @@ import org.robolectric.annotation.Config
 @Config(sdk = [35])
 class DiscoverStoreTest {
 
-    private fun aiCard(id: String = "ai-1", title: String = "AI 卡") = DiscoverCard(
+    private fun aiCard(
+        id: String = "ai-1",
+        title: String = "AI 卡",
+        basis: DiscoverBasis? = null,
+    ) = DiscoverCard(
         id = id,
         title = title,
         summary = "这是 AI 卡的摘要。",
@@ -29,23 +37,20 @@ class DiscoverStoreTest {
         art = DiscoverArt.PROBABILITY,
         readMinutes = 2,
         isAi = true,
+        basis = basis,
     )
 
     @Test
-    fun `in memory store tracks favorites and published independently`() {
+    fun `in memory store tracks favorites independently`() {
         val store = InMemoryDiscoverStore()
         store.saveFavorites(setOf("math-bayes", "bio-leaf"))
-        store.savePublished(setOf("bio-leaf"))
         assertEquals(setOf("math-bayes", "bio-leaf"), store.favorites())
-        assertEquals(setOf("bio-leaf"), store.published())
 
         store.saveFavorites(emptySet())
         assertEquals(emptySet<String>(), store.favorites())
-        assertEquals("清空收藏不影响发布", setOf("bio-leaf"), store.published())
 
         store.clear()
         assertTrue(store.favorites().isEmpty())
-        assertTrue(store.published().isEmpty())
         assertEquals(DiscoverAiSnapshot(), store.aiSnapshot())
     }
 
@@ -55,17 +60,14 @@ class DiscoverStoreTest {
         val store = SharedPreferencesDiscoverStore(context)
         store.clear()
         store.saveFavorites(setOf("math-bayes", "chem-flask"))
-        store.savePublished(setOf("chem-flask"))
 
         // 新实例模拟应用重启
         val reopened = SharedPreferencesDiscoverStore(context)
         assertEquals(setOf("math-bayes", "chem-flask"), reopened.favorites())
-        assertEquals(setOf("chem-flask"), reopened.published())
 
         reopened.clear()
         val cleared = SharedPreferencesDiscoverStore(context)
         assertTrue(cleared.favorites().isEmpty())
-        assertTrue(cleared.published().isEmpty())
         assertEquals(DiscoverAiSnapshot(), cleared.aiSnapshot())
     }
 
@@ -96,7 +98,15 @@ class DiscoverStoreTest {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val store = SharedPreferencesDiscoverStore(context)
         store.clear()
-        val card = aiCard(id = "ai-roundtrip", title = "贝叶斯思维")
+        val basis = DiscoverBasis(
+            mastered = listOf(DiscoverBasisPoint("贝叶斯公式", 8.3)),
+            learning = listOf(DiscoverBasisPoint("条件概率的定义", 2.3)),
+            notStarted = listOf(DiscoverBasisPoint("常见误区")),
+            difficulty = Difficulty.CHALLENGE,
+            direction = "学习心理",
+            recordedAtMs = 987_654_321L,
+        )
+        val card = aiCard(id = "ai-roundtrip", title = "贝叶斯思维", basis = basis)
         val snapshot = DiscoverAiSnapshot(
             cards = listOf(card),
             generatedAtMs = 987_654_321L,
@@ -113,9 +123,10 @@ class DiscoverStoreTest {
         assertEquals(snapshot, reopened.aiSnapshot())
         assertEquals(card, reopened.aiSnapshot().cards.single())
         assertTrue(reopened.aiSnapshot().cards.single().isAi)
+        assertEquals("生成时记录的基础应随卡片持久化", basis, reopened.aiSnapshot().cards.single().basis)
         assertEquals("学习心理", reopened.aiSnapshot().direction)
 
-        // 损坏的 JSON 不应崩溃，回退为空快照（不会影响收藏/发布）。
+        // 损坏的 JSON 不应崩溃，回退为空快照（不会影响收藏）。
         context.getSharedPreferences("qingxue_discover", Context.MODE_PRIVATE)
             .edit().putString("ai_snapshot", "{not-json").apply()
         val recovered = SharedPreferencesDiscoverStore(context)
@@ -123,5 +134,20 @@ class DiscoverStoreTest {
 
         recovered.clear()
         assertEquals(DiscoverAiSnapshot(), SharedPreferencesDiscoverStore(context).aiSnapshot())
+    }
+
+    @Test
+    fun `legacy published marks are cleared without touching favorites or ai cards`() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val prefs = context.getSharedPreferences("qingxue_discover", Context.MODE_PRIVATE)
+        prefs.edit()
+            .putStringSet("favorites", setOf("math-bayes"))
+            .putStringSet("published", setOf("math-bayes", "bio-leaf"))
+            .apply()
+
+        val store = SharedPreferencesDiscoverStore(context)
+        assertFalse("旧的发布标记应被清理", prefs.contains("published"))
+        assertEquals("收藏不受清理影响", setOf("math-bayes"), store.favorites())
+        store.clear()
     }
 }

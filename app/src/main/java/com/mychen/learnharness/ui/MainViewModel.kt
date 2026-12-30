@@ -40,6 +40,7 @@ import com.mychen.learnharness.domain.Titles
 import com.mychen.learnharness.domain.discover.DiscoverAi
 import com.mychen.learnharness.domain.discover.DiscoverAiException
 import com.mychen.learnharness.domain.discover.DiscoverAiSnapshot
+import com.mychen.learnharness.domain.discover.DiscoverBasis
 import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCatalog
 import com.mychen.learnharness.domain.prompt.PromptAssembler
@@ -141,7 +142,7 @@ class MainViewModel(
     private val freeTierSupabaseUrl: String = "",
     /** 理阶 Pro 本机凭证与回退快照存储（生产由 AppContainer 注入；测试默认内存实现）。 */
     private val proStore: ProStore = InMemoryProStore(),
-    /** 「发现」收藏 / 个人发布的本机存储（仅本机，不参与账号同步）。 */
+    /** 「发现」收藏的本机存储（仅本机，不参与账号同步）。 */
     private val discoverStore: DiscoverStore = InMemoryDiscoverStore(),
 ) : ViewModel() {
 
@@ -251,15 +252,14 @@ class MainViewModel(
     private val _openReview = MutableStateFlow(false)
     val openReview: StateFlow<Boolean> = _openReview.asStateFlow()
 
-    /** 「发现」AI 生成快照（本机持久化；用于自动触发判断与收藏/发布解析）。 */
+    /** 「发现」AI 生成快照（本机持久化；用于自动触发判断与收藏解析）。 */
     private var discoverAiSnapshot: DiscoverAiSnapshot =
         runCatching { discoverStore.aiSnapshot() }.getOrDefault(DiscoverAiSnapshot())
 
-    /** 「发现」本机收藏 / 个人发布 / AI 生成卡状态。 */
+    /** 「发现」本机收藏 / AI 生成卡状态。 */
     private val _discover = MutableStateFlow(
         DiscoverUiState(
             favorites = runCatching { discoverStore.favorites() }.getOrDefault(emptySet()),
-            published = runCatching { discoverStore.published() }.getOrDefault(emptySet()),
             aiCards = discoverAiSnapshot.cards,
             aiGeneratedAtMs = discoverAiSnapshot.generatedAtMs,
         ),
@@ -488,7 +488,7 @@ class MainViewModel(
     }
 
     // -----------------------------------------------------------------------
-    // 发现：收藏 / 个人发布（仅本机）
+    // 发现：收藏（仅本机）
     // -----------------------------------------------------------------------
 
     /** 切换知识卡收藏；写入失败提示，界面保持乐观更新。 */
@@ -499,17 +499,6 @@ class MainViewModel(
         _discover.value = current.copy(favorites = next)
         runCatching { discoverStore.saveFavorites(next) }
             .onFailure { notifyUser("保存收藏失败，请重试") }
-    }
-
-    /** 标记为“我的发布”（幂等）；实际分享由界面调用系统分享面板。 */
-    fun publishDiscoverCard(cardId: String) {
-        if (cardId.isBlank()) return
-        val current = _discover.value
-        if (cardId in current.published) return
-        val next = current.published + cardId
-        _discover.value = current.copy(published = next)
-        runCatching { discoverStore.savePublished(next) }
-            .onFailure { notifyUser("保存发布状态失败，请重试") }
     }
 
     // -----------------------------------------------------------------------
@@ -555,7 +544,7 @@ class MainViewModel(
         startDiscoverAiGeneration(direction = cleanDirection, autoSignature = autoSignature, manual = true)
     }
 
-    /** 显式移除一张 AI 生成卡（同时从收藏/发布中清理）；内置卡不可通过此方法移除。 */
+    /** 显式移除一张 AI 生成卡（同时从收藏中清理）；内置卡不可通过此方法移除。 */
     fun deleteDiscoverAiCard(cardId: String) {
         if (cardId.isBlank()) return
         val snapshot = discoverAiSnapshot
@@ -564,17 +553,14 @@ class MainViewModel(
         val nextSnapshot = snapshot.copy(cards = nextCards)
         val current = _discover.value
         val nextFavorites = current.favorites - cardId
-        val nextPublished = current.published - cardId
         discoverAiSnapshot = nextSnapshot
         _discover.value = current.copy(
             aiCards = nextCards,
             favorites = nextFavorites,
-            published = nextPublished,
         )
         runCatching {
             discoverStore.saveAiSnapshot(nextSnapshot)
             if (nextFavorites != current.favorites) discoverStore.saveFavorites(nextFavorites)
-            if (nextPublished != current.published) discoverStore.savePublished(nextPublished)
         }.onFailure { notifyUser("移除 AI 卡失败，请重试") }
     }
 
@@ -587,7 +573,6 @@ class MainViewModel(
             notes = repository.notes.value,
             review = _review.value,
             favoriteCards = pool.filter { it.id in current.favorites },
-            publishedCards = pool.filter { it.id in current.published },
             sessions = repository.sessions.value,
             difficulty = _review.value.settings.quiz.difficulty,
             direction = direction,
@@ -614,6 +599,9 @@ class MainViewModel(
             var generated: List<DiscoverCard> = emptyList()
             try {
                 val context = buildDiscoverAiContext(direction.orEmpty())
+                // 把本次生成使用的云图基础冻结进卡片：之后卡片详情显示“生成时记录”，
+                // 从卡片开始学习时也原样带入会话（旧卡无 basis 时回退当前记录）。
+                val basis = DiscoverAi.basisFrom(context, now)
                 val existingTitles = DiscoverCatalog.cards.map { it.title } +
                     discoverAiSnapshot.cards.map { it.title }
                 val baseRequest = DiscoverAi.buildRequest(context, existingTitles)
@@ -645,7 +633,7 @@ class MainViewModel(
                         idPrefix = "ai-$now-$safeId",
                         existingTitles = existingTitles,
                     )
-                    generated = result.cards
+                    generated = result.cards.map { it.copy(basis = basis) }
                 }
             } catch (e: kotlinx.coroutines.CancellationException) {
                 throw e
@@ -674,7 +662,6 @@ class MainViewModel(
                 existing = discoverAiSnapshot.cards,
                 incoming = generated,
                 favoriteIds = current.favorites,
-                publishedIds = current.published,
             )
             persistDiscoverAiSnapshot(
                 discoverAiSnapshot.copy(
@@ -767,7 +754,7 @@ class MainViewModel(
                 runCatching { settingsStorage.clear() }
                 // 账号清空/换号：复习计划（含设置、条目、suppressed、会话映射）一并清空；不触碰云端。
                 runCatching { reviewStore?.clearAll() }
-                // 发现页收藏 / 个人发布同样属于本机数据。
+        // 发现页收藏同样属于本机数据。
                 runCatching { discoverStore.clear() }
             }
             _settings.value = ModelSettings()
@@ -801,6 +788,8 @@ class MainViewModel(
          * AI 先确认/澄清目标与基础，学习者回复后再开始摸底。默认 false 保持旧入口行为与文案。
          */
         goalSetup: Boolean = false,
+        /** 自定义首条用户消息；null 时按 goalSetup/旧流程生成。用于从发现卡一键开始学习。 */
+        initialMessage: String? = null,
     ): String? {
         if (!_loaded.value) {
             notifyUser("正在加载本地数据，请稍候")
@@ -841,16 +830,17 @@ class MainViewModel(
                 ChatMessage(
                     id = idGenerator(),
                     role = MessageRole.USER,
-                    content = if (goalSetup) {
-                        goalText
-                    } else {
-                        ConversationStart.learningMessage(
-                            goal = goalText,
-                            background = background,
-                            probeCount = study.probeCount,
-                            checkCount = study.checkCount,
-                        )
-                    },
+                    content = initialMessage?.trim()?.takeIf { it.isNotEmpty() }
+                        ?: if (goalSetup) {
+                            goalText
+                        } else {
+                            ConversationStart.learningMessage(
+                                goal = goalText,
+                                background = background,
+                                probeCount = study.probeCount,
+                                checkCount = study.checkCount,
+                            )
+                        },
                     createdAt = now,
                     status = MessageStatus.COMPLETE,
                 ),
@@ -864,6 +854,60 @@ class MainViewModel(
         persistSessionsAsync()
         generateAssistant(session.id)
         return session.id
+    }
+
+    /**
+     * 从发现卡直接开始学习：自动把卡片内容与系统记录的基础带入新学习会话，首轮由 AI 确认起点。
+     * 不弹选项、不要求用户重新输入；卡片内容进入首条消息，基础进入会话 background。
+     */
+    fun startLearningFromCard(card: DiscoverCard): String? {
+        if (!_loaded.value) {
+            notifyUser("正在加载本地数据，请稍候")
+            return null
+        }
+        if (!_settings.value.isConfigured) {
+            notifyUser("请先到「设置」配置模型服务")
+            return null
+        }
+        val basis = card.basis ?: currentDiscoverBasis()
+        val basisLabel = when {
+            card.basis != null -> "生成时记录"
+            card.isAi -> "当前记录（生成时未记录）"
+            else -> "当前记录"
+        }
+        val background = buildString {
+            append("【系统记录的学习基础 · ").append(basisLabel).append("】\n")
+            append(DiscoverAi.basisText(basis))
+        }
+        val initialMessage = buildString {
+            append("我想学习这张发现卡，请从我的实际基础出发带我学：\n")
+            append("《").append(card.title).append("》（")
+                .append(card.category.label).append(" · ")
+                .append(card.level.label).append(" · 约 ")
+                .append(card.readMinutes).append(" 分钟）\n")
+            append("导语：").append(card.summary).append('\n')
+            append("正文：\n").append(card.body).append('\n')
+            if (card.tags.isNotEmpty()) append("标签：").append(card.tags.joinToString("、")).append('\n')
+            append("\n我的基础已按系统记录写在背景中（").append(basisLabel).append("）；")
+            append("如果记录与现状有出入，请先用 1–2 个问题确认起点，再开始摸底与讲解。过程中我可以随时追问。")
+        }
+        return startLearning(
+            goal = card.title,
+            background = background,
+            useNotes = false,
+            overrides = null,
+            goalSetup = true,
+            initialMessage = initialMessage,
+        )
+    }
+
+    private fun currentDiscoverBasis(): DiscoverBasis {
+        val review = _review.value
+        return DiscoverAi.currentBasis(
+            notes = repository.notes.value,
+            review = review,
+            difficulty = review.settings.quiz.difficulty,
+        )
     }
 
     /**

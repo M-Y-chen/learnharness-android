@@ -41,7 +41,7 @@ class AppContainer(context: Context) {
     /** 理阶 Pro 的本机凭证与回退快照（独立 prefs，不参与设置/账号同步与 API Key 保险库）。 */
     val proStore: ProStore = SharedPreferencesProStore(appContext)
 
-    /** 「发现」收藏 / 个人发布（独立 prefs，仅本机，不参与账号同步）。 */
+/** 「发现」收藏（独立 prefs，仅本机，不参与账号同步）。 */
     val discoverStore: DiscoverStore = SharedPreferencesDiscoverStore(appContext)
 
     /**

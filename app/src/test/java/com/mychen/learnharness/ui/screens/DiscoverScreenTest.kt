@@ -2,6 +2,7 @@ package com.mychen.learnharness.ui.screens
 
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
@@ -14,11 +15,15 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeLeft
+import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.domain.discover.DiscoverArt
+import com.mychen.learnharness.domain.discover.DiscoverBasis
+import com.mychen.learnharness.domain.discover.DiscoverBasisPoint
 import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCategory
 import com.mychen.learnharness.domain.discover.DiscoverLevel
 import com.mychen.learnharness.domain.discover.DiscoverRecommender
+import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.ui.theme.LearnHarnessTheme
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -29,7 +34,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import kotlin.math.abs
 
-/** 发现页：一屏 2×2 四张卡、收藏/发布筛选、详情与回调。 */
+/** 发现页：一屏 2×2 四张卡、收藏筛选、详情、学习与分享回调。 */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class DiscoverScreenTest {
@@ -49,10 +54,11 @@ class DiscoverScreenTest {
     )
 
     private val favorites = mutableListOf<String>()
-    private val published = mutableListOf<DiscoverCard>()
+    private val shared = mutableListOf<DiscoverCard>()
     private var menuClicks = 0
     private val aiDirections = mutableListOf<String?>()
     private val deletedAi = mutableListOf<String>()
+    private val learned = mutableListOf<DiscoverCard>()
     private var autoGenerateCalls = 0
 
     private fun card(
@@ -76,6 +82,7 @@ class DiscoverScreenTest {
         id: String,
         title: String = "AI 知识卡-$id",
         category: DiscoverCategory = DiscoverCategory.MATH,
+        basis: DiscoverBasis? = null,
     ) = DiscoverCard(
         id = id,
         title = title,
@@ -87,22 +94,25 @@ class DiscoverScreenTest {
         art = DiscoverArt.PROBABILITY,
         readMinutes = 1,
         isAi = true,
+        basis = basis,
     )
 
     private fun setDiscover(
         cards: List<DiscoverCard> = fixture,
         aiCards: List<DiscoverCard> = emptyList(),
         favoriteIds: Set<String> = emptySet(),
-        publishedIds: Set<String> = emptySet(),
         aiLoading: Boolean = false,
         aiError: String? = null,
         aiAvailable: Boolean = true,
         autoReady: Boolean = true,
+        notes: List<NotePoint> = emptyList(),
+        preferBasic: Boolean = false,
     ) {
         favorites.clear()
-        published.clear()
+        shared.clear()
         aiDirections.clear()
         deletedAi.clear()
+        learned.clear()
         autoGenerateCalls = 0
         composeRule.setContent {
             LearnHarnessTheme(darkTheme = false) {
@@ -110,13 +120,15 @@ class DiscoverScreenTest {
                     cards = cards,
                     aiCards = aiCards,
                     favoriteIds = favoriteIds,
-                    publishedIds = publishedIds,
                     aiLoading = aiLoading,
                     aiError = aiError,
                     aiAvailable = aiAvailable,
                     autoReady = autoReady,
+                    notes = notes,
+                    preferBasic = preferBasic,
                     onToggleFavorite = { favorites += it },
-                    onPublish = { published += it },
+                    onShareCard = { shared += it },
+                    onLearnCard = { learned += it },
                     onGenerateAi = { aiDirections += it },
                     onDeleteAiCard = { deletedAi += it },
                     onAutoGenerate = { autoGenerateCalls += 1 },
@@ -145,7 +157,8 @@ class DiscoverScreenTest {
         assertTrue("第一列在左侧", bounds[0].left.value < bounds[1].left.value)
         assertTrue("卡片应完整落在页面内", bounds[3].bottom.value <= root.bottom.value + 1f)
 
-        composeRule.onNodeWithText("发现").assertExists()
+        composeRule.onNodeWithTag("discover_open_menu").assertExists()
+        composeRule.onNodeWithText("每天一点，把基础打牢").assertDoesNotExist()
         composeRule.onNodeWithTag("discover_filter_ai").assertExists()
         composeRule.onNodeWithTag("discover_filter_basic").assertExists()
         composeRule.onNodeWithTag("discover_open_menu").performClick()
@@ -154,9 +167,23 @@ class DiscoverScreenTest {
     }
 
     @Test
-    fun `card opens detail and favorite and publish callbacks fire`() {
+    fun `free tier defaults to basic cards and generates ai only after opening ai tab`() {
+        setDiscover(preferBasic = true)
+        composeRule.waitForIdle()
+
+        composeRule.onNodeWithTag("discover_filter_basic").assertIsSelected()
+        composeRule.runOnIdle { assertEquals("免费默认不应自动生成", 0, autoGenerateCalls) }
+
+        composeRule.onNodeWithTag("discover_filter_ai").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_filter_ai").assertIsSelected()
+        composeRule.runOnIdle { assertEquals("进入 AI 推荐后才生成一次", 1, autoGenerateCalls) }
+    }
+
+    @Test
+    fun `card opens detail and favorite and share callbacks fire`() {
         val firstId = DiscoverRecommender.rank(fixture).first().id
-        setDiscover(publishedIds = setOf(firstId))
+        setDiscover()
         val first = fixture.first { it.id == firstId }
         composeRule.onNodeWithTag("discover_card_$firstId").performClick()
         composeRule.waitForIdle()
@@ -166,17 +193,89 @@ class DiscoverScreenTest {
         composeRule.onNode(hasTestTag("discover_detail") and hasAnyDescendant(hasText("标题-$firstId")))
             .assertExists()
         composeRule.onNodeWithText("这是正文内容。", substring = true).assertExists()
-        composeRule.onNodeWithText("已发布 · 再分享").assertExists()
+        composeRule.onNodeWithText("分享卡片").assertExists()
+        composeRule.onNodeWithTag("discover_detail_publish").assertDoesNotExist()
 
-        composeRule.onNodeWithTag("discover_detail_favorite").performClick()
+        composeRule.onNodeWithTag("discover_detail_favorite").performScrollTo().performClick()
         composeRule.runOnIdle { assertEquals(listOf(firstId), favorites) }
 
-        composeRule.onNodeWithTag("discover_detail_publish").performClick()
-        composeRule.runOnIdle { assertEquals(listOf(first), published) }
+        composeRule.onNodeWithTag("discover_detail_share").performScrollTo().performClick()
+        composeRule.runOnIdle { assertEquals(listOf(first), shared) }
 
         composeRule.onNodeWithTag("discover_detail_close").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("discover_detail").assertDoesNotExist()
+    }
+
+    @Test
+    fun `card detail shows current system basis and learn callback starts without retyping`() {
+        val firstId = DiscoverRecommender.rank(fixture).first().id
+        val note = NotePoint(
+            id = "n1",
+            sessionId = "s1",
+            sessionTitle = "贝叶斯学习",
+            sessionCreatedAt = 1L,
+            title = "贝叶斯公式",
+            content = "用先验概率和似然更新后验概率。",
+            createdAt = 1L,
+            updatedAt = 1L,
+        )
+        setDiscover(notes = listOf(note))
+        composeRule.onNodeWithTag("discover_card_$firstId").performClick()
+        composeRule.waitForIdle()
+
+        composeRule.onNodeWithTag("discover_detail_basis").performScrollTo().assertExists()
+        composeRule.onNodeWithText("系统记录 · 当前").assertExists()
+        composeRule.onNodeWithText("未开始（1）").assertExists()
+        composeRule.onNodeWithText("贝叶斯公式").assertExists()
+        composeRule.onNodeWithText("出题难度：自适应").assertExists()
+
+        composeRule.onNodeWithTag("discover_detail_learn").performScrollTo().performClick()
+        composeRule.waitForIdle()
+        composeRule.runOnIdle { assertEquals(listOf(firstId), learned.map { it.id }) }
+        composeRule.onNodeWithTag("discover_detail").assertDoesNotExist()
+    }
+
+    @Test
+    fun `ai card detail shows recorded generation basis and learn callback`() {
+        val basis = DiscoverBasis(
+            mastered = listOf(DiscoverBasisPoint("贝叶斯公式", 8.3)),
+            learning = listOf(DiscoverBasisPoint("条件概率的定义", 2.3)),
+            notStarted = listOf(DiscoverBasisPoint("常见误区")),
+            difficulty = Difficulty.CHALLENGE,
+            direction = "概率在医疗检测中的应用",
+            recordedAtMs = 123L,
+        )
+        val ai = aiCard("ai-1", "AI 概率卡", basis = basis)
+        setDiscover(aiCards = listOf(ai))
+        composeRule.onNodeWithTag("discover_card_ai-1").performClick()
+        composeRule.waitForIdle()
+
+        composeRule.onNodeWithTag("discover_detail_basis").performScrollTo().assertExists()
+        composeRule.onNodeWithText("系统记录 · 生成时").assertExists()
+        composeRule.onNodeWithText("已掌握（1）").assertExists()
+        composeRule.onNodeWithText("贝叶斯公式").assertExists()
+        composeRule.onNodeWithText("学习中（1）").assertExists()
+        composeRule.onNodeWithText("条件概率的定义（2.3 天）").assertExists()
+        composeRule.onNodeWithText("未开始（1）").assertExists()
+        composeRule.onNodeWithText("出题难度：挑战").assertExists()
+        composeRule.onNodeWithText("生成时的探索方向：概率在医疗检测中的应用").assertExists()
+
+        composeRule.onNodeWithTag("discover_detail_learn").performScrollTo().performClick()
+        composeRule.waitForIdle()
+        composeRule.runOnIdle { assertEquals(listOf("ai-1"), learned.map { it.id }) }
+        composeRule.onNodeWithTag("discover_detail").assertDoesNotExist()
+    }
+
+    @Test
+    fun `ai card without recorded basis falls back to current record`() {
+        setDiscover(aiCards = listOf(aiCard("ai-1")))
+        composeRule.onNodeWithTag("discover_card_ai-1").performClick()
+        composeRule.waitForIdle()
+
+        composeRule.onNodeWithText("系统记录 · 当前（生成时未记录）").assertExists()
+        composeRule.onNodeWithText("系统暂无学习记录，将从基础入门开始。").assertExists()
+        composeRule.onNodeWithTag("discover_detail_learn").performScrollTo().assertExists()
     }
 
     @Test
@@ -215,14 +314,15 @@ class DiscoverScreenTest {
     }
 
     @Test
-    fun `published filter shows locally published cards`() {
-        setDiscover(publishedIds = setOf("bio-leaf"))
-        composeRule.onNodeWithTag("discover_filter_published").performClick()
+    fun `publish filter and publish action are removed`() {
+        setDiscover()
+        composeRule.onNodeWithTag("discover_filter_published").assertDoesNotExist()
+        composeRule.onNodeWithText("发布", substring = true).assertDoesNotExist()
+        val firstId = DiscoverRecommender.rank(fixture).first().id
+        composeRule.onNodeWithTag("discover_card_$firstId").performClick()
         composeRule.waitForIdle()
-
-        composeRule.onNodeWithText("我发布的知识卡 · 本机记录 + 系统分享").assertExists()
-        composeRule.onNodeWithTag("discover_card_bio-leaf").assertExists()
-        composeRule.onNodeWithTag("discover_card_math-bayes").assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_detail_publish").assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_detail_share").performScrollTo().assertExists()
     }
 
     @Test
@@ -333,7 +433,7 @@ class DiscoverScreenTest {
         composeRule.onNodeWithTag("discover_detail_ai_badge").assertExists()
         composeRule.onNodeWithTag("discover_detail_ai_note").assertExists()
         composeRule.onNodeWithText("AI 生成内容仅供学习参考，可能有误；请以教材或可靠来源为准。").assertExists()
-        composeRule.onNodeWithTag("discover_detail_delete_ai").performClick()
+        composeRule.onNodeWithTag("discover_detail_delete_ai").performScrollTo().performClick()
         composeRule.waitForIdle()
 
         composeRule.runOnIdle { assertEquals(listOf("ai-1"), deletedAi) }

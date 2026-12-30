@@ -64,7 +64,8 @@ class LandingScreenTest {
     fun `entry shows only the conversation box and no old home or bottom navigation`() {
         setLanding()
 
-        composeRule.onNodeWithText("理阶").assertExists()
+        composeRule.onNodeWithTag("landing_open_menu").assertExists()
+        composeRule.onNodeWithText("理阶").assertDoesNotExist()
         composeRule.onNodeWithText("你想学什么？").assertExists()
         composeRule.onNodeWithTag("landing_composer").assertExists()
         composeRule.onNodeWithTag("landing_input").assertExists().assertIsEnabled()

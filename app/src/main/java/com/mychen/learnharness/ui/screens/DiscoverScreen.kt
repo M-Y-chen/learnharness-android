@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
@@ -27,7 +28,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Button
@@ -40,8 +41,6 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -71,6 +70,8 @@ import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.data.model.Session
 import com.mychen.learnharness.domain.discover.DiscoverArt
 import com.mychen.learnharness.domain.discover.DiscoverAi
+import com.mychen.learnharness.domain.discover.DiscoverBasis
+import com.mychen.learnharness.domain.discover.DiscoverBasisPoint
 import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCatalog
 import com.mychen.learnharness.domain.discover.DiscoverCategory
@@ -78,23 +79,28 @@ import com.mychen.learnharness.domain.discover.DiscoverRecommender
 import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.review.ReviewUiState
 import com.mychen.learnharness.ui.components.EmptyState
+import com.mychen.learnharness.ui.components.PrimaryTabHeader
 
 private const val FILTER_AI = "ai"
 private const val FILTER_BASIC = "basic"
 private const val FILTER_FAVORITES = "favorites"
-private const val FILTER_PUBLISHED = "published"
 private const val CARDS_PER_PAGE = 4
 
 /**
  * 发现首页：每屏 4 张（2×2）原创图文知识卡。
  *
- * - 1.9.0-preview 起默认「AI 推荐」：优先展示 AI 根据知识云图生成的卡（[DiscoverCard.isAi]），
+ * - Pro / 自定义老师默认「AI 推荐」：优先展示 AI 根据知识云图生成的卡（[DiscoverCard.isAi]），
  *   不足 4 张的整数页时用内置基础卡补位；还没有 AI 卡时回退为内置推荐，避免空白。
- *   学习/云图/收藏发布变化或超过 24 小时，进入发现会由 ViewModel 自动生成一批；也可手动
+ *   学习/云图/收藏变化或超过 24 小时，进入发现会由 ViewModel 自动生成一批；也可手动
  *   「换一批」或填写一次性的「想探索的方向」。
+ * - 免费体验（[preferBasic] = true）默认「基础卡」，不自动生成；用户主动切到「AI 推荐」时
+ *   才按需生成，避免免费模型质量波动与额度消耗影响第一印象。
+ * - 主 Tab 使用紧凑顶栏（只保留菜单入口），不再重复页面大标题与 slogan。
  * - 「基础卡」保留内置 32 张（按 [DiscoverRecommender] 在本机排序）；左右滑动看下一屏。
- * - 可按分类、我的收藏、我的发布筛选（会同时覆盖 AI 卡与内置卡）。
- * - 收藏/发布均仅本机保存；发布同时打开系统分享（个人发布/分享，非公共社区）。
+ * - 可按分类、我的收藏筛选（会同时覆盖 AI 卡与内置卡）。
+ * - 收藏仅本机保存；分享会生成卡片图片并打开系统分享（不保存“发布”状态，非公共社区）。
+ * - 卡片详情可「学习这张卡」：一键创建并打开学习会话，自动带入卡片内容与系统记录的基础；
+ *   详情中的「你的基础」：AI 卡显示生成时记录，内置卡/旧 AI 卡显示当前知识云图与复习记录。
  * - 卡片详情以全屏对话框展示完整文字；AI 卡带「AI 生成」标记、免责声明与移除入口。
  * - AI 只在生成时调用当前老师，展示/筛选/收藏均在本机完成；AI 卡只保存在本机，不改云图。
  */
@@ -104,7 +110,6 @@ fun DiscoverScreen(
     cards: List<DiscoverCard> = DiscoverCatalog.cards,
     aiCards: List<DiscoverCard> = emptyList(),
     favoriteIds: Set<String> = emptySet(),
-    publishedIds: Set<String> = emptySet(),
     sessions: List<Session> = emptyList(),
     notes: List<NotePoint> = emptyList(),
     review: ReviewUiState = ReviewUiState(),
@@ -113,8 +118,11 @@ fun DiscoverScreen(
     aiError: String? = null,
     aiAvailable: Boolean = true,
     autoReady: Boolean = true,
+    /** 免费体验：默认展示基础卡；AI 推荐仅在用户主动切到该 Tab 时生成（Pro/自定义仍默认 AI）。 */
+    preferBasic: Boolean = false,
     onToggleFavorite: (String) -> Unit = {},
-    onPublish: (DiscoverCard) -> Unit = {},
+    onShareCard: (DiscoverCard) -> Unit = {},
+    onLearnCard: (DiscoverCard) -> Unit = {},
     onGenerateAi: (String?) -> Unit = {},
     onDeleteAiCard: (String) -> Unit = {},
     onAutoGenerate: () -> Unit = {},
@@ -122,12 +130,27 @@ fun DiscoverScreen(
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
-    var filterKey by rememberSaveable { mutableStateOf(FILTER_AI) }
+    var filterKey by rememberSaveable {
+        mutableStateOf(if (preferBasic) FILTER_BASIC else FILTER_AI)
+    }
+    var lastPreferBasic by rememberSaveable { mutableStateOf(preferBasic) }
     var selectedCardId by rememberSaveable { mutableStateOf<String?>(null) }
     var showAiDialog by rememberSaveable { mutableStateOf(false) }
 
-    LaunchedEffect(autoReady) {
-        if (autoReady) onAutoGenerate()
+    // 从设置切换老师后再回发现页：免费层必须落到「基础卡」，不能恢复成之前保存的「AI 推荐」。
+    LaunchedEffect(preferBasic) {
+        if (lastPreferBasic != preferBasic) {
+            filterKey = if (preferBasic) FILTER_BASIC else FILTER_AI
+            lastPreferBasic = preferBasic
+        }
+    }
+    // 非免费层（Pro/自定义）：进入发现即可后台生成 AI 卡。
+    LaunchedEffect(autoReady, preferBasic) {
+        if (autoReady && !preferBasic) onAutoGenerate()
+    }
+    // 免费体验：不进入发现就自动消耗免费额度；用户主动切到「AI 推荐」时才生成。
+    LaunchedEffect(autoReady, preferBasic, filterKey, lastPreferBasic) {
+        if (autoReady && preferBasic && filterKey == FILTER_AI && lastPreferBasic == preferBasic) onAutoGenerate()
     }
 
     val rankedBuiltIn = remember(cards, sessions, notes, review, difficulty) {
@@ -136,14 +159,17 @@ fun DiscoverScreen(
             context = DiscoverRecommender.contextFrom(sessions, notes, review, difficulty),
         )
     }
+    // 内置卡与旧 AI 卡没有保存生成时基础：打开时按当前知识云图/复习记录计算。
+    val currentBasis = remember(notes, review, difficulty) {
+        DiscoverAi.currentBasis(notes, review, difficulty)
+    }
     val aiFeed = remember(aiCards, rankedBuiltIn) { DiscoverAi.aiFeed(aiCards, rankedBuiltIn) }
     val allCards = remember(aiCards, rankedBuiltIn) { aiCards + rankedBuiltIn }
-    val filtered = remember(filterKey, aiFeed, rankedBuiltIn, allCards, favoriteIds, publishedIds) {
+    val filtered = remember(filterKey, aiFeed, rankedBuiltIn, allCards, favoriteIds) {
         when (filterKey) {
             FILTER_AI -> aiFeed
             FILTER_BASIC -> rankedBuiltIn
             FILTER_FAVORITES -> allCards.filter { it.id in favoriteIds }
-            FILTER_PUBLISHED -> allCards.filter { it.id in publishedIds }
             else -> allCards.filter { it.category.id == filterKey }
         }
     }
@@ -155,26 +181,10 @@ fun DiscoverScreen(
     val selectedCard = selectedCardId?.let { id -> allCards.firstOrNull { it.id == id } }
 
     Column(modifier = modifier.fillMaxSize()) {
-        TopAppBar(
-            navigationIcon = {
-                IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("discover_open_menu")) {
-                    Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
-                }
-            },
-            title = {
-                Column {
-                    Text("发现", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
-                    Text(
-                        text = "每天一点，把基础打牢",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = colors.onSurfaceVariant,
-                    )
-                }
-            },
-            colors = TopAppBarDefaults.topAppBarColors(
-                containerColor = colors.background,
-                scrolledContainerColor = colors.background,
-            ),
+        PrimaryTabHeader(
+            onOpenMenu = onOpenMenu,
+            menuTag = "discover_open_menu",
+            modifier = Modifier.statusBarsPadding(),
         )
 
         Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 2.dp, bottom = 6.dp)) {
@@ -200,12 +210,6 @@ fun DiscoverScreen(
                     selected = filterKey == FILTER_FAVORITES,
                     tag = "discover_filter_favorites",
                     onClick = { filterKey = FILTER_FAVORITES },
-                )
-                DiscoverFilterChip(
-                    label = "发布" + if (publishedIds.isNotEmpty()) " ${publishedIds.size}" else "",
-                    selected = filterKey == FILTER_PUBLISHED,
-                    tag = "discover_filter_published",
-                    onClick = { filterKey = FILTER_PUBLISHED },
                 )
                 DiscoverCategory.entries.forEach { category ->
                     DiscoverFilterChip(
@@ -318,9 +322,13 @@ fun DiscoverScreen(
         DiscoverDetailDialog(
             card = selectedCard,
             isFavorite = selectedCard.id in favoriteIds,
-            isPublished = selectedCard.id in publishedIds,
+            currentBasis = currentBasis,
             onToggleFavorite = { onToggleFavorite(selectedCard.id) },
-            onPublish = { onPublish(selectedCard) },
+            onShare = { onShareCard(selectedCard) },
+            onLearn = {
+                selectedCardId = null
+                onLearnCard(selectedCard)
+            },
             onDeleteAi = { onDeleteAiCard(selectedCard.id) },
             onDismiss = { selectedCardId = null },
         )
@@ -360,7 +368,6 @@ private fun discoverFilterDescription(
     }
     FILTER_BASIC -> "内置基础卡 $builtInCount 张 · 按当前难度与最近学习排序"
     FILTER_FAVORITES -> "我收藏的知识卡 · 仅保存在本机"
-    FILTER_PUBLISHED -> "我发布的知识卡 · 本机记录 + 系统分享"
     else -> "分类 · ${DiscoverCategory.fromId(filterKey)?.label ?: "知识卡"}"
 }
 
@@ -547,14 +554,12 @@ private fun DiscoverEmptyFilter(filterKey: String, onShowAi: () -> Unit) {
         FILTER_AI -> "还没有 AI 知识卡"
         FILTER_BASIC -> "暂无内置基础卡"
         FILTER_FAVORITES -> "还没有收藏"
-        FILTER_PUBLISHED -> "还没有发布"
         else -> "这一类暂时没有知识卡"
     }
     val message = when (filterKey) {
         FILTER_AI -> "可以点「换一批」让 AI 根据你的云图生成；也可以先看基础卡。"
         FILTER_BASIC -> "内置基础卡暂时不可用，请稍后再试。"
         FILTER_FAVORITES -> "点卡片右下角的星标，就能把喜欢的知识卡收在这里。"
-        FILTER_PUBLISHED -> "打开一张知识卡点「发布并分享」，它会记在「我的发布」里。"
         else -> "换一个分类或回到「AI 推荐」看看。"
     }
     Column(
@@ -580,12 +585,106 @@ private fun DiscoverEmptyFilter(filterKey: String, onShowAi: () -> Unit) {
 }
 
 @Composable
+private fun DiscoverBasisPanel(card: DiscoverCard, currentBasis: DiscoverBasis) {
+    val colors = MaterialTheme.colorScheme
+    val basis = card.basis ?: currentBasis
+    val sourceLabel = when {
+        card.basis != null -> "系统记录 · 生成时"
+        card.isAi -> "系统记录 · 当前（生成时未记录）"
+        else -> "系统记录 · 当前"
+    }
+    Surface(
+        modifier = Modifier.fillMaxWidth().testTag("discover_detail_basis"),
+        shape = RoundedCornerShape(16.dp),
+        color = colors.surfaceContainerLow,
+        border = BorderStroke(1.dp, colors.outlineVariant),
+    ) {
+        Column(modifier = Modifier.padding(14.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = "你的基础",
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    color = colors.onSurface,
+                )
+                Spacer(Modifier.weight(1f))
+                Text(
+                    text = sourceLabel,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = colors.onSurfaceVariant,
+                )
+            }
+            Spacer(Modifier.height(6.dp))
+            if (basis.isEmpty) {
+                Text(
+                    text = "系统暂无学习记录，将从基础入门开始。",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+            } else {
+                BasisLine(label = "已掌握", points = basis.mastered, withStability = false)
+                BasisLine(label = "学习中", points = basis.learning, withStability = true)
+                BasisLine(label = "未开始", points = basis.notStarted, withStability = false)
+            }
+            Spacer(Modifier.height(4.dp))
+            Text(
+                text = "出题难度：${basis.difficulty.label}",
+                style = MaterialTheme.typography.labelSmall,
+                color = colors.onSurfaceVariant,
+            )
+            if (basis.direction.isNotBlank()) {
+                Text(
+                    text = "生成时的探索方向：${basis.direction}",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = colors.onSurfaceVariant,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun BasisLine(label: String, points: List<DiscoverBasisPoint>, withStability: Boolean) {
+    val colors = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier.padding(vertical = 2.dp),
+        verticalAlignment = Alignment.Top,
+    ) {
+        Text(
+            text = "$label（${points.size}）",
+            style = MaterialTheme.typography.labelSmall,
+            color = colors.primary,
+            fontWeight = FontWeight.SemiBold,
+            modifier = Modifier.width(86.dp),
+        )
+        Text(
+            text = if (points.isEmpty()) {
+                "（暂无）"
+            } else {
+                points.joinToString("、") { point ->
+                    if (withStability && point.stabilityDays > 0) {
+                        "${point.title}（${point.stabilityDays} 天）"
+                    } else {
+                        point.title
+                    }
+                }
+            },
+            style = MaterialTheme.typography.bodySmall,
+            color = if (points.isEmpty()) colors.onSurfaceVariant else colors.onSurface,
+            lineHeight = 19.sp,
+            modifier = Modifier.weight(1f),
+        )
+    }
+}
+
+@Composable
 private fun DiscoverDetailDialog(
     card: DiscoverCard,
     isFavorite: Boolean,
-    isPublished: Boolean,
+    currentBasis: DiscoverBasis,
     onToggleFavorite: () -> Unit,
-    onPublish: () -> Unit,
+    onShare: () -> Unit,
+    onLearn: () -> Unit,
     onDeleteAi: () -> Unit,
     onDismiss: () -> Unit,
 ) {
@@ -680,6 +779,21 @@ private fun DiscoverDetailDialog(
                                 lineHeight = 23.sp,
                             )
                             Spacer(Modifier.height(18.dp))
+                            DiscoverBasisPanel(card = card, currentBasis = currentBasis)
+                            Spacer(Modifier.height(16.dp))
+                            Button(
+                                onClick = onLearn,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(52.dp)
+                                    .testTag("discover_detail_learn"),
+                                shape = RoundedCornerShape(14.dp),
+                            ) {
+                                Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(20.dp))
+                                Spacer(Modifier.width(6.dp))
+                                Text("学习这张卡")
+                            }
+                            Spacer(Modifier.height(10.dp))
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -699,14 +813,14 @@ private fun DiscoverDetailDialog(
                                     Spacer(Modifier.width(6.dp))
                                     Text(if (isFavorite) "已收藏" else "收藏")
                                 }
-                                Button(
-                                    onClick = onPublish,
-                                    modifier = Modifier.weight(1f).height(48.dp).testTag("discover_detail_publish"),
+                                OutlinedButton(
+                                    onClick = onShare,
+                                    modifier = Modifier.weight(1f).height(48.dp).testTag("discover_detail_share"),
                                     shape = RoundedCornerShape(14.dp),
                                 ) {
                                     Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(18.dp))
                                     Spacer(Modifier.width(6.dp))
-                                    Text(if (isPublished) "已发布 · 再分享" else "发布并分享", maxLines = 1)
+                                    Text("分享卡片", maxLines = 1)
                                 }
                             }
                             Spacer(Modifier.height(8.dp))
@@ -720,7 +834,7 @@ private fun DiscoverDetailDialog(
                                 Spacer(Modifier.height(6.dp))
                             }
                             Text(
-                                text = "收藏只保存在本机；发布后会记入「我的发布」并打开系统分享面板。",
+                                text = "收藏只保存在本机；分享会生成一张卡片图片并打开系统分享面板（不保存发布状态）。",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = colors.onSurfaceVariant,
                             )
@@ -784,7 +898,7 @@ private fun DiscoverAiDialog(
                         color = colors.onSurface,
                     )
                 Text(
-                    "会把云图中的知识要点标题/摘要、收藏/发布与最近学习主题发给当前老师，用于生成 4 张新卡；卡片保存在本机，插图继续从原创插图库匹配。",
+                    "会把云图中的知识要点标题/摘要、收藏与最近学习主题发给当前老师，用于生成 4 张新卡；卡片保存在本机，插图继续从原创插图库匹配。",
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurfaceVariant,
                 )
@@ -820,7 +934,7 @@ private fun DiscoverAiDialog(
                 )
                 if (aiCardCount > 0) {
                     Text(
-                        "已有 $aiCardCount 张 AI 卡；新一批会排在最前，旧卡保留（收藏/发布的不会被自动淘汰）。",
+                        "已有 $aiCardCount 张 AI 卡；新一批会排在最前，旧卡保留（收藏的不会被自动淘汰）。",
                         style = MaterialTheme.typography.labelSmall,
                         color = colors.onSurfaceVariant,
                     )
