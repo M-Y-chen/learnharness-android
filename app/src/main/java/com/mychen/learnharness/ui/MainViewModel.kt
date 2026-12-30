@@ -24,6 +24,8 @@ import com.mychen.learnharness.data.model.QuestionKind
 import com.mychen.learnharness.data.model.Session
 import com.mychen.learnharness.data.model.SessionMode
 import com.mychen.learnharness.data.store.LearnRepository
+import com.mychen.learnharness.data.store.DiscoverStore
+import com.mychen.learnharness.data.store.InMemoryDiscoverStore
 import com.mychen.learnharness.data.store.InMemoryProStore
 import com.mychen.learnharness.data.store.ProStore
 import com.mychen.learnharness.data.store.SettingsStorage
@@ -134,6 +136,8 @@ class MainViewModel(
     private val freeTierSupabaseUrl: String = "",
     /** 理阶 Pro 本机凭证与回退快照存储（生产由 AppContainer 注入；测试默认内存实现）。 */
     private val proStore: ProStore = InMemoryProStore(),
+    /** 「发现」收藏 / 个人发布的本机存储（仅本机，不参与账号同步）。 */
+    private val discoverStore: DiscoverStore = InMemoryDiscoverStore(),
 ) : ViewModel() {
 
     val sessions: StateFlow<List<Session>> = repository.sessions
@@ -240,6 +244,15 @@ class MainViewModel(
     /** 通知点击“打开复习页”事件（MainActivity 读 Intent extra 后调用 [requestOpenReview]；UI 处理后调用 [consumeOpenReview]）。 */
     private val _openReview = MutableStateFlow(false)
     val openReview: StateFlow<Boolean> = _openReview.asStateFlow()
+
+    /** 「发现」本机收藏 / 个人发布状态。 */
+    private val _discover = MutableStateFlow(
+        DiscoverUiState(
+            favorites = runCatching { discoverStore.favorites() }.getOrDefault(emptySet()),
+            published = runCatching { discoverStore.published() }.getOrDefault(emptySet()),
+        ),
+    )
+    val discover: StateFlow<DiscoverUiState> = _discover.asStateFlow()
 
     init {
         viewModelScope.launch {
@@ -462,6 +475,31 @@ class MainViewModel(
         proManager?.stopPro()
     }
 
+    // -----------------------------------------------------------------------
+    // 发现：收藏 / 个人发布（仅本机）
+    // -----------------------------------------------------------------------
+
+    /** 切换知识卡收藏；写入失败提示，界面保持乐观更新。 */
+    fun toggleDiscoverFavorite(cardId: String) {
+        if (cardId.isBlank()) return
+        val current = _discover.value
+        val next = if (cardId in current.favorites) current.favorites - cardId else current.favorites + cardId
+        _discover.value = current.copy(favorites = next)
+        runCatching { discoverStore.saveFavorites(next) }
+            .onFailure { notifyUser("保存收藏失败，请重试") }
+    }
+
+    /** 标记为“我的发布”（幂等）；实际分享由界面调用系统分享面板。 */
+    fun publishDiscoverCard(cardId: String) {
+        if (cardId.isBlank()) return
+        val current = _discover.value
+        if (cardId in current.published) return
+        val next = current.published + cardId
+        _discover.value = current.copy(published = next)
+        runCatching { discoverStore.savePublished(next) }
+            .onFailure { notifyUser("保存发布状态失败，请重试") }
+    }
+
     /**
      * 切换到初级教师（免费体验）：保留高级教师权益与凭证。
      * 有 ProManager 时复用其免费设置构造（保持账号态/回退快照一致）；
@@ -523,9 +561,12 @@ class MainViewModel(
                 runCatching { settingsStorage.clear() }
                 // 账号清空/换号：复习计划（含设置、条目、suppressed、会话映射）一并清空；不触碰云端。
                 runCatching { reviewStore?.clearAll() }
+                // 发现页收藏 / 个人发布同样属于本机数据。
+                runCatching { discoverStore.clear() }
             }
             _settings.value = ModelSettings()
             _review.value = ReviewUiState()
+            _discover.value = DiscoverUiState()
             proManager?.reset()
             withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
             // 清空本地数据同时解除本机账号绑定、token 与保险库本地信封；不删除云端数据（重新登录可恢复）。
@@ -1714,6 +1755,7 @@ class MainViewModel(
         private val reviewNotifier: ReviewNotifier? = null,
         private val freeTierSupabaseUrl: String = "",
         private val proStore: ProStore = InMemoryProStore(),
+        private val discoverStore: DiscoverStore = InMemoryDiscoverStore(),
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
@@ -1730,6 +1772,7 @@ class MainViewModel(
                     reviewNotifier = reviewNotifier,
                     freeTierSupabaseUrl = freeTierSupabaseUrl,
                     proStore = proStore,
+                    discoverStore = discoverStore,
                 ) as T
             }
             throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")

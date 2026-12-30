@@ -6,9 +6,11 @@ import com.mychen.learnharness.account.KeystoreTokenStore
 import com.mychen.learnharness.account.PrefsSyncMetaStore
 import com.mychen.learnharness.account.SupabaseConfig
 import com.mychen.learnharness.data.store.LearnRepository
+import com.mychen.learnharness.data.store.DiscoverStore
 import com.mychen.learnharness.data.store.ProStore
 import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.data.store.SharedPreferencesProStore
+import com.mychen.learnharness.data.store.SharedPreferencesDiscoverStore
 import com.mychen.learnharness.data.store.SharedPreferencesSettingsStorage
 import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.network.ChatService
@@ -38,6 +40,9 @@ class AppContainer(context: Context) {
 
     /** 理阶 Pro 的本机凭证与回退快照（独立 prefs，不参与设置/账号同步与 API Key 保险库）。 */
     val proStore: ProStore = SharedPreferencesProStore(appContext)
+
+    /** 「发现」收藏 / 个人发布（独立 prefs，仅本机，不参与账号同步）。 */
+    val discoverStore: DiscoverStore = SharedPreferencesDiscoverStore(appContext)
 
     /**
      * 复习数据（`filesDir/learnharness-data/review/state.json`）：进程内共享实例，

@@ -39,6 +39,7 @@ class MainActivity : ComponentActivity() {
             reviewNotifier = app.container.reviewNotifier,
             freeTierSupabaseUrl = SupabaseConfig.fromBuildConfig().url,
             proStore = app.container.proStore,
+            discoverStore = app.container.discoverStore,
         )
     }
 

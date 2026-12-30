@@ -18,6 +18,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Edit
@@ -34,6 +35,8 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalDrawerSheet
 import androidx.compose.material3.ModalNavigationDrawer
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationDrawerItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarDuration
@@ -57,12 +60,15 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProTier
+import com.mychen.learnharness.domain.discover.DiscoverCard
+import com.mychen.learnharness.domain.discover.DiscoverCatalog
 import com.mychen.learnharness.ui.components.QuizOverrideDraft
 import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
 import com.mychen.learnharness.ui.components.errors
@@ -70,7 +76,9 @@ import com.mychen.learnharness.ui.components.isEmptyOverride
 import com.mychen.learnharness.ui.components.learningOverrides
 import com.mychen.learnharness.ui.screens.AccountScreen
 import com.mychen.learnharness.ui.screens.ChatScreen
+import com.mychen.learnharness.ui.screens.DiscoverScreen
 import com.mychen.learnharness.ui.screens.HistoryScreen
+import com.mychen.learnharness.ui.screens.KnowledgeMapScreen
 import com.mychen.learnharness.ui.screens.LandingScreen
 import com.mychen.learnharness.ui.screens.LearningOptionsDialog
 import com.mychen.learnharness.ui.screens.NotesScreen
@@ -84,7 +92,9 @@ import kotlinx.coroutines.launch
 
 /** 主页面（均从隐藏菜单进入；不再有底部导航）。 */
 enum class MainTab(val label: String, val icon: ImageVector) {
-    HOME("新的学习", Icons.Default.Home),
+    DISCOVER("发现", Icons.Default.Home),
+    MAP("云图", Icons.Default.Star),
+    CHAT("对话", Icons.AutoMirrored.Filled.Send),
     HISTORY("历史对话", Icons.Default.List),
     NOTES("知识要点", Icons.Default.Star),
     REVIEW("复习", Icons.Default.DateRange),
@@ -92,7 +102,7 @@ enum class MainTab(val label: String, val icon: ImageVector) {
     ;
 
     companion object {
-        fun fromName(name: String?): MainTab = entries.firstOrNull { it.name == name } ?: HOME
+        fun fromName(name: String?): MainTab = entries.firstOrNull { it.name == name } ?: DISCOVER
     }
 }
 
@@ -122,10 +132,12 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     val cloudConversations by viewModel.cloudConversations.collectAsStateWithLifecycle()
     val review by viewModel.review.collectAsStateWithLifecycle()
     val openReview by viewModel.openReview.collectAsStateWithLifecycle()
+    val discover by viewModel.discover.collectAsStateWithLifecycle()
+    val context = LocalContext.current
 
-    var currentTabName by rememberSaveable { mutableStateOf(MainTab.HOME.name) }
+    var currentTabName by rememberSaveable { mutableStateOf(MainTab.DISCOVER.name) }
     var openSessionId by rememberSaveable { mutableStateOf<String?>(null) }
-    var chatReturnTabName by rememberSaveable { mutableStateOf(MainTab.HOME.name) }
+    var chatReturnTabName by rememberSaveable { mutableStateOf(MainTab.CHAT.name) }
     var showAccount by rememberSaveable { mutableStateOf(false) }
     var showPractice by rememberSaveable { mutableStateOf(false) }
     var showLearningOptions by rememberSaveable { mutableStateOf(false) }
@@ -261,7 +273,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
             goalSetup = true,
         )
         return if (id != null) {
-            chatReturnTabName = MainTab.HOME.name
+            chatReturnTabName = MainTab.CHAT.name
             openSessionId = id
             learningDraft = QuizOverrideDraft.EMPTY
             true
@@ -280,15 +292,19 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
         val id = viewModel.startPractice(topic, noteIds, overrides)
         return if (id != null) {
             showPractice = false
-            currentTabName = MainTab.HOME.name
-            openSession(id, MainTab.HOME)
+            currentTabName = MainTab.CHAT.name
+            openSession(id, MainTab.CHAT)
             true
         } else {
             false
         }
     }
 
-    fun startReview(itemId: String, overrides: com.mychen.learnharness.review.StudyOverrides?): Boolean {
+    fun startReview(
+        itemId: String,
+        overrides: com.mychen.learnharness.review.StudyOverrides?,
+        returnTab: MainTab = MainTab.REVIEW,
+    ): Boolean {
         if (!configured) {
             viewModel.notifyUser("请先配置模型服务：在「设置」填写 Base URL、模型名与 API Key 并保存")
             currentTabName = MainTab.SETTINGS.name
@@ -296,7 +312,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
         }
         val id = viewModel.startReview(itemId, overrides)
         return if (id != null) {
-            openSession(id, MainTab.REVIEW)
+            openSession(id, returnTab)
             true
         } else {
             false
@@ -320,13 +336,15 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                     usingFreeTier = usingFreeTier,
                     usingProTier = usingProTier,
                     currentModel = settings.model,
-                    onNewLearning = { goToTab(MainTab.HOME) },
+                    onDiscover = { goToTab(MainTab.DISCOVER) },
+                    onMap = { goToTab(MainTab.MAP) },
+                    onChat = { goToTab(MainTab.CHAT) },
                     onHistory = { goToTab(MainTab.HISTORY) },
                     onNotes = { goToTab(MainTab.NOTES) },
                     onReview = { goToTab(MainTab.REVIEW) },
                     onPractice = {
                         closeChat()
-                        currentTabName = MainTab.HOME.name
+                        currentTabName = MainTab.CHAT.name
                         showLearningOptions = false
                         showPractice = true
                         scope.launch { drawerState.close() }
@@ -342,13 +360,13 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     ) {
         Box(modifier = Modifier.fillMaxSize()) {
             val drawerOpen = drawerState.isOpen
-            val canBack = drawerOpen || openSessionId != null || showPractice || currentTab != MainTab.HOME
+            val canBack = drawerOpen || openSessionId != null || showPractice || currentTab != MainTab.DISCOVER
             BackHandler(enabled = canBack) {
                 when {
                     drawerOpen -> scope.launch { drawerState.close() }
                     openSessionId != null -> returnFromChat()
                     showPractice -> showPractice = false
-                    else -> currentTabName = MainTab.HOME.name
+                    else -> currentTabName = MainTab.DISCOVER.name
                 }
             }
 
@@ -407,16 +425,49 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                     modifier = Modifier.imePadding(),
                 )
             } else {
+                val isPrimary = currentTab == MainTab.DISCOVER || currentTab == MainTab.MAP || currentTab == MainTab.CHAT
                 Scaffold(
                     modifier = Modifier.fillMaxSize().imePadding(),
                     contentWindowInsets = WindowInsets(0, 0, 0, 0),
                     snackbarHost = { SnackbarHost(snackbarHostState) },
                     containerColor = MaterialTheme.colorScheme.background,
+                    bottomBar = {
+                        if (isPrimary) {
+                            PrimaryNavBar(current = currentTab, onSelect = { goToTab(it) })
+                        }
+                    },
                 ) { innerPadding ->
                     Box(modifier = Modifier.fillMaxSize().padding(innerPadding)) {
                         stateHolder.SaveableStateProvider(currentTab.name) {
                             when (currentTab) {
-                                MainTab.HOME -> LandingScreen(
+                                MainTab.DISCOVER -> DiscoverScreen(
+                                    cards = DiscoverCatalog.cards,
+                                    favoriteIds = discover.favorites,
+                                    publishedIds = discover.published,
+                                    sessions = sessions,
+                                    notes = notes,
+                                    review = review,
+                                    difficulty = review.settings.quiz.difficulty,
+                                    onToggleFavorite = { viewModel.toggleDiscoverFavorite(it) },
+                                    onPublish = { card ->
+                                        viewModel.publishDiscoverCard(card.id)
+                                        if (!shareDiscoverCard(context, card)) {
+                                            viewModel.notifyUser("未找到可用的分享应用")
+                                        }
+                                    },
+                                    onOpenMenu = { scope.launch { drawerState.open() } },
+                                )
+
+                                MainTab.MAP -> KnowledgeMapScreen(
+                                    notes = notes,
+                                    review = review,
+                                    onOpenMenu = { scope.launch { drawerState.open() } },
+                                    onStartReview = { itemId -> startReview(itemId, null, MainTab.MAP) },
+                                    onOpenNotes = { goToTab(MainTab.NOTES) },
+                                    onStartLearning = { goToTab(MainTab.CHAT) },
+                                )
+
+                                MainTab.CHAT -> LandingScreen(
                                     configured = configured,
                                     usingFreeTier = usingFreeTier,
                                     usingProTier = usingProTier,
@@ -432,7 +483,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                     onOpenSession = { id -> openSession(id, MainTab.HISTORY) },
                                     onDeleteSession = { viewModel.deleteSession(it) },
                                     onOpenMenu = { scope.launch { drawerState.open() } },
-                                    onNewLearning = { goToTab(MainTab.HOME) },
+                                    onNewLearning = { goToTab(MainTab.CHAT) },
                                 )
 
                                 MainTab.NOTES -> NotesScreen(
@@ -530,6 +581,25 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
 }
 
 @Composable
+private fun PrimaryNavBar(current: MainTab, onSelect: (MainTab) -> Unit) {
+    val tabs = listOf(MainTab.DISCOVER, MainTab.MAP, MainTab.CHAT)
+    NavigationBar(
+        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+        tonalElevation = 0.dp,
+    ) {
+        tabs.forEach { tab ->
+            NavigationBarItem(
+                selected = current == tab,
+                onClick = { onSelect(tab) },
+                icon = { Icon(tab.icon, contentDescription = null) },
+                label = { Text(tab.label) },
+                modifier = Modifier.testTag("primary_tab_${tab.name.lowercase()}"),
+            )
+        }
+    }
+}
+
+@Composable
 private fun DrawerContent(
     currentTab: MainTab,
     hasOpenSession: Boolean,
@@ -538,7 +608,9 @@ private fun DrawerContent(
     usingFreeTier: Boolean,
     usingProTier: Boolean,
     currentModel: String,
-    onNewLearning: () -> Unit,
+    onDiscover: () -> Unit,
+    onMap: () -> Unit,
+    onChat: () -> Unit,
     onHistory: () -> Unit,
     onNotes: () -> Unit,
     onReview: () -> Unit,
@@ -598,11 +670,25 @@ private fun DrawerContent(
                 .padding(top = 8.dp),
         ) {
             DrawerItem(
-                label = "新的学习",
-                icon = Icons.Default.Edit,
-                selected = !showPractice && !hasOpenSession && currentTab == MainTab.HOME,
-                tag = "drawer_new_learning",
-                onClick = onNewLearning,
+                label = "发现",
+                icon = Icons.Default.Home,
+                selected = !showPractice && !hasOpenSession && currentTab == MainTab.DISCOVER,
+                tag = "drawer_discover",
+                onClick = onDiscover,
+            )
+            DrawerItem(
+                label = "云图",
+                icon = Icons.Default.Star,
+                selected = !showPractice && !hasOpenSession && currentTab == MainTab.MAP,
+                tag = "drawer_map",
+                onClick = onMap,
+            )
+            DrawerItem(
+                label = "对话",
+                icon = Icons.AutoMirrored.Filled.Send,
+                selected = !showPractice && !hasOpenSession && currentTab == MainTab.CHAT,
+                tag = "drawer_chat",
+                onClick = onChat,
             )
             DrawerItem(
                 label = "历史对话",

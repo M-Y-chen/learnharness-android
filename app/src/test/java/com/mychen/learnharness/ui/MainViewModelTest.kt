@@ -2,6 +2,7 @@ package com.mychen.learnharness.ui
 
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.data.model.NotePointInput
+import com.mychen.learnharness.data.store.InMemoryDiscoverStore
 import com.mychen.learnharness.data.store.LearnRepository
 import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.domain.ProviderPreset
@@ -316,6 +317,52 @@ class MainViewModelTest {
         assertEquals("", next.apiKey)
         // 设置已持久化：重新读取存储仍是免费体验。
         assertTrue(FreeTier.isFree(storage.load()))
+    }
+
+    @Test
+    fun `discover favorites and published persist locally and clear with all data`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        val store = InMemoryDiscoverStore()
+        fun newVm() = MainViewModel(
+            repository = repository,
+            settingsStorage = storage,
+            chatService = chat,
+            ioDispatcher = dispatcher,
+            clock = { now },
+            idGenerator = { "discover-${++idCounter}" },
+            streamPersistIntervalMs = 0L,
+            discoverStore = store,
+        )
+        val vm = newVm()
+        advanceUntilIdle()
+
+        vm.toggleDiscoverFavorite("math-bayes")
+        vm.publishDiscoverCard("math-bayes")
+        advanceUntilIdle()
+        assertTrue("math-bayes" in vm.discover.value.favorites)
+        assertTrue("math-bayes" in vm.discover.value.published)
+        assertTrue("math-bayes" in store.favorites())
+        assertTrue("math-bayes" in store.published())
+
+        // 新的 ViewModel（模拟重启）从同一个本机 store 恢复收藏/发布。
+        val vm2 = newVm()
+        advanceUntilIdle()
+        assertTrue("math-bayes" in vm2.discover.value.favorites)
+        assertTrue("math-bayes" in vm2.discover.value.published)
+
+        // 收藏可取消；发布幂等。
+        vm2.toggleDiscoverFavorite("math-bayes")
+        vm2.publishDiscoverCard("math-bayes")
+        advanceUntilIdle()
+        assertEquals(emptySet<String>(), vm2.discover.value.favorites)
+        assertEquals(setOf("math-bayes"), vm2.discover.value.published)
+
+        // 清空本地数据一并清除发现页本机状态。
+        vm2.clearAllData()
+        advanceUntilIdle()
+        assertEquals(DiscoverUiState(), vm2.discover.value)
+        assertTrue(store.favorites().isEmpty())
+        assertTrue(store.published().isEmpty())
     }
 
     // -----------------------------------------------------------------------

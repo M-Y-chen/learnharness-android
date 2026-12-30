@@ -23,11 +23,11 @@ import org.robolectric.android.controller.ActivityController
 import org.robolectric.annotation.Config
 
 /**
- * 通知点击打开复习 + 隐藏抽屉导航：真实 MainActivity + LearnHarnessApp + MainViewModel（Robolectric 集成）。
- * 验证冷启动 extra、onNewIntent、消费 extra、抽屉进入复习/历史/新的学习，以及不再存在底部导航。
+ * 通知点击打开复习 + 根导航集成：真实 MainActivity + LearnHarnessApp + MainViewModel（Robolectric）。
+ * 验证冷启动 extra、onNewIntent、消费 extra；发现/云图/对话三主入口；隐藏抽屉进入历史/复习/设置等。
  *
- * 说明：这里用 `Robolectric.buildActivity` 而非 `ActivityScenario`（在 Robolectric 下 ActivityScenario
- * 的 onNewIntent 后再 close 会等待销毁回调而死锁）；ActivityController 的生命周期推进是同步的，更稳定。
+ * 说明：用 `Robolectric.buildActivity` 而非 `ActivityScenario`（在 Robolectric 下 ActivityScenario
+ * 的 onNewIntent 后再 close 会等待销毁回调而死锁）；ActivityController 的生命周期推进同步，更稳定。
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
@@ -54,12 +54,28 @@ class ReviewNavigationTest {
         return c.setup().get()
     }
 
+    private fun waitForDiscover() {
+        composeRule.waitUntil(timeoutMillis = 20_000) {
+            composeRule.onAllNodesWithTag("discover_open_menu").fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_filter_recommend").assertExists()
+    }
+
     private fun waitForLanding() {
         composeRule.waitUntil(timeoutMillis = 20_000) {
             composeRule.onAllNodesWithTag("landing_heading").fetchSemanticsNodes().isNotEmpty()
         }
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("landing_heading").assertExists()
+    }
+
+    private fun waitForMap() {
+        composeRule.waitUntil(timeoutMillis = 20_000) {
+            composeRule.onAllNodesWithTag("map_summary").fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("map_summary").assertExists()
     }
 
     private fun waitForReview() {
@@ -76,16 +92,23 @@ class ReviewNavigationTest {
         composeRule.waitForIdle()
         composeRule.mainClock.advanceTimeBy(600)
         composeRule.waitForIdle()
-        composeRule.onNodeWithTag("drawer_new_learning").assertIsDisplayed()
+        composeRule.onNodeWithTag("drawer_discover").assertIsDisplayed()
     }
 
-    private fun openReviewFromDrawer() {
-        openDrawerFrom("landing_open_menu")
+    private fun openReviewFromDrawer(menuTag: String = "discover_open_menu") {
+        openDrawerFrom(menuTag)
         composeRule.onNodeWithTag("drawer_review").performClick()
         composeRule.waitForIdle()
         composeRule.mainClock.advanceTimeBy(600)
         composeRule.waitForIdle()
         waitForReview()
+    }
+
+    private fun clickPrimary(tag: String) {
+        composeRule.onNodeWithTag(tag).performClick()
+        composeRule.waitForIdle()
+        composeRule.mainClock.advanceTimeBy(300)
+        composeRule.waitForIdle()
     }
 
     @Test
@@ -97,6 +120,8 @@ class ReviewNavigationTest {
         val activity = launch(intent)
         waitForReview()
         composeRule.onNodeWithTag("review_open_menu").assertExists()
+        // 次级页不显示三主入口底栏
+        composeRule.onNodeWithTag("primary_tab_discover").assertDoesNotExist()
         assertFalse(
             "open_review extra 应被消费，避免重建重复跳转",
             activity.intent.hasExtra(MainActivity.EXTRA_OPEN_REVIEW),
@@ -105,10 +130,10 @@ class ReviewNavigationTest {
     }
 
     @Test
-    fun `onNewIntent while running switches from landing to review`() {
+    fun `onNewIntent while running switches from discovery to review`() {
         val app = ApplicationProvider.getApplicationContext<Application>()
         val activity = launch()
-        waitForLanding()
+        waitForDiscover()
         composeRule.onNodeWithTag("review_list").assertDoesNotExist()
 
         // 模拟通知点击（Manifest singleTop → 系统回调 onNewIntent）
@@ -129,7 +154,7 @@ class ReviewNavigationTest {
     fun `onNewIntent while review settings page is open returns to review root`() {
         val app = ApplicationProvider.getApplicationContext<Application>()
         val activity = launch()
-        waitForLanding()
+        waitForDiscover()
 
         openReviewFromDrawer()
         composeRule.onNodeWithTag("review_list")
@@ -139,7 +164,7 @@ class ReviewNavigationTest {
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("review_settings_back").assertExists()
 
-        // 模拟通知点击（已在复习 tab 的设置子页；仅切 tab 不会关闭子页）
+        // 模拟通知点击（已在复习设置子页；仅切 tab 不会关闭子页）
         val newIntent = Intent(app, MainActivity::class.java)
             .putExtra(MainActivity.EXTRA_OPEN_REVIEW, true)
         controller?.newIntent(newIntent)
@@ -151,17 +176,40 @@ class ReviewNavigationTest {
     }
 
     @Test
-    fun `hidden drawer exposes every destination and replaces bottom navigation`() {
+    fun `discovery is home with three primary entries and secondary destinations stay in drawer`() {
         launch()
-        waitForLanding()
+        waitForDiscover()
 
-        // 不再有底部导航；入口页只有对话与左上角菜单。
+        // 启动落在发现：三主入口底栏存在；旧的四个底栏 tab 不存在。
+        composeRule.onNodeWithTag("primary_tab_discover").assertIsDisplayed()
+        composeRule.onNodeWithTag("primary_tab_map").assertIsDisplayed()
+        composeRule.onNodeWithTag("primary_tab_chat").assertIsDisplayed()
         composeRule.onNodeWithTag("tab_home").assertDoesNotExist()
         composeRule.onNodeWithTag("tab_notes").assertDoesNotExist()
         composeRule.onNodeWithTag("tab_review").assertDoesNotExist()
         composeRule.onNodeWithTag("tab_settings").assertDoesNotExist()
 
-        openDrawerFrom("landing_open_menu")
+        // 对话：只有对话框的新学习入口，仍保留三主入口底栏。
+        clickPrimary("primary_tab_chat")
+        waitForLanding()
+        composeRule.onNodeWithTag("primary_tab_chat").assertIsDisplayed()
+        composeRule.onNodeWithTag("primary_tab_discover").assertIsDisplayed()
+
+        // 云图：测试数据为空时显示空状态。
+        clickPrimary("primary_tab_map")
+        waitForMap()
+        composeRule.onNodeWithTag("map_empty_start").assertExists()
+        composeRule.onNodeWithTag("primary_tab_map").assertIsDisplayed()
+
+        // 回到发现。
+        clickPrimary("primary_tab_discover")
+        waitForDiscover()
+
+        // 隐藏抽屉：完整入口 + 底部当前老师。
+        openDrawerFrom("discover_open_menu")
+        composeRule.onNodeWithTag("drawer_discover").assertIsDisplayed()
+        composeRule.onNodeWithTag("drawer_map").assertIsDisplayed()
+        composeRule.onNodeWithTag("drawer_chat").assertIsDisplayed()
         composeRule.onNodeWithTag("drawer_history").assertIsDisplayed()
         composeRule.onNodeWithTag("drawer_notes").assertIsDisplayed()
         composeRule.onNodeWithTag("drawer_review").assertIsDisplayed()
@@ -170,7 +218,7 @@ class ReviewNavigationTest {
         composeRule.onNodeWithTag("drawer_settings").assertIsDisplayed()
         composeRule.onNodeWithTag("drawer_plan_hint").assertExists()
 
-        // 进入复习：顶栏变成菜单按钮；通知点击所依赖的复习页仍完整可用。
+        // 进入复习：次级页不显示三主入口底栏，仍可用左上菜单。
         composeRule.onNodeWithTag("drawer_review").performClick()
         composeRule.waitForIdle()
         composeRule.mainClock.advanceTimeBy(600)
@@ -181,10 +229,11 @@ class ReviewNavigationTest {
         composeRule.onNodeWithTag("review_list").performScrollToNode(hasTestTag("review_stat_today"))
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("review_stat_today").assertTextEquals("0")
+        composeRule.onNodeWithTag("primary_tab_discover").assertDoesNotExist()
 
-        // 从复习页菜单回到「新的学习」，恢复只有对话框的入口。
+        // 从复习页抽屉回到对话入口，再回到发现。
         openDrawerFrom("review_open_menu")
-        composeRule.onNodeWithTag("drawer_new_learning").performClick()
+        composeRule.onNodeWithTag("drawer_chat").performClick()
         composeRule.waitForIdle()
         composeRule.mainClock.advanceTimeBy(600)
         composeRule.waitForIdle()
@@ -193,11 +242,11 @@ class ReviewNavigationTest {
     }
 
     @Test
-    fun `history is reachable from drawer and new learning returns to landing`() {
+    fun `history is reachable from drawer and returns to chat entry`() {
         launch()
-        waitForLanding()
+        waitForDiscover()
 
-        openDrawerFrom("landing_open_menu")
+        openDrawerFrom("discover_open_menu")
         composeRule.onNodeWithTag("drawer_history").performClick()
         composeRule.waitForIdle()
         composeRule.mainClock.advanceTimeBy(600)
@@ -210,7 +259,7 @@ class ReviewNavigationTest {
         composeRule.onNodeWithTag("history_new_learning").assertExists()
 
         openDrawerFrom("history_open_menu")
-        composeRule.onNodeWithTag("drawer_new_learning").performClick()
+        composeRule.onNodeWithTag("drawer_chat").performClick()
         composeRule.waitForIdle()
         composeRule.mainClock.advanceTimeBy(600)
         composeRule.waitForIdle()
