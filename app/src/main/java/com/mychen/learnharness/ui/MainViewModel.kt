@@ -616,7 +616,14 @@ class MainViewModel(
                 val context = buildDiscoverAiContext(direction.orEmpty())
                 val existingTitles = DiscoverCatalog.cards.map { it.title } +
                     discoverAiSnapshot.cards.map { it.title }
-                val request = DiscoverAi.buildRequest(context, existingTitles)
+                val baseRequest = DiscoverAi.buildRequest(context, existingTitles)
+                // 免费体验上游是智谱 GLM（默认开启思考模式）：发现卡生成显式关闭思考，
+                // 避免长时间只有思考、没有正文，最终被代理/网关超时切断。
+                val request = if (FreeTier.isFree(settings)) {
+                    baseRequest.copy(disableThinking = true)
+                } else {
+                    baseRequest
+                }
                 val content = StringBuilder()
                 var streamError: ApiError? = null
                 chatService.streamChat(settings, request).collect { event ->

@@ -139,8 +139,29 @@ class OpenAiClientTest {
         assertEquals("你好", messages[1].jsonObject["content"]!!.jsonPrimitive.content)
         assertEquals("assistant", messages[2].jsonObject["role"]!!.jsonPrimitive.content)
         assertEquals("继续", messages[3].jsonObject["content"]!!.jsonPrimitive.content)
+        assertNull("默认不发送 thinking 参数", body["thinking"])
         // API Key 只应出现在请求头，不能出现在请求体
         assertFalse("API key must not leak into the body", rawBody.contains("sk-test-key"))
+    }
+
+    @Test
+    fun `disableThinking sends glm thinking disabled without changing other fields`() = runBlocking {
+        enqueueSse("""{"choices":[{"delta":{"content":"思维已关"},"finish_reason":"stop"}]}""")
+
+        val request = promptRequest().copy(disableThinking = true)
+        val events = client().streamChat(settings(model = "glm-4.5-flash"), request).toList()
+
+        assertEquals(listOf("思维已关"), contentTexts(events))
+        val recorded = server.takeRequest()
+        val rawBody = recorded.body.readUtf8()
+        val body = json.parseToJsonElement(rawBody).jsonObject
+        assertEquals("glm-4.5-flash", body["model"]!!.jsonPrimitive.content)
+        assertEquals(true, body["stream"]!!.jsonPrimitive.content.toBoolean())
+        val thinking = body["thinking"]!!.jsonObject
+        assertEquals("disabled", thinking["type"]!!.jsonPrimitive.content)
+        val messages = body["messages"]!!.jsonArray
+        assertEquals(4, messages.size)
+        assertFalse(rawBody.contains("sk-test-key"))
     }
 
     @Test

@@ -100,7 +100,7 @@ class SettingsScreenTest {
 
         // 关于：显示名、版本、原创品牌/图标声明、非官方社区二创声明、本项目/上游源码、技术标识、AGPL 与隐私说明
         composeRule.onNodeWithText("理阶").assertExists()
-        composeRule.onNodeWithText("版本 1.9.0-preview（10）").performScrollTo().assertExists()
+        composeRule.onNodeWithText("版本 1.9.1-preview（11）").performScrollTo().assertExists()
         composeRule.onNodeWithText("非官方社区中文二创版", substring = true).assertExists()
         composeRule.onNodeWithText("LearnHarness（AGPL-3.0）", substring = true).assertExists()
         composeRule.onNodeWithText("与上游项目没有隶属关系，也未获得其背书", substring = true).assertExists()

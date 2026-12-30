@@ -192,6 +192,10 @@ class OpenAiClient(
         return buildJsonObject {
             put("model", model)
             put("stream", true)
+            if (request.disableThinking) {
+                // 智谱 GLM-4.5-Flash 默认开启思考模式；发现卡生成显式关闭，避免长时间无正文。
+                put("thinking", buildJsonObject { put("type", "disabled") })
+            }
             put("messages", messages)
         }.toString()
     }

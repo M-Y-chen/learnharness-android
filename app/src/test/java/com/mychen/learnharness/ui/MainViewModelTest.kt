@@ -419,6 +419,7 @@ class MainViewModelTest {
         assertEquals(1, chat.requests.size)
         assertTrue(chat.requests.single().systemPrompt.contains("只输出一个 JSON 对象"))
         assertTrue(chat.requests.single().messages.single().content.contains("（暂无）"))
+        assertFalse("自定义老师保持默认思考设置", chat.requests.single().disableThinking)
         assertEquals("白名单/当前老师被用于生成", "sk-test", chat.settingsUsed.single().apiKey)
 
         // 同一上下文、刚生成成功 → 再进入发现不重复请求（不因新增 AI 卡而循环）。
@@ -443,6 +444,35 @@ class MainViewModelTest {
         assertEquals("第二批次四", vm.discover.value.aiCards[3].title)
         assertEquals("云图延伸一", vm.discover.value.aiCards[4].title)
         assertEquals("旧批次也应保留", 8, store.aiSnapshot().cards.size)
+    }
+
+    @Test
+    fun `discover ai disables glm thinking for free tier requests`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        val freeSettings = ModelSettings(
+            provider = ProviderPreset.CUSTOM,
+            baseUrl = FreeTier.baseUrl("https://example.supabase.co", "a".repeat(32)),
+            model = FreeTier.MODEL,
+            apiKey = "",
+        )
+        val store = InMemoryDiscoverStore()
+        val vm = newDiscoverAiViewModel(store, InMemorySettingsStorage(freeSettings))
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ ->
+            flowOf(
+                StreamEvent.Content(aiResponse("免费卡一", "免费卡二", "免费卡三", "免费卡四")),
+                StreamEvent.Finished("stop"),
+            )
+        }
+
+        vm.generateDiscoverAi(null)
+        advanceUntilIdle()
+
+        assertEquals(4, store.aiSnapshot().cards.size)
+        val request = chat.requests.single()
+        assertTrue("免费体验（GLM）的发现请求必须显式关闭思考", request.disableThinking)
+        assertEquals("glm-4.5-flash", chat.settingsUsed.single().model)
+        assertTrue("免费体验请求也应带 JSON 转义约束", request.systemPrompt.contains("不要出现英文双引号"))
     }
 
     @Test

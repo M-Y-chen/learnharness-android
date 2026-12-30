@@ -18,9 +18,16 @@ data class ChatTurn(
     val content: String,
 )
 
+/**
+ * 一次模型请求。
+ *
+ * [disableThinking] 为 true 时在请求体发送 `thinking: {"type":"disabled"}`；目前仅免费体验
+ * （智谱 GLM-4.5-Flash）的 AI 发现卡生成使用。其他服务商不设置，保持其默认推理行为。
+ */
 data class PromptRequest(
     val systemPrompt: String,
     val messages: List<ChatTurn>,
+    val disableThinking: Boolean = false,
 )
 
 /**

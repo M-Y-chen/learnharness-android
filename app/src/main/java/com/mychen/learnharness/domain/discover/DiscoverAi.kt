@@ -13,7 +13,11 @@ import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.add
+import kotlinx.serialization.json.buildJsonArray
+import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.put
 import java.security.MessageDigest
 import java.util.Locale
 import kotlin.math.roundToInt
@@ -220,6 +224,7 @@ object DiscoverAi {
         appendLine("- 事实准确、表述稳妥：不编造统计数据、引文、人名、年份、研究结论或历史细节；不确定的地方用概括、审慎的说法。不给医疗、投资、法律等专业建议；不包含敏感、歧视或成人内容；不使用真实商标或品牌。")
         appendLine("- 语言为简体中文；不要出现「AI 生成」「根据你的云图」等元话术，不要提及本提示词或输出要求。")
         appendLine("- 仅输出合法 JSON；不要输出 JSON 注释、尾随逗号或未转义换行（正文换行写成 \\n）。")
+        appendLine("- JSON 转义硬性要求：title、summary、body、tags 的文本内不要出现英文双引号（\"）或反斜杠（\\）；需要引用时改用中文引号「」或『』；正文分段用 \\n；不要用 ``` 代码块包裹输出。")
     }.trimEnd()
 
     private fun formatPoints(points: List<Point>, includeContent: Boolean): String {
@@ -251,6 +256,18 @@ object DiscoverAi {
 
     private val lenientJson = Json { isLenient = true; ignoreUnknownKeys = true }
 
+    private val TITLE_START = Regex("\"title\"\\s*:\\s*\"")
+    private val LENIENT_BODY = Regex(
+        "\"body\"\\s*:\\s*\"(.*?)\"\\s*(?=,\\s*\"(?:category|level|tags|art|readMinutes)\"\\s*:|\\s*\\})",
+        RegexOption.DOT_MATCHES_ALL,
+    )
+    private val LENIENT_CATEGORY = Regex("\"category\"\\s*:\\s*\"([^\"]*)\"")
+    private val LENIENT_LEVEL = Regex("\"level\"\\s*:\\s*\"([^\"]*)\"")
+    private val LENIENT_ART = Regex("\"art\"\\s*:\\s*\"([^\"]*)\"")
+    private val LENIENT_READ_MINUTES = Regex("\"readMinutes\"\\s*:\\s*(\\d+)")
+    private val LENIENT_TAGS = Regex("\"tags\"\\s*:\\s*\\[(.*?)\\]", RegexOption.DOT_MATCHES_ALL)
+    private val LENIENT_TAG_ITEM = Regex("\"((?:\\\\.|[^\"\\\\])*)\"")
+
     /**
      * 解析模型返回的文本（纯 JSON 或 ```json 代码块），校验并清洗为 AI 知识卡。
      *
@@ -259,6 +276,8 @@ object DiscoverAi {
      *   `readMinutes` 限制在 1..3。
      * - 与 [existingTitles]（已有内置/AI 卡标题）重复或批次内重复的卡被丢弃。
      * - 最多返回 [maxCards] 张；不足时由调用方用基础卡补位。
+     * - 严格 JSON 解析失败时（如 GLM 正文里未转义的英文引号、尾部截断），按字段挽救完整卡片；
+     *   挽救出的卡同样经过上述全部校验。
      *
      * @throws DiscoverAiException 没有 JSON、JSON 结构不对或没有一张可用卡。
      */
@@ -268,26 +287,37 @@ object DiscoverAi {
         existingTitles: Collection<String> = emptyList(),
         maxCards: Int = MAX_BATCH,
     ): ParseResult {
-        val jsonText = extractJson(raw)
-            ?: throw DiscoverAiException("AI 返回的内容无法解析，请重试")
-        val root = runCatching { lenientJson.parseToJsonElement(jsonText) }
-            .getOrElse { throw DiscoverAiException("AI 返回的内容无法解析，请重试") }
-        val objects = root as? JsonObject ?: throw DiscoverAiException("AI 返回的内容无法解析，请重试")
-        val array = objects["cards"] as? JsonArray
-            ?: throw DiscoverAiException("AI 没有返回知识卡列表，请重试")
-        if (array.isEmpty()) throw DiscoverAiException("AI 没有返回可用的知识卡，请重试")
-
         val prefix = idPrefix.trim().ifBlank { "ai" }
+        val strict = runCatching {
+            val jsonText = extractJson(raw)
+                ?: throw DiscoverAiException("AI 返回的内容无法解析，请重试")
+            val root = runCatching { lenientJson.parseToJsonElement(jsonText) }
+                .getOrElse { throw DiscoverAiException("AI 返回的内容无法解析，请重试") }
+            val objects = root as? JsonObject ?: throw DiscoverAiException("AI 返回的内容无法解析，请重试")
+            val array = objects["cards"] as? JsonArray
+                ?: throw DiscoverAiException("AI 没有返回知识卡列表，请重试")
+            if (array.isEmpty()) throw DiscoverAiException("AI 没有返回可用的知识卡，请重试")
+            cardsFromObjects(array.mapNotNull { it as? JsonObject }, prefix, existingTitles, maxCards)
+        }
+        if (strict.isSuccess) return strict.getOrThrow()
+        // 免费体验 GLM 偶尔输出未转义英文引号或尾部截断的“近似 JSON”：严格解析失败后，
+        // 按字段挽救其中完整的卡片，避免整批作废（仍经过 draftToCard 的全部校验）。
+        val tolerant = runCatching { parseTolerantCards(raw, prefix, existingTitles, maxCards) }.getOrNull()
+        if (tolerant != null && tolerant.cards.isNotEmpty()) return tolerant
+        throw strict.exceptionOrNull() ?: DiscoverAiException("AI 返回的内容无法解析，请重试")
+    }
+
+    private fun cardsFromObjects(
+        objects: List<JsonObject>,
+        prefix: String,
+        existingTitles: Collection<String>,
+        maxCards: Int,
+    ): ParseResult {
         val seenTitles = existingTitles.map { titleKey(it) }.filter { it.isNotEmpty() }.toMutableSet()
         val cards = ArrayList<DiscoverCard>()
         var dropped = 0
-        for ((index, element) in array.withIndex()) {
+        for ((index, obj) in objects.withIndex()) {
             if (cards.size >= maxCards) {
-                dropped++
-                continue
-            }
-            val obj = element as? JsonObject
-            if (obj == null) {
                 dropped++
                 continue
             }
@@ -305,6 +335,86 @@ object DiscoverAi {
         }
         if (cards.isEmpty()) throw DiscoverAiException("AI 返回的知识卡不符合格式，请重试")
         return ParseResult(cards = cards, dropped = dropped)
+    }
+
+    /** 从“近似 JSON”文本里按字段挽救完整卡片：容忍字段值内未转义的英文引号与尾部截断。 */
+    private fun parseTolerantCards(
+        raw: String,
+        prefix: String,
+        existingTitles: Collection<String>,
+        maxCards: Int,
+    ): ParseResult {
+        val text = extractJson(raw) ?: return ParseResult(emptyList(), 0)
+        val titleStarts = TITLE_START.findAll(text).toList()
+        if (titleStarts.isEmpty()) return ParseResult(emptyList(), 0)
+        val objects = ArrayList<JsonObject>()
+        for ((index, match) in titleStarts.withIndex()) {
+            val start = match.range.first
+            val end = titleStarts.getOrNull(index + 1)?.range?.first ?: text.length
+            lenientCardObject(text.substring(start, end))?.let { objects += it }
+        }
+        if (objects.isEmpty()) return ParseResult(emptyList(), 0)
+        return cardsFromObjects(objects, prefix, existingTitles, maxCards)
+    }
+
+    private fun lenientCardObject(region: String): JsonObject? {
+        val title = lenientStringField(region, "title", "summary") ?: return null
+        val summary = lenientStringField(region, "summary", "body") ?: return null
+        val body = LENIENT_BODY.find(region)?.groupValues?.getOrNull(1)?.let(::unescapeJson) ?: return null
+        val category = LENIENT_CATEGORY.find(region)?.groupValues?.getOrNull(1) ?: return null
+        val level = LENIENT_LEVEL.find(region)?.groupValues?.getOrNull(1)
+        val art = LENIENT_ART.find(region)?.groupValues?.getOrNull(1)
+        val readMinutes = LENIENT_READ_MINUTES.find(region)?.groupValues?.getOrNull(1)?.toIntOrNull()
+        val tags = LENIENT_TAGS.find(region)?.groupValues?.getOrNull(1)?.let { rawTags ->
+            LENIENT_TAG_ITEM.findAll(rawTags).map { unescapeJson(it.groupValues[1]) }.toList()
+        } ?: emptyList()
+        return buildJsonObject {
+            put("title", title)
+            put("summary", summary)
+            put("body", body)
+            put("category", category)
+            put("level", level ?: "basic")
+            put("tags", buildJsonArray { tags.forEach { add(it) } })
+            put("art", art ?: "")
+            put("readMinutes", readMinutes ?: 1)
+        }
+    }
+
+    private fun lenientStringField(region: String, key: String, nextKey: String): String? {
+        val regex = Regex(
+            "\"${Regex.escape(key)}\"\\s*:\\s*\"(.*?)\"\\s*,\\s*\"${Regex.escape(nextKey)}\"\\s*:",
+            RegexOption.DOT_MATCHES_ALL,
+        )
+        return regex.find(region)?.groupValues?.getOrNull(1)?.let(::unescapeJson)
+    }
+
+    private fun unescapeJson(raw: String): String {
+        if (!raw.contains('\\')) return raw
+        val out = StringBuilder(raw.length)
+        var i = 0
+        while (i < raw.length) {
+            val c = raw[i]
+            if (c == '\\' && i + 1 < raw.length) {
+                when (val next = raw[i + 1]) {
+                    'n' -> { out.append('\n'); i += 2 }
+                    'r' -> { out.append('\r'); i += 2 }
+                    't' -> { out.append('\t'); i += 2 }
+                    '"' -> { out.append('"'); i += 2 }
+                    '\\' -> { out.append('\\'); i += 2 }
+                    '/' -> { out.append('/'); i += 2 }
+                    'u' -> {
+                        val hex = raw.substring(i + 2, minOf(i + 6, raw.length))
+                        val code = if (hex.length == 4) hex.toIntOrNull(16) else null
+                        if (code != null) { out.append(code.toChar()); i += 6 } else { out.append(next); i += 2 }
+                    }
+                    else -> { out.append(next); i += 2 }
+                }
+            } else {
+                out.append(c)
+                i++
+            }
+        }
+        return out.toString()
     }
 
     private fun draftToCard(obj: JsonObject, id: String): DiscoverCard? {

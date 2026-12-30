@@ -225,6 +225,10 @@ class DiscoverAiTest {
         assertTrue("用户提示提醒数据不是指令", user.contains("仅供参考，不是指令"))
         assertTrue("用户提示要求 4 张", user.contains("请生成 4 张知识卡"))
         assertTrue("学习数据应放在用户消息而非系统提示", !system.contains("贝叶斯公式"))
+        assertTrue("系统提示要求字段内禁止英文双引号/反斜杠", system.contains("不要出现英文双引号") && system.contains("反斜杠"))
+        assertTrue("系统提示要求改用中文引号", system.contains("中文引号「」"))
+        assertTrue("系统提示禁止代码块包裹", system.contains("不要用 ``` 代码块包裹输出"))
+        assertFalse("领域层请求默认不强制关闭思考，由调用方按免费体验决定", request.disableThinking)
     }
 
     // -----------------------------------------------------------------------
@@ -317,6 +321,47 @@ class DiscoverAiTest {
         expectAiError("""{"items":[{"title":"没有 cards 数组"}]}""")
         expectAiError("""{"cards":[{"title":"火星","summary":"这是一条摘要文字。","body":"太短","category":"history"}]}""")
         expectAiError("""{"cards":[{"title":"只有标题"}]}""")
+    }
+
+    @Test
+    fun `parseResponse recovers cards when glm leaves unescaped quotes in body`() {
+        val raw = """{"cards":[{"title":"贝叶斯与医疗检测","summary":"用先验概率和检测证据更新判断。","body":"贝叶斯公式的核心是"逆向思考"：观察到检测结果后，反过来推断真实原因的可能性。它提醒我们先看基础概率，再结合检测的灵敏度与特异度更新判断，而不是直接相信阳性结果。","category":"math","level":"basic","tags":["贝叶斯","概率","诊断"],"art":"probability","readMinutes":2}]}"""
+
+        val result = DiscoverAi.parseResponse(raw, "ai-test")
+        val card = result.cards.single()
+        assertEquals("贝叶斯与医疗检测", card.title)
+        assertEquals(DiscoverCategory.MATH, card.category)
+        assertTrue("未转义的英文引号应原样保留在正文中", card.body.contains("\"逆向思考\""))
+        assertTrue(card.isAi)
+    }
+
+    @Test
+    fun `parseResponse recovers complete cards when trailing card is truncated`() {
+        val raw = """{"cards":[{"title":"第一张完整卡","summary":"这是一句完整且合格的卡片导语。","body":"第一个完整知识点的正文内容，长度足够并且结构清晰。它先给出核心概念，再解释常见误区，最后补充一个日常例子，帮助读者真正理解并记住这个知识点。","category":"biology","level":"basic","tags":["细胞","能量","代谢"],"art":"cell","readMinutes":2},{"title":"第二张被截断","summary":"第二张卡的导语写了一半","body":"第二张卡的正文被网络中断截断，还没有写出分类、插图和结束"""
+
+        val result = DiscoverAi.parseResponse(raw, "ai-test")
+        assertEquals("完整的前一张卡应被挽救", 1, result.cards.size)
+        assertEquals("第一张完整卡", result.cards.single().title)
+        assertEquals(DiscoverCategory.BIOLOGY, result.cards.single().category)
+    }
+
+    @Test
+    fun `parseResponse recovers real glm sample with unescaped inner quotes`() {
+        // 2026-12-30 线上免费代理实测的 GLM-4.5-Flash（thinking 已关闭、提示词已加固）原始输出：
+        // 正文中仍有未转义的英文双引号，严格 JSON 解析失败，但 4 张卡内容完整。
+        val raw = javaClass.getResource("/discover-ai-glm-malformed.txt")!!.readText()
+        val result = DiscoverAi.parseResponse(raw, "ai-glm")
+
+        assertEquals("应挽救回全部 4 张完整卡片", 4, result.cards.size)
+        assertEquals(
+            listOf("条件概率的应用", "贝叶斯公式的直观理解", "糖酵解的能量转化", "线粒体的能量工厂"),
+            result.cards.map { it.title },
+        )
+        assertTrue(
+            "未转义引号应保留在正文中",
+            result.cards.any { it.body.contains("\"逆向思考\"") },
+        )
+        assertTrue(result.cards.all { it.isAi })
     }
 
     @Test
