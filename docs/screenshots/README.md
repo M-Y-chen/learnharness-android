@@ -1,15 +1,16 @@
-# 截图（v1.8.0-preview 起：理阶；含 1.6/1.7/历史 v1.1.0 / v1.2.0 截图）
+# 截图（v1.9.0-preview 起：理阶；含 1.8/1.6/1.7/历史 v1.1.0 / v1.2.0 截图）
 
 本目录放置 Android 16（API 36）模拟器上的界面截图，用于 README 展示：
 
-- **27–35（1.8.0-preview，2026-12-30）**：发现首页（2×2 四卡 + 三主入口）、卡片详情、发布分享面板、收藏/发布筛选、知识云图（已掌握 1 · 学习中 1 · 未开始 2）、知识点结构框图、已掌握节点详情、新抽屉。最终 1.8.0-preview APK；测试账号 B，真实 `deepseek-v4-pro`；本轮真实生成 4 条贝叶斯知识要点并完成两次复习（1 已掌握 / 1 学习中），收藏与发布测试卡为「细胞呼吸」。
+- **36–41（1.9.0-preview，2026-12-30）**：AI 推荐 12 张 AI 卡（1/3 页、AI 角标、方向/换一批）、首批 4 张 +「AI 已生成 4 张发现卡」、AI 卡详情（AI 生成徽标/正文）、详情底部（免责声明 + 移除这张 AI 卡）、方向弹窗、基础卡 32 张（1/8）。最终 1.9.0-preview APK；测试账号 B，真实 `deepseek-v4-pro`；本轮三次成功生成（手动换一批/方向/收藏变化后自动，共 12 张 AI 卡；收藏 2、发布 1）。
+- **27–35（1.8.0-preview，2026-12-30）**：发现首页（2×2 四卡 + 三主入口）、卡片详情、发布分享面板、收藏/发布筛选、知识云图（已掌握 1 · 学习中 1 · 未开始 2）、知识点结构框图、已掌握节点详情、新抽屉。最终 1.8.0-preview APK；测试账号 B，真实 `deepseek-v4-pro`；本轮真实生成 4 条贝叶斯知识要点并完成两次复习（1 已掌握 / 1 学习中），收藏与发布测试卡为「细胞呼吸」。（1.9 起发现默认页已改为 AI 推荐；27/28 的为你推荐与 32–35 云图/抽屉仍作为 1.8 历史记录。）
 - **17–23（1.6.0-preview，2026-12-30）**：对话优先入口、旧隐藏菜单、首轮目标确认、居中题卡、历史对话、本次学习选项、练习设置。测试账号 B，真实 `deepseek-v4-pro`，理阶 Pro；真实请求数据。其中 17/18 已在 1.7.0-preview 重拍；18 的旧抽屉（新的学习、7 项入口）已被 1.8 的 35 取代，保留作历史对照。
 - **24–26（1.7.0-preview，2026-12-30）**：设置首页的选择老师（初级教师/高级教师 + 高级设置入口）、高级设置（高级教师用量 + 自定义老师）、切到初级教师后的状态（高级教师权益保留，显示已开通）。
 - **01–16（历史）**：8 张 v1.1.0 既有界面（2026-12-28 重拍）+ 4 张 v1.2.0 复习/自评/通知界面（2026-12-29，测试账号 D + 本地 mock 模型）。这些是旧品牌/旧首页/旧底栏布局，仅作历史对照。
 
-1.5.0-preview 起临时启用显示名「理阶」与原创「阶光」图标；技术身份不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、`qingxue_*` 本机存储名、数据目录 `learnharness-data` 等。1.8.0-preview 的发现/云图/导航以 27–35 为准；1.7.0-preview 的设置分层以 24–26 为准；1.6.0-preview 的对话入口/题卡布局以 17–23 为准（18 为旧抽屉）。
+1.5.0-preview 起临时启用显示名「理阶」与原创「阶光」图标；技术身份不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、`qingxue_*` 本机存储名、数据目录 `learnharness-data` 等。1.9.0-preview 的 AI 推荐/基础卡/AI 卡详情以 36–41 为准；1.8.0-preview 的发现/云图/导航以 27–35 为准；1.7.0-preview 的设置分层以 24–26 为准；1.6.0-preview 的对话入口/题卡布局以 17–23 为准（18 为旧抽屉）。
 
-01–16 使用测试账号（`@example.com`）与测试数据：seed 的学习会话、桌面端 mock 会话、假 API Key 与复习 E2E 数据；17–26 使用测试账号 B 与真实 `deepseek-v4-pro` 请求/已有 Pro 数据；27–35 使用最终 1.8.0-preview APK、测试账号 B、本轮真实 Pro 请求与本地收藏/发布操作（测试卡「细胞呼吸」；本机 `qingxue_discover`）。真实账号邮箱在裁切时已隐去，不含真实 API Key、Supabase key、密码或同步口令。账号 A/B/C/D 与 `qx-*` 测试账号/邮箱仅作历史/测试数据，不作为产品名，也无需随显示名更改。
+01–16 使用测试账号（`@example.com`）与测试数据：seed 的学习会话、桌面端 mock 会话、假 API Key 与复习 E2E 数据；17–26 使用测试账号 B 与真实 `deepseek-v4-pro` 请求/已有 Pro 数据；27–35 使用最终 1.8.0-preview APK、测试账号 B、本轮真实 Pro 请求与本地收藏/发布操作（测试卡「细胞呼吸」；本机 `qingxue_discover`）；36–41 使用最终 1.9.0-preview APK、测试账号 B、真实 Pro 生成（手动换一批/方向/自动共 12 张 AI 卡；收藏 2 = 细胞呼吸 + 灵敏度与特异度、发布 1 = 细胞呼吸）。真实账号邮箱在裁切时已隐去，不含真实 API Key、Supabase key、密码或同步口令。账号 A/B/C/D 与 `qx-*` 测试账号/邮箱仅作历史/测试数据，不作为产品名，也无需随显示名更改。
 
 | 文件 | 内容 |
 | --- | --- |
@@ -32,6 +33,12 @@
 | `33-map-block.png` | 1.8.0-preview 知识点结构框图：树形方框；已掌握 · 稳定度 8.3 天 · 下次 2027-01-07；学习中 · 已复习 1 次 · 下次 2027-01-01；未开始 · 已加入复习计划 |
 | `34-map-detail-mastered.png` | 1.8.0-preview 贝叶斯公式节点详情：已掌握、来源安卓端知识、稳定度 8.3 天、已复习 1 次、最近自评轻松、下次 2027-01-07、掌握规则与正文、去复习/查看知识要点 |
 | `35-drawer.png` | 1.8.0-preview 抽屉：发现、云图、对话、历史对话、知识要点、复习、开始练习、本次学习选项、设置；底部「当前：高级教师」 |
+| `36-discover-ai-home.png` | 1.9.0-preview AI 推荐：12 张 AI 卡（1/3 页）、AI 角标、AI 根据云图生成 · 12 张、方向/换一批、收藏 2 / 发布 1 |
+| `37-discover-ai-first-batch.png` | 1.9.0-preview 首批 4 张 AI 卡（似然比/无氧呼吸/沉没成本/生成效应，4 个分类）+「AI 已生成 4 张发现卡」提示 |
+| `38-discover-ai-detail.png` | 1.9.0-preview AI 卡详情：AI 生成徽标、分类/难度/分钟、标题、导语、3 段正文、收藏与发布 |
+| `39-discover-ai-detail-note.png` | 1.9.0-preview AI 卡详情底部：红色免责声明、收藏/发布并分享、「移除这张 AI 卡」 |
+| `40-discover-ai-direction.png` | 1.9.0-preview 方向弹窗：上下文/额度说明、方向输入、已有 AI 卡提示、取消/生成 |
+| `41-discover-basic-cards.png` | 1.9.0-preview 基础卡：32 张内置卡（1/8），无 AI 角标；贝叶斯定理/波与频率/细胞呼吸/大数定律 |
 | `01-home.png` | 首页 · 学习表单（品牌「LearnHarness 非官方二创版」、参考要点开关、最近会话） |
 | `03-question-result.png` | 学习会话：进度条、已作答题卡（判分/解析）、学习计划与要点保存提示 |
 | `05-notes-library.png` | 知识要点库：来源分组、搜索、勾选练习 |
@@ -51,8 +58,10 @@
 
 1.8.0-preview 截图来源（同一目录，2026-12-30，Android 16 模拟器 + 最终 1.8.0-preview APK + 测试账号 B + 真实 `deepseek-v4-pro`）：`ui-1.8-final-discover.png`（27）、`ui-1.8-final-detail.png`（28）、`ui-1.8-final-share.png`（29）、`ui-1.8-final-favorites.png`（30）、`ui-1.8-final-published.png`（31）、`ui-1.8-final-map-cloud.png`（32）、`ui-1.8-final-map-block.png`（33）、`ui-1.8-final-map-detail.png`（34）、`ui-1.8-final-drawer.png`（35）；另有空态/笔记保存/自评对话框等过程证据 `ui-1.8-*.png`。发现/云图截图不含账号昵称；收藏与发布为本机测试操作（细胞呼吸），云图数据为本轮真实生成的 4 条贝叶斯知识要点与两次自评（轻松→已掌握、记得→学习中）。本轮 Pro 用量 5 → 10 请求（输入约 1.9 万 / 输出约 1.6 万 / 缓存 6,528，UI 四舍五入），详见 `docs/PREVIEW_1.8.0.md` §3.2。
 
+1.9.0-preview 截图来源（同一目录，2026-12-30，Android 16 模拟器 + 最终 1.9.0-preview APK + 测试账号 B + 真实 `deepseek-v4-pro`）：`ui-1.9-ai-home-12.png`（36）、`ui-1.9-ai-result.png`（37）、`ui-1.9-ai-detail.png`（38）、`ui-1.9-ai-detail-bottom.png`（39）、`ui-1.9-ai-direction-dialog.png`（40）、`ui-1.9-basic-cards.png`（41）；另有过程证据 `ui-1.9-ai-direction-typed.png`（方向输入后）、`ui-1.9-ai-auto.png`（收藏后自动生成）、`ui-1.9-ai-reentry.png`、`ui-1.9-usage-final.png`、本机数据副本 `discover-ai-debug/`。截图不含账号昵称/邮箱/密钥；发现/基础卡/AI 卡截图均取自本轮真实 Pro 生成；AI 推荐 12 张 = 手动换一批 4 + 方向 4 + 收藏变化后自动 4。本轮 Pro 用量 10 → 20 请求（输入约 1.9 → 3.0 万 / 输出约 1.6 → 5.2 万 / 缓存 6,528 → 约 1.1 万；含 2 次失败重试与 5 次直接诊断探针，UI 四舍五入），详见 `docs/PREVIEW_1.9.0.md` §3.2。
+
 当前截图来源（仓库外证据目录 `F:\Study\qingxue-work\`，2026-12-28 新品牌已签名构建 + 账号 C 真实数据）：`android-new-home-fixed.png`、`android-new-chat-fixed.png`、`android-new-notes-fixed.png`、`android-new-settings-voice2.png`、`android-new-vault.png`（裁切为 09/12）、`android-new-cloud-list.png`、`android-new-cloud-reader.png`。首轮旧显示名证据文件保留在 `F:\Study\qingxue-work\` 供追溯。新品牌重拍后以本目录同名文件为准。
 
 v1.2.0 截图来源（2026-12-29 Android 16 模拟器 + 账号 D + 本地 mock 模型，debug 测试构建）：`F:\Study\qingxue-work\review-feature\evidence\` 的 `android-review-overdue.png`、`android-review-completed-fixed.png`、`android-self-rating-dialog.png`、`android-notification-shade.png`（裁切为 16）；复习中心与自评截图含测试阶段产生的数据。系统通知截图仅保留应用通知卡片。
 
-尚未补拍的截图：登录/注册表单、录音/识别中状态、Vault 未设置/锁定/重设态、深色主题、实体真机截图；云图大节点（>8，网格布局）/桌面来源聚类/复习自评对话框未入仓库截图（自评对话框与云图空态过程图在仓库外 `ui-1.8-*.png`）；提醒设置/权限/ICS 分享界面未单独入图（实拍证据在仓库外 `review-feature/evidence/`）。真实 DeepSeek 云端 ASR 未调用（无测试 Key）。
+尚未补拍的截图：登录/注册表单、录音/识别中状态、Vault 未设置/锁定/重设态、深色主题、实体真机截图；云图大节点（>8，网格布局）/桌面来源聚类/复习自评对话框未入仓库截图（自评对话框与云图空态过程图在仓库外 `ui-1.8-*.png`）；AI 自动生成加载中/失败冷却/24 小时刷新/中文方向输入后状态未入仓库截图（部分过程图在仓库外 `ui-1.9-*.png`）；提醒设置/权限/ICS 分享界面未单独入图（实拍证据在仓库外 `review-feature/evidence/`）。真实 DeepSeek 云端 ASR 未调用（无测试 Key）。

@@ -59,7 +59,7 @@ class ReviewNavigationTest {
             composeRule.onAllNodesWithTag("discover_open_menu").fetchSemanticsNodes().isNotEmpty()
         }
         composeRule.waitForIdle()
-        composeRule.onNodeWithTag("discover_filter_recommend").assertExists()
+        composeRule.onNodeWithTag("discover_filter_ai").assertExists()
     }
 
     private fun waitForLanding() {

@@ -1,6 +1,7 @@
 package com.mychen.learnharness.ui.screens
 
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
+import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
@@ -10,6 +11,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeLeft
 import com.mychen.learnharness.domain.discover.DiscoverArt
@@ -49,6 +51,9 @@ class DiscoverScreenTest {
     private val favorites = mutableListOf<String>()
     private val published = mutableListOf<DiscoverCard>()
     private var menuClicks = 0
+    private val aiDirections = mutableListOf<String?>()
+    private val deletedAi = mutableListOf<String>()
+    private var autoGenerateCalls = 0
 
     private fun card(
         id: String,
@@ -67,21 +72,54 @@ class DiscoverScreenTest {
         art = art,
     )
 
+    private fun aiCard(
+        id: String,
+        title: String = "AI 知识卡-$id",
+        category: DiscoverCategory = DiscoverCategory.MATH,
+    ) = DiscoverCard(
+        id = id,
+        title = title,
+        summary = "AI 根据云图生成的导语，用来说明这张卡的主题。",
+        body = "AI 生成的正文第一段，用来验证详情展示。\n\n第二段正文，带 AI 标记与免责声明。",
+        category = category,
+        level = DiscoverLevel.BASIC,
+        tags = listOf("云图", "AI 推荐"),
+        art = DiscoverArt.PROBABILITY,
+        readMinutes = 1,
+        isAi = true,
+    )
+
     private fun setDiscover(
         cards: List<DiscoverCard> = fixture,
+        aiCards: List<DiscoverCard> = emptyList(),
         favoriteIds: Set<String> = emptySet(),
         publishedIds: Set<String> = emptySet(),
+        aiLoading: Boolean = false,
+        aiError: String? = null,
+        aiAvailable: Boolean = true,
+        autoReady: Boolean = true,
     ) {
         favorites.clear()
         published.clear()
+        aiDirections.clear()
+        deletedAi.clear()
+        autoGenerateCalls = 0
         composeRule.setContent {
             LearnHarnessTheme(darkTheme = false) {
                 DiscoverScreen(
                     cards = cards,
+                    aiCards = aiCards,
                     favoriteIds = favoriteIds,
                     publishedIds = publishedIds,
+                    aiLoading = aiLoading,
+                    aiError = aiError,
+                    aiAvailable = aiAvailable,
+                    autoReady = autoReady,
                     onToggleFavorite = { favorites += it },
                     onPublish = { published += it },
+                    onGenerateAi = { aiDirections += it },
+                    onDeleteAiCard = { deletedAi += it },
+                    onAutoGenerate = { autoGenerateCalls += 1 },
                     onOpenMenu = { menuClicks++ },
                 )
             }
@@ -108,9 +146,11 @@ class DiscoverScreenTest {
         assertTrue("卡片应完整落在页面内", bounds[3].bottom.value <= root.bottom.value + 1f)
 
         composeRule.onNodeWithText("发现").assertExists()
-        composeRule.onNodeWithTag("discover_filter_recommend").assertExists()
+        composeRule.onNodeWithTag("discover_filter_ai").assertExists()
+        composeRule.onNodeWithTag("discover_filter_basic").assertExists()
         composeRule.onNodeWithTag("discover_open_menu").performClick()
         composeRule.runOnIdle { assertEquals(1, menuClicks) }
+        composeRule.runOnIdle { assertEquals(1, autoGenerateCalls) }
     }
 
     @Test
@@ -167,7 +207,7 @@ class DiscoverScreenTest {
         composeRule.waitForIdle()
 
         composeRule.onNodeWithText("还没有收藏").assertExists()
-        composeRule.onNodeWithTag("discover_empty_recommend").performClick()
+        composeRule.onNodeWithTag("discover_empty_ai").performClick()
         composeRule.waitForIdle()
         // 返回推荐后显示的是推荐排序第一页的卡片，不保证固定为某一张。
         val firstId = DiscoverRecommender.rank(fixture).first().id
@@ -203,5 +243,119 @@ class DiscoverScreenTest {
         composeRule.onNodeWithTag("discover_pager").performTouchInput { swipeLeft() }
         composeRule.waitForIdle()
         composeRule.onNodeWithText("2 / 2").assertExists()
+    }
+
+    @Test
+    fun `ai recommendation is default and basic filter keeps built-in cards`() {
+        val ai = listOf(aiCard("ai-1", "AI 卡一"), aiCard("ai-2", "AI 卡二"))
+        val firstBuiltIn = DiscoverRecommender.rank(fixture).first().id
+        setDiscover(aiCards = ai)
+
+        composeRule.onNodeWithTag("discover_card_ai-1").assertExists()
+        composeRule.onNodeWithTag("discover_card_ai-2").assertExists()
+        composeRule.onNodeWithTag("discover_ai_badge_ai-1", useUnmergedTree = true).assertExists()
+        composeRule.onNodeWithTag("discover_ai_badge_ai-2", useUnmergedTree = true).assertExists()
+        composeRule.onNodeWithText("AI 根据云图生成 · 2 张 · 左右滑动看更多").assertExists()
+        // 不足 4 张的整数页用内置推荐卡补位；内置卡没有 AI 标记。
+        composeRule.onNodeWithTag("discover_card_$firstBuiltIn").assertExists()
+        composeRule.onNodeWithTag("discover_ai_badge_$firstBuiltIn", useUnmergedTree = true).assertDoesNotExist()
+
+        composeRule.onNodeWithTag("discover_ai_refresh").performClick()
+        composeRule.runOnIdle { assertEquals(listOf<String?>(null), aiDirections) }
+
+        composeRule.onNodeWithTag("discover_filter_basic").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithText("内置基础卡 8 张 · 按当前难度与最近学习排序").assertExists()
+        composeRule.onNodeWithTag("discover_card_ai-1").assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_card_ai-2").assertDoesNotExist()
+        composeRule.onNodeWithTag("discover_card_$firstBuiltIn").assertExists()
+    }
+
+    @Test
+    fun `ai direction dialog forwards the typed direction`() {
+        setDiscover(aiCards = listOf(aiCard("ai-1")))
+        composeRule.onNodeWithTag("discover_ai_direction").performClick()
+        composeRule.waitForIdle()
+
+        composeRule.onNodeWithTag("discover_ai_dialog").assertExists()
+        composeRule.onNodeWithTag("discover_ai_direction_input").performTextInput("概率应用")
+        composeRule.onNodeWithTag("discover_ai_generate").performClick()
+        composeRule.waitForIdle()
+
+        composeRule.runOnIdle { assertEquals(listOf<String?>("概率应用"), aiDirections) }
+        composeRule.onNodeWithTag("discover_ai_dialog").assertDoesNotExist()
+    }
+
+    @Test
+    fun `ai loading shows progress and disables refresh while fallback cards remain`() {
+        setDiscover(aiCards = emptyList(), aiLoading = true)
+        composeRule.onNodeWithText("AI 正在根据你的云图生成… 可先看基础卡").assertExists()
+        composeRule.onNodeWithTag("discover_ai_refresh").assertIsNotEnabled()
+        // 生成中仍可浏览内置卡。
+        composeRule.onNodeWithTag("discover_card_${DiscoverRecommender.rank(fixture).first().id}").assertExists()
+        composeRule.onNodeWithTag("discover_filter_basic").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_card_${DiscoverRecommender.rank(fixture).first().id}").assertExists()
+    }
+
+    @Test
+    fun `ai failure keeps fallback cards and shows the error in the dialog`() {
+        setDiscover(aiCards = emptyList(), aiError = "网络连接失败")
+        composeRule.onNodeWithText("AI 生成失败：网络连接失败 · 当前展示基础卡").assertExists()
+        composeRule.onNodeWithTag("discover_ai_direction").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_dialog_error").assertExists()
+        composeRule.onNodeWithText("上次失败：网络连接失败").assertExists()
+        composeRule.onNodeWithTag("discover_ai_dialog_cancel").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_dialog").assertDoesNotExist()
+    }
+
+    @Test
+    fun `unconfigured ai explains requirement and disables generation`() {
+        setDiscover(aiCards = emptyList(), aiAvailable = false)
+        composeRule.onNodeWithText("配置老师后，AI 会根据你的云图生成发现卡 · 当前展示基础卡").assertExists()
+        composeRule.onNodeWithTag("discover_ai_refresh").assertIsNotEnabled()
+        composeRule.onNodeWithTag("discover_ai_direction").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_ai_dialog_unavailable").assertExists()
+        composeRule.onNodeWithTag("discover_ai_generate").assertIsNotEnabled()
+        composeRule.onNodeWithTag("discover_ai_dialog_cancel").performClick()
+        composeRule.waitForIdle()
+    }
+
+    @Test
+    fun `ai card detail shows ai badge disclaimer and delete callback`() {
+        setDiscover(aiCards = listOf(aiCard("ai-1", "AI 概率卡")))
+        composeRule.onNodeWithTag("discover_card_ai-1").performClick()
+        composeRule.waitForIdle()
+
+        composeRule.onNodeWithTag("discover_detail_ai_badge").assertExists()
+        composeRule.onNodeWithTag("discover_detail_ai_note").assertExists()
+        composeRule.onNodeWithText("AI 生成内容仅供学习参考，可能有误；请以教材或可靠来源为准。").assertExists()
+        composeRule.onNodeWithTag("discover_detail_delete_ai").performClick()
+        composeRule.waitForIdle()
+
+        composeRule.runOnIdle { assertEquals(listOf("ai-1"), deletedAi) }
+        composeRule.onNodeWithTag("discover_detail").assertDoesNotExist()
+    }
+
+    @Test
+    fun `ai card can be favorited and shows in favorites filter`() {
+        setDiscover(aiCards = listOf(aiCard("ai-1")), favoriteIds = setOf("ai-1"))
+        composeRule.onNodeWithTag("discover_filter_favorites").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_card_ai-1").assertExists()
+        composeRule.onNodeWithTag("discover_ai_badge_ai-1", useUnmergedTree = true).assertExists()
+        composeRule.onNodeWithTag("discover_filter_basic").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("discover_card_ai-1").assertDoesNotExist()
+    }
+
+    @Test
+    fun `auto generation is not requested before data is ready`() {
+        setDiscover(autoReady = false)
+        composeRule.waitForIdle()
+        composeRule.runOnIdle { assertEquals(0, autoGenerateCalls) }
     }
 }

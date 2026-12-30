@@ -36,8 +36,10 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -68,6 +70,7 @@ import com.mychen.learnharness.R
 import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.data.model.Session
 import com.mychen.learnharness.domain.discover.DiscoverArt
+import com.mychen.learnharness.domain.discover.DiscoverAi
 import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCatalog
 import com.mychen.learnharness.domain.discover.DiscoverCategory
@@ -76,50 +79,72 @@ import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.review.ReviewUiState
 import com.mychen.learnharness.ui.components.EmptyState
 
-private const val FILTER_RECOMMEND = "recommend"
+private const val FILTER_AI = "ai"
+private const val FILTER_BASIC = "basic"
 private const val FILTER_FAVORITES = "favorites"
 private const val FILTER_PUBLISHED = "published"
 private const val CARDS_PER_PAGE = 4
 
 /**
- * 发现首页：每屏 4 张（2×2）原创图文知识卡，按当前难度与最近学习内容在本地排序。
+ * 发现首页：每屏 4 张（2×2）原创图文知识卡。
  *
- * - 「为你推荐」按 [DiscoverRecommender] 排序；左右滑动看下一屏。
- * - 可按分类、我的收藏、我的发布筛选。
+ * - 1.9.0-preview 起默认「AI 推荐」：优先展示 AI 根据知识云图生成的卡（[DiscoverCard.isAi]），
+ *   不足 4 张的整数页时用内置基础卡补位；还没有 AI 卡时回退为内置推荐，避免空白。
+ *   学习/云图/收藏发布变化或超过 24 小时，进入发现会由 ViewModel 自动生成一批；也可手动
+ *   「换一批」或填写一次性的「想探索的方向」。
+ * - 「基础卡」保留内置 32 张（按 [DiscoverRecommender] 在本机排序）；左右滑动看下一屏。
+ * - 可按分类、我的收藏、我的发布筛选（会同时覆盖 AI 卡与内置卡）。
  * - 收藏/发布均仅本机保存；发布同时打开系统分享（个人发布/分享，非公共社区）。
- * - 卡片详情以全屏对话框展示完整文字；无需网络。
+ * - 卡片详情以全屏对话框展示完整文字；AI 卡带「AI 生成」标记、免责声明与移除入口。
+ * - AI 只在生成时调用当前老师，展示/筛选/收藏均在本机完成；AI 卡只保存在本机，不改云图。
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DiscoverScreen(
     cards: List<DiscoverCard> = DiscoverCatalog.cards,
+    aiCards: List<DiscoverCard> = emptyList(),
     favoriteIds: Set<String> = emptySet(),
     publishedIds: Set<String> = emptySet(),
     sessions: List<Session> = emptyList(),
     notes: List<NotePoint> = emptyList(),
     review: ReviewUiState = ReviewUiState(),
     difficulty: Difficulty = Difficulty.ADAPTIVE,
+    aiLoading: Boolean = false,
+    aiError: String? = null,
+    aiAvailable: Boolean = true,
+    autoReady: Boolean = true,
     onToggleFavorite: (String) -> Unit = {},
     onPublish: (DiscoverCard) -> Unit = {},
+    onGenerateAi: (String?) -> Unit = {},
+    onDeleteAiCard: (String) -> Unit = {},
+    onAutoGenerate: () -> Unit = {},
     onOpenMenu: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
-    var filterKey by rememberSaveable { mutableStateOf(FILTER_RECOMMEND) }
+    var filterKey by rememberSaveable { mutableStateOf(FILTER_AI) }
     var selectedCardId by rememberSaveable { mutableStateOf<String?>(null) }
+    var showAiDialog by rememberSaveable { mutableStateOf(false) }
 
-    val ranked = remember(cards, sessions, notes, review, difficulty) {
+    LaunchedEffect(autoReady) {
+        if (autoReady) onAutoGenerate()
+    }
+
+    val rankedBuiltIn = remember(cards, sessions, notes, review, difficulty) {
         DiscoverRecommender.rank(
             cards = cards,
             context = DiscoverRecommender.contextFrom(sessions, notes, review, difficulty),
         )
     }
-    val filtered = remember(ranked, filterKey, favoriteIds, publishedIds) {
+    val aiFeed = remember(aiCards, rankedBuiltIn) { DiscoverAi.aiFeed(aiCards, rankedBuiltIn) }
+    val allCards = remember(aiCards, rankedBuiltIn) { aiCards + rankedBuiltIn }
+    val filtered = remember(filterKey, aiFeed, rankedBuiltIn, allCards, favoriteIds, publishedIds) {
         when (filterKey) {
-            FILTER_FAVORITES -> ranked.filter { it.id in favoriteIds }
-            FILTER_PUBLISHED -> ranked.filter { it.id in publishedIds }
-            FILTER_RECOMMEND -> ranked
-            else -> ranked.filter { it.category.id == filterKey }
+            FILTER_AI -> aiFeed
+            FILTER_BASIC -> rankedBuiltIn
+            FILTER_FAVORITES -> allCards.filter { it.id in favoriteIds }
+            FILTER_PUBLISHED -> allCards.filter { it.id in publishedIds }
+            else -> allCards.filter { it.category.id == filterKey }
         }
     }
     val pages = remember(filtered) { filtered.chunked(CARDS_PER_PAGE) }
@@ -127,7 +152,7 @@ fun DiscoverScreen(
     val pagerState = rememberPagerState(initialPage = 0, pageCount = { pageCount })
     LaunchedEffect(filterKey, pageCount) { if (pageCount > 0) pagerState.scrollToPage(0) }
 
-    val selectedCard = selectedCardId?.let { id -> cards.firstOrNull { it.id == id } }
+    val selectedCard = selectedCardId?.let { id -> allCards.firstOrNull { it.id == id } }
 
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
@@ -159,10 +184,16 @@ fun DiscoverScreen(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 DiscoverFilterChip(
-                    label = "为你推荐",
-                    selected = filterKey == FILTER_RECOMMEND,
-                    tag = "discover_filter_recommend",
-                    onClick = { filterKey = FILTER_RECOMMEND },
+                    label = "AI 推荐",
+                    selected = filterKey == FILTER_AI,
+                    tag = "discover_filter_ai",
+                    onClick = { filterKey = FILTER_AI },
+                )
+                DiscoverFilterChip(
+                    label = "基础卡",
+                    selected = filterKey == FILTER_BASIC,
+                    tag = "discover_filter_basic",
+                    onClick = { filterKey = FILTER_BASIC },
                 )
                 DiscoverFilterChip(
                     label = "收藏" + if (favoriteIds.isNotEmpty()) " ${favoriteIds.size}" else "",
@@ -192,7 +223,14 @@ fun DiscoverScreen(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(
-                    text = discoverFilterDescription(filterKey),
+                    text = discoverFilterDescription(
+                        filterKey = filterKey,
+                        aiAvailable = aiAvailable,
+                        aiLoading = aiLoading,
+                        aiError = aiError,
+                        aiCount = aiCards.size,
+                        builtInCount = cards.size,
+                    ),
                     style = MaterialTheme.typography.labelSmall,
                     color = colors.onSurfaceVariant,
                     modifier = Modifier.weight(1f).testTag("discover_filter_description"),
@@ -209,13 +247,34 @@ fun DiscoverScreen(
                     )
                 }
             }
+            if (filterKey == FILTER_AI) {
+                Spacer(Modifier.height(6.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    DiscoverActionChip(
+                        label = "想探索的方向",
+                        tag = "discover_ai_direction",
+                        enabled = true,
+                        onClick = { showAiDialog = true },
+                    )
+                    DiscoverActionChip(
+                        label = if (aiLoading) "生成中…" else "换一批",
+                        tag = "discover_ai_refresh",
+                        enabled = aiAvailable && !aiLoading,
+                        onClick = { onGenerateAi(null) },
+                    )
+                }
+            }
         }
 
         if (filtered.isEmpty()) {
             Box(modifier = Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) {
                 DiscoverEmptyFilter(
                     filterKey = filterKey,
-                    onShowRecommend = { filterKey = FILTER_RECOMMEND },
+                    onShowAi = { filterKey = FILTER_AI },
                 )
             }
         } else {
@@ -262,13 +321,44 @@ fun DiscoverScreen(
             isPublished = selectedCard.id in publishedIds,
             onToggleFavorite = { onToggleFavorite(selectedCard.id) },
             onPublish = { onPublish(selectedCard) },
+            onDeleteAi = { onDeleteAiCard(selectedCard.id) },
             onDismiss = { selectedCardId = null },
+        )
+    }
+
+    if (showAiDialog) {
+        DiscoverAiDialog(
+            aiAvailable = aiAvailable,
+            aiLoading = aiLoading,
+            aiError = aiError,
+            aiCardCount = aiCards.size,
+            onGenerate = { direction ->
+                onGenerateAi(direction)
+                showAiDialog = false
+            },
+            onDismiss = { showAiDialog = false },
         )
     }
 }
 
-private fun discoverFilterDescription(filterKey: String): String = when (filterKey) {
-    FILTER_RECOMMEND -> "按当前难度与最近学习内容推荐 · 左右滑动看下一屏"
+private fun discoverFilterDescription(
+    filterKey: String,
+    aiAvailable: Boolean,
+    aiLoading: Boolean,
+    aiError: String?,
+    aiCount: Int,
+    builtInCount: Int,
+): String = when (filterKey) {
+    FILTER_AI -> when {
+        !aiAvailable -> "配置老师后，AI 会根据你的云图生成发现卡 · 当前展示基础卡"
+        aiLoading && aiCount == 0 -> "AI 正在根据你的云图生成… 可先看基础卡"
+        aiLoading -> "AI 正在生成新一批… 可先看已有卡片"
+        !aiError.isNullOrBlank() && aiCount == 0 -> "AI 生成失败：$aiError · 当前展示基础卡"
+        !aiError.isNullOrBlank() -> "AI 生成失败：$aiError · 已保留原卡片"
+        aiCount > 0 -> "AI 根据云图生成 · $aiCount 张 · 左右滑动看更多"
+        else -> "AI 将根据你的云图生成 · 当前展示基础卡"
+    }
+    FILTER_BASIC -> "内置基础卡 $builtInCount 张 · 按当前难度与最近学习排序"
     FILTER_FAVORITES -> "我收藏的知识卡 · 仅保存在本机"
     FILTER_PUBLISHED -> "我发布的知识卡 · 本机记录 + 系统分享"
     else -> "分类 · ${DiscoverCategory.fromId(filterKey)?.label ?: "知识卡"}"
@@ -302,6 +392,34 @@ private fun DiscoverFilterChip(
     }
 }
 
+/** 发现页 AI 生成操作小按钮（想探索的方向 / 换一批），比筛选 chip 更紧凑。 */
+@Composable
+private fun DiscoverActionChip(
+    label: String,
+    tag: String,
+    enabled: Boolean,
+    onClick: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    Surface(
+        modifier = Modifier
+            .clip(RoundedCornerShape(10.dp))
+            .clickable(enabled = enabled, role = Role.Button, onClick = onClick)
+            .testTag(tag),
+        shape = RoundedCornerShape(10.dp),
+        color = if (enabled) colors.primaryContainer.copy(alpha = 0.72f) else colors.surfaceContainerLow,
+        contentColor = if (enabled) colors.onPrimaryContainer else colors.onSurfaceVariant.copy(alpha = 0.55f),
+    ) {
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelMedium,
+            fontWeight = FontWeight.Medium,
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
+            maxLines = 1,
+        )
+    }
+}
+
 @Composable
 private fun DiscoverGridCard(
     card: DiscoverCard,
@@ -323,13 +441,33 @@ private fun DiscoverGridCard(
         tonalElevation = 1.dp,
     ) {
         Column(modifier = Modifier.fillMaxSize()) {
-            DiscoverArtwork(
-                art = card.art,
+            Box(
                 modifier = Modifier
                     .fillMaxWidth()
                     .aspectRatio(1.38f)
                     .clip(RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp)),
-            )
+            ) {
+                DiscoverArtwork(art = card.art, modifier = Modifier.fillMaxSize())
+                if (card.isAi) {
+                    Surface(
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(8.dp)
+                            .testTag("discover_ai_badge_${card.id}"),
+                        shape = RoundedCornerShape(8.dp),
+                        color = colors.primary.copy(alpha = 0.94f),
+                        contentColor = colors.onPrimary,
+                        tonalElevation = 2.dp,
+                    ) {
+                        Text(
+                            text = "AI",
+                            style = MaterialTheme.typography.labelSmall,
+                            fontWeight = FontWeight.Bold,
+                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                        )
+                    }
+                }
+            }
             Column(
                 modifier = Modifier.fillMaxWidth().weight(1f).padding(start = 10.dp, end = 8.dp, top = 7.dp, bottom = 6.dp),
             ) {
@@ -403,17 +541,21 @@ private fun DiscoverGridCard(
 }
 
 @Composable
-private fun DiscoverEmptyFilter(filterKey: String, onShowRecommend: () -> Unit) {
+private fun DiscoverEmptyFilter(filterKey: String, onShowAi: () -> Unit) {
     val colors = MaterialTheme.colorScheme
     val title = when (filterKey) {
+        FILTER_AI -> "还没有 AI 知识卡"
+        FILTER_BASIC -> "暂无内置基础卡"
         FILTER_FAVORITES -> "还没有收藏"
         FILTER_PUBLISHED -> "还没有发布"
         else -> "这一类暂时没有知识卡"
     }
     val message = when (filterKey) {
+        FILTER_AI -> "可以点「换一批」让 AI 根据你的云图生成；也可以先看基础卡。"
+        FILTER_BASIC -> "内置基础卡暂时不可用，请稍后再试。"
         FILTER_FAVORITES -> "点卡片右下角的星标，就能把喜欢的知识卡收在这里。"
         FILTER_PUBLISHED -> "打开一张知识卡点「发布并分享」，它会记在「我的发布」里。"
-        else -> "换一个分类或回到「为你推荐」看看。"
+        else -> "换一个分类或回到「AI 推荐」看看。"
     }
     Column(
         modifier = Modifier.fillMaxWidth().padding(horizontal = 28.dp),
@@ -425,13 +567,13 @@ private fun DiscoverEmptyFilter(filterKey: String, onShowRecommend: () -> Unit) 
             title = title,
             message = message,
         )
-        if (filterKey != FILTER_RECOMMEND) {
+        if (filterKey != FILTER_AI) {
             Button(
-                onClick = onShowRecommend,
-                modifier = Modifier.testTag("discover_empty_recommend"),
+                onClick = onShowAi,
+                modifier = Modifier.testTag("discover_empty_ai"),
                 shape = RoundedCornerShape(14.dp),
             ) {
-                Text("去看推荐")
+                Text("去看 AI 推荐")
             }
         }
     }
@@ -444,6 +586,7 @@ private fun DiscoverDetailDialog(
     isPublished: Boolean,
     onToggleFavorite: () -> Unit,
     onPublish: () -> Unit,
+    onDeleteAi: () -> Unit,
     onDismiss: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -487,6 +630,22 @@ private fun DiscoverDetailDialog(
                         }
                         Column(modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 24.dp)) {
                             Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (card.isAi) {
+                                    Surface(
+                                        shape = RoundedCornerShape(8.dp),
+                                        color = colors.primary.copy(alpha = 0.12f),
+                                        contentColor = colors.primary,
+                                        modifier = Modifier.testTag("discover_detail_ai_badge"),
+                                    ) {
+                                        Text(
+                                            text = "AI 生成",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            fontWeight = FontWeight.SemiBold,
+                                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                                        )
+                                    }
+                                    Spacer(Modifier.width(8.dp))
+                                }
                                 Text(
                                     text = card.category.label,
                                     style = MaterialTheme.typography.labelMedium,
@@ -551,11 +710,139 @@ private fun DiscoverDetailDialog(
                                 }
                             }
                             Spacer(Modifier.height(8.dp))
+                            if (card.isAi) {
+                                Text(
+                                    text = "AI 生成内容仅供学习参考，可能有误；请以教材或可靠来源为准。",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = colors.error,
+                                    modifier = Modifier.testTag("discover_detail_ai_note"),
+                                )
+                                Spacer(Modifier.height(6.dp))
+                            }
                             Text(
                                 text = "收藏只保存在本机；发布后会记入「我的发布」并打开系统分享面板。",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = colors.onSurfaceVariant,
                             )
+                            if (card.isAi) {
+                                Spacer(Modifier.height(4.dp))
+                                TextButton(
+                                    onClick = {
+                                        onDeleteAi()
+                                        onDismiss()
+                                    },
+                                    modifier = Modifier.testTag("discover_detail_delete_ai"),
+                                ) {
+                                    Text("移除这张 AI 卡", color = colors.error)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** 「想探索的方向」弹窗：一次性输入，不写入设置；「生成」会按当前方向生成一批（留空则按云图自动选题）。 */
+@Composable
+private fun DiscoverAiDialog(
+    aiAvailable: Boolean,
+    aiLoading: Boolean,
+    aiError: String?,
+    aiCardCount: Int,
+    onGenerate: (String?) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    var direction by rememberSaveable { mutableStateOf("") }
+    Dialog(
+        onDismissRequest = onDismiss,
+        properties = DialogProperties(usePlatformDefaultWidth = false),
+    ) {
+        Box(
+            modifier = Modifier.fillMaxSize().padding(horizontal = 24.dp, vertical = 32.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Surface(
+                modifier = Modifier.fillMaxWidth().testTag("discover_ai_dialog"),
+                shape = RoundedCornerShape(24.dp),
+                color = colors.surface,
+                tonalElevation = 8.dp,
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .verticalScroll(rememberScrollState())
+                        .padding(20.dp),
+                    verticalArrangement = Arrangement.spacedBy(9.dp),
+                ) {
+                    Text(
+                        "AI 生成发现卡",
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.SemiBold,
+                        color = colors.onSurface,
+                    )
+                Text(
+                    "会把云图中的知识要点标题/摘要、收藏/发布与最近学习主题发给当前老师，用于生成 4 张新卡；卡片保存在本机，插图继续从原创插图库匹配。",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+                Text(
+                    "生成会使用当前老师，消耗 1 次模型请求；同一上下文自动失败后 10 分钟内不会自动重试。",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onSurfaceVariant,
+                )
+                if (!aiAvailable) {
+                    Text(
+                        "尚未配置老师，请先到「设置」配置后再生成。",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.error,
+                        modifier = Modifier.testTag("discover_ai_dialog_unavailable"),
+                    )
+                }
+                if (!aiError.isNullOrBlank()) {
+                    Text(
+                        "上次失败：$aiError",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.error,
+                        modifier = Modifier.testTag("discover_ai_dialog_error"),
+                    )
+                }
+                OutlinedTextField(
+                    value = direction,
+                    onValueChange = { if (it.length <= DiscoverAi.MAX_DIRECTION_CHARS) direction = it },
+                    modifier = Modifier.fillMaxWidth().testTag("discover_ai_direction_input"),
+                    label = { Text("想探索的方向（可选）") },
+                    placeholder = { Text("例如：概率在日常决策中的应用") },
+                    singleLine = true,
+                    enabled = aiAvailable && !aiLoading,
+                )
+                if (aiCardCount > 0) {
+                    Text(
+                        "已有 $aiCardCount 张 AI 卡；新一批会排在最前，旧卡保留（收藏/发布的不会被自动淘汰）。",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = colors.onSurfaceVariant,
+                    )
+                }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.End,
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        TextButton(
+                            onClick = onDismiss,
+                            modifier = Modifier.testTag("discover_ai_dialog_cancel"),
+                        ) {
+                            Text("取消")
+                        }
+                        Spacer(Modifier.width(8.dp))
+                        Button(
+                            onClick = { onGenerate(direction.trim().ifBlank { null }) },
+                            enabled = aiAvailable && !aiLoading,
+                            modifier = Modifier.testTag("discover_ai_generate"),
+                        ) {
+                            Text(if (aiLoading) "生成中…" else "生成")
                         }
                     }
                 }
