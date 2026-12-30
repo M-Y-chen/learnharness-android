@@ -68,6 +68,12 @@
 - 两次均无「AI 没有返回内容」/解析失败/429；快照 `lastAttemptFailed=false`、`cards=20`。验收后已切回**高级教师（Pro）**并恢复准尺（`pro-restored.png`）；本机 20 张 AI 卡、收藏 2、发布 1 保留；测试期间曾临时停用准尺避免抢前台，结束后已重新启用。
 - 首轮安装复验还发现并修复了容错解析正则 `}` 未转义导致 Android ICU 启动崩溃的问题（见 §3.3）；修复后重新构建/签名/覆盖安装再跑上述两次免费生成。
 
+### 3.5 发布与官网
+
+- **GitHub 预发布**：`v1.9.1-preview`（release id `503549670`；`draft=false`、`prerelease=true`、`make_latest=false`；target `4f1819af6798b8d1c12ff05b09b1adc3caa71928`）；资产 `Lijie-1.9.1-preview.apk`（10,232,075 字节；GitHub digest `sha256:29de0e47f5ab6c9e35c632443e427314e0897a1da0f2d84c4c0e85c645a14525`）与 `SHA256SUMS.txt`（91 字节）。公开下载完整实测：字节 10,232,075、SHA-256 与本地一致；`releases/latest` 仍为稳定版 `v1.3.0`。
+- **源码推送**：Android 代码/测试/文档提交本地 `f823f2501d61dfd225082c5b478a5d9e0326d293`（树 `dd85d3e0928dbb3c104b22d6ae78a72781cc82c8`）→ 远程 main `4f1819af6798b8d1c12ff05b09b1adc3caa71928`（树相同，与本地 0 差异；API 推送，13 个文件）；后续仅文档更新不改变 APK/预发布资产。
+- **官网**：页面提交本地 `0e5406b3fb72ee8e4d355762195edd23c94582be` → 远程 `0fdef01c1cba683ffca7e8ac820ed1d85881d2e8`（树 `81e547545c0cfe123589982a2777cb53ed59b136`）；线上 `https://m-y-chen.github.io/` 浏览器复验 **29/29 通过**（`F:\Study\qingxue-work\site-review-v0191\live\verify.json`；本地 28/28）。中英双语、预览版徽标、文件名/版本/大小/SHA、6 条安装说明、移动端无溢出、404、控制台 0 错误、APK 与 `SHA256SUMS.txt` Range 206 全部通过；官网功能卡（8）、截图（桌面 6 + Android 12）与品牌仍为 1.3.0 / LearnHarness 旧品牌时期内容，本次未重拍/重写。
+
 ## 4. 范围与已知限制
 
 - **仅 1.9.1-preview 及以后版本包含修复**；1.9.0-preview 与更早版本不会自动变快/变稳，仍建议升级到 1.9.1-preview。
@@ -81,6 +87,6 @@
 
 - 代码：`app/src/main/java/com/mychen/learnharness/domain/discover/DiscoverAi.kt`、`domain/prompt/PromptAssembler.kt`、`network/OpenAiClient.kt`、`ui/MainViewModel.kt`
 - 测试：`app/src/test/java/com/mychen/learnharness/domain/discover/DiscoverAiTest.kt`、`network/OpenAiClientTest.kt`、`ui/MainViewModelTest.kt`、`ui/screens/SettingsScreenTest.kt`；fixture `app/src/test/resources/discover-ai-glm-malformed.txt`
-- 代理：`supabase/functions/free-llm/index.ts`（同时更新 `F:\Study\learnharness\supabase\functions\free-llm\index.ts` 与发布工作副本）
+- 代理：桌面仓库 `F:\Study\learnharness\supabase\functions\free-llm\index.ts`（同时更新 `F:\Study\qingxue-work\free-llm\supabase\functions\free-llm\index.ts` 发布副本；Supabase 线上已部署 v5）
 - 诊断证据（仓库外）：`F:\Study\qingxue-work\free-llm\free-discover-debug\`（`probe-*.json` / `proxy-*.json` / `direct-*.json`）；诊断脚本 `probe-free-discover.mjs`、`probe-glm-direct.mjs`、`probe-glm45-hardened.mjs`、`probe-proxy-thinking.mjs`
-- 发布/验收：GitHub 预发布 `v1.9.1-preview`（APK 10,232,075 字节，SHA-256 `29DE0E47F5AB6C9E35C632443E427314E0897A1DA0F2D84C4C0E85C645A14525`；另附 `SHA256SUMS.txt`）；官网下载区已切换并线上浏览器复验；发布 ID、提交与线上验收记录在发布完成后回填。
+- 发布/验收：GitHub 预发布 `v1.9.1-preview`（release id `503549670`；APK 10,232,075 字节，SHA-256 `29DE0E47F5AB6C9E35C632443E427314E0897A1DA0F2D84C4C0E85C645A14525`；另附 `SHA256SUMS.txt`）；官网下载区已切换并线上浏览器复验 29/29；Android 发布提交 `4f1819af6798b8d1c12ff05b09b1adc3caa71928`，官网页面提交 `0fdef01c1cba683ffca7e8ac820ed1d85881d2e8`；证据与截图见 `F:\Study\qingxue-work\site-review-v0191\live\` 与 `F:\Study\qingxue-work\free-llm\free-discover-debug\`。
