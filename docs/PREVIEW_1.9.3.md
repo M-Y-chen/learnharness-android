@@ -97,7 +97,9 @@
 - 分享 PNG：`193-light-share.png`（1080×1776、590,838 字节；Ivory 卡片，封面无 `AI ·`，文末保留免责句）。
 
 ### 4.3 发布与官网
-- （发布后回填：本地候选 APK 字节/SHA、GitHub 预发布 id/target、提交号、官网页面提交、线上复验结果、latest=v1.3.0。）
+- **GitHub 预发布**：`v1.9.3-preview`（release id `503885646`；`draft=false`、`prerelease=true`、`make_latest=false`；target `23f372cb0896709c74ce8d9406026a7ddc52816c`）；资产 `Lijie-1.9.3-preview.apk`（10,297,611 字节；GitHub digest `sha256:0cb2ade46ea55545a722ac076b6d6677f63166b8bffed2eda07cb232f70ecf90`）与 `SHA256SUMS.txt`（91 字节；digest `sha256:7494beb0a2820d51b528d1950315302a975c8d72c57668ff09bcf4b00fd4d455`）。公网完整下载实测 10,297,611 字节、SHA-256 与本地一致；`releases/latest` 仍为稳定版 `v1.3.0`。
+- **源码与文档**：Android 提交本地 `ea0e6d5460d8004ed3e73dcdaa1df5ad42fd6da4`（树 `2f1eb1b9d84cbe38f8ddb4223cb2043e3c8fca31`，父 `285f09bd7b9aa1343e003a991cbe5e8c83f1399f`）→ 远程 main `23f372cb0896709c74ce8d9406026a7ddc52816c`（树相同，API 推送，43 个文件）；预发布 target 即此提交；后续仅文档回填不改变 APK/资产。
+- **官网**：页面提交本地 `82cf967dee15f2886deee708b9f3881fbce63631`（树 `fd0a8d68bb4c5bf83da76b880b44b8f232f62227`，父 `27b22f6c…`）→ 远程 `890b1ef109407325390283d79489a018d6fa7afc`（树相同，2 个文件）；线上 `https://m-y-chen.github.io/` 浏览器复验 **29/29 通过**（`F:\Study\qingxue-work\site-review-v0193\live\verify.json`、`verify.log`、`desktop-zh-hero.png`、`desktop-zh-download.png`、`desktop-en-hero.png`、`desktop-en-download.png`、`mobile-zh-hero.png`、`mobile-zh-download.png`）：中英双语、预览版徽标、`Lijie-1.9.3-preview.apk`、10,297,611 字节（约 9.82 MB）、SHA-256 与复制按钮、6 条安装说明、三张下载卡、8 功能卡/11 FAQ 未回退、桌面/移动无溢出、404、无控制台/请求错误；APK `Range 206` `bytes 0-0/10297611`、`SHA256SUMS.txt` `206` `bytes 0-0/91`。本地 26/28（两项失败为 Node 对 GitHub 资产的偶发连接，线上通过）。官网功能卡/截图/品牌仍为 1.3.0 / LearnHarness 旧品牌时期内容，本次未重拍/重写。
 
 ## 5. 兼容与数据
 - 版本：`1.9.3-preview` / versionCode 13（可覆盖 1.9.2/1.9.1/1.9.0-preview）；`applicationId` `com.mychen.qingxue` 与发布密钥不变，v2+v3 签名。
