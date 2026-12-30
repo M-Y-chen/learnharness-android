@@ -95,7 +95,9 @@
 
 ### 4.3 发布与官网
 
-- **（发布后回填）**
+- **GitHub 预发布**：`v1.9.2-preview`（release id `503782095`；`draft=false`、`prerelease=true`、`make_latest=false`；target `e59e70b6565f5d3ea0ac78376c05ec74f697172a`）；资产 `Lijie-1.9.2-preview.apk`（10,248,459 字节；GitHub digest `sha256:7d6f238b08836948975b6a4382b46c34138aa1e8fe2a9cb11a276c930a147f3f`）与 `SHA256SUMS.txt`（91 字节）。公开下载完整实测：字节 10,248,459、SHA-256 与本地一致；`releases/latest` 仍为稳定版 `v1.3.0`。
+- **源码推送**：Android 代码/测试/文档提交本地 `b75f33ec927cde436726b9a16f03813b4025f5f3`（树 `5309c69dbcb24240bd1316ee4b1c3e58fdb28986`）→ 远程 main `e59e70b6565f5d3ea0ac78376c05ec74f697172a`（树相同，与本地 0 差异；API 推送，29 个文件）；后续仅文档更新不改变 APK/预发布资产。
+- **官网**：页面提交本地 `d424528c107cb08efcf1d006955702152a2fb429` → 远程 `6a31344c700ecd40d9d2a314a691d080fe224377`（树 `510698eb1398c262858577d97a7d8c237c53fff0`）；线上 `https://m-y-chen.github.io/` 浏览器复验 **29/29 通过**（`F:\Study\qingxue-work\site-review-v0192\live\verify.json`；本地 27/28，唯一失败为 Node 对 GitHub 资产的偶发连接问题，线上 Range 206 已通过）。中英双语、预览版徽标、文件名/版本/大小/SHA、6 条安装说明、移动端无溢出、404、控制台 0 错误、APK 与 `SHA256SUMS.txt` Range 206 全部通过；官网功能卡（8）、截图（桌面 6 + Android 12）与品牌仍为 1.3.0 / LearnHarness 旧品牌时期内容，本次未重拍/重写。
 
 ## 5. 范围与已知限制
 
@@ -112,4 +114,4 @@
 - 代码：`app/src/main/java/com/mychen/learnharness/domain/discover/DiscoverModels.kt`、`DiscoverAi.kt`、`DiscoverShare.kt`、`ui/MainViewModel.kt`、`ui/screens/DiscoverScreen.kt`、`KnowledgeMapScreen.kt`、`LandingScreen.kt`、`ui/components/PrimaryTabHeader.kt`、`ui/LearnHarnessApp.kt`、`ui/DiscoverShareImage.kt`、`ui/DiscoverShareLauncher.kt`、`data/store/DiscoverStore.kt`、`res/xml/review_file_paths.xml`
 - 测试：`domain/discover/DiscoverAiTest.kt`、`DiscoverShareTest.kt`、`ui/DiscoverShareImageTest.kt`、`data/store/DiscoverStoreTest.kt`、`ui/screens/DiscoverScreenTest.kt`、`LandingScreenTest.kt`、`AccountEntryTest.kt`、`ui/MainViewModelTest.kt`、`ui/screens/SettingsScreenTest.kt`
 - 截图/证据：`F:\Study\qingxue-work\free-llm\free-discover-debug\e2e\192-*.png`、`192-pro-gen.log`
-- 发布/验收：**（发布后回填）**
+- 发布/验收：GitHub 预发布 `v1.9.2-preview`（release id `503782095`；APK 10,248,459 字节，SHA-256 `7D6F238B08836948975B6A4382B46C34138AA1E8FE2A9CB11A276C930A147F3F`；另附 `SHA256SUMS.txt`）；官网下载区已切换并线上浏览器复验 29/29；Android 发布提交 `e59e70b6565f5d3ea0ac78376c05ec74f697172a`，官网页面提交 `6a31344c700ecd40d9d2a314a691d080fe224377`；证据与截图见 `F:\Study\qingxue-work\site-review-v0192\live\` 与 `F:\Study\qingxue-work\free-llm\free-discover-debug\e2e\`。
