@@ -48,8 +48,9 @@ import com.mychen.learnharness.review.QuizPrefs
 import com.mychen.learnharness.review.StudyOverrides
 
 /**
- * Home「出题设置（本次）」折叠区的草稿状态（全部为空 = 跟随默认）。
- * 通过学习/练习表单的“本次覆盖”传给 startLearning/startPractice；只影响本次会话，不修改全局或单点设置。
+ * 「出题设置（本次）」折叠区的草稿状态（全部为空 = 跟随默认）。
+ * 由「本次学习选项」弹窗或练习设置页保存，作为“本次覆盖”传给 startLearning/startPractice；
+ * 只影响本次会话，不修改全局或单点设置。
  */
 data class QuizOverrideDraft(
     val probeText: String = "",
@@ -144,10 +145,10 @@ internal fun QuizOverrideDraft.errors(practice: Boolean, hasSelectedNotes: Boole
 private fun noteItemId(noteId: String): String = "android:note:$noteId"
 
 /**
- * Home 表单的「出题设置（本次）」折叠区。
+ * 「出题设置（本次）」折叠区（本次学习选项弹窗 / 练习设置页共用）。
  * - 默认收起，标题行摘要显示当前生效的本次设置（或“跟随默认”）；
  * - 展开后：难度、题量字段；留空字段跟随默认（学习跟全局；练习选了要点时跟各要点单点/全局）；
- * - 「重置为默认」清空全部本次覆盖；校验错误就地显示，开始会话按钮由 HomeScreen 阻断。
+ * - 「重置为默认」清空全部本次覆盖；校验错误就地显示，开始会话按钮由上层页面阻断。
  */
 @Composable
 internal fun QuizOverridesSection(

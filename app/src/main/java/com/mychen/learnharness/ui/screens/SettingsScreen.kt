@@ -25,12 +25,14 @@ import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -117,6 +119,8 @@ fun SettingsScreen(
     onRedeemPro: (String) -> Unit = {},
     onUsePro: () -> Unit = {},
     onStopPro: () -> Unit = {},
+    /** 打开隐藏菜单（根组件传入）；为 null 时不显示菜单按钮，兼容既有调用/测试。 */
+    onOpenMenu: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -207,6 +211,13 @@ fun SettingsScreen(
 
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
+            navigationIcon = {
+                if (onOpenMenu != null) {
+                    IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("settings_open_menu")) {
+                        Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
+                    }
+                }
+            },
             title = {
                 Column {
                     Text("设置", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)

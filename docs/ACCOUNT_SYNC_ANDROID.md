@@ -4,6 +4,8 @@
 
 > **1.5.0-preview 更新（未正式发布）**：显示名临时启用「理阶」（旧文中的“恢复上游显示名与图标”已过时）；新增独立本机存储 `qingxue_pro` 保存 Pro 凭证与启用 Pro 前的模型设置回退快照，**不参与** `android.settings` 云同步与 API Key 保险库（`account.secrets`）。退出登录/会话失效/清空本地数据/换号时清除 Pro 凭证并回退 Pro 设置；账号/同步契约本身不变。详见 [docs/PRO_ANDROID.md](PRO_ANDROID.md)。
 
+> **1.6.0-preview 更新（未正式发布）**：仅 UI/交互重构（对话优先入口、隐藏菜单、题卡居中）；账号、云同步与保险库契约不变。`Session` 新增可选序列化字段 `goalSetup`（默认 `false`），随 `android.session` 原样同步；旧记录缺省为 `false`，不影响 Android↔桌面 `shared.conversation` canonical 只读格式。详见 [docs/PREVIEW_1.6.0.md](PREVIEW_1.6.0.md)。
+
 ## 1. 配置（可选功能）
 
 账号功能是完全可选的：**不配置、不登录时，本地学习、练习、要点库、出题设置、复习与本地提醒、语音与设置全部照常使用**（复习提醒由本机 AlarmManager 与系统通知实现，不依赖账号或网络），不会创建账号绑定，也不会触碰同步元数据。

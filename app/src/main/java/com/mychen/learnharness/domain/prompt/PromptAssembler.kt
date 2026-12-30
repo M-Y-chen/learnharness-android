@@ -57,8 +57,13 @@ object PromptAssembler {
             append("- 模式：学习模式\n")
             append("- 学习目标：").append(oneLine(session.goal).ifEmpty { "（未填写）" }).append('\n')
             append("- 学习者的基础/补充说明：").append(session.background.trim().ifEmpty { "（未填写）" }).append('\n')
+            if (isGoalSetupStage(session)) {
+                append("- 学习阶段：首次目标确认（尚未开始摸底与授课）\n")
+            }
             val plan = session.plan
-            if (plan == null) {
+            if (isGoalSetupStage(session)) {
+                // 首轮目标确认：不注入“先摸底”进度/计划指令，避免与阶段规则冲突。
+            } else if (plan == null) {
                 val probe = session.study?.takeIf { it.isLearn }?.probeCount?.takeIf { it > 0 }
                 if (probe != null) {
                     append("- 当前学习计划：暂无。若尚未摸底，请先摸底 ").append(probe)
@@ -72,6 +77,10 @@ object PromptAssembler {
                     append("  - [").append(step.status.name.lowercase()).append("] ")
                         .append(step.id).append("：").append(oneLine(step.title)).append('\n')
                 }
+            }
+            if (session.goalSetup && !isGoalSetupStage(session)) {
+                append("- 目标确认：学习者已通过首轮对话确认/澄清学习目标与基础，请结合上方历史消息开始或继续教学；")
+                    .append("若历史中仍有未回答的关键问题，可先简短确认再摸底。\n")
             }
         } else {
             append("- 模式：练习模式（不使用学习计划，不要输出 lh-plan）\n")
@@ -87,6 +96,12 @@ object PromptAssembler {
             val source = if (session.mode == SessionMode.LEARN) "学习者已学内容" else "学习者选择用于本次练习"
             append("以下为").append(source).append("的知识要点（最多参考，不必全部使用；仅在与当前目标相关时引用）：\n\n")
             append(notesText).append('\n')
+        }
+
+        // 首次目标确认：在动态上下文末尾注入阶段规则后直接结束，不出题、不摸底、不注入本次出题配置。
+        if (isGoalSetupStage(session)) {
+            append("\n").append(goalSetupSection())
+            return@buildString
         }
 
         val all = session.questionIds
@@ -142,6 +157,25 @@ object PromptAssembler {
         if (study != null) {
             append("\n").append(studyConfigSection(session, study))
         }
+    }
+
+    /**
+     * 是否处于新学习入口的首轮目标确认阶段：显式 `goalSetup` 会话，且尚无任何已完成的助手回复。
+     * 一旦首轮确认回复完成（或用户继续对话后收到回复），后续请求自动回到正常教学提示。
+     */
+    fun isGoalSetupStage(session: Session): Boolean =
+        session.mode == SessionMode.LEARN && session.goalSetup &&
+            session.messages.none { it.role == MessageRole.ASSISTANT && it.status == MessageStatus.COMPLETE }
+
+    /** 首轮目标确认规则：放在系统提示词末尾，优先级高于静态教学节奏。 */
+    fun goalSetupSection(): String = buildString {
+        append("## 首次目标确认（App 阶段规则；最高优先级，覆盖其它立即教学/摸底/出题/计划指令）\n")
+        append("- 现在是本次学习的第一次对话，学习者刚发来想学的内容。本轮唯一任务：确认学习目标与起点，**不要开始授课**。\n")
+        append("- 先用一句话复述你理解的学习目标；若目标清晰，简要确认后最多再问 1–2 个会显著影响教学的关键问题（想学的具体范围/深度、目前基础、用途或期限等）；若目标含糊，先问清具体想学什么。\n")
+        append("- 本轮禁止：出题、输出 lh-question / lh-plan / lh-notes、开始摸底、列出完整课程计划或长篇讲解。\n")
+        append("- 用自然对话提问，问题不超过 2 个，问完立即停止并等待学习者回复。\n")
+        append("- 学习者回复后，再结合其回答开始正常教学：先按本次配置摸底，再制定计划、分步讲解。\n")
+        append("- 不要重复询问学习者已经给出的信息；不要使用表单式盘问。\n")
     }
 
     /**

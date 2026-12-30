@@ -104,6 +104,11 @@ data class Session(
     val study: StudyConfig? = null,
     /** 复习会话对应的复习条目 id（`android:note:*` / `desktop:graph:*`）；非复习会话为 null。 */
     val reviewItemId: String? = null,
+    /**
+     * 新学习入口的“首轮目标确认”标记：首条用户消息是用户原话，AI 先确认目标与基础，
+     * 待学习者回复后再开始摸底。旧会话/旧入口为 false，保持原教学流程。
+     */
+    val goalSetup: Boolean = false,
 )
 
 // ---------------------------------------------------------------------------

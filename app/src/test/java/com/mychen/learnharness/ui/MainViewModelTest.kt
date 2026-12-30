@@ -217,6 +217,80 @@ class MainViewModelTest {
         assertEquals(0, chat.requests.size)
     }
 
+    @Test
+    fun `goalSetup learning keeps raw first message and injects goal confirmation prompt`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ ->
+            flowOf(
+                StreamEvent.Content("好的。你更想先应付考试，还是能读懂实际案例？"),
+                StreamEvent.Finished("stop"),
+            )
+        }
+        val raw = "我想理解贝叶斯定理，但基础不太好"
+
+        val created = viewModel.startLearning(raw, "", false, goalSetup = true)
+        assertNotNull(created)
+        advanceUntilIdle()
+        val id = created!!
+
+        val session = currentSession(id)
+        assertTrue("新入口会话标记首轮目标确认", session.goalSetup)
+        assertEquals(raw, session.goal)
+        assertEquals(listOf(raw), session.messages.take(1).map { it.content })
+
+        val request = chat.requests.single()
+        assertTrue("首轮系统提示应要求确认目标", request.systemPrompt.contains("首次目标确认（App 阶段规则"))
+        assertFalse("首轮不应注入摸底/出题配置", request.systemPrompt.contains("## 本次出题配置（App 生成"))
+        assertFalse("首轮不应有摸底进度", request.systemPrompt.contains("摸底进度"))
+        assertEquals("首条用户消息应为用户原话", raw, request.messages.single().content)
+        assertFalse("旧模板不应出现在新入口", request.messages.single().content.contains("【学习目标】"))
+
+        // 首轮标记随会话落盘，重启后仍能正确恢复教学阶段。
+        val reloaded = reloadFromDisk().sessions.value.single()
+        assertTrue(reloaded.goalSetup)
+        assertEquals(raw, reloaded.messages.first().content)
+    }
+
+    @Test
+    fun `goalSetup session exits confirmation stage after the first assistant reply`() = runTest(dispatcher) {
+        advanceUntilIdle()
+        chat.streamHandler = { _, _ ->
+            flowOf(
+                StreamEvent.Content("好的。你更想先应付考试，还是能读懂实际案例？"),
+                StreamEvent.Finished("stop"),
+            )
+        }
+        val raw = "我想理解贝叶斯定理，但基础不太好"
+        val created = viewModel.startLearning(raw, "", false, goalSetup = true)
+        assertNotNull(created)
+        advanceUntilIdle()
+        val id = created!!
+
+        // 学习者回复确认信息后，第二轮应回到正常教学（摸底 + 本次出题配置），历史保留原话与确认问答。
+        chat.streamHandler = { _, _ ->
+            flowOf(
+                StreamEvent.Content("先做一道摸底题。\n\n${singleQuestion()}"),
+                StreamEvent.Finished("stop"),
+            )
+        }
+        viewModel.sendMessage(id, "我学过概率论，想能读懂实际案例")
+        advanceUntilIdle()
+
+        val session = currentSession(id)
+        assertEquals(4, session.messages.size)
+        assertEquals(raw, session.messages.first().content)
+        assertEquals("我学过概率论，想能读懂实际案例", session.messages[2].content)
+        assertEquals("q1", session.questionIds.single())
+
+        val second = chat.requests[1]
+        assertFalse(second.systemPrompt.contains("首次目标确认（App 阶段规则"))
+        assertTrue(second.systemPrompt.contains("目标确认：学习者已通过首轮对话确认/澄清学习目标与基础"))
+        assertTrue(second.systemPrompt.contains("## 本次出题配置（App 生成"))
+        assertTrue(second.systemPrompt.contains("摸底进度：已出 0 题 / 目标 3 题"))
+        assertEquals(raw, second.messages.first().content)
+        assertEquals("我学过概率论，想能读懂实际案例", second.messages.last().content)
+    }
+
     // -----------------------------------------------------------------------
     // 练习会话
     // -----------------------------------------------------------------------

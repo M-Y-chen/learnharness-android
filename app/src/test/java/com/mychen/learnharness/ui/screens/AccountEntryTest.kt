@@ -17,7 +17,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
-/** 账号入口：首页已移除（HomeScreen 的账号参数仅保留调用兼容）；设置页「账号与同步」在传入回调时显示。 */
+/** 账号入口：新入口只保留对话框，不显示账号入口；设置页「账号与同步」在传入回调时显示。 */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class AccountEntryTest {
@@ -26,22 +26,19 @@ class AccountEntryTest {
     val composeRule = createComposeRule()
 
     private var accountClicks = 0
+    private var menuClicks = 0
 
-    private fun setHome(accountLabel: String?, onOpenAccount: (() -> Unit)?) {
+    private fun setLanding(configured: Boolean = true) {
         composeRule.setContent {
             LearnHarnessTheme(darkTheme = false) {
-                HomeScreen(
-                    sessions = emptyList(),
-                    notes = emptyList(),
-                    configured = true,
-                    generatingSessionId = null,
-                    onStartLearning = { _, _, _ -> true },
-                    onStartPractice = { _, _ -> true },
-                    onOpenSession = {},
-                    onDeleteSession = {},
+                LandingScreen(
+                    configured = configured,
+                    usingFreeTier = false,
+                    usingProTier = false,
+                    currentModel = "gpt-4o-mini",
+                    onOpenMenu = { menuClicks++ },
+                    onStartLearning = { true },
                     onOpenSettings = {},
-                    accountLabel = accountLabel,
-                    onOpenAccount = onOpenAccount,
                 )
             }
         }
@@ -67,29 +64,27 @@ class AccountEntryTest {
     }
 
     @Test
-    fun `home no longer shows account entry even when callback is provided`() {
-        setHome(
-            accountLabel = "一个非常长的账号昵称用于测试截断",
-            onOpenAccount = { accountClicks++ },
-        )
+    fun `landing no longer shows account entry`() {
+        setLanding()
         composeRule.onNodeWithText("理阶").assertExists()
         composeRule.onNodeWithContentDescription("理阶").assertExists()
         composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
         composeRule.onNodeWithText("非官方二创版").assertDoesNotExist()
-        composeRule.onNodeWithTag("home_account").assertDoesNotExist()
         composeRule.onNodeWithText("账号").assertDoesNotExist()
-        composeRule.onNodeWithText("一个非常长的账号昵称用于测试截断").assertDoesNotExist()
+        composeRule.onNodeWithText("账号与同步").assertDoesNotExist()
         composeRule.runOnIdle { assertEquals(0, accountClicks) }
+        composeRule.onNodeWithTag("landing_open_menu").performClick()
+        composeRule.runOnIdle { assertEquals(1, menuClicks) }
     }
 
     @Test
-    fun `home uses the new brand and has no account entry when callback is absent`() {
-        setHome(accountLabel = null, onOpenAccount = null)
-        composeRule.onNodeWithTag("home_account").assertDoesNotExist()
+    fun `unconfigured landing still uses the brand without account entry`() {
+        setLanding(configured = false)
         composeRule.onNodeWithText("理阶").assertExists()
         composeRule.onNodeWithContentDescription("理阶").assertExists()
         composeRule.onNodeWithText("LearnHarness").assertDoesNotExist()
         composeRule.onNodeWithText("非官方二创版").assertDoesNotExist()
+        composeRule.onNodeWithText("账号").assertDoesNotExist()
     }
 
     @Test

@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
@@ -44,6 +45,7 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Refresh
@@ -147,6 +149,10 @@ fun ChatScreen(
     onSubmitAnswer: (LearningQuestion, List<String>, String, String) -> Unit,
     onDraftChange: (String) -> Unit,
     onDelete: () -> Unit,
+    /**
+     * 打开隐藏菜单（根组件传入）。为 null 时顶栏保留返回箭头，兼容既有调用/测试。
+     */
+    onOpenMenu: (() -> Unit)? = null,
     /** 应用内语音（DeepSeek 云端 ASR）状态与回调；默认 Idle/未配置，便于既有调用与测试。 */
     voiceState: VoiceState = VoiceState.Idle,
     asrKeyAvailable: Boolean = false,
@@ -280,12 +286,22 @@ fun ChatScreen(
                     }
                 },
                 navigationIcon = {
-                    IconButton(onClick = onBack, modifier = Modifier.testTag("chat_back")) {
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = "返回",
-                            tint = colors.onSurface,
-                        )
+                    if (onOpenMenu != null) {
+                        IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("chat_open_menu")) {
+                            Icon(
+                                imageVector = Icons.Default.Menu,
+                                contentDescription = "打开菜单",
+                                tint = colors.onSurface,
+                            )
+                        }
+                    } else {
+                        IconButton(onClick = onBack, modifier = Modifier.testTag("chat_back")) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = "返回",
+                                tint = colors.onSurface,
+                            )
+                        }
                     }
                 },
                 actions = {
@@ -372,25 +388,28 @@ fun ChatScreen(
             if (session.mode == SessionMode.LEARN && planProgress != null) {
                 PlanProgressRow(progress = planProgress)
             }
-            LazyColumn(
-                state = listState,
-                reverseLayout = true,
-                modifier = Modifier.fillMaxSize(),
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
-                verticalArrangement = Arrangement.spacedBy(14.dp),
-            ) {
-                items(reversedMessages, key = { it.id }) { message ->
-                    MessageItem(
-                        message = message,
-                        session = session,
-                        isLastMessage = message.id == messages.lastOrNull()?.id,
-                        isGenerating = isGenerating,
-                        answersEnabled = !isGenerating && voiceState == VoiceState.Idle,
-                        onRetry = onRetry,
-                        onSubmitAnswer = onSubmitAnswer,
-                        onShowPlan = { showPlanDialog = true },
-                        onShowNotes = { showNotesDialog = true },
-                    )
+            // 消息列在宽屏居中、手机全宽；左右 padding 对称（各 20dp），题卡不再被头像占去左侧空间。
+            Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+                LazyColumn(
+                    state = listState,
+                    reverseLayout = true,
+                    modifier = Modifier.fillMaxHeight().widthIn(max = 720.dp).fillMaxWidth(),
+                    contentPadding = PaddingValues(horizontal = 20.dp, vertical = 14.dp),
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    items(reversedMessages, key = { it.id }) { message ->
+                        MessageItem(
+                            message = message,
+                            session = session,
+                            isLastMessage = message.id == messages.lastOrNull()?.id,
+                            isGenerating = isGenerating,
+                            answersEnabled = !isGenerating && voiceState == VoiceState.Idle,
+                            onRetry = onRetry,
+                            onSubmitAnswer = onSubmitAnswer,
+                            onShowPlan = { showPlanDialog = true },
+                            onShowNotes = { showNotesDialog = true },
+                        )
+                    }
                 }
             }
         }
@@ -605,12 +624,14 @@ private fun ChatInputBar(
 ) {
     val colors = MaterialTheme.colorScheme
     Surface(color = colors.surface, tonalElevation = 2.dp) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .windowInsetsPadding(WindowInsets.navigationBars.union(WindowInsets.ime))
-                .padding(horizontal = 12.dp, vertical = 8.dp),
-        ) {
+        Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+            Column(
+                modifier = Modifier
+                    .widthIn(max = 720.dp)
+                    .fillMaxWidth()
+                    .windowInsetsPadding(WindowInsets.navigationBars.union(WindowInsets.ime))
+                    .padding(horizontal = 12.dp, vertical = 8.dp),
+            ) {
             if (isAnyGenerating && !isThisSessionGenerating) {
                 Text(
                     text = "另一个会话正在生成回复；可返回该会话查看或停止。",
@@ -777,6 +798,7 @@ private fun ChatInputBar(
         }
     }
 }
+}
 
 @Composable
 private fun MessageItem(
@@ -855,10 +877,20 @@ private fun AssistantMessage(
         else -> autoExpandReasoning
     }
 
-    Row(modifier = Modifier.fillMaxWidth().testTag("assistant_message"), verticalAlignment = Alignment.Top) {
-        AssistantAvatar()
-        Spacer(Modifier.width(8.dp))
-        Column(modifier = Modifier.weight(1f)) {
+    Column(modifier = Modifier.fillMaxWidth().testTag("assistant_message")) {
+        // 头像只作为内容上方的一枚小标识，不再占据左侧列宽：正文、题卡与底部输入栏左右对称居中。
+        Row(
+            modifier = Modifier.padding(bottom = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            AssistantAvatar()
+            Spacer(Modifier.width(8.dp))
+            Text(
+                text = "理阶 AI 助手",
+                style = MaterialTheme.typography.labelSmall,
+                color = colors.onSurfaceVariant,
+            )
+        }
             if (message.reasoning.isNotBlank()) {
                 ReasoningSection(
                     reasoning = message.reasoning,
@@ -951,7 +983,6 @@ private fun AssistantMessage(
 
                 else -> Unit
             }
-        }
     }
 }
 

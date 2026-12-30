@@ -1,13 +1,23 @@
-# 截图（v1.1.0 / v1.2.0 LearnHarness 非官方二创版）
+# 截图（v1.6.0-preview 起：理阶；含历史 v1.1.0 / v1.2.0 截图）
 
-本目录放置 LearnHarness 非官方二创版在 Android 16（API 36）模拟器上的界面截图，用于 README 展示：8 张 v1.1.0 既有界面（2026-12-28 按新品牌重拍并覆盖同名文件）与 4 张 v1.2.0 新增的复习/自评/通知界面（2026-12-29，测试账号 D + 本地 mock 模型）。旧「轻学 Qingxue」品牌 Release 已撤下，品牌回退前的截图历史可在 git 历史中查看。
+本目录放置 Android 16（API 36）模拟器上的界面截图，用于 README 展示：
 
-本二创版恢复上游显示名「LearnHarness 非官方二创版」，并恢复上游原版 LearnHarness 图标 + 「非官方」角标；技术身份不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、`qingxue_*` 本机存储名、数据目录 `learnharness-data` 等。
+- **17–23（1.6.0-preview，2026-12-30）**：对话优先入口、隐藏菜单、首轮目标确认、居中题卡、历史对话、本次学习选项、练习设置。测试账号 B，真实 `deepseek-v4-pro`，理阶 Pro；真实请求数据。
+- **01–16（历史）**：8 张 v1.1.0 既有界面（2026-12-28 重拍）+ 4 张 v1.2.0 复习/自评/通知界面（2026-12-29，测试账号 D + 本地 mock 模型）。这些是旧品牌/旧首页/旧底栏布局，仅作历史对照。
 
-截图使用测试账号（`@example.com`）与测试数据：seed 的学习会话、桌面端 mock 会话、假 API Key 与复习 E2E 数据；真实账号邮箱在裁切时已隐去，不含真实 API Key、Supabase key、密码或同步口令。账号 A/C/D 与 `qx-*` 测试账号/邮箱仅作历史/测试数据，不作为产品名，也无需随显示名更改。
+1.5.0-preview 起临时启用显示名「理阶」与原创「阶光」图标；技术身份不变：applicationId `com.mychen.qingxue`、namespace/代码包 `com.mychen.learnharness`、`qingxue_*` 本机存储名、数据目录 `learnharness-data` 等。1.6.0-preview 的入口/导航/题卡布局以 17–23 为准。
+
+01–16 使用测试账号（`@example.com`）与测试数据：seed 的学习会话、桌面端 mock 会话、假 API Key 与复习 E2E 数据；17–23 使用测试账号 B 与真实 `deepseek-v4-pro` 请求。真实账号邮箱在裁切时已隐去，不含真实 API Key、Supabase key、密码或同步口令。账号 A/B/C/D 与 `qx-*` 测试账号/邮箱仅作历史/测试数据，不作为产品名，也无需随显示名更改。
 
 | 文件 | 内容 |
 | --- | --- |
+| `17-landing.png` | 1.6.0-preview 新入口：只有「你想学什么？」+ 对话框 + 一行 Pro 披露，左上角菜单按钮 |
+| `18-drawer.png` | 1.6.0-preview 隐藏菜单：新的学习、历史对话、知识要点、复习、开始练习、本次学习选项、设置；底部当前模型 |
+| `19-goal-confirm.png` | 1.6.0-preview 首轮目标确认（真实 Pro）：用户原话气泡 + AI 复述目标并问 2 个问题；无题卡/计划/要点 |
+| `20-question-centered.png` | 1.6.0-preview 回复后开始摸底：真实生成的医学检测题卡，左右对称居中（20dp） |
+| `21-history.png` | 1.6.0-preview 历史对话：3 个会话（新会话 + 1.5.0 的两个旧会话），模式/时间/进度/更多菜单 |
+| `22-learning-options.png` | 1.6.0-preview 本次学习选项：参考已学要点开关（无要点时禁用）+ 本次出题设置 |
+| `23-practice-setup.png` | 1.6.0-preview 开始练习：主题/要点 + 本次出题设置 |
 | `01-home.png` | 首页 · 学习表单（品牌「LearnHarness 非官方二创版」、参考要点开关、最近会话） |
 | `03-question-result.png` | 学习会话：进度条、已作答题卡（判分/解析）、学习计划与要点保存提示 |
 | `05-notes-library.png` | 知识要点库：来源分组、搜索、勾选练习 |
@@ -20,6 +30,8 @@
 | `14-review-chat.png` | v1.2.0 复习会话：完成并自评后复习条实时显示「已完成 · 下次 2026-12-31」、自评按钮消失 |
 | `15-review-rating.png` | v1.2.0 完成并自评对话框：四档（忘记/模糊/记得/轻松）、预选「记得」与各档下次日期预览 |
 | `16-reminder.png` | v1.2.0 每日复习通知（系统通知栏实拍，已裁切为应用通知卡片）：到期/逾期摘要 |
+
+1.6.0-preview 截图来源（仓库外证据目录 `F:\Study\qingxue-work\free-llm\`，2026-12-30，Android 16 模拟器 + 测试账号 B + 真实 `deepseek-v4-pro`）：`ui-1.6-landing.png`、`ui-1.6-drawer.png`、`ui-1.6-goal-reply.png`、`ui-1.6-question.png`、`ui-1.6-history.png`、`ui-1.6-learning-options.png`、`ui-1.6-practice.png`。会话标题截断为首次输入的前 28 字符；截图不含账号邮箱、密码、API Key 或同步口令。真实请求消耗见 `docs/PREVIEW_1.6.0.md` §3.2。
 
 当前截图来源（仓库外证据目录 `F:\Study\qingxue-work\`，2026-12-28 新品牌已签名构建 + 账号 C 真实数据）：`android-new-home-fixed.png`、`android-new-chat-fixed.png`、`android-new-notes-fixed.png`、`android-new-settings-voice2.png`、`android-new-vault.png`（裁切为 09/12）、`android-new-cloud-list.png`、`android-new-cloud-reader.png`。首轮旧显示名证据文件保留在 `F:\Study\qingxue-work\` 供追溯。新品牌重拍后以本目录同名文件为准。
 

@@ -1,6 +1,7 @@
 # 理阶 Pro（Android）— 发布者托管的 DeepSeek 高级模型
 
-> 状态：2026-12-29 深夜 · `1.5.0-preview`（versionCode 6）· **未正式发布**。
+> 状态：2026-12-30 · `1.6.0-preview`（versionCode 7）· **未正式发布**。
+> 1.5.0-preview 落地 Pro 客户端与真实联调；1.6.0-preview 仅做 UI/交互重构（对话优先入口、隐藏菜单、题卡居中），Pro 实现、额度与后端未改。1.6.0 的实测补充见 §6.2 第 7 项。
 > 支付尚未接入；当前以**兑换码内测**开通，按账号绑定、按 30 天滚动周期限额。
 > 服务端实现、部署、额度与实测见桌面仓库 [`docs/pro-tier.md`](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md) 与 [`supabase/`](https://github.com/M-Y-chen/learnharness/tree/main/supabase)。
 
@@ -79,10 +80,10 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 
 ## 6. 测试与验证
 
-### 6.1 自动化（2026-12-29，Android 主机）
+### 6.1 自动化（2026-12-30，Android 主机）
 
 `gradle :app:testDebugUnitTest :app:assembleRelease` → **BUILD SUCCESSFUL**。
-**58 个测试套件，649 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 Windows 宿主 Robolectric FileProvider 已知限制；此前 1.4.0-preview 为 621 tests）。
+**62 个测试套件，665 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 Windows 宿主 Robolectric FileProvider 已知限制；1.5.0-preview 为 58 suites / 649 tests，1.6.0-preview 新增/替换了入口、抽屉、首轮目标确认与题卡居中测试，见 [PREVIEW_1.6.0.md](PREVIEW_1.6.0.md)）。
 
 新增/更新测试：
 
@@ -99,15 +100,16 @@ Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 
 设备：AVD `lh_android`（Android 16，1080×2400）；APK：`Lijie-1.5.0-preview.apk`（9,612,240 字节；SHA-256 `cd8a357315185a21c67ae530b3258600d20e11fe5cc22c4b8a7aec179baa94a4`；发布密钥 v2+v3 签名；覆盖安装自 1.4.0-preview）。测试账号 B（内测账号；密码不写入仓库）。
 
 1. **登录**：设置 → 理阶 Pro →「去登录账号」→ 使用测试账号登录 → 确认「合并本机数据并登录」→ 同步成功；返回设置页，Pro 区域自动刷新为「未开通」，并显示服务端默认额度（200 万 / 30 万 / 1,500）。
-2. **兑换码开通**：输入发放码 #12（`LJPRO-MQD4-Z25R-TBPM`，单次；已消耗）→「兑换并启用 Pro」→ 显示「已开通理阶 Pro。」；状态「使用中」；有效期至 2027-01-28；模型服务自动切到 `CUSTOM` + `.../functions/v1/pro-llm/v1` + `deepseek-v4-pro`（API Key 输入框隐藏，显示「Pro 凭证由账号管理」）；首页提示变为「理阶 Pro · deepseek-v4-pro（经发布者代理）」。
+2. **兑换码开通**：输入发放码 #12（`LJPRO-****-****-****`，单次；已消耗）→「兑换并启用 Pro」→ 显示「已开通理阶 Pro。」；状态「使用中」；有效期至 2027-01-28；模型服务自动切到 `CUSTOM` + `.../functions/v1/pro-llm/v1` + `deepseek-v4-pro`（API Key 输入框隐藏，显示「Pro 凭证由账号管理」）；入口提示变为「理阶 Pro · deepseek-v4-pro（经发布者代理）」。
 3. **真实学习请求**（`deepseek-v4-pro`，stream=true，thinking 默认 high，服务端未传 max_tokens 时上限 16,384）：
    - 第 1 次：目标 `Understand`（输入测试时被截断）→ 模型要求补充具体主题；入账 1,714 输入 / 848 输出 / 缓存 0 / 1 请求。
    - 第 2 次：新会话「Learn Bayes theorem with a simple example」→ 正常生成第 1 道摸底题（条件概率单选、4 个选项，原生题卡）；累计入账 3,440 输入 / 1,694 输出 / 缓存 0 / 2 请求。
    - 第 3 次：选择 80%（正确）并提交 → 点评 + 第 2 道摸底题（贝叶斯公式单选，4 个选项）；入账增量 1,951 输入 / 911 输出 / 缓存命中 1,280 / 1 请求。累计 **5,391 输入 / 2,605 输出 / 1,280 缓存命中 / 3 请求**。
    - 设置页刷新后显示：输入 5,391 / 200 万、输出 2,605 / 30 万、请求 3 / 1,500、缓存命中 1,280 tokens，与 DB `pro_usage` 一致。
 4. **切回原设置**：修复 `savedAt` 同步竞争后，点击「切回原设置」→ 状态变为「已开通」、模型服务恢复「免费体验（发布者代理）」、首页 Pro 提示消失；「使用 Pro 模型」再次启用 → 状态回到「使用中」、模型服务回到 Pro、签发新凭证（旧凭证仍有效）。
-5. **聊天头像**：AI 头像由旧 `LH` 改为「理」（无障碍描述「理阶 AI 助手」）；会话页、首页、设置页均无旧品牌大标题/slogan。
+5. **聊天头像**：AI 头像由旧 `LH` 改为「理」（无障碍描述「理阶 AI 助手」）；会话页、入口、设置页均无旧品牌大标题/slogan。
 6. **未发现**：崩溃、401/403 误报、额度显示与 DB 不一致、Pro 请求被转给免费代理或漏带凭证。
+7. **1.6.0-preview 回归（2026-12-30，同一账号 B）**：从新入口发送英文目标原话 → 首轮 `deepseek-v4-pro` 仅确认目标/提问（无题卡/计划/要点）；回复后生成第 1 道摸底题（医学检测/全概率公式，4 选项），题卡居中。新增 2 次请求，B 累计 **8,930 输入 / 4,610 输出 / 3,840 缓存命中 / 5 请求**（DB 与设置页一致；增量 +3,539/+2,005/+2,560/+2）。切回原设置 → 入口显示免费体验披露；重新启用 Pro → 恢复 Pro 披露。历史 3 个会话、Pro 凭证与旧数据保留。截图见 `docs/screenshots/17`–`23`。
 
 证据（仓库外）：`F:\Study\qingxue-work\free-llm\`：`android-1.5.0-preview-settings-pro-signedout.png`、`...-loggedin-inactive.png`、`android-1.5.0-preview-pro-redeemed.png`、`android-1.5.0-preview-settings-pro-usage.png`、`android-1.5.0-preview-pro-stopped.png`、`android-1.5.0-preview-pro-reenabled.png`、`pro-session2-progress.png`、`pro-session2-feedback.png`、`android-1.5.0-preview-chat-avatar.png`、`pro-backend-smoke.json`。
 

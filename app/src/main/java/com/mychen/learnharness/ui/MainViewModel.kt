@@ -519,6 +519,11 @@ class MainViewModel(
         background: String,
         useNotes: Boolean,
         overrides: StudyOverrides? = null,
+        /**
+         * 新入口（对话优先）：首条用户消息直接使用用户原话，并开启“首轮目标确认”阶段：
+         * AI 先确认/澄清目标与基础，学习者回复后再开始摸底。默认 false 保持旧入口行为与文案。
+         */
+        goalSetup: Boolean = false,
     ): String? {
         if (!_loaded.value) {
             notifyUser("正在加载本地数据，请稍候")
@@ -559,17 +564,22 @@ class MainViewModel(
                 ChatMessage(
                     id = idGenerator(),
                     role = MessageRole.USER,
-                    content = ConversationStart.learningMessage(
-                        goal = goalText,
-                        background = background,
-                        probeCount = study.probeCount,
-                        checkCount = study.checkCount,
-                    ),
+                    content = if (goalSetup) {
+                        goalText
+                    } else {
+                        ConversationStart.learningMessage(
+                            goal = goalText,
+                            background = background,
+                            probeCount = study.probeCount,
+                            checkCount = study.checkCount,
+                        )
+                    },
                     createdAt = now,
                     status = MessageStatus.COMPLETE,
                 ),
             ),
             study = study,
+            goalSetup = goalSetup,
         )
         if (!repository.addSession(session, persist = false)) {
             notifyUser("保存会话失败，请检查存储空间")

@@ -22,6 +22,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Button
@@ -80,6 +81,8 @@ fun NotesScreen(
     onDeleteNote: (String) -> Unit,
     onStartPractice: () -> Unit,
     onClearSelection: () -> Unit,
+    /** 打开隐藏菜单（根组件传入）；为 null 时不显示菜单按钮，兼容既有调用/测试。 */
+    onOpenMenu: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -115,6 +118,13 @@ fun NotesScreen(
 
     Column(modifier = modifier.fillMaxSize()) {
         TopAppBar(
+            navigationIcon = {
+                if (onOpenMenu != null) {
+                    IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("notes_open_menu")) {
+                        Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
+                    }
+                }
+            },
             title = {
                 Column {
                     Text("知识要点", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)

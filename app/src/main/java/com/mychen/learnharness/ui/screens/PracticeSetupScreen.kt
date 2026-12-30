@@ -1,0 +1,289 @@
+package com.mychen.learnharness.ui.screens
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material3.Button
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.mychen.learnharness.data.model.NotePoint
+import com.mychen.learnharness.review.Override
+import com.mychen.learnharness.review.QuizPrefs
+import com.mychen.learnharness.review.StudyOverrides
+import com.mychen.learnharness.ui.components.QuizOverrideDraft
+import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
+import com.mychen.learnharness.ui.components.QuizOverridesSection
+import com.mychen.learnharness.ui.components.errors
+import com.mychen.learnharness.ui.components.isEmptyOverride
+import com.mychen.learnharness.ui.components.plainText
+import com.mychen.learnharness.ui.components.practiceOverrides
+
+/**
+ * 练习设置（从隐藏菜单进入）：主题（可选）+ 选择已学要点 + 本次出题设置。
+ * 保留原首页的练习能力，但不再占用新的学习入口；练习会话开始后进入正常对话/题卡页。
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun PracticeSetupScreen(
+    notes: List<NotePoint>,
+    configured: Boolean,
+    quizDefaults: QuizPrefs,
+    overrides: Map<String, Override>,
+    onStartPractice: (topic: String, noteIds: List<String>, overrides: StudyOverrides?) -> Boolean,
+    onOpenMenu: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val colors = MaterialTheme.colorScheme
+    val notesAvailable = notes.isNotEmpty()
+    val sortedNotes = notes.sortedByDescending { it.updatedAt }
+
+    var topic by rememberSaveable { mutableStateOf("") }
+    var practiceSelected by rememberSaveable { mutableStateOf(ArrayList<String>()) }
+    var practiceError by rememberSaveable { mutableStateOf("") }
+    var overrideDraft by rememberSaveable(stateSaver = QuizOverrideDraftSaver) { mutableStateOf(QuizOverrideDraft.EMPTY) }
+    var quizExpanded by rememberSaveable { mutableStateOf(false) }
+    var quizSubmitError by rememberSaveable { mutableStateOf("") }
+
+    // 要点库变化时清理已不存在的勾选。
+    LaunchedEffect(notes) {
+        val validIds = notes.map { it.id }.toSet()
+        if (practiceSelected.any { it !in validIds }) {
+            practiceSelected = ArrayList(practiceSelected.filter { it in validIds })
+        }
+    }
+
+    Column(modifier = modifier.fillMaxSize()) {
+        TopAppBar(
+            navigationIcon = {
+                IconButton(onClick = onOpenMenu, modifier = Modifier.testTag("practice_open_menu")) {
+                    Icon(Icons.Default.Menu, contentDescription = "打开菜单", tint = colors.onSurface)
+                }
+            },
+            title = {
+                Column {
+                    Text("开始练习", style = MaterialTheme.typography.titleLarge, color = colors.onSurface)
+                    Text(
+                        text = "围绕主题或已学要点 · 本次出题设置可调",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = colors.onSurfaceVariant,
+                    )
+                }
+            },
+            colors = TopAppBarDefaults.topAppBarColors(
+                containerColor = colors.background,
+                scrolledContainerColor = colors.background,
+            ),
+        )
+
+        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+            Column(
+                modifier = Modifier
+                    .widthIn(max = 720.dp)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = 20.dp)
+                    .padding(top = 6.dp, bottom = 30.dp),
+            ) {
+                if (!configured) {
+                    Text(
+                        text = "尚未配置模型服务；请先从菜单进入「设置」完成配置。",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.error,
+                        modifier = Modifier.padding(bottom = 8.dp),
+                    )
+                }
+                OutlinedTextField(
+                    value = topic,
+                    onValueChange = {
+                        topic = it
+                        if (practiceError.isNotEmpty()) practiceError = ""
+                    },
+                    modifier = Modifier.fillMaxWidth().testTag("home_topic_input"),
+                    label = { Text("练习主题（可选）") },
+                    placeholder = { Text("例如：贝叶斯公式的应用") },
+                    isError = practiceError.isNotEmpty(),
+                    supportingText = if (practiceError.isNotEmpty()) {
+                        { Text(practiceError) }
+                    } else {
+                        null
+                    },
+                    singleLine = true,
+                    shape = RoundedCornerShape(14.dp),
+                    textStyle = MaterialTheme.typography.bodyLarge,
+                )
+                Spacer(Modifier.height(10.dp))
+
+                if (notesAvailable) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = "选择知识要点",
+                            style = MaterialTheme.typography.titleSmall,
+                            color = colors.onSurface,
+                        )
+                        Spacer(Modifier.weight(1f))
+                        if (practiceSelected.isNotEmpty()) {
+                            Text(
+                                text = "已选 ${practiceSelected.size} 条",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = colors.primary,
+                            )
+                            TextButton(
+                                onClick = { practiceSelected = ArrayList() },
+                                modifier = Modifier.testTag("home_practice_clear"),
+                            ) {
+                                Text("清空")
+                            }
+                        }
+                    }
+                    sortedNotes.forEach { note ->
+                        val checked = note.id in practiceSelected
+                        val rowShape = RoundedCornerShape(14.dp)
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(rowShape)
+                                .toggleable(
+                                    value = checked,
+                                    role = Role.Checkbox,
+                                    onValueChange = { nowChecked ->
+                                        practiceSelected = ArrayList(practiceSelected).also { list ->
+                                            if (nowChecked) {
+                                                if (note.id !in list) list.add(note.id)
+                                            } else {
+                                                list.remove(note.id)
+                                            }
+                                        }
+                                        if (practiceError.isNotEmpty()) practiceError = ""
+                                    },
+                                )
+                                .padding(horizontal = 4.dp, vertical = 6.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Checkbox(checked = checked, onCheckedChange = null)
+                            Spacer(Modifier.width(8.dp))
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = note.title,
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = colors.onSurface,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis,
+                                )
+                                Text(
+                                    text = "来自：${note.sessionTitle}",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = colors.onSurfaceVariant,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                )
+                                Text(
+                                    text = plainText(note.content),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = colors.onSurfaceVariant,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis,
+                                )
+                            }
+                        }
+                    }
+                    Spacer(Modifier.height(6.dp))
+                } else {
+                    Text(
+                        text = "还没有已学知识要点。可以先只填主题，或完成一次学习后再回来按要点练习。",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.onSurfaceVariant,
+                        modifier = Modifier.padding(vertical = 4.dp),
+                    )
+                    Spacer(Modifier.height(6.dp))
+                }
+
+                Spacer(Modifier.height(12.dp))
+                Button(
+                    onClick = {
+                        if (topic.isBlank() && practiceSelected.isEmpty()) {
+                            practiceError = "请输入练习主题，或至少选择一条知识要点"
+                        } else {
+                            val hasSelectedNotes = practiceSelected.isNotEmpty()
+                            val overrideErrors = overrideDraft.errors(practice = true, hasSelectedNotes = hasSelectedNotes)
+                            if (overrideErrors.hasAny) {
+                                quizSubmitError = "请先修正出题设置中的输入"
+                                quizExpanded = true
+                            } else {
+                                practiceError = ""
+                                quizSubmitError = ""
+                                val rawOverrides = overrideDraft.practiceOverrides(hasSelectedNotes)
+                                val studyOverrides = if (rawOverrides.isEmptyOverride()) null else rawOverrides
+                                if (onStartPractice(topic, practiceSelected.toList(), studyOverrides)) {
+                                    topic = ""
+                                    practiceSelected = ArrayList()
+                                    practiceError = ""
+                                    overrideDraft = QuizOverrideDraft.EMPTY
+                                }
+                            }
+                        }
+                    },
+                    modifier = Modifier.fillMaxWidth().height(52.dp).testTag("home_start_practice"),
+                    shape = RoundedCornerShape(16.dp),
+                ) {
+                    Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(20.dp))
+                    Spacer(Modifier.width(6.dp))
+                    Text("开始练习", style = MaterialTheme.typography.titleMedium)
+                }
+
+                Spacer(Modifier.height(18.dp))
+                QuizOverridesSection(
+                    practice = true,
+                    hasSelectedNotes = practiceSelected.isNotEmpty(),
+                    selectedNoteIds = practiceSelected.toList(),
+                    draft = overrideDraft,
+                    onDraftChange = { overrideDraft = it },
+                    quiz = quizDefaults,
+                    overrides = overrides,
+                    expanded = quizExpanded,
+                    onExpandedChange = { quizExpanded = it },
+                    submitError = quizSubmitError,
+                    onClearSubmitError = { quizSubmitError = "" },
+                )
+            }
+        }
+    }
+}
