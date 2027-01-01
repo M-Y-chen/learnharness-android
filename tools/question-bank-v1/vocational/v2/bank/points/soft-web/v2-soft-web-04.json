@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-web",
+  "courseTitle": "Web前端开发",
+  "pointId": "v2-soft-web-04",
+  "topic": "JavaScript基础语法与DOM",
+  "chapterNo": 4,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-web-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 JavaScript 中，希望声明一个只在当前代码块内有效、且后续可以重新赋值的变量，应使用的关键字是（　）。",
+      "options": [
+        {"id": "A", "text": "`var`"},
+        {"id": "B", "text": "`const`"},
+        {"id": "C", "text": "`function`"},
+        {"id": "D", "text": "`let`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。`let` 声明的变量具有块级作用域，并且可以重新赋值，符合“只在当前代码块内有效、后续可以重新赋值”的要求。A 的 `var` 声明的变量是函数作用域（或全局作用域），不限于当前代码块；B 的 `const` 也是块级作用域，但声明后不能重新赋值；C 的 `function` 用于声明函数，不是声明普通变量的关键字。",
+      "tags": ["JavaScript", "let", "块级作用域", "变量声明"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "页面中有 `<p id=\"out\"></p>`，执行下列 JavaScript 代码后，页面上该段落显示的内容是（　）。\n`const nums = [1, 2, 3, 4];`\n`let sum = 0;`\n`for (const n of nums) {`\n`  if (n % 2 === 0) {`\n`    sum += n;`\n`  }`\n`}`\n`document.getElementById('out').textContent = sum;`",
+      "options": [
+        {"id": "A", "text": "`4`"},
+        {"id": "B", "text": "`10`"},
+        {"id": "C", "text": "`6`"},
+        {"id": "D", "text": "`2`"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。循环遍历 `nums` 中的 1、2、3、4，`n % 2 === 0` 只对偶数成立，因此 `sum` 依次加上 2 和 4：0+2=2、2+4=6，循环结束后 `sum` 为 6；`textContent = sum` 把段落内容设为 6。A 只统计了最后一个偶数 4；B 把全部数字相加得到 10；D 只统计了第一个偶数 2。",
+      "tags": ["JavaScript", "循环", "DOM", "textContent"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "页面中有如下结构：\n`<ul id=\"list\">`\n`  <li>苹果</li>`\n`  <li>香蕉</li>`\n`</ul>`\n现有如下 JavaScript 代码（在页面元素加载完成后执行）：\n`const list = document.getElementById('list');`\n请回答：\n（1）`document.getElementById('list')` 的作用是什么？它的返回值是什么类型的对象？\n（2）写出创建 `<li>` 元素、将其文本设为“橙子”并追加到 `list` 末尾的代码。\n（3）写出获取当前列表中所有 `<li>` 元素个数的 JavaScript 代码（至少一种写法）。\n（4）若设置文本时分别使用 `innerHTML` 和 `textContent`，两者有什么区别？本题只显示纯文本“橙子”，推荐用哪一个？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`document.getElementById('list')` 根据 id 属性在文档中查找元素，返回 id 为 `list` 的 DOM 元素对象（本题是 `<ul>` 元素）；如果找不到则返回 `null`。\n（2）`const li = document.createElement('li'); li.textContent = '橙子'; list.appendChild(li);`（也可用 `list.append(li)`）。\n（3）`document.querySelectorAll('#list li').length`；也可写 `list.children.length`、`list.getElementsByTagName('li').length` 或 `document.querySelector('#list').querySelectorAll('li').length` 等。\n（4）`textContent` 把内容当作纯文本处理，不会解析其中的 HTML 标签；`innerHTML` 会把字符串按 HTML 解析并生成相应元素。本题只需要显示纯文本“橙子”，推荐使用 `textContent`，既直观又能避免把用户输入当作 HTML 执行带来的安全风险。\n评分要点：第(1)问答出按 id 查找元素、返回元素对象（找不到为 null）得 1 分；第(2)问写出 `createElement`、设置文本、`appendChild`/`append` 得 2 分；第(3)问写出任意一种正确获取数量的写法得 1 分；第(4)问答出 `textContent` 按纯文本处理、`innerHTML` 解析 HTML，并推荐 `textContent` 得 2 分。等价写法同样给分。",
+      "explanation": "本题考查 JavaScript 基础语法与 DOM 操作。`getElementById` 按 id 查找元素；创建元素用 `document.createElement`，设置文本可用 `textContent`，插入用 `appendChild` 或 `append`；获取元素集合可用 `querySelectorAll`、`children` 等。`innerHTML` 会解析 HTML，若内容来自用户输入可能带来安全风险；只显示纯文本时应优先用 `textContent`。",
+      "tags": ["JavaScript", "DOM", "createElement", "textContent", "querySelectorAll"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 JavaScript 基础语法与 DOM 操作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`const` 声明的变量可以在后续代码中重新赋值，例如 `const x = 1; x = 2;` 是合法的。"},
+        {"id": "B", "text": "`===` 是严格相等比较，不会自动进行类型转换；`'1' === 1` 的结果是 `false`，而 `'1' == 1` 的结果是 `true`。"},
+        {"id": "C", "text": "`document.querySelector('.item')` 返回文档中第一个匹配 class 为 `item` 的元素；`document.querySelectorAll('.item')` 返回匹配到的全部元素集合。"},
+        {"id": "D", "text": "通过 `element.textContent` 读取元素文本时，得到的是该元素及其后代元素的文本内容（不包含 HTML 标签本身）；设置它会用新的文本替换元素原有的全部内容（包括其中的子元素）。"}
+      ],
+      "answer": ["B", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。B 正确：`===` 同时比较值和类型，`'1'` 是字符串、`1` 是数字，所以严格相等为 `false`；`==` 会先做类型转换，所以 `'1' == 1` 为 `true`。C 正确：`querySelector` 返回第一个匹配元素，`querySelectorAll` 返回全部匹配元素组成的集合（NodeList）。D 正确：`textContent` 返回元素及其后代的文本拼接，不含标签；给 `textContent` 赋值会用纯文本替换原有内容。A 错误：`const` 声明的绑定不能重新赋值，执行 `x = 2` 会抛出 TypeError；需要重新赋值时应使用 `let`。",
+      "tags": ["JavaScript", "const", "相等比较", "DOM", "querySelector"],
+      "source": "原创"
+    }
+  ]
+}

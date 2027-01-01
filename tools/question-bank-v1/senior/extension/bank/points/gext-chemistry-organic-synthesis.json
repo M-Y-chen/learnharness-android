@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-organic-synthesis",
+  "topic": "有机合成与推断",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-organic-synthesis-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列反应中，属于取代反应的是（　　）",
+      "options": [
+        {"id": "A", "text": "乙烯使溴的四氯化碳溶液褪色"},
+        {"id": "B", "text": "苯与浓硝酸在浓硫酸催化、加热条件下反应"},
+        {"id": "C", "text": "乙醛与新制 $\\mathrm{Cu(OH)_2}$ 悬浊液共热"},
+        {"id": "D", "text": "乙烯在一定条件下发生加聚反应生成聚乙烯"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。苯与浓硝酸在浓硫酸催化、加热条件下发生硝化反应，苯环上的一个氢原子被硝基取代，属于取代反应，B 正确。乙烯使溴的四氯化碳溶液褪色是乙烯与溴发生加成反应，A 错误；乙醛与新制氢氧化铜悬浊液共热，乙醛被氧化为乙酸根，属于氧化反应，C 错误；乙烯发生加聚反应生成聚乙烯，属于加成聚合反应，D 错误。",
+      "tags": ["取代反应", "硝化反应", "加成反应", "氧化反应", "加聚反应"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-organic-synthesis-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "下列有机转化所选试剂和反应条件均正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "乙醇→乙醛：将绕成螺旋状的铜丝在酒精灯外焰上灼烧至红热，立即伸入乙醇中，反复几次"},
+        {"id": "B", "text": "溴乙烷→乙烯：加入 $\\mathrm{NaOH}$ 溶液并加热"},
+        {"id": "C", "text": "苯→溴苯：向苯中加入溴水，再加入 $\\mathrm{FeBr_3}$"},
+        {"id": "D", "text": "乙酸乙酯→乙酸：加入 $\\mathrm{NaOH}$ 溶液并加热，充分反应后分液"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。将灼烧至红热的铜丝伸入乙醇中，铜表面生成的 CuO 将乙醇催化氧化为乙醛，反复操作可提高乙醛产量，A 正确。B 项溴乙烷在 NaOH 水溶液中加热发生水解生成乙醇，制乙烯应在 NaOH 的乙醇溶液中加热发生消去反应，B 错误；C 项苯与溴水不反应，应使用液溴并在 FeBr3 催化下反应，C 错误；D 项乙酸乙酯在 NaOH 溶液中加热水解生成乙酸钠和乙醇，要得到乙酸需先酸化，D 错误。",
+      "tags": ["乙醇催化氧化", "溴乙烷消去", "苯的溴代", "酯的水解", "试剂与条件"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-organic-synthesis-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "聚氯乙烯（PVC）是重要的合成高分子材料。以乙烯为原料合成聚氯乙烯的路线可表示为：乙烯 $\\xrightarrow{\\mathrm{Cl_2}}$ A $\\xrightarrow{\\mathrm{NaOH}\\text{的乙醇溶液},\\ \\Delta}$ B $\\xrightarrow{\\text{一定条件}}$ 聚氯乙烯。已知 A 为含两个碳原子的卤代烃，B 能使溴的四氯化碳溶液褪色。请回答：\n(1) 写出 A、B 的结构简式和名称。\n(2) 写出乙烯→A 的化学方程式，并指出反应类型。\n(3) 写出 A→B 的化学方程式，并指出反应类型。\n(4) 写出 B→聚氯乙烯的化学方程式，并指出反应类型。\n(5) 设计一条由乙烯制备乙二醇的合成路线（用箭头表示，标明试剂和条件；无机试剂任选）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) A：$\\mathrm{CH_2ClCH_2Cl}$，1,2-二氯乙烷；B：$\\mathrm{CH_2=CHCl}$，氯乙烯。\n(2) $\\mathrm{CH_2=CH_2 + Cl_2 \\rightarrow CH_2ClCH_2Cl}$；加成反应。\n(3) $\\mathrm{CH_2ClCH_2Cl + NaOH} \\xrightarrow[\\Delta]{\\text{乙醇}} \\mathrm{CH_2=CHCl + NaCl + H_2O}$；消去反应。\n(4) $n\\,\\mathrm{CH_2=CHCl} \\xrightarrow{\\text{一定条件}} \\mathrm{[CH_2-CHCl]}_n$；加聚反应（加成聚合反应）。\n(5) $\\mathrm{CH_2=CH_2} \\xrightarrow{\\mathrm{Br_2}/\\mathrm{CCl_4}} \\mathrm{CH_2BrCH_2Br} \\xrightarrow[\\Delta]{\\mathrm{NaOH}\\text{水溶液}} \\mathrm{HOCH_2CH_2OH}$（或乙烯先与 $\\mathrm{Cl_2}$ 加成生成 1,2-二氯乙烷，再在 NaOH 水溶液中加热水解生成乙二醇）。\n评分要点：共 15 分。\n① A、B 的结构简式各 1 分、名称各 1 分，共 4 分；结构简式与名称对应错误不得分。\n② 化学方程式 2 分（配平、条件、产物正确）；反应类型“加成反应”1 分。\n③ 化学方程式 2 分（NaOH、乙醇、加热条件齐全，产物正确）；反应类型“消去反应”1 分。\n④ 化学方程式 2 分（链节、n、条件正确）；反应类型“加聚反应”1 分。\n⑤ 每一步的试剂和条件正确各 1 分，共 2 分；用 Br2 或 Cl2 先加成、再用 NaOH 水溶液加热水解均可，缺少试剂或条件扣对应步骤分。\n评分口径说明：第(3)问条件写“NaOH 的乙醇溶液、加热”同样给分；第(4)问链节写成 $\\mathrm{[CH_2-CHCl]}_n$ 或 $\\mathrm{[CH_2CHCl]}_n$ 均可；第(5)问若用乙烯先与 Cl2 加成，再水解，同样正确。",
+      "explanation": "思路：乙烯与 Cl2 发生加成生成 1,2-二氯乙烷；1,2-二氯乙烷在 NaOH 的乙醇溶液中加热发生消去反应生成氯乙烯；氯乙烯发生加聚反应生成聚氯乙烯。乙烯制备乙二醇，可先与 Br2（或 Cl2）加成生成 1,2-二溴乙烷（或 1,2-二氯乙烷），再在 NaOH 水溶液中加热水解。易错点：A→B 的消去条件写成 NaOH 水溶液（会生成乙二醇）；加聚方程式漏写 n 或链节；由乙烯制备乙二醇时未先加成，直接让乙烯水解。",
+      "tags": ["聚氯乙烯", "消去反应", "加聚反应", "合成路线", "官能团转化"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-organic-synthesis-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列有关有机合成与推断的说法正确的是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "由乙醇制乙烯、由溴乙烷制乙烯的反应都属于消去反应"},
+        {"id": "B", "text": "用酸性 $\\mathrm{KMnO_4}$ 溶液除去乙烷中混有的少量乙烯，可将乙烯氧化为 $\\mathrm{CO_2}$ 而制得纯净乙烷"},
+        {"id": "C", "text": "乙酸乙酯在碱性条件下水解生成乙酸和乙醇，反应类型为取代反应"},
+        {"id": "D", "text": "苯酚与甲醛在酸或碱催化下可发生缩聚反应生成酚醛树脂"}
+      ],
+      "answer": ["A", "D"],
+      "reference": "",
+      "explanation": "正确答案：AD。乙醇在浓硫酸、加热条件下发生消去反应生成乙烯，溴乙烷在 NaOH 的乙醇溶液中加热发生消去反应生成乙烯，A 正确。用酸性高锰酸钾溶液除去乙烷中的乙烯时，乙烯被氧化生成 CO2，会引入新的气体杂质，不能得到纯净乙烷，应使用溴水，B 错误。乙酸乙酯在碱性条件下水解生成乙酸钠和乙醇，不是乙酸和乙醇，C 错误。苯酚与甲醛在酸或碱催化下发生缩聚反应生成酚醛树脂，D 正确。",
+      "tags": ["消去反应", "除杂", "酯的水解", "缩聚反应", "酚醛树脂"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-organic-synthesis-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "以甲苯为原料合成芳香族化合物 E 的路线如下（部分无机试剂和条件略去）：\n甲苯 $\\xrightarrow{\\mathrm{Cl_2},\\ \\text{光照}}$ A $\\xrightarrow{\\mathrm{NaOH}\\text{水溶液},\\ \\Delta}$ B $\\xrightarrow{\\mathrm{O_2},\\ \\mathrm{Cu},\\ \\Delta}$ C $\\xrightarrow{\\mathrm{O_2},\\ \\text{催化剂},\\ \\Delta}$ D $\\xrightarrow{\\mathrm{B},\\ \\text{浓硫酸},\\ \\Delta}$ E\n已知 A 的分子式为 $\\mathrm{C_7H_7Cl}$。下列说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "A 是氯苯，由甲苯制 A 的反应属于取代反应"},
+        {"id": "B", "text": "B→C 的反应中，Cu 作氧化剂，$\\mathrm{O_2}$ 作还原剂"},
+        {"id": "C", "text": "D 能与 $\\mathrm{NaHCO_3}$ 反应放出 $\\mathrm{CO_2}$，也能发生银镜反应"},
+        {"id": "D", "text": "E 的分子式为 $\\mathrm{C_{14}H_{12}O_2}$，在 $\\mathrm{NaOH}$ 溶液中加热水解生成苯甲酸钠和苯甲醇"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。甲苯与 Cl2 在光照下发生侧链上的取代反应，结合 A 的分子式为 C7H7Cl 可知 A 为氯化苄（C6H5CH2Cl），不是氯苯，A 错误；A 在 NaOH 水溶液中加热水解生成 B（苯甲醇 C6H5CH2OH）；B 在 Cu 催化下被 O2 氧化生成 C（苯甲醛 C6H5CHO），该反应中 Cu 作催化剂、O2 作氧化剂，B 错误；C 继续被氧化生成 D（苯甲酸 C6H5COOH）；D 与 B 在浓硫酸、加热条件下发生酯化反应生成 E（苯甲酸苄酯 C6H5COOCH2C6H5）。E 的分子式为 C14H12O2，在 NaOH 溶液中加热水解生成苯甲酸钠和苯甲醇，D 正确。D（苯甲酸）能与 NaHCO3 反应放出 CO2，但不含醛基，不能发生银镜反应，C 错误。",
+      "tags": ["有机推断", "甲苯", "苯甲醇", "苯甲酸苄酯", "酯化反应"],
+      "source": "原创"
+    }
+  ]
+}

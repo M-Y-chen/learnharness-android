@@ -1,0 +1,2044 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-auto-inspector-a",
+  "title": "汽车检测诊断师岗位笔试模拟卷（A卷）",
+  "jobId": "job-auto-inspector",
+  "jobTitle": "汽车检测诊断师",
+  "familyId": "fam-manufacturing",
+  "familyTitle": "机械与汽车制造",
+  "directionId": "auto",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-auto-inspector-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "汽车检测诊断师受理客户检测委托后，开始检测前首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把车辆开上检测线，不必核对委托内容"
+        },
+        {
+          "id": "B",
+          "text": "先拆检发动机和底盘，再确定检测项目"
+        },
+        {
+          "id": "C",
+          "text": "先出具检测报告，检测数据后补"
+        },
+        {
+          "id": "D",
+          "text": "核对车辆信息与检测委托单，确认检测项目、客户需求和车辆当前状态，检查有无影响检测安全的异常"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。检测前应先核对车辆信息和委托单，明确检测项目与客户需求，并检查车辆状态和影响检测安全的异常，这是后续检测有效、报告可追溯的前提。A 不核对委托内容就上检测线，容易漏检或错检；B 检测前先拆检会改变车辆状态，也可能超出委托范围；C 先出报告后补数据违背客观真实原则。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测受理"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-auto-inspector-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "车辆检测完成后，汽车检测诊断师填写检测报告时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "如实记录检测项目、检测数据和判定依据，给出检测结论与维修建议，并签字确认"
+        },
+        {
+          "id": "B",
+          "text": "为提高检测通过率，可适当修改不合格数据"
+        },
+        {
+          "id": "C",
+          "text": "只写合格或不合格结论，不必记录检测数据和判定依据"
+        },
+        {
+          "id": "D",
+          "text": "沿用其他车辆的检测报告模板，只改车牌号即可"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。检测报告应真实记录检测项目、数据、判定依据、结论和维修建议，并由检测人员签字确认，保证客观、完整、可追溯。B 修改不合格数据属于弄虚作假，会掩盖安全隐患；C 缺少检测数据和判定依据，结论无法复核；D 套用其他车辆报告属于伪造报告，不能反映被检车辆的真实状态。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测报告"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-auto-inspector-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某车因行驶跑偏到店，检测诊断师使用四轮定位仪进行检测。检测前的做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轮胎气压和磨损情况不影响定位结果，可直接测量"
+        },
+        {
+          "id": "B",
+          "text": "检查轮胎气压、轮胎磨损和底盘间隙，确认车辆停在水平举升台上并固定，安装传感器并按设备要求校准后测量"
+        },
+        {
+          "id": "C",
+          "text": "举升台未锁止时也可测量，只要车辆能停住"
+        },
+        {
+          "id": "D",
+          "text": "不用安装传感器，凭观察轮胎方向即可判断定位参数"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。四轮定位检测前应检查轮胎气压、磨损和底盘间隙，确认车辆停放水平、固定可靠，安装传感器并按要求校准后测量。A 胎压和轮胎磨损会影响定位参数和测量结果，不能忽略；C 举升台未锁止存在车辆移动风险，也会影响测量准确性；D 目测无法得到准确的定位参数。",
+      "tags": [
+        "汽车检测诊断师",
+        "四轮定位检测"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-auto-inspector-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "检测诊断师使用诊断仪读取某车数据流，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只看一眼瞬时数值，不与标准或工况对比就下结论"
+        },
+        {
+          "id": "B",
+          "text": "把数据流中的数值都当作故障信息，数值变化即判定部件损坏"
+        },
+        {
+          "id": "C",
+          "text": "记录转速、温度、电压和传感器信号等关键数据，结合工况、维修资料和车辆症状分析，不凭单一数据下结论"
+        },
+        {
+          "id": "D",
+          "text": "为提高效率，可在检测过程中随意拔插诊断接口"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。数据流分析应记录关键参数，结合工况、维修资料和车辆症状综合判断，不能只凭单一数值下结论。A 瞬时数值不能代表整个工况，容易误判；B 数据变化不一定代表部件损坏，需与正常范围或标准对比；D 检测过程中随意拔插诊断接口可能造成接触不良、数据中断甚至损坏接口。",
+      "tags": [
+        "汽车检测诊断师",
+        "数据流分析"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-auto-inspector-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某车在制动检测台上检测时，出现制动跑偏、制动力明显异常。检测诊断师应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续加速完成检测，以免影响节拍"
+        },
+        {
+          "id": "B",
+          "text": "忽略异常，按合格处理"
+        },
+        {
+          "id": "C",
+          "text": "直接判定为驾驶员操作问题，不必记录"
+        },
+        {
+          "id": "D",
+          "text": "立即停止检测，确认人员和设备安全后记录异常，检查轮胎气压、制动片和制动液等，必要时安排复检并给出维修建议"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。制动检测出现跑偏或制动力异常时，应立即停止检测，确保人员和设备安全，记录异常并检查轮胎、制动片、制动液等可能原因，必要时复检并给出维修建议。A 继续加速可能引发车辆失控或设备损坏；B 忽视异常按合格处理会放过安全隐患；C 未经检查就归咎驾驶员，缺乏依据且无法解决问题。",
+      "tags": [
+        "汽车检测诊断师",
+        "制动检测异常"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-auto-inspector-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "检测诊断师进行汽油车排放检测时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "确认设备预热、校准和取样管路连接正常，按操作规程在规定的检测工况下取样并记录数据"
+        },
+        {
+          "id": "B",
+          "text": "在密闭、不通风的车间内长时间怠速检测"
+        },
+        {
+          "id": "C",
+          "text": "取样管路漏气也继续检测，数据可作为判定依据"
+        },
+        {
+          "id": "D",
+          "text": "为缩短时间，可跳过规定的检测工况直接读取数据"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。排放检测前应确认设备预热、校准和取样管路连接正常，并在规定工况下取样记录。B 密闭不通风环境会使废气积聚，存在中毒风险；C 取样管路漏气会使样气被稀释，检测数据失真，不能作为判定依据；D 跳过规定工况会改变排放状态，检测结果无效。",
+      "tags": [
+        "汽车检测诊断师",
+        "排放检测"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-diag-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-01",
+      "topic": "汽车维护制度与保养项目",
+      "prompt": "在汽车维护制度中，以清洁、补给和安全检视为中心，通常由驾驶员在出车前、行车中和收车后执行的维护是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "日常维护"
+        },
+        {
+          "id": "B",
+          "text": "一级维护"
+        },
+        {
+          "id": "C",
+          "text": "二级维护"
+        },
+        {
+          "id": "D",
+          "text": "总成修理"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。日常维护由驾驶员在出车前、行车中和收车后执行，以清洁、补给和安全检视为中心。B 的一级维护通常以清洁、润滑、紧固为中心；C 的二级维护通常以检查、调整为中心，并包含轮胎换位等作业；D 的总成修理属于修理作业，不属于日常维护。",
+      "tags": [
+        "汽车维护",
+        "日常维护",
+        "保养制度"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-structure-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-01",
+      "topic": "汽车总体构造与分类",
+      "prompt": "按照汽车总体构造的划分，汽车底盘一般由（　）组成。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传动系、行驶系、转向系和制动系"
+        },
+        {
+          "id": "B",
+          "text": "发动机、传动系和车身"
+        },
+        {
+          "id": "C",
+          "text": "电源系、起动系和点火系"
+        },
+        {
+          "id": "D",
+          "text": "车架、车桥和车轮"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。汽车底盘通常由传动系、行驶系、转向系和制动系四部分组成，其作用是接受发动机的动力，使汽车产生运动并按驾驶员的意图行驶。B 把属于动力装置的发动机和属于车身的部分混入底盘；C 中的电源系、起动系和点火系属于电气设备；D 中的车架、车桥和车轮只是行驶系的主要部件，不能概括整个底盘。",
+      "tags": [
+        "汽车构造",
+        "汽车底盘",
+        "总体构造"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-elec-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-01",
+      "topic": "汽车电源系统",
+      "prompt": "汽车上常用的铅酸蓄电池在发动机起动时主要向（　）提供大电流。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起动机"
+        },
+        {
+          "id": "B",
+          "text": "前照灯"
+        },
+        {
+          "id": "C",
+          "text": "鼓风机"
+        },
+        {
+          "id": "D",
+          "text": "音响"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。起动发动机时，蓄电池向起动机提供大电流，由起动机产生电磁转矩带动曲轴旋转；发动机起动后，发电机向全车用电设备供电并给蓄电池充电。前照灯、鼓风机和音响属于一般用电设备，不是起动时蓄电池大电流的主要供给对象。",
+      "tags": [
+        "电源系统",
+        "蓄电池",
+        "起动机"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-diag-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-02",
+      "topic": "常用工具、量具与检测设备",
+      "prompt": "用分度值为 0.02 mm 的游标卡尺测量某工件外径，主尺读数为 12 mm，游标尺上第 8 条刻线与主尺刻线对齐，则测量结果为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.08 mm"
+        },
+        {
+          "id": "B",
+          "text": "12.80 mm"
+        },
+        {
+          "id": "C",
+          "text": "12.16 mm"
+        },
+        {
+          "id": "D",
+          "text": "12.20 mm"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。游标卡尺读数等于主尺读数加上游标对齐格数乘以分度值，即 12 mm + 8 × 0.02 mm = 12.16 mm。A 误把 8 格当成 0.08 mm；B 把 0.16 mm 误读为 0.80 mm；D 误把 10 格对应的 0.20 mm 当成结果。",
+      "tags": [
+        "量具",
+        "游标卡尺",
+        "读数"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-structure-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-02",
+      "topic": "发动机结构与工作原理",
+      "prompt": "四冲程汽油发动机完成一个工作循环时，曲轴旋转（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "半周（180°）"
+        },
+        {
+          "id": "B",
+          "text": "一周（360°）"
+        },
+        {
+          "id": "C",
+          "text": "两周（720°）"
+        },
+        {
+          "id": "D",
+          "text": "四周（1440°）"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。四冲程发动机一个工作循环包括进气、压缩、做功、排气四个行程，活塞往复运动四次，曲轴旋转两周（720°），凸轮轴旋转一周（360°）。A、B 的转数不足以完成四个行程；D 相当于把曲轴转数多算了一倍。",
+      "tags": [
+        "发动机",
+        "四冲程",
+        "工作循环"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-elec-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-02",
+      "topic": "起动与点火系统",
+      "prompt": "汽油机点火系统中，产生电火花点燃可燃混合气的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "点火线圈"
+        },
+        {
+          "id": "B",
+          "text": "分电器"
+        },
+        {
+          "id": "C",
+          "text": "火花塞"
+        },
+        {
+          "id": "D",
+          "text": "起动机"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。火花塞安装在气缸盖上，其电极间隙被高压电击穿时产生电火花，点燃气缸内的可燃混合气。A 的点火线圈用于把低压电转变为高压电；B 的分电器在传统点火系统中用于分配高压电并控制点火时刻；D 的起动机用于起动发动机，不产生点火火花。",
+      "tags": [
+        "点火系统",
+        "火花塞",
+        "汽油机"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-diag-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-03",
+      "topic": "发动机常见故障诊断",
+      "prompt": "发动机起动时，起动机能带动曲轴正常转动，但发动机不能着火运转。首先应检查（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轮胎气压是否正常"
+        },
+        {
+          "id": "B",
+          "text": "燃油是否充足、点火系统能否正常产生电火花"
+        },
+        {
+          "id": "C",
+          "text": "制动液液位是否正常"
+        },
+        {
+          "id": "D",
+          "text": "空调制冷剂是否充足"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。起动机能带动曲轴正常转动，说明蓄电池和起动系统基本正常，发动机不能着火应重点检查燃油供给和点火系统，如燃油是否充足、喷油器是否喷油、火花塞能否正常跳火，以及进气和气缸压缩是否正常等。A、C、D 分别属于行驶系、制动系和空调系统，与发动机能否着火没有直接关系。",
+      "tags": [
+        "发动机",
+        "起动故障",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-structure-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-03",
+      "topic": "曲柄连杆机构与配气机构",
+      "prompt": "在曲柄连杆机构中，承受气体压力并作往复直线运动的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "曲轴"
+        },
+        {
+          "id": "B",
+          "text": "活塞"
+        },
+        {
+          "id": "C",
+          "text": "飞轮"
+        },
+        {
+          "id": "D",
+          "text": "凸轮轴"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。活塞在气缸内承受燃气压力并作往复直线运动，通过连杆把力传给曲轴。A 的曲轴作旋转运动，把活塞连杆传来的力转变为转矩输出；C 的飞轮储存能量、使发动机运转平稳；D 的凸轮轴属于配气机构，用于驱动气门开闭。",
+      "tags": [
+        "曲柄连杆机构",
+        "活塞",
+        "发动机"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-elec-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-03",
+      "topic": "照明与信号系统",
+      "prompt": "汽车前照灯的主要作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在夜间或低能见度时向其他车辆显示本车的宽度和位置"
+        },
+        {
+          "id": "B",
+          "text": "照亮车辆前方道路，保证夜间或低能见度条件下的行车安全"
+        },
+        {
+          "id": "C",
+          "text": "向其他道路使用者指示车辆的转向意图"
+        },
+        {
+          "id": "D",
+          "text": "照亮车厢内部，方便乘员阅读"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。前照灯安装在汽车前部，用于在夜间或低能见度条件下照亮车辆前方道路，保证行车安全，一般有远光和近光两种工作状态。A 描述的是示廓灯、位置灯的作用；C 描述的是转向信号灯的作用；D 描述的是车内照明灯的作用。",
+      "tags": [
+        "照明系统",
+        "前照灯",
+        "汽车电气"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-diag-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-04",
+      "topic": "底盘与制动系统故障诊断",
+      "prompt": "汽车行驶中制动时，车辆明显向道路一侧偏转，这种现象通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制动拖滞"
+        },
+        {
+          "id": "B",
+          "text": "制动失效"
+        },
+        {
+          "id": "C",
+          "text": "制动异响"
+        },
+        {
+          "id": "D",
+          "text": "制动跑偏"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。制动时车辆明显向一侧偏转，说明左右车轮制动力不一致或悬架、转向等部位存在异常，这种现象称为制动跑偏。A 的制动拖滞指松开制动踏板后制动不能及时解除；B 的制动失效指制动力严重不足或完全丧失；C 的制动异响指制动时产生异常噪声。",
+      "tags": [
+        "制动系统",
+        "制动跑偏",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-structure-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-04",
+      "topic": "燃油供给与进排气系统",
+      "prompt": "在现代汽油机电控燃油喷射系统中，将燃油雾化并喷入进气歧管或气缸的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "燃油泵"
+        },
+        {
+          "id": "B",
+          "text": "燃油滤清器"
+        },
+        {
+          "id": "C",
+          "text": "空气滤清器"
+        },
+        {
+          "id": "D",
+          "text": "喷油器"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。喷油器在电子控制单元的控制下开启，把一定压力和数量的燃油雾化后喷入进气歧管或气缸，与空气形成可燃混合气。A 的燃油泵负责把燃油从油箱输送并建立压力；B 的燃油滤清器负责过滤燃油中的杂质；C 的空气滤清器负责过滤进入发动机的空气。",
+      "tags": [
+        "汽油机",
+        "燃油供给",
+        "喷油器"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-auto-elec-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-04",
+      "topic": "仪表与辅助电气",
+      "prompt": "汽车仪表中，用于显示发动机冷却液温度的仪表是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "燃油表"
+        },
+        {
+          "id": "B",
+          "text": "车速里程表"
+        },
+        {
+          "id": "C",
+          "text": "转速表"
+        },
+        {
+          "id": "D",
+          "text": "水温表"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。水温表用于显示发动机冷却液的温度，帮助驾驶员判断冷却系统工作是否正常。A 的燃油表显示油箱内燃油量；B 的车速里程表显示行驶速度和累计行驶里程；C 的转速表显示发动机曲轴转速。",
+      "tags": [
+        "仪表",
+        "水温表",
+        "汽车电气"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "汽车检测诊断师出具检测报告时，应符合的要求有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只需写明合格或不合格，不必记录检测数据和判定依据"
+        },
+        {
+          "id": "B",
+          "text": "检测项目、检测数据、判定依据和结论应完整、客观、可追溯"
+        },
+        {
+          "id": "C",
+          "text": "对发现的异常和安全隐患给出明确、可操作的维修建议"
+        },
+        {
+          "id": "D",
+          "text": "报告应由检测人员签字确认，并按规定保存相关记录"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。检测报告应完整、客观、可追溯，包含检测项目、数据、判定依据和结论，对异常和安全隐患给出可操作的维修建议，并由检测人员签字、按规定保存记录。A 只写结论不写数据和依据，报告无法复核，也不符合可追溯要求。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测报告规范"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "面对客户描述的偶发故障，检测诊断师的做法合理的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "详细询问故障出现的时间、工况、频率和伴随现象，并查阅车辆维修记录"
+        },
+        {
+          "id": "B",
+          "text": "现场未复现故障，就直接判定车辆无故障并拒绝进一步检查"
+        },
+        {
+          "id": "C",
+          "text": "仅凭经验直接更换总成，省去检测步骤"
+        },
+        {
+          "id": "D",
+          "text": "根据症状制定检测方案，必要时在确保安全的前提下路试或用诊断设备采集数据并留存记录"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。偶发故障应详细询问出现条件、频率和伴随现象，查阅维修记录，并制定检测方案，必要时安全路试或采集数据留存。B 未复现不等于无故障，直接拒检可能漏掉间歇性隐患；C 仅凭经验更换总成，缺少检测依据，容易误修并增加客户费用。",
+      "tags": [
+        "汽车检测诊断师",
+        "偶发故障处理"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某检测站对检测设备进行日常使用与维护管理，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制动检测台等设备只要还能显示数据，就不必按周期校准"
+        },
+        {
+          "id": "B",
+          "text": "诊断设备软件和检测数据不需要备份，也不需要更新"
+        },
+        {
+          "id": "C",
+          "text": "按周期对检测设备进行校准或核查，使用前确认设备状态、量程和连接正常"
+        },
+        {
+          "id": "D",
+          "text": "建立设备使用记录，发现故障或数据异常时及时停用、报修并标识"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。检测设备应按周期校准或核查，使用前确认状态、量程和连接正常，并建立使用记录；发现故障或数据异常时应停用、报修和标识。A 设备能显示数据不代表数据准确，未经校准的设备不能保证检测结果可靠；B 软件不更新可能影响功能，检测数据不备份则难以追溯和复核。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测设备管理"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-01",
+      "topic": "汽车维护制度与保养项目",
+      "prompt": "关于汽车维护制度与保养项目，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "日常维护由驾驶员在出车前、行车中和收车后执行，以清洁、补给和安全检视为中心"
+        },
+        {
+          "id": "B",
+          "text": "维护作业应参照车辆使用说明书和维护手册规定的周期与项目进行，并可结合使用条件合理调整"
+        },
+        {
+          "id": "C",
+          "text": "二级维护的主要工作只是更换机油和机油滤清器，不需要检查制动和轮胎"
+        },
+        {
+          "id": "D",
+          "text": "只要车辆外观干净，就可以不检查制动液液位和轮胎气压"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。日常维护由驾驶员在出车前、行车中和收车后执行，以清洁、补给和安全检视为中心，A 正确；维护作业应参照车辆使用说明书和维护手册规定的周期与项目，并结合使用条件合理调整，B 正确。C 错误，二级维护通常以检查、调整为中心，需要检查制动、轮胎等，不只是更换机油和机油滤清器；D 错误，外观清洁与制动液液位、轮胎气压等安全项目无关，不能据此省略检查。",
+      "tags": [
+        "汽车维护",
+        "维护制度",
+        "保养项目"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-01",
+      "topic": "汽车电源系统",
+      "prompt": "关于汽车电源系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起动发动机时，蓄电池向起动机提供大电流；起动后发电机成为主要电源"
+        },
+        {
+          "id": "B",
+          "text": "交流发电机一般由转子、定子、整流器、端盖以及电压调节器（现代多为内置）等组成"
+        },
+        {
+          "id": "C",
+          "text": "交流发电机输出的是交流电，可以直接供给车载用电设备，不需要整流"
+        },
+        {
+          "id": "D",
+          "text": "发动机正常运转时，发电机只给蓄电池充电，不向其他用电设备供电"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。起动时蓄电池向起动机提供大电流，起动后发电机成为主要电源，A 正确；交流发电机一般由转子、定子、整流器、端盖以及电压调节器（现代多内置）等组成，B 正确。C 错误，发电机发出的三相交流电必须经整流器整流为直流电后才能供车载用电设备和蓄电池使用；D 错误，发动机正常运转时发电机既要给蓄电池充电，也要向全车用电设备供电。",
+      "tags": [
+        "电源系统",
+        "交流发电机",
+        "蓄电池"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-02",
+      "topic": "发动机结构与工作原理",
+      "prompt": "关于四冲程发动机的结构与工作原理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "四冲程发动机每完成一个工作循环，曲轴旋转两周，凸轮轴旋转一周"
+        },
+        {
+          "id": "B",
+          "text": "柴油机在进气行程中吸入的是汽油与空气的混合气"
+        },
+        {
+          "id": "C",
+          "text": "汽油机由火花塞点火，柴油机依靠压缩空气的高温使喷入的柴油自行着火"
+        },
+        {
+          "id": "D",
+          "text": "四冲程发动机的四个行程依次为进气、压缩、做功、排气"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。四冲程发动机一个工作循环中曲轴旋转两周，凸轮轴由曲轴半速驱动、旋转一周，A 正确；汽油机采用火花塞点燃，柴油机采用压燃，C 正确；四个行程的顺序为进气、压缩、做功、排气，D 正确。B 错误，柴油机在进气行程吸入的是纯空气，不是汽油与空气的混合气，柴油是在压缩行程末期由喷油器喷入的。",
+      "tags": [
+        "发动机",
+        "四冲程",
+        "汽油机",
+        "柴油机"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-03",
+      "topic": "发动机常见故障诊断",
+      "prompt": "关于发动机常见故障诊断，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发动机水温过高时，应立即打开散热器盖检查冷却液，以便快速降温"
+        },
+        {
+          "id": "B",
+          "text": "冷起动困难可能与蓄电池电量不足、起动系统故障、燃油供给不足或点火能量弱等有关"
+        },
+        {
+          "id": "C",
+          "text": "诊断发动机故障时，应结合故障现象、工作原理和检测数据进行分析，先简单后复杂，避免盲目更换零件"
+        },
+        {
+          "id": "D",
+          "text": "排气冒黑烟通常说明混合气过稀，应减少喷油量"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。冷起动困难的原因可能涉及蓄电池电量不足、起动系统故障、燃油供给不足、点火能量弱以及进气或气缸压缩异常等，B 正确；诊断发动机故障应结合故障现象、工作原理和检测数据，先简单后复杂，避免盲目更换零件，C 正确。A 错误，水温过高时不能立即打开散热器盖，以免高温冷却液喷出烫伤，应停车自然降温后再检查；D 错误，排气冒黑烟通常说明混合气过浓、燃烧不完全，而不是过稀。",
+      "tags": [
+        "发动机",
+        "故障诊断",
+        "冷起动",
+        "排烟"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-03",
+      "topic": "照明与信号系统",
+      "prompt": "关于汽车照明与信号系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "前照灯的远光灯和近光灯可以同时作为制动灯使用"
+        },
+        {
+          "id": "B",
+          "text": "转向信号灯由闪光器控制闪烁，向其他道路使用者指示车辆的转向或变道意图"
+        },
+        {
+          "id": "C",
+          "text": "制动灯在驾驶员踩下制动踏板时点亮，用于提醒后方车辆注意减速"
+        },
+        {
+          "id": "D",
+          "text": "汽车喇叭属于照明系统的一部分，用于照亮前方道路"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。转向信号灯由闪光器控制闪烁，用于指示转向或变道意图，B 正确；制动灯由制动踏板控制，踩下制动踏板时点亮，提醒后方车辆减速，C 正确。A 错误，前照灯用于前方道路照明，远、近光灯不能兼作制动灯；D 错误，喇叭属于信号装置，利用声音发出警示信号，不具备照明功能。",
+      "tags": [
+        "照明系统",
+        "信号系统",
+        "转向信号灯",
+        "制动灯"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "请按先后顺序写出汽车检测诊断师完成一次委托检测的五个主要工作环节，并简要说明每个环节的工作内容。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 委托受理：核对客户与车辆信息，了解车辆使用情况和客户需求，确认检测项目、费用和交车时间，向客户说明检测流程及注意事项。\n(2) 检测准备：检查车辆状态和有无影响检测安全的异常，确认设备校准或自检状态，准备工具和记录表单，必要时制定检测方案。\n(3) 检测实施：按检测项目和操作规程使用设备检测，如实记录数据；发现异常或数据可疑时按规程复测复核，注意现场安全。\n(4) 数据分析与诊断：将检测数据与标准或正常范围对比，结合车辆症状、维修记录和必要的路试或诊断设备信息综合分析，确认问题及原因。\n(5) 报告与建议：出具客观、完整的检测报告，给出维修建议和复检要求，向客户解释结论，签字归档并按要求做好后续跟踪。\n评分要点：第(1)至(5)环节每答对一个得 2 分，共 10 分；环节名称相近、顺序合理且工作内容正确即可得分，只写环节名称无说明的酌情扣分。意思相近即可。",
+      "explanation": "本题考查检测诊断师的完整工作流程。合理顺序是“受理—准备—检测—分析诊断—报告建议”，其中检测前的安全确认和设备状态确认、检测中的数据记录与复核、报告后的解释与归档都不可省略。常见失分是只写“上检测线”而忽略委托确认、分析诊断和报告跟踪。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测工作流程"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某车仪表发动机故障提示灯点亮，客户反映车辆加速无力、油耗升高。请写出汽车检测诊断师从接车到给出维修建议的诊断思路和工作步骤（至少五点，每点 2 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 问询与记录：了解故障出现的时间、工况、频率、伴随现象、近期维修和加油情况，查阅维修记录，确认客户诉求。\n(2) 基本检查：检查外观、进气管路、真空管、油液、插接件以及有无异响、泄漏等，确认车辆是否存在影响检测安全的异常。\n(3) 读取信息：连接诊断设备读取故障信息和数据流，记录关键参数及对应工况，必要时进行静态和动态对比，不随意清除信息。\n(4) 分析验证：结合电路图、维修资料和检测数据，检查相关传感器、执行器、供电、搭铁、线路及机械部件，必要时路试或对比验证，避免盲目换件。\n(5) 结论与建议：明确故障原因或需进一步检查的项目，向客户说明检测结论、维修方案、费用和工期建议，维修后安排复检并做好记录。\n评分要点：每答出一点得 2 分，共 10 分；每点应体现具体工作内容，顺序合理、要点完整即可得分。意思相近即可。",
+      "explanation": "本题考查发动机动力下降类故障的诊断流程。正确思路是“问询—基本检查—读取信息—分析验证—结论建议”，强调用数据验证原因、不盲目换件。常见失分是一上来就更换传感器或总成，或只读取故障信息而不检查线路和机械部件，导致误判。",
+      "tags": [
+        "汽车检测诊断师",
+        "故障诊断案例"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "检测发现一辆营运车辆制动性能不符合要求，客户以“赶时间”为由要求出具合格报告。请回答：\n(1) 检测诊断师应如何处置？请写出至少三点（6 分）；\n(2) 检测报告中应写明哪些内容？请写出至少两点（4 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 处置：① 坚持客观公正，拒绝出具虚假合格报告，不因客户催促而修改数据或结论；② 向客户说明制动性能不合格的安全风险和营运车辆对制动性能的要求，告知需维修后复检；③ 如实记录检测结果，将不合格项和车辆信息按流程上报，按规定保存检测数据和报告，并提供维修建议和复检安排。\n(2) 报告内容：① 车辆和委托信息，检测项目、检测数据、判定依据、不合格的具体项目及检测结论；② 维修建议或处理意见、复检要求，检测人员签字和检测日期等。\n评分要点：第(1)问每点 2 分，最多 6 分；第(2)问每点 2 分，最多 4 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查检测诊断师在面对不当要求时的职业操守和报告规范。营运车辆制动性能关系行车安全，检测人员必须拒绝造假，如实记录、上报并说明风险，同时给出维修和复检路径。常见错误是“通融一下”修改结论，或只口头拒绝而不记录、不上报、不告知复检要求。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测合规与责任"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-01",
+      "topic": "汽车维护制度与保养项目",
+      "prompt": "请简述汽车定期维护的主要内容（从发动机、底盘、电气三个方面各写出一项），并说明为什么不能只凭“车辆能正常行驶”就省略维护项目。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 发动机方面：按周期更换机油和机油滤清器，检查空气滤清器、冷却液液位和状态、传动带、火花塞及有无油液渗漏等。\n(2) 底盘方面：检查轮胎气压、磨损和换位，检查制动片（盘）磨损、制动液液位与状态，检查转向拉杆球头、悬架减振器、传动轴防尘套等。\n(3) 电气方面：检查蓄电池状态和接线柱、发电机充电情况、灯光、喇叭、雨刮、仪表报警及线束连接等。\n(4) 不能省略的原因：许多零部件磨损、老化是逐渐发展的，早期往往没有明显驾驶感觉；定期检查可以及早发现制动、轮胎、转向、线束等方面的安全隐患，避免小故障扩大为事故；同时有利于保持车辆动力性、经济性和排放性能，延长使用寿命。维护应按车辆使用说明书和维护手册规定的周期和项目进行，并结合使用环境、路况和车辆实际状况合理调整，保留维护记录。\n评分要点：发动机、底盘、电气三方面各答出一项具体项目得3分；答出“早期隐患不易察觉、预防事故、保持性能”等理由得2分；答出按维护手册和实际使用情况合理调整得1分。意思相近即可。",
+      "explanation": "本题考查汽车定期维护的主要内容和预防性维护的意义。维护项目覆盖发动机、底盘、电气等多个系统，其价值在于在故障和磨损的早期发现并处理；车辆能够正常行驶并不代表各系统状态良好，制动、轮胎、转向等部位一旦失效后果严重，因此不能省略规定的维护项目。",
+      "tags": [
+        "汽车维护",
+        "定期维护",
+        "保养项目"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-03",
+      "topic": "照明与信号系统",
+      "prompt": "请简述汽车照明系统与信号系统的主要组成，并说明前照灯、转向信号灯、制动灯和危险警告灯的作用。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 照明系统一般包括前照灯（远光灯、近光灯）、雾灯、示廓灯、位置灯、牌照灯、倒车灯、车内照明灯和仪表照明灯等；信号系统一般包括转向信号灯、危险警告灯、制动灯、喇叭及倒车蜂鸣器等。不同教材对个别灯光的归类可能略有差异，但作用相同。\n(2) 前照灯：在夜间或低能见度条件下照亮车辆前方道路，远光灯用于远距离照明，近光灯用于会车和跟车时照明，避免使对方驾驶员眩目。\n(3) 转向信号灯：由闪光器控制闪烁，向其他道路使用者指示车辆转弯或变道的意图；危险警告灯：在车辆故障、发生事故、临时停车或能见度很低等情况下，使左右转向灯同时闪烁，警示周围车辆和行人。\n(4) 制动灯：驾驶员踩下制动踏板时点亮，向后方车辆发出减速或停车信号，提醒后车注意保持车距。\n评分要点：照明系统与信号系统的组成各答出两项及以上得2分；前照灯作用答对得1分；转向信号灯作用答对得1分；制动灯作用答对得1分；危险警告灯作用答对得1分。意思相近即可。",
+      "explanation": "本题考查照明与信号系统的组成和常见灯光的作用。照明系统侧重为驾驶员和乘员提供照明，信号系统侧重向其他道路使用者传递车辆状态和驾驶意图；前照灯、转向信号灯、制动灯和危险警告灯分别对应前方照明、转向示意、制动警示和危险警示。",
+      "tags": [
+        "照明系统",
+        "信号系统",
+        "前照灯",
+        "危险警告灯"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-06",
+      "topic": "转向系与制动系",
+      "prompt": "请简述汽车转向系的主要组成及动力转向系统的作用，并说明汽车制动系的基本组成和 ABS（防抱死制动系统）的主要作用。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 转向系一般由转向操纵机构（转向盘、转向轴等）、转向器和转向传动机构（转向摇臂、直拉杆、横拉杆、转向节臂等）组成，不同布置形式的具体部件有所不同。转向器用于放大转向力矩、改变力的传递方向；转向传动机构把转向器的运动传给转向轮，使左右转向轮按一定关系偏转。\n(2) 动力转向系统借助发动机或电动机提供的动力帮助驾驶员克服转向阻力，使转向轻便、灵敏，减轻驾驶疲劳，并保证转向的随动性和路感；电动助力转向还可根据车速等信号调节助力大小。\n(3) 制动系一般由供能装置、控制装置、传动装置和制动器组成；按功能可分为行车制动系统、驻车制动系统、应急制动系统和辅助制动系统等。\n(4) ABS 通过轮速传感器监测车轮运动状态，在制动过程中自动调节制动压力，防止车轮抱死，使车轮保持一定的侧向附着和转向能力，从而提高制动时的方向稳定性和操纵性；ABS 不能消除所有工况下的制动距离，也不能替代驾驶员的安全操作。\n评分要点：转向系组成答对得1分，动力转向系统作用答对得1分；制动系组成答对得2分；ABS 作用答出“防止车轮抱死、保持转向能力和方向稳定性”得2分。意思相近即可。",
+      "explanation": "本题考查转向系、制动系的组成和 ABS 的作用。转向系按操纵机构、转向器、传动机构三部分理解，动力转向用于减小操纵力；制动系按功能有行车制动、驻车制动等，ABS 通过调节制动压力防止车轮抱死，提升制动时的方向稳定性和转向能力，但不能夸大其作用。",
+      "tags": [
+        "转向系",
+        "制动系",
+        "动力转向",
+        "ABS"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-auto-inspector-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-auto-inspector-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-auto-inspector-03",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-auto-inspector-04",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-auto-inspector-05",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-auto-inspector-06",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-auto-diag-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-auto-structure-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-auto-elec-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-auto-diag-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-auto-structure-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-auto-elec-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-auto-diag-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-auto-structure-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-auto-elec-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-auto-diag-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-auto-structure-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-auto-elec-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-auto-inspector-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-auto-inspector-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-auto-inspector-15",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-auto-diag-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-auto-elec-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-auto-structure-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-auto-diag-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-auto-elec-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-auto-inspector-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 委托受理：核对客户与车辆信息，了解车辆使用情况和客户需求，确认检测项目、费用和交车时间，向客户说明检测流程及注意事项。\n(2) 检测准备：检查车辆状态和有无影响检测安全的异常，确认设备校准或自检状态，准备工具和记录表单，必要时制定检测方案。\n(3) 检测实施：按检测项目和操作规程使用设备检测，如实记录数据；发现异常或数据可疑时按规程复测复核，注意现场安全。\n(4) 数据分析与诊断：将检测数据与标准或正常范围对比，结合车辆症状、维修记录和必要的路试或诊断设备信息综合分析，确认问题及原因。\n(5) 报告与建议：出具客观、完整的检测报告，给出维修建议和复检要求，向客户解释结论，签字归档并按要求做好后续跟踪。\n评分要点：第(1)至(5)环节每答对一个得 2 分，共 10 分；环节名称相近、顺序合理且工作内容正确即可得分，只写环节名称无说明的酌情扣分。意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-auto-inspector-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 问询与记录：了解故障出现的时间、工况、频率、伴随现象、近期维修和加油情况，查阅维修记录，确认客户诉求。\n(2) 基本检查：检查外观、进气管路、真空管、油液、插接件以及有无异响、泄漏等，确认车辆是否存在影响检测安全的异常。\n(3) 读取信息：连接诊断设备读取故障信息和数据流，记录关键参数及对应工况，必要时进行静态和动态对比，不随意清除信息。\n(4) 分析验证：结合电路图、维修资料和检测数据，检查相关传感器、执行器、供电、搭铁、线路及机械部件，必要时路试或对比验证，避免盲目换件。\n(5) 结论与建议：明确故障原因或需进一步检查的项目，向客户说明检测结论、维修方案、费用和工期建议，维修后安排复检并做好记录。\n评分要点：每答出一点得 2 分，共 10 分；每点应体现具体工作内容，顺序合理、要点完整即可得分。意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-auto-inspector-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 处置：① 坚持客观公正，拒绝出具虚假合格报告，不因客户催促而修改数据或结论；② 向客户说明制动性能不合格的安全风险和营运车辆对制动性能的要求，告知需维修后复检；③ 如实记录检测结果，将不合格项和车辆信息按流程上报，按规定保存检测数据和报告，并提供维修建议和复检安排。\n(2) 报告内容：① 车辆和委托信息，检测项目、检测数据、判定依据、不合格的具体项目及检测结论；② 维修建议或处理意见、复检要求，检测人员签字和检测日期等。\n评分要点：第(1)问每点 2 分，最多 6 分；第(2)问每点 2 分，最多 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-auto-diag-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 发动机方面：按周期更换机油和机油滤清器，检查空气滤清器、冷却液液位和状态、传动带、火花塞及有无油液渗漏等。\n(2) 底盘方面：检查轮胎气压、磨损和换位，检查制动片（盘）磨损、制动液液位与状态，检查转向拉杆球头、悬架减振器、传动轴防尘套等。\n(3) 电气方面：检查蓄电池状态和接线柱、发电机充电情况、灯光、喇叭、雨刮、仪表报警及线束连接等。\n(4) 不能省略的原因：许多零部件磨损、老化是逐渐发展的，早期往往没有明显驾驶感觉；定期检查可以及早发现制动、轮胎、转向、线束等方面的安全隐患，避免小故障扩大为事故；同时有利于保持车辆动力性、经济性和排放性能，延长使用寿命。维护应按车辆使用说明书和维护手册规定的周期和项目进行，并结合使用环境、路况和车辆实际状况合理调整，保留维护记录。\n评分要点：发动机、底盘、电气三方面各答出一项具体项目得3分；答出“早期隐患不易察觉、预防事故、保持性能”等理由得2分；答出按维护手册和实际使用情况合理调整得1分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-auto-elec-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 照明系统一般包括前照灯（远光灯、近光灯）、雾灯、示廓灯、位置灯、牌照灯、倒车灯、车内照明灯和仪表照明灯等；信号系统一般包括转向信号灯、危险警告灯、制动灯、喇叭及倒车蜂鸣器等。不同教材对个别灯光的归类可能略有差异，但作用相同。\n(2) 前照灯：在夜间或低能见度条件下照亮车辆前方道路，远光灯用于远距离照明，近光灯用于会车和跟车时照明，避免使对方驾驶员眩目。\n(3) 转向信号灯：由闪光器控制闪烁，向其他道路使用者指示车辆转弯或变道的意图；危险警告灯：在车辆故障、发生事故、临时停车或能见度很低等情况下，使左右转向灯同时闪烁，警示周围车辆和行人。\n(4) 制动灯：驾驶员踩下制动踏板时点亮，向后方车辆发出减速或停车信号，提醒后车注意保持车距。\n评分要点：照明系统与信号系统的组成各答出两项及以上得2分；前照灯作用答对得1分；转向信号灯作用答对得1分；制动灯作用答对得1分；危险警告灯作用答对得1分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-auto-structure-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 转向系一般由转向操纵机构（转向盘、转向轴等）、转向器和转向传动机构（转向摇臂、直拉杆、横拉杆、转向节臂等）组成，不同布置形式的具体部件有所不同。转向器用于放大转向力矩、改变力的传递方向；转向传动机构把转向器的运动传给转向轮，使左右转向轮按一定关系偏转。\n(2) 动力转向系统借助发动机或电动机提供的动力帮助驾驶员克服转向阻力，使转向轻便、灵敏，减轻驾驶疲劳，并保证转向的随动性和路感；电动助力转向还可根据车速等信号调节助力大小。\n(3) 制动系一般由供能装置、控制装置、传动装置和制动器组成；按功能可分为行车制动系统、驻车制动系统、应急制动系统和辅助制动系统等。\n(4) ABS 通过轮速传感器监测车轮运动状态，在制动过程中自动调节制动压力，防止车轮抱死，使车轮保持一定的侧向附着和转向能力，从而提高制动时的方向稳定性和操纵性；ABS 不能消除所有工况下的制动距离，也不能替代驾驶员的安全操作。\n评分要点：转向系组成答对得1分，动力转向系统作用答对得1分；制动系组成答对得2分；ABS 作用答出“防止车轮抱死、保持转向能力和方向稳定性”得2分。意思相近即可。"
+    }
+  ]
+}

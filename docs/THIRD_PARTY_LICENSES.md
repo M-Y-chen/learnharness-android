@@ -21,6 +21,8 @@
 | Markwon（core、inline-parser、ext-latex、ext-tables、linkify） | 4.6.2 | Apache-2.0 | Markdown 渲染、表格、自动链接、LaTeX 扩展桥接 |
 | CommonMark 及 GFM 表格扩展 | 0.13.0 | BSD-2-Clause | Markwon 的 Markdown 解析依赖（Atlassian CommonMark） |
 | **JLaTeXMath / jlatexmath-android** | 0.2.0（`ru.noties:jlatexmath-android`） | **GPL-2.0**（见下方说明） | LaTeX 公式排版与渲染 |
+| **sherpa-onnx** | 2.0.4（`app/libs/sherpa-onnx-2.0.4.aar`；保留 arm64-v8a 与 x86_64） | Apache-2.0 | 本地离线语音识别运行时；仅分发原生库，不内置模型 |
+| **ONNX Runtime** | 随 sherpa-onnx 2.0.4 AAR 分发（`libonnxruntime.so`） | MIT | 本地语音模型推理运行时；随 AAR 原样分发 |
 
 ### 关于 JLaTeXMath（GPLv2 + Classpath Exception）
 
@@ -35,6 +37,14 @@
 - Markwon 的 `ext-latex` 会注册 `MarkwonInlineParserPlugin`；Google 的 Markwon 发行包本身为 Apache-2.0。应用内「设置 → 关于 → 开源许可与第三方声明」同样列出了此项。
 
 > 发布者若对 AGPL-3.0 与 GPL-2.0(+Classpath Exception) 组件的组合分发有额外合规要求，请在发布前自行复核；本仓库已如实保留该库的原始许可信息与来源链接。
+
+### 本地语音运行时与 SenseVoiceSmall 模型（可选下载，不随 APK 分发）
+
+- **sherpa-onnx 2.0.4**（Apache-2.0）：本地离线语音识别运行时。AAR 来自 <https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.4>，文件为 `app/libs/sherpa-onnx-2.0.4.aar`；APK 仅打包 **arm64-v8a** 与 **x86_64** 两个 ABI 的原生库，不含 32 位 ABI。
+- **ONNX Runtime**（MIT）：随 sherpa-onnx AAR 分发的推理运行时（`libonnxruntime.so`）；源码与许可见 <https://github.com/microsoft/onnxruntime>。
+- **SenseVoiceSmall 模型**（**不随 APK 打包**）：来自 FunAudioLLM / SenseVoice（<https://github.com/FunAudioLLM/SenseVoice>）的语音识别模型权重，采用 sherpa-onnx 转换版本 `csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17`（Hugging Face），按 **FunASR Model Open Source License Agreement v1.1** 使用与分发（<https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE>）。
+  - 我们保留模型名称 `SenseVoiceSmall` 与来源信息；模型仅由用户在设置中主动确认后下载到本机应用私有目录（约 229 MB，`model.int8.onnx` + `tokens.txt`），应用不上传该模型；用户可随时删除。
+  - 模型文件 SHA-256：`model.int8.onnx` = `c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51`；`tokens.txt` = `f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc`（应用下载后校验）。
 
 ### FSRS-6 间隔重复调度核心（ts-fsrs，MIT）
 
@@ -55,7 +65,8 @@
 
 ## 外部服务（非内置 SDK）
 
-- **DeepSeek 云端语音识别（ASR，可选）**：应用通过 HTTPS 调用 `https://api.deepseek.com/v1/tools/asr`（可在构建期通过 `DEEPSEEK_ASR_BASE_URL` 覆盖）；仅当用户主动点击麦克风并已配置 DeepSeek Key 时才上传录音，按 DeepSeek 的计费与服务条款使用。**应用不内置 DeepSeek 的 SDK、模型或代码**，也不携带任何真实 API Key；`DeepSeekAsrClient` 是独立实现的 HTTP 客户端。
+- **DeepSeek 云端语音识别（ASR，可选）**：应用通过 HTTPS 调用 `https://api.deepseek.com/v1/tools/asr`（可在构建期通过 `DEEPSEEK_ASR_BASE_URL` 覆盖）；仅当用户主动点击麦克风并已配置**自己的** DeepSeek Key 时才直连上传录音，按 DeepSeek 的计费与服务条款使用。**应用不内置 DeepSeek 的 SDK、模型或代码**，也不携带任何真实 API Key；`DeepSeekAsrClient` 是独立实现的 HTTP 客户端。
+- **理阶 Pro 语音代理（可选，Pro 有效期用户）**：录音经 HTTPS 上传到发布者托管的 Supabase Edge Function `pro-llm` 的 `/v1/tools/asr`，由发布者使用其 DeepSeek Key 调 DeepSeek 语音转写；服务端不保存/不记录音频与转写文本，仅按 Pro 账号记录次数/请求等元数据。单次最长 60 秒，每 30 天最多 300 次，并计入 Pro 现有请求额度（详见 `docs/PRO_ANDROID.md` 与 `docs/PREVIEW_1.9.5.md`）。**客户端不接触发布者 Key**；使用前需在设置打开「语音输入」，Pro 用户选择高级教师时默认开启。
 - **DeepSeek / OpenAI 兼容模型服务（用户自配）**：应用不含任何模型服务商代码或 SDK；对话内容发送到用户自行配置的端点，受该服务商条款约束。
 - **Supabase 账号与云同步（可选，已实现）**：应用通过 HTTPS 直接调用用户/发布者自建 Supabase 项目的 Auth 与 PostgREST/RPC 接口；不内置 Supabase SDK、服务端代码或密钥（不使用 `service_role`/数据库密码）。项目 URL 与 anon/publishable key 由构建配置提供（缺省为空时账号功能显示未配置）。应用自身的 AGPL-3.0 许可不改变 Supabase 服务及其组件的许可/条款；Supabase 名称与商标归其所有者所有，本项目与之无官方关联或背书。账号数据处理说明见 README 与 `docs/ACCOUNT_SYNC_ANDROID.md`。
 - 上述外部服务的名称与商标归其各自所有者所有；本项目与之无官方关联或背书。应用不内置其代码，因此其许可不随 APK 分发，但用户使用对应服务时须遵守其服务条款与隐私政策。

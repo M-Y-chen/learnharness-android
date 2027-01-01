@@ -1,0 +1,2079 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-soft-test-a",
+  "title": "软件测试工程师岗位笔试模拟卷（A卷）",
+  "jobId": "job-soft-test",
+  "jobTitle": "软件测试工程师",
+  "familyId": "fam-software",
+  "familyTitle": "互联网与软件",
+  "directionId": "soft",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-test-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "软件测试工程师为“用户登录”功能编写测试用例。下列内容中，属于一条规范测试用例应具备的核心要素的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "开发人员的姓名和工号"
+        },
+        {
+          "id": "B",
+          "text": "服务器机房的温度和湿度"
+        },
+        {
+          "id": "C",
+          "text": "用例编号、前置条件、操作步骤、测试数据和预期结果"
+        },
+        {
+          "id": "D",
+          "text": "项目上线后的销售目标"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。规范的测试用例应写清用例编号、标题、前置条件、操作步骤、测试数据和预期结果等要素，使不同测试人员都能按同样步骤执行并判断结果。A 属于人员信息，B 属于环境条件，D 属于业务目标，都不是描述一条用例如何执行和判定的核心要素。",
+      "tags": [
+        "软件测试",
+        "测试用例",
+        "用例要素"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-test-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "某考勤系统规定：每名员工每月最多成功补卡 3 次；本月已成功补卡次数达到 3 次后，再次提交补卡申请应被拒绝。测试人员怀疑开发把“达到 3 次后应拒绝”的条件写成了边界错误的表达式，想重点验证上限判断；提交时系统读取的是本月已成功补卡次数。下列测试数据组合中，最能有效暴露该边界错误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "已成功补卡 0 次、1 次，预期都可以提交"
+        },
+        {
+          "id": "B",
+          "text": "已成功补卡 1 次、2 次，预期都可以提交"
+        },
+        {
+          "id": "C",
+          "text": "已成功补卡 2 次，预期可以提交"
+        },
+        {
+          "id": "D",
+          "text": "已成功补卡 2 次预期可以提交，已成功补卡 3 次预期应被拒绝"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。规则的上限边界在“本月已成功补卡 2 次”和“3 次”之间：已成功 2 次时仍可提交第 3 次，已成功 3 次后再次提交应被拒绝。D 同时覆盖边界两侧——若程序把条件放宽成“达到 3 次仍可提交”，则“3 次应被拒绝”的数据能发现问题；若写成“2 次即不允许提交”，则“2 次可提交”的数据能发现问题。A、B 只在允许区间内部取值，即使程序错误地允许 3 次后继续提交也不会被它们发现；C 只验证允许侧边界，能发现“2 次即被拒绝”的错误，但发现不了“已满 3 次仍允许提交”的错误。",
+      "tags": [
+        "软件测试",
+        "边界值分析",
+        "考勤补卡",
+        "测试数据"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-test-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "测试人员在测试“提交订单”功能时发现：页面提示下单成功，但订单列表里订单金额显示为 0 元。提交缺陷报告时，“实际结果”一栏应填写（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提交订单后页面提示下单成功，但订单列表中该订单金额显示为 0 元"
+        },
+        {
+          "id": "B",
+          "text": "订单金额显示错误，请开发尽快修复"
+        },
+        {
+          "id": "C",
+          "text": "用户遇到这种情况肯定很生气，必须马上修复"
+        },
+        {
+          "id": "D",
+          "text": "估计是后端金额字段没有正确赋值"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。“实际结果”应客观记录测试时观察到的真实现象，包括操作后页面提示什么、哪里显示异常，便于开发复现和定位。B 是催促修复的要求，C 是情绪化评价，D 是对原因的猜测，都不属于客观的实际结果；可能原因可放在备注或分析中，但不能替代实际现象的描述。",
+      "tags": [
+        "软件测试",
+        "缺陷报告",
+        "实际结果"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-test-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "开发人员提交新版本后，测试人员先用少量时间验证登录、下单、支付等核心业务流程能否走通，确认基本可用后再开展详细测试。这种测试通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "压力测试"
+        },
+        {
+          "id": "B",
+          "text": "冒烟测试"
+        },
+        {
+          "id": "C",
+          "text": "兼容性测试"
+        },
+        {
+          "id": "D",
+          "text": "验收测试"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。冒烟测试是在提测后先快速验证核心主流程是否可用，相当于“准入检查”，若主流程不通过则退回开发，避免在不可用的版本上浪费详细测试时间。A 的压力测试关注高负载下的性能表现；C 的兼容性测试检查不同环境、浏览器或设备下的表现；D 的验收测试由用户或业务方确认是否满足需求，均不是“先跑一遍主流程看能否提测”。",
+      "tags": [
+        "软件测试",
+        "冒烟测试",
+        "提测准入"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-test-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "测试工程师要为“创建订单”接口设计接口测试用例。下列测试内容中，最属于接口测试关注点的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按钮在鼠标悬停时的颜色变化"
+        },
+        {
+          "id": "B",
+          "text": "页面在手机屏幕上的排版效果"
+        },
+        {
+          "id": "C",
+          "text": "请求方法、请求参数、身份鉴权、返回状态码及响应数据结构是否符合接口定义"
+        },
+        {
+          "id": "D",
+          "text": "支付成功动画的播放流畅度"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。接口测试绕过页面直接调用服务端接口，重点验证请求方法、参数校验、鉴权、状态码、响应字段与数据结构、业务结果是否符合接口定义。A、B、D 分别属于页面样式、响应式排版和动画表现，属于界面或体验测试的关注点，不是接口测试的核心内容。",
+      "tags": [
+        "软件测试",
+        "接口测试",
+        "用例设计"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-test-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "开发修复了“取消订单后商品库存未恢复”的缺陷。测试人员除了验证该问题本身，还需要验证下单、取消订单、库存扣减与恢复等相关功能是否正常。这类测试属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "验收测试"
+        },
+        {
+          "id": "B",
+          "text": "冒烟测试"
+        },
+        {
+          "id": "C",
+          "text": "探索性测试"
+        },
+        {
+          "id": "D",
+          "text": "回归测试"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。回归测试是在代码修改后，重新执行相关用例，确认原有功能未受影响、没有引入新问题；修复库存恢复缺陷后验证下单、取消、库存扣减等相关流程正属于回归测试。A 的验收测试由业务方确认需求满足情况；B 的冒烟测试是提测前的核心流程可用性检查；C 的探索性测试强调测试人员边学习边设计，与本题场景不符。",
+      "tags": [
+        "软件测试",
+        "回归测试",
+        "缺陷修复验证"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "prompt": "在 Python 中执行 `x = input('请输入：')` 后，变量 `x` 的数据类型是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "字符串（str）"
+        },
+        {
+          "id": "B",
+          "text": "整数（int）"
+        },
+        {
+          "id": "C",
+          "text": "浮点数（float）"
+        },
+        {
+          "id": "D",
+          "text": "布尔值（bool）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。Python 的 `input()` 函数把用户输入的内容按字符串返回，即使用户输入的是数字，得到的也是字符串（str），需要参与数值计算时通常要用 `int()` 或 `float()` 转换。B、C、D 都是数值或布尔类型，不是 `input()` 的默认返回类型。",
+      "tags": [
+        "Python",
+        "input",
+        "数据类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "某学校数据库中有一张学生表，表中一行保存一名学生的学号、姓名和班级。在关系模型中，这样的一行称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "元组（记录）"
+        },
+        {
+          "id": "B",
+          "text": "属性（字段）"
+        },
+        {
+          "id": "C",
+          "text": "域"
+        },
+        {
+          "id": "D",
+          "text": "关系模式"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。关系模型把一张二维表称为关系，表中的一行称为元组（也常称为记录），一列称为属性（字段）。B 属性对应表中的列；C 域是属性的取值范围；D 关系模式是对关系结构的描述（如关系名及属性组成），都不是指表中的一行。",
+      "tags": [
+        "数据库",
+        "关系模型",
+        "元组",
+        "属性"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "编写一个标准 HTML 页面时，文件开头用于声明文档类型、告诉浏览器按 HTML 标准解析的语句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<!DOCTYPE html>`"
+        },
+        {
+          "id": "B",
+          "text": "`<html>`"
+        },
+        {
+          "id": "C",
+          "text": "`<head>`"
+        },
+        {
+          "id": "D",
+          "text": "`<body>`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`<!DOCTYPE html>` 是文档类型声明，告诉浏览器按 HTML5 标准解析文档，通常写在文档最前面。B 的 `<html>` 是根元素，包裹整个页面；C 的 `<head>` 存放标题、字符编码等元信息；D 的 `<body>` 存放页面可见内容，它们都不是文档类型声明。",
+      "tags": [
+        "HTML",
+        "DOCTYPE",
+        "文档结构"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "prompt": "某程序用 Python 计算 10 除以 3 的余数，表达式 `10 % 3` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`"
+        },
+        {
+          "id": "B",
+          "text": "`3`"
+        },
+        {
+          "id": "C",
+          "text": "`1`"
+        },
+        {
+          "id": "D",
+          "text": "`1.0`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`%` 是取余运算符，10 除以 3 的商为 3、余数为 1，且两个整数取余的结果仍是整数，所以 `10 % 3` 的值为 1。A 误把余数当作 0；B 把商 3 当成了余数；D 忽略了整数取余的结果应为整数，误写成浮点数 `1.0`。",
+      "tags": [
+        "Python",
+        "运算符",
+        "取余"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-02",
+      "topic": "SQL查询与条件筛选",
+      "prompt": "某门店要查询订单表中出现过哪些客户编号，且每个客户编号只显示一次。在 SQL 的 `SELECT` 后应使用的关键字是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`UNIQUE`"
+        },
+        {
+          "id": "B",
+          "text": "`ALL`"
+        },
+        {
+          "id": "C",
+          "text": "`DISTINCT`"
+        },
+        {
+          "id": "D",
+          "text": "`ORDER`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`DISTINCT` 用于去掉查询结果中的重复行，`SELECT DISTINCT customer_id FROM orders;` 会让每个客户编号只出现一次。A 的 `UNIQUE` 是定义唯一约束时使用的关键字，不是 `SELECT` 的去重关键字；B 的 `ALL` 表示保留重复行，是默认行为；D 的 `ORDER` 用于排序（完整写法为 `ORDER BY`），不能去重。",
+      "tags": [
+        "SQL",
+        "SELECT",
+        "DISTINCT",
+        "去重"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "prompt": "某页面中多个提示段落都设置了 `class=\"note\"`。要在 CSS 中统一选中这些元素，应使用的选择器是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`#note`"
+        },
+        {
+          "id": "B",
+          "text": "`note`"
+        },
+        {
+          "id": "C",
+          "text": "`.note`"
+        },
+        {
+          "id": "D",
+          "text": "`*note`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。类选择器以点号开头，`.note` 会选中所有 `class` 属性包含 `note` 的元素。A 的 `#note` 是 id 选择器，只匹配 id 为 `note` 的一个元素；B 的 `note` 是元素（标签）选择器，匹配名为 `note` 的标签而不是 class；D 的 `*note` 不是合法的类选择器写法。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "类选择器"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`total = 0`\n`for i in range(1, 5):`\n`    total += i`\n`print(total)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`6`"
+        },
+        {
+          "id": "B",
+          "text": "`10`"
+        },
+        {
+          "id": "C",
+          "text": "`15`"
+        },
+        {
+          "id": "D",
+          "text": "`4`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`range(1, 5)` 生成的整数是 1、2、3、4（不包含上界 5），循环中依次累加：0+1=1、1+2=3、3+3=6、6+4=10，所以 `print(total)` 输出 10。A 误把范围当成 1 到 3，得到 1+2+3=6；C 误以为包含 5，得到 1+2+3+4+5=15；D 把循环次数 4 直接当成了累加结果。",
+      "tags": [
+        "Python",
+        "for循环",
+        "range",
+        "累加"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "某报表需要统计订单表中共有多少条订单记录，应使用的 SQL 聚合函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`SUM()`"
+        },
+        {
+          "id": "B",
+          "text": "`COUNT()`"
+        },
+        {
+          "id": "C",
+          "text": "`AVG()`"
+        },
+        {
+          "id": "D",
+          "text": "`MAX()`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`COUNT()` 用于统计行数或非空值的个数，`COUNT(*)` 可以统计订单表中的记录条数。A 的 `SUM()` 用于求和，C 的 `AVG()` 用于求平均值，D 的 `MAX()` 用于求最大值，它们都不能直接得到记录条数。",
+      "tags": [
+        "SQL",
+        "聚合函数",
+        "COUNT"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某导航栏容器设置了 `display: flex;`，未设置 `flex-direction`。其子项默认的排列方向是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "从上到下垂直排列"
+        },
+        {
+          "id": "B",
+          "text": "从左到右水平排列（主轴为水平方向）"
+        },
+        {
+          "id": "C",
+          "text": "从右下到左上沿对角线排列"
+        },
+        {
+          "id": "D",
+          "text": "按子项在 HTML 中出现的顺序随机排列"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`display: flex` 建立 Flex 容器后，`flex-direction` 的默认值为 `row`，即主轴为水平方向，子项从左到右依次排列。A 对应的是 `flex-direction: column`；C、D 都不是 Flex 布局的默认排列方式。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "flex-direction",
+        "页面布局"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "某程序需要保存一组创建后不允许修改的配置项序列，下列 Python 数据类型中最适合的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表（list）"
+        },
+        {
+          "id": "B",
+          "text": "字典（dict）"
+        },
+        {
+          "id": "C",
+          "text": "集合（set）"
+        },
+        {
+          "id": "D",
+          "text": "元组（tuple）"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。元组是不可变序列，创建后不能增删或替换其中的元素，适合保存不希望被修改的固定配置项。A 列表是可变序列，可随时增删改元素；B 字典保存键值对映射，且本身可变；C 集合保存不重复元素、无序，也支持增删，都不符合“不可变序列”的要求。",
+      "tags": [
+        "Python",
+        "元组",
+        "列表",
+        "数据类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-04",
+      "topic": "多表连接与子查询",
+      "prompt": "员工表与部门表通过部门编号关联。若要查询“有对应部门记录的员工”，即只返回两表连接条件能够匹配上的记录，应使用的连接是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`LEFT JOIN`"
+        },
+        {
+          "id": "B",
+          "text": "`RIGHT JOIN`"
+        },
+        {
+          "id": "C",
+          "text": "`FULL JOIN`"
+        },
+        {
+          "id": "D",
+          "text": "`INNER JOIN`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`INNER JOIN`（内连接）只返回两表连接条件匹配成功的行，正好满足“只返回匹配记录”的要求。A 的 `LEFT JOIN` 会保留左表全部行，左表中没有匹配的行也会出现（右表列为 NULL）；B 的 `RIGHT JOIN` 会保留右表全部行；C 的 `FULL JOIN` 会保留两表所有未匹配的行。",
+      "tags": [
+        "SQL",
+        "INNER JOIN",
+        "多表连接"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "prompt": "在 JavaScript 中，希望声明一个只在当前代码块内有效、且后续可以重新赋值的变量，应使用的关键字是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`var`"
+        },
+        {
+          "id": "B",
+          "text": "`const`"
+        },
+        {
+          "id": "C",
+          "text": "`function`"
+        },
+        {
+          "id": "D",
+          "text": "`let`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`let` 声明的变量具有块级作用域，并且可以重新赋值，符合“只在当前代码块内有效、后续可以重新赋值”的要求。A 的 `var` 声明的变量是函数作用域（或全局作用域），不限于当前代码块；B 的 `const` 也是块级作用域，但声明后不能重新赋值；C 的 `function` 用于声明函数，不是声明普通变量的关键字。",
+      "tags": [
+        "JavaScript",
+        "let",
+        "块级作用域",
+        "变量声明"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-test-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "关于等价类划分与边界值分析，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "边界值分析只需测试有效区间的中间值，不必关注区间两端"
+        },
+        {
+          "id": "B",
+          "text": "等价类划分可把输入域划分为若干有效等价类和无效等价类，并从每类中选取有代表性的数据设计用例"
+        },
+        {
+          "id": "C",
+          "text": "边界值分析常取边界值及其相邻值，如允许输入 1 到 100 时，应重点测试 0、1、2 和 99、100、101"
+        },
+        {
+          "id": "D",
+          "text": "只要每个等价类设计一条用例，就一定能发现所有缺陷"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 正确：等价类划分把输入域分成有效、无效等价类，从每类中选取代表数据，用较少用例覆盖较多情况。C 正确：边界值分析关注边界及其相邻值，1 到 100 的区间应测试 0、1、2 和 99、100、101。A 错误：边界值分析恰恰要重点关注区间两端及其邻近值，而不是只看中间值；D 错误：等价类方法只能提高覆盖效率，不能保证发现所有缺陷，还需结合边界值、场景法、经验等补充用例。",
+      "tags": [
+        "软件测试",
+        "等价类划分",
+        "边界值分析",
+        "用例设计"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-test-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "关于缺陷报告与缺陷跟踪，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "缺陷标题越笼统越好，例如“系统有问题”，便于快速记录"
+        },
+        {
+          "id": "B",
+          "text": "缺陷报告应包含复现步骤、测试环境、测试数据、预期结果和实际结果，必要时附截图或日志"
+        },
+        {
+          "id": "C",
+          "text": "缺陷应记录严重程度和优先级，并跟踪从新建、修复、复测到关闭的状态流转"
+        },
+        {
+          "id": "D",
+          "text": "开发标记“无法复现”时，测试人员应补充版本、步骤和数据等信息并复核环境，必要时与开发一起定位"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 正确：完整记录复现步骤、环境、数据、预期与实际结果，开发才能高效复现和定位。C 正确：记录严重程度与优先级并按状态流转跟踪，能保证缺陷不被遗漏、便于统计与排期。D 正确：遇到“无法复现”应补充版本、步骤、数据并复核环境，与开发共同定位，而不是简单重复提交或直接关闭。A 错误：标题应简明但具体地概括问题现象和条件，“系统有问题”无法让开发判断问题范围。",
+      "tags": [
+        "软件测试",
+        "缺陷报告",
+        "缺陷生命周期",
+        "沟通协作"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-test-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "测试工程师在需求评审和开发阶段的做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "需求评审时关注验收标准是否明确、是否存在遗漏与歧义，并提前梳理测试点"
+        },
+        {
+          "id": "B",
+          "text": "测试人员只需等版本提测后再了解需求，提前参与需求评审没有价值"
+        },
+        {
+          "id": "C",
+          "text": "需求描述不明确时，测试人员应直接按自己的理解编写用例，不必与产品确认"
+        },
+        {
+          "id": "D",
+          "text": "可提前准备测试数据和测试环境，并在开发阶段就接口定义、字段含义与开发对齐"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 正确：需求评审阶段关注验收标准和歧义点，能提前发现需求缺陷并梳理测试点，降低后期返工。D 正确：提前准备测试数据与环境、在开发阶段对齐接口与字段，能缩短提测后的测试周期。B 错误：测试介入越晚，需求缺陷和风险发现越迟，修复成本越高；C 错误：需求不明确时应与产品确认并记录结论，按个人理解编写用例容易产生错误预期。",
+      "tags": [
+        "软件测试",
+        "需求评审",
+        "测试准备",
+        "沟通协作"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "prompt": "关于 Python 的变量、数据类型与输入输出，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "变量在使用前不需要声明类型，同一个变量可以重新赋值为不同类型的数据"
+        },
+        {
+          "id": "B",
+          "text": "执行 `print(3, 4)`，输出结果为 `3 4`"
+        },
+        {
+          "id": "C",
+          "text": "`input()` 函数的返回值一定是整数类型"
+        },
+        {
+          "id": "D",
+          "text": "在 Python 中，表达式 `'5' + 3` 的结果是整数 `8`"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。Python 是动态类型语言，变量无需预先声明类型，可以先后绑定不同类型的数据，A 正确；`print()` 用空格分隔多个参数，`print(3, 4)` 输出 `3 4`，B 正确。C 错误：`input()` 返回字符串，不会自动变为整数；D 错误：字符串 `'5'` 与整数 `3` 不能直接用 `+` 相加，会引发 TypeError，而不会进行字符串拼接或数值相加。",
+      "tags": [
+        "Python",
+        "变量",
+        "input",
+        "类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "关于 HTML 文档结构与常用标签，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<meta charset=\"UTF-8\">` 放在 `<head>` 中，可以告诉浏览器使用 UTF-8 解析文档，减少中文乱码。"
+        },
+        {
+          "id": "B",
+          "text": "`<ol>` 定义有序列表，`<li>` 定义列表项；`<table>` 中 `<tr>` 表示行，`<td>` 表示单元格。"
+        },
+        {
+          "id": "C",
+          "text": "为图片设置的 `alt` 属性会在图片正常显示时作为说明文字显示在图片下方。"
+        },
+        {
+          "id": "D",
+          "text": "`<a>` 标签只能通过 `href` 属性链接到外部网站，不能链接到同一站点内的其他 HTML 文件。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：`<meta charset=\"UTF-8\">` 声明字符编码，浏览器按 UTF-8 解析页面，可减少中文乱码。B 正确：`<ol>` 是有序列表、`<ul>` 是无序列表，`<li>` 表示列表项；表格由 `<tr>` 组织行、`<td>`/`<th>` 组织单元格。C 错误：`alt` 是替代文本，主要在图片无法显示时显示，或供屏幕阅读器朗读，图片正常显示时不会作为说明文字显示在图片下方。D 错误：`<a>` 的 `href` 既可以指向外部地址，也可以指向同一站点内的其他文件（如 `contact.html`），还可以指向页内锚点。",
+      "tags": [
+        "HTML",
+        "meta",
+        "列表",
+        "表格",
+        "超链接"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-02",
+      "topic": "SQL查询与条件筛选",
+      "prompt": "关于 SQL 中 `WHERE` 子句的写法与筛选结果，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE price BETWEEN 10 AND 20` 会筛选出 `price` 在 10 到 20 之间（含 10 和 20）的行。"
+        },
+        {
+          "id": "B",
+          "text": "`WHERE name LIKE '张%'` 会匹配所有姓“张”的记录，也会匹配名字以“张”结尾的记录。"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE dept IN ('技术部', '财务部')` 与 `WHERE dept = '技术部' OR dept = '财务部'` 的筛选效果相同。"
+        },
+        {
+          "id": "D",
+          "text": "判断某列是否为空值应使用 `IS NULL`；写成 `= NULL` 通常无法筛选出空值记录。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：`BETWEEN` 是闭区间，包含边界值 10 和 20。C 正确：`IN` 用于判断某列的值是否属于给定列表，等价于用 `OR` 连接多个相等条件。D 正确：空值表示未知，不能用 `=` 或 `!=` 与 NULL 比较，必须使用 `IS NULL` 或 `IS NOT NULL`。B 错误：`'张%'` 表示以“张”开头、后面跟任意多个字符，只能匹配姓“张”的记录，不能匹配名字以“张”结尾的记录；若要匹配以“张”结尾，应写成 `'%张'`。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "BETWEEN",
+        "IN",
+        "LIKE",
+        "NULL"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "prompt": "关于 Python 的分支与循环结构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`if 0:` 后面的语句块会执行，因为整数 0 在 Python 中表示真。"
+        },
+        {
+          "id": "B",
+          "text": "在 `for` 循环中，`break` 会立即结束当前循环；`continue` 则跳过本轮循环的剩余语句，进入下一轮循环。"
+        },
+        {
+          "id": "C",
+          "text": "`while` 循环先判断条件，条件为真时才执行循环体；如果初始条件为假，循环体一次也不会执行。"
+        },
+        {
+          "id": "D",
+          "text": "`for i in range(2, 9, 2):` 中 `i` 的取值依次为 2、4、6、9。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：`break` 会立刻跳出当前循环，`continue` 只结束本轮、继续下一轮。C 正确：`while` 先判断后执行，初始条件为假时循环体不会执行。A 错误：Python 中 0、空字符串、空列表、`None` 等都会被当作假，`if 0:` 后面的语句块不会执行。D 错误：`range(2, 9, 2)` 从 2 开始、步长为 2，且不包含上界 9，取值依次为 2、4、6、8。",
+      "tags": [
+        "Python",
+        "分支",
+        "循环",
+        "break",
+        "range"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "关于页面布局与响应式设计，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在 Flex 布局中，`flex: 1` 会让子项固定为 100px 宽，不会随容器宽度变化。"
+        },
+        {
+          "id": "B",
+          "text": "`flex-wrap: wrap;` 允许 Flex 子项在主轴空间不足时换行，而默认值 `nowrap` 会尽量把子项挤在一行。"
+        },
+        {
+          "id": "C",
+          "text": "使用相对单位（如 `%`、`rem`）或媒体查询，可以让页面在不同宽度的屏幕上调整布局；媒体查询依据视口宽度等条件应用不同样式。"
+        },
+        {
+          "id": "D",
+          "text": "响应式设计只依靠设置固定的像素宽度即可实现，不需要考虑视口宽度。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：`flex-wrap` 默认值为 `nowrap`，设置 `wrap` 后子项空间不足时会换到下一行。C 正确：相对单位能随参考尺寸变化，媒体查询能针对不同视口应用不同样式，二者都是响应式设计的常用手段。A 错误：`flex: 1` 是 `flex-grow: 1`、`flex-shrink: 1`、`flex-basis: 0%` 的简写，子项会按比例分配剩余空间，并不是固定 100px。D 错误：只使用固定像素宽度难以适配不同屏幕，响应式设计需要结合视口、相对单位和媒体查询等手段。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "响应式",
+        "媒体查询",
+        "相对单位"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-test-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "某企业办公系统新增“员工批量导入”功能：用户在页面下载模板、填写后上传表格文件；系统限制单次最多导入 500 行；每行必填“姓名、工号、手机号”，其中工号在系统内不能重复；导入完成后页面显示成功条数和失败条数，失败行给出原因；部分行失败时，其余有效行仍正常导入。作为测试工程师，请回答：\n(1) 从等价类划分和边界值分析角度，你会为“导入行数”“工号”“手机号”各设计哪些测试数据？至少列出 5 个测试点。\n(2) 除字段校验外，还需要验证哪些关键功能与异常场景？请至少列出 3 项。\n(3) 如何验证导入结果是否正确写入数据库、页面展示数据是否一致？请写出核对思路。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 导入行数：0 行、1 行、500 行（上边界）、501 行（超限）；工号：正常唯一值、与系统已有工号重复、同一文件内重复、为空；手机号：合法 11 位、位数不足或过长、含非数字字符、为空；还可测试文件格式错误、模板列缺失、必填单元格为空或含多余空格等。\n(2) ① 全部成功：成功条数、页面展示与数据库新增记录数一致；② 部分失败：失败行不写入、成功行正常写入，成功与失败条数正确，失败原因能定位到具体行；③ 工号重复（系统已存在、文件内重复）的提示与处理；④ 上传空文件、非模板文件、超大文件、损坏文件；⑤ 重复点击提交、上传中途断网或刷新，验证是否重复导入或产生脏数据；⑥ 无导入权限的账号不能操作；⑦ 并发导入同一批工号时唯一性约束是否生效。\n(3) 先记录文件数据行数、可导入行数和预期失败行数；导入后用 SQL 按工号或批次查询新增记录数、关键字段值是否与文件一致、是否存在重复工号；核对页面“成功条数 + 失败条数 = 数据行数”、失败原因与未入库记录一一对应；对部分失败场景确认没有多写或漏写；测试结束后清理测试数据。\n评分要点：第(1)问答出 5 个及以上有效测试点得 5 分（每点 1 分，需覆盖导入行数、工号、手机号三类对象并包含边界或重复等要点）；第(2)问答出 3 项及以上关键功能或异常场景得 3 分（每项 1 分）；第(3)问答出从数据库记录核对和页面条数、成功失败对应关系核对两个方面的思路得 2 分（每方面 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查测试用例设计与数据核对。批量导入功能既要覆盖字段级等价类与边界，也要覆盖文件级、流程级和权限级异常，还要验证页面展示与实际落库一致。常见错误是只测“全部成功”的正常文件，忽略 0 行、500/501 行边界、部分失败和重复提交；核对时只看页面成功提示，不查数据库或不对应失败原因，容易漏掉多写、漏写和脏数据。",
+      "tags": [
+        "软件测试",
+        "批量导入",
+        "用例设计",
+        "SQL核对"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-test-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "测试工程师提交了一个缺陷：“订单金额为 0 时仍可提交，且页面显示‘支付成功’”。开发回复“金额为 0 是运营配置的赠品订单，设计如此”，直接把缺陷状态改为“不是缺陷”并关闭。测试人员认为赠品订单也应校验并给出明确标识，双方产生分歧。作为该测试工程师，请回答：\n(1) 在继续争论前，你会做哪些核实工作？（至少 3 点）\n(2) 你会如何与开发、产品沟通以推动问题解决？（至少 4 点）\n(3) 如果最终确认属于需求缺失而非程序缺陷，应如何记录和跟进？（至少 3 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 重新阅读需求文档、原型和验收标准，确认是否写明了 0 元订单（赠品）的处理规则与页面表现；② 向产品经理确认 0 元订单的业务规则和预期行为；③ 复现问题并补充测试数据、环境、截图和日志，确认现象稳定可复现；④ 查询是否有相同问题的历史记录或其他相关缺陷；⑤ 评估该问题是否会导致用户误解、对账困难或资金风险。\n(2) ① 先以事实和需求依据沟通，不在群内情绪化争论；② 把问题转化为“用户看到支付成功但金额为 0 是否会被误解、是否需要明确标识或校验”的业务问题，请产品经理裁定；③ 若需求确实如此，请产品补充需求说明与验收标准；④ 若存在风险，说明影响并请产品、开发、测试共同确认处理方案；⑤ 把沟通结论形成书面记录并同步到缺陷单。\n(3) ① 将缺陷标记为“需求缺失”或“设计如此”并写明依据和产品确认结论，不简单删除；② 把需求补充作为待办提出并跟踪落实；③ 补充相应测试用例，若后续需求变更为 0 元订单需校验与提示，则按变更流程处理并回归验证；④ 在测试报告中记录该类情况，必要时回归相关场景并提醒相关方。\n评分要点：第(1)问答出 3 点及以上合理核实工作得 3 分（每点 1 分）；第(2)问答出 4 点及以上沟通与推动方法得 4 分（每点 1 分）；第(3)问答出 3 点及以上记录与跟进方式得 3 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查测试人员处理缺陷分歧的能力。应先回到需求与验收标准核实事实、补全证据，再以业务风险和用户影响为依据推动产品裁定，避免“开发说不是缺陷就结束”。即使最终确认是需求缺失，也应保留记录、提出补充需求并补充用例，而不是简单删除。常见错误是把分歧升级为情绪对抗，或直接接受“设计如此”而不评估用户误解与资金风险。",
+      "tags": [
+        "软件测试",
+        "缺陷分歧",
+        "需求核实",
+        "沟通协作"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-test-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-test",
+      "topic": "岗位专项",
+      "prompt": "某迭代共设计测试用例 360 条。第一轮执行 360 条，其中未通过 72 条；开发修复了其中 60 条对应的缺陷后提交复测，测试人员对该 60 条用例逐一复测，54 条通过、6 条仍失败；同时测试人员对周边相关功能执行了 80 条回归用例，发现 4 条新缺陷。请回答（百分数保留一位小数）：\n(1) 第一轮用例通过率是多少？\n(2) 已修复 60 条用例的复测通过率是多少？\n(3) 截至复测结束，第一轮的 72 条未通过用例中，尚未复测通过的有多少条？\n(4) 根据以上数据，能否直接判定“可以上线”？请说明理由（至少 3 点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 第一轮通过用例数 = 360 - 72 = 288 条，通过率 = 288 ÷ 360 × 100% = 80.0%。\n(2) 复测通过率 = 54 ÷ 60 × 100% = 90.0%。\n(3) 72 条未通过用例中已有 54 条复测通过，尚未复测通过的 = 72 - 54 = 18 条（其中 12 条未修复、6 条复测仍失败）。\n(4) 不能直接判定“可以上线”。理由：第一轮仍有 18 条用例未复测通过，其中 6 条复测仍失败、12 条尚未修复；回归又发现 4 条新缺陷，需评估其严重程度并修复复测；还需结合上线标准、缺陷严重程度、核心功能回归和兼容性等结果综合判断，若存在阻塞级或严重级缺陷，应按要求修复后再评估上线。\n评分要点：第(1)问 80.0% 得 2 分；第(2)问 90.0% 得 2 分；第(3)问 18 条得 2 分；第(4)问明确“不能直接判定可以上线”得 1 分，答出仍有 18 条未复测通过得 1 分，答出 4 条新缺陷需评估处理得 1 分，答出需按上线标准综合评估缺陷严重程度等得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查测试进度的数据计算与上线判断。第一轮通过率、复测通过率和未关闭缺陷数要分清分母与统计范围；判断能否上线不能只看“复测大部分通过”，还要看未关闭缺陷数量、严重程度、新缺陷和上线标准。常见错误是把 186 当通过数、用 54 ÷ 72 计算复测通过率，或看到复测通过率 90% 就得出可以上线结论；第(4)问需先给结论再列理由。",
+      "tags": [
+        "软件测试",
+        "测试度量",
+        "缺陷统计",
+        "上线判断"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-test"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "prompt": "请说明 Python 中变量赋值和数据类型转换的基本规则，并回答：执行 `n = int(input('请输入人数：'))` 时，如果输入 `28`，变量 `n` 的值和类型分别是什么？若要把 `n` 与字符串 `'人'` 连接成一个字符串，应如何修改或书写？直接写 `n + '人'` 会出现什么问题？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) Python 变量不需要事先声明类型，赋值语句会把右边的值绑定到变量名；变量可以重新赋值为不同类型的数据，变量的类型由当前绑定的值决定。\n(2) 输入 `28` 时，`input()` 先返回字符串 `'28'`，`int()` 再把它转换为整数，所以 `n` 的值为 28，类型为整数（int）。\n(3) 直接写 `n + '人'` 会抛出 TypeError，因为整数和字符串不能直接用 `+` 相加；应先把整数转换为字符串，例如 `str(n) + '人'`，也可使用 f-string：`f'{n}人'`。若只想在屏幕上分列展示，可以用 `print(n, '人')`，但输出会带空格，不属于字符串拼接。\n评分要点：第(1)问答出变量无需预先声明类型、由赋值对象决定类型得 2 分；第(2)问答出 `n=28`、类型为 int 得 2 分；第(3)问答出 `n + '人'` 会报错（类型错误）得 1 分，答出用 `str(n)`、f-string 等字符串转换方式得 1 分。意思相近即可。",
+      "explanation": "本题考查变量、类型转换与字符串连接。`input()` 总是返回字符串，所以需要用 `int()` 显式转换；转换后 `n` 变为整数。整数与字符串不能直接用 `+` 拼接，必须先用 `str()` 或 f-string 转成字符串；用 `print()` 分列输出只能用于展示，不属于字符串拼接。常见错误是忘记 `input()` 返回字符串、直接用 `+` 连接不同类型的值，以及误以为 `int()` 会直接修改原字符串。",
+      "tags": [
+        "Python",
+        "变量",
+        "类型转换",
+        "字符串"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某网页包含顶部导航栏和下方内容区，希望在手机（视口宽度不大于 768px）上导航项竖向排列，在电脑上横向排列。请回答：\n（1）写出使用 Flex 让导航项在电脑上横向排列的关键 CSS 代码（导航容器类名为 `nav`）。\n（2）说明 `@media` 媒体查询在响应式设计中的作用，并写出一个针对 `max-width: 768px` 的媒体查询结构，使导航项在手机上竖向排列。\n（3）在手机上希望内容区（类名为 `content`）左右各留 12px 内边距，在电脑上左右各留 24px，应如何用媒体查询实现？\n（4）响应式布局中为什么通常还要在 HTML 的 `<head>` 中加入 `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">`？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`.nav { display: flex; flex-direction: row; }`（`flex-direction: row` 是默认值，也可省略；需要时可用 `gap` 设置子项间距）。\n（2）媒体查询可以根据视口宽度等条件应用不同的 CSS 规则，使同一页面适配不同尺寸的设备。示例：`@media (max-width: 768px) { .nav { flex-direction: column; } }`，当视口宽度不大于 768px 时，导航子项改为竖向排列。\n（3）默认样式写 `.content { padding: 0 24px; }`，再在媒体查询中覆盖：`@media (max-width: 768px) { .content { padding: 0 12px; } }`。媒体查询中的规则在条件满足时生效，通常会覆盖前面的同名规则（在优先级相同且书写在后的情况下）。\n（4）这行 `viewport` 元信息告诉移动设备浏览器：布局视口宽度等于设备宽度（`width=device-width`），初始缩放比例为 1.0。这样页面不会被按桌面宽度渲染后整体缩小，媒体查询和响应式布局才能按预期生效，文字和控件也更易读、易操作。\n评分要点：第(1)问写出 `display: flex` 并正确设置横向排列得 1 分；第(2)问答出媒体查询的作用并写出语法正确的 `@media (max-width: 768px)` 结构得 2 分；第(3)问写出两套 `padding` 规则并用媒体查询切换得 1 分；第(4)问答出视口宽度等于设备宽度、初始缩放为 1.0 及作用得 2 分。意思相近即可。",
+      "explanation": "本题考查 Flex 布局与响应式设计基础。Flex 容器通过 `display: flex` 开启，默认主轴为水平方向；`@media` 媒体查询根据视口条件切换样式；`viewport` 元信息让移动设备的布局视口与设备宽度一致，是移动端响应式页面的常见前提。常见错误是漏写 `viewport` 元信息导致手机按桌面宽度缩放、媒体查询断点不生效，或媒体查询中的覆盖规则书写位置不当。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "媒体查询",
+        "响应式",
+        "viewport"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-06",
+      "topic": "索引、视图与数据库设计基础",
+      "prompt": "某图书管理系统有图书表 books(book_id, title, author, category, price, stock) 和借阅表 borrow(borrow_id, book_id, reader_id, borrow_date, return_date)。请回答：\n（1）若经常按 `book_id` 查询图书、很少按 `author` 查询，应在哪个字段上建立索引？简述索引的作用及可能付出的代价。\n（2）为方便前台只查看图书的编号、书名和库存，且不希望其直接修改价格，可创建什么数据库对象？写出创建该对象的 SQL。\n（3）就图书信息而言，借阅表应包含哪个字段作为外键？它参照哪张表的哪个字段？为什么？\n（4）若把书名、作者、分类名称都重复保存在借阅表中，会带来什么问题？应如何调整表结构？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）应在 `books.book_id` 上建立索引（通常主键会自动建立索引）。索引可以加快按 `book_id` 查找图书以及按该字段连接的速度；代价是占用额外存储空间，并在插入、更新、删除图书记录时增加索引维护开销。\n（2）可创建视图。示例：`CREATE VIEW v_book_stock AS SELECT book_id, title, stock FROM books;`。视图只暴露图书编号、书名和库存三列，前台通过视图查询；若只授予视图的查询权限而不授予基表写权限，就可避免其直接修改价格。\n（3）借阅表应包含 `book_id` 作为外键，参照 `books` 表的 `book_id`（主键）。这样可以保证借阅记录中的图书都是图书表中已存在的图书，维护参照完整性，避免出现“借阅了不存在的书”的数据。\n（4）会造成数据冗余：同一本书的书名、作者、分类会在多条借阅记录中重复保存，图书信息修改时容易漏改而产生数据不一致。应把图书信息保留在 books 表（作者、分类等可再按需拆表）中，借阅表只保存 `book_id` 等借阅相关字段，通过外键关联，减少重复存储。\n评分要点：第(1)问答出在 `book_id` 上建索引并说明作用与代价得 2 分；第(2)问答出视图并写出正确的 `CREATE VIEW` 语句得 2 分；第(3)问答出 `book_id` 外键、参照对象及作用得 1 分；第(4)问答出冗余/不一致问题及拆分表思路得 1 分。等价 SQL 与合理表述同样给分。",
+      "explanation": "本题考查索引、视图和数据库设计基础。索引用于加速查询但会增加写入与存储开销；视图是基于查询定义的虚表，可简化查询并配合权限控制限定可见列；外键用于建立表间联系、保证参照完整性；重复保存图书信息会导致冗余和更新异常，应通过拆分表、用主键与外键关联来减少冗余。",
+      "tags": [
+        "数据库",
+        "索引",
+        "视图",
+        "外键",
+        "数据库设计"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-soft-test-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-soft-test-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-soft-test-03",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-soft-test-04",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-soft-test-05",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-soft-test-06",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-soft-prog-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-soft-db-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-soft-web-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-soft-prog-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-soft-db-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-soft-web-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-soft-prog-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-soft-db-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-soft-web-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-soft-prog-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-soft-db-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-soft-web-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-soft-test-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-soft-test-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-soft-test-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-soft-prog-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-soft-web-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-soft-db-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-soft-prog-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-soft-web-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-soft-test-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 导入行数：0 行、1 行、500 行（上边界）、501 行（超限）；工号：正常唯一值、与系统已有工号重复、同一文件内重复、为空；手机号：合法 11 位、位数不足或过长、含非数字字符、为空；还可测试文件格式错误、模板列缺失、必填单元格为空或含多余空格等。\n(2) ① 全部成功：成功条数、页面展示与数据库新增记录数一致；② 部分失败：失败行不写入、成功行正常写入，成功与失败条数正确，失败原因能定位到具体行；③ 工号重复（系统已存在、文件内重复）的提示与处理；④ 上传空文件、非模板文件、超大文件、损坏文件；⑤ 重复点击提交、上传中途断网或刷新，验证是否重复导入或产生脏数据；⑥ 无导入权限的账号不能操作；⑦ 并发导入同一批工号时唯一性约束是否生效。\n(3) 先记录文件数据行数、可导入行数和预期失败行数；导入后用 SQL 按工号或批次查询新增记录数、关键字段值是否与文件一致、是否存在重复工号；核对页面“成功条数 + 失败条数 = 数据行数”、失败原因与未入库记录一一对应；对部分失败场景确认没有多写或漏写；测试结束后清理测试数据。\n评分要点：第(1)问答出 5 个及以上有效测试点得 5 分（每点 1 分，需覆盖导入行数、工号、手机号三类对象并包含边界或重复等要点）；第(2)问答出 3 项及以上关键功能或异常场景得 3 分（每项 1 分）；第(3)问答出从数据库记录核对和页面条数、成功失败对应关系核对两个方面的思路得 2 分（每方面 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-soft-test-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 重新阅读需求文档、原型和验收标准，确认是否写明了 0 元订单（赠品）的处理规则与页面表现；② 向产品经理确认 0 元订单的业务规则和预期行为；③ 复现问题并补充测试数据、环境、截图和日志，确认现象稳定可复现；④ 查询是否有相同问题的历史记录或其他相关缺陷；⑤ 评估该问题是否会导致用户误解、对账困难或资金风险。\n(2) ① 先以事实和需求依据沟通，不在群内情绪化争论；② 把问题转化为“用户看到支付成功但金额为 0 是否会被误解、是否需要明确标识或校验”的业务问题，请产品经理裁定；③ 若需求确实如此，请产品补充需求说明与验收标准；④ 若存在风险，说明影响并请产品、开发、测试共同确认处理方案；⑤ 把沟通结论形成书面记录并同步到缺陷单。\n(3) ① 将缺陷标记为“需求缺失”或“设计如此”并写明依据和产品确认结论，不简单删除；② 把需求补充作为待办提出并跟踪落实；③ 补充相应测试用例，若后续需求变更为 0 元订单需校验与提示，则按变更流程处理并回归验证；④ 在测试报告中记录该类情况，必要时回归相关场景并提醒相关方。\n评分要点：第(1)问答出 3 点及以上合理核实工作得 3 分（每点 1 分）；第(2)问答出 4 点及以上沟通与推动方法得 4 分（每点 1 分）；第(3)问答出 3 点及以上记录与跟进方式得 3 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-soft-test-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 第一轮通过用例数 = 360 - 72 = 288 条，通过率 = 288 ÷ 360 × 100% = 80.0%。\n(2) 复测通过率 = 54 ÷ 60 × 100% = 90.0%。\n(3) 72 条未通过用例中已有 54 条复测通过，尚未复测通过的 = 72 - 54 = 18 条（其中 12 条未修复、6 条复测仍失败）。\n(4) 不能直接判定“可以上线”。理由：第一轮仍有 18 条用例未复测通过，其中 6 条复测仍失败、12 条尚未修复；回归又发现 4 条新缺陷，需评估其严重程度并修复复测；还需结合上线标准、缺陷严重程度、核心功能回归和兼容性等结果综合判断，若存在阻塞级或严重级缺陷，应按要求修复后再评估上线。\n评分要点：第(1)问 80.0% 得 2 分；第(2)问 90.0% 得 2 分；第(3)问 18 条得 2 分；第(4)问明确“不能直接判定可以上线”得 1 分，答出仍有 18 条未复测通过得 1 分，答出 4 条新缺陷需评估处理得 1 分，答出需按上线标准综合评估缺陷严重程度等得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-soft-prog-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) Python 变量不需要事先声明类型，赋值语句会把右边的值绑定到变量名；变量可以重新赋值为不同类型的数据，变量的类型由当前绑定的值决定。\n(2) 输入 `28` 时，`input()` 先返回字符串 `'28'`，`int()` 再把它转换为整数，所以 `n` 的值为 28，类型为整数（int）。\n(3) 直接写 `n + '人'` 会抛出 TypeError，因为整数和字符串不能直接用 `+` 相加；应先把整数转换为字符串，例如 `str(n) + '人'`，也可使用 f-string：`f'{n}人'`。若只想在屏幕上分列展示，可以用 `print(n, '人')`，但输出会带空格，不属于字符串拼接。\n评分要点：第(1)问答出变量无需预先声明类型、由赋值对象决定类型得 2 分；第(2)问答出 `n=28`、类型为 int 得 2 分；第(3)问答出 `n + '人'` 会报错（类型错误）得 1 分，答出用 `str(n)`、f-string 等字符串转换方式得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-soft-web-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`.nav { display: flex; flex-direction: row; }`（`flex-direction: row` 是默认值，也可省略；需要时可用 `gap` 设置子项间距）。\n（2）媒体查询可以根据视口宽度等条件应用不同的 CSS 规则，使同一页面适配不同尺寸的设备。示例：`@media (max-width: 768px) { .nav { flex-direction: column; } }`，当视口宽度不大于 768px 时，导航子项改为竖向排列。\n（3）默认样式写 `.content { padding: 0 24px; }`，再在媒体查询中覆盖：`@media (max-width: 768px) { .content { padding: 0 12px; } }`。媒体查询中的规则在条件满足时生效，通常会覆盖前面的同名规则（在优先级相同且书写在后的情况下）。\n（4）这行 `viewport` 元信息告诉移动设备浏览器：布局视口宽度等于设备宽度（`width=device-width`），初始缩放比例为 1.0。这样页面不会被按桌面宽度渲染后整体缩小，媒体查询和响应式布局才能按预期生效，文字和控件也更易读、易操作。\n评分要点：第(1)问写出 `display: flex` 并正确设置横向排列得 1 分；第(2)问答出媒体查询的作用并写出语法正确的 `@media (max-width: 768px)` 结构得 2 分；第(3)问写出两套 `padding` 规则并用媒体查询切换得 1 分；第(4)问答出视口宽度等于设备宽度、初始缩放为 1.0 及作用得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-soft-db-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）应在 `books.book_id` 上建立索引（通常主键会自动建立索引）。索引可以加快按 `book_id` 查找图书以及按该字段连接的速度；代价是占用额外存储空间，并在插入、更新、删除图书记录时增加索引维护开销。\n（2）可创建视图。示例：`CREATE VIEW v_book_stock AS SELECT book_id, title, stock FROM books;`。视图只暴露图书编号、书名和库存三列，前台通过视图查询；若只授予视图的查询权限而不授予基表写权限，就可避免其直接修改价格。\n（3）借阅表应包含 `book_id` 作为外键，参照 `books` 表的 `book_id`（主键）。这样可以保证借阅记录中的图书都是图书表中已存在的图书，维护参照完整性，避免出现“借阅了不存在的书”的数据。\n（4）会造成数据冗余：同一本书的书名、作者、分类会在多条借阅记录中重复保存，图书信息修改时容易漏改而产生数据不一致。应把图书信息保留在 books 表（作者、分类等可再按需拆表）中，借阅表只保存 `book_id` 等借阅相关字段，通过外键关联，减少重复存储。\n评分要点：第(1)问答出在 `book_id` 上建索引并说明作用与代价得 2 分；第(2)问答出视图并写出正确的 `CREATE VIEW` 语句得 2 分；第(3)问答出 `book_id` 外键、参照对象及作用得 1 分；第(4)问答出冗余/不一致问题及拆分表思路得 1 分。等价 SQL 与合理表述同样给分。"
+    }
+  ]
+}

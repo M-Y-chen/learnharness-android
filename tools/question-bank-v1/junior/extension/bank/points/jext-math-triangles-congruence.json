@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-math",
+  "categoryTitle": "数学",
+  "pointId": "jext-math-triangles-congruence",
+  "topic": "三角形与全等",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-math-triangles-congruence-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列长度的三条线段能首尾顺次相接组成三角形的是（ ）",
+      "options": [
+        {"id": "A", "text": "$3,4,5$"},
+        {"id": "B", "text": "$1,2,3$"},
+        {"id": "C", "text": "$2,3,6$"},
+        {"id": "D", "text": "$4,5,10$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。判断三条线段能否组成三角形，只需检验两条较短线段之和是否大于最长线段。选项 A 中 $3+4=7>5$，能组成三角形；选项 B 中 $1+2=3$，不满足两边之和大于第三边；选项 C 中 $2+3=5<6$；选项 D 中 $4+5=9<10$，所以 B、C、D 都不能组成三角形。",
+      "tags": ["三角形三边关系", "三角形", "基础判断"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-triangles-congruence-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在 $\\triangle ABC$ 中，$AB=AC$，$\\angle A=40^\\circ$，点 $D$ 在边 $AC$ 上，将 $\\triangle BCD$ 沿 $BD$ 折叠，点 $C$ 恰好落在边 $AB$ 上的点 $E$ 处，则 $\\angle ADE$ 的度数为（ ）",
+      "options": [
+        {"id": "A", "text": "$40^\\circ$"},
+        {"id": "B", "text": "$30^\\circ$"},
+        {"id": "C", "text": "$35^\\circ$"},
+        {"id": "D", "text": "$70^\\circ$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。因为 $AB=AC$，$\\angle A=40^\\circ$，所以 $\\angle ABC=\\angle C=\\frac{180^\\circ-40^\\circ}{2}=70^\\circ$。折叠后 $\\triangle BCD \\cong \\triangle BED$，所以 $\\angle CBD=\\angle EBD$，$\\angle BDC=\\angle BDE$。因为点 $E$ 在边 $AB$ 上，所以 $\\angle EBD=\\angle ABD$，即 $BD$ 平分 $\\angle ABC$，故 $\\angle CBD=35^\\circ$。在 $\\triangle BCD$ 中，$\\angle BDC=180^\\circ-70^\\circ-35^\\circ=75^\\circ$，于是 $\\angle BDE=75^\\circ$。点 $D$ 在边 $AC$ 上，射线 $DA$ 与 $DC$ 互为反向延长线，所以 $\\angle ADE+\\angle EDB+\\angle BDC=180^\\circ$，因此 $\\angle ADE=180^\\circ-75^\\circ-75^\\circ=30^\\circ$。选项 A 误把 $\\angle ADE$ 当成顶角 $\\angle A$；选项 C 的 $35^\\circ$ 是 $\\angle CBD$；选项 D 的 $70^\\circ$ 是底角 $\\angle C$，都没有完成从折叠到平角的角转化。",
+      "tags": ["全等三角形", "折叠", "等腰三角形", "角度计算"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-triangles-congruence-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知：点 $B$、$E$、$C$、$F$ 依次在同一条直线上，点 $A$、$D$ 在直线 $BF$ 的同侧，$AB=DE$，$AC=DF$，$BE=CF$。\n（1）求证：$\\triangle ABC \\cong \\triangle DEF$；\n（2）求证：$AB \\parallel DE$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）证明：因为点 $B$、$E$、$C$、$F$ 依次在同一条直线上，所以 $BC=BE+EC$，$EF=EC+CF$。又因为 $BE=CF$，所以 $BC=EF$。在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$AB=DE$，$AC=DF$，$BC=EF$，所以 $\\triangle ABC \\cong \\triangle DEF$（SSS）。\n（2）证明：由 $\\triangle ABC \\cong \\triangle DEF$，得 $\\angle ABC=\\angle DEF$（全等三角形的对应角相等）。因为点 $A$、$D$ 在直线 $BF$ 的同侧，$\\angle ABC$ 与 $\\angle DEF$ 是直线 $AB$、$DE$ 被直线 $BF$ 所截形成的同位角，所以 $AB \\parallel DE$（同位角相等，两直线平行）。\n\n评分要点：①利用 $BE=CF$ 加上公共线段 $EC$，正确推出 $BC=EF$，得 2 分；②按 SSS 规范列出三组对应边并判定 $\\triangle ABC \\cong \\triangle DEF$，得 2 分；③由全等得出 $\\angle ABC=\\angle DEF$，得 2 分；④结合“$A$、$D$ 在直线 $BF$ 同侧”说明同位角相等、$AB \\parallel DE$，得 2 分。若书写全等时对应顶点顺序不同但对应关系正确，或改用其他等价的全等判定完成证明，同等给分。",
+      "explanation": "思路：条件 $BE=CF$ 不是三角形的边，需要加上公共线段 $EC$，转化为 $BC=EF$，再与 $AB=DE$、$AC=DF$ 凑齐“三边”。第（2）问要证 $AB \\parallel DE$，应由全等得到同位角 $\\angle ABC=\\angle DEF$；注意到 $A$、$D$ 在直线 $BF$ 同侧，这两个角才是同位角。易错点：一是不说明 $BC=EF$ 的由来就直接使用；二是只写出两个角相等就断言平行，忽略“同侧”条件导致角的位置关系不清；三是把对应角写错，如把 $\\angle ABC$ 对应成 $\\angle DFE$。",
+      "tags": ["全等三角形", "SSS", "全等证明", "平行线判定"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-triangles-congruence-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "在锐角 $\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$，$DE \\perp AB$ 于点 $E$，$DF \\perp AC$ 于点 $F$。下列结论正确的有（多选）（ ）",
+      "options": [
+        {"id": "A", "text": "$AE=AF$"},
+        {"id": "B", "text": "$DE=DF$"},
+        {"id": "C", "text": "$\\triangle BDE \\cong \\triangle CDF$"},
+        {"id": "D", "text": "$\\angle ADE=\\angle ADF$"}
+      ],
+      "answer": ["A", "B", "D"],
+      "reference": "",
+      "explanation": "正确答案：ABD。因为 $AD$ 平分 $\\angle BAC$，所以 $\\angle EAD=\\angle FAD$；又 $DE \\perp AB$，$DF \\perp AC$，所以 $\\angle AED=\\angle AFD=90^\\circ$；$AD$ 是公共边。在 $\\triangle AED$ 和 $\\triangle AFD$ 中，$\\angle AED=\\angle AFD$，$\\angle EAD=\\angle FAD$，$AD=AD$，所以 $\\triangle AED \\cong \\triangle AFD$（AAS）。由全等三角形的对应边、对应角相等，得 $AE=AF$、$DE=DF$、$\\angle ADE=\\angle ADF$，故 A、B、D 正确。C 不一定成立：要判定 $\\triangle BDE \\cong \\triangle CDF$，还需要 $BD=CD$ 或 $BE=CF$ 等条件，而题设并未给出 $AB=AC$；一般情况下 $BD \\ne CD$、$BE \\ne CF$，所以两个三角形不一定全等。",
+      "tags": ["全等三角形", "角平分线", "AAS", "对应边与对应角"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-triangles-congruence-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "在 $\\triangle ABC$ 中，$AB=6$，$AC=4$，$AD$ 是 $BC$ 边上的中线，则 $AD$ 长度的取值范围是（ ）",
+      "options": [
+        {"id": "A", "text": "$2<AD<10$"},
+        {"id": "B", "text": "$1\\le AD\\le 5$"},
+        {"id": "C", "text": "$1<AD<5$"},
+        {"id": "D", "text": "$0<AD<5$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。延长 $AD$ 到点 $E$，使 $DE=AD$，连接 $BE$。因为 $AD$ 是 $BC$ 边上的中线，所以 $BD=CD$；又 $\\angle BDE=\\angle CDA$，$DE=DA$，所以 $\\triangle BDE \\cong \\triangle CDA$（SAS），于是 $BE=CA=4$。在 $\\triangle ABE$ 中，$AB=6$，$BE=4$，$AE=2AD$。由三角形三边关系得 $AB-BE<AE<AB+BE$，即 $2<2AD<10$，所以 $1<AD<5$。选项 A 的 $2<AD<10$ 是 $AE$ 的范围，忘记把 $AE$ 除以 $2$；选项 B 取了等号，但当 $AE=2$ 或 $AE=10$ 时 $A$、$B$、$E$ 三点共线，不能构成三角形；选项 D 缺少下界 $AD>1$，没有利用三边关系。反过来，当 $1<AD<5$ 时，$AE=2AD$ 满足 $2<AE<10$，以 $6$、$4$、$2AD$ 为三边可作 $\\triangle ABE$，取 $AE$ 的中点 $D$，再延长 $BD$ 到 $C$ 使 $DC=BD$，即可得到满足条件的 $\\triangle ABC$，所以取值范围确实是 $1<AD<5$。",
+      "tags": ["倍长中线", "全等三角形", "三角形三边关系", "取值范围"],
+      "source": "原创"
+    }
+  ]
+}

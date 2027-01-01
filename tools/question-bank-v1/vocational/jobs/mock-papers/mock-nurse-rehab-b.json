@@ -1,0 +1,2064 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-nurse-rehab-b",
+  "title": "康复护理员岗位笔试模拟卷（B卷）",
+  "jobId": "job-nurse-rehab",
+  "jobTitle": "康复护理员",
+  "familyId": "fam-health",
+  "familyTitle": "健康照护与养老服务",
+  "directionId": "nurse",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "将下列句子组成一段语意连贯的文字，排序最恰当的一项是（　）。\n①一旦发现异常，员工要拍照并上传系统，同时通知班组长。\n②这套流程让隐患从发现到处置都有据可查。\n③巡检前，员工先领取当天的检查清单。\n④随后，他按清单逐项检查设备运行状况。\n⑤检查完成后，他还要在系统中确认本次巡检记录。",
+      "options": [
+        {
+          "id": "A",
+          "text": "③④①⑤②"
+        },
+        {
+          "id": "B",
+          "text": "③①④⑤②"
+        },
+        {
+          "id": "C",
+          "text": "④③①⑤②"
+        },
+        {
+          "id": "D",
+          "text": "③④⑤①②"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。③以“巡检前”领清单开头，④用“随后”承接“按清单逐项检查”，①“一旦发现异常”发生在检查过程中，⑤“检查完成后”承接检查结束并作记录确认，②“这套流程”总括说明意义，放在末尾。B 项把“发现异常”放在“按清单检查”之前，时序不合；C 项开头“按清单检查”缺少领清单的前提；D 项把“检查完成后确认记录”放在“发现异常”之前，逻辑顺序不当。",
+      "tags": [
+        "语句排序",
+        "时间顺序",
+        "指代词"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "某部门要告知全体员工下周五下午进行消防演练，要求各岗位提前安排好工作并按时参加。下列文种中最适合使用的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示"
+        },
+        {
+          "id": "B",
+          "text": "报告"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。通知适用于发布、传达要求下级机关或有关单位、人员执行或周知的事项；告知全体员工演练安排并提出参加要求，应使用通知。A 项“请示”用于向上级请求指示或批准；B 项“报告”用于向上级汇报工作、反映情况；D 项“会议纪要”用于记载会议主要情况和议定事项，均不符合此处“告知并布置事项”的用途。",
+      "tags": [
+        "应用文",
+        "文种",
+        "通知"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "某门店 3 月营业额为 48.6 万元，4 月营业额比 3 月增长 12.5%。4 月营业额约为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "53.5"
+        },
+        {
+          "id": "B",
+          "text": "54.7"
+        },
+        {
+          "id": "C",
+          "text": "55.8"
+        },
+        {
+          "id": "D",
+          "text": "57.2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。12.5% = 1/8，4 月营业额 = 48.6 × (1 + 1/8) = 48.6 + 6.075 = 54.675 ≈ 54.7（万元）。A 项 53.5 接近把 12.5% 误当作 10% 的结果（48.6 × 1.1 = 53.46）；C 项 55.8、D 项 57.2 均高于正确值，相当于把增长率误算为约 14.8% 和 17.7%，不符合题意。",
+      "tags": [
+        "百分数",
+        "估算",
+        "拆分"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "康复护理员协助患者在训练室进行站立训练时，患者突然诉头晕、心慌，面色苍白、出冷汗。下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即停止训练，扶助患者缓慢坐下或就地安全休息，避免摔伤，观察意识、面色和生命体征，及时报告并请专业人员评估"
+        },
+        {
+          "id": "B",
+          "text": "让患者坚持完成剩余训练，认为这是正常反应"
+        },
+        {
+          "id": "C",
+          "text": "立即让患者走回病房，以促进血液循环"
+        },
+        {
+          "id": "D",
+          "text": "让患者自行回病房休息，不必报告"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。训练中出现头晕、心慌、面色苍白、出冷汗，应立即停止训练并防止跌倒，协助其安全休息，观察生命体征并及时报告评估，必要时由专业人员进一步处理。B 项继续训练会加重不适；C 项立即站起走动增加跌倒风险；D 项不报告、不观察可能延误处理。",
+      "tags": [
+        "康复护理员",
+        "训练反应",
+        "应急处置"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "患者训练后诉膝关节疼痛并伴有肿胀，次日仍未缓解。康复护理员下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按原强度继续训练，认为多练就会好转"
+        },
+        {
+          "id": "B",
+          "text": "暂停该部位训练，观察并记录疼痛、肿胀及活动情况，及时报告康复医师或治疗师，由团队评估后调整训练方案"
+        },
+        {
+          "id": "C",
+          "text": "自行给患者热敷并加大关节活动幅度"
+        },
+        {
+          "id": "D",
+          "text": "告诉患者“忍一忍就过去了”，不必报告"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。训练后关节疼痛伴肿胀且次日未缓解，提示可能存在训练强度不当或组织损伤，应暂停相关训练、观察记录并报告，由康复团队评估调整方案。A 项继续原强度可能加重损伤；C 项自行热敷和加大活动幅度可能加重肿胀或造成损伤；D 项忽视症状可能延误处理。",
+      "tags": [
+        "康复护理员",
+        "训练不适",
+        "康复评估"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "长期卧床的患者准备开始床边坐起训练。第一次坐起时患者诉头晕、眼前发黑。康复护理员下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即扶患者站起来行走，以适应体位变化"
+        },
+        {
+          "id": "B",
+          "text": "认为患者体质差，以后不再安排坐起训练"
+        },
+        {
+          "id": "C",
+          "text": "先协助患者缓慢躺回或保持安全体位并观察反应，待稳定后从抬高床头、半坐卧位开始逐步适应，再在保护下尝试床边坐位"
+        },
+        {
+          "id": "D",
+          "text": "让患者自己快速站起，以缩短不适时间"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。长期卧床患者由卧位转为坐位或立位时可能出现体位性不适，应先确保安全、观察反应，再从抬高床头、半坐卧位到床边坐位逐步适应，并做好保护。A 项和 D 项突然站立或快速站起容易导致头晕加重和跌倒；B 项因一次不适就完全放弃训练，不利于功能恢复，应报告后由团队评估调整。",
+      "tags": [
+        "康复护理员",
+        "体位适应",
+        "防跌倒"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "康复护理员交接班时发现，一位卧床患者骶尾部皮肤有一处指压不变白的红斑，局部诉痛，皮肤尚完整。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用力按摩红斑部位，促进局部血液循环"
+        },
+        {
+          "id": "B",
+          "text": "在红斑处贴普通创可贴，继续让患者平卧"
+        },
+        {
+          "id": "C",
+          "text": "只需增加翻身次数，不必报告和记录"
+        },
+        {
+          "id": "D",
+          "text": "避免该部位继续受压，调整体位并使用减压支撑，在发红处避免按摩，按班观察记录并报告，配合团队落实皮肤护理"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。骶尾部指压不变白的红斑、皮肤完整属于压力性损伤的早期表现，应立即解除局部压力、加强观察和交接，并报告团队落实皮肤护理，发红部位不宜按摩。A 项按摩发红区域可能加重局部损伤；B 项普通创可贴不能减压，继续平卧会加重受压；C 项只增加翻身而不报告记录，可能延误评估和连续观察。",
+      "tags": [
+        "康复护理员",
+        "压力性损伤",
+        "皮肤观察"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "脑卒中恢复期患者因害怕跌倒，连续两天拒绝下床进行康复训练，家属也认为“等完全好了再练”。康复护理员下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先倾听患者担忧，解释训练目的、步骤和保护措施，与康复团队沟通评估后调整训练安排，并争取家属配合鼓励，不强迫患者"
+        },
+        {
+          "id": "B",
+          "text": "强行把患者拉下床训练，认为“练几次就不怕了”"
+        },
+        {
+          "id": "C",
+          "text": "批评患者不配合康复，要求其自行承担后果"
+        },
+        {
+          "id": "D",
+          "text": "完全取消训练，等患者自己改变主意"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。面对患者恐惧，应先了解原因，用通俗语言说明训练意义和保护措施，必要时请康复团队调整方案，并通过家属支持帮助患者建立信心，不能强迫。B 项强行训练会增加恐惧和跌倒风险；C 项批评指责会破坏信任；D 项放任不管会使功能进一步退化。",
+      "tags": [
+        "康复护理员",
+        "护患沟通",
+        "训练依从性"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "康复护理员协助一位吞咽功能减退的成人患者进食。进食结束后约 10 分钟，患者出现持续呛咳、声音嘶哑、反复清嗓，自诉咽喉部有食物残留感；目前呼吸尚平稳，能正常说话。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给患者喝几口温水冲一冲，让患者用力吞咽，把咽喉部的不适压下去"
+        },
+        {
+          "id": "B",
+          "text": "暂停经口进食和饮水，协助患者保持坐位或半坐卧位，安抚并观察呼吸、面色、咳嗽和声音变化，立即报告康复团队或医护人员评估吞咽与误吸风险，并按要求记录交接"
+        },
+        {
+          "id": "C",
+          "text": "让患者平卧休息，认为进食后呛咳会自行缓解，不必报告"
+        },
+        {
+          "id": "D",
+          "text": "认为患者能正常说话就没有大碍，让患者休息片刻后继续进食，并提醒下次吃快一点"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。进食后持续呛咳、声音嘶哑、反复清嗓并感咽喉部有食物残留，提示可能存在食物残留或误吸风险，应暂停经口进食和饮水，保持坐位或半坐卧位，观察呼吸、面色、咳嗽和声音变化，立即报告康复团队或医护人员评估，并记录交接。A 项继续喂水或强行吞咽可能加重误吸；C 项平卧和等待观察可能延误处理；D 项仅凭能说话就判断无碍并继续进食，可能使症状加重或造成吸入性损伤。",
+      "tags": [
+        "康复护理员",
+        "吞咽照护",
+        "误吸风险",
+        "观察报告"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-03",
+      "topic": "无菌技术、消毒隔离与感染控制",
+      "prompt": "护士为一位患者进行护理操作，预计可能接触到患者的血液、体液。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按标准预防要求，根据暴露风险选择手套、口罩、护目镜等防护用品，操作后规范处理用物并做好手卫生"
+        },
+        {
+          "id": "B",
+          "text": "只要患者外观看起来健康，就不需要采取任何防护措施"
+        },
+        {
+          "id": "C",
+          "text": "戴手套可以代替手卫生，脱手套后不必再洗手"
+        },
+        {
+          "id": "D",
+          "text": "为方便操作，可将使用过的针头直接放入病室生活垃圾桶"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。标准预防认为所有患者的血液、体液、分泌物、排泄物等均可能含有病原体，护士应根据操作中可能发生的暴露风险选择手套、口罩、护目镜或防护面屏等，操作后正确脱摘防护用品、处理用物并做好手卫生。B 错误：不能以“看起来健康”判断是否具有传染性；C 错误：戴手套不能代替手卫生，脱手套后仍应洗手或手消毒；D 错误：使用过的针头属于损伤性医疗废物，应放入利器盒，不能丢入生活垃圾桶。",
+      "tags": [
+        "标准预防",
+        "感染控制",
+        "职业防护"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-03",
+      "topic": "关节活动与肌力训练",
+      "prompt": "康复治疗师为老人安排了肌力训练，照护员在协助时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "训练前了解训练方案和注意事项，协助老人摆好体位并做好保护，训练中观察其面色、呼吸和疲劳程度，训练后协助休息"
+        },
+        {
+          "id": "B",
+          "text": "老人说有点累，就鼓励其再坚持完成两倍训练量"
+        },
+        {
+          "id": "C",
+          "text": "训练时让老人屏住呼吸用力，以提高训练效果"
+        },
+        {
+          "id": "D",
+          "text": "训练中老人出现头晕、胸闷，应继续训练并观察其能否自行缓解"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。照护员协助肌力训练时，应先了解方案、协助摆好安全体位并保护，训练中密切观察面色、呼吸、疲劳和不适，训练后安排休息，出现异常立即停止并报告。B 错误：随意加倍训练量超出老人耐受，易造成损伤和跌倒；C 错误：屏气用力会导致血压波动，增加心脑血管风险，训练时应保持自然呼吸；D 错误：头晕、胸闷可能是心肺等异常的信号，必须立即停止并报告，不能继续训练。",
+      "tags": [
+        "肌力训练",
+        "训练观察",
+        "安全保护"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-03",
+      "topic": "压疮、跌倒与误吸预防",
+      "prompt": "吴爷爷进食时突然剧烈咳嗽、面色发红，但还能发出声音。照护员正确的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即停止喂食，协助其身体稍前倾，鼓励其用力咳嗽将食物咳出，并密切观察；若呼吸困难加重，立即呼救并拨打急救电话"
+        },
+        {
+          "id": "B",
+          "text": "让老人立即平躺，继续喂食，帮助食物咽下去"
+        },
+        {
+          "id": "C",
+          "text": "让老人仰头大口喝水，把噎住的食物冲下去"
+        },
+        {
+          "id": "D",
+          "text": "不必处理，等老人自己咳完再继续吃"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。老人能发出声音、剧烈咳嗽，说明气道尚未完全梗阻，应立即停止进食，鼓励其有效咳嗽，同时保持陪伴和观察；若出现不能说话、不能咳嗽、呼吸困难加重等情况，应立即呼救并按急救预案处置。B 错误：平卧和继续喂食会加重误吸；C 错误：仰头喝水容易使液体误入气道；D 错误：必须停止进食并密切观察，不能放任不管。",
+      "tags": [
+        "误吸预防",
+        "进食安全",
+        "呛咳处理"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-04",
+      "topic": "给药技术基础",
+      "prompt": "护士向患者讲解口服药物的服用时间，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对胃黏膜刺激性较强的药物宜在空腹时服用"
+        },
+        {
+          "id": "B",
+          "text": "口服药物均可用浓茶送服，以促进吸收"
+        },
+        {
+          "id": "C",
+          "text": "催眠药宜在睡前服用"
+        },
+        {
+          "id": "D",
+          "text": "所有口服药物都应在饭前服用"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。催眠药一般宜在睡前服用，以帮助入睡；具体服用时间仍应遵医嘱并参照药品说明书。A 错误：对胃黏膜刺激性较强的药物一般宜饭后服用，以减少对胃的刺激；B 错误：口服药一般用温开水送服，浓茶中的成分可能与药物结合而影响吸收；D 错误：不同药物的服用时间不同，不能一律饭前服用，应按医嘱和说明书执行。",
+      "tags": [
+        "给药技术",
+        "口服给药",
+        "用药指导"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-04",
+      "topic": "助行辅具与无障碍环境",
+      "prompt": "周奶奶住在老旧小区，近期步态不稳。下列居家无障碍改造措施中，最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在卧室到卫生间的通道上铺设松散的地毯，增加舒适感"
+        },
+        {
+          "id": "B",
+          "text": "为节省空间，把卫生间门槛加高，防止水流到外面"
+        },
+        {
+          "id": "C",
+          "text": "清除通道杂物，保持夜间柔和照明，卫生间地面防滑并在马桶旁安装扶手"
+        },
+        {
+          "id": "D",
+          "text": "把常用物品放在较高柜子顶部，减少室内占地面积"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。通道畅通、夜间照明、地面防滑和马桶旁扶手，针对的是老年人跌倒的常见风险，符合无障碍和安全要求。A 错误：松软、易滑动的地毯容易绊倒或滑动；B 错误：加高门槛会增加跨越难度和绊倒风险；D 错误：常用物品放在高处，老人拿取时容易踮脚、登高而跌倒，应放在伸手可及处。",
+      "tags": [
+        "无障碍环境",
+        "居家改造",
+        "防跌倒"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-04",
+      "topic": "失能与失智照护",
+      "prompt": "失智老人反复问照护员“我什么时候能回家”，情绪有些着急。照护员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "反复讲道理并拿出证件证明这里就是他的家，直到他不再问"
+        },
+        {
+          "id": "B",
+          "text": "直接告诉他“你已经糊涂了，别问了”"
+        },
+        {
+          "id": "C",
+          "text": "先安抚其情绪，用简短、一致的话耐心回应，理解其想家的感受，再视情况陪他散步或带他参加熟悉的活动转移注意"
+        },
+        {
+          "id": "D",
+          "text": "告诉他家人不要他了，让他不要再想回家"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。失智老人反复提问往往源于不安和记忆障碍，讲道理、纠正和责备都难以奏效，反而加重焦虑；应先接纳情绪、耐心回应，再通过陪伴和活动转移注意。A 错误：反复“证明”容易让老人困惑、产生抵触；B 和 D 用语不尊重，会伤害老人自尊，D 还会加重其被抛弃感和焦虑。",
+      "tags": [
+        "失智照护",
+        "沟通技巧",
+        "情绪安抚"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-05",
+      "topic": "卧位、搬运与压力性损伤预防",
+      "prompt": "患者，男，72岁，长期卧床。护士交接班时发现其骶尾部有一处皮肤完整、呈指压不变白的红斑，局部有疼痛感。该表现属于压力性损伤的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 期"
+        },
+        {
+          "id": "B",
+          "text": "3 期"
+        },
+        {
+          "id": "C",
+          "text": "4 期"
+        },
+        {
+          "id": "D",
+          "text": "1 期"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。1 期压力性损伤表现为局部皮肤完整，出现指压不变白的红斑，常伴有疼痛、温度或硬度改变，题干描述符合 1 期。A 2 期已有部分皮层缺失，可表现为浅表开放性溃疡或完整/破损的水疱；B 3 期为全层皮肤缺失，可见皮下脂肪；C 4 期为全层皮肤和组织缺失，可累及肌肉、骨骼等。因此 A、B、C 均不符合“皮肤完整、指压不变白红斑”的特点。",
+      "tags": [
+        "压力性损伤",
+        "分期",
+        "皮肤评估"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-05",
+      "topic": "生活自理能力训练",
+      "prompt": "李奶奶偏瘫后能用健侧手自己吃饭，但穿衣速度很慢，常因此着急。照护员的做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，以后都由照护员替她穿衣"
+        },
+        {
+          "id": "B",
+          "text": "催促她加快速度，穿不好就脱掉重穿"
+        },
+        {
+          "id": "C",
+          "text": "让她在公共区域练习穿衣，便于照护员同时照看其他老人"
+        },
+        {
+          "id": "D",
+          "text": "预留充足时间，选择宽松、易穿脱的衣物，鼓励她按步骤练习，必要时在旁协助，同时注意保护其隐私和自尊"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。老人愿意自己穿衣是宝贵的自理意愿，照护员应给予充足时间，选择便于穿脱的衣物，用分解步骤的方法鼓励其练习，必要时适度协助，并注意在私密环境中进行，保护其隐私和自尊。A 错误：全部代劳会让老人失去练习机会；B 错误：催促和重穿会加重其挫败感和焦虑；C 错误：在公共区域穿衣会暴露隐私，伤害老人尊严。",
+      "tags": [
+        "自理能力",
+        "穿衣训练",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-05",
+      "topic": "常见慢病照护",
+      "prompt": "患有冠心病的老人散步时突然感到胸骨后压榨样疼痛、出冷汗，照护员正确的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让老人继续慢走，说活动开了就不痛了"
+        },
+        {
+          "id": "B",
+          "text": "让老人用力做深呼吸，并扶其快速走回房间休息"
+        },
+        {
+          "id": "C",
+          "text": "给老人喝大量浓茶提神，再观察情况"
+        },
+        {
+          "id": "D",
+          "text": "立即停止活动，协助其原地坐位或半卧休息，保持安静，安抚情绪并立即呼叫医护人员或急救人员，按其急救预案处置"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。胸骨后压榨样疼痛伴出冷汗常提示心绞痛等心脏急症的可能，应立即停止活动、就地休息，减少心脏负担，同时呼叫医护人员或急救人员，不要随意外出或搬动。A 错误：继续活动会加重心肌缺血；B 错误：快速行走增加耗氧，用力深呼吸并不能缓解；C 错误：浓茶可兴奋心脏、加重负担，不能作为处理措施。是否用药应由医护人员或按老人既有急救方案执行，照护员不擅自给药。",
+      "tags": [
+        "慢病照护",
+        "冠心病",
+        "胸痛处置"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-06",
+      "topic": "营养、排泄与标本采集",
+      "prompt": "护士指导一位疑似尿路感染的女患者留取清洁中段尿标本做细菌培养。下列指导正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "留取任意时段的前段尿即可，不需要清洁外阴"
+        },
+        {
+          "id": "B",
+          "text": "清洁外阴后留取中段尿于无菌容器中，并及时送检"
+        },
+        {
+          "id": "C",
+          "text": "留取后放置到次日再送检"
+        },
+        {
+          "id": "D",
+          "text": "留取时可将前段尿一并留入无菌容器，以增加标本量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。留取清洁中段尿细菌培养标本时，应先清洁外阴，弃去前段尿，将中段尿留入无菌容器，避免污染，并按要求及时送检，B 正确。A 错误：前段尿易受外阴部细菌污染，不能反映膀胱内尿液情况；C 错误：标本放置过久会导致细菌繁殖或死亡，影响培养结果，应及时送检；D 错误：前段尿易受尿道口和外阴细菌污染，应弃去前段尿后再留取中段尿。",
+      "tags": [
+        "标本采集",
+        "尿标本",
+        "中段尿"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-06",
+      "topic": "中医适宜技术与文娱活动",
+      "prompt": "某养老机构计划为老人提供艾灸、推拿等中医适宜技术服务。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "照护员可以自行决定为所有老人进行艾灸和拔罐，不必评估"
+        },
+        {
+          "id": "B",
+          "text": "应由具备相应资质的专业人员实施或在其指导下进行，先了解老人健康状况和禁忌，操作中注意防烫伤、防跌倒并观察反应"
+        },
+        {
+          "id": "C",
+          "text": "老人皮肤有破损或正在发热时，进行艾灸效果更好"
+        },
+        {
+          "id": "D",
+          "text": "中医适宜技术可以替代医生的诊断和治疗，老人不必再复诊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。艾灸、推拿、拔罐等中医适宜技术有一定的适应证和禁忌，应由具备相应资质的专业人员实施或在其指导下进行；操作前要充分了解老人健康状况、皮肤情况和既往反应，操作中做好防烫伤、防跌倒和观察，出现不适立即停止并处理。A 错误：照护员不能自行决定并实施超出职责范围的中医操作；C 错误：皮肤破损、发热、出血倾向等情况通常不宜进行相关操作，应请专业人员评估；D 错误：中医适宜技术是健康服务的补充，不能替代必要的医学诊断和规范治疗。",
+      "tags": [
+        "中医适宜技术",
+        "安全操作",
+        "专业人员"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-06",
+      "topic": "安宁疗护与心理支持",
+      "prompt": "临终老人反复对女儿说“我这辈子没什么遗憾，就是放心不下你”，说着说着流泪。照护员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "劝老人“别想太多，想开一点”，并迅速转移话题"
+        },
+        {
+          "id": "B",
+          "text": "安静陪伴在旁，耐心倾听，接纳老人的情绪，不轻易打断或否定其感受，并在老人愿意时协助她与女儿交流"
+        },
+        {
+          "id": "C",
+          "text": "告诉老人“您一定会好起来的”，让老人不要再说这样的话"
+        },
+        {
+          "id": "D",
+          "text": "认为老人是在胡思乱想，请家属不要再来探望，以免情绪激动"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。临终老人表达牵挂和流泪，是在表达情感、寻求连接和安慰；照护员应给予安静陪伴和倾听，接纳其情绪，尊重其表达意愿，并根据老人的意愿协助家属陪伴和沟通。A 错误：简单劝解和转移话题会让老人感到不被理解；C 错误：虚假的保证不能缓解其对死亡的担忧，也可能损害信任；D 错误：隔离家属会加重孤独和遗憾，不利于心理支持。",
+      "tags": [
+        "安宁疗护",
+        "心理支持",
+        "倾听陪伴"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "关于吞咽功能减退患者的进食照护，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "进食时应让患者平卧，以减少体力消耗"
+        },
+        {
+          "id": "B",
+          "text": "进食前应评估患者意识、吞咽情况和进食能力，协助其采取坐位或床头抬高的半坐位"
+        },
+        {
+          "id": "C",
+          "text": "根据吞咽评估结果选择适宜的食物性状，小口缓慢喂食，确认前一口咽下后再喂下一口"
+        },
+        {
+          "id": "D",
+          "text": "进食过程中应观察患者有无呛咳、流涎、面色改变等情况，进食后保持坐位一段时间并做好口腔清洁"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 项进食前评估与体位、C 项食物性状与喂食节奏、D 项进食中观察和进食后管理，都是预防误吸的重要措施。A 项平卧进食会增加误吸风险，尤其对吞咽功能减退者不安全。",
+      "tags": [
+        "康复护理员",
+        "吞咽照护",
+        "误吸预防"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "康复护理员对患者及家属进行照护指导时，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用通俗易懂的语言示范翻身、转移、辅助器具使用等要点，并请患者或家属回示，确认其掌握"
+        },
+        {
+          "id": "B",
+          "text": "为让家属放心，可承诺“按这个方法训练一定能恢复到以前一样”"
+        },
+        {
+          "id": "C",
+          "text": "患者和家属的疑问可直接替医生作出诊断和用药决定"
+        },
+        {
+          "id": "D",
+          "text": "指导时尊重患者的意愿和隐私，选择合适的场所，避免在公共区域谈论其病情和家庭情况"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项示范并请对方回示能检验指导效果，D 项尊重意愿、保护隐私是照护指导的基本要求。B 项对康复效果作绝对化承诺不科学，也容易引发纠纷；C 项诊断和用药决策属于医生职责，护理员不能代替。",
+      "tags": [
+        "康复护理员",
+        "照护指导",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "关于康复护理记录与交接班，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "当班未完成的记录可等次日凭记忆补写，不必注明补记时间"
+        },
+        {
+          "id": "B",
+          "text": "记录出现错误时可直接涂改、覆盖，保持版面整洁即可"
+        },
+        {
+          "id": "C",
+          "text": "记录应及时、客观、真实、完整，使用规范用语，能反映训练内容、患者反应和异常情况"
+        },
+        {
+          "id": "D",
+          "text": "交接班时应重点交接训练进展、皮肤情况、跌倒风险、管路和患者主诉等，异常情况及时报告"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项记录要求及时客观完整，D 项交接重点清晰，均符合护理文书和交接班规范。A 项凭记忆补记且不注明时间会影响记录真实性；B 项涂改覆盖原始记录不符合规范，如需更正应按要求保留原记录可辨并注明修改时间。",
+      "tags": [
+        "康复护理员",
+        "护理记录",
+        "交接班"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-01",
+      "topic": "康复护理基础与评估",
+      "prompt": "关于老年康复护理的基本原则，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "康复训练应个体化，根据老人的身体状况、功能水平和康复目标制定方案"
+        },
+        {
+          "id": "B",
+          "text": "训练应循序渐进、量力而行，出现明显不适应暂停并报告医护人员或康复治疗师"
+        },
+        {
+          "id": "C",
+          "text": "为了尽快见效，应鼓励老人忍痛加大训练强度和次数"
+        },
+        {
+          "id": "D",
+          "text": "康复只是康复治疗师的工作，照护员不需要参与或学习相关方法"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。康复训练必须因人而异，结合老人的疾病情况、功能水平、耐受程度和康复目标来制定，A 正确；训练应循序渐进，出现头晕、胸闷、明显疼痛等不适应立即暂停并报告，B 正确。C 错误：“忍痛加练”容易造成组织损伤、诱发跌倒等意外；D 错误：康复是团队工作，照护员在日常照护中承担大量功能训练和观察反馈任务，需要掌握基本康复理念和方法。",
+      "tags": [
+        "康复原则",
+        "个体化",
+        "循序渐进"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-02",
+      "topic": "生命体征与健康评估",
+      "prompt": "关于生命体征测量与健康评估，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "患者刚进食过热饮品时，不宜立即测量口腔温度，应间隔一段时间后再测"
+        },
+        {
+          "id": "B",
+          "text": "患者刚做完剧烈运动，护士应立即测量脉搏，以节省时间"
+        },
+        {
+          "id": "C",
+          "text": "测量血压时，袖带应与心脏处于同一水平，松紧以能插入一指为宜"
+        },
+        {
+          "id": "D",
+          "text": "测量呼吸时，可保持诊脉姿势，不特意告知患者，避免其有意改变呼吸频率"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。进食冷热饮、吸烟等会影响口腔温度，应间隔约 30 分钟后再测，A 正确；测血压时肱动脉应与心脏同高，袖带松紧以能插入一指为宜，C 正确；测呼吸时保持诊脉姿势、不特意告知患者，可避免其因紧张或有意识地控制呼吸而影响结果，D 正确。B 错误：剧烈运动后应让患者安静休息约 20～30 分钟再测脉搏，否则脉搏和心率会偏快，不能反映安静状态下的真实数值。",
+      "tags": [
+        "生命体征",
+        "体温测量",
+        "血压测量",
+        "呼吸测量"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-02",
+      "topic": "生活照护：饮食、清洁与排泄",
+      "prompt": "关于老年人的饮食、清洁与排泄照护，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "协助进食宜取坐位或半卧位，一口量不宜过大，确认咽下后再喂下一口"
+        },
+        {
+          "id": "B",
+          "text": "老人发生尿失禁后，应先用热水用力搓洗会阴部皮肤，再用高温电吹风反复吹干"
+        },
+        {
+          "id": "C",
+          "text": "为老人清洁会阴部或更换尿垫时，应关好门窗、注意遮挡，保护其隐私"
+        },
+        {
+          "id": "D",
+          "text": "老人便秘时，可在其身体状况允许的情况下鼓励适量饮水、摄入富含膳食纤维的食物并适当活动，必要时报告医护人员"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。坐位或半卧位配合小口慢咽可降低呛咳、误吸风险，A 正确；清洁和更换尿垫时注意遮挡是维护老人隐私和尊严的基本要求，C 正确；适量饮水、膳食纤维和活动有助于改善便秘，但应量力而行，必要时请医护人员评估，D 正确。B 错误：热水用力搓洗和高温吹风会损伤老年人本就脆弱的皮肤，增加压疮和烫伤风险，正确做法是用温水轻柔清洁、轻轻拍干并做好皮肤保护。",
+      "tags": [
+        "饮食照护",
+        "皮肤清洁",
+        "排泄照护",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-03",
+      "topic": "关节活动与肌力训练",
+      "prompt": "关于老年人的关节活动与肌力训练，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "骨质疏松明显的老人应多做快速扭腰、猛烈弯腰等动作，以增强骨密度"
+        },
+        {
+          "id": "B",
+          "text": "训练应循序渐进、量力而行，根据老人的耐受情况逐步增加时间和次数"
+        },
+        {
+          "id": "C",
+          "text": "训练应选择安全、防滑的场地，穿着合适，必要时使用扶手或有照护者在旁保护"
+        },
+        {
+          "id": "D",
+          "text": "训练后出现持续加重的疼痛或明显不适，休息一下即可，不必报告"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。康复训练要循序渐进、量力而行，根据耐受情况逐步调整，B 正确；训练场地应防滑、无障碍，老人穿着合适，必要时使用扶手或有人保护，以预防跌倒等意外，C 正确。A 错误：骨质疏松老人快速扭腰、猛烈弯腰容易造成骨折等损伤，训练应在专业人员指导下选择安全动作；D 错误：训练后疼痛持续加重或明显不适可能提示损伤或过度训练，应暂停并报告，不能只靠休息等待缓解。",
+      "tags": [
+        "关节活动度",
+        "肌力训练",
+        "训练安全"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-04",
+      "topic": "给药技术基础",
+      "prompt": "关于给药核对、用药观察与过敏史询问，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，可将不同患者的药物放在同一个药杯内一起发放"
+        },
+        {
+          "id": "B",
+          "text": "发药前应核对患者身份，至少使用两种身份标识，如姓名和住院号"
+        },
+        {
+          "id": "C",
+          "text": "给药后应观察药物疗效和不良反应，出现异常及时报告并记录"
+        },
+        {
+          "id": "D",
+          "text": "对易发生过敏反应的药物，给药前应询问过敏史，并按医嘱做好相应准备"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。发药前使用姓名、住院号或腕带等至少两种身份标识核对，可避免给错患者，B 正确；给药后应观察疗效和不良反应，发现异常及时报告并记录，C 正确；对易致敏药物，给药前应详细询问过敏史，并按医嘱做好相应准备和观察，D 正确。A 错误：不同患者的药物必须分开摆放、分别核对和发放，混放容易导致给药错误和交叉污染。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "用药观察"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "康复护理员协助一位卧床多日的患者从床转移到轮椅。患者坐起后不久诉头晕、眼前发黑、出冷汗，面色苍白。请回答：\n（1）现场应立即采取哪些措施？（至少写出四点）\n（2）应重点观察、记录和报告哪些内容？（至少写出三点）\n（3）为预防再次发生，在后续转移和训练中应注意什么？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①立即停止转移操作，扶稳患者，协助其缓慢回到床上平卧或采取舒适安全体位，防止跌倒和摔伤；②呼叫周边同事或医护人员协助，避免独自搬动导致意外；③观察患者意识、面色、呼吸、脉搏等情况，注意有无胸闷、心悸、恶心等不适；④保持呼吸道通畅，注意保暖，安慰患者；⑤及时报告责任护士或医生，由专业人员评估原因并决定后续处理，必要时配合进一步检查。\n(2) 重点观察并记录头晕、眼前发黑、出汗、面色变化出现的时间和持续情况；意识、脉搏、呼吸、血压等生命体征；患者主诉及有无跌倒、碰撞或皮肤损伤；当时采取的体位和处置措施及效果；报告对象和时间。报告时客观描述经过，不自行判断为“低血糖”或“心脏病”等具体诊断。\n(3) ①转移和站立前先评估患者当日身体状况、进食和休息情况，必要时暂缓训练；②采取分步适应：先抬高床头、半坐卧位，再床边坐位，观察无不适后在保护下逐步转移，避免突然改变体位；③转移时动作缓慢，给予充分保护，必要时使用辅助器具并请他人协助；④记录本次事件，与康复团队沟通调整训练计划，并对患者和家属进行变换体位要慢、先坐后站等安全宣教；⑤后续训练中持续观察耐受情况，出现不适立即停止并报告。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须包含停止操作、协助安全体位、呼叫协助、观察与安慰、报告专业人员；第(2)问答出至少三点，每点 1 分，共 3 分，须包含症状、生命体征、处置经过与效果、客观报告等；第(3)问答出至少三点，每点 1 分，共 3 分，须体现评估、分步适应、动作缓慢与保护、团队调整计划等。各点意思相近即可，处置应符合先防跌倒、再评估报告的原则，不得建议自行用药。合计 10 分。",
+      "explanation": "本题考查患者体位改变后出现头晕、出汗等不适时的安全处置和预防。核心是先停止操作、防止跌倒，协助安全体位并呼叫协助，观察生命体征后由专业人员评估，不能自行诊断或给药。常见错误是让患者继续站立“适应一下”、立即喂水喂药，或未观察生命体征就简单记录“头晕”。",
+      "tags": [
+        "康复护理员",
+        "体位性不适",
+        "转移安全",
+        "应急处置"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "一位康复患者即将出院回家，家属担心“不会帮着翻身、怕训练时摔倒、不知道练多少合适”，患者也因担心成为家人负担而情绪低落。请回答：\n（1）出院前应做好哪些照护指导内容？（至少写出四点）\n（2）如何与患者及家属沟通，帮助其掌握要点并缓解顾虑？（至少写出三点）\n（3）居家康复期间，哪些情况需要及时联系医疗机构或康复团队？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①按康复团队制定的计划，指导家属掌握翻身、体位摆放、床椅转移和助行辅具使用等安全方法；②指导日常生活活动训练和关节活动、肌力训练的协助要点、频次和注意事项，强调循序渐进、量力而行；③皮肤观察和压力性损伤预防，包括定时翻身、保持清洁干燥、合适衣物床品；④进食吞咽、排泄、口腔清洁等日常照护和误吸、跌倒预防；⑤居家环境安全，如清除地面障碍、增加照明、卫生间防滑和扶手等；⑥复诊时间、联系方式及异常情况处理流程。\n(2) 先倾听患者和家属的担心，给予理解和鼓励，说明康复是逐步过程，避免指责患者“想太多”；用通俗语言讲解，配合示范和回示，让家属实际操作一遍，确认掌握后再让其独立完成；把训练计划写成简单清晰的清单，标明频次、强度和注意事项，便于家属执行；肯定患者的努力和家庭支持，帮助其表达感受，必要时请康复团队或心理支持人员协助；尊重患者意愿，不强迫，不作“保证恢复”的承诺，并告知有需要可随时咨询。\n(3) 出现新的或加重的疼痛、肿胀、明显乏力、头晕、胸闷、气促等不适；训练中或训练后出现面色苍白、出冷汗、心慌、意识改变；皮肤出现压红不褪色、水疱、破损或局部红肿热痛；进食呛咳频繁、发热、呕吐、腹泻或明显食欲下降；跌倒、碰撞后诉疼痛或活动受限；患者情绪明显低落、拒绝进食或训练、表达消极念头等。出现上述情况应及时联系康复团队或就医，紧急情况立即呼叫急救。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须覆盖转移与翻身、训练协助、皮肤与误吸跌倒预防、居家环境、复诊与异常处理等；第(2)问答出至少三点，每点 1 分，共 3 分，须包含倾听共情、通俗讲解与示范回示、书面清单、家属参与等；第(3)问答出至少三点，每点 1 分，共 3 分，须列出与康复安全相关的异常表现和求助方式。各点意思相近即可，不得出现自行调整药物或具体用药建议。合计 10 分。",
+      "explanation": "本题考查出院照护指导中的知识传递、心理支持和安全预警。指导内容要覆盖转移、训练、皮肤、进食、环境和复诊，沟通要倾听、示范、回示并形成清单，异常情况要明确求助渠道。常见错误是只给家属一张训练计划而不确认其掌握，或对患者说“别多想、肯定能恢复”而忽视其真实担忧。",
+      "tags": [
+        "康复护理员",
+        "出院指导",
+        "照护指导",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-rehab-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-rehab",
+      "topic": "岗位专项",
+      "prompt": "某康复病区近一个月出现以下情况：发生 2 起协助转移时患者险些跌倒的事件；3 位患者因担心疼痛或跌倒而经常拒绝训练；交接班时发现 2 次压力性损伤预防翻身记录漏填。护士长组织康复护理质量改进，康复护理员参与其中。请回答：\n（1）可从哪些方面分析上述问题的原因？（至少写出三点）\n（2）可采取哪些改进措施？（至少写出四点）\n（3）可用哪些指标评价改进效果？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①转移前评估和准备不足，辅具、轮椅车闸、环境检查不到位，或转移中人力不足；②患者及家属对康复训练缺乏了解，存在疼痛、跌倒恐惧，沟通和心理支持不足；③照护人员对压力性损伤预防和记录要求掌握不一致，交接班和记录核查不到位；④排班人力紧张、工作负荷大，或新员工培训不足；⑤现场监督、质量检查和反馈机制不健全。\n(2) ①规范转移流程：转移前评估患者状态、检查辅具和环境，必要时双人协助、使用合适辅助器具，转移中保护并观察反应；②加强患者和家属宣教，解释训练目的和安全保护，针对恐惧患者与康复团队沟通调整方案，循序渐进，必要时请家属参与鼓励；③统一压力性损伤预防和记录标准，明确翻身频次、皮肤观察和记录内容，落实班班交接和组长抽查；④开展情景演练和岗前、在职培训，重点培训转移保护、跌倒预防和皮肤观察；⑤完善不良事件与“险些跌倒”上报，组织复盘中查找流程漏洞；⑥合理排班，关注员工疲劳，必要时增配人力或调整分工。\n(3) 可跟踪：协助转移相关跌倒或险些跌倒事件数；患者训练依从率或拒绝训练例数；压力性损伤新发例数；翻身记录完整率或护理记录合格率；患者及家属对康复护理的满意度；培训覆盖率与考核合格率；不良事件上报与整改闭环率等。\n评分要点：第(1)问答出至少三点，每点 1 分，共 3 分，须覆盖流程评估、患者心理、记录交接、人力培训、监督机制等不同层面；第(2)问答出至少四点，每点 1 分，共 4 分，须针对转移安全、患者依从、皮肤预防记录、培训演练、上报复盘等提出可操作措施；第(3)问答出至少三点，每点 1 分，共 3 分，指标应与跌倒、依从性、压力性损伤、记录质量等相关。各点意思相近即可。合计 10 分。",
+      "explanation": "本题考查康复护理安全与依从性的质量改进。应从人、流程、患者心理和监督管理等方面分析原因，措施要针对转移安全、宣教沟通、皮肤预防记录、培训演练和上报复盘形成闭环，并用事件数、依从率、记录合格率等指标验证效果。常见错误是把问题简单归因于“患者不配合”或只补记录，不改进操作流程和支持体系。",
+      "tags": [
+        "康复护理员",
+        "质量改进",
+        "跌倒预防",
+        "护理安全"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-rehab"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-01",
+      "topic": "康复护理基础与评估",
+      "prompt": "新入住养老机构的刘奶奶，因下肢无力行走缓慢，平时用拐杖在室内短距离行走。请回答：（1）对她的康复护理评估可重点了解哪些方面？（2）评估和训练中应如何体现安全与尊重？（3）作为照护员，如何配合康复团队帮助她维持和改善功能？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）评估重点：①基本情况、疾病史、目前用药和近期身体变化，由医护人员核实，照护员了解并报告；②下肢肌力、平衡能力、步态和行走耐力；③日常生活活动能力，如进食、穿衣、洗漱、如厕、转移、上下楼梯等；④认知、情绪和配合程度；⑤疼痛、皮肤、营养、排泄和睡眠情况；⑥居住环境与无障碍条件；⑦老人的康复意愿、既往生活习惯和家庭支持情况。\n（2）安全与尊重：评估前向老人说明目的和内容，征得同意；选择安静、私密的环境，保护隐私；评估动作轻柔，量力而行，老人疲劳或不适时暂停；评估和训练场地防滑、通道畅通，必要时有扶手或人员在旁保护；对老人难以完成的项目不嘲笑、不催促，给予鼓励；使用拐杖等辅具前先评估适配情况并检查完好，防止跌倒；训练强度遵循医生或康复治疗师的指导，出现头晕、胸闷、明显疼痛等立即停止并报告。\n（3）配合康复团队：参加康复评定会议或交接，了解康复目标和训练方案；在日常生活照护中落实功能训练要求，如鼓励老人自己穿衣、进食，按指导练习坐起和行走，不包办；协助老人按时参加康复训练，做好训练前后的准备和观察；记录老人训练中的表现、疲劳程度和异常情况，及时向康复治疗师和医护人员反馈；与家属沟通，指导家属在探视和居家时给予鼓励和配合；维护辅具和环境安全；尊重老人意愿，鼓励其主动参与，增强信心。\n评分要点：第（1）问 4 分：功能评估（肌力、平衡、步态、日常生活能力，2 分）、认知心理与意愿（1 分）、环境与家庭支持（1 分）。第（2）问 3 分：说明目的、保护隐私（1 分）、防跌倒与环境安全（1 分）、量力而行、不催促并遵专业指导（1 分）。第（3）问 3 分：了解并落实方案（1 分）、观察记录与反馈（1 分）、家属沟通与鼓励参与（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查康复护理基础与评估。康复评估不是“贴标签”，而是为制定个体化训练目标和照护措施提供依据，因此要覆盖身体功能、日常生活活动能力、认知心理、环境与支持系统等多个方面；评估和训练都要把安全（防跌倒）和尊重（知情、隐私、不催促、量力而行）放在前面；照护员是康复团队的“眼睛和手”，要在日常照护中延续训练要求并及时反馈。",
+      "tags": [
+        "康复评估",
+        "康复护理",
+        "防跌倒",
+        "尊严照护"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-04",
+      "topic": "给药技术基础",
+      "prompt": "护士为一位新入院患者执行口服给药，并准备进行用药指导。请回答：\n（1）安全给药应遵循哪些基本原则？\n（2）发药前发现医嘱字迹不清、剂量或用法有疑问时，护士应如何处理？\n（3）发药时患者提出“这个药我以前吃了过敏”，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）安全给药原则：①按医嘱给药，不擅自更改药物、剂量、用法或停药；②严格执行查对制度，做到操作前、操作中、操作后查，核对床号、姓名、药名、浓度、剂量、用法和时间；③核对患者身份，至少使用两种身份标识（如姓名和住院号或腕带），并检查药品质量、有效期、包装是否完整、有无变质；④安全、正确地给药，掌握给药途径和方法，口服药指导患者用温开水送服，缓释片、肠溶片等一般应整片吞服，不可随意掰开或研碎；⑤给药后密切观察疗效和不良反应，发现异常及时报告并记录；⑥做好用药解释与健康教育，尊重患者知情权，保护隐私。\n（2）发现医嘱字迹不清或有疑问时，护士不得凭猜测执行，应暂停给药，及时向开具医嘱的医生核实，必要时与药师沟通，确认无误后再执行，并做好记录。\n（3）患者提出既往过敏史时，应立即暂停给药，再次核对医嘱和患者过敏史，报告医生和药师，由医生评估是否调整医嘱；在病历、腕带等处做好过敏标识和交接，并对患者进行宣教，不可自行换药或让患者“先试试”。\n评分要点：第（1）问答出 4 点原则，每点 1 分，共 4 分，意思相近即可；第（2）问答出暂停、核实、确认后执行得 1 分；第（3）问答出暂停给药、核对过敏史、报告医生并标识记录得 1 分。",
+      "explanation": "本题考查安全给药原则、疑问医嘱和过敏史的处理。给药安全的关键是按医嘱、严查对、核对身份、检查药品、正确给药和观察反应；对字迹不清或有疑问的医嘱，绝不能凭猜测执行，而应暂停并核实；患者主动提出过敏史时，应视为重要安全信息，立即暂停给药并报告，不应抱有侥幸心理让其“试服”。常见错误是只核对床号、凭记忆给药、发现疑问仍先执行以及忽视患者既往过敏史。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "查对制度",
+        "过敏史"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-06",
+      "topic": "安宁疗护与心理支持",
+      "prompt": "临终老人钱奶奶近几日食欲明显下降，常默默流泪，对家人说“不想拖累你们”。请回答：（1）照护员应如何与钱奶奶沟通并提供心理支持？（2）舒适照护可做哪些工作、注意什么？（3）如何支持家属并做好团队协作？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）沟通与心理支持：主动亲近、安静陪伴，用温和的语言和肢体接触表达关心；耐心倾听，允许老人表达悲伤、牵挂、恐惧等情绪，不劝其“别想太多”，不轻易否定其感受；尊重老人的意愿、信仰和知情选择，不强迫其谈论不愿意谈的话题；引导老人表达未了的心愿，在其愿意时协助其与家人、朋友沟通，提供力所能及的支持；关注其睡眠和情绪变化，发现严重焦虑、抑郁或疼痛等情况及时报告医护人员。\n（2）舒适照护：保持环境安静、整洁、温度适宜、光线柔和；协助选择舒适体位，定时轻柔翻身，使用软枕支撑；做好口腔清洁，嘴唇干燥时可用清水或润唇用品湿润；保持皮肤清洁干燥，及时更换潮湿衣被；根据老人意愿协助进食、饮水，不强迫进食，食欲明显下降时报告医护人员评估；协助排便、排尿，保护隐私；按医护人员的安排做好不适症状观察和报告，不擅自用药；尊重老人的生活习俗和隐私。\n（3）支持家属与团队协作：理解家属的悲伤、焦虑和疲惫，耐心解答其疑问，按医护人员安排告知老人情况，指导其与老人相处的技巧，鼓励家属多陪伴、表达关爱；允许家属参与照护，尊重家属意愿；必要时为家属提供心理疏导、哀伤支持或转介专业资源；照护员、医护人员、康复人员、社工和营养人员等应加强沟通、信息共享，共同制定和调整照护措施；照护员自身也要做好情绪调适，及时寻求同事和团队支持，避免耗竭。\n评分要点：第（1）问 4 分：陪伴倾听、接纳情绪（1 分）、不否定不劝解（1 分）、尊重意愿与信仰（1 分）、协助表达心愿与家人沟通（1 分）。第（2）问 4 分：环境与体位（1 分）、口腔与皮肤舒适（1 分）、按意愿进食饮水、不强迫（1 分）、观察报告、不擅自用药与保护隐私（1 分）。第（3）问 2 分：家属倾听与哀伤支持（1 分）、团队沟通协作与照护者自我调适（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查安宁疗护中的心理支持、舒适照护和家属支持。回答心理支持时，要体现“陪伴、倾听、接纳、尊重”，而不是用“别多想”“一定会好”去回避老人的真实感受；舒适照护要围绕环境、体位、口腔、皮肤和饮食意愿，强调“减轻不适、不做无谓的勉强”，并由医护人员负责症状的医学处理；家属同样需要关怀和哀伤支持，照护员则应在多学科团队中协作并关注自身情绪。",
+      "tags": [
+        "安宁疗护",
+        "心理支持",
+        "舒适照护",
+        "家属支持"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-lang-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-lang-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-nurse-rehab-07",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-nurse-rehab-08",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-nurse-rehab-09",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-nurse-rehab-10",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-nurse-rehab-11",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-nurse-rehab-12",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-nurse-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-elder-rehab-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-elder-care-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-nurse-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-elder-rehab-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-elder-care-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-nurse-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-elder-rehab-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-elder-care-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-nurse-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-elder-rehab-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-elder-care-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-nurse-rehab-16",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-nurse-rehab-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-nurse-rehab-18",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-elder-rehab-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-nurse-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-elder-care-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-elder-rehab-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-nurse-basic-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-nurse-rehab-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①立即停止转移操作，扶稳患者，协助其缓慢回到床上平卧或采取舒适安全体位，防止跌倒和摔伤；②呼叫周边同事或医护人员协助，避免独自搬动导致意外；③观察患者意识、面色、呼吸、脉搏等情况，注意有无胸闷、心悸、恶心等不适；④保持呼吸道通畅，注意保暖，安慰患者；⑤及时报告责任护士或医生，由专业人员评估原因并决定后续处理，必要时配合进一步检查。\n(2) 重点观察并记录头晕、眼前发黑、出汗、面色变化出现的时间和持续情况；意识、脉搏、呼吸、血压等生命体征；患者主诉及有无跌倒、碰撞或皮肤损伤；当时采取的体位和处置措施及效果；报告对象和时间。报告时客观描述经过，不自行判断为“低血糖”或“心脏病”等具体诊断。\n(3) ①转移和站立前先评估患者当日身体状况、进食和休息情况，必要时暂缓训练；②采取分步适应：先抬高床头、半坐卧位，再床边坐位，观察无不适后在保护下逐步转移，避免突然改变体位；③转移时动作缓慢，给予充分保护，必要时使用辅助器具并请他人协助；④记录本次事件，与康复团队沟通调整训练计划，并对患者和家属进行变换体位要慢、先坐后站等安全宣教；⑤后续训练中持续观察耐受情况，出现不适立即停止并报告。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须包含停止操作、协助安全体位、呼叫协助、观察与安慰、报告专业人员；第(2)问答出至少三点，每点 1 分，共 3 分，须包含症状、生命体征、处置经过与效果、客观报告等；第(3)问答出至少三点，每点 1 分，共 3 分，须体现评估、分步适应、动作缓慢与保护、团队调整计划等。各点意思相近即可，处置应符合先防跌倒、再评估报告的原则，不得建议自行用药。合计 10 分。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-nurse-rehab-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①按康复团队制定的计划，指导家属掌握翻身、体位摆放、床椅转移和助行辅具使用等安全方法；②指导日常生活活动训练和关节活动、肌力训练的协助要点、频次和注意事项，强调循序渐进、量力而行；③皮肤观察和压力性损伤预防，包括定时翻身、保持清洁干燥、合适衣物床品；④进食吞咽、排泄、口腔清洁等日常照护和误吸、跌倒预防；⑤居家环境安全，如清除地面障碍、增加照明、卫生间防滑和扶手等；⑥复诊时间、联系方式及异常情况处理流程。\n(2) 先倾听患者和家属的担心，给予理解和鼓励，说明康复是逐步过程，避免指责患者“想太多”；用通俗语言讲解，配合示范和回示，让家属实际操作一遍，确认掌握后再让其独立完成；把训练计划写成简单清晰的清单，标明频次、强度和注意事项，便于家属执行；肯定患者的努力和家庭支持，帮助其表达感受，必要时请康复团队或心理支持人员协助；尊重患者意愿，不强迫，不作“保证恢复”的承诺，并告知有需要可随时咨询。\n(3) 出现新的或加重的疼痛、肿胀、明显乏力、头晕、胸闷、气促等不适；训练中或训练后出现面色苍白、出冷汗、心慌、意识改变；皮肤出现压红不褪色、水疱、破损或局部红肿热痛；进食呛咳频繁、发热、呕吐、腹泻或明显食欲下降；跌倒、碰撞后诉疼痛或活动受限；患者情绪明显低落、拒绝进食或训练、表达消极念头等。出现上述情况应及时联系康复团队或就医，紧急情况立即呼叫急救。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须覆盖转移与翻身、训练协助、皮肤与误吸跌倒预防、居家环境、复诊与异常处理等；第(2)问答出至少三点，每点 1 分，共 3 分，须包含倾听共情、通俗讲解与示范回示、书面清单、家属参与等；第(3)问答出至少三点，每点 1 分，共 3 分，须列出与康复安全相关的异常表现和求助方式。各点意思相近即可，不得出现自行调整药物或具体用药建议。合计 10 分。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-nurse-rehab-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①转移前评估和准备不足，辅具、轮椅车闸、环境检查不到位，或转移中人力不足；②患者及家属对康复训练缺乏了解，存在疼痛、跌倒恐惧，沟通和心理支持不足；③照护人员对压力性损伤预防和记录要求掌握不一致，交接班和记录核查不到位；④排班人力紧张、工作负荷大，或新员工培训不足；⑤现场监督、质量检查和反馈机制不健全。\n(2) ①规范转移流程：转移前评估患者状态、检查辅具和环境，必要时双人协助、使用合适辅助器具，转移中保护并观察反应；②加强患者和家属宣教，解释训练目的和安全保护，针对恐惧患者与康复团队沟通调整方案，循序渐进，必要时请家属参与鼓励；③统一压力性损伤预防和记录标准，明确翻身频次、皮肤观察和记录内容，落实班班交接和组长抽查；④开展情景演练和岗前、在职培训，重点培训转移保护、跌倒预防和皮肤观察；⑤完善不良事件与“险些跌倒”上报，组织复盘中查找流程漏洞；⑥合理排班，关注员工疲劳，必要时增配人力或调整分工。\n(3) 可跟踪：协助转移相关跌倒或险些跌倒事件数；患者训练依从率或拒绝训练例数；压力性损伤新发例数；翻身记录完整率或护理记录合格率；患者及家属对康复护理的满意度；培训覆盖率与考核合格率；不良事件上报与整改闭环率等。\n评分要点：第(1)问答出至少三点，每点 1 分，共 3 分，须覆盖流程评估、患者心理、记录交接、人力培训、监督机制等不同层面；第(2)问答出至少四点，每点 1 分，共 4 分，须针对转移安全、患者依从、皮肤预防记录、培训演练、上报复盘等提出可操作措施；第(3)问答出至少三点，每点 1 分，共 3 分，指标应与跌倒、依从性、压力性损伤、记录质量等相关。各点意思相近即可。合计 10 分。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-elder-rehab-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）评估重点：①基本情况、疾病史、目前用药和近期身体变化，由医护人员核实，照护员了解并报告；②下肢肌力、平衡能力、步态和行走耐力；③日常生活活动能力，如进食、穿衣、洗漱、如厕、转移、上下楼梯等；④认知、情绪和配合程度；⑤疼痛、皮肤、营养、排泄和睡眠情况；⑥居住环境与无障碍条件；⑦老人的康复意愿、既往生活习惯和家庭支持情况。\n（2）安全与尊重：评估前向老人说明目的和内容，征得同意；选择安静、私密的环境，保护隐私；评估动作轻柔，量力而行，老人疲劳或不适时暂停；评估和训练场地防滑、通道畅通，必要时有扶手或人员在旁保护；对老人难以完成的项目不嘲笑、不催促，给予鼓励；使用拐杖等辅具前先评估适配情况并检查完好，防止跌倒；训练强度遵循医生或康复治疗师的指导，出现头晕、胸闷、明显疼痛等立即停止并报告。\n（3）配合康复团队：参加康复评定会议或交接，了解康复目标和训练方案；在日常生活照护中落实功能训练要求，如鼓励老人自己穿衣、进食，按指导练习坐起和行走，不包办；协助老人按时参加康复训练，做好训练前后的准备和观察；记录老人训练中的表现、疲劳程度和异常情况，及时向康复治疗师和医护人员反馈；与家属沟通，指导家属在探视和居家时给予鼓励和配合；维护辅具和环境安全；尊重老人意愿，鼓励其主动参与，增强信心。\n评分要点：第（1）问 4 分：功能评估（肌力、平衡、步态、日常生活能力，2 分）、认知心理与意愿（1 分）、环境与家庭支持（1 分）。第（2）问 3 分：说明目的、保护隐私（1 分）、防跌倒与环境安全（1 分）、量力而行、不催促并遵专业指导（1 分）。第（3）问 3 分：了解并落实方案（1 分）、观察记录与反馈（1 分）、家属沟通与鼓励参与（1 分）。意思相近即可，共 10 分。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-nurse-basic-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）安全给药原则：①按医嘱给药，不擅自更改药物、剂量、用法或停药；②严格执行查对制度，做到操作前、操作中、操作后查，核对床号、姓名、药名、浓度、剂量、用法和时间；③核对患者身份，至少使用两种身份标识（如姓名和住院号或腕带），并检查药品质量、有效期、包装是否完整、有无变质；④安全、正确地给药，掌握给药途径和方法，口服药指导患者用温开水送服，缓释片、肠溶片等一般应整片吞服，不可随意掰开或研碎；⑤给药后密切观察疗效和不良反应，发现异常及时报告并记录；⑥做好用药解释与健康教育，尊重患者知情权，保护隐私。\n（2）发现医嘱字迹不清或有疑问时，护士不得凭猜测执行，应暂停给药，及时向开具医嘱的医生核实，必要时与药师沟通，确认无误后再执行，并做好记录。\n（3）患者提出既往过敏史时，应立即暂停给药，再次核对医嘱和患者过敏史，报告医生和药师，由医生评估是否调整医嘱；在病历、腕带等处做好过敏标识和交接，并对患者进行宣教，不可自行换药或让患者“先试试”。\n评分要点：第（1）问答出 4 点原则，每点 1 分，共 4 分，意思相近即可；第（2）问答出暂停、核实、确认后执行得 1 分；第（3）问答出暂停给药、核对过敏史、报告医生并标识记录得 1 分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-elder-care-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）沟通与心理支持：主动亲近、安静陪伴，用温和的语言和肢体接触表达关心；耐心倾听，允许老人表达悲伤、牵挂、恐惧等情绪，不劝其“别想太多”，不轻易否定其感受；尊重老人的意愿、信仰和知情选择，不强迫其谈论不愿意谈的话题；引导老人表达未了的心愿，在其愿意时协助其与家人、朋友沟通，提供力所能及的支持；关注其睡眠和情绪变化，发现严重焦虑、抑郁或疼痛等情况及时报告医护人员。\n（2）舒适照护：保持环境安静、整洁、温度适宜、光线柔和；协助选择舒适体位，定时轻柔翻身，使用软枕支撑；做好口腔清洁，嘴唇干燥时可用清水或润唇用品湿润；保持皮肤清洁干燥，及时更换潮湿衣被；根据老人意愿协助进食、饮水，不强迫进食，食欲明显下降时报告医护人员评估；协助排便、排尿，保护隐私；按医护人员的安排做好不适症状观察和报告，不擅自用药；尊重老人的生活习俗和隐私。\n（3）支持家属与团队协作：理解家属的悲伤、焦虑和疲惫，耐心解答其疑问，按医护人员安排告知老人情况，指导其与老人相处的技巧，鼓励家属多陪伴、表达关爱；允许家属参与照护，尊重家属意愿；必要时为家属提供心理疏导、哀伤支持或转介专业资源；照护员、医护人员、康复人员、社工和营养人员等应加强沟通、信息共享，共同制定和调整照护措施；照护员自身也要做好情绪调适，及时寻求同事和团队支持，避免耗竭。\n评分要点：第（1）问 4 分：陪伴倾听、接纳情绪（1 分）、不否定不劝解（1 分）、尊重意愿与信仰（1 分）、协助表达心愿与家人沟通（1 分）。第（2）问 4 分：环境与体位（1 分）、口腔与皮肤舒适（1 分）、按意愿进食饮水、不强迫（1 分）、观察报告、不擅自用药与保护隐私（1 分）。第（3）问 2 分：家属倾听与哀伤支持（1 分）、团队沟通协作与照护者自我调适（1 分）。意思相近即可，共 10 分。"
+    }
+  ]
+}

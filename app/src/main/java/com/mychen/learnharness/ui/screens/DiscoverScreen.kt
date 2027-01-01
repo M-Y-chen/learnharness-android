@@ -77,6 +77,7 @@ import com.mychen.learnharness.ui.components.LearnIconButton
 import com.mychen.learnharness.ui.components.LearnSegment
 import com.mychen.learnharness.ui.components.LearnSegmented
 import com.mychen.learnharness.ui.components.PrimaryTabHeader
+import com.mychen.learnharness.ui.components.latexToReadableText
 import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LearnPalette
 import com.mychen.learnharness.ui.theme.LocalLearnColors
@@ -525,7 +526,9 @@ private fun DiscoverListRow(
                 )
                 Spacer(Modifier.height(3.dp))
                 Text(
-                    text = card.summary,
+                    // 卡片刻意保持纯文本（不启用 Markdown 渲染）；AI 若违背纯文本约定带出公式，
+                    // 这里兜底转成可读符号，不让 `$...$` / `\frac` 源码直接显示。
+                    text = latexToReadableText(card.summary),
                     style = MaterialTheme.typography.bodySmall,
                     color = colors.onSurfaceVariant,
                     maxLines = 2,
@@ -822,13 +825,13 @@ private fun DiscoverDetailDialog(
                         )
                         Spacer(Modifier.height(10.dp))
                         Text(
-                            text = card.summary,
+                            text = latexToReadableText(card.summary),
                             style = MaterialTheme.typography.bodyLarge,
                             color = colors.onSurfaceVariant,
                         )
                         Spacer(Modifier.height(14.dp))
                         Text(
-                            text = card.body,
+                            text = latexToReadableText(card.body),
                             style = MaterialTheme.typography.bodyLarge,
                             color = colors.onSurface,
                         )

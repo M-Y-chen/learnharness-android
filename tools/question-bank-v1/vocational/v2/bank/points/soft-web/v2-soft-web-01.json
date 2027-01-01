@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-web",
+  "courseTitle": "Web前端开发",
+  "pointId": "v2-soft-web-01",
+  "topic": "HTML文档结构与常用标签",
+  "chapterNo": 1,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-web-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "编写一个标准 HTML 页面时，文件开头用于声明文档类型、告诉浏览器按 HTML 标准解析的语句是（　）。",
+      "options": [
+        {"id": "A", "text": "`<!DOCTYPE html>`"},
+        {"id": "B", "text": "`<html>`"},
+        {"id": "C", "text": "`<head>`"},
+        {"id": "D", "text": "`<body>`"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。`<!DOCTYPE html>` 是文档类型声明，告诉浏览器按 HTML5 标准解析文档，通常写在文档最前面。B 的 `<html>` 是根元素，包裹整个页面；C 的 `<head>` 存放标题、字符编码等元信息；D 的 `<body>` 存放页面可见内容，它们都不是文档类型声明。",
+      "tags": ["HTML", "DOCTYPE", "文档结构"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于 HTML 文档的 `<head>`、`<body>` 及常用元信息标签，下列说法正确的是（　）。",
+      "options": [
+        {"id": "A", "text": "`<title>` 元素应写在 `<body>` 内部，因为它会显示在页面内容的最上方。"},
+        {"id": "B", "text": "`<meta charset=\"UTF-8\">` 通常放在 `<head>` 中，用于声明文档的字符编码。"},
+        {"id": "C", "text": "一个 HTML 文档中可以有多个 `<body>` 元素，用于分块展示页面内容。"},
+        {"id": "D", "text": "`<h1>` 到 `<h6>` 用于定义超链接，`<a>` 用于定义标题。"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。`<meta charset=\"UTF-8\">` 放在 `<head>` 中声明字符编码，浏览器据此正确解析中文等字符，减少乱码。A 错误：`<title>` 应放在 `<head>` 中，显示在浏览器标签页或标题栏，而不是作为页面正文出现在 `<body>` 顶部。C 错误：一个 HTML 文档通常只有一个 `<body>`，用于包含页面可见内容。D 错误：`<h1>` 到 `<h6>` 是标题标签，`<a>` 才是超链接标签，两者作用正好说反了。",
+      "tags": ["HTML", "head", "meta", "title", "body"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某企业官网首页需要展示以下内容：页面标题“公司简介”、一段公司介绍、三项核心业务的无序列表、一张两行两列的信息表格，以及一个可点击跳转到“联系我们”页面（文件名为 `contact.html`）的链接。请回答：\n（1）写出 HTML 文档的基本结构，并指出 `<head>` 与 `<body>` 中分别放什么内容。\n（2）写出实现“三项核心业务”的无序列表的 HTML 片段（业务名称可用“软件开发”“系统集成”“技术咨询”）。\n（3）写出实现“两行两列”表格的 HTML 片段，并说明表头单元格与普通数据单元格分别使用的标签。\n（4）写出跳转到 `contact.html` 的链接标签。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）基本结构示例：\n`<!DOCTYPE html>`\n`<html lang=\"zh-CN\">`\n`<head>`\n`  <meta charset=\"UTF-8\">`\n`  <title>公司简介</title>`\n`</head>`\n`<body>`\n`  <!-- 页面可见内容 -->`\n`</body>`\n`</html>`\n`<head>` 中放文档的元信息，如字符编码声明、页面标题、样式表或脚本的引用等；`<body>` 中放用户在页面上看到的内容，如标题、段落、列表、表格、链接等。\n（2）用 `<ul>` 包裹三个 `<li>`：`<ul><li>软件开发</li><li>系统集成</li><li>技术咨询</li></ul>`（分行书写亦可）。\n（3）表格用 `<table>` 包裹，每一行用 `<tr>`，表头单元格用 `<th>`，普通数据单元格用 `<td>`。示例：`<table><tr><th>部门</th><th>办公地点</th></tr><tr><td>市场部</td><td>一楼</td></tr></table>`，共两行两列，第一行为表头。\n（4）`<a href=\"contact.html\">联系我们</a>`。\n评分要点：第(1)问写出 `<!DOCTYPE html>`、`<html>`、`<head>`、`<body>` 等基本结构并说明各自内容得 2 分；第(2)问正确使用 `<ul>` 与 `<li>` 得 1 分；第(3)问正确使用 `<table>`、`<tr>`、`<th>`、`<td>` 并区分表头与数据单元格得 2 分；第(4)问写出 `<a href=\"contact.html\">联系我们</a>` 得 1 分。标签大小写、属性引号形式与合理等价写法不影响评分。",
+      "explanation": "本题考查 HTML 文档基本结构与常用标签。标准文档以 `<!DOCTYPE html>` 开头，`<html>` 为根元素，`<head>` 放元信息，`<body>` 放可见内容；无序列表由 `<ul>` 和 `<li>` 组成；表格由 `<table>`、`<tr>`、`<th>`、`<td>` 组织；超链接使用 `<a>` 及其 `href` 属性。常见错误是把 `<title>` 写进 `<body>`、漏写 `<table>` 或 `<tr>`，以及混淆 `<th>` 与 `<td>`。",
+      "tags": ["HTML", "文档结构", "列表", "表格", "链接"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 HTML 文档结构与常用标签，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`<meta charset=\"UTF-8\">` 放在 `<head>` 中，可以告诉浏览器使用 UTF-8 解析文档，减少中文乱码。"},
+        {"id": "B", "text": "`<ol>` 定义有序列表，`<li>` 定义列表项；`<table>` 中 `<tr>` 表示行，`<td>` 表示单元格。"},
+        {"id": "C", "text": "为图片设置的 `alt` 属性会在图片正常显示时作为说明文字显示在图片下方。"},
+        {"id": "D", "text": "`<a>` 标签只能通过 `href` 属性链接到外部网站，不能链接到同一站点内的其他 HTML 文件。"}
+      ],
+      "answer": ["A", "B"],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：`<meta charset=\"UTF-8\">` 声明字符编码，浏览器按 UTF-8 解析页面，可减少中文乱码。B 正确：`<ol>` 是有序列表、`<ul>` 是无序列表，`<li>` 表示列表项；表格由 `<tr>` 组织行、`<td>`/`<th>` 组织单元格。C 错误：`alt` 是替代文本，主要在图片无法显示时显示，或供屏幕阅读器朗读，图片正常显示时不会作为说明文字显示在图片下方。D 错误：`<a>` 的 `href` 既可以指向外部地址，也可以指向同一站点内的其他文件（如 `contact.html`），还可以指向页内锚点。",
+      "tags": ["HTML", "meta", "列表", "表格", "超链接"],
+      "source": "原创"
+    }
+  ]
+}

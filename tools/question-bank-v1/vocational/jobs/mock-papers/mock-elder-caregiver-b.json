@@ -1,0 +1,2061 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-elder-caregiver-b",
+  "title": "养老护理员岗位笔试模拟卷（B卷）",
+  "jobId": "job-elder-caregiver",
+  "jobTitle": "养老护理员",
+  "familyId": "fam-health",
+  "familyTitle": "健康照护与养老服务",
+  "directionId": "elder",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "午餐时，82 岁的周爷爷突然双手抓住喉咙、面色发紫、不能说话，养老护理员判断其发生噎食。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即喂水，把卡住的食物冲下去"
+        },
+        {
+          "id": "B",
+          "text": "立即呼救并拨打急救电话，在等待专业救援时按培训掌握的急救方法协助其排出异物，密切观察，不盲目用手指掏挖"
+        },
+        {
+          "id": "C",
+          "text": "扶老人平卧休息，等待症状自行缓解"
+        },
+        {
+          "id": "D",
+          "text": "先用手指伸入口腔盲掏，再让老人继续进食"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。老人双手抓喉、不能说话，提示气道完全梗阻，应立即呼救并拨打急救电话，同时在等待救援时按培训掌握的急救方法（如海姆立克急救法）协助排出异物，并持续观察意识和呼吸。A 项喂水可能使异物更深或造成误吸；C 项让老人平卧等待会延误抢救；D 项盲目用手指掏挖可能把异物推得更深或损伤口腔，且此时不能再继续进食。",
+      "tags": [
+        "养老护理员",
+        "噎食",
+        "应急处理"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "养老护理员为卧床老人翻身时，发现其骶尾部皮肤发红，解除压力 30 分钟后仍未褪色，老人诉说局部疼痛。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用力按摩发红部位，促进血液循环"
+        },
+        {
+          "id": "B",
+          "text": "用热水袋热敷后继续观察"
+        },
+        {
+          "id": "C",
+          "text": "避免该部位继续受压，及时报告护士或照护负责人并记录，按照护计划处理，不自行按摩或热敷"
+        },
+        {
+          "id": "D",
+          "text": "自行涂抹药膏即可，不必报告"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。解除压力后仍不褪色的红斑伴疼痛，提示已发生压力性损伤，护理员应避免该部位继续受压，及时报告并记录，按照护计划落实翻身、减压和皮肤保护，不自行按摩或热敷。A 项用力按摩发红骨突处会加重局部组织损伤；B 项热敷会增加局部代谢和耗氧，反而不利；D 项自行涂药既超出岗位范围，也可能延误规范处理。",
+      "tags": [
+        "养老护理员",
+        "压疮预防",
+        "皮肤观察"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "夜间巡视时，养老护理员发现 85 岁的吴奶奶跌倒在卫生间门口，正坐在地上呻吟。下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即把老人抱起放回床上，以免着凉"
+        },
+        {
+          "id": "B",
+          "text": "先扶老人到椅子上休息，再查看有无受伤"
+        },
+        {
+          "id": "C",
+          "text": "帮老人揉一揉摔倒的部位，再让其自己起身"
+        },
+        {
+          "id": "D",
+          "text": "留在老人身边安抚并询问情况，观察意识、疼痛和活动能力，立即呼叫同事和医护人员，不随意搬动，记录并通知家属"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。发现老人跌倒后，应先就地安抚，观察意识、疼痛、有无出血和肢体活动异常，立即呼叫同事和医护人员，不随意搬动，以免加重骨折或脊柱损伤，之后做好记录和家属告知。A、B 两项在未评估伤情前就抱起或扶起老人，可能造成二次损伤；C 项揉搓受伤部位并让老人自行起身，同样存在加重损伤和再次跌倒的风险。",
+      "tags": [
+        "养老护理员",
+        "跌倒",
+        "应急处置"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "养老护理员按照照护计划为卧床老人每 2 小时协助翻身一次。白班时间为 8:00 至 16:00，计划在 8:00 和 16:00 各执行一次，中间每隔 2 小时执行一次。该白班共需协助翻身（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 次"
+        },
+        {
+          "id": "B",
+          "text": "4 次"
+        },
+        {
+          "id": "C",
+          "text": "6 次"
+        },
+        {
+          "id": "D",
+          "text": "3 次"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。白班翻身时点为 8:00、10:00、12:00、14:00、16:00，共 5 次。B 项只按间隔次数计算，漏掉了起始时点；C 项把 16:00 之后的时间也算入白班，超出 8:00 至 16:00 的范围；D 项只计算了中间 3 个时点，漏掉了 8:00 和 16:00 两次。",
+      "tags": [
+        "养老护理员",
+        "翻身",
+        "照护计划"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "早餐时，王奶奶说“今天的粥太硬，咽不下去”，并把碗推开。养老护理员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "告诉老人“大家都这么吃，您别挑剔”，请其尽量吃完"
+        },
+        {
+          "id": "B",
+          "text": "先了解老人口腔和吞咽情况，及时报告并联系厨房按需调整食物性状，协助其选择合适食物、小口慢咽，同时观察进食并记录"
+        },
+        {
+          "id": "C",
+          "text": "劝老人“凑合吃两口”，不再处理"
+        },
+        {
+          "id": "D",
+          "text": "把自己带来的食物直接给老人吃，不必告知他人"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。老人诉“咽不下去”可能是口腔、吞咽或食物性状问题，护理员应先了解情况，报告并联系厨房调整，协助老人安全进食并观察记录。A 项忽视老人的吞咽困难，可能引发呛咳或误吸，态度也不尊重；C 项简单劝食会延误处理；D 项私自给老人吃自带的食物，来源、过敏原和饮食禁忌不明，且未报告，存在安全风险。",
+      "tags": [
+        "养老护理员",
+        "饮食协助",
+        "吞咽观察"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "养老护理员发现所照护的老人近期夜间起夜频繁，且曾因光线昏暗差点在床边绊倒。为预防跌倒，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "限制老人晚间饮水，不允许其夜间起夜"
+        },
+        {
+          "id": "B",
+          "text": "把便盆放在床边即可，不必处理照明和通道问题"
+        },
+        {
+          "id": "C",
+          "text": "了解老人夜间起夜规律，保持床边到卫生间通道畅通、夜灯可用、地面干燥，提醒穿防滑鞋，必要时陪同如厕，并将情况报告以便调整照护"
+        },
+        {
+          "id": "D",
+          "text": "夜间把房门从外反锁，防止老人自行下床"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。夜间防跌倒要针对起夜这一高频场景，消除照明、通道、地面和穿鞋等隐患，掌握老人起夜规律并必要时陪同，同时报告团队以便调整照护。A 项限制饮水可能影响老人健康，也限制了其正常需求；B 项只放便盆而不改善照明和通道，绊倒风险仍在；D 项反锁房门限制人身自由，遇紧急情况还会妨碍救助，不可采用。",
+      "tags": [
+        "养老护理员",
+        "夜间巡视",
+        "防跌倒"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-03",
+      "topic": "压疮、跌倒与误吸预防",
+      "prompt": "吴爷爷进食时突然剧烈咳嗽、面色发红，但还能发出声音。照护员正确的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即停止喂食，协助其身体稍前倾，鼓励其用力咳嗽将食物咳出，并密切观察；若呼吸困难加重，立即呼救并拨打急救电话"
+        },
+        {
+          "id": "B",
+          "text": "让老人立即平躺，继续喂食，帮助食物咽下去"
+        },
+        {
+          "id": "C",
+          "text": "让老人仰头大口喝水，把噎住的食物冲下去"
+        },
+        {
+          "id": "D",
+          "text": "不必处理，等老人自己咳完再继续吃"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。老人能发出声音、剧烈咳嗽，说明气道尚未完全梗阻，应立即停止进食，鼓励其有效咳嗽，同时保持陪伴和观察；若出现不能说话、不能咳嗽、呼吸困难加重等情况，应立即呼救并按急救预案处置。B 错误：平卧和继续喂食会加重误吸；C 错误：仰头喝水容易使液体误入气道；D 错误：必须停止进食并密切观察，不能放任不管。",
+      "tags": [
+        "误吸预防",
+        "进食安全",
+        "呛咳处理"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-03",
+      "topic": "关节活动与肌力训练",
+      "prompt": "康复治疗师为老人安排了肌力训练，照护员在协助时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "训练前了解训练方案和注意事项，协助老人摆好体位并做好保护，训练中观察其面色、呼吸和疲劳程度，训练后协助休息"
+        },
+        {
+          "id": "B",
+          "text": "老人说有点累，就鼓励其再坚持完成两倍训练量"
+        },
+        {
+          "id": "C",
+          "text": "训练时让老人屏住呼吸用力，以提高训练效果"
+        },
+        {
+          "id": "D",
+          "text": "训练中老人出现头晕、胸闷，应继续训练并观察其能否自行缓解"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。照护员协助肌力训练时，应先了解方案、协助摆好安全体位并保护，训练中密切观察面色、呼吸、疲劳和不适，训练后安排休息，出现异常立即停止并报告。B 错误：随意加倍训练量超出老人耐受，易造成损伤和跌倒；C 错误：屏气用力会导致血压波动，增加心脑血管风险，训练时应保持自然呼吸；D 错误：头晕、胸闷可能是心肺等异常的信号，必须立即停止并报告，不能继续训练。",
+      "tags": [
+        "肌力训练",
+        "训练观察",
+        "安全保护"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-admin-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-admin-03",
+      "topic": "老年人能力评估与照护计划",
+      "prompt": "养老机构为老人制定照护计划时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "以能力评估结果为基础，结合老人和家属的意见、健康状况与风险，明确照护目标、服务内容、频次和责任人，并定期复评调整"
+        },
+        {
+          "id": "B",
+          "text": "所有老人使用同一份照护计划，便于统一管理"
+        },
+        {
+          "id": "C",
+          "text": "照护计划制定后不必再调整，即使老人状况变化也照旧执行"
+        },
+        {
+          "id": "D",
+          "text": "照护计划只需列出服务项目，不必体现老人意愿和风险防范"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。照护计划应以评估结果为依据，结合老人意愿、家属意见、健康与风险状况，明确目标、服务内容、频次、责任人和风险防范措施，并在实施中定期复评、动态调整。B 错误：老人的能力、需求和意愿各不相同，照护计划应个体化；C 错误：老人身体和生活环境变化后，计划需要及时调整；D 错误：照护计划应体现老人意愿，并包含风险防范和评价要求。",
+      "tags": [
+        "照护计划",
+        "个体化",
+        "动态调整"
+      ],
+      "source": "原创",
+      "courseId": "elder-admin",
+      "courseTitle": "养老机构管理",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-04",
+      "topic": "失能与失智照护",
+      "prompt": "失智老人反复问照护员“我什么时候能回家”，情绪有些着急。照护员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "反复讲道理并拿出证件证明这里就是他的家，直到他不再问"
+        },
+        {
+          "id": "B",
+          "text": "直接告诉他“你已经糊涂了，别问了”"
+        },
+        {
+          "id": "C",
+          "text": "先安抚其情绪，用简短、一致的话耐心回应，理解其想家的感受，再视情况陪他散步或带他参加熟悉的活动转移注意"
+        },
+        {
+          "id": "D",
+          "text": "告诉他家人不要他了，让他不要再想回家"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。失智老人反复提问往往源于不安和记忆障碍，讲道理、纠正和责备都难以奏效，反而加重焦虑；应先接纳情绪、耐心回应，再通过陪伴和活动转移注意。A 错误：反复“证明”容易让老人困惑、产生抵触；B 和 D 用语不尊重，会伤害老人自尊，D 还会加重其被抛弃感和焦虑。",
+      "tags": [
+        "失智照护",
+        "沟通技巧",
+        "情绪安抚"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-04",
+      "topic": "助行辅具与无障碍环境",
+      "prompt": "周奶奶住在老旧小区，近期步态不稳。下列居家无障碍改造措施中，最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在卧室到卫生间的通道上铺设松散的地毯，增加舒适感"
+        },
+        {
+          "id": "B",
+          "text": "为节省空间，把卫生间门槛加高，防止水流到外面"
+        },
+        {
+          "id": "C",
+          "text": "清除通道杂物，保持夜间柔和照明，卫生间地面防滑并在马桶旁安装扶手"
+        },
+        {
+          "id": "D",
+          "text": "把常用物品放在较高柜子顶部，减少室内占地面积"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。通道畅通、夜间照明、地面防滑和马桶旁扶手，针对的是老年人跌倒的常见风险，符合无障碍和安全要求。A 错误：松软、易滑动的地毯容易绊倒或滑动；B 错误：加高门槛会增加跨越难度和绊倒风险；D 错误：常用物品放在高处，老人拿取时容易踮脚、登高而跌倒，应放在伸手可及处。",
+      "tags": [
+        "无障碍环境",
+        "居家改造",
+        "防跌倒"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-admin-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-admin-04",
+      "topic": "安全管理与风险防控",
+      "prompt": "夜间值班的照护员巡查时，闻到一间老人房间内传出焦糊味。下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "认为可能是外面传来的气味，不予理会，等天亮再处理"
+        },
+        {
+          "id": "B",
+          "text": "先拍照留存证据，第二天再向负责人汇报"
+        },
+        {
+          "id": "C",
+          "text": "立即报告并呼叫支援，在确保自身安全的前提下查看情况，必要时按预案组织疏散并拨打相关应急电话"
+        },
+        {
+          "id": "D",
+          "text": "先关闭整栋楼电源总闸并锁闭大门，等维修人员到场处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。闻到焦糊味提示可能存在电气或火灾隐患，应立即报告、呼叫支援，在确保自身安全的前提下查明情况，必要时报警、疏散老人，防止火势扩大和人员伤亡。A 错误：拖延处置可能错过最佳时机；B 错误：拍照和次日汇报会延误处置；D 错误：擅自关闭总电源、锁闭大门可能影响照明、疏散和其他照护设备运行，应按应急预案由相关人员规范处置。",
+      "tags": [
+        "安全管理",
+        "火灾隐患",
+        "应急处置"
+      ],
+      "source": "原创",
+      "courseId": "elder-admin",
+      "courseTitle": "养老机构管理",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-05",
+      "topic": "常见慢病照护",
+      "prompt": "患有冠心病的老人散步时突然感到胸骨后压榨样疼痛、出冷汗，照护员正确的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让老人继续慢走，说活动开了就不痛了"
+        },
+        {
+          "id": "B",
+          "text": "让老人用力做深呼吸，并扶其快速走回房间休息"
+        },
+        {
+          "id": "C",
+          "text": "给老人喝大量浓茶提神，再观察情况"
+        },
+        {
+          "id": "D",
+          "text": "立即停止活动，协助其原地坐位或半卧休息，保持安静，安抚情绪并立即呼叫医护人员或急救人员，按其急救预案处置"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。胸骨后压榨样疼痛伴出冷汗常提示心绞痛等心脏急症的可能，应立即停止活动、就地休息，减少心脏负担，同时呼叫医护人员或急救人员，不要随意外出或搬动。A 错误：继续活动会加重心肌缺血；B 错误：快速行走增加耗氧，用力深呼吸并不能缓解；C 错误：浓茶可兴奋心脏、加重负担，不能作为处理措施。是否用药应由医护人员或按老人既有急救方案执行，照护员不擅自给药。",
+      "tags": [
+        "慢病照护",
+        "冠心病",
+        "胸痛处置"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-05",
+      "topic": "生活自理能力训练",
+      "prompt": "李奶奶偏瘫后能用健侧手自己吃饭，但穿衣速度很慢，常因此着急。照护员的做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，以后都由照护员替她穿衣"
+        },
+        {
+          "id": "B",
+          "text": "催促她加快速度，穿不好就脱掉重穿"
+        },
+        {
+          "id": "C",
+          "text": "让她在公共区域练习穿衣，便于照护员同时照看其他老人"
+        },
+        {
+          "id": "D",
+          "text": "预留充足时间，选择宽松、易穿脱的衣物，鼓励她按步骤练习，必要时在旁协助，同时注意保护其隐私和自尊"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。老人愿意自己穿衣是宝贵的自理意愿，照护员应给予充足时间，选择便于穿脱的衣物，用分解步骤的方法鼓励其练习，必要时适度协助，并注意在私密环境中进行，保护其隐私和自尊。A 错误：全部代劳会让老人失去练习机会；B 错误：催促和重穿会加重其挫败感和焦虑；C 错误：在公共区域穿衣会暴露隐私，伤害老人尊严。",
+      "tags": [
+        "自理能力",
+        "穿衣训练",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-admin-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-admin-05",
+      "topic": "人力资源与团队建设",
+      "prompt": "养老机构一线照护员近期工作压力较大、流失率上升。管理者采取下列措施中最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "减少员工休息时间，要求加班完成工作"
+        },
+        {
+          "id": "B",
+          "text": "对提出困难的员工进行批评，要求无条件服从"
+        },
+        {
+          "id": "C",
+          "text": "只关注提高入住率，不关注员工负担"
+        },
+        {
+          "id": "D",
+          "text": "合理排班、优化工作流程，关注员工身心状态，提供培训、心理支持和职业发展机会，畅通沟通渠道"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。照护工作强度大、情绪劳动多，管理者应通过合理排班、优化流程减轻不合理负担，关注员工身心健康，提供培训和职业发展通道，畅通沟通和求助渠道，增强归属感。A 错误：挤占休息时间会加剧疲劳和流失；B 错误：压制员工诉求会破坏信任；C 错误：忽视员工负担会导致服务质量下降和人员流失。",
+      "tags": [
+        "人力资源",
+        "员工关怀",
+        "团队稳定"
+      ],
+      "source": "原创",
+      "courseId": "elder-admin",
+      "courseTitle": "养老机构管理",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-06",
+      "topic": "安宁疗护与心理支持",
+      "prompt": "临终老人反复对女儿说“我这辈子没什么遗憾，就是放心不下你”，说着说着流泪。照护员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "劝老人“别想太多，想开一点”，并迅速转移话题"
+        },
+        {
+          "id": "B",
+          "text": "安静陪伴在旁，耐心倾听，接纳老人的情绪，不轻易打断或否定其感受，并在老人愿意时协助她与女儿交流"
+        },
+        {
+          "id": "C",
+          "text": "告诉老人“您一定会好起来的”，让老人不要再说这样的话"
+        },
+        {
+          "id": "D",
+          "text": "认为老人是在胡思乱想，请家属不要再来探望，以免情绪激动"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。临终老人表达牵挂和流泪，是在表达情感、寻求连接和安慰；照护员应给予安静陪伴和倾听，接纳其情绪，尊重其表达意愿，并根据老人的意愿协助家属陪伴和沟通。A 错误：简单劝解和转移话题会让老人感到不被理解；C 错误：虚假的保证不能缓解其对死亡的担忧，也可能损害信任；D 错误：隔离家属会加重孤独和遗憾，不利于心理支持。",
+      "tags": [
+        "安宁疗护",
+        "心理支持",
+        "倾听陪伴"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-06",
+      "topic": "中医适宜技术与文娱活动",
+      "prompt": "某养老机构计划为老人提供艾灸、推拿等中医适宜技术服务。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "照护员可以自行决定为所有老人进行艾灸和拔罐，不必评估"
+        },
+        {
+          "id": "B",
+          "text": "应由具备相应资质的专业人员实施或在其指导下进行，先了解老人健康状况和禁忌，操作中注意防烫伤、防跌倒并观察反应"
+        },
+        {
+          "id": "C",
+          "text": "老人皮肤有破损或正在发热时，进行艾灸效果更好"
+        },
+        {
+          "id": "D",
+          "text": "中医适宜技术可以替代医生的诊断和治疗，老人不必再复诊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。艾灸、推拿、拔罐等中医适宜技术有一定的适应证和禁忌，应由具备相应资质的专业人员实施或在其指导下进行；操作前要充分了解老人健康状况、皮肤情况和既往反应，操作中做好防烫伤、防跌倒和观察，出现不适立即停止并处理。A 错误：照护员不能自行决定并实施超出职责范围的中医操作；C 错误：皮肤破损、发热、出血倾向等情况通常不宜进行相关操作，应请专业人员评估；D 错误：中医适宜技术是健康服务的补充，不能替代必要的医学诊断和规范治疗。",
+      "tags": [
+        "中医适宜技术",
+        "安全操作",
+        "专业人员"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-admin-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-admin-06",
+      "topic": "智慧养老与信息化管理",
+      "prompt": "养老机构在引入智能监测设备后，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "设备安装后无需维护和校准，出现报警也可以不予理会"
+        },
+        {
+          "id": "B",
+          "text": "应做好设备日常检查和报警响应处置流程，安排人员及时核实处理，同时向老人和家属说明设备用途与隐私保护措施"
+        },
+        {
+          "id": "C",
+          "text": "为便于管理，可在浴室、卧室等隐私区域安装摄像头且不告知老人"
+        },
+        {
+          "id": "D",
+          "text": "智能设备可以完全替代人工巡视和照护，减少与老人的交流"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。智能监测设备能否发挥作用，关键在于日常维护和报警后的及时响应，同时要向老人和家属说明设备用途、数据采集范围和隐私保护措施，取得理解和配合。A 错误：设备不维护会出现误报、漏报，报警无人处置则形同虚设；C 错误：在浴室、卧室等隐私区域安装摄像头且不告知，严重侵犯老人隐私；D 错误：智能设备只是辅助工具，不能替代人工巡视、照护和情感交流。",
+      "tags": [
+        "智慧养老",
+        "智能监测",
+        "报警响应",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "courseId": "elder-admin",
+      "courseTitle": "养老机构管理",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "养老护理员协助老人进行床与轮椅之间的转移，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转移前检查轮椅刹车、脚踏板和轮胎，确认床椅高度合适、周围无障碍"
+        },
+        {
+          "id": "B",
+          "text": "老人一侧肢体偏瘫时，轮椅应放在其患侧，便于老人用患侧用力"
+        },
+        {
+          "id": "C",
+          "text": "转移时让老人双臂环绕护理员颈部，由护理员直接用力抱起老人，既省力又安全"
+        },
+        {
+          "id": "D",
+          "text": "转移过程中随时观察老人面色和体力并做好保护，转移后确认老人坐稳、系好安全带、双脚放稳"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项转移前检查轮椅刹车、脚踏板、轮胎并确认床椅位置，是防止轮椅滑动和绊倒的前提；D 项转移中观察老人反应并做好保护，转移后确认坐稳、安全带和双脚位置，可防止跌落。B 项偏瘫老人转移时轮椅应放在健侧，便于用健侧肢体支撑和转动，放在患侧不安全；C 项让老人环颈、护理员直接抱起，老人易脱手滑落，护理员腰椎也易受伤，应采用屈膝屈髋、靠近老人的正确转移方法。",
+      "tags": [
+        "养老护理员",
+        "轮椅转移",
+        "防跌倒"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "关于养老护理员与老人及其家属的沟通，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "家属询问老人情况时，可以顺便透露其他老人的病情和家庭情况作为对比"
+        },
+        {
+          "id": "B",
+          "text": "老人反复诉说不适时，应直接打断并转移话题，以免耽误工作"
+        },
+        {
+          "id": "C",
+          "text": "与老人交流时语速放慢、吐字清楚、面向老人，必要时借助手势或书写，耐心倾听并给予回应"
+        },
+        {
+          "id": "D",
+          "text": "向家属反馈老人情况应客观、及时，涉及病情变化或隐私信息时按机构规定由相应人员沟通，不在公共区域谈论"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项放慢语速、面向老人、配合手势或书写并耐心倾听，适合老年人的沟通特点；D 项反馈客观及时，敏感信息按机构规定沟通且不在公共区域谈论，兼顾服务与隐私。A 项透露其他老人的病情和家庭情况，侵犯隐私；B 项直接打断老人诉说，既不尊重，也可能漏掉老人想表达的不适或需求。",
+      "tags": [
+        "养老护理员",
+        "沟通",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "关于养老护理员陪同老人外出及防范走失，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发现老人独自在院门口徘徊，应主动上前询问、陪同并了解去向，必要时报告，避免老人自行外出"
+        },
+        {
+          "id": "B",
+          "text": "带老人外出散步或就医时，应提前告知并办理外出登记，全程陪同，留意老人体力和情绪，随身携带联系信息"
+        },
+        {
+          "id": "C",
+          "text": "只要老人说“一会儿就回来”，就可以让其独自外出，不必登记"
+        },
+        {
+          "id": "D",
+          "text": "老人外出归来后不必询问其身感受，直接让其回房即可"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项对在院门口徘徊的老人主动询问、陪同并报告，可及时化解走失风险；B 项外出前告知并登记、全程陪同、关注体力和情绪并携带联系信息，是陪同外出的基本规范。C 项仅凭老人一句话就让其独自外出且不登记，一旦走失难以及时发现和寻找；D 项归来后不询问身体状况，可能漏掉外出途中发生的不适或跌倒。",
+      "tags": [
+        "养老护理员",
+        "陪同外出",
+        "防走失"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-01",
+      "topic": "康复护理基础与评估",
+      "prompt": "关于老年康复护理的基本原则，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "康复训练应个体化，根据老人的身体状况、功能水平和康复目标制定方案"
+        },
+        {
+          "id": "B",
+          "text": "训练应循序渐进、量力而行，出现明显不适应暂停并报告医护人员或康复治疗师"
+        },
+        {
+          "id": "C",
+          "text": "为了尽快见效，应鼓励老人忍痛加大训练强度和次数"
+        },
+        {
+          "id": "D",
+          "text": "康复只是康复治疗师的工作，照护员不需要参与或学习相关方法"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。康复训练必须因人而异，结合老人的疾病情况、功能水平、耐受程度和康复目标来制定，A 正确；训练应循序渐进，出现头晕、胸闷、明显疼痛等不适应立即暂停并报告，B 正确。C 错误：“忍痛加练”容易造成组织损伤、诱发跌倒等意外；D 错误：康复是团队工作，照护员在日常照护中承担大量功能训练和观察反馈任务，需要掌握基本康复理念和方法。",
+      "tags": [
+        "康复原则",
+        "个体化",
+        "循序渐进"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-02",
+      "topic": "生活照护：饮食、清洁与排泄",
+      "prompt": "关于老年人的饮食、清洁与排泄照护，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "协助进食宜取坐位或半卧位，一口量不宜过大，确认咽下后再喂下一口"
+        },
+        {
+          "id": "B",
+          "text": "老人发生尿失禁后，应先用热水用力搓洗会阴部皮肤，再用高温电吹风反复吹干"
+        },
+        {
+          "id": "C",
+          "text": "为老人清洁会阴部或更换尿垫时，应关好门窗、注意遮挡，保护其隐私"
+        },
+        {
+          "id": "D",
+          "text": "老人便秘时，可在其身体状况允许的情况下鼓励适量饮水、摄入富含膳食纤维的食物并适当活动，必要时报告医护人员"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。坐位或半卧位配合小口慢咽可降低呛咳、误吸风险，A 正确；清洁和更换尿垫时注意遮挡是维护老人隐私和尊严的基本要求，C 正确；适量饮水、膳食纤维和活动有助于改善便秘，但应量力而行，必要时请医护人员评估，D 正确。B 错误：热水用力搓洗和高温吹风会损伤老年人本就脆弱的皮肤，增加压疮和烫伤风险，正确做法是用温水轻柔清洁、轻轻拍干并做好皮肤保护。",
+      "tags": [
+        "饮食照护",
+        "皮肤清洁",
+        "排泄照护",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-admin-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-admin-02",
+      "topic": "机构运营与质量管理",
+      "prompt": "关于养老机构运营与质量管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "应建立健全管理制度和服务流程，明确岗位职责，做到有章可循"
+        },
+        {
+          "id": "B",
+          "text": "为节约成本，可以减少夜间值班人员，安全巡查也可以省略"
+        },
+        {
+          "id": "C",
+          "text": "可通过日常检查、定期自查、满意度调查和不良事件分析等方式，发现服务问题并持续改进"
+        },
+        {
+          "id": "D",
+          "text": "应公开服务项目、收费标准和投诉渠道，接受老人、家属和社会监督"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。健全制度、明确职责是规范运营的基础，A 正确；日常检查、自查、满意度调查和不良事件分析是发现问题和持续改进的有效手段，C 正确；公开服务项目、收费标准和投诉渠道有利于保障知情权、接受监督，D 正确。B 错误：夜间是跌倒、走失、突发疾病等风险较高的时段，减少值班人员和省略安全巡查会带来严重安全隐患，不能以节约成本为由削减安全底线。",
+      "tags": [
+        "运营管理",
+        "质量管理",
+        "安全底线"
+      ],
+      "source": "原创",
+      "courseId": "elder-admin",
+      "courseTitle": "养老机构管理",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-03",
+      "topic": "关节活动与肌力训练",
+      "prompt": "关于老年人的关节活动与肌力训练，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "骨质疏松明显的老人应多做快速扭腰、猛烈弯腰等动作，以增强骨密度"
+        },
+        {
+          "id": "B",
+          "text": "训练应循序渐进、量力而行，根据老人的耐受情况逐步增加时间和次数"
+        },
+        {
+          "id": "C",
+          "text": "训练应选择安全、防滑的场地，穿着合适，必要时使用扶手或有照护者在旁保护"
+        },
+        {
+          "id": "D",
+          "text": "训练后出现持续加重的疼痛或明显不适，休息一下即可，不必报告"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。康复训练要循序渐进、量力而行，根据耐受情况逐步调整，B 正确；训练场地应防滑、无障碍，老人穿着合适，必要时使用扶手或有人保护，以预防跌倒等意外，C 正确。A 错误：骨质疏松老人快速扭腰、猛烈弯腰容易造成骨折等损伤，训练应在专业人员指导下选择安全动作；D 错误：训练后疼痛持续加重或明显不适可能提示损伤或过度训练，应暂停并报告，不能只靠休息等待缓解。",
+      "tags": [
+        "关节活动度",
+        "肌力训练",
+        "训练安全"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-04",
+      "topic": "失能与失智照护",
+      "prompt": "在失智老人的照护中，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "老人出现猜疑、藏东西等行为时，应当众揭穿并严肃纠正，让其尽快改正"
+        },
+        {
+          "id": "B",
+          "text": "了解老人既往经历、性格特点和兴趣爱好，尽量保持生活环境与作息稳定，减少其不安"
+        },
+        {
+          "id": "C",
+          "text": "做好防走失、防跌倒、防误食等措施，并在其衣物或随身物品上标注身份与联系方式"
+        },
+        {
+          "id": "D",
+          "text": "照护者应学习沟通与应对技巧，主动寻求团队支持和喘息服务，避免身心耗竭"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。失智老人的行为与其经历、习惯和环境变化密切相关，稳定、熟悉的环境和作息有助于减少焦虑，B 正确；防走失、防跌倒、防误食和身份标识是失智照护的基本安全措施，C 正确；照护者长期承受压力，需要团队支持和喘息服务来维持照护质量，D 正确。A 错误：当众揭穿和严肃纠正会伤害老人自尊、加重猜疑和对立情绪，正确做法是先安抚、再了解其需求并转移注意。",
+      "tags": [
+        "失智照护",
+        "安全防护",
+        "照护者支持"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "养老护理员按机构记录口径统计 76 岁老人的当日液体摄入量：白开水 4 杯（每杯 200 mL）、米汤 1 碗（250 mL）、牛奶 1 盒（200 mL）。照护计划建议该老人当日液体摄入总量为 1500 mL，以上饮品均计入液体摄入量。请回答：\n(1) 该老人目前已摄入多少毫升液体？\n(2) 距离建议总量还差多少毫升？如当天余下时间再分 2 次补充，平均每次约多少毫升？\n(3) 记录和协助饮水时应注意什么？写出四点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 白开水：4×200=800（mL）；米汤 250 mL；牛奶 200 mL；合计 800+250+200=1250（mL）。\n(2) 距离建议总量还差：1500-1250=250（mL）；分 2 次补充，平均每次约 250÷2=125（mL）。\n(3) ①按实际饮用量如实记录，尽量使用带刻度的容器或统一容量的杯碗，不凭印象估算；②结合老人身体状况、医嘱和当日进食情况协助饮水，少量多次，水温适宜；③吞咽困难者遵医嘱调整饮品性状，小口慢饮，防止呛咳；④关注尿量、皮肤弹性及有无水肿等变化，发现饮水明显不足、过多或身体异常时及时报告，同时尊重老人意愿。\n评分要点：第(1)问 3 分：三项计入正确、列式正确得 2 分，结果 1250 mL 正确得 1 分；第(2)问 3 分：差值 250 mL 正确得 2 分，平均每次 125 mL 正确得 1 分；第(3)问 4 分：答出四点，每点合理得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查养老护理员对液体摄入量的规范记录、简单核算和饮水照护要点。要点逻辑：先按各项容量分别计算再求和，用建议总量减去已摄入量，最后平均分配；记录要真实，饮水要结合医嘱和吞咽情况，并观察反应。常见错误：漏计米汤或牛奶、把“毫升”与“杯”混用、计算结果未标单位，或只记录不观察老人饮水后的反应。",
+      "tags": [
+        "养老护理员",
+        "饮水记录",
+        "液体摄入量",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "养老护理员小周在照护老人时，常遇到家属提出拍照、录像或询问其他老人情况等要求。请回答：\n(1) 照护工作中应如何保护老人的隐私和尊严？写出四点。\n(2) 家属要求拍摄老人或询问其他老人信息时，护理员应如何处理？写出三点。\n(3) 使用照护记录和老人信息时，应注意什么？写出三点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①提供清洁、排泄、更衣等照护时注意关门、遮挡，不在公共区域暴露老人身体；②不随意谈论、传播老人的病情、家庭情况和生活隐私，不拿老人开玩笑或用不尊重的称呼；③尊重老人的生活习惯、宗教信仰和个人意愿，鼓励其做力所能及的事，维护其自主选择；④进入老人房间先敲门，照护前说明将要做什么，征得理解与配合，不强迫、不训斥。\n(2) ①家属提出拍摄要求时，先征得老人同意，说明用途和范围，避免拍摄老人身体隐私或敏感场景，不擅自将照片、视频发到网络或群聊；②其他老人或家属询问他人情况时，不透露姓名、病情、家庭等隐私信息，可说明需由老人本人或机构按流程沟通；③遇到家属坚持或情绪激动时，耐心解释隐私保护要求，必要时报告负责人协助沟通。\n(3) ①照护记录应真实、及时、完整，仅用于照护服务和机构管理，按规定存放和交接；②不随意复制、外传老人信息，不把记录内容拍照发布或当作聊天谈资；③确需查阅、使用老人信息时，按机构权限和流程办理，保护个人信息安全。\n评分要点：第(1)问 4 分：答出四点，涵盖照护遮挡、不议论隐私、尊重意愿、告知与不强迫，每点 1 分；第(2)问 3 分：答出三点，涵盖征得同意、拒绝透露他人信息、耐心解释并报告，每点 1 分；第(3)问 3 分：答出记录真实与用途、不复制外传、按权限流程使用，每点 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查养老护理员在日常照护、家属沟通和信息使用中的隐私保护与尊严维护意识。要点逻辑：隐私保护贯穿照护操作、语言交流和信息管理三个场景；面对家属要求既要合情沟通，也要守住老人同意和他人信息不外泄的底线。常见错误：认为“家属看看没关系”而泄露老人隐私或转发照片；把照护记录当谈资；照护时未遮挡、未告知。",
+      "tags": [
+        "养老护理员",
+        "隐私保护",
+        "尊严照护",
+        "合规"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-elder-caregiver-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elder-caregiver",
+      "topic": "岗位专项",
+      "prompt": "某养老机构近一个月内发生 3 起老人跌倒事件，均发生在夜间起床如厕时。管理员组织分析整改，养老护理员也应参与改进。请回答：\n(1) 护理员可从哪些方面协助查找原因？写出三点。\n(2) 针对夜间如厕跌倒，可采取哪些改进措施？写出四点。\n(3) 如何评价改进效果并防止问题反复？写出三点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①回顾当班巡视、交接班和照护记录，梳理跌倒发生的时间、地点、老人当时活动和陪护情况；②观察夜间照明、地面、通道、床栏、呼叫器和卫生间扶手等环境设施是否存在隐患，了解老人的起夜规律、行动能力、穿着及用药后反应；③询问老人和同室老人，了解当时有无头晕、着急、光线暗、怕麻烦护理员而独自起身等诱因。\n(2) ①加强高风险老人识别和重点巡视，夜间按时巡视并主动询问如厕需求，必要时陪同；②保持床边至卫生间通道畅通、地面干燥防滑，设置并维护夜灯或感应照明，卫生间加装扶手和防滑垫；③指导老人穿防滑鞋，起床遵循“先坐后站、稍停再走”，将呼叫器和常用物品放在易取处；④优化夜间排班和交接，对服用易致头晕等药物后的老人加强观察并遵医嘱，开展防跌倒宣教和应急演练。\n(3) ①持续记录跌倒及“险些跌倒”事件，统计发生次数、时段和原因，与改进前对比；②通过现场检查、老人和家属反馈、员工座谈等方式，检查措施是否落实、是否方便老人使用；③定期复盘，发现新问题及时调整，并将有效做法固化为制度和交接要点，纳入培训和考核。\n评分要点：第(1)问 3 分：答出三点，涵盖回顾记录、观察环境与老人状况、询问当事人，每点 1 分；第(2)问 4 分：答出四点，涵盖巡视陪同、环境照明防滑扶手、起床指导与呼叫器、排班交接与宣教，每点 1 分；第(3)问 3 分：答出持续监测对比、多方检查反馈、复盘固化制度，每点 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查养老护理员参与不良事件原因分析、落实防跌倒改进和效果评价的能力。要点逻辑：从人、环境、流程、管理多角度找原因，围绕夜间如厕场景采取巡视、环境、宣教和排班综合措施，再用数据和反馈验证效果并固化制度。常见错误：把跌倒简单归因于老人“不小心”；只加台账或口头提醒而不改环境、不调排班；整改后不跟踪效果。",
+      "tags": [
+        "养老护理员",
+        "跌倒改进",
+        "质量改进",
+        "团队协作"
+      ],
+      "source": "原创",
+      "jobId": "job-elder-caregiver"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-rehab-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-rehab-01",
+      "topic": "康复护理基础与评估",
+      "prompt": "新入住养老机构的刘奶奶，因下肢无力行走缓慢，平时用拐杖在室内短距离行走。请回答：（1）对她的康复护理评估可重点了解哪些方面？（2）评估和训练中应如何体现安全与尊重？（3）作为照护员，如何配合康复团队帮助她维持和改善功能？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）评估重点：①基本情况、疾病史、目前用药和近期身体变化，由医护人员核实，照护员了解并报告；②下肢肌力、平衡能力、步态和行走耐力；③日常生活活动能力，如进食、穿衣、洗漱、如厕、转移、上下楼梯等；④认知、情绪和配合程度；⑤疼痛、皮肤、营养、排泄和睡眠情况；⑥居住环境与无障碍条件；⑦老人的康复意愿、既往生活习惯和家庭支持情况。\n（2）安全与尊重：评估前向老人说明目的和内容，征得同意；选择安静、私密的环境，保护隐私；评估动作轻柔，量力而行，老人疲劳或不适时暂停；评估和训练场地防滑、通道畅通，必要时有扶手或人员在旁保护；对老人难以完成的项目不嘲笑、不催促，给予鼓励；使用拐杖等辅具前先评估适配情况并检查完好，防止跌倒；训练强度遵循医生或康复治疗师的指导，出现头晕、胸闷、明显疼痛等立即停止并报告。\n（3）配合康复团队：参加康复评定会议或交接，了解康复目标和训练方案；在日常生活照护中落实功能训练要求，如鼓励老人自己穿衣、进食，按指导练习坐起和行走，不包办；协助老人按时参加康复训练，做好训练前后的准备和观察；记录老人训练中的表现、疲劳程度和异常情况，及时向康复治疗师和医护人员反馈；与家属沟通，指导家属在探视和居家时给予鼓励和配合；维护辅具和环境安全；尊重老人意愿，鼓励其主动参与，增强信心。\n评分要点：第（1）问 4 分：功能评估（肌力、平衡、步态、日常生活能力，2 分）、认知心理与意愿（1 分）、环境与家庭支持（1 分）。第（2）问 3 分：说明目的、保护隐私（1 分）、防跌倒与环境安全（1 分）、量力而行、不催促并遵专业指导（1 分）。第（3）问 3 分：了解并落实方案（1 分）、观察记录与反馈（1 分）、家属沟通与鼓励参与（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查康复护理基础与评估。康复评估不是“贴标签”，而是为制定个体化训练目标和照护措施提供依据，因此要覆盖身体功能、日常生活活动能力、认知心理、环境与支持系统等多个方面；评估和训练都要把安全（防跌倒）和尊重（知情、隐私、不催促、量力而行）放在前面；照护员是康复团队的“眼睛和手”，要在日常照护中延续训练要求并及时反馈。",
+      "tags": [
+        "康复评估",
+        "康复护理",
+        "防跌倒",
+        "尊严照护"
+      ],
+      "source": "原创",
+      "courseId": "elder-rehab",
+      "courseTitle": "老年康复",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-care-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-care-04",
+      "topic": "失能与失智照护",
+      "prompt": "陈爷爷今年 82 岁，一侧肢体活动不便，穿衣、洗澡需要部分协助，近期又常忘记自己是否吃过饭，有时把东西藏起来。请回答：（1）照护中应如何兼顾他的自理能力和安全？（2）针对他忘事、藏东西等表现，可采取哪些照护措施？（3）照护者自身如何获得支持、避免身心耗竭？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）兼顾自理与安全：先评估其现有能力，保留并鼓励他能独立完成的部分，如用健侧手刷牙、进食；对穿衣、洗澡等给予适度协助，把动作分解、耐心等待，不催促、不包办；移除环境中的危险物品，地面防滑、照明充足，洗澡时使用防滑垫和扶手并有人陪伴，防止跌倒和烫伤；尊重其隐私，清洁和更换衣物时注意遮挡；根据能力和意愿调整协助程度，避免因“怕出事”而全部代劳。\n（2）忘事与藏东西：把一日三餐、服药等重要事项写在大字提示板上或设置提醒，固定作息和物品摆放位置；反复提问时耐心回答，不争辩、不指责；藏东西可能是寻找安全感的表现，不强行制止或当众揭穿，可提供安全可藏的物品，并保管好证件、药品等；收好危险物品，防止误食；观察是否有饥饿、如厕、疼痛、环境陌生等诱因；白天安排适度活动和社交，夜间保持环境安静、光线柔和；衣物和随身物品标注身份信息，做好防走失措施。\n（3）照护者支持：照护者应主动学习失智照护知识和沟通技巧；合理分工、轮流照护，保证休息；向家人、同事或专业机构求助，利用日间照料、临时托养、喘息服务等资源；关注自身情绪和身体状态，压力大时寻求心理咨询或同伴支持；遇到难以处理的行为问题及时向医护人员报告，不独自硬撑。\n评分要点：第（1）问 4 分：评估能力并鼓励自理（1 分）、适度协助不包办（1 分）、环境安全与防跌倒（1 分）、保护隐私和尊严（1 分）。第（2）问 4 分：提醒与规律作息（1 分）、耐心回应不争辩（1 分）、藏东西的安全应对（1 分）、防走失或危险物品管理（1 分）。第（3）问 2 分：合理分工与喘息服务（1 分）、学习技巧与寻求专业及心理支持（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查失能与失智照护中的功能维持、安全防护、行为应对和照护者支持。失能照护要避免“包办”和“放任”两个极端，在安全前提下保留老人的自理机会；失智老人的忘事、藏东西等行为背后往往有记忆障碍和安全感需求，应通过规律作息、提示、环境安全和耐心沟通来应对，而不是争辩、揭穿或责备；同时要关注照护者的身心负担，及时寻求支持和喘息服务。",
+      "tags": [
+        "失能照护",
+        "失智照护",
+        "安全防护",
+        "照护者支持"
+      ],
+      "source": "原创",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elder-admin-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elder-admin-06",
+      "topic": "智慧养老与信息化管理",
+      "prompt": "某养老机构计划上线智慧照护信息系统，并为老人配备智能手环和紧急呼叫器。请回答：（1）系统应具备哪些主要功能，可帮助解决哪些管理问题？（2）实施前应做好哪些准备和培训？（3）如何保护老人信息安全和隐私，避免“重设备、轻服务”？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）主要功能与管理作用：可包括老年人基本信息与健康档案管理、照护计划与服务记录、护理交接班、智能手环和紧急呼叫等设备监测与报警、定位与防走失、跌倒或离床等异常提醒、用药提醒（按医嘱由系统提示）、服务预约与工单派发、质量检查与满意度调查、数据统计与分析等。作用：提高信息记录和交接效率，减少重复填写和遗漏；及时发现跌倒、走失、突发不适等风险，缩短响应时间；便于管理人员掌握服务情况和质量数据，为排班和资源配置提供依据；促进机构、社区和家庭之间的信息沟通。\n（2）实施前准备与培训：开展需求调研，明确要解决的问题和优先功能，避免盲目追求“大而全”；选择适合机构实际和老人特点的系统与设备，重视适老化设计和操作简便；做好网络、电源、设备安装和调试，检查报警是否准确、信号是否覆盖；制定管理制度和操作流程，明确各岗位职责、报警响应时限和交接要求；对员工进行分层次培训，包括系统操作、设备使用、报警核实处置、数据录入与信息安全；对老人和家属做好宣传解释，指导老人佩戴和呼叫，保留人工求助方式；先试点运行，收集问题后逐步推广。\n（3）信息安全、隐私与服务平衡：遵守个人信息保护要求，明确数据采集、使用、存储和共享的权限与流程，只采集服务所必需的信息；设置账号权限和操作日志，防止无关人员查看、导出或传播老人信息；设备采集的健康和位置数据应妥善保存，用于照护服务，不得随意向无关第三方提供或用于商业推销；在卧室、浴室等隐私区域安装监测设备应审慎评估，充分告知并征得同意，避免侵犯隐私；报警信息要及时核实处置，不能“装了设备就没人管”；保留人工巡访、陪伴和沟通，关注老人的使用感受和数字困难，提供手把手帮助；定期评估系统使用效果和设备完好情况，持续改进。\n评分要点：第（1）问 3 分：信息档案与照护记录（1 分）、监测报警与防走失等安全功能（1 分）、数据统计与多方沟通（1 分）。第（2）问 4 分：需求调研与适老化选型（1 分）、制度流程与响应责任（1 分）、员工分层培训与老人家属宣教（1 分）、试点运行与逐步推广（1 分）。第（3）问 3 分：权限管理与数据保护、不滥用信息（1 分）、隐私区域审慎评估与知情同意（1 分）、及时响应并保留人工照护和陪伴（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查智慧养老与信息化管理。智慧照护系统的价值不在于设备多先进，而在于能否解决实际问题：通过信息记录、监测报警和数据统计，提高照护效率与安全响应能力；实施时要先做需求调研和适老化设计，建立报警响应制度和培训机制，否则“装了没人管”反而增加风险；同时必须重视老人个人信息和隐私保护，明确权限和用途，保留人工巡视、陪伴和情感支持，防止“重设备、轻服务”。",
+      "tags": [
+        "智慧养老",
+        "信息化",
+        "信息安全",
+        "适老化"
+      ],
+      "source": "原创",
+      "courseId": "elder-admin",
+      "courseTitle": "养老机构管理",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-elder-caregiver-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-elder-caregiver-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-elder-caregiver-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-elder-caregiver-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-elder-caregiver-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-elder-caregiver-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-elder-care-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-elder-rehab-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-elder-admin-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-elder-care-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-elder-rehab-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-elder-admin-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-elder-care-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-elder-rehab-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-elder-admin-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-elder-care-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-elder-rehab-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-elder-admin-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-elder-caregiver-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-elder-caregiver-17",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-elder-caregiver-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-elder-rehab-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-elder-care-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-elder-admin-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-elder-rehab-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-elder-care-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-elder-caregiver-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 白开水：4×200=800（mL）；米汤 250 mL；牛奶 200 mL；合计 800+250+200=1250（mL）。\n(2) 距离建议总量还差：1500-1250=250（mL）；分 2 次补充，平均每次约 250÷2=125（mL）。\n(3) ①按实际饮用量如实记录，尽量使用带刻度的容器或统一容量的杯碗，不凭印象估算；②结合老人身体状况、医嘱和当日进食情况协助饮水，少量多次，水温适宜；③吞咽困难者遵医嘱调整饮品性状，小口慢饮，防止呛咳；④关注尿量、皮肤弹性及有无水肿等变化，发现饮水明显不足、过多或身体异常时及时报告，同时尊重老人意愿。\n评分要点：第(1)问 3 分：三项计入正确、列式正确得 2 分，结果 1250 mL 正确得 1 分；第(2)问 3 分：差值 250 mL 正确得 2 分，平均每次 125 mL 正确得 1 分；第(3)问 4 分：答出四点，每点合理得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-elder-caregiver-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①提供清洁、排泄、更衣等照护时注意关门、遮挡，不在公共区域暴露老人身体；②不随意谈论、传播老人的病情、家庭情况和生活隐私，不拿老人开玩笑或用不尊重的称呼；③尊重老人的生活习惯、宗教信仰和个人意愿，鼓励其做力所能及的事，维护其自主选择；④进入老人房间先敲门，照护前说明将要做什么，征得理解与配合，不强迫、不训斥。\n(2) ①家属提出拍摄要求时，先征得老人同意，说明用途和范围，避免拍摄老人身体隐私或敏感场景，不擅自将照片、视频发到网络或群聊；②其他老人或家属询问他人情况时，不透露姓名、病情、家庭等隐私信息，可说明需由老人本人或机构按流程沟通；③遇到家属坚持或情绪激动时，耐心解释隐私保护要求，必要时报告负责人协助沟通。\n(3) ①照护记录应真实、及时、完整，仅用于照护服务和机构管理，按规定存放和交接；②不随意复制、外传老人信息，不把记录内容拍照发布或当作聊天谈资；③确需查阅、使用老人信息时，按机构权限和流程办理，保护个人信息安全。\n评分要点：第(1)问 4 分：答出四点，涵盖照护遮挡、不议论隐私、尊重意愿、告知与不强迫，每点 1 分；第(2)问 3 分：答出三点，涵盖征得同意、拒绝透露他人信息、耐心解释并报告，每点 1 分；第(3)问 3 分：答出记录真实与用途、不复制外传、按权限流程使用，每点 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-elder-caregiver-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①回顾当班巡视、交接班和照护记录，梳理跌倒发生的时间、地点、老人当时活动和陪护情况；②观察夜间照明、地面、通道、床栏、呼叫器和卫生间扶手等环境设施是否存在隐患，了解老人的起夜规律、行动能力、穿着及用药后反应；③询问老人和同室老人，了解当时有无头晕、着急、光线暗、怕麻烦护理员而独自起身等诱因。\n(2) ①加强高风险老人识别和重点巡视，夜间按时巡视并主动询问如厕需求，必要时陪同；②保持床边至卫生间通道畅通、地面干燥防滑，设置并维护夜灯或感应照明，卫生间加装扶手和防滑垫；③指导老人穿防滑鞋，起床遵循“先坐后站、稍停再走”，将呼叫器和常用物品放在易取处；④优化夜间排班和交接，对服用易致头晕等药物后的老人加强观察并遵医嘱，开展防跌倒宣教和应急演练。\n(3) ①持续记录跌倒及“险些跌倒”事件，统计发生次数、时段和原因，与改进前对比；②通过现场检查、老人和家属反馈、员工座谈等方式，检查措施是否落实、是否方便老人使用；③定期复盘，发现新问题及时调整，并将有效做法固化为制度和交接要点，纳入培训和考核。\n评分要点：第(1)问 3 分：答出三点，涵盖回顾记录、观察环境与老人状况、询问当事人，每点 1 分；第(2)问 4 分：答出四点，涵盖巡视陪同、环境照明防滑扶手、起床指导与呼叫器、排班交接与宣教，每点 1 分；第(3)问 3 分：答出持续监测对比、多方检查反馈、复盘固化制度，每点 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-elder-rehab-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）评估重点：①基本情况、疾病史、目前用药和近期身体变化，由医护人员核实，照护员了解并报告；②下肢肌力、平衡能力、步态和行走耐力；③日常生活活动能力，如进食、穿衣、洗漱、如厕、转移、上下楼梯等；④认知、情绪和配合程度；⑤疼痛、皮肤、营养、排泄和睡眠情况；⑥居住环境与无障碍条件；⑦老人的康复意愿、既往生活习惯和家庭支持情况。\n（2）安全与尊重：评估前向老人说明目的和内容，征得同意；选择安静、私密的环境，保护隐私；评估动作轻柔，量力而行，老人疲劳或不适时暂停；评估和训练场地防滑、通道畅通，必要时有扶手或人员在旁保护；对老人难以完成的项目不嘲笑、不催促，给予鼓励；使用拐杖等辅具前先评估适配情况并检查完好，防止跌倒；训练强度遵循医生或康复治疗师的指导，出现头晕、胸闷、明显疼痛等立即停止并报告。\n（3）配合康复团队：参加康复评定会议或交接，了解康复目标和训练方案；在日常生活照护中落实功能训练要求，如鼓励老人自己穿衣、进食，按指导练习坐起和行走，不包办；协助老人按时参加康复训练，做好训练前后的准备和观察；记录老人训练中的表现、疲劳程度和异常情况，及时向康复治疗师和医护人员反馈；与家属沟通，指导家属在探视和居家时给予鼓励和配合；维护辅具和环境安全；尊重老人意愿，鼓励其主动参与，增强信心。\n评分要点：第（1）问 4 分：功能评估（肌力、平衡、步态、日常生活能力，2 分）、认知心理与意愿（1 分）、环境与家庭支持（1 分）。第（2）问 3 分：说明目的、保护隐私（1 分）、防跌倒与环境安全（1 分）、量力而行、不催促并遵专业指导（1 分）。第（3）问 3 分：了解并落实方案（1 分）、观察记录与反馈（1 分）、家属沟通与鼓励参与（1 分）。意思相近即可，共 10 分。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-elder-care-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）兼顾自理与安全：先评估其现有能力，保留并鼓励他能独立完成的部分，如用健侧手刷牙、进食；对穿衣、洗澡等给予适度协助，把动作分解、耐心等待，不催促、不包办；移除环境中的危险物品，地面防滑、照明充足，洗澡时使用防滑垫和扶手并有人陪伴，防止跌倒和烫伤；尊重其隐私，清洁和更换衣物时注意遮挡；根据能力和意愿调整协助程度，避免因“怕出事”而全部代劳。\n（2）忘事与藏东西：把一日三餐、服药等重要事项写在大字提示板上或设置提醒，固定作息和物品摆放位置；反复提问时耐心回答，不争辩、不指责；藏东西可能是寻找安全感的表现，不强行制止或当众揭穿，可提供安全可藏的物品，并保管好证件、药品等；收好危险物品，防止误食；观察是否有饥饿、如厕、疼痛、环境陌生等诱因；白天安排适度活动和社交，夜间保持环境安静、光线柔和；衣物和随身物品标注身份信息，做好防走失措施。\n（3）照护者支持：照护者应主动学习失智照护知识和沟通技巧；合理分工、轮流照护，保证休息；向家人、同事或专业机构求助，利用日间照料、临时托养、喘息服务等资源；关注自身情绪和身体状态，压力大时寻求心理咨询或同伴支持；遇到难以处理的行为问题及时向医护人员报告，不独自硬撑。\n评分要点：第（1）问 4 分：评估能力并鼓励自理（1 分）、适度协助不包办（1 分）、环境安全与防跌倒（1 分）、保护隐私和尊严（1 分）。第（2）问 4 分：提醒与规律作息（1 分）、耐心回应不争辩（1 分）、藏东西的安全应对（1 分）、防走失或危险物品管理（1 分）。第（3）问 2 分：合理分工与喘息服务（1 分）、学习技巧与寻求专业及心理支持（1 分）。意思相近即可，共 10 分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-elder-admin-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）主要功能与管理作用：可包括老年人基本信息与健康档案管理、照护计划与服务记录、护理交接班、智能手环和紧急呼叫等设备监测与报警、定位与防走失、跌倒或离床等异常提醒、用药提醒（按医嘱由系统提示）、服务预约与工单派发、质量检查与满意度调查、数据统计与分析等。作用：提高信息记录和交接效率，减少重复填写和遗漏；及时发现跌倒、走失、突发不适等风险，缩短响应时间；便于管理人员掌握服务情况和质量数据，为排班和资源配置提供依据；促进机构、社区和家庭之间的信息沟通。\n（2）实施前准备与培训：开展需求调研，明确要解决的问题和优先功能，避免盲目追求“大而全”；选择适合机构实际和老人特点的系统与设备，重视适老化设计和操作简便；做好网络、电源、设备安装和调试，检查报警是否准确、信号是否覆盖；制定管理制度和操作流程，明确各岗位职责、报警响应时限和交接要求；对员工进行分层次培训，包括系统操作、设备使用、报警核实处置、数据录入与信息安全；对老人和家属做好宣传解释，指导老人佩戴和呼叫，保留人工求助方式；先试点运行，收集问题后逐步推广。\n（3）信息安全、隐私与服务平衡：遵守个人信息保护要求，明确数据采集、使用、存储和共享的权限与流程，只采集服务所必需的信息；设置账号权限和操作日志，防止无关人员查看、导出或传播老人信息；设备采集的健康和位置数据应妥善保存，用于照护服务，不得随意向无关第三方提供或用于商业推销；在卧室、浴室等隐私区域安装监测设备应审慎评估，充分告知并征得同意，避免侵犯隐私；报警信息要及时核实处置，不能“装了设备就没人管”；保留人工巡访、陪伴和沟通，关注老人的使用感受和数字困难，提供手把手帮助；定期评估系统使用效果和设备完好情况，持续改进。\n评分要点：第（1）问 3 分：信息档案与照护记录（1 分）、监测报警与防走失等安全功能（1 分）、数据统计与多方沟通（1 分）。第（2）问 4 分：需求调研与适老化选型（1 分）、制度流程与响应责任（1 分）、员工分层培训与老人家属宣教（1 分）、试点运行与逐步推广（1 分）。第（3）问 3 分：权限管理与数据保护、不滥用信息（1 分）、隐私区域审慎评估与知情同意（1 分）、及时响应并保留人工照护和陪伴（1 分）。意思相近即可，共 10 分。"
+    }
+  ]
+}

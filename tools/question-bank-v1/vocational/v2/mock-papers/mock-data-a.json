@@ -1,0 +1,2022 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "v2-mock-1.0",
+  "paperId": "mock-data-a",
+  "title": "大数据技术专业企业笔试模拟卷（A卷）",
+  "directionId": "data",
+  "directionTitle": "大数据技术",
+  "category": "信息技术",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选，第二、三、四部分为专业能力题。请在答题前先浏览全卷，合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-office-software-01",
+      "sourceBank": "extension",
+      "pointId": "ext-career-office-software",
+      "topic": "办公软件综合应用",
+      "prompt": "在电子表格中，若要计算单元格区域 B2:B10 中数值的平均值，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "SUM"
+        },
+        {
+          "id": "B",
+          "text": "COUNT"
+        },
+        {
+          "id": "C",
+          "text": "MAX"
+        },
+        {
+          "id": "D",
+          "text": "AVERAGE"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。AVERAGE 用于计算数值的平均值，D 正确。SUM 用于求和，COUNT 用于统计数值单元格的个数，MAX 用于求最大值，A、B、C 均不符合“求平均值”的要求。",
+      "tags": [
+        "电子表格",
+        "常用函数",
+        "AVERAGE"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-office-software-02",
+      "sourceBank": "extension",
+      "pointId": "ext-career-office-software",
+      "topic": "办公软件综合应用",
+      "prompt": "某电子表格中，A 列存放商品单价，B 列存放对应数量，C2 单元格的公式为 `=A2*B2`。将 C2 的公式向下复制到 C3、C4 后，C3 单元格中的公式是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`=A2*B2`"
+        },
+        {
+          "id": "B",
+          "text": "`=$A$2*B3`"
+        },
+        {
+          "id": "C",
+          "text": "`=A3*B3`"
+        },
+        {
+          "id": "D",
+          "text": "`=A3*$B$2`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C2 中的 `=A2*B2` 使用相对引用，向下复制一行时行号随之加 1，因此 C3 中变为 `=A3*B3`，C 正确。A 是没有随复制调整的公式；B、D 引入了原公式中不存在的绝对引用，锁定部分不会随复制变化，均不是 C2 向下复制后的结果。",
+      "tags": [
+        "电子表格",
+        "相对引用",
+        "公式复制"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n根据这段文字，关于新的师徒制，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "新的师徒制已经完全取代了过去由老师傅带徒弟的方式"
+        },
+        {
+          "id": "B",
+          "text": "徒弟只要学到师傅的“拿手活”，就能通过阶段考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认是保证师徒制取得成效的唯一环节"
+        },
+        {
+          "id": "D",
+          "text": "新的师徒制借助技能清单和阶段考核，使经验传承有据可查"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。文段明确指出，新师徒制“配合岗位技能清单和阶段考核”，目的是“让经验传承有据可查”，D 项与原文一致。A 项“完全取代”文中未提，文段只是说“与过去……不同”；B 项与原文相反，文段强调要避免徒弟只学到“拿手活”而对整体流程一知半解；C 项“唯一环节”属于绝对化，文中还提到阶段考核、实操考核等。",
+      "tags": [
+        "细节判断",
+        "偷换概念",
+        "绝对化"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-office-writing-01",
+      "sourceBank": "extension",
+      "pointId": "ext-career-office-writing",
+      "topic": "常用办公文书写作",
+      "prompt": "某部门就购置一批办公设备一事，向公司领导请求批准并拨付经费，最适宜使用的文种是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "报告"
+        },
+        {
+          "id": "B",
+          "text": "请示"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。请示用于向上级请求指示或批准；购置设备并请求拨付经费属于请求批准事项，应使用请示，B 正确。报告主要用于汇报工作、反映情况或答复询问，一般不得夹带请示事项；通知用于发布、传达要求下级执行或周知的事项；会议纪要用于记载会议主要情况和议定事项，A、C、D 均不适用。",
+      "tags": [
+        "文种辨析",
+        "请示"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-office-writing-02",
+      "sourceBank": "extension",
+      "pointId": "ext-career-office-writing",
+      "topic": "常用办公文书写作",
+      "prompt": "下列关于请示写作的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示应一文一事，一般应在事前提出"
+        },
+        {
+          "id": "B",
+          "text": "为提高效率，可在一份请示中同时请求批准多个互不相关的事项"
+        },
+        {
+          "id": "C",
+          "text": "请示可以越过直接上级，直接报送更高层领导，不必告知直接上级"
+        },
+        {
+          "id": "D",
+          "text": "为节省时间，可以在工作报告中夹带请求批准的事项"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。请示应当一文一事，一般应事前请示，A 正确。B 违反一文一事要求，多个不相关事项应分别请示；C 不符合不越级请示的要求；D 报告一般不得夹带请示事项，否则容易造成批复对象不清、误事。",
+      "tags": [
+        "请示",
+        "报告",
+        "行文规则"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "在 Python 中，以“键—值”对形式保存数据、并可通过键查找对应值的内置数据结构是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "字典（dict）"
+        },
+        {
+          "id": "B",
+          "text": "列表（list）"
+        },
+        {
+          "id": "C",
+          "text": "元组（tuple）"
+        },
+        {
+          "id": "D",
+          "text": "集合（set）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。字典由键值对组成，通过唯一的键可以查找对应的值，键不能重复。B 的列表是按位置索引的有序序列，元素可以修改和增删；C 的元组是有序但不可变的序列，不能按键查找值；D 的集合用于保存不重复的元素，元素无序，也不采用键值对形式。",
+      "tags": [
+        "Python",
+        "数据结构",
+        "字典"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-01",
+      "topic": "数据库与数据仓库基础",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "在关系数据库中，`orders` 表的 `order_id` 用于唯一标识每一行订单记录，且不允许为空、不允许重复。实现这一作用的约束是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主键约束（PRIMARY KEY）"
+        },
+        {
+          "id": "B",
+          "text": "外键约束（FOREIGN KEY）"
+        },
+        {
+          "id": "C",
+          "text": "检查约束（CHECK）"
+        },
+        {
+          "id": "D",
+          "text": "默认值约束（DEFAULT）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。主键用于唯一标识表中的每一行记录，其值不能为 NULL，也不能重复，正好满足题干要求。B 的外键用于建立表与表之间的引用关系并维护参照完整性；C 的检查约束用于限定列值满足某个条件，如取值范围；D 的默认值约束用于在插入时未指定值的情况下自动填入默认值，三者都不能保证唯一标识。",
+      "tags": [
+        "SQL",
+        "数据库",
+        "主键"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "在经营分析指标体系中，下列指标通常属于反映最终经营结果的“结果指标”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "本月销售额"
+        },
+        {
+          "id": "B",
+          "text": "本月网站访问量"
+        },
+        {
+          "id": "C",
+          "text": "本月广告曝光次数"
+        },
+        {
+          "id": "D",
+          "text": "本月新增线索数"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。销售额是客户完成购买后形成的最终经营成果，属于结果指标（滞后指标）。B 的访问量、C 的广告曝光次数、D 的新增线索数都发生在交易之前，更多属于过程指标或先行指标，用来观察获客与转化的前端情况，本身不等于最终经营结果。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "结果指标"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-02",
+      "topic": "NumPy数组与向量化计算",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "在 NumPy 中执行 `a = np.array([1, 2, 3, 4])` 后，`a.shape` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`(1, 4)`"
+        },
+        {
+          "id": "B",
+          "text": "`[4]`"
+        },
+        {
+          "id": "C",
+          "text": "`(4,)`"
+        },
+        {
+          "id": "D",
+          "text": "`4`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`np.array([1, 2, 3, 4])` 创建的是一维数组，长度为 4，`shape` 以元组形式返回各维度的长度，因此是 `(4,)`。A 是二维数组（1 行 4 列）的形状，多写了一个维度；B 使用了列表而不是元组，不是 `shape` 的返回形式；D 只给出了元素个数，缺少表示维度的元组结构，元素个数应由 `a.size` 得到。",
+      "tags": [
+        "NumPy",
+        "数组",
+        "shape"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-02",
+      "topic": "SQL查询与条件过滤",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "在标准 SQL 中，要查询 `orders` 表中 `amount` 大于或等于 100 且小于 200 的订单，下列 `WHERE` 条件写法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE amount > 100 AND amount < 200`"
+        },
+        {
+          "id": "B",
+          "text": "`WHERE amount >= 100 OR amount <= 200`"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE amount >= 100 AND amount < 200`"
+        },
+        {
+          "id": "D",
+          "text": "`WHERE amount BETWEEN 100 AND 200`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。题干要求金额大于或等于 100（含 100）且小于 200（不含 200），应写成 `amount >= 100 AND amount < 200`。A 的 `> 100` 会漏掉金额恰好为 100 的订单；B 使用 `OR`，只要满足任一条件就会返回，范围被大大放宽；D 的 `BETWEEN` 在标准 SQL 中包含两端，即等价于 `amount >= 100 AND amount <= 200`，会多出金额恰好为 200 的订单。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "BETWEEN",
+        "条件过滤"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-02",
+      "topic": "数据清洗与异常值处理",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "数据清洗时发现表中存在若干完全重复的记录，下列处理方式最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接保留所有重复记录，不做任何处理"
+        },
+        {
+          "id": "B",
+          "text": "不做核实，直接删除所有包含空值的行"
+        },
+        {
+          "id": "C",
+          "text": "核实重复原因后去重，只保留一条有效记录"
+        },
+        {
+          "id": "D",
+          "text": "把重复记录的数值相加后合并成一条记录"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。发现完全重复的记录时，应先核实是否由重复导出、重复录入等原因造成，确认后去重并只保留一条有效记录（必要时按业务保留最新或最完整的一条），同时记录处理规则。A 保留重复记录会让汇总结果被重复计算；B 与重复问题无关，而且缺失值不一定都要删除；D 把重复记录相加等于人为放大数值，会造成严重偏差。",
+      "tags": [
+        "数据分析",
+        "数据清洗",
+        "去重"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "某分析任务需要把 `orders.csv` 读入 Pandas 的 DataFrame，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.to_csv()`"
+        },
+        {
+          "id": "B",
+          "text": "`pd.read_csv()`"
+        },
+        {
+          "id": "C",
+          "text": "`pd.read_json()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.describe()`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`pd.read_csv()` 是 Pandas 读取逗号分隔文本文件并返回 DataFrame 的常用函数。A 的 `to_csv()` 用于把已有数据写出为 CSV 文件，方向相反；C 的 `read_json()` 用于读取 JSON 格式数据，不是读取 CSV；D 的 `describe()` 用于对数值列做描述性统计，不能读入文件。",
+      "tags": [
+        "Pandas",
+        "read_csv",
+        "数据读取"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "在标准 SQL 的 `SELECT` 查询中，要对“分组后的结果”按聚合值进行筛选，应使用的子句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE`"
+        },
+        {
+          "id": "B",
+          "text": "`HAVING`"
+        },
+        {
+          "id": "C",
+          "text": "`ORDER BY`"
+        },
+        {
+          "id": "D",
+          "text": "`GROUP BY`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`HAVING` 用于对 `GROUP BY` 分组后的各组进行筛选，条件中可以使用 `SUM()`、`COUNT()` 等聚合函数。A 的 `WHERE` 在分组之前对原始行进行筛选，不能直接筛选聚合结果；C 的 `ORDER BY` 用于对最终结果排序；D 的 `GROUP BY` 用于指定分组列，本身不负责按聚合值筛选。",
+      "tags": [
+        "SQL",
+        "HAVING",
+        "GROUP BY",
+        "聚合"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "某 5 家门店某日的订单量从小到大依次为：5、7、8、12、20。这组数据的中位数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10.4"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。中位数是把数据从小到大排列后位于中间位置的数。这组数据共有 5 个数，已经从小到大排好，第 3 个数是 8，因此中位数为 8。A 的 6 不是这组数据的中间值；C 的 9 没有对应计算依据；D 的 10.4 是平均数，即 (5 + 7 + 8 + 12 + 20) ÷ 5 = 52 ÷ 5 = 10.4，注意不要把它当成中位数。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "中位数"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "在 Pandas 中，要按 `city` 列把销售数据分组并计算每组的销售额均值，下列写法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.groupby('amount')['city'].mean()`"
+        },
+        {
+          "id": "B",
+          "text": "`df.groupby('city')['amount'].sum()`"
+        },
+        {
+          "id": "C",
+          "text": "`df.groupby('city')['amount'].count()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.groupby('city')['amount'].mean()`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`groupby('city')` 按城市分组，`['amount']` 选出要聚合的销售额列，`.mean()` 计算每组的均值，写法完整正确。A 把分组键和聚合列弄反了，按金额分组去求城市的均值没有业务意义且通常无法计算；B 虽然按城市分组正确，但 `sum()` 求的是合计而不是均值；C 的 `count()` 统计的是每组非空记录数，也不是均值。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "均值"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-04",
+      "topic": "多表连接与子查询",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "在标准 SQL 中执行 `LEFT JOIN` 时，如果左表的某一行在右表中没有匹配记录，那么结果中该行对应的右表列为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`"
+        },
+        {
+          "id": "B",
+          "text": "空字符串 `''`"
+        },
+        {
+          "id": "C",
+          "text": "该列在表结构中定义的默认值"
+        },
+        {
+          "id": "D",
+          "text": "`NULL`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`LEFT JOIN` 会保留左表的全部行；左表某一行在右表中找不到匹配记录时，结果中该行来自右表的各列用 `NULL` 填充，表示没有对应的右表数据。A 的 0 是数值，B 的空字符串是具体的字符串值，都不能表示“没有匹配”；C 的默认值只在插入数据时未指定该列值的情况下生效，外连接补位统一使用 NULL。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "NULL",
+        "外连接"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-04",
+      "topic": "图表选择与可视化规范",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "要展示某班 40 名学生身高在 150—160、160—170、170—180、180—190 等区间的人数分布，最合适的图表是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "饼图"
+        },
+        {
+          "id": "B",
+          "text": "折线图"
+        },
+        {
+          "id": "C",
+          "text": "散点图"
+        },
+        {
+          "id": "D",
+          "text": "直方图"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。直方图用连续相邻的矩形表示各数值区间内数据的频数，适合展示连续型数据在不同区间上的人数分布。A 的饼图用于展示各类别占整体的比例；B 的折线图主要用于展示指标随时间变化的趋势；C 的散点图用于观察两个变量之间的对应关系，三者都不能直观呈现身高区间的人数分布。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "直方图",
+        "图表选择"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-05",
+      "topic": "数据可视化与图表表达",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "使用 `matplotlib.pyplot` 绘制折线图时，为横轴和纵轴分别添加名称与单位，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`xlabel()` 和 `ylabel()`"
+        },
+        {
+          "id": "B",
+          "text": "`title()` 和 `legend()`"
+        },
+        {
+          "id": "C",
+          "text": "`plot()` 和 `scatter()`"
+        },
+        {
+          "id": "D",
+          "text": "`xlim()` 和 `ylim()`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`xlabel()` 用于设置横轴名称，`ylabel()` 用于设置纵轴名称，可以在其中写明指标和单位。B 的 `title()` 设置图表标题，`legend()` 显示图例，不负责坐标轴名称；C 的 `plot()` 绘制折线、`scatter()` 绘制散点，是绘图函数；D 的 `xlim()` 与 `ylim()` 用于设置坐标轴的显示范围，而不是名称。",
+      "tags": [
+        "Python",
+        "可视化",
+        "坐标轴",
+        "标签"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-05",
+      "topic": "数据增删改与事务",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "在标准 SQL 的事务控制中，要撤销当前事务中尚未提交的全部修改，使数据恢复到事务开始前的状态，应使用的语句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`ROLLBACK`"
+        },
+        {
+          "id": "B",
+          "text": "`COMMIT`"
+        },
+        {
+          "id": "C",
+          "text": "`GRANT`"
+        },
+        {
+          "id": "D",
+          "text": "`CREATE`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`ROLLBACK` 用于回滚当前事务，撤销该事务中尚未提交的全部修改，使数据恢复到事务开始前的状态，符合题意。B 的 `COMMIT` 用于提交事务，使修改生效并持久化，方向相反；C 的 `GRANT` 用于授予权限；D 的 `CREATE` 用于创建数据库对象，二者都与事务回滚无关。",
+      "tags": [
+        "SQL",
+        "事务",
+        "ROLLBACK"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-05",
+      "topic": "仪表盘与报表设计",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "设计经营监控仪表盘时，关于核心指标的摆放位置，下列做法最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "放在页面顶部或左上等视觉优先位置，进入首屏即可看到"
+        },
+        {
+          "id": "B",
+          "text": "放在页面最底部，需要滚动很久才能看到"
+        },
+        {
+          "id": "C",
+          "text": "隐藏在二级菜单中，以减少首页内容"
+        },
+        {
+          "id": "D",
+          "text": "随机摆放，不需要考虑视觉层级"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。仪表盘的首要目的是让使用者快速掌握关键经营状况，最重要的核心指标应放在首屏顶部或左上等视觉优先的位置。B 放在最底部会降低可见性，使用者要滚动很久才能看到；C 隐藏在二级菜单会延长获取关键信息的路径；D 随机摆放没有视觉层级，会让人难以快速找到重点。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "仪表盘",
+        "布局"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-06",
+      "topic": "数据分析流程与业务指标",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "在数据分析的一般流程中，通常应当首先进行的环节是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "大规模收集数据"
+        },
+        {
+          "id": "B",
+          "text": "清洗和整理数据"
+        },
+        {
+          "id": "C",
+          "text": "明确分析目的与业务问题"
+        },
+        {
+          "id": "D",
+          "text": "制作可视化图表"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。数据分析通常从明确业务问题和分析目的开始，先想清楚要回答什么问题、用什么指标衡量，后续的数据收集、清洗、分析和展示才有方向。A、B、D 分别属于数据收集、数据清洗整理和可视化展示环节，通常都在明确问题之后进行；如果目的不清就先收集或画图，容易得到与决策无关的结论。",
+      "tags": [
+        "数据分析",
+        "分析流程",
+        "业务问题"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-06",
+      "topic": "索引、分区与查询优化基础",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "某订单表已按 `order_date` 做按月范围分区。查询“2026 年 3 月订单”时，数据库只扫描 2026 年 3 月对应的分区，跳过了其他月份的分区。这种优化称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "覆盖索引"
+        },
+        {
+          "id": "B",
+          "text": "回表"
+        },
+        {
+          "id": "C",
+          "text": "分区裁剪"
+        },
+        {
+          "id": "D",
+          "text": "全表扫描"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。查询条件包含分区键 `order_date` 的范围，优化器据此排除不可能包含目标数据的分区，只扫描可能命中的分区，从而减少扫描的数据量，这种优化称为分区裁剪。A 的覆盖索引指查询需要的列都能从索引中取得，不必回表读取整行数据；B 的回表指先通过索引定位记录，再回到数据表读取完整行；D 的全表扫描是扫描整张表的数据，与只扫描部分分区正好相反。",
+      "tags": [
+        "SQL",
+        "分区",
+        "分区裁剪",
+        "查询优化"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-06",
+      "topic": "数据故事与常见图表误导",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "某柱形图展示两家门店的销售额：A 店 10 万元、B 店 8 万元，纵轴从 6 万元开始截断，A 店柱形高度看起来约为 B 店的 2 倍。该图的主要问题是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "数据来源不可靠"
+        },
+        {
+          "id": "B",
+          "text": "单位使用错误"
+        },
+        {
+          "id": "C",
+          "text": "截断纵轴放大了视觉差异，容易误导读者"
+        },
+        {
+          "id": "D",
+          "text": "颜色不够丰富"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。A 店 10 万元、B 店 8 万元，实际 A 只比 B 高 2 万元，约为 25%；但纵轴从 6 万元开始时，两根柱的视觉高度分别是 10 − 6 = 4 和 8 − 6 = 2，前者高度约为后者的 2 倍。截断纵轴放大了视觉差异，容易让读者误判差距，属于常见的图表误导。A、B、D 与题干现象无关：题干数据明确、单位一致，配色丰富与否也不是该问题的原因。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "图表误导",
+        "截断纵轴"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "某实习生整理了 Python 内置数据结构的使用笔记。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表的元素可以修改，也可以用 `append()` 在列表末尾追加元素"
+        },
+        {
+          "id": "B",
+          "text": "字典通过键查找对应的值，同一个字典中键不能重复"
+        },
+        {
+          "id": "C",
+          "text": "元组中的元素可以随时替换，因此常用来保存会频繁变化的数据"
+        },
+        {
+          "id": "D",
+          "text": "集合中的元素按插入顺序保存，并且允许出现重复元素"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。列表是可变序列，可以修改元素，`append()` 用于在末尾追加元素，A 正确；字典是键值对映射，键具有唯一性，B 正确。C 错误：元组不可变，创建后不能替换元素；D 错误：集合无序且元素不重复，不按插入顺序保存，也不允许重复。",
+      "tags": [
+        "Python",
+        "列表",
+        "字典",
+        "元组",
+        "集合"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "关于数据分析流程与指标体系建设，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分析前先明确业务问题和指标口径，有助于避免“数据很多但结论与决策无关”"
+        },
+        {
+          "id": "B",
+          "text": "同一指标在不同报表中口径不一致，会导致数据无法对比，甚至得出矛盾结论"
+        },
+        {
+          "id": "C",
+          "text": "指标体系中的指标越多越好，把所有能采集到的数据都做成指标，就能保证分析有效"
+        },
+        {
+          "id": "D",
+          "text": "指标一旦设定就不应再调整，即使业务目标发生变化也要保持不变"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。先明确业务问题和口径，才能让数据和分析服务于决策，A 正确；同一指标口径不一致会让不同报表的数据无法对比，甚至互相矛盾，B 正确。C 错误：指标并非越多越好，堆砌指标会分散重点、增加维护和解释成本，关键是选择与目标相关的核心指标；D 错误：指标应随业务目标、统计范围和数据条件的变化进行评审和调整，僵化不变会脱离实际。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "数据口径",
+        "指标设计"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-02-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-02",
+      "topic": "SQL查询与条件过滤",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "关于 SQL 查询与条件过滤，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE` 子句在 `ORDER BY` 排序之前对行进行筛选，被过滤掉的行不会出现在查询结果中"
+        },
+        {
+          "id": "B",
+          "text": "在 `WHERE` 条件中，`AND` 的优先级低于 `OR`，所以 `a = 1 OR b = 2 AND c = 3` 等价于 `(a = 1 OR b = 2) AND c = 3`"
+        },
+        {
+          "id": "C",
+          "text": "`SELECT DISTINCT city FROM stores` 会返回去重后的城市列表"
+        },
+        {
+          "id": "D",
+          "text": "`ORDER BY amount DESC, order_date ASC` 表示先按金额降序排列，金额相同时再按日期升序排列"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。`WHERE` 在排序前筛选行，不满足条件的行不会进入后续处理，A 正确；`DISTINCT` 会去除结果中的重复值，C 正确；`ORDER BY` 指定多列时依次排序，前一列值相同再按后一列排序，D 正确。B 错误：`AND` 的优先级高于 `OR`，`a = 1 OR b = 2 AND c = 3` 实际等价于 `a = 1 OR (b = 2 AND c = 3)`；若想表达先或后与，需要加括号。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "优先级",
+        "DISTINCT",
+        "ORDER BY"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "关于 Pandas 的数据读取与清洗，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.fillna(0)` 会用每一列的均值自动填补该列的缺失值"
+        },
+        {
+          "id": "B",
+          "text": "用 `df.isna().sum()` 可以统计每一列的缺失值数量"
+        },
+        {
+          "id": "C",
+          "text": "`df.drop_duplicates()` 默认按整行所有列判断重复，并保留第一次出现的记录"
+        },
+        {
+          "id": "D",
+          "text": "用 `pd.read_csv()` 读取文件时，`'1,200'` 这类带千位分隔符的文本会自动转换为整数 1200"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。`df.isna().sum()` 对每一列统计缺失值 True 的个数，B 正确；`drop_duplicates()` 默认在所有列上判断整行是否重复，并保留首次出现的记录，C 正确。A 错误：`fillna(0)` 是用指定的常数 0 填补缺失值，不是用列均值；若要按列均值填补应先计算各列均值再传入。D 错误：带千位分隔符的文本默认不会被自动解析为整数，通常会被读成字符串，需要指定千位分隔符或先去掉逗号再转换为数值。",
+      "tags": [
+        "Pandas",
+        "缺失值",
+        "fillna",
+        "去重",
+        "read_csv"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "prompt": "关于描述性统计与对比分析，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两组数据的平均数相同，说明两组数据的分布和波动情况一定相同"
+        },
+        {
+          "id": "B",
+          "text": "中位数不受极端值影响，当数据中存在明显极端值时，用中位数描述一般水平往往更稳健"
+        },
+        {
+          "id": "C",
+          "text": "比较两组数据的差异时，除了看平均数，还应结合标准差、极差、样本量等，避免只凭单一指标下结论"
+        },
+        {
+          "id": "D",
+          "text": "标准差越大，说明数据越集中，平均数越有代表性"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。中位数只由排序后的中间位置决定，极端值大小变化通常不会改变中位数，因此在有极端值时更稳健，B 正确；对比分析不能只看平均数，还要看离散程度、样本量等，C 正确。A 错误：平均数相同只说明中心位置相同，两组数据的波动和分布可能差异很大；D 错误：标准差越大表示数据越分散，平均数对个体的代表性通常越弱，而不是越集中、越有代表性。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "中位数",
+        "标准差",
+        "对比分析"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-04-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-04",
+      "topic": "多表连接与子查询",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "某分析小组在编写多表关联查询时总结了以下经验。其中正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两表用 `INNER JOIN` 连接时，即使遗漏连接条件，返回的行数也一定与左表行数相同"
+        },
+        {
+          "id": "B",
+          "text": "`LEFT JOIN` 会返回左表的全部行，右表没有匹配时相应右表列为 NULL"
+        },
+        {
+          "id": "C",
+          "text": "相关子查询会引用外层查询的列，通常需要对外层查询的每一行求值一次"
+        },
+        {
+          "id": "D",
+          "text": "`EXISTS` 只判断子查询是否返回行，不关心子查询 `SELECT` 列表中的具体列"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。`LEFT JOIN` 保留左表全部行，右表无匹配时以 NULL 补齐，B 正确；相关子查询通过引用外层列与当前行关联，通常按外层行逐行求值，C 正确；`EXISTS` 只关心子查询有没有返回行，`SELECT` 列表写 `1`、`*` 或某列都不影响判断结果，D 正确。A 错误：`INNER JOIN` 遗漏连接条件时，会把左表每一行与右表每一行两两组合（笛卡尔积），返回行数通常远多于左表行数，而不是与左表相同。",
+      "tags": [
+        "SQL",
+        "JOIN",
+        "EXISTS",
+        "相关子查询"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-05-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-05",
+      "topic": "数据可视化与图表表达",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "某分析师在汇报材料中同时使用了折线图、饼图和带双纵轴的图表。下列关于图表表达的说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "折线图适合表达指标随时间的连续变化趋势，横轴通常表示时间"
+        },
+        {
+          "id": "B",
+          "text": "在同一张图中随意叠加左右两个纵轴、并任意设置各自的刻度范围，有助于读者更准确地比较两组数据，应优先采用"
+        },
+        {
+          "id": "C",
+          "text": "饼图切片越多、颜色越丰富，越能清楚展示各类别占比，因此类别很多时也应优先选用饼图"
+        },
+        {
+          "id": "D",
+          "text": "图表应标明指标名称、单位和统计口径，必要时注明数据来源与统计时间"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。折线图把相邻数据点连成线，适合表达指标随时间连续变化的趋势，横轴通常为时间，A 正确；图表要让人看懂，必须标明指标名称、单位、统计口径，必要时注明数据来源与统计时间，D 正确。B 错误：双纵轴若刻度范围设置随意，容易放大或制造两组数据之间的“差异”，反而误导读者；确需使用时应说明各自对应关系和刻度。C 错误：饼图适合类别较少且需要展示整体构成的情形，类别过多时切片过细、难以比较，应改用条形图等图表。",
+      "tags": [
+        "Python",
+        "可视化",
+        "折线图",
+        "饼图",
+        "图表规范"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-06-04",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-06",
+      "topic": "索引、分区与查询优化基础",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "关于索引、分区与查询优化基础，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在表上建立的索引越多越好，因为索引能够减少数据表的存储空间"
+        },
+        {
+          "id": "B",
+          "text": "对索引列使用函数或进行类型转换，通常不会影响索引的使用"
+        },
+        {
+          "id": "C",
+          "text": "范围分区后，当查询条件包含分区键的范围时，数据库可能只扫描相关分区，从而减少扫描的数据量"
+        },
+        {
+          "id": "D",
+          "text": "只查询业务需要的列、避免 `SELECT *`，有助于减少数据传输，并可能让查询利用覆盖索引"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。按范围分区后，查询条件带分区键范围时数据库可能进行分区裁剪，只扫描命中分区，C 正确；只取所需列能减少读取和传输的数据量，若所需列都包含在某个索引中，还可以直接利用覆盖索引而无需回表，D 正确。A 错误：索引会额外占用存储空间，而且插入、更新、删除时需要同步维护索引，索引过多会拖慢写入，并非越多越好；B 错误：对索引列套函数或做类型转换，往往使普通索引无法直接按列值定位，容易导致索引失效或退化为全表扫描。",
+      "tags": [
+        "SQL",
+        "索引",
+        "分区",
+        "覆盖索引",
+        "查询优化"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-03",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "某数据运营岗的实习生第一次在个人电脑上搭建 Python 分析环境，并整理一份销售流水。请回答：\n(1) 为什么不建议把所有项目的第三方库都装在同一个全局环境里？为每个项目单独建立虚拟环境有什么好处？\n(2) 一条流水记录为 `['2026-03-01', '华东', 1200]`。如果后续只需要按顺序读取、不打算修改其中的元素，适合用列表还是元组？请说明理由。\n(3) 需要保存“商品编号 → 单价”的对应关系，应选用哪种内置数据结构？它由什么组成？\n(4) 有一批会员编号需要去重，选用哪种内置数据结构最直接？该结构中的元素有什么特点？\n(5) 已知 `info = {'a': 10, 'b': 20}`，写出 `info.get('c', 0)` 与 `len(info)` 的值。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。",
+      "explanation": "本题考查 Python 环境隔离与内置数据结构的选用。虚拟环境用于隔离不同项目的依赖；元组有序不可变，列表有序可变；字典按键值对保存映射关系，`get()` 可为不存在的键提供默认值；集合用于去重；`len()` 返回容器中元素的个数。常见错误是把可变列表当作只读记录、把字典当作有序序列，以及误以为 `get()` 访问不存在的键一定会报错。",
+      "tags": [
+        "Python",
+        "虚拟环境",
+        "列表",
+        "元组",
+        "字典",
+        "集合"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-02-03",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-02",
+      "topic": "SQL查询与条件过滤",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "某连锁超市的订单表 `orders` 字段为：`order_id`（订单号）、`store_id`（门店编号）、`order_date`（下单日期）、`channel`（渠道：线上/线下）、`amount`（金额）、`coupon_code`（优惠券编码，可为空）。另有门店表 `stores(store_id, store_name)`。请回答下列查询需求的关键条件或子句（不需要写完整 SQL）：\n(1) 查询 2026 年 3 月金额在 100 元及以上（含 100 元）的线上订单，`WHERE` 条件应怎么写？\n(2) 查询使用了优惠券的订单，`coupon_code` 应如何判断？\n(3) 查询没有使用优惠券的订单，为什么不能写 `coupon_code = NULL`？应怎么写？\n(4) 查询门店名称以“东”开头的门店，`LIKE` 模式怎么写？如果名称本身包含下划线 `_`，直接写 `_` 会有什么问题？应如何匹配字面下划线？\n(5) 查询金额最高的 3 笔订单的订单号和金额，按金额从高到低排列，写出标准 SQL 的排序与取行子句。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可写 `WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01' AND channel = '线上' AND amount >= 100`。用“大于等于月初、小于下月初”的半开区间，可以完整覆盖 3 月且不受时间部分影响；也可用 `EXTRACT(YEAR FROM order_date) = 2026 AND EXTRACT(MONTH FROM order_date) = 3` 表达年月，但范围写法通常更利于利用日期索引。\n(2) 使用 `coupon_code IS NOT NULL` 判断优惠券编码不为空；若业务用空字符串表示未使用，还应结合 `coupon_code <> ''` 排除空字符串（具体按实际存储约定）。\n(3) 因为 NULL 表示未知或缺失，`coupon_code = NULL` 的结果是 UNKNOWN，而不是真，WHERE 不会保留这些行；应使用 `coupon_code IS NULL`（SQL 中判断空值要用 `IS NULL` / `IS NOT NULL`，不能用 `=` 或 `<>` 与 NULL 比较）。\n(4) 名称以“东”开头可写 `WHERE store_name LIKE '东%'`，其中 `%` 匹配任意长度的字符序列（包括零个字符）。`_` 在 `LIKE` 中是通配符，匹配任意单个字符，直接写 `_` 并不能只匹配字面下划线；若要匹配字面下划线，应使用 `ESCAPE` 指定转义符，例如 `WHERE store_name LIKE '%!_%' ESCAPE '!'`。\n(5) 在标准 SQL 中可写 `ORDER BY amount DESC FETCH FIRST 3 ROWS ONLY`。若第 3 名存在并列、业务希望全部保留，可在支持时使用 `FETCH FIRST 3 ROWS WITH TIES` 或按业务规则处理并列。\n评分要点：第(1)问日期范围、渠道、金额条件正确得 2 分；第(2)问答出 `IS NOT NULL` 得 1 分；第(3)问答出 NULL 比较结果为 UNKNOWN、需用 `IS NULL` 得 2 分；第(4)问答出 `LIKE '东%'` 得 1 分，答出 `_` 是通配符及使用 `ESCAPE` 匹配字面下划线得 1 分，共 2 分；第(5)问答出 `ORDER BY amount DESC` 与 `FETCH FIRST 3 ROWS ONLY` 得 1 分。意思相近即可。",
+      "explanation": "本题考查 SQL 条件过滤中的日期范围、NULL 判断、LIKE 通配符与标准取行写法。日期区间宜用半开区间；判断空值必须用 `IS NULL` / `IS NOT NULL`；`LIKE` 中 `%` 匹配任意长度序列、`_` 匹配任意单个字符，匹配字面下划线需要 `ESCAPE`；标准 SQL 可用 `FETCH FIRST n ROWS ONLY` 限制返回行数，并配合 `ORDER BY` 使用。常见错误是写 `= NULL`、把 `_` 当作普通字符，以及日期条件只写到上界而漏掉整月覆盖。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "NULL",
+        "LIKE",
+        "FETCH FIRST",
+        "条件过滤"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-03",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "某电商运营拿到的订单明细 `orders.csv` 包含字段：`order_id`（订单号）、`order_date`（下单日期）、`city`（城市）、`amount`（金额）。用 Pandas 初步检查发现：① 有若干整行重复；② `city` 有少量空值；③ `amount` 中有带千位分隔符的文本，如 `'1,200'`；④ `order_date` 读入后是字符串。请回答：\n(1) 读取文件后，要查看前 5 行、查看各列数据类型与非空数量、统计各列缺失值数量，分别常用什么方法？\n(2) 对整行重复的记录，常用什么方法去除？\n(3) `city` 为空时，若不便猜测具体城市，可统一填为什么值？若某列缺失比例非常高，处理时应注意什么？\n(4) `amount` 是带逗号的文本，应如何清洗并转换为数值型？\n(5) `order_date` 转换为日期类型后，要按月份汇总销售额，可提取它的什么属性来得到月份？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 查看前 5 行用 `df.head()`；查看各列数据类型与非空数量用 `df.info()`；统计各列缺失值数量用 `df.isnull().sum()`（也可用 `df.isna().sum()`）。\n(2) 用 `df.drop_duplicates()` 去除完全重复的行；必要时可结合业务用 `subset` 指定判重列，并用 `keep` 指定保留哪一条。\n(3) 若不便判断具体城市，可统一填为 `'未知'`（或“其他”等明确的标记值），并在分析时单独说明；若某列缺失比例非常高，不宜简单填补或直接删除，应先核查采集环节、与业务确认该字段是否可用以及缺失是否具有业务含义，必要时在报告中说明数据局限，避免填补值造成结论偏差。\n(4) 先用字符串替换去掉千位逗号和首尾空格（如 `df['amount'].str.replace(',', '')`），再用 `astype(float)` 或 `pd.to_numeric()` 转为数值型；对转换失败的异常文本可用 `pd.to_numeric(..., errors='coerce')` 转为缺失值后再核查处理。\n(5) 用 `pd.to_datetime(df['order_date'])` 转为日期类型后，可通过 `.dt.month` 提取月份；按月份汇总时也可用 `.dt.to_period('M')` 生成月份周期列，再结合 `groupby` 聚合。\n评分要点：第(1)问答出 `head`、`info`、`isnull/isna` 得 2 分；第(2)问答出 `drop_duplicates` 得 1 分；第(3)问答出“未知/其他”等标记值得 1 分，答出缺失比例高时不宜简单填补或删除、需核查说明得 1 分，共 2 分；第(4)问答出去掉逗号并转为数值得 2 分；第(5)问答出 `to_datetime` 与 `.dt.month`（或 `to_period('M')`）得 1 分。意思相近即可。",
+      "explanation": "本题考查 Pandas 的数据读取、缺失值、重复值、类型转换与日期处理。`head()`、`info()`、`isnull().sum()` 是最常用的初步检查手段；`drop_duplicates()` 用于去重；缺失值要结合业务判断是填补、删除还是标注，缺失比例高时更应谨慎；带千位分隔符的金额必须先去掉逗号再转数值；日期列需先转成日期类型，才能用 `.dt` 访问器提取月份或生成月份周期。常见错误是直接对带逗号的文本做数值转换导致失败，以及未转换为日期类型就使用 `.dt` 属性。",
+      "tags": [
+        "Pandas",
+        "read_csv",
+        "缺失值",
+        "去重",
+        "类型转换",
+        "日期"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-04-03",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-04",
+      "topic": "多表连接与子查询",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "某连锁零售企业有客户表 `customers(customer_id, customer_name, city)` 和订单表 `orders(order_id, customer_id, order_date, amount)`。请回答：\n(1) 查询所有客户（包括从未下过订单的客户）的客户编号、客户名称及其订单数，应使用哪种连接？`COUNT` 的哪种写法能保证没有订单的客户也显示为 0？\n(2) 查询 2026 年 3 月没有下过订单的客户（其他月份下过单也算符合），请写出两条不同思路：使用 `NOT IN` 子查询和使用 `NOT EXISTS` 相关子查询（只写关键结构）。\n(3) 查询订单金额高于该客户平均订单金额的订单，应使用哪种子查询？请描述其结构。\n(4) 若 `orders` 表中存在 `customer_id` 不在 `customers` 表中的记录，以 `customers` 为左表的 `LEFT JOIN` 查询会不会把它们显示出来？为什么？\n(5) 使用 `NOT IN` 子查询时，若子查询结果包含 NULL，会有什么隐患？应如何避免？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 使用 `LEFT JOIN`，以 `customers` 为左表、`orders` 为右表，按 `customer_id` 关联。`COUNT` 应写 `COUNT(o.order_id)`（或 `COUNT(o.customer_id)`），只统计右表中非 NULL 的订单标识，未匹配的客户该计数为 0；若写 `COUNT(*)`，未匹配的客户也会因左连接产生一行而计为 1。\n(2) `NOT IN` 思路：`SELECT customer_id, customer_name FROM customers WHERE customer_id NOT IN (SELECT customer_id FROM orders WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01' AND customer_id IS NOT NULL)`。`NOT EXISTS` 思路：`SELECT c.customer_id, c.customer_name FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id AND o.order_date >= DATE '2026-03-01' AND o.order_date < DATE '2026-04-01')`。两式都是找出 3 月没有订单记录的客户。\n(3) 使用相关子查询（相关子查询会引用外层查询当前行的列）。结构示例：`SELECT o.* FROM orders o WHERE o.amount > (SELECT AVG(o2.amount) FROM orders o2 WHERE o2.customer_id = o.customer_id)`；内层按当前订单的 `customer_id` 计算该客户的平均金额，再与外层当前订单金额比较。\n(4) 不会显示。`LEFT JOIN` 以 `customers` 为左表，只保留左表客户并尝试匹配订单；`orders` 中 `customer_id` 不在 `customers` 里的记录没有任何左表行可以匹配，因此不会出现在结果中。若要把这些订单也保留，需要以 `orders` 为左表或使用 `FULL JOIN`。\n(5) 若子查询结果中含 NULL，`x NOT IN (..., NULL)` 的比较结果会变成 UNKNOWN，导致查询可能一行也返回不了。避免方法：在子查询中加 `WHERE customer_id IS NOT NULL` 过滤空值，或改用 `NOT EXISTS`（通常对 NULL 更安全）。\n评分要点：第(1)问答出 `LEFT JOIN` 与 `COUNT(o.order_id)`（或等价的非空列计数）得 2 分；第(2)问 `NOT IN` 与 `NOT EXISTS` 两种写法各 1.5 分，共 3 分；第(3)问答出相关子查询并描述清楚得 1 分；第(4)问回答不会并说明左连接语义得 1 分；第(5)问答出 NULL 导致 UNKNOWN、用 `IS NOT NULL` 或 `NOT EXISTS` 规避得 1 分。意思相近即可。",
+      "explanation": "本题考查外连接、反连接子查询、相关子查询以及 NULL 带来的陷阱。统计所有客户的订单数要用 `LEFT JOIN` 配合 `COUNT(右表非空列)`，才能让无订单客户显示 0；查“没有下过单的客户”可用 `NOT IN` 或 `NOT EXISTS`；与客户平均金额比较的订单查询需要相关子查询；左连接只保留左表行，右表孤立记录不会出现；`NOT IN` 遇到 NULL 会因 UNKNOWN 而失效。常见错误是在左连接统计中使用 `COUNT(*)`、忽略 `NOT IN` 的 NULL 陷阱，以及把相关子查询写成无法引用外层列的独立子查询。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "NOT IN",
+        "NOT EXISTS",
+        "相关子查询",
+        "NULL"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-05-03",
+      "sourceBank": "v2",
+      "pointId": "v2-data-python-05",
+      "topic": "数据可视化与图表表达",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "prompt": "某门店 2026 年 1—6 月的销售额（单位：万元）依次为 `[82, 78, 95, 90, 108, 120]`。分析师用 Python 的 `matplotlib.pyplot` 绘制折线图，核心语句为 `plt.plot(months, sales)`。请回答：\n(1) 为横轴添加名称“月份”、为纵轴添加名称“销售额（万元）”、为图表添加标题“某门店 2026 年上半年销售额”，分别使用哪些函数？\n(2) 若还要在同一张图上绘制“去年同期”折线，应如何在两条线上加以区分并显示图例？写出关键语句。\n(3) 横轴 6 个月份的标签较拥挤，可用 `plt.xticks()` 的哪个参数旋转标签？保存图表用什么函数？\n(4) 核实发现 6 月的 120 实际是 12（录入时多写了一个 0）。直接按原数据绘图会带来什么问题？应如何处理？\n(5) 按原始记录，1—6 月销售额合计是多少万元？更正后合计是多少万元？若只想比较各月销售额的高低而不是观察连续趋势，改用哪种图表更合适？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 分别使用 `plt.xlabel('月份')`、`plt.ylabel('销售额（万元）')`、`plt.title('某门店 2026 年上半年销售额')`。\n(2) 两次调用 `plot()` 时分别用 `label` 参数命名，并用不同颜色、线型或标记加以区分，最后调用 `plt.legend()` 显示图例。例如先画 `plt.plot(months, sales, label='今年')`，再画 `plt.plot(months, last_year_sales, linestyle='--', label='去年同期')`，然后调用 `plt.legend()`。\n(3) 使用 `rotation` 参数旋转标签，如 `plt.xticks(rotation=45)`；保存图表用 `plt.savefig()`，一般应在 `plt.show()` 之前调用，以免图像已经被显示或清空。\n(4) 6 月的 120 会作为极端高值把纵轴拉高，其他月份之间的差异被压缩，趋势看起来失真，容易误导读者；应先与业务核实，确认是录入错误后把 6 月更正为 12 再绘图，并在数据清洗记录中注明更正依据；若暂时无法核实，应保留并在图注中说明该点为待核实异常值。\n(5) 按原始记录合计为 82 + 78 + 95 + 90 + 108 + 120 = 573 万元；更正后合计为 82 + 78 + 95 + 90 + 108 + 12 = 465 万元。若只想比较各月销售额的高低，用柱形图更合适。\n评分要点：第(1)问三个函数正确得 2 分；第(2)问答出 `label`、线型或颜色区分及 `legend()` 得 2 分；第(3)问答出 `rotation` 与 `savefig()` 得 1 分；第(4)问答出极端值拉高纵轴、压缩其他月份差异得 1 分，答出先核实更正的处理方式得 1 分，共 2 分；第(5)问两个合计都正确得 0.5 分，答出柱形图得 0.5 分，共 1 分。意思相近即可。",
+      "explanation": "本题考查 Python 绘图的基本标注与异常数据对图形表达的影响。`xlabel()`、`ylabel()`、`title()` 分别设置坐标轴名称和标题；多条折线通过不同的颜色、线型或标记配合 `label` 与 `legend()` 区分；`xticks(rotation=...)` 可缓解标签拥挤；`savefig()` 保存图像。原始数据合计 573 万元，把误录的 120 更正为 12 后合计 465 万元。6 月异常值会压缩纵轴上的其他差异，绘图前应核实并更正。比较各月高低时柱形图更直观，折线图更适合看连续变化趋势。",
+      "tags": [
+        "Python",
+        "可视化",
+        "折线图",
+        "异常值",
+        "图表规范"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-06-03",
+      "sourceBank": "v2",
+      "pointId": "v2-data-sql-06",
+      "topic": "索引、分区与查询优化基础",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "prompt": "某电商平台的订单表 `orders` 已积累约 2 亿行数据，常用查询是按 `order_date` 查询最近一个月的订单，并统计各城市销售额。表的主键为 `order_id`，目前按日期查询较慢。请回答：\n(1) 在 `order_date` 列上建立索引，为什么能加快按日期范围的查询？\n(2) 若按 `order_date` 做按月范围分区，查询“2026 年 3 月订单”时可能获得什么优化效果？查询“按城市统计所有年份销售额”时，分区是否一定能提速？为什么？\n(3) 有人写了 `WHERE EXTRACT(YEAR FROM order_date) = 2026 AND EXTRACT(MONTH FROM order_date) = 3`，导致索引或分区过滤效果不佳。请改写该条件。\n(4) 查询只统计各城市销售额时，为什么应避免 `SELECT *`？引入覆盖索引有什么好处？\n(5) 如何判断一条查询是否用到了索引？应查看什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 在 `order_date` 上建立索引后，索引按日期值有序组织，范围查询可以先在索引中定位起始日期和结束日期的位置，只扫描落在该范围内的索引项，再回表取出对应行，避免扫描整张表的 2 亿行数据；当条件选择性较好时，扫描量会显著减少。\n(2) 按月范围分区后，查询“2026 年 3 月订单”时，数据库可以利用分区裁剪，只扫描 2026 年 3 月对应的分区，而不必扫描全部历史分区，从而减少 I/O 和扫描数据量。查询“按城市统计所有年份销售额”时，条件中没有针对分区键 `order_date` 的过滤，数据库通常需要扫描所有分区，分区裁剪无法发挥作用，因此不一定提速（仍可能因并行等略有收益，但不能保证）。\n(3) 改写为直接对列的范围条件：`WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01'`。这样索引和分区键可以直接用于范围定位与裁剪，避免在列上套函数。\n(4) `SELECT *` 会读取并返回所有列，其中可能包含大量本次统计不需要的字段，增加磁盘 I/O、内存占用和数据传输量，也可能妨碍使用覆盖索引。覆盖索引包含查询所需的全部列（例如包含 `city`、`amount` 等），数据库只需读取索引即可完成统计，不必再回表读取整行，可减少随机 I/O；查询时只写需要的列（如 `SELECT city, SUM(amount) ...`）更利于利用覆盖索引。\n(5) 应查看数据库优化器给出的执行计划（如使用 `EXPLAIN` 查看计划），关注是否进行了全表扫描、是否使用了索引、是否发生分区裁剪、预估扫描行数等信息；也可结合实际的执行时间、扫描行数等监控指标，对比优化前后的差异来验证效果。\n评分要点：第(1)问答出索引有序、可定位范围减少扫描得 2 分；第(2)问答出分区裁剪得 1 分、答出无分区键条件时不一定提速得 1 分，共 2 分；第(3)问改写为日期范围条件得 1 分；第(4)问答出减少不必要列读取、覆盖索引免回表各 1 分，共 2 分；第(5)问答出查看执行计划（如 `EXPLAIN`）得 1 分。意思相近即可。",
+      "explanation": "本题考查索引、分区裁剪与查询优化的基本思路。索引让数据库能够按有序键快速定位范围，避免全表扫描；分区裁剪只在查询条件能针对分区键过滤时有效，没有分区键条件通常要扫描全部分区；对索引列套函数会妨碍普通索引和分区裁剪，应改写为对列本身的半开区间；只查需要的列、利用覆盖索引可以减少 I/O 和回表；通过执行计划可判断索引是否生效。常见错误是认为分区对所有查询都能提速，以及在索引列上使用函数后仍期待普通索引生效。",
+      "tags": [
+        "SQL",
+        "索引",
+        "分区",
+        "执行计划",
+        "查询优化"
+      ],
+      "source": "原创"
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v1-ext-career-office-software-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v1-ext-career-office-software-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-lang-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-office-writing-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-office-writing-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-v2-data-python-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-v2-data-sql-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-v2-data-viz-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-v2-data-python-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-v2-data-sql-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-v2-data-viz-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-data-python-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-sql-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-data-viz-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-data-python-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-sql-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-data-viz-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-data-python-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-sql-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-data-viz-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-data-python-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-sql-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-data-viz-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-v2-data-python-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-v2-data-viz-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-v2-data-sql-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-data-python-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-data-viz-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-data-sql-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-data-python-05-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-data-sql-06-04",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-v2-data-python-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-v2-data-sql-02-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 可写 `WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01' AND channel = '线上' AND amount >= 100`。用“大于等于月初、小于下月初”的半开区间，可以完整覆盖 3 月且不受时间部分影响；也可用 `EXTRACT(YEAR FROM order_date) = 2026 AND EXTRACT(MONTH FROM order_date) = 3` 表达年月，但范围写法通常更利于利用日期索引。\n(2) 使用 `coupon_code IS NOT NULL` 判断优惠券编码不为空；若业务用空字符串表示未使用，还应结合 `coupon_code <> ''` 排除空字符串（具体按实际存储约定）。\n(3) 因为 NULL 表示未知或缺失，`coupon_code = NULL` 的结果是 UNKNOWN，而不是真，WHERE 不会保留这些行；应使用 `coupon_code IS NULL`（SQL 中判断空值要用 `IS NULL` / `IS NOT NULL`，不能用 `=` 或 `<>` 与 NULL 比较）。\n(4) 名称以“东”开头可写 `WHERE store_name LIKE '东%'`，其中 `%` 匹配任意长度的字符序列（包括零个字符）。`_` 在 `LIKE` 中是通配符，匹配任意单个字符，直接写 `_` 并不能只匹配字面下划线；若要匹配字面下划线，应使用 `ESCAPE` 指定转义符，例如 `WHERE store_name LIKE '%!_%' ESCAPE '!'`。\n(5) 在标准 SQL 中可写 `ORDER BY amount DESC FETCH FIRST 3 ROWS ONLY`。若第 3 名存在并列、业务希望全部保留，可在支持时使用 `FETCH FIRST 3 ROWS WITH TIES` 或按业务规则处理并列。\n评分要点：第(1)问日期范围、渠道、金额条件正确得 2 分；第(2)问答出 `IS NOT NULL` 得 1 分；第(3)问答出 NULL 比较结果为 UNKNOWN、需用 `IS NULL` 得 2 分；第(4)问答出 `LIKE '东%'` 得 1 分，答出 `_` 是通配符及使用 `ESCAPE` 匹配字面下划线得 1 分，共 2 分；第(5)问答出 `ORDER BY amount DESC` 与 `FETCH FIRST 3 ROWS ONLY` 得 1 分。意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-v2-data-python-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 查看前 5 行用 `df.head()`；查看各列数据类型与非空数量用 `df.info()`；统计各列缺失值数量用 `df.isnull().sum()`（也可用 `df.isna().sum()`）。\n(2) 用 `df.drop_duplicates()` 去除完全重复的行；必要时可结合业务用 `subset` 指定判重列，并用 `keep` 指定保留哪一条。\n(3) 若不便判断具体城市，可统一填为 `'未知'`（或“其他”等明确的标记值），并在分析时单独说明；若某列缺失比例非常高，不宜简单填补或直接删除，应先核查采集环节、与业务确认该字段是否可用以及缺失是否具有业务含义，必要时在报告中说明数据局限，避免填补值造成结论偏差。\n(4) 先用字符串替换去掉千位逗号和首尾空格（如 `df['amount'].str.replace(',', '')`），再用 `astype(float)` 或 `pd.to_numeric()` 转为数值型；对转换失败的异常文本可用 `pd.to_numeric(..., errors='coerce')` 转为缺失值后再核查处理。\n(5) 用 `pd.to_datetime(df['order_date'])` 转为日期类型后，可通过 `.dt.month` 提取月份；按月份汇总时也可用 `.dt.to_period('M')` 生成月份周期列，再结合 `groupby` 聚合。\n评分要点：第(1)问答出 `head`、`info`、`isnull/isna` 得 2 分；第(2)问答出 `drop_duplicates` 得 1 分；第(3)问答出“未知/其他”等标记值得 1 分，答出缺失比例高时不宜简单填补或删除、需核查说明得 1 分，共 2 分；第(4)问答出去掉逗号并转为数值得 2 分；第(5)问答出 `to_datetime` 与 `.dt.month`（或 `to_period('M')`）得 1 分。意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-data-sql-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 使用 `LEFT JOIN`，以 `customers` 为左表、`orders` 为右表，按 `customer_id` 关联。`COUNT` 应写 `COUNT(o.order_id)`（或 `COUNT(o.customer_id)`），只统计右表中非 NULL 的订单标识，未匹配的客户该计数为 0；若写 `COUNT(*)`，未匹配的客户也会因左连接产生一行而计为 1。\n(2) `NOT IN` 思路：`SELECT customer_id, customer_name FROM customers WHERE customer_id NOT IN (SELECT customer_id FROM orders WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01' AND customer_id IS NOT NULL)`。`NOT EXISTS` 思路：`SELECT c.customer_id, c.customer_name FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id AND o.order_date >= DATE '2026-03-01' AND o.order_date < DATE '2026-04-01')`。两式都是找出 3 月没有订单记录的客户。\n(3) 使用相关子查询（相关子查询会引用外层查询当前行的列）。结构示例：`SELECT o.* FROM orders o WHERE o.amount > (SELECT AVG(o2.amount) FROM orders o2 WHERE o2.customer_id = o.customer_id)`；内层按当前订单的 `customer_id` 计算该客户的平均金额，再与外层当前订单金额比较。\n(4) 不会显示。`LEFT JOIN` 以 `customers` 为左表，只保留左表客户并尝试匹配订单；`orders` 中 `customer_id` 不在 `customers` 里的记录没有任何左表行可以匹配，因此不会出现在结果中。若要把这些订单也保留，需要以 `orders` 为左表或使用 `FULL JOIN`。\n(5) 若子查询结果中含 NULL，`x NOT IN (..., NULL)` 的比较结果会变成 UNKNOWN，导致查询可能一行也返回不了。避免方法：在子查询中加 `WHERE customer_id IS NOT NULL` 过滤空值，或改用 `NOT EXISTS`（通常对 NULL 更安全）。\n评分要点：第(1)问答出 `LEFT JOIN` 与 `COUNT(o.order_id)`（或等价的非空列计数）得 2 分；第(2)问 `NOT IN` 与 `NOT EXISTS` 两种写法各 1.5 分，共 3 分；第(3)问答出相关子查询并描述清楚得 1 分；第(4)问回答不会并说明左连接语义得 1 分；第(5)问答出 NULL 导致 UNKNOWN、用 `IS NOT NULL` 或 `NOT EXISTS` 规避得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-data-python-05-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 分别使用 `plt.xlabel('月份')`、`plt.ylabel('销售额（万元）')`、`plt.title('某门店 2026 年上半年销售额')`。\n(2) 两次调用 `plot()` 时分别用 `label` 参数命名，并用不同颜色、线型或标记加以区分，最后调用 `plt.legend()` 显示图例。例如先画 `plt.plot(months, sales, label='今年')`，再画 `plt.plot(months, last_year_sales, linestyle='--', label='去年同期')`，然后调用 `plt.legend()`。\n(3) 使用 `rotation` 参数旋转标签，如 `plt.xticks(rotation=45)`；保存图表用 `plt.savefig()`，一般应在 `plt.show()` 之前调用，以免图像已经被显示或清空。\n(4) 6 月的 120 会作为极端高值把纵轴拉高，其他月份之间的差异被压缩，趋势看起来失真，容易误导读者；应先与业务核实，确认是录入错误后把 6 月更正为 12 再绘图，并在数据清洗记录中注明更正依据；若暂时无法核实，应保留并在图注中说明该点为待核实异常值。\n(5) 按原始记录合计为 82 + 78 + 95 + 90 + 108 + 120 = 573 万元；更正后合计为 82 + 78 + 95 + 90 + 108 + 12 = 465 万元。若只想比较各月销售额的高低，用柱形图更合适。\n评分要点：第(1)问三个函数正确得 2 分；第(2)问答出 `label`、线型或颜色区分及 `legend()` 得 2 分；第(3)问答出 `rotation` 与 `savefig()` 得 1 分；第(4)问答出极端值拉高纵轴、压缩其他月份差异得 1 分，答出先核实更正的处理方式得 1 分，共 2 分；第(5)问两个合计都正确得 0.5 分，答出柱形图得 0.5 分，共 1 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-data-sql-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 在 `order_date` 上建立索引后，索引按日期值有序组织，范围查询可以先在索引中定位起始日期和结束日期的位置，只扫描落在该范围内的索引项，再回表取出对应行，避免扫描整张表的 2 亿行数据；当条件选择性较好时，扫描量会显著减少。\n(2) 按月范围分区后，查询“2026 年 3 月订单”时，数据库可以利用分区裁剪，只扫描 2026 年 3 月对应的分区，而不必扫描全部历史分区，从而减少 I/O 和扫描数据量。查询“按城市统计所有年份销售额”时，条件中没有针对分区键 `order_date` 的过滤，数据库通常需要扫描所有分区，分区裁剪无法发挥作用，因此不一定提速（仍可能因并行等略有收益，但不能保证）。\n(3) 改写为直接对列的范围条件：`WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01'`。这样索引和分区键可以直接用于范围定位与裁剪，避免在列上套函数。\n(4) `SELECT *` 会读取并返回所有列，其中可能包含大量本次统计不需要的字段，增加磁盘 I/O、内存占用和数据传输量，也可能妨碍使用覆盖索引。覆盖索引包含查询所需的全部列（例如包含 `city`、`amount` 等），数据库只需读取索引即可完成统计，不必再回表读取整行，可减少随机 I/O；查询时只写需要的列（如 `SELECT city, SUM(amount) ...`）更利于利用覆盖索引。\n(5) 应查看数据库优化器给出的执行计划（如使用 `EXPLAIN` 查看计划），关注是否进行了全表扫描、是否使用了索引、是否发生分区裁剪、预估扫描行数等信息；也可结合实际的执行时间、扫描行数等监控指标，对比优化前后的差异来验证效果。\n评分要点：第(1)问答出索引有序、可定位范围减少扫描得 2 分；第(2)问答出分区裁剪得 1 分、答出无分区键条件时不一定提速得 1 分，共 2 分；第(3)问改写为日期范围条件得 1 分；第(4)问答出减少不必要列读取、覆盖索引免回表各 1 分，共 2 分；第(5)问答出查看执行计划（如 `EXPLAIN`）得 1 分。意思相近即可。"
+    }
+  ]
+}

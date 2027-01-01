@@ -2,9 +2,12 @@ package com.mychen.learnharness.ui.screens
 
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -26,7 +29,11 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
-/** 知识云图 / 框图：数据展示、节点详情、掌握度与操作入口。 */
+/**
+ * 1.9.5 统一星图（无种子参数，纯笔记/复习聚类）：数据展示、节点详情、掌握度与操作入口；
+ * 顶部只显示已掌握/学习中（都为 0 时隐藏整行），不显示未开始与总数；默认不显示任何标题；
+ * 「框图」按钮/树状视图已彻底移除（不再有 map_mode_block / map_block_list / block_node_*）。
+ */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class KnowledgeMapScreenTest {
@@ -115,13 +122,20 @@ class KnowledgeMapScreenTest {
         composeRule.onNodeWithTag("map_summary").assertExists()
         composeRule.onNodeWithText("已掌握 1").assertExists()
         composeRule.onNodeWithText("学习中 1").assertExists()
-        composeRule.onNodeWithText("未开始 1").assertExists()
-        composeRule.onNodeWithTag("map_cloud_list").assertExists()
+        composeRule.onAllNodesWithText("未开始", substring = true).assertCountEquals(0)
+        composeRule.onAllNodesWithText("个知识点", substring = true).assertCountEquals(0)
+        composeRule.onAllNodesWithTag("map_cloud_canvas").assertCountEquals(1)
+        composeRule.onNodeWithTag("map_cloud_list").assertDoesNotExist()
         composeRule.onNodeWithTag("map_node_android:note:n1").assertExists()
         composeRule.onNodeWithTag("map_node_android:note:n2").assertExists()
         composeRule.onNodeWithTag("map_node_android:note:n3").assertExists()
-        composeRule.onNodeWithText("条件概率").assertExists()
-        composeRule.onNodeWithText("贝叶斯公式").assertExists()
+        // 默认全图（缩放 1.0 倍）不显示知识点标题与任何层级标签。
+        composeRule.onAllNodesWithText("条件概率").assertCountEquals(0)
+        composeRule.onAllNodesWithText("贝叶斯公式").assertCountEquals(0)
+        assertEquals(emptyList<String>(), tagsWithPrefix("map_node_title_"))
+        assertEquals(emptyList<String>(), tagsWithPrefix("map_subject_"))
+        assertEquals(emptyList<String>(), tagsWithPrefix("map_constellation_"))
+        assertEquals("缩放 1.0 倍", zoomState())
     }
 
     @Test
@@ -144,15 +158,19 @@ class KnowledgeMapScreenTest {
     }
 
     @Test
-    fun `block diagram shows grouped boxes and opens node detail`() {
+    fun `block diagram mode and its tags no longer exist while legacy cloud stays usable`() {
         setMap()
-        composeRule.onNodeWithTag("map_mode_block").performClick()
-        composeRule.waitForIdle()
+        // 1.9.5 移除框图：模式切换按钮、框图列表与框图节点 tag 均不存在；主界面也不再出现「框图」文案。
+        composeRule.onNodeWithTag("map_mode_block").assertDoesNotExist()
+        composeRule.onNodeWithTag("map_mode_cloud").assertDoesNotExist()
+        composeRule.onNodeWithTag("map_block_list").assertDoesNotExist()
+        composeRule.onAllNodesWithTag("block_node_android:note:n2").assertCountEquals(0)
+        composeRule.onAllNodesWithText("框图", substring = true).assertCountEquals(0)
+        composeRule.onNodeWithText("掌握规则", substring = true).assertDoesNotExist()
 
-        composeRule.onNodeWithTag("map_block_list").assertExists()
-        composeRule.onNodeWithTag("block_node_android:note:n2").assertExists()
-        composeRule.onNodeWithText("贝叶斯定理").assertExists()
-        composeRule.onNodeWithTag("block_node_android:note:n2").performClick()
+        // 统一星图仍可打开详情（不再有框图视图）。
+        composeRule.onNodeWithTag("map_cloud_canvas").assertExists()
+        composeRule.onNodeWithTag("map_node_android:note:n2").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("map_node_detail").assertExists()
         composeRule.onNodeWithTag("map_detail_mastery").assertTextContains("学习中")
@@ -164,10 +182,12 @@ class KnowledgeMapScreenTest {
     @Test
     fun `not yet enrolled note has no review action and can open notes library`() {
         setMap(mapNotes = listOf(note("n3", "全概率公式")), items = emptyList())
-        composeRule.onNodeWithTag("map_summary").assertExists()
-        composeRule.onNodeWithText("已掌握 0").assertExists()
-        composeRule.onNodeWithText("学习中 0").assertExists()
-        composeRule.onNodeWithText("未开始 1").assertExists()
+        // 已掌握与学习中均为 0：顶部计数行整行隐藏，也不显示未开始与总数。
+        composeRule.onNodeWithTag("map_summary").assertDoesNotExist()
+        composeRule.onAllNodesWithText("未开始", substring = true).assertCountEquals(0)
+        composeRule.onAllNodesWithText("已掌握", substring = true).assertCountEquals(0)
+        composeRule.onAllNodesWithText("学习中", substring = true).assertCountEquals(0)
+        composeRule.onAllNodesWithTag("map_cloud_canvas").assertCountEquals(1)
         composeRule.onNodeWithTag("map_node_android:note:n3").performClick()
         composeRule.waitForIdle()
 
@@ -196,18 +216,31 @@ class KnowledgeMapScreenTest {
         composeRule.onNodeWithTag("map_info").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("map_info_dialog").assertExists()
-        composeRule.onNodeWithText("掌握规则", substring = true).assertExists()
+        // 1.9.5 统一星图说明：一张 3D 星图、按距离区分学科、仅画布带星云肌理、三层缩放标题、学习计划与掌握规则。
+        composeRule.onNodeWithText("同一张 3D 星图", substring = true).assertExists()
+        composeRule.onNodeWithText("不同学科之间用较远的距离区分", substring = true).assertExists()
+        composeRule.onNodeWithText("只有星图画布带星云肌理", substring = true).assertExists()
+        composeRule.onNodeWithText("浅色主题使用柔和的浅色星云", substring = true).assertExists()
+        composeRule.onNodeWithText("单指拖动旋转视角", substring = true).assertExists()
+        composeRule.onNodeWithText("双指捏合缩放（朝捏合中心放大）", substring = true).assertExists()
+        composeRule.onNodeWithText("放大后先显示学科名", substring = true).assertExists()
+        composeRule.onNodeWithText("星座主题名来自内容 v3", substring = true).assertExists()
+        composeRule.onNodeWithText("放大到具体星球时才显示知识点标题", substring = true).assertExists()
+        composeRule.onNodeWithText("学习计划", substring = true).assertExists()
+        composeRule.onNodeWithText("点亮与掌握", substring = true).assertExists()
         composeRule.onNodeWithText("不会伪造推理链", substring = true).assertExists()
+        composeRule.onNodeWithText("框图", substring = true).assertDoesNotExist()
         composeRule.onNodeWithTag("map_info_close").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("map_info_dialog").assertDoesNotExist()
     }
 
     @Test
-    fun `cloud band supports pinch zoom pan and reset while tap still opens node detail`() {
+    fun `unified map supports pinch zoom and reset while tap still opens node detail`() {
         setMap()
         val canvas = composeRule.onAllNodesWithTag("map_cloud_canvas").onFirst()
         canvas.assertExists()
+        composeRule.onNodeWithTag("map_cloud_reset").assertDoesNotExist()
         assertEquals("缩放 1.0 倍", zoomState())
 
         // 双指张开：放大该聚类画布。
@@ -247,4 +280,13 @@ class KnowledgeMapScreenTest {
 
     private fun zoomValue(): Float =
         zoomState().removePrefix("缩放 ").removeSuffix(" 倍").toFloatOrNull() ?: -1f
+
+    private fun tagsWithPrefix(prefix: String): List<String> =
+        composeRule.onAllNodes(
+            androidx.compose.ui.test.SemanticsMatcher("testTag starts with $prefix") { node ->
+                node.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.TestTag)?.startsWith(prefix) == true
+            },
+        ).fetchSemanticsNodes().mapNotNull {
+            it.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.TestTag)
+        }
 }

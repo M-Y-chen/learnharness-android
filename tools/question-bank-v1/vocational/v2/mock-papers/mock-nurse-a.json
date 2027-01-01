@@ -1,0 +1,2004 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "v2-mock-1.0",
+  "paperId": "mock-nurse-a",
+  "title": "护理专业企业笔试模拟卷（A卷）",
+  "directionId": "nurse",
+  "directionTitle": "护理",
+  "category": "健康护理与照护",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选，第二、三、四部分为专业能力题。请在答题前先浏览全卷，合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-02",
+      "topic": "病句与歧义辨析",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "下列句子中，表意明确、没有歧义的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小王和小李的朋友一起去参加了培训。"
+        },
+        {
+          "id": "B",
+          "text": "他背着总经理和财务主管把一笔款项转到了另一个账户。"
+        },
+        {
+          "id": "C",
+          "text": "昨天下午，三个公司的技术骨干参加了座谈。"
+        },
+        {
+          "id": "D",
+          "text": "为了保证数据准确，项目组对每一项统计结果都做了交叉复核。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项主语、对象和动作都明确。A 项“小王和小李的朋友”既可理解为“小王”和“小李的朋友”两个人，也可理解为“小王和小李共同的朋友”一个人；B 项“背着总经理和财务主管”既可理解为背着两位领导，也可理解为背着总经理、与财务主管一起；C 项“三个公司的技术骨干”既可指三家公司的技术骨干，也可指一家公司的三名技术骨干，均存在歧义。",
+      "tags": [
+        "歧义",
+        "表意明确",
+        "结构层次"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "在团队协作中，不少管理者认为，只要把任务分配清楚、把流程规定细致，协作效率自然就会提高。然而，实际工作中，任务边界往往无法事先划得那么清楚，突发情况也需要成员临时补位。如果每个人都只盯着自己“分内”的事，流程越细，交接环节反而越多，问题越容易被搁置。真正高效的协作，除了清晰的制度，还需要成员在共同目标下主动沟通、互相补位。\n这段文字意在强调（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高效协作既需要清晰制度，也需要成员主动沟通、互相补位"
+        },
+        {
+          "id": "B",
+          "text": "流程规定越细致，团队协作效率越低"
+        },
+        {
+          "id": "C",
+          "text": "任务分配不清是协作效率低下的根本原因"
+        },
+        {
+          "id": "D",
+          "text": "管理者应尽量减少制度对成员的约束"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。文段先提出“只要规定清楚效率就会提高”的看法，再用“然而”转折，指出任务边界难以完全划清、只守分内事会使问题被搁置，最后用“真正高效的协作……还需要……”给出结论，强调制度之外主动沟通与补位的重要性。B 项把“只盯着分内事、流程越细”这一条件下的结果扩大为普遍结论，表述绝对；C 项“根本原因”文中未提及；D 项“减少制度约束”并非文意，文段肯定“清晰的制度”的作用。",
+      "tags": [
+        "主旨概括",
+        "转折关系",
+        "对策"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n文中“走过场”一词在文中的意思是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "师傅在车间里来回巡视，检查生产情况"
+        },
+        {
+          "id": "B",
+          "text": "企业按约定节点组织严格的实操考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认等环节流于形式，没有真正起到检验作用"
+        },
+        {
+          "id": "D",
+          "text": "师傅把岗位所需的整体流程详细讲解给徒弟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“走过场”本义是比喻敷衍了事、做做样子，文中说“把签字确认变成走过场，考核只看工时、不看操作规范”，结果是清单填满而徒弟能力没有提高，可见其指相关环节流于形式、未真正起作用，C 项正确。A 项按字面理解为“经过场地”；B 项与“只看工时、不看操作规范”的敷衍情形相反；D 项是文段希望达到的效果而非“走过场”的意思。",
+      "tags": [
+        "词句理解",
+        "语境义",
+        "词语含义"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-basic-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-01",
+      "topic": "护理程序与护患沟通",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "按照护理程序的步骤，护士为患者实施护理的第一项工作是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "护理评估"
+        },
+        {
+          "id": "B",
+          "text": "护理诊断"
+        },
+        {
+          "id": "C",
+          "text": "护理计划"
+        },
+        {
+          "id": "D",
+          "text": "护理评价"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。护理程序是以促进和恢复患者健康为目标、按系统化步骤进行整体护理的工作方法，依次包括护理评估、护理诊断、护理计划、护理实施和护理评价五个步骤。护士首先要收集患者的健康资料，才能作出护理诊断并制定计划，因此第一项工作是护理评估。B、C、D 分别是评估之后的环节，其中护理评价用于判断预期目标是否达到。",
+      "tags": [
+        "护理程序",
+        "护理评估"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-internal-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-01",
+      "topic": "呼吸系统疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "慢性阻塞性肺疾病患者进行长期家庭氧疗时，一般宜采用（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "低流量、低浓度持续吸氧"
+        },
+        {
+          "id": "B",
+          "text": "高流量、高浓度持续吸氧"
+        },
+        {
+          "id": "C",
+          "text": "仅在活动后给予高浓度吸氧"
+        },
+        {
+          "id": "D",
+          "text": "间断给予高流量吸氧，流量越大越好"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。慢性阻塞性肺疾病患者常存在慢性二氧化碳潴留，呼吸中枢对二氧化碳的敏感性降低，主要依靠低氧刺激维持呼吸。高流量、高浓度吸氧可能削弱低氧对呼吸的刺激，导致呼吸抑制、二氧化碳潴留加重，因此一般宜采用低流量、低浓度持续吸氧，具体流量和浓度遵医嘱。B、C、D 均强调高流量或高浓度给氧，存在加重二氧化碳潴留的风险，不正确。",
+      "tags": [
+        "呼吸系统",
+        "慢性阻塞性肺疾病",
+        "氧疗"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-surgical-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-01",
+      "topic": "围手术期护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "手术前患者按规定禁食、禁水，其主要目的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "防止麻醉或手术过程中呕吐、误吸"
+        },
+        {
+          "id": "B",
+          "text": "减轻患者术前的饥饿感"
+        },
+        {
+          "id": "C",
+          "text": "便于手术野皮肤消毒"
+        },
+        {
+          "id": "D",
+          "text": "预防术后切口感染"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。麻醉后患者的吞咽、咳嗽等保护性反射减弱，胃内容物反流时容易误吸入气道，引起窒息或吸入性肺炎。术前按规定禁食、禁水，主要是使胃排空，防止麻醉或手术过程中发生呕吐和误吸。B 与禁食目的相反；C 皮肤消毒依靠术前皮肤准备，与禁食无关；D 预防切口感染主要依靠无菌操作、皮肤准备和合理使用抗菌药物等，不是禁食的直接目的。",
+      "tags": [
+        "围手术期",
+        "术前准备",
+        "禁食禁水"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-basic-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-02",
+      "topic": "生命体征与健康评估",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "正常成人安静状态下，脉搏频率一般为每分钟（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "30～50 次"
+        },
+        {
+          "id": "B",
+          "text": "50～59 次"
+        },
+        {
+          "id": "C",
+          "text": "60～100 次"
+        },
+        {
+          "id": "D",
+          "text": "110～140 次"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。正常成人安静状态下脉搏频率为 60～100 次/分，平均约 70～80 次/分。A、B 均低于 60 次/分，属于脉搏过缓；D 高于 100 次/分，属于脉搏过速。测量脉搏时还应观察其节律和强弱，并注意运动、情绪、进食等因素对脉搏的影响。",
+      "tags": [
+        "生命体征",
+        "脉搏频率"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-internal-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-02",
+      "topic": "循环系统疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "慢性心力衰竭最常见的诱因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "情绪激动"
+        },
+        {
+          "id": "B",
+          "text": "过度劳累"
+        },
+        {
+          "id": "C",
+          "text": "呼吸道感染"
+        },
+        {
+          "id": "D",
+          "text": "输液过快"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。慢性心力衰竭最常见的诱因是感染，尤其是呼吸道感染；感染引起的发热、缺氧和代谢增加会加重心脏负担，诱发或加重心力衰竭。情绪激动、过度劳累、输液过快等也可诱发心力衰竭，但属于其他常见诱因，不是最常见的。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "诱因"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-surgical-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-02",
+      "topic": "外科感染与损伤护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "破伤风患者应安置在（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "普通病房，与术后患者同住"
+        },
+        {
+          "id": "B",
+          "text": "阳光充足、人员较多的病房"
+        },
+        {
+          "id": "C",
+          "text": "安静、避光、隔离的病室，减少声光刺激"
+        },
+        {
+          "id": "D",
+          "text": "走廊加床，便于随时观察"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。破伤风患者对声、光、触碰等刺激敏感，轻微刺激即可诱发肌肉痉挛和抽搐，因此应安置在安静、避光、隔离的病室，减少探视和声光刺激，护理操作尽量集中进行，并注意保持呼吸道通畅。A 普通病房人员多、刺激多，且不利于隔离；B 阳光和人员活动会形成较强刺激；D 走廊环境嘈杂、无法隔离和避光，均不恰当。",
+      "tags": [
+        "外科感染",
+        "破伤风",
+        "病室环境"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-basic-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-03",
+      "topic": "无菌技术、消毒隔离与感染控制",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "进行无菌操作时，无菌物品一经取出，即使尚未使用，正确的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "放回原无菌容器内，以免浪费"
+        },
+        {
+          "id": "B",
+          "text": "不得再放回无菌容器内"
+        },
+        {
+          "id": "C",
+          "text": "用消毒液擦拭后放回"
+        },
+        {
+          "id": "D",
+          "text": "只要手未接触物品，即可放回"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。无菌物品一旦从容器中取出，即视为已离开无菌环境，即使未使用也不得再放回无菌容器内，以防污染容器内其余无菌物品。A、C、D 均试图将已取出的物品重新放回，违反无菌技术操作原则；取出的无菌物品如未使用，应按要求更换或按医疗废物处理。",
+      "tags": [
+        "无菌技术",
+        "无菌物品"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-internal-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-03",
+      "topic": "消化系统疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "十二指肠溃疡患者上腹痛的典型节律是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "进食后立即疼痛，进食不能缓解"
+        },
+        {
+          "id": "B",
+          "text": "饥饿时或夜间疼痛明显，进食后缓解"
+        },
+        {
+          "id": "C",
+          "text": "疼痛与进食无关，持续存在"
+        },
+        {
+          "id": "D",
+          "text": "进食后疼痛加重，呕吐后明显缓解"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。十二指肠溃疡的典型疼痛具有节律性，常表现为饥饿痛和夜间痛，即疼痛多在餐后 2～4 小时或夜间出现，进食后可缓解，呈现“疼痛—进食—缓解”的规律。A 更符合胃溃疡餐后痛的特点；C 疼痛与进食无关多见于其他腹痛疾病；D 进食后加重、呕吐后缓解可见于幽门梗阻等情况，均不是十二指肠溃疡的典型节律。",
+      "tags": [
+        "消化系统",
+        "十二指肠溃疡",
+        "腹痛特点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-surgical-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-03",
+      "topic": "普外科疾病护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "腹股沟疝修补术后，为防止疝复发，护士应指导患者（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术后尽早进行剧烈运动和重体力劳动"
+        },
+        {
+          "id": "B",
+          "text": "避免用力咳嗽、便秘和提重物，保持大便通畅"
+        },
+        {
+          "id": "C",
+          "text": "术后多进食产气食物，促进肠道排气"
+        },
+        {
+          "id": "D",
+          "text": "术后长期卧床不动，避免任何活动"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。腹内压增高是腹外疝复发的重要因素，术后应指导患者避免用力咳嗽、打喷嚏、便秘、提重物和剧烈运动，保持大便通畅，咳嗽时用手轻压切口部位，遵医嘱循序渐进地恢复活动。A 剧烈运动和重体力劳动会增加腹内压，不利于修补部位愈合；C 产气食物易引起腹胀，增加腹内压；D 长期卧床不动增加血栓、肺部感染等风险，也不利于恢复。",
+      "tags": [
+        "普外科",
+        "腹股沟疝",
+        "术后指导"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-basic-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-04",
+      "topic": "给药技术基础",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "给药操作中“操作前查、操作中查、操作后查，并对床号、姓名、药名、浓度、剂量、用法、时间进行核对”的制度，通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一查七对"
+        },
+        {
+          "id": "B",
+          "text": "二查七对"
+        },
+        {
+          "id": "C",
+          "text": "三查六对"
+        },
+        {
+          "id": "D",
+          "text": "三查七对"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。临床给药必须严格执行“三查七对”：操作前查、操作中查、操作后查；核对床号、姓名、药名、浓度、剂量、用法和时间。三查强调给药全过程的核对，七对强调核对的具体内容，缺一不可。A、B 的“一查”“二查”不完整；C 的“六对”遗漏了核对项目，均不正确。",
+      "tags": [
+        "给药技术",
+        "三查七对",
+        "用药安全"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-internal-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-04",
+      "topic": "内分泌与代谢疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "糖尿病患者典型的“三多一少”症状是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "多饮、多食、多尿，体重增加"
+        },
+        {
+          "id": "B",
+          "text": "多饮、少食、多尿，体重减轻"
+        },
+        {
+          "id": "C",
+          "text": "少饮、多食、少尿，体重减轻"
+        },
+        {
+          "id": "D",
+          "text": "多饮、多食、多尿，体重减轻"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。糖尿病由于胰岛素分泌不足或作用障碍，血糖升高，超过肾糖阈后出现渗透性利尿，引起多尿；失水后患者口渴多饮；葡萄糖不能被充分利用，患者常易饥多食；同时脂肪和蛋白质分解增加，导致体重减轻。因此典型表现为多饮、多食、多尿和体重减轻，即“三多一少”。A 的体重增加、B 的少食、C 的少饮少尿均不符合。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "典型症状"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-surgical-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-04",
+      "topic": "骨科疾病与牵引护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "骨折的专有体征是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "疼痛"
+        },
+        {
+          "id": "B",
+          "text": "肿胀"
+        },
+        {
+          "id": "C",
+          "text": "功能障碍"
+        },
+        {
+          "id": "D",
+          "text": "畸形、反常活动、骨擦音或骨擦感"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。骨折的专有体征包括畸形、反常活动、骨擦音或骨擦感，出现其中一项即可诊断为骨折，但检查时动作应轻柔，避免加重损伤。A 疼痛、B 肿胀、C 功能障碍是骨折的常见表现，但并非骨折所特有，软组织损伤等也可出现，因此不属于专有体征。",
+      "tags": [
+        "骨科",
+        "骨折",
+        "专有体征"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-basic-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-05",
+      "topic": "卧位、搬运与压力性损伤预防",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "为昏迷或全身麻醉尚未清醒的患者安置卧位时，为防止呕吐物误吸和舌后坠，一般应取（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "去枕仰卧位，头偏向一侧"
+        },
+        {
+          "id": "B",
+          "text": "半坐卧位"
+        },
+        {
+          "id": "C",
+          "text": "头低足高位"
+        },
+        {
+          "id": "D",
+          "text": "俯卧位"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。昏迷或全麻未清醒的患者吞咽和咳嗽反射减弱，去枕仰卧并将头偏向一侧，有利于口腔分泌物和呕吐物流出，防止误吸，同时避免舌后坠阻塞气道。B 半坐卧位适用于呼吸困难、腹部手术后等情况；C 头低足高位适用于某些特殊情况，不能常规用于昏迷患者；D 俯卧位不利于观察病情和保持呼吸道通畅，也不是昏迷患者的常规体位。",
+      "tags": [
+        "卧位",
+        "昏迷护理",
+        "误吸预防"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-internal-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-05",
+      "topic": "泌尿与神经系统疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "急性肾小球肾炎患者水肿最早、最常见的部位是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "眼睑及颜面部"
+        },
+        {
+          "id": "B",
+          "text": "双下肢"
+        },
+        {
+          "id": "C",
+          "text": "腰骶部"
+        },
+        {
+          "id": "D",
+          "text": "腹腔"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。急性肾小球肾炎的水肿多由肾小球滤过率下降、水钠潴留引起，常首先出现在眼睑及颜面部，晨起时较明显，严重时可波及全身。B 双下肢水肿多见于心源性、肝源性或下肢静脉回流障碍等；C 腰骶部水肿常见于长期卧床者的低垂部位水肿；D 腹腔积液不是肾炎水肿最早出现的部位。",
+      "tags": [
+        "泌尿系统",
+        "急性肾小球肾炎",
+        "水肿"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-surgical-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-05",
+      "topic": "泌尿外科护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "留置导尿管的患者，集尿袋应放置在（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "低于膀胱水平的位置，避免尿液逆流"
+        },
+        {
+          "id": "B",
+          "text": "高于膀胱水平的位置，便于观察尿液"
+        },
+        {
+          "id": "C",
+          "text": "患者胸前，方便随时查看"
+        },
+        {
+          "id": "D",
+          "text": "与膀胱同一水平即可，位置不限"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。留置导尿时，集尿袋应始终低于膀胱水平，防止尿液因重力逆流回膀胱和输尿管，减少逆行感染风险；搬运患者时应先夹闭引流管、妥善固定集尿袋，避免高于膀胱。B、C 将集尿袋置于高于膀胱的位置，会增加尿液逆流和感染风险；D 位置不限也不正确，引流袋应保持低于膀胱并避免受压、扭曲。",
+      "tags": [
+        "泌尿外科",
+        "留置导尿",
+        "集尿袋"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-basic-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-06",
+      "topic": "营养、排泄与标本采集",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "正常成人 24 小时尿量一般为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "100～300 mL"
+        },
+        {
+          "id": "B",
+          "text": "400～900 mL"
+        },
+        {
+          "id": "C",
+          "text": "1000～2000 mL"
+        },
+        {
+          "id": "D",
+          "text": "2600～4000 mL"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。正常成人 24 小时尿量约为 1000～2000 mL，平均约 1500 mL。A 各数值均少于 400 mL，属于少尿范围（24 小时尿量少于 400 mL 为少尿，少于 100 mL 为无尿）；B 低于正常范围；D 各数值均超过 2500 mL，属于多尿范围（24 小时尿量超过 2500 mL 为多尿）。",
+      "tags": [
+        "排泄",
+        "尿量",
+        "正常值"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-internal-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-06",
+      "topic": "血液系统疾病护理与化疗护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "缺铁性贫血最常见的病因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "叶酸缺乏"
+        },
+        {
+          "id": "B",
+          "text": "维生素 B12 缺乏"
+        },
+        {
+          "id": "C",
+          "text": "慢性失血"
+        },
+        {
+          "id": "D",
+          "text": "骨髓造血功能障碍"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。铁是合成血红蛋白的重要原料。慢性失血，如月经过多、消化道慢性失血、痔疮出血等，是缺铁性贫血最常见的病因，长期少量失血使铁丢失超过摄入和吸收，最终导致铁储备耗竭。A 叶酸缺乏和 B 维生素 B12 缺乏引起的是巨幼细胞性贫血；D 骨髓造血功能障碍多见于再生障碍性贫血等，不是缺铁性贫血的常见病因。",
+      "tags": [
+        "血液系统",
+        "缺铁性贫血",
+        "病因"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-nurse-surgical-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-06",
+      "topic": "急危重症与急救护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "在交通事故现场发现一名伤员，急救人员首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即搬动伤员，送往医院"
+        },
+        {
+          "id": "B",
+          "text": "立即给伤员喂水"
+        },
+        {
+          "id": "C",
+          "text": "评估现场环境是否安全，做好自身防护后再接近伤员"
+        },
+        {
+          "id": "D",
+          "text": "不评估伤情，直接进行包扎"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。现场急救应遵循“先安全、后施救”的原则。急救人员首先要评估现场环境是否安全，如车辆是否熄火、有无二次事故风险、是否存在触电或火灾等危险，并做好自身防护，在确保安全的前提下再接近伤员、评估意识和呼吸循环、呼救并实施急救。A 错误：未评估伤情和现场安全就搬动，可能加重脊柱或骨折损伤；B 错误：伤员可能存在意识障碍或气道问题，喂水易导致误吸；D 错误：应先评估伤情，再有针对性地处理。",
+      "tags": [
+        "急救护理",
+        "现场评估",
+        "环境安全"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-01",
+      "topic": "护理程序与护患沟通",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "关于护理程序与护患沟通，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "护理评估不仅在第一阶段进行，在实施护理和评价效果的过程中也需要不断收集和补充资料"
+        },
+        {
+          "id": "B",
+          "text": "与患者交谈时，护士应使用通俗易懂的语言，耐心倾听并适时回应"
+        },
+        {
+          "id": "C",
+          "text": "护理诊断是对患者所患疾病的医学诊断，必须由医生独立作出"
+        },
+        {
+          "id": "D",
+          "text": "为提高工作效率，护士可以在其他患者在场时讨论该患者的病情和隐私"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。护理评估是护理程序的起点，但患者的病情和需求会不断变化，护士在实施护理和评价过程中仍需持续收集资料，A 正确；护患沟通应使用患者能理解的语言，认真倾听并给予回应，以建立信任、准确获取信息，B 正确。C 错误：护理诊断是护士对患者健康问题及反应的判断，与医生作出的医疗诊断不同；D 错误：讨论患者病情应注意保护隐私，避免在无关人员或其他患者面前随意谈论。",
+      "tags": [
+        "护理程序",
+        "护患沟通",
+        "隐私保护"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-01",
+      "topic": "围手术期护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "关于围手术期护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术前应指导患者练习深呼吸、有效咳嗽和床上排便，戒烟，并做好心理准备"
+        },
+        {
+          "id": "B",
+          "text": "术后应观察切口敷料有无渗血渗液，保持引流管通畅，观察并记录引流液的颜色、性状和量"
+        },
+        {
+          "id": "C",
+          "text": "术后疼痛时应尽量忍耐，避免采取任何镇痛措施"
+        },
+        {
+          "id": "D",
+          "text": "术后患者应绝对卧床，尽量不下床活动，以促进切口愈合"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。术前训练深呼吸、有效咳嗽和床上排便，有助于术后肺扩张、排痰和适应床上排泄；戒烟可减少呼吸道分泌物和术后肺部并发症，心理准备有助于患者配合，A 正确；术后观察切口敷料和引流情况，保持引流管通畅并记录引流液，是早期发现出血、感染和吻合口漏等并发症的重要措施，B 正确。C 错误：术后疼痛应进行评估和处理，可采取体位调整、放松等非药物措施，并遵医嘱镇痛，过度忍痛会影响休息、咳嗽和活动；D 错误：术后应在病情允许和医生指导下早期下床活动，以促进胃肠功能恢复、预防血栓和肺部并发症，长期绝对卧床反而增加风险。",
+      "tags": [
+        "围手术期",
+        "术前指导",
+        "术后护理",
+        "疼痛管理"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-02-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-02",
+      "topic": "循环系统疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "关于循环系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高血压患者应限制钠盐摄入，控制体重，戒烟限酒，保持情绪稳定"
+        },
+        {
+          "id": "B",
+          "text": "心绞痛发作时应鼓励患者继续活动，以促进血液循环"
+        },
+        {
+          "id": "C",
+          "text": "心力衰竭患者输液时应控制输液速度和总量，遵医嘱慢速滴注，防止诱发急性心力衰竭"
+        },
+        {
+          "id": "D",
+          "text": "长期服用降压药的患者不可自行停药或随意更改剂量，应遵医嘱调整并定期监测血压"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。限制钠盐、控制体重、戒烟限酒和保持情绪稳定是高血压生活方式干预的重要内容，A 正确；心力衰竭患者循环负荷能力下降，输液速度过快或量过多可诱发急性心力衰竭，应严格控制并遵医嘱执行，C 正确；降压药需长期规律服用，自行停药或随意更改剂量可能导致血压波动，D 正确。B 错误：心绞痛发作时应立即停止活动、安静休息，并通知医护人员处理，继续活动会增加心肌耗氧量，加重病情。",
+      "tags": [
+        "循环系统",
+        "高血压",
+        "心力衰竭",
+        "心绞痛"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-03",
+      "topic": "无菌技术、消毒隔离与感染控制",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "关于消毒隔离与感染控制，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用后的一次性针头应徒手回套针帽后再放入锐器盒"
+        },
+        {
+          "id": "B",
+          "text": "接触患者前后、接触患者血液体液后以及接触患者周围环境后，均应按要求做好手卫生"
+        },
+        {
+          "id": "C",
+          "text": "感染性医疗废物应放入黄色医疗废物袋，损伤性医疗废物应放入利器盒，不得混入生活垃圾"
+        },
+        {
+          "id": "D",
+          "text": "隔离患者使用过的被服可直接与普通患者被服一起清洗，无需预处理"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。手卫生是切断接触传播的重要措施，接触患者前后、接触血液体液后和接触患者周围环境后都应做好手卫生，B 正确；医疗废物应按类别收集，感染性废物放入黄色医疗废物袋，损伤性废物（如针头、玻璃安瓿）放入利器盒，C 正确。A 错误：使用后的针头禁止徒手回套针帽，应直接放入利器盒，以免发生针刺伤；D 错误：隔离患者使用过的被服应按医院感染管理规定单独收集、密闭转运，并按规范进行洗涤消毒处理，不能直接与普通患者被服混洗。",
+      "tags": [
+        "手卫生",
+        "医疗废物",
+        "消毒隔离",
+        "感染控制"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-surgical-03",
+      "topic": "普外科疾病护理",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "prompt": "关于普外科疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "腹股沟疝术后患者应尽早搬抬重物，以锻炼腹肌"
+        },
+        {
+          "id": "B",
+          "text": "急性阑尾炎患者应暂禁食、卧床休息，密切观察腹痛部位、性质和体温等变化，未明确诊断前不擅自使用镇痛药"
+        },
+        {
+          "id": "C",
+          "text": "胆囊炎、胆石症患者宜低脂饮食，避免暴饮暴食，观察腹痛、发热和黄疸等情况"
+        },
+        {
+          "id": "D",
+          "text": "肠梗阻患者可随意进食产气食物并大量饮水，以促进肠蠕动"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。急性阑尾炎患者应暂禁食、卧床休息，观察腹痛和全身情况，未明确诊断前不擅自使用镇痛药，以免掩盖病情，B 正确；胆囊炎、胆石症患者低脂饮食、避免暴饮暴食可减少胆囊收缩和疼痛发作，同时应观察腹痛、发热、黄疸等，C 正确。A 错误：腹股沟疝术后早期搬抬重物会增加腹内压，不利于修补愈合，甚至导致复发；D 错误：肠梗阻患者应禁食、胃肠减压，不能随意进食产气食物或大量饮水，以免加重腹胀和梗阻。",
+      "tags": [
+        "普外科",
+        "阑尾炎",
+        "胆囊炎",
+        "肠梗阻"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-04-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-04",
+      "topic": "内分泌与代谢疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "关于内分泌与代谢疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "糖尿病患者血糖越低越好，应尽量把血糖控制在正常范围以下"
+        },
+        {
+          "id": "B",
+          "text": "糖尿病患者应定时定量进餐，使用降糖药物后按医嘱时间进餐，避免空腹运动，随身携带含糖食品"
+        },
+        {
+          "id": "C",
+          "text": "糖尿病患者应每日检查双足皮肤，穿合脚柔软的鞋袜，洗脚水温适宜并擦干趾缝，避免赤脚行走"
+        },
+        {
+          "id": "D",
+          "text": "甲状腺功能亢进症患者应注意休息，避免精神刺激，遵医嘱用药并观察心率、体重等变化"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。糖尿病患者规律进餐、避免空腹运动、随身携带含糖食品，有助于预防低血糖，B 正确；每日检查双足、穿合适鞋袜、温水洗脚并擦干趾缝、不赤脚行走，可预防糖尿病足，C 正确；甲亢患者代谢率增高、易激动，应注意休息、避免精神刺激，遵医嘱用药并观察心率、体重和甲状腺功能等变化，D 正确。A 错误：血糖并非越低越好，低血糖可引起心悸、出汗、意识障碍甚至危及生命，血糖控制目标应个体化并遵医嘱，不能盲目追求低于正常。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "甲状腺功能亢进",
+        "低血糖预防"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-05-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-05",
+      "topic": "卧位、搬运与压力性损伤预防",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "关于卧位、搬运与压力性损伤预防，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "长期卧床患者一般可每 2 小时翻身一次，必要时缩短间隔，翻身时避免拖、拉、拽"
+        },
+        {
+          "id": "B",
+          "text": "为减少翻身次数，应让患者长时间保持同一个舒适卧位"
+        },
+        {
+          "id": "C",
+          "text": "搬运患者时，为节省体力，可尽量拖、拉患者"
+        },
+        {
+          "id": "D",
+          "text": "对长期卧床患者可使用软枕、气垫床等减压装置，并保持床单位平整、干燥、无碎屑"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。定时翻身是预防压力性损伤最基本、有效的措施之一，一般每 2 小时翻身一次，皮肤脆弱或病情需要时应缩短间隔；翻身时抬起患者、避免拖拽，可减少摩擦和剪切力，A 正确；合理使用软枕、气垫床等减压装置，保持床单位平整、干燥、无碎屑，可改善局部受压和潮湿环境，D 正确。B 错误：长时间保持同一卧位会使骨突部位持续受压，应定时更换体位；C 错误：拖、拉患者会增加摩擦力、剪切力，加重皮肤损伤风险，搬运时应尽量抬起或使用移位辅具。",
+      "tags": [
+        "卧位",
+        "搬运",
+        "压力性损伤",
+        "减压"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-06-04",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-06",
+      "topic": "血液系统疾病护理与化疗护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "关于血液系统疾病护理与化疗护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "缺铁性贫血患者应多饮浓茶，以促进铁的吸收"
+        },
+        {
+          "id": "B",
+          "text": "化疗后血小板明显降低的患者应使用硬毛牙刷、用力擤鼻，以保持清洁"
+        },
+        {
+          "id": "C",
+          "text": "化疗期间应观察血常规变化，出现发热、出血、口腔溃疡等情况及时报告"
+        },
+        {
+          "id": "D",
+          "text": "化疗患者宜少量多餐，选择清淡易消化的食物，保持口腔清洁，必要时按医嘱给予止吐和营养支持"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。化疗药物可抑制骨髓造血，引起白细胞、血小板下降，护士应关注血常规变化，观察发热、出血、口腔溃疡等表现并及时报告，C 正确；化疗患者常有恶心、食欲下降，宜少量多餐、清淡易消化，保持口腔清洁，必要时遵医嘱给予止吐和营养支持，D 正确。A 错误：浓茶中的鞣酸可与铁结合，影响铁的吸收，缺铁性贫血患者不宜多饮浓茶；B 错误：血小板明显降低时使用硬毛牙刷、用力擤鼻易引起牙龈出血和鼻出血，应使用软毛牙刷、避免用力擤鼻。",
+      "tags": [
+        "血液系统",
+        "缺铁性贫血",
+        "化疗护理",
+        "骨髓抑制"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-01-03",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-01",
+      "topic": "护理程序与护患沟通",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "患者，女，52岁，因腹部不适入院，责任护士准备为其进行入院评估和首次护患沟通。请回答：\n（1）护理程序包括哪五个步骤？\n（2）护士与患者沟通时应遵循哪些基本原则或沟通技巧？请写出至少 3 点。\n（3）交谈中患者突然沉默、低头不语，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）护理程序包括护理评估、护理诊断、护理计划、护理实施和护理评价五个步骤。\n（2）沟通原则与技巧（答出任意 3 点即可）：①尊重患者，态度真诚，称呼恰当；②耐心倾听，不随意打断，适当点头或回应；③使用通俗易懂的语言，避免过多专业术语，语速适中；④表达同理心，理解患者的感受，不指责、不评判；⑤注意非语言沟通，如眼神、表情、姿态和适当距离；⑥保护患者隐私，涉及敏感信息时注意环境和保密；⑦必要时通过开放式提问引导患者表达，并核对信息、确认理解。\n（3）患者沉默时，护士可先保持安静并给予陪伴，不急于追问；观察患者的表情和情绪，用温和、开放式的话语鼓励其表达，如“您愿意说说现在的感受吗？”；若患者暂时不愿交谈，可告知会稍后再来，尊重其意愿，并将情况记录、交接。\n评分要点：第（1）问五个步骤齐全、顺序正确得 2 分；第（2）问答出 3 点合理原则或技巧，每点 1 分，共 3 分，意思相近即可；第（3）问答出尊重、陪伴、耐心沟通、不强迫等处理得 1 分。",
+      "explanation": "本题考查护理程序的基本步骤和护患沟通。护理程序是一个动态、循环、以患者为中心的过程，评估是起点，实施和评价过程中仍需不断收集资料；沟通既是评估收集资料的重要途径，也是建立信任关系的基础。答题时先准确写出五个步骤，再结合尊重、倾听、同理、通俗表达、隐私保护等沟通原则作答；面对沉默，应理解患者可能有顾虑或情绪，给予时间和陪伴，而不是追问或指责。常见失分点是步骤顺序写错、把护理诊断等同于医疗诊断、沟通原则只写“态度好”而缺少可操作做法。",
+      "tags": [
+        "护理程序",
+        "护患沟通",
+        "护理评估"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-02-03",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-02",
+      "topic": "循环系统疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "患者，男，65岁，因慢性心力衰竭入院，活动后气促、双下肢水肿。请回答：\n（1）休息与体位护理应注意什么？\n（2）饮食与体液管理有哪些要点？\n（3）应重点观察哪些病情变化？请写出至少 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）休息与体位：根据心功能状态安排休息和活动，急性期或症状明显时卧床休息，病情稳定后循序渐进地活动，避免劳累；呼吸困难时取半坐卧位或端坐位，使膈肌下降、减少回心血量、减轻呼吸困难；卧床期间协助翻身、活动下肢，预防压力性损伤和下肢深静脉血栓；保持病室安静、温暖，保证睡眠。\n（2）饮食与体液管理：①饮食宜低盐、低脂、清淡易消化，少量多餐，避免过饱、暴饮暴食；②限制钠盐摄入，具体量遵医嘱；③控制液体入量，必要时记录 24 小时出入量，遵医嘱限制饮水量；④戒烟限酒，避免浓茶、咖啡；⑤每日监测体重，观察水肿变化；⑥保持大便通畅，避免用力排便；⑦营养支持与电解质监测遵医嘱。\n（3）病情观察（答出任意 3 点即可）：①呼吸困难、咳嗽、咳痰（尤其粉红色泡沫痰）、夜间阵发性呼吸困难；②心率、心律、血压、脉搏、呼吸；③尿量及出入量、体重；④水肿的部位和程度、颈静脉怒张、肝大；⑤肺部啰音、皮肤温度、末梢循环；⑥意识状态、乏力、食欲；⑦用药后的反应及电解质情况；⑧有无心律失常等。\n评分要点：第（1）问答出半坐卧位、休息与活动安排得 2 分；第（2）问答出低盐饮食、控制液体入量、少量多餐中的 2 点得 2 分；第（3）问答出 3 个观察要点得 2 分，意思相近即可。",
+      "explanation": "本题考查慢性心力衰竭的休息与体位、饮食体液管理和病情观察。心衰患者的核心问题是心排血量不足和体液潴留，半坐卧位可减少回心血量、减轻呼吸困难；低盐、控制液体入量、少量多餐有助于减轻心脏负荷；每日体重、尿量、水肿和呼吸困难变化是重要监测指标。还要注意避免感染、劳累、情绪激动等诱因，保持大便通畅。常见错误是让患者完全长期卧床不动、不限制钠盐和液体、以及只在出现明显症状时才观察。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "饮食护理",
+        "病情观察"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-03-03",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-03",
+      "topic": "无菌技术、消毒隔离与感染控制",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "护士小林准备为一位术后患者更换切口敷料，需要打开无菌包、取用无菌敷料，并处理换下的污染敷料。请回答：\n（1）无菌技术操作应遵循哪些基本原则？请写出至少 4 条。\n（2）操作前后应如何做好手卫生？\n（3）换下的污染敷料属于哪类医疗废物？应如何处置？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）无菌技术操作原则（答出任意 4 条即可）：①操作前做好准备，环境清洁、光线充足，操作者修剪指甲、洗手、戴口罩帽子，必要时穿隔离衣、戴无菌手套；②明确无菌区与非无菌区，无菌物品与非无菌物品分开放置，无菌物品须存放于清洁干燥处并在有效期内使用；③操作时手臂保持在腰部以上，不可跨越无菌区，身体不可接触无菌物品；④无菌物品一经取出不得再放回原容器，无菌巾、无菌包等被浸湿或疑有污染时应视为污染，停止使用并更换；⑤取用无菌物品应使用无菌持物钳，一套无菌物品仅供一位患者使用；⑥操作中若手套破损、物品被污染，应立即更换或重新处理；⑦操作结束后及时整理用物，按医疗废物分类处理，并做好手卫生。\n（2）操作前应洗手或手消毒；操作后、脱去手套后应再次洗手或手消毒，遵循规范的手卫生方法，注意指尖、指缝、拇指和腕部等部位。\n（3）污染敷料属于感染性医疗废物，应放入黄色医疗废物袋中，不得随意丢弃在生活垃圾中；袋口按要求封扎、标识清楚，由专人按医疗废物管理规定集中收集处理。\n评分要点：第（1）问答出 4 条正确原则，每条 1 分，共 4 分，意思相近即可；第（2）问答出操作前后及脱手套后手卫生得 1 分；第（3）问准确判断感染性医疗废物并答出黄色医疗废物袋、规范封扎处理得 1 分。",
+      "explanation": "本题考查无菌技术操作原则、手卫生和医疗废物处置。无菌技术的核心是防止微生物进入无菌区域：要分清无菌区与非无菌区、不跨越无菌区、不把取出的物品放回、疑有污染立即更换，并做到一人一用。手卫生是预防交叉感染最基本、最有效的措施，操作前后和脱手套后都不能省略。污染敷料属于感染性医疗废物，应使用黄色医疗废物袋规范收集。常见错误是认为“没使用就能放回”、戴手套后不洗手以及把污染敷料混入生活垃圾。",
+      "tags": [
+        "无菌技术",
+        "手卫生",
+        "医疗废物",
+        "消毒隔离"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-04-03",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-04",
+      "topic": "内分泌与代谢疾病护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "患者，女，56岁，新诊断为 2 型糖尿病，护士为其进行健康指导。请回答：\n（1）饮食治疗应遵循哪些基本原则？\n（2）运动时应注意什么？\n（3）日常足部护理有哪些要点？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食原则：①在医生或营养师指导下，根据体重、活动量和病情确定总热量，控制体重；②合理分配碳水化合物、蛋白质和脂肪的比例，保证营养均衡；③定时定量、少量多餐，避免暴饮暴食和含糖高的食物；④增加膳食纤维，主食粗细搭配，多吃新鲜蔬菜；⑤限制钠盐摄入，戒烟限酒，少吃油腻、油炸食物；⑥如使用降糖药物，应按医嘱时间进餐，避免因进食不及时发生低血糖；⑦饮食方案应个体化，并定期评估调整。\n（2）运动注意：①在病情稳定、医生允许的情况下进行，以有氧运动为主，如步行、慢跑、太极拳等，循序渐进、量力而行；②一般宜在餐后 1 小时左右运动，避免空腹运动，防止低血糖；③运动时随身携带含糖食品和身份信息卡，最好有人陪同；④运动前检查足部，穿合脚、柔软、透气的鞋袜；⑤出现头晕、心悸、出汗、乏力等不适立即停止运动并处理；⑥血糖控制差、合并严重并发症或感染时，应暂停运动并咨询医生。\n（3）足部护理：①每天检查双足皮肤，包括趾缝、足底，观察有无红肿、破损、水疱、鸡眼等；②每日用温水洗脚，水温适宜，不宜过烫，洗后用柔软毛巾轻轻擦干，尤其注意趾缝；③皮肤干燥时可使用润肤霜，但趾缝间不涂抹；④穿合脚、柔软、透气的鞋袜，不赤脚行走，不穿拖鞋外出；⑤不自行修剪鸡眼、胼胝或使用刺激性药物，不用热水袋、电热毯直接暖脚，防止烫伤；⑥发现足部破损、感染、颜色改变等及时就医。\n评分要点：第（1）问答出控制总热量、定时定量、合理搭配、少食多餐中的 3 点得 2 分；第（2）问答出餐后运动、避免空腹、随身带糖、足部保护中的 2 点得 2 分；第（3）问答出每日检查双足、温水洗脚并擦干、穿合适鞋袜、不赤脚中的 2 点得 2 分，意思相近即可。",
+      "explanation": "本题考查糖尿病的饮食、运动和足部护理。饮食和运动是糖尿病综合管理的基础：饮食要控制总热量、定时定量、营养均衡，运动要循序渐进、避免空腹和低血糖，并随身携带含糖食品。糖尿病患者常合并周围神经病变和血管病变，足部感觉减退、愈合能力差，因此足部护理重点是每日检查、温水洗脚擦干、穿合适鞋袜、防止烫伤和外伤。常见错误是过度节食、空腹运动、赤脚行走或自行处理鸡眼胼胝。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "饮食治疗",
+        "运动",
+        "足部护理"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-05-03",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-basic-05",
+      "topic": "卧位、搬运与压力性损伤预防",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "prompt": "患者，女，78岁，脑卒中后长期卧床，大小便失禁，护士需要为其制定压力性损伤预防计划。请回答：\n（1）压力性损伤好发于哪些部位？请写出至少 3 个。\n（2）翻身与体位管理应注意什么？\n（3）针对该患者的皮肤护理和营养支持应怎么做？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）好发部位：骶尾部、坐骨结节、股骨大转子、肩胛部、枕后、足跟、髂嵴、腓骨头、肘部等骨突处，其中骶尾部最常见。\n（2）翻身与体位管理：①根据病情和皮肤情况定时翻身，一般每 2 小时一次，必要时缩短间隔，并建立翻身记录；②翻身时避免拖、拉、拽和推，防止剪切力和摩擦力损伤皮肤；③侧卧位时可在两膝之间垫软枕，避免骨突部位直接受压，尽量采用 30° 左右侧卧位，避免长时间 90° 侧卧压迫大转子；④使用软枕、海绵垫、气垫床等减压装置，保持床单位平整、干燥、无碎屑；⑤除非病情需要，床头抬高角度不宜过大，以减少骶尾部剪切力；⑥翻身前后观察受压部位皮肤情况，发现异常及时报告并处理。\n（3）皮肤护理与营养支持：①失禁后及时用温水和柔软清洁用品清洁皮肤，轻轻拍干，必要时使用皮肤保护剂，避免用力擦洗和长时间潮湿刺激；②保持皮肤清洁干燥，及时更换污染的床单、衣裤和护理垫；③避免在发红或受压部位用力按摩，观察皮肤有无水疱、破损、渗液及感染征象；④与营养师、医生配合评估营养状况，在病情允许时给予高蛋白、高维生素、易消化的食物，保证足够能量和水分，必要时按医嘱进行营养支持；⑤做好交接班和记录，向患者及家属进行预防宣教。\n评分要点：第（1）问答出 3 个正确部位得 1 分；第（2）问答出定时翻身、避免拖拽、骨突减压等 3 点得 3 分，每点 1 分，意思相近即可；第（3）问答出失禁后及时清洁和保护皮肤、保持干燥、营养支持等 2 点得 2 分。",
+      "explanation": "本题考查压力性损伤的好发部位、翻身与皮肤护理。压力性损伤是局部组织长期受压、摩擦、剪切力及潮湿等共同作用的结果，常见于骨突部位，骶尾部最典型。预防的关键是定时翻身、正确体位、减压装置、避免拖拽和保持皮肤干燥清洁；失禁患者要及时清洁和保护皮肤，但不能用力按摩发红部位。营养状况与组织修复密切相关，应在病情允许时保证蛋白质和维生素摄入。常见错误是认为“按摩发红皮肤有好处”、翻身时拖拽患者以及只处理皮肤而忽视营养和减压。",
+      "tags": [
+        "压力性损伤",
+        "翻身",
+        "皮肤护理",
+        "营养支持"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-06-03",
+      "sourceBank": "v2",
+      "pointId": "v2-nurse-internal-06",
+      "topic": "血液系统疾病护理与化疗护理",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "prompt": "患者，男，50岁，白血病接受化疗，出现恶心、食欲下降，复查血常规提示白细胞和血小板减少。请回答：\n（1）化疗期间恶心、食欲下降的饮食与口腔护理要点有哪些？\n（2）针对白细胞减少，应如何预防感染？\n（3）针对血小板减少，应如何预防出血？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食与口腔护理：①饮食宜清淡、易消化、少量多餐，选择患者喜欢的食物，避免油腻、辛辣、过甜和刺激性食物；②化疗前不宜过饱，化疗后根据反应调整进食时间；③保证足够的水分和营养，必要时按医嘱给予止吐、营养支持；④保持口腔清洁，进食前后漱口，使用软毛牙刷，观察口腔黏膜有无充血、糜烂、溃疡；⑤恶心明显时可深呼吸、听音乐转移注意力，保持病室空气清新，及时清理呕吐物，记录呕吐次数和量；⑥进食后避免立即平卧，防止反流。\n（2）预防感染：①评估感染风险，必要时遵医嘱实施保护性隔离，减少探视人数和次数；②保持病室清洁、定期通风和消毒，探视者注意手卫生、戴口罩；③医护人员严格执行手卫生和无菌操作；④指导患者注意个人卫生，勤洗手、戴口罩，避免去人多拥挤场所；⑤做好口腔、皮肤、会阴和肛周护理，保持皮肤清洁干燥，避免抓挠和破损；⑥监测体温及感染征象，如发热、咽痛、咳嗽、口腔溃疡、肛周疼痛等，及时报告医生；⑦必要时遵医嘱使用升白细胞药物或抗感染治疗，注意观察反应。\n（3）预防出血：①血小板明显减少时，指导患者卧床休息，减少活动，避免碰撞、跌倒和剧烈运动；②使用软毛牙刷刷牙，不用牙签、不剔牙，避免用力擤鼻、抠鼻；③避免抓挠皮肤，修剪指甲，不用剃须刀片，必要时使用电动剃须刀；④避免进食坚硬、带刺、过烫食物，防止口腔和消化道出血；⑤保持大便通畅，避免用力排便，必要时遵医嘱使用缓泻剂；⑥避免不必要的有创操作，必要的穿刺后延长按压时间；⑦观察皮肤瘀点瘀斑、牙龈出血、鼻出血、黑便、血尿、头痛呕吐等，出现异常及时报告；⑧必要时遵医嘱输注血小板等血液制品。\n评分要点：第（1）问答出少量多餐清淡饮食、保持口腔清洁、观察口腔黏膜中的 3 点得 2 分；第（2）问答出保护性隔离、手卫生、戴口罩、避免去人多场所、监测体温中的 3 点得 2 分；第（3）问答出软毛牙刷、避免碰撞和抓挠、避免坚硬带刺食物、观察出血征象中的 3 点得 2 分，意思相近即可。",
+      "explanation": "本题考查化疗患者的饮食、口腔护理及骨髓抑制的防护。化疗常引起恶心、呕吐、食欲下降和口腔黏膜炎，应少量多餐、清淡易消化、保持口腔清洁，必要时遵医嘱止吐和营养支持。骨髓抑制时白细胞减少易感染、血小板减少易出血，护理重点是保护性隔离、手卫生、个人卫生和体温监测，以及减少碰撞、使用软毛牙刷、避免坚硬食物和用力排便等出血预防措施。常见错误是让白细胞减少的患者去人多场所、发热自行吃退热药、血小板减少时仍用硬毛牙刷或用力挖鼻。",
+      "tags": [
+        "血液系统",
+        "化疗护理",
+        "骨髓抑制",
+        "感染预防",
+        "出血预防"
+      ],
+      "source": "原创"
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-lang-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-lang-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-lang-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-v2-nurse-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-v2-nurse-internal-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-v2-nurse-surgical-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-v2-nurse-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-v2-nurse-internal-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-v2-nurse-surgical-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-nurse-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-nurse-internal-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-nurse-surgical-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-nurse-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-nurse-internal-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-nurse-surgical-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-nurse-basic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-nurse-internal-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-nurse-surgical-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-nurse-basic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-nurse-internal-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-nurse-surgical-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-v2-nurse-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-v2-nurse-surgical-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-v2-nurse-internal-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-nurse-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-nurse-surgical-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-nurse-internal-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-nurse-basic-05-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-nurse-internal-06-04",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-v2-nurse-basic-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）护理程序包括护理评估、护理诊断、护理计划、护理实施和护理评价五个步骤。\n（2）沟通原则与技巧（答出任意 3 点即可）：①尊重患者，态度真诚，称呼恰当；②耐心倾听，不随意打断，适当点头或回应；③使用通俗易懂的语言，避免过多专业术语，语速适中；④表达同理心，理解患者的感受，不指责、不评判；⑤注意非语言沟通，如眼神、表情、姿态和适当距离；⑥保护患者隐私，涉及敏感信息时注意环境和保密；⑦必要时通过开放式提问引导患者表达，并核对信息、确认理解。\n（3）患者沉默时，护士可先保持安静并给予陪伴，不急于追问；观察患者的表情和情绪，用温和、开放式的话语鼓励其表达，如“您愿意说说现在的感受吗？”；若患者暂时不愿交谈，可告知会稍后再来，尊重其意愿，并将情况记录、交接。\n评分要点：第（1）问五个步骤齐全、顺序正确得 2 分；第（2）问答出 3 点合理原则或技巧，每点 1 分，共 3 分，意思相近即可；第（3）问答出尊重、陪伴、耐心沟通、不强迫等处理得 1 分。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-v2-nurse-internal-02-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）休息与体位：根据心功能状态安排休息和活动，急性期或症状明显时卧床休息，病情稳定后循序渐进地活动，避免劳累；呼吸困难时取半坐卧位或端坐位，使膈肌下降、减少回心血量、减轻呼吸困难；卧床期间协助翻身、活动下肢，预防压力性损伤和下肢深静脉血栓；保持病室安静、温暖，保证睡眠。\n（2）饮食与体液管理：①饮食宜低盐、低脂、清淡易消化，少量多餐，避免过饱、暴饮暴食；②限制钠盐摄入，具体量遵医嘱；③控制液体入量，必要时记录 24 小时出入量，遵医嘱限制饮水量；④戒烟限酒，避免浓茶、咖啡；⑤每日监测体重，观察水肿变化；⑥保持大便通畅，避免用力排便；⑦营养支持与电解质监测遵医嘱。\n（3）病情观察（答出任意 3 点即可）：①呼吸困难、咳嗽、咳痰（尤其粉红色泡沫痰）、夜间阵发性呼吸困难；②心率、心律、血压、脉搏、呼吸；③尿量及出入量、体重；④水肿的部位和程度、颈静脉怒张、肝大；⑤肺部啰音、皮肤温度、末梢循环；⑥意识状态、乏力、食欲；⑦用药后的反应及电解质情况；⑧有无心律失常等。\n评分要点：第（1）问答出半坐卧位、休息与活动安排得 2 分；第（2）问答出低盐饮食、控制液体入量、少量多餐中的 2 点得 2 分；第（3）问答出 3 个观察要点得 2 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-v2-nurse-basic-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）无菌技术操作原则（答出任意 4 条即可）：①操作前做好准备，环境清洁、光线充足，操作者修剪指甲、洗手、戴口罩帽子，必要时穿隔离衣、戴无菌手套；②明确无菌区与非无菌区，无菌物品与非无菌物品分开放置，无菌物品须存放于清洁干燥处并在有效期内使用；③操作时手臂保持在腰部以上，不可跨越无菌区，身体不可接触无菌物品；④无菌物品一经取出不得再放回原容器，无菌巾、无菌包等被浸湿或疑有污染时应视为污染，停止使用并更换；⑤取用无菌物品应使用无菌持物钳，一套无菌物品仅供一位患者使用；⑥操作中若手套破损、物品被污染，应立即更换或重新处理；⑦操作结束后及时整理用物，按医疗废物分类处理，并做好手卫生。\n（2）操作前应洗手或手消毒；操作后、脱去手套后应再次洗手或手消毒，遵循规范的手卫生方法，注意指尖、指缝、拇指和腕部等部位。\n（3）污染敷料属于感染性医疗废物，应放入黄色医疗废物袋中，不得随意丢弃在生活垃圾中；袋口按要求封扎、标识清楚，由专人按医疗废物管理规定集中收集处理。\n评分要点：第（1）问答出 4 条正确原则，每条 1 分，共 4 分，意思相近即可；第（2）问答出操作前后及脱手套后手卫生得 1 分；第（3）问准确判断感染性医疗废物并答出黄色医疗废物袋、规范封扎处理得 1 分。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-nurse-internal-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食原则：①在医生或营养师指导下，根据体重、活动量和病情确定总热量，控制体重；②合理分配碳水化合物、蛋白质和脂肪的比例，保证营养均衡；③定时定量、少量多餐，避免暴饮暴食和含糖高的食物；④增加膳食纤维，主食粗细搭配，多吃新鲜蔬菜；⑤限制钠盐摄入，戒烟限酒，少吃油腻、油炸食物；⑥如使用降糖药物，应按医嘱时间进餐，避免因进食不及时发生低血糖；⑦饮食方案应个体化，并定期评估调整。\n（2）运动注意：①在病情稳定、医生允许的情况下进行，以有氧运动为主，如步行、慢跑、太极拳等，循序渐进、量力而行；②一般宜在餐后 1 小时左右运动，避免空腹运动，防止低血糖；③运动时随身携带含糖食品和身份信息卡，最好有人陪同；④运动前检查足部，穿合脚、柔软、透气的鞋袜；⑤出现头晕、心悸、出汗、乏力等不适立即停止运动并处理；⑥血糖控制差、合并严重并发症或感染时，应暂停运动并咨询医生。\n（3）足部护理：①每天检查双足皮肤，包括趾缝、足底，观察有无红肿、破损、水疱、鸡眼等；②每日用温水洗脚，水温适宜，不宜过烫，洗后用柔软毛巾轻轻擦干，尤其注意趾缝；③皮肤干燥时可使用润肤霜，但趾缝间不涂抹；④穿合脚、柔软、透气的鞋袜，不赤脚行走，不穿拖鞋外出；⑤不自行修剪鸡眼、胼胝或使用刺激性药物，不用热水袋、电热毯直接暖脚，防止烫伤；⑥发现足部破损、感染、颜色改变等及时就医。\n评分要点：第（1）问答出控制总热量、定时定量、合理搭配、少食多餐中的 3 点得 2 分；第（2）问答出餐后运动、避免空腹、随身带糖、足部保护中的 2 点得 2 分；第（3）问答出每日检查双足、温水洗脚并擦干、穿合适鞋袜、不赤脚中的 2 点得 2 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-nurse-basic-05-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）好发部位：骶尾部、坐骨结节、股骨大转子、肩胛部、枕后、足跟、髂嵴、腓骨头、肘部等骨突处，其中骶尾部最常见。\n（2）翻身与体位管理：①根据病情和皮肤情况定时翻身，一般每 2 小时一次，必要时缩短间隔，并建立翻身记录；②翻身时避免拖、拉、拽和推，防止剪切力和摩擦力损伤皮肤；③侧卧位时可在两膝之间垫软枕，避免骨突部位直接受压，尽量采用 30° 左右侧卧位，避免长时间 90° 侧卧压迫大转子；④使用软枕、海绵垫、气垫床等减压装置，保持床单位平整、干燥、无碎屑；⑤除非病情需要，床头抬高角度不宜过大，以减少骶尾部剪切力；⑥翻身前后观察受压部位皮肤情况，发现异常及时报告并处理。\n（3）皮肤护理与营养支持：①失禁后及时用温水和柔软清洁用品清洁皮肤，轻轻拍干，必要时使用皮肤保护剂，避免用力擦洗和长时间潮湿刺激；②保持皮肤清洁干燥，及时更换污染的床单、衣裤和护理垫；③避免在发红或受压部位用力按摩，观察皮肤有无水疱、破损、渗液及感染征象；④与营养师、医生配合评估营养状况，在病情允许时给予高蛋白、高维生素、易消化的食物，保证足够能量和水分，必要时按医嘱进行营养支持；⑤做好交接班和记录，向患者及家属进行预防宣教。\n评分要点：第（1）问答出 3 个正确部位得 1 分；第（2）问答出定时翻身、避免拖拽、骨突减压等 3 点得 3 分，每点 1 分，意思相近即可；第（3）问答出失禁后及时清洁和保护皮肤、保持干燥、营养支持等 2 点得 2 分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-nurse-internal-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食与口腔护理：①饮食宜清淡、易消化、少量多餐，选择患者喜欢的食物，避免油腻、辛辣、过甜和刺激性食物；②化疗前不宜过饱，化疗后根据反应调整进食时间；③保证足够的水分和营养，必要时按医嘱给予止吐、营养支持；④保持口腔清洁，进食前后漱口，使用软毛牙刷，观察口腔黏膜有无充血、糜烂、溃疡；⑤恶心明显时可深呼吸、听音乐转移注意力，保持病室空气清新，及时清理呕吐物，记录呕吐次数和量；⑥进食后避免立即平卧，防止反流。\n（2）预防感染：①评估感染风险，必要时遵医嘱实施保护性隔离，减少探视人数和次数；②保持病室清洁、定期通风和消毒，探视者注意手卫生、戴口罩；③医护人员严格执行手卫生和无菌操作；④指导患者注意个人卫生，勤洗手、戴口罩，避免去人多拥挤场所；⑤做好口腔、皮肤、会阴和肛周护理，保持皮肤清洁干燥，避免抓挠和破损；⑥监测体温及感染征象，如发热、咽痛、咳嗽、口腔溃疡、肛周疼痛等，及时报告医生；⑦必要时遵医嘱使用升白细胞药物或抗感染治疗，注意观察反应。\n（3）预防出血：①血小板明显减少时，指导患者卧床休息，减少活动，避免碰撞、跌倒和剧烈运动；②使用软毛牙刷刷牙，不用牙签、不剔牙，避免用力擤鼻、抠鼻；③避免抓挠皮肤，修剪指甲，不用剃须刀片，必要时使用电动剃须刀；④避免进食坚硬、带刺、过烫食物，防止口腔和消化道出血；⑤保持大便通畅，避免用力排便，必要时遵医嘱使用缓泻剂；⑥避免不必要的有创操作，必要的穿刺后延长按压时间；⑦观察皮肤瘀点瘀斑、牙龈出血、鼻出血、黑便、血尿、头痛呕吐等，出现异常及时报告；⑧必要时遵医嘱输注血小板等血液制品。\n评分要点：第（1）问答出少量多餐清淡饮食、保持口腔清洁、观察口腔黏膜中的 3 点得 2 分；第（2）问答出保护性隔离、手卫生、戴口罩、避免去人多场所、监测体温中的 3 点得 2 分；第（3）问答出软毛牙刷、避免碰撞和抓挠、避免坚硬带刺食物、观察出血征象中的 3 点得 2 分，意思相近即可。"
+    }
+  ]
+}

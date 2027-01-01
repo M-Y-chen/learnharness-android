@@ -22,6 +22,10 @@ class ProTierTest {
             ProTier.accountUrl(supabase),
         )
         assertEquals(ProTier.baseUrl(supabase), ProTier.expectedBaseUrl(supabase))
+        assertEquals(
+            "https://proj.supabase.co/functions/v1/pro-llm/v1/tools/asr",
+            ProTier.asrUrl(" https://proj.supabase.co/ "),
+        )
         assertNull(ProTier.expectedBaseUrl("   "))
     }
 
@@ -50,7 +54,16 @@ class ProTierTest {
         assertEquals(ProTier.baseUrl(supabase), settings.baseUrl)
         assertEquals("deepseek-v4-pro", settings.model)
         assertEquals("", settings.apiKey)
+        assertEquals("", settings.deepseekAsrKey)
         assertEquals(1234L, settings.savedAt)
+        assertTrue(ProTier.isPro(settings))
+    }
+
+    @Test
+    fun `managed pro settings can carry user own deepseek asr key`() {
+        val settings = ProTier.settings(supabase, 1234L, deepseekAsrKey = "sk-asr-mine")
+        assertEquals("sk-asr-mine", settings.deepseekAsrKey)
+        assertEquals("", settings.apiKey)
         assertTrue(ProTier.isPro(settings))
     }
 }

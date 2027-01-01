@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-db",
+  "courseTitle": "数据库应用",
+  "pointId": "v2-soft-db-04",
+  "topic": "多表连接与子查询",
+  "chapterNo": 4,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-db-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "员工表与部门表通过部门编号关联。若要查询“有对应部门记录的员工”，即只返回两表连接条件能够匹配上的记录，应使用的连接是（　）。",
+      "options": [
+        {"id": "A", "text": "`LEFT JOIN`"},
+        {"id": "B", "text": "`RIGHT JOIN`"},
+        {"id": "C", "text": "`FULL JOIN`"},
+        {"id": "D", "text": "`INNER JOIN`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。`INNER JOIN`（内连接）只返回两表连接条件匹配成功的行，正好满足“只返回匹配记录”的要求。A 的 `LEFT JOIN` 会保留左表全部行，左表中没有匹配的行也会出现（右表列为 NULL）；B 的 `RIGHT JOIN` 会保留右表全部行；C 的 `FULL JOIN` 会保留两表所有未匹配的行。",
+      "tags": ["SQL", "INNER JOIN", "多表连接"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "部门表 dept(dept_id, dept_name) 有 3 条记录：技术部（dept_id=1）、市场部（dept_id=2）、行政部（dept_id=3），部门名称互不相同。员工表 emp(emp_id, emp_name, dept_id) 有 3 条记录：小张（dept_id=1）、小李（dept_id=1）、小王（dept_id=2）。执行 `SELECT d.dept_name, COUNT(e.emp_id) AS cnt FROM dept d LEFT JOIN emp e ON d.dept_id = e.dept_id GROUP BY d.dept_name;` 后，查询结果是（　）。",
+      "options": [
+        {"id": "A", "text": "技术部 2、市场部 1（共 2 行）"},
+        {"id": "B", "text": "技术部 2、市场部 1、行政部 NULL（共 3 行）"},
+        {"id": "C", "text": "技术部 2、市场部 1、行政部 0（共 3 行）"},
+        {"id": "D", "text": "技术部 2、市场部 1、行政部 1（共 3 行）"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。`dept` 是左表，`LEFT JOIN` 会保留左表全部 3 个部门；技术部匹配到小张、小李 2 名员工，`COUNT(e.emp_id)` 得 2；市场部匹配到小王，得 1；行政部没有匹配员工，连接后 `e.emp_id` 为 NULL，`COUNT(e.emp_id)` 忽略 NULL，结果为 0。因此结果共 3 行。A 错误：漏掉了没有匹配员工的行政部，相当于内连接的结果；B 错误：`COUNT` 对没有非空值的组返回 0，而不是 NULL；D 错误：行政部没有匹配员工，只有 `COUNT(*)` 才会把左连接产生的那一行计为 1。",
+      "tags": ["SQL", "LEFT JOIN", "COUNT", "GROUP BY"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "学生表 students(student_id, student_name, class_name)，成绩表 scores(student_id, course, score)。其中 student_id 非空且唯一，成绩表中的 student_id 不允许为空，一名学生可以选多门课程。请回答：\n（1）查询“软件1班”所有学生的姓名、课程和成绩，要求尚未选课的学生也显示（课程和成绩为空），应使用哪种连接？写出 SQL。\n（2）查询没有任何选课记录的学生姓名，写出一种使用子查询的 SQL。\n（3）查询成绩高于成绩表平均分的选课记录（显示 student_id、course、score），写出 SQL。\n（4）若把第（1）问中的连接改为 `INNER JOIN`，查询结果会有什么变化？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）应使用左外连接 `LEFT JOIN`，以 students 表为左表。SQL 示例：`SELECT s.student_name, c.course, c.score FROM students s LEFT JOIN scores c ON s.student_id = c.student_id WHERE s.class_name = '软件1班';`。这样“软件1班”中尚未选课的学生也会保留，其课程和成绩显示为 NULL。\n（2）`SELECT student_name FROM students WHERE student_id NOT IN (SELECT student_id FROM scores);`（也可用 `NOT EXISTS` 的相关子查询实现）。由于 scores.student_id 不允许为空，`NOT IN` 不会因 NULL 产生意外结果。\n（3）`SELECT student_id, course, score FROM scores WHERE score > (SELECT AVG(score) FROM scores);`。先由子查询算出全部成绩的平均分，再让每一行的成绩与它比较。\n（4）改为 `INNER JOIN` 后，只返回在 scores 表中有选课记录的学生；尚未选课的“软件1班”学生将不会出现在结果中，查询结果行数可能减少。\n评分要点：第(1)问答出 `LEFT JOIN` 并写出以学生表为左表的连接条件得 2 分；第(2)问写出 `NOT IN` 或 `NOT EXISTS` 子查询得 1 分；第(3)问写出 `AVG(score)` 子查询并正确比较得 2 分；第(4)问答出未选课学生不再显示、只保留匹配记录得 1 分。等价写法、别名与大小写不影响评分。",
+      "explanation": "本题考查多表连接与子查询。左外连接保留左表全部行，适合“显示全部学生及其选课情况”这类需求；内连接只保留匹配行。子查询可以返回单值供外层比较，也可以返回一列供 `IN`、`NOT IN` 使用。常见错误包括把 `LEFT JOIN` 写成 `INNER JOIN` 导致未选课学生丢失、在子查询中把 `AVG(score)` 与单行比较时写错位置，以及把 `NOT IN` 写成 `IN` 得到相反结果。",
+      "tags": ["SQL", "LEFT JOIN", "子查询", "NOT IN", "AVG"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "某开发人员在编写涉及 `scores` 表的关联查询与子查询时，对 `JOIN` 与 `EXISTS` 的用法提出了如下说法。其中正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`LEFT JOIN` 只返回左表中能与右表匹配的记录，左表中没有匹配的行会被丢弃。"},
+        {"id": "B", "text": "`INNER JOIN` 只返回两表连接条件匹配成功的行；若两表是多对多关系，结果行数可能多于任一表的行数。"},
+        {"id": "C", "text": "子查询可以出现在 `WHERE` 等位置；`WHERE score > (SELECT AVG(score) FROM scores)` 中的子查询先返回一个平均值，再与每一行比较。"},
+        {"id": "D", "text": "使用 `EXISTS` 判断是否存在满足条件的关联记录时，通常只要找到第一条匹配记录即可停止扫描，因此适合做存在性判断。"}
+      ],
+      "answer": ["B", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。B 正确：内连接只保留匹配行，多对多关系会按匹配组合展开，结果行数可能超过任一原表。C 正确：该子查询返回单一平均值，外层 `WHERE` 逐行比较，属于常见的不相关子查询用法。D 正确：`EXISTS` 只关心子查询是否存在结果行，找到第一条匹配记录后通常无需继续扫描，适合存在性判断。A 错误：`LEFT JOIN` 会保留左表全部行，左表没有匹配的行也会返回，只是右表对应列为 NULL，并不会被丢弃。",
+      "tags": ["SQL", "JOIN", "子查询", "EXISTS"],
+      "source": "原创"
+    }
+  ]
+}

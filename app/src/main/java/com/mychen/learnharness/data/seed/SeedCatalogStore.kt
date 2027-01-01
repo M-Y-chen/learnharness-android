@@ -70,7 +70,7 @@ class SeedCatalogStore(
         if (meta.version <= currentVersion) return null
         val stagesText = get("$base/seed_stages?select=id,title,description,sort_order&order=sort_order.asc") ?: return null
         val clustersText = get("$base/seed_clusters?select=id,stage_id,title,category,color,sort_order&order=sort_order.asc") ?: return null
-        val pointsText = get("$base/seed_points?select=id,cluster_id,card_id,title,summary,aliases,related_point_ids,level,recommended,sort_order&order=sort_order.asc") ?: return null
+        val pointsText = get("$base/seed_points?select=id,cluster_id,card_id,title,summary,aliases,related_point_ids,constellation_name,level,recommended,sort_order&order=sort_order.asc") ?: return null
         val cardsText = get("$base/seed_cards?select=id,title,summary,body,category,level,tags,art,read_minutes,subject_label,seed_cluster_id") ?: return null
         val stages = json.decodeFromString<List<RemoteStage>>(stagesText)
             .map { SeedStage(it.id, it.title, it.description, it.sortOrder) }
@@ -87,6 +87,7 @@ class SeedCatalogStore(
             SeedPoint(
                 id = row.id, clusterId = row.clusterId, cardId = row.cardId, title = row.title, summary = row.summary,
                 aliases = row.aliases, relatedPointIds = row.relatedPointIds,
+                constellationName = row.constellationName,
                 level = parseLevel(row.level), recommended = row.recommended, sortOrder = row.sortOrder,
             )
         }
@@ -164,6 +165,7 @@ class SeedCatalogStore(
         val summary: String,
         val aliases: List<String> = emptyList(),
         @SerialName("related_point_ids") val relatedPointIds: List<String> = emptyList(),
+        @SerialName("constellation_name") val constellationName: String = "",
         val level: String = "basic",
         val recommended: Boolean = false,
         @SerialName("sort_order") val sortOrder: Int = 0,

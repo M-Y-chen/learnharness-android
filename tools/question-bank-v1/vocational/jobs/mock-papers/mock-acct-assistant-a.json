@@ -1,0 +1,2056 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-acct-assistant-a",
+  "title": "会计助理岗位笔试模拟卷（A卷）",
+  "jobId": "job-acct-assistant",
+  "jobTitle": "会计助理",
+  "familyId": "fam-finance",
+  "familyTitle": "财经与税务",
+  "directionId": "acct",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "将下列句子组成一段语意连贯的文字，排序最恰当的一项是（　）。\n①一旦发现异常，员工要拍照并上传系统，同时通知班组长。\n②这套流程让隐患从发现到处置都有据可查。\n③巡检前，员工先领取当天的检查清单。\n④随后，他按清单逐项检查设备运行状况。\n⑤检查完成后，他还要在系统中确认本次巡检记录。",
+      "options": [
+        {
+          "id": "A",
+          "text": "③④①⑤②"
+        },
+        {
+          "id": "B",
+          "text": "③①④⑤②"
+        },
+        {
+          "id": "C",
+          "text": "④③①⑤②"
+        },
+        {
+          "id": "D",
+          "text": "③④⑤①②"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。③以“巡检前”领清单开头，④用“随后”承接“按清单逐项检查”，①“一旦发现异常”发生在检查过程中，⑤“检查完成后”承接检查结束并作记录确认，②“这套流程”总括说明意义，放在末尾。B 项把“发现异常”放在“按清单检查”之前，时序不合；C 项开头“按清单检查”缺少领清单的前提；D 项把“检查完成后确认记录”放在“发现异常”之前，逻辑顺序不当。",
+      "tags": [
+        "语句排序",
+        "时间顺序",
+        "指代词"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "某部门要告知全体员工下周五下午进行消防演练，要求各岗位提前安排好工作并按时参加。下列文种中最适合使用的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示"
+        },
+        {
+          "id": "B",
+          "text": "报告"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。通知适用于发布、传达要求下级机关或有关单位、人员执行或周知的事项；告知全体员工演练安排并提出参加要求，应使用通知。A 项“请示”用于向上级请求指示或批准；B 项“报告”用于向上级汇报工作、反映情况；D 项“会议纪要”用于记载会议主要情况和议定事项，均不符合此处“告知并布置事项”的用途。",
+      "tags": [
+        "应用文",
+        "文种",
+        "通知"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "某门店 3 月营业额为 48.6 万元，4 月营业额比 3 月增长 12.5%。4 月营业额约为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "53.5"
+        },
+        {
+          "id": "B",
+          "text": "54.7"
+        },
+        {
+          "id": "C",
+          "text": "55.8"
+        },
+        {
+          "id": "D",
+          "text": "57.2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。12.5% = 1/8，4 月营业额 = 48.6 × (1 + 1/8) = 48.6 + 6.075 = 54.675 ≈ 54.7（万元）。A 项 53.5 接近把 12.5% 误当作 10% 的结果（48.6 × 1.1 = 53.46）；C 项 55.8、D 项 57.2 均高于正确值，相当于把增长率误算为约 14.8% 和 17.7%，不符合题意。",
+      "tags": [
+        "百分数",
+        "估算",
+        "拆分"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-assistant-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "某企业会计助理根据经审核的原始凭证填制记账凭证。关于记账凭证的填制，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "可根据未经审核的原始凭证填制记账凭证，以加快月末结账进度"
+        },
+        {
+          "id": "B",
+          "text": "为节省时间，可将不同经济业务合并填制在一张记账凭证上，不必逐笔反映"
+        },
+        {
+          "id": "C",
+          "text": "记账凭证的摘要可以根据习惯省略，附件张数也不必注明"
+        },
+        {
+          "id": "D",
+          "text": "记账凭证应根据审核无误的原始凭证填制，内容完整、摘要清楚，并注明所附原始凭证张数"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。记账凭证应根据审核无误的原始凭证填制，做到内容完整、摘要清楚、科目正确，并注明附件张数，便于核对和保管。A 项未经审核的原始凭证不能作为填制依据；B 项记账凭证应按经济业务逐笔或按汇总规则填制，不能把无关业务随意合并；C 项摘要和附件张数是记账凭证的重要栏目，不能省略。",
+      "tags": [
+        "会计助理",
+        "记账凭证",
+        "填制依据"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-assistant-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理收到银行收款回单：公司收到股东投入的货币资金 200 000 元，已存入公司银行账户（不考虑其他因素）。该业务应借记的会计科目是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "银行存款"
+        },
+        {
+          "id": "B",
+          "text": "实收资本"
+        },
+        {
+          "id": "C",
+          "text": "主营业务收入"
+        },
+        {
+          "id": "D",
+          "text": "应收账款"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。收到股东投入货币资金并存入银行，使银行存款增加，应借记“银行存款”，贷记“实收资本”。B 项实收资本属于所有者权益，应在贷方反映增加；C 项主营业务收入核算日常销售商品或提供劳务取得的收入，股东投资不属于收入；D 项应收账款核算应向客户收取的款项，均不符合题意。",
+      "tags": [
+        "会计助理",
+        "实收资本",
+        "会计分录"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-assistant-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在登记明细分类账时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发现账簿记录有误时，可用铅笔修改或在原数字上涂改后继续使用"
+        },
+        {
+          "id": "B",
+          "text": "账簿记录发生错误时，不得刮擦、挖补、涂改，应按规定的错账更正方法更正，并保持账簿整洁"
+        },
+        {
+          "id": "C",
+          "text": "登记账簿时可用圆珠笔书写，只要字迹清楚即可"
+        },
+        {
+          "id": "D",
+          "text": "某页记错较多时，可直接撕去该页重新登记"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。账簿记录发生错误，应按划线更正法、红字更正法或补充登记法等规定方法更正，不得刮擦、挖补、涂改，也不得撕页。A 项铅笔修改、涂改容易造成账目不清；C 项登记账簿应使用蓝黑墨水或碳素墨水书写，不能用圆珠笔；D 项撕页会破坏账簿的连续性和完整性。",
+      "tags": [
+        "会计助理",
+        "账簿登记",
+        "错账更正"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-assistant-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理协助开具销售发票。关于发票开具，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "应客户要求，可把实际销售的原材料开具为“办公用品”，方便客户报销"
+        },
+        {
+          "id": "B",
+          "text": "为提高开票效率，可先按客户提供的金额开具发票，待实际发货后再多退少补"
+        },
+        {
+          "id": "C",
+          "text": "应按照实际发生的销售业务如实开具发票，项目名称、数量、金额等填写完整准确"
+        },
+        {
+          "id": "D",
+          "text": "发票开具后如发现购买方信息有误，可由开票人直接在发票上涂改并加盖印章"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。发票应按实际发生的经营业务如实开具，项目名称、数量、金额等应完整准确。A 项变更品名开票属于不实开票；B 项先按客户提供的金额开票再事后调整，容易造成票货不符；D 项发票不得涂改，信息有误应按规定作废或开具红字发票后重新开具。",
+      "tags": [
+        "会计助理",
+        "发票开具",
+        "如实开票"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-assistant-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在财务软件中录入一张记账凭证并保存后，发现会计科目用错，该凭证尚未审核。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请出纳员直接在软件数据库中修改，避免留下修改痕迹"
+        },
+        {
+          "id": "B",
+          "text": "在原凭证上直接涂抹改科目，并在旁边注明修改人即可"
+        },
+        {
+          "id": "C",
+          "text": "删除整个账套重新建账，以保证数据干净"
+        },
+        {
+          "id": "D",
+          "text": "由制单人在软件中对尚未审核的凭证进行修改或作废后重新录入，保留操作痕迹，再提交审核人审核"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。财务软件中已保存但尚未审核的凭证，可由制单人修改或作废后重新录入，系统保留操作痕迹，修改完成后交审核人审核。A 项擅自修改数据库会破坏数据安全；B 项在凭证上涂抹改科目不符合会计凭证更正要求；C 项删除账套会造成整套数据丢失，处理过度。",
+      "tags": [
+        "会计助理",
+        "财务软件",
+        "凭证修改"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-assistant-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在整理报销和入账资料时，下列属于外来原始凭证的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "供货方开具的增值税专用发票"
+        },
+        {
+          "id": "B",
+          "text": "生产车间填写的领料单"
+        },
+        {
+          "id": "C",
+          "text": "企业自行编制的工资费用分配表"
+        },
+        {
+          "id": "D",
+          "text": "企业自行编制的固定资产折旧计算表"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。外来原始凭证是在经济业务发生或完成时从其他单位或个人直接取得的凭证，供货方开具的增值税专用发票属于外来原始凭证。B、C、D 项均由本单位内部填制或编制，属于自制原始凭证，不是外来原始凭证。",
+      "tags": [
+        "会计助理",
+        "外来原始凭证",
+        "凭证分类"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-01",
+      "topic": "会计概念、职能与基本假设",
+      "prompt": "会计的基本职能是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核算（反映）和监督（控制）"
+        },
+        {
+          "id": "B",
+          "text": "预测经济前景和参与经济决策"
+        },
+        {
+          "id": "C",
+          "text": "编制预算和组织资金调度"
+        },
+        {
+          "id": "D",
+          "text": "开展内部审计和外部审计"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。会计的基本职能包括核算（反映）和监督（控制）：核算是对经济业务进行确认、计量、记录和报告，监督是对经济活动及其会计核算的合法性、合理性进行审查。B 的预测经济前景、参与经济决策属于会计拓展职能；C 的预算编制、资金调度属于财务管理等管理活动的职能，不是会计的基本职能；D 审计与会计紧密相关，但审计是独立的经济监督活动，不属于会计的基本职能。",
+      "tags": [
+        "会计职能",
+        "核算",
+        "监督"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "企业现金清查中发现现金短缺，经查明属于无法查明原因的部分，报经批准后应计入（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "管理费用"
+        },
+        {
+          "id": "B",
+          "text": "营业外支出"
+        },
+        {
+          "id": "C",
+          "text": "财务费用"
+        },
+        {
+          "id": "D",
+          "text": "其他应收款"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。现金清查中发现现金短缺，属于应由责任人赔偿或保险公司赔偿的部分，记入“其他应收款”；属于无法查明原因的现金短缺，报经批准后计入“管理费用”。现金溢余中无法查明原因的，计入“营业外收入”。B 营业外支出一般用于核算与日常活动无直接关系的损失，如自然灾害造成的损失等；C 财务费用核算利息、手续费等筹资费用；D 其他应收款用于应收的赔偿、罚款等，均不符合本题无法查明原因现金短缺的处理。",
+      "tags": [
+        "货币资金",
+        "现金清查",
+        "库存现金"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-01",
+      "topic": "税收基础与发票管理",
+      "prompt": "税收的三个基本特征通常是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "强制性、无偿性、固定性"
+        },
+        {
+          "id": "B",
+          "text": "自愿性、有偿性、灵活性"
+        },
+        {
+          "id": "C",
+          "text": "强制性、有偿性、临时性"
+        },
+        {
+          "id": "D",
+          "text": "自愿性、无偿性、固定性"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。税收是国家凭借政治权力，按照法律规定强制、无偿地取得财政收入的形式，具有强制性、无偿性和固定性三个基本特征。B、D 中的“自愿性”“有偿性”“灵活性”均不符合税收的基本特征；C 中的“有偿性”“临时性”也不正确，税收不是等价交换，也不是临时性征收。",
+      "tags": [
+        "税收基础",
+        "税收特征"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-02",
+      "topic": "会计要素与会计等式",
+      "prompt": "下列项目中，属于企业资产的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "应付职工薪酬"
+        },
+        {
+          "id": "B",
+          "text": "实收资本"
+        },
+        {
+          "id": "C",
+          "text": "应收账款"
+        },
+        {
+          "id": "D",
+          "text": "主营业务收入"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。资产是企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。应收账款是企业因销售商品或提供劳务等应收取的款项，属于资产。A 应付职工薪酬是企业应支付给职工的薪酬，属于负债；B 实收资本是投资者投入企业的资本，属于所有者权益；D 主营业务收入是企业日常经营活动实现的收入，属于损益类项目，不是资产。",
+      "tags": [
+        "会计要素",
+        "资产"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-02",
+      "topic": "存货核算",
+      "prompt": "下列各项中，一般不应计入外购存货采购成本的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "买价"
+        },
+        {
+          "id": "B",
+          "text": "运输途中的合理损耗"
+        },
+        {
+          "id": "C",
+          "text": "存货入库后的仓储费用"
+        },
+        {
+          "id": "D",
+          "text": "入库前的挑选整理费"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。外购存货的采购成本一般包括购买价款、相关税费、运输费、装卸费、保险费以及其他可归属于存货采购成本的费用，运输途中的合理损耗和入库前的挑选整理费通常可以计入采购成本。存货入库后的仓储费用，一般应在发生时计入当期损益（管理费用），不计入存货采购成本。因此 C 符合题意；A、B、D 一般应计入外购存货采购成本。",
+      "tags": [
+        "存货",
+        "采购成本"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-02",
+      "topic": "增值税基础与计算",
+      "prompt": "下列各项中，属于增值税征税范围的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "单位聘用的员工为本单位提供取得工资的服务"
+        },
+        {
+          "id": "B",
+          "text": "企业取得的财政拨款"
+        },
+        {
+          "id": "C",
+          "text": "企业销售自产货物"
+        },
+        {
+          "id": "D",
+          "text": "个人取得的银行存款利息"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。增值税是对在境内销售货物、服务、无形资产、不动产以及进口货物的单位和个人征收的流转税。企业销售自产货物属于销售货物，应征收增值税，C 正确。A 错误：单位或个体工商户聘用的员工为本单位或雇主提供取得工资的服务，不属于增值税征税范围；B 错误：企业取得的财政拨款一般不属于增值税征税范围；D 错误：个人取得的银行存款利息不征收增值税。",
+      "tags": [
+        "增值税",
+        "征税范围"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-03",
+      "topic": "会计科目与借贷记账法",
+      "prompt": "按照借贷记账法的记账规则，下列各项中，应记入账户借方的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "资产的减少"
+        },
+        {
+          "id": "B",
+          "text": "资产的增加"
+        },
+        {
+          "id": "C",
+          "text": "负债的增加"
+        },
+        {
+          "id": "D",
+          "text": "所有者权益的增加"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。借贷记账法下，资产类账户借方登记增加额、贷方登记减少额；负债类、所有者权益类账户一般贷方登记增加额、借方登记减少额。因此资产的增加应记入借方，B 正确；A 资产的减少应记入贷方，C 负债的增加、D 所有者权益的增加均应记入贷方，均不正确。费用类账户借方登记增加额、收入类账户贷方登记增加额，也可以帮助理解借贷方向取决于账户的经济性质。",
+      "tags": [
+        "借贷记账法",
+        "账户结构"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "企业购入的下列资产中，通常应作为固定资产核算的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "库存商品"
+        },
+        {
+          "id": "B",
+          "text": "生产车间使用的机器设备"
+        },
+        {
+          "id": "C",
+          "text": "专利权"
+        },
+        {
+          "id": "D",
+          "text": "原材料"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。固定资产是指为生产商品、提供劳务、出租或经营管理而持有的、使用寿命超过一个会计年度的有形资产。生产车间使用的机器设备在使用过程中保持原有实物形态，供企业生产经营长期使用，通常作为固定资产核算。A 库存商品、D 原材料属于存货；C 专利权没有实物形态，属于无形资产。",
+      "tags": [
+        "固定资产",
+        "资产分类"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "下列各项中，属于消费税应税消费品的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "食用植物油"
+        },
+        {
+          "id": "B",
+          "text": "白酒"
+        },
+        {
+          "id": "C",
+          "text": "图书"
+        },
+        {
+          "id": "D",
+          "text": "自来水"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。消费税是对特定消费品和消费行为征收的一种流转税，白酒属于消费税应税消费品，应按规定缴纳消费税。A 食用植物油、C 图书、D 自来水均不属于消费税应税消费品，不征收消费税。",
+      "tags": [
+        "消费税",
+        "应税消费品"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-04",
+      "topic": "原始凭证与记账凭证",
+      "prompt": "下列各项中，属于原始凭证的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "收款凭证"
+        },
+        {
+          "id": "B",
+          "text": "付款凭证"
+        },
+        {
+          "id": "C",
+          "text": "转账凭证"
+        },
+        {
+          "id": "D",
+          "text": "购货发票"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。原始凭证是在经济业务发生时取得或填制的，用以记录和证明经济业务发生或完成情况的原始凭据，购货发票属于外来原始凭证。A 收款凭证、B 付款凭证、C 转账凭证都是根据审核无误的原始凭证编制的记账凭证，属于记账凭证而非原始凭证。",
+      "tags": [
+        "原始凭证",
+        "记账凭证",
+        "发票"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-04",
+      "topic": "负债核算",
+      "prompt": "下列各项中，属于流动负债的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "长期借款"
+        },
+        {
+          "id": "B",
+          "text": "应付债券"
+        },
+        {
+          "id": "C",
+          "text": "长期应付款"
+        },
+        {
+          "id": "D",
+          "text": "应付职工薪酬"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。流动负债是指预计在一个正常营业周期中清偿、或者主要为交易目的而持有、或者自资产负债表日起一年内（含一年）到期应予以清偿、或者企业无权自主地将清偿推迟至资产负债表日后一年以上的负债。应付职工薪酬是企业应付给职工的薪酬，通常应在一年内支付，属于流动负债。A 长期借款、B 应付债券、C 长期应付款均属于非流动负债。",
+      "tags": [
+        "负债",
+        "流动负债",
+        "应付职工薪酬"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-04",
+      "topic": "企业所得税基础",
+      "prompt": "下列各项中，属于企业所得税纳税人的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "个人独资企业"
+        },
+        {
+          "id": "B",
+          "text": "合伙企业"
+        },
+        {
+          "id": "C",
+          "text": "个体工商户"
+        },
+        {
+          "id": "D",
+          "text": "有限责任公司"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。企业所得税的纳税人是在中华人民共和国境内，企业和其他取得收入的组织，包括各类有限责任公司、股份有限公司、国有企业、外商投资企业等。个人独资企业、合伙企业以及个体工商户不缴纳企业所得税，其投资者的生产经营所得和其他所得，按规定缴纳个人所得税。因此 A、B、C 不属于企业所得税纳税人，D 正确。",
+      "tags": [
+        "企业所得税",
+        "纳税人"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理协助编制记账凭证，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "依据审核无误的原始凭证填制，做到内容完整、摘要清楚、会计科目使用正确"
+        },
+        {
+          "id": "B",
+          "text": "为便于日后更正，记账凭证填制后无需审核即可直接登记账簿"
+        },
+        {
+          "id": "C",
+          "text": "记账凭证应连续编号，一笔经济业务涉及多张记账凭证的，可采用分数编号法"
+        },
+        {
+          "id": "D",
+          "text": "对不真实、不合法的原始凭证不予受理，并向单位负责人报告"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 项是记账凭证填制的基本要求；C 项连续编号便于查考，分数编号法可保持编号连续；D 项对不真实、不合法凭证不予受理并报告，是会计监督的要求。B 项记账凭证需经审核后才能登记账簿，未经审核直接入账容易把错误带入账簿，故错误。",
+      "tags": [
+        "会计助理",
+        "记账凭证",
+        "凭证审核"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在审核报销发票等原始凭证时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发票购买方名称可以填写为个人或使用简写，便于报销即可"
+        },
+        {
+          "id": "B",
+          "text": "核对发票的购买方名称、纳税人识别号、货物或服务名称、金额、税率等与实际业务是否一致"
+        },
+        {
+          "id": "C",
+          "text": "对不真实、不合法的原始凭证不予受理；对记载不准确、不完整的，予以退回并要求更正、补充"
+        },
+        {
+          "id": "D",
+          "text": "发票金额有误的，由经办人自行涂改并在涂改处签字后即可入账"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 项核对发票要素与业务一致性，是防范不实发票的关键；C 项区分不真实、不合法与记载不准确、不完整两类情形分别处理，符合原始凭证审核要求。A 项购买方名称应按规定填写真实、完整的信息，不能随意简写为个人；D 项发票金额不得自行涂改，应由开票方按规定重新开具。",
+      "tags": [
+        "会计助理",
+        "原始凭证审核",
+        "发票管理"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在登记明细账、核对账实和处理错账时遇到下列情形。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "结账后发现上月漏记一笔办公费，会计助理直接在已结账月份的账簿空白处用铅笔补记，未作任何说明"
+        },
+        {
+          "id": "B",
+          "text": "会计助理登记明细账时误翻过一页形成隔页，遂将该空白页划线注销，注明“此页空白”并签章，没有撕去该页"
+        },
+        {
+          "id": "C",
+          "text": "会计助理发现库存商品明细账余额与仓库实物数不一致，先查明原因并报告，按批准后的处理意见调整，未自行任意调账"
+        },
+        {
+          "id": "D",
+          "text": "会计助理发现本月一张已入账记账凭证的金额少记 800 元，按补充登记法编制蓝字凭证补记 800 元，注明补记原因并登记入账"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 项对隔页划线注销并注明、签章，保持账簿完整连续；C 项账实不符先查明原因、报告并按批准意见处理，不任意调账；D 项已入账凭证金额少记，按补充登记法补记差额并说明原因，符合更正要求。A 项结账后发现漏记应按规定编制调整凭证或补记并说明，不能用铅笔在已结账账簿上随意补记，故 A 错误。",
+      "tags": [
+        "会计助理",
+        "明细账",
+        "账实不符",
+        "补充登记法",
+        "错账更正"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-01",
+      "topic": "会计概念、职能与基本假设",
+      "prompt": "关于会计基本假设，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "会计主体明确了会计确认、计量和报告的空间范围"
+        },
+        {
+          "id": "B",
+          "text": "持续经营假设使企业可以按既定用途使用资产，并按预计使用年限分摊相关成本"
+        },
+        {
+          "id": "C",
+          "text": "会计分期假设意味着企业可以自行决定会计年度的起止日期，无需遵守统一规定"
+        },
+        {
+          "id": "D",
+          "text": "货币计量假设要求企业的所有经济业务都只能以人民币现金收付作为记录依据"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。会计主体假设界定了会计核算的空间范围，要求将本企业与其他单位、所有者个人区分开，A 正确；持续经营假设假定企业在可预见的未来会持续经营下去，因而企业可以按既定用途使用资产、按预计使用年限计提折旧或摊销，B 正确。C 错误：会计分期是将连续经营活动划分为若干期间，但会计年度的起止日期应按国家统一规定确定，企业不能自行随意决定；D 错误：货币计量要求以货币作为主要计量单位，并不要求所有业务都只能以人民币现金收付记录，企业还可以采用其他计量属性，并按规定处理外币业务。",
+      "tags": [
+        "会计基本假设",
+        "会计主体",
+        "持续经营",
+        "会计分期",
+        "货币计量"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-01",
+      "topic": "税收基础与发票管理",
+      "prompt": "关于税收特征、税率与发票管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "税收是国家为实现其职能，凭借政治权力，按照法律规定，强制、无偿地取得财政收入的一种形式"
+        },
+        {
+          "id": "B",
+          "text": "发票是购销商品、提供或者接受服务以及从事其他经营活动中，开具、收取的收付款凭证"
+        },
+        {
+          "id": "C",
+          "text": "税率是税收制度的中心环节，我国现行税率只有比例税率一种"
+        },
+        {
+          "id": "D",
+          "text": "企业发生经营业务，只要交易双方协商一致，就可以开具与实际交易内容不符的发票"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。税收具有强制性、无偿性和固定性，是国家凭借政治权力依法取得财政收入的形式，A 正确；发票是购销商品、提供或者接受服务以及从事其他经营活动中，开具、收取的收付款凭证，B 正确。C 错误：税率是税收制度的中心环节，但税率形式包括比例税率、定额税率和累进税率等，并非只有比例税率一种；D 错误：发票必须如实反映实际交易内容，即使双方协商一致，开具与实际经营业务不符的发票也属于不实开票、虚开发票行为，不得为之。",
+      "tags": [
+        "税收基础",
+        "税率",
+        "发票管理"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-02",
+      "topic": "存货核算",
+      "prompt": "关于存货的确认与计量，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "外购存货的采购成本一般包括购买价款、相关税费、运输费、装卸费、保险费以及其他可归属于存货采购成本的费用"
+        },
+        {
+          "id": "B",
+          "text": "在物价持续上涨期间，采用先进先出法会使当期发出存货成本偏高、期末存货成本偏低"
+        },
+        {
+          "id": "C",
+          "text": "期末存货应当按照成本与可变现净值孰低计量"
+        },
+        {
+          "id": "D",
+          "text": "存货发出计价方法一经确定，不得随意变更；确需变更的，应在财务报表附注中说明"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。外购存货采购成本一般包括购买价款、相关税费、运输费、装卸费、保险费以及其他可归属于存货采购成本的费用，A 正确；资产负债表日存货按成本与可变现净值孰低计量，C 正确；存货发出计价方法应保持前后期一致，不得随意变更，确需变更的应在附注中说明，D 正确。B 错误：在物价持续上涨期间，先进先出法下先发出的是早期较低成本的存货，因此会低估当期发出存货成本、高估期末存货成本，而不是相反。",
+      "tags": [
+        "存货",
+        "采购成本",
+        "存货计价",
+        "期末计量"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-03",
+      "topic": "会计科目与借贷记账法",
+      "prompt": "关于会计科目与借贷记账法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "损益类账户中的收入类账户，贷方登记增加额，期末通常有借方余额"
+        },
+        {
+          "id": "B",
+          "text": "复式记账法要求对每笔经济业务在两个或两个以上相互联系的账户中登记"
+        },
+        {
+          "id": "C",
+          "text": "借贷记账法下，账户借方和贷方登记增加还是减少，取决于账户的经济性质"
+        },
+        {
+          "id": "D",
+          "text": "只要借贷金额相等，会计科目使用是否正确不会影响会计信息的真实性"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。复式记账法要求每笔经济业务在两个或两个以上相互联系的账户中相互联系地登记，B 正确；借贷记账法下，资产、成本、费用类账户一般借方登记增加、贷方登记减少，负债、所有者权益、收入类账户一般贷方登记增加、借方登记减少，登记方向取决于账户的经济性质，C 正确。A 错误：收入类账户贷方登记增加，期末应将余额结转至本年利润，结转后通常无余额，不会形成借方余额；D 错误：若会计科目使用错误，即使借贷金额相等，也会导致会计信息不能真实、准确地反映经济业务，试算平衡并不能保证记账正确。",
+      "tags": [
+        "会计科目",
+        "借贷记账法",
+        "复式记账"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "关于消费税的计征与征收环节，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "消费税属于价外税，其计税依据中不包含消费税本身"
+        },
+        {
+          "id": "B",
+          "text": "纳税人将自产应税消费品用于馈赠、赞助、职工福利等，应按规定视同销售缴纳消费税"
+        },
+        {
+          "id": "C",
+          "text": "消费税一般在应税消费品的生产、委托加工和进口环节征收，部分应税消费品在零售或批发环节征收"
+        },
+        {
+          "id": "D",
+          "text": "所有应税消费品均实行从价定率计征消费税，不实行从量定额或复合计征"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。纳税人将自产应税消费品用于馈赠、赞助、职工福利等方面，属于用于非连续生产应税消费品的其他方面，应于移送使用时视同销售缴纳消费税，B 正确；消费税一般在生产、委托加工和进口环节征收，部分应税消费品（如金银首饰、钻石及钻石饰品在零售环节，卷烟在批发环节，超豪华小汽车在零售环节）还需在相应环节征收，C 正确。A 错误：消费税是价内税，从价定率计征时计税依据中包含消费税本身；D 错误：消费税计税方法包括从价定率、从量定额和复合计征，并非所有应税消费品都实行从价定率计征。",
+      "tags": [
+        "消费税",
+        "征收环节",
+        "视同销售",
+        "复合计征"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理负责协助处理日常账务。请简述从收到原始凭证到编制记账凭证、登记账簿的主要流程和注意事项（至少写出五点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 审核原始凭证：审核真实性、合法性、合理性、完整性，以及金额计算、签章、审批手续是否齐全；不真实、不合法的拒绝受理并报告，记载不准确、不完整的退回补正。\n(2) 填制记账凭证：根据审核无误的原始凭证填制，确定会计科目、借贷方向和金额，摘要清楚，注明附件张数，连续编号。\n(3) 审核记账凭证：由审核人员复核科目使用、金额计算、附件与签字等，未经审核不得登记入账。\n(4) 登记账簿：依据审核无误的记账凭证，按业务发生顺序逐日逐笔登记明细账、日记账等，做到账证相符、账账相符，错误按规定的错账更正方法处理。\n(5) 期末核对与结账归档：核对总账与明细账、账簿与实物款项，编制试算平衡表，办理结账并整理装订凭证、归档。\n评分要点：审核原始凭证得 2 分；填制记账凭证得 2 分；审核记账凭证得 2 分；登记账簿并做到账证相符得 2 分；期末核对、结账与归档得 2 分。答出上述五点得 10 分，若表述合理、覆盖对应环节可相应给分；意思相近即可，合计 10 分。",
+      "explanation": "本题考查会计助理从原始凭证到记账凭证、账簿的完整账务处理流程。关键控制点是“先审核、再编制、经复核、后登账、期末核对归档”，其中原始凭证审核和记账凭证复核是防止错误入账的两道关口。常见错误是跳过审核直接登账、凭证附件管理不清，以及忽视期末账账核对。",
+      "tags": [
+        "会计助理",
+        "账务处理流程",
+        "原始凭证",
+        "记账凭证"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "某企业于本月新设，月初资产、负债和所有者权益均为 0。会计助理处理本月下列业务（均不考虑增值税、折旧、所得税等相关因素）：\n① 收到投资者投入货币资金 200 000 元，存入银行；\n② 以银行存款购入办公设备一台，价款 30 000 元，当月投入使用；\n③ 赊购库存商品一批，价款 60 000 元，商品已验收入库；\n④ 销售商品一批，售价 80 000 元，货款已存入银行，该批商品成本为 55 000 元；\n⑤ 以银行存款支付本月办公费 2 000 元。\n要求：\n(1) 逐笔编制上述业务的会计分录；\n(2) 计算本月利润总额；\n(3) 计算月末资产总额、负债总额和所有者权益总额，并验证会计等式。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 借：银行存款 200 000　贷：实收资本 200 000；② 借：固定资产 30 000　贷：银行存款 30 000；③ 借：库存商品 60 000　贷：应付账款 60 000；④ 借：银行存款 80 000　贷：主营业务收入 80 000，同时 借：主营业务成本 55 000　贷：库存商品 55 000；⑤ 借：管理费用 2 000　贷：银行存款 2 000。\n(2) 本月利润总额 = 80 000 - 55 000 - 2 000 = 23 000（元）。\n(3) 银行存款 = 200 000 - 30 000 + 80 000 - 2 000 = 248 000（元）；固定资产 = 30 000 元；库存商品 = 60 000 - 55 000 = 5 000（元）；资产总额 = 248 000 + 30 000 + 5 000 = 283 000（元）。负债总额 = 应付账款 60 000 元；所有者权益总额 = 实收资本 200 000 + 利润 23 000 = 223 000（元）。资产 283 000 元 = 负债 60 000 元 + 所有者权益 223 000 元，会计等式成立。\n评分要点：第(1)问每笔业务分录借贷科目和金额均正确得 1 分，五笔业务共 5 分；第(2)问列式及结果 23 000 元正确得 2 分；第(3)问资产总额 283 000 元得 1 分，负债总额 60 000 元和所有者权益总额 223 000 元得 1 分，验证会计等式成立得 1 分，本问共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查会计助理编制基本会计分录、计算利润和验证会计等式的能力。解题时要逐笔分析业务对资产、负债和所有者权益的影响：④ 销售业务需同时确认收入和结转成本；月末利润 23 000 元计入所有者权益。常见错误是漏做结转成本分录、漏记办公费，或计算资产时未扣除已售商品成本。",
+      "tags": [
+        "会计助理",
+        "会计分录",
+        "会计等式",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "某企业为增值税一般纳税人，月初向客户销售一批商品并开具增值税专用发票，不含税价款 50 000 元，按本题给定增值税税率 13%，税额 6 500 元，价税合计 56 500 元，款项已收存银行。月末客户因质量问题退回其中 20% 的货物，货物已验收入库；原发票已跨月并已交付客户入账，不符合作废条件。\n要求：\n(1) 说明原发票能否直接作废，为什么；\n(2) 计算应冲减的销售额、销项税额和价税合计，并说明红字发票处理原则；\n(3) 列出会计助理应收集的单据以及与客户、仓库、税务专员的协作要点（至少写出四点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 不能直接作废。原发票已跨月且已交付客户入账，不符合作废条件；应按发票管理规定开具红字发票冲减原销售额和税额，不得涂改、撕毁原发票。\n(2) 应冲减销售额 = 50 000 × 20% = 10 000（元）；应冲减销项税额 = 10 000 × 13% = 1 300（元）；应冲减价税合计 = 10 000 + 1 300 = 11 300（元）。红字发票处理原则：按规定的流程申请并确认后，开具红字发票冲减原发票对应金额和税额；红字发票与原发票、退货单据一并留存备查，并据以调整账务和申报数据，不得擅自涂改、撕毁原发票。\n(3) 会计助理应收集：客户退货通知或书面说明、退货单或退货清单、仓库验收入库单、原发票及合同等资料；与客户核对退货数量、金额和开票信息；与仓库核对退货验收入库情况；与税务专员确认红字发票开具和申报处理；将红字发票、退货单据交会计人员编制冲减收入、冲减销项税额及调整库存的凭证并归档。\n评分要点：第(1)问判断正确得 1 分，说明跨月且不符合作废条件、应按规定开具红字发票得 1 分，共 2 分；第(2)问冲减销售额 10 000 元得 1 分，冲减销项税额 1 300 元得 1 分，冲减价税合计 11 300 元得 1 分，答出按规定开具红字发票冲减、留存备查等处理原则得 1 分，共 4 分；第(3)问每答出一点合理单据或协作要点得 1 分，至少四点得 4 分，共 4 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查会计助理处理跨月销售退回及红字发票的业务能力。跨月且已交付入账的发票不符合作废条件，应按红字发票流程冲减销售额和销项税额；退回 20% 对应不含税销售额 10 000 元、税额 1 300 元、价税合计 11 300 元。常见错误是直接作废原发票、只冲收入不冲税额，或未与仓库、税务专员核对退货入库和开票信息。",
+      "tags": [
+        "会计助理",
+        "销售退回",
+        "红字发票",
+        "跨部门协作"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-01",
+      "topic": "会计概念、职能与基本假设",
+      "prompt": "某公司会计人员在对本月经济业务进行核算的同时，审核发现一笔采购业务没有真实交易背景，原始凭证与实际业务不符，于是拒绝受理该凭证，并向公司负责人报告。要求：(1) 指出会计的基本职能有哪些；(2) 分别说明上述材料中“对本月经济业务进行核算”和“审核并拒绝受理不实凭证”分别体现了会计的哪项基本职能；(3) 简述会计核算与会计监督之间的关系。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 会计的基本职能包括核算（反映）和监督（控制）两项。核算是对经济活动进行确认、计量、记录和报告；监督是对经济活动及其会计核算的合法性、合理性进行审查和控制。(2) “对本月经济业务进行核算”体现会计的核算职能，即通过确认、计量、记录和报告，为企业提供财务信息；“审核并拒绝受理不实凭证、向负责人报告”体现会计的监督职能，即对经济业务的真实性、合法性、合理性进行审查，及时制止和纠正不合规行为。(3) 会计核算与会计监督是相互联系、相辅相成的：核算是监督的基础，只有真实、完整、及时地进行核算，监督才有可靠依据；监督是核算质量的保障，通过对经济业务的事前、事中和事后审查，可以保证核算资料真实、合法、完整。会计人员既要做好核算，又要依法履行监督职责。评分要点：第(1)问答出核算和监督两项基本职能得 2 分；第(2)问分别正确对应核算职能、监督职能并作简要说明，各得 2 分，共 4 分；第(3)问答出核算是监督的基础、监督是核算质量的保障，二者相辅相成得 4 分（只答“二者有联系”未展开的酌情扣分）。意思相近即可。",
+      "explanation": "本题考查会计的基本职能及其相互关系。会计的基本职能是核算和监督，预测经济前景、参与经济决策等属于拓展职能。核算通过确认、计量、记录和报告形成财务信息，监督则对经济活动的真实性、合法性和合理性进行审查。拒绝受理不实凭证正是会计监督的体现，也说明监督贯穿于核算过程。答题时要把职能名称与材料中的具体行为对应起来，避免只背概念。",
+      "tags": [
+        "会计职能",
+        "会计核算",
+        "会计监督"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "某化妆品生产企业为增值税一般纳税人，生产高档化妆品，消费税税率按本题给定为 15%。本月发生以下业务：(1) 销售自产高档化妆品一批，不含增值税销售额为 300 000 元，款项已收存银行；(2) 将自产高档化妆品一批用于职工福利，该批产品成本为 34 000 元，成本利润率按本题给定为 5%，无同类产品销售价格；(3) 受托加工高档化妆品一批，委托方提供原材料成本 40 000 元，收取加工费 11 000 元（不含增值税），无同类产品售价，受托方已按规定代收代缴消费税。按本题给定：实行从价定率计税的组成计税价格 = 成本 ×（1 + 成本利润率）÷（1 − 消费税税率）；委托加工组成计税价格 =（材料成本 + 加工费）÷（1 − 消费税税率）。要求：(1) 计算业务(1)应纳消费税；(2) 计算业务(2)的组成计税价格和应纳消费税；(3) 计算业务(3)受托方代收代缴的消费税；(4) 说明消费税与增值税在计税依据和征收范围上的主要区别。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 业务(1)应纳消费税 = 300 000 × 15% = 45 000（元）。(2) 业务(2)组成计税价格 = 34 000 ×（1 + 5%）÷（1 − 15%）= 35 700 ÷ 0.85 = 42 000（元）；应纳消费税 = 42 000 × 15% = 6 300（元）。(3) 业务(3)组成计税价格 =（40 000 + 11 000）÷（1 − 15%）= 51 000 ÷ 0.85 = 60 000（元）；受托方代收代缴消费税 = 60 000 × 15% = 9 000（元）。(4) 主要区别：① 计税依据不同。消费税是价内税，其计税依据中包含消费税本身，从价定率计税时按含消费税的销售额计算；增值税是价外税，其计税依据不含增值税。② 征收范围不同。消费税只对特定应税消费品征收，具有选择性；增值税对境内销售货物、服务、无形资产、不动产以及进口货物普遍征收，具有普遍性。③ 征收环节不同。消费税一般在应税消费品的生产、委托加工和进口环节征收（部分应税消费品在零售或批发环节征收）；增值税在商品流转的各个经营环节征收。④ 计税方法不同。消费税有从价定率、从量定额和复合计征等方法；增值税一般按从价定率计算。答出其中两点即可。评分要点：第(1)问应纳消费税 45 000 元得 2 分；第(2)问组成计税价格 42 000 元得 1 分、应纳消费税 6 300 元得 2 分，共 3 分；第(3)问组成计税价格 60 000 元得 1 分、代收代缴消费税 9 000 元得 2 分，共 3 分；第(4)问答出消费税与增值税在计税依据、征收范围等方面的两点区别得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查消费税的计算，包括从价定率、自产自用组成计税价格和委托加工代收代缴。纳税人自产应税消费品用于职工福利等非连续生产应税消费品的情形，应视同销售缴纳消费税，无同类售价的按组成计税价格计税；委托加工应税消费品由受托方代收代缴消费税（受托方为个人除外），无同类售价的按组成计税价格计税。计算时注意消费税为价内税，组成计税价格分母为（1 − 消费税税率）；委托加工组成计税价格中加工费为不含增值税的金额。常见错误是直接按成本乘税率计算，或分母误用（1 + 消费税税率）。",
+      "tags": [
+        "消费税",
+        "组成计税价格",
+        "自产自用",
+        "委托加工"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-06",
+      "topic": "财务报告编制",
+      "prompt": "某企业 2026 年 12 月 31 日结账后部分账户余额如下（单位：元）：库存现金 3 000，银行存款 97 000，应收账款 80 000，坏账准备（应收账款）5 000（贷方），原材料 50 000，库存商品 70 000，固定资产 300 000，累计折旧 80 000，应付账款 60 000，短期借款 40 000，长期借款 120 000（均为一年以后到期），实收资本 250 000，盈余公积 20 000，未分配利润（需计算）。该企业不存在其他资产、负债和所有者权益项目。要求：(1) 计算流动资产合计、非流动资产合计和资产总计；(2) 计算负债合计和所有者权益合计；(3) 计算未分配利润，并验证会计等式；(4) 说明资产负债表编制的基本要求（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 流动资产合计 = 库存现金 3 000 + 银行存款 97 000 + 应收账款净额（80 000 − 5 000）+ 原材料 50 000 + 库存商品 70 000 = 3 000 + 97 000 + 75 000 + 50 000 + 70 000 = 295 000（元）。非流动资产合计 = 固定资产净值 300 000 − 80 000 = 220 000（元）。资产总计 = 295 000 + 220 000 = 515 000（元）。(2) 负债合计 = 应付账款 60 000 + 短期借款 40 000 + 长期借款 120 000 = 220 000（元）。所有者权益合计 = 资产总计 − 负债合计 = 515 000 − 220 000 = 295 000（元）。(3) 未分配利润 = 所有者权益合计 − 实收资本 250 000 − 盈余公积 20 000 = 295 000 − 250 000 − 20 000 = 25 000（元）。验证：负债 220 000 + 所有者权益 295 000 = 515 000（元）= 资产总计，会计等式“资产 = 负债 + 所有者权益”成立。(4) 资产负债表编制的基本要求：根据总账科目和明细科目的余额分析计算填列，不能直接照抄总账余额；资产项目和负债项目一般不得相互抵销，如应收账款应按扣除坏账准备后的净额列示，但不能与预收账款随意抵销；报表项目金额应与账簿记录相衔接，做到数字真实、计算准确、内容完整、编报及时；报表格式和项目应按适用的会计准则和制度规定列示，并按规定披露附注信息；编制前应完成对账、账项调整和结账等工作。答出其中三点即可。评分要点：第(1)问流动资产合计 295 000 元得 2 分，非流动资产合计 220 000 元得 1 分，资产总计 515 000 元得 1 分，共 4 分；第(2)问负债合计 220 000 元得 1 分，所有者权益合计 295 000 元得 1 分，共 2 分；第(3)问未分配利润 25 000 元得 1 分，验证会计等式成立得 1 分，共 2 分；第(4)问答出三点及以上得 2 分（答出两点得 1 分），共 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查资产负债表的编制。流动资产包括货币资金、应收账款、存货等，其中应收账款应按扣除坏账准备后的净额列示；固定资产应按原值减去累计折旧后的净值列示。资产总计 515 000 元，负债合计 220 000 元，根据会计等式可倒推出所有者权益 295 000 元，再扣除实收资本和盈余公积，得到未分配利润 25 000 元。常见错误是把坏账准备忽略、把长期借款计入流动负债，或把预收账款与应收账款随意抵销。",
+      "tags": [
+        "财务报告",
+        "资产负债表",
+        "资产总计",
+        "未分配利润"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-lang-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-lang-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-acct-assistant-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-acct-assistant-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-acct-assistant-03",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-acct-assistant-04",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-acct-assistant-05",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-acct-assistant-06",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-acct-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-acct-finance-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-acct-tax-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-acct-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-acct-finance-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-acct-tax-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-acct-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-acct-finance-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-acct-tax-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-acct-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-acct-finance-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-acct-tax-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-acct-assistant-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-acct-assistant-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-acct-assistant-15",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-acct-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-acct-tax-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-acct-finance-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-acct-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-acct-tax-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-acct-assistant-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 审核原始凭证：审核真实性、合法性、合理性、完整性，以及金额计算、签章、审批手续是否齐全；不真实、不合法的拒绝受理并报告，记载不准确、不完整的退回补正。\n(2) 填制记账凭证：根据审核无误的原始凭证填制，确定会计科目、借贷方向和金额，摘要清楚，注明附件张数，连续编号。\n(3) 审核记账凭证：由审核人员复核科目使用、金额计算、附件与签字等，未经审核不得登记入账。\n(4) 登记账簿：依据审核无误的记账凭证，按业务发生顺序逐日逐笔登记明细账、日记账等，做到账证相符、账账相符，错误按规定的错账更正方法处理。\n(5) 期末核对与结账归档：核对总账与明细账、账簿与实物款项，编制试算平衡表，办理结账并整理装订凭证、归档。\n评分要点：审核原始凭证得 2 分；填制记账凭证得 2 分；审核记账凭证得 2 分；登记账簿并做到账证相符得 2 分；期末核对、结账与归档得 2 分。答出上述五点得 10 分，若表述合理、覆盖对应环节可相应给分；意思相近即可，合计 10 分。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-acct-assistant-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 借：银行存款 200 000　贷：实收资本 200 000；② 借：固定资产 30 000　贷：银行存款 30 000；③ 借：库存商品 60 000　贷：应付账款 60 000；④ 借：银行存款 80 000　贷：主营业务收入 80 000，同时 借：主营业务成本 55 000　贷：库存商品 55 000；⑤ 借：管理费用 2 000　贷：银行存款 2 000。\n(2) 本月利润总额 = 80 000 - 55 000 - 2 000 = 23 000（元）。\n(3) 银行存款 = 200 000 - 30 000 + 80 000 - 2 000 = 248 000（元）；固定资产 = 30 000 元；库存商品 = 60 000 - 55 000 = 5 000（元）；资产总额 = 248 000 + 30 000 + 5 000 = 283 000（元）。负债总额 = 应付账款 60 000 元；所有者权益总额 = 实收资本 200 000 + 利润 23 000 = 223 000（元）。资产 283 000 元 = 负债 60 000 元 + 所有者权益 223 000 元，会计等式成立。\n评分要点：第(1)问每笔业务分录借贷科目和金额均正确得 1 分，五笔业务共 5 分；第(2)问列式及结果 23 000 元正确得 2 分；第(3)问资产总额 283 000 元得 1 分，负债总额 60 000 元和所有者权益总额 223 000 元得 1 分，验证会计等式成立得 1 分，本问共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-acct-assistant-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 不能直接作废。原发票已跨月且已交付客户入账，不符合作废条件；应按发票管理规定开具红字发票冲减原销售额和税额，不得涂改、撕毁原发票。\n(2) 应冲减销售额 = 50 000 × 20% = 10 000（元）；应冲减销项税额 = 10 000 × 13% = 1 300（元）；应冲减价税合计 = 10 000 + 1 300 = 11 300（元）。红字发票处理原则：按规定的流程申请并确认后，开具红字发票冲减原发票对应金额和税额；红字发票与原发票、退货单据一并留存备查，并据以调整账务和申报数据，不得擅自涂改、撕毁原发票。\n(3) 会计助理应收集：客户退货通知或书面说明、退货单或退货清单、仓库验收入库单、原发票及合同等资料；与客户核对退货数量、金额和开票信息；与仓库核对退货验收入库情况；与税务专员确认红字发票开具和申报处理；将红字发票、退货单据交会计人员编制冲减收入、冲减销项税额及调整库存的凭证并归档。\n评分要点：第(1)问判断正确得 1 分，说明跨月且不符合作废条件、应按规定开具红字发票得 1 分，共 2 分；第(2)问冲减销售额 10 000 元得 1 分，冲减销项税额 1 300 元得 1 分，冲减价税合计 11 300 元得 1 分，答出按规定开具红字发票冲减、留存备查等处理原则得 1 分，共 4 分；第(3)问每答出一点合理单据或协作要点得 1 分，至少四点得 4 分，共 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-acct-basic-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 会计的基本职能包括核算（反映）和监督（控制）两项。核算是对经济活动进行确认、计量、记录和报告；监督是对经济活动及其会计核算的合法性、合理性进行审查和控制。(2) “对本月经济业务进行核算”体现会计的核算职能，即通过确认、计量、记录和报告，为企业提供财务信息；“审核并拒绝受理不实凭证、向负责人报告”体现会计的监督职能，即对经济业务的真实性、合法性、合理性进行审查，及时制止和纠正不合规行为。(3) 会计核算与会计监督是相互联系、相辅相成的：核算是监督的基础，只有真实、完整、及时地进行核算，监督才有可靠依据；监督是核算质量的保障，通过对经济业务的事前、事中和事后审查，可以保证核算资料真实、合法、完整。会计人员既要做好核算，又要依法履行监督职责。评分要点：第(1)问答出核算和监督两项基本职能得 2 分；第(2)问分别正确对应核算职能、监督职能并作简要说明，各得 2 分，共 4 分；第(3)问答出核算是监督的基础、监督是核算质量的保障，二者相辅相成得 4 分（只答“二者有联系”未展开的酌情扣分）。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-acct-tax-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 业务(1)应纳消费税 = 300 000 × 15% = 45 000（元）。(2) 业务(2)组成计税价格 = 34 000 ×（1 + 5%）÷（1 − 15%）= 35 700 ÷ 0.85 = 42 000（元）；应纳消费税 = 42 000 × 15% = 6 300（元）。(3) 业务(3)组成计税价格 =（40 000 + 11 000）÷（1 − 15%）= 51 000 ÷ 0.85 = 60 000（元）；受托方代收代缴消费税 = 60 000 × 15% = 9 000（元）。(4) 主要区别：① 计税依据不同。消费税是价内税，其计税依据中包含消费税本身，从价定率计税时按含消费税的销售额计算；增值税是价外税，其计税依据不含增值税。② 征收范围不同。消费税只对特定应税消费品征收，具有选择性；增值税对境内销售货物、服务、无形资产、不动产以及进口货物普遍征收，具有普遍性。③ 征收环节不同。消费税一般在应税消费品的生产、委托加工和进口环节征收（部分应税消费品在零售或批发环节征收）；增值税在商品流转的各个经营环节征收。④ 计税方法不同。消费税有从价定率、从量定额和复合计征等方法；增值税一般按从价定率计算。答出其中两点即可。评分要点：第(1)问应纳消费税 45 000 元得 2 分；第(2)问组成计税价格 42 000 元得 1 分、应纳消费税 6 300 元得 2 分，共 3 分；第(3)问组成计税价格 60 000 元得 1 分、代收代缴消费税 9 000 元得 2 分，共 3 分；第(4)问答出消费税与增值税在计税依据、征收范围等方面的两点区别得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-acct-finance-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 流动资产合计 = 库存现金 3 000 + 银行存款 97 000 + 应收账款净额（80 000 − 5 000）+ 原材料 50 000 + 库存商品 70 000 = 3 000 + 97 000 + 75 000 + 50 000 + 70 000 = 295 000（元）。非流动资产合计 = 固定资产净值 300 000 − 80 000 = 220 000（元）。资产总计 = 295 000 + 220 000 = 515 000（元）。(2) 负债合计 = 应付账款 60 000 + 短期借款 40 000 + 长期借款 120 000 = 220 000（元）。所有者权益合计 = 资产总计 − 负债合计 = 515 000 − 220 000 = 295 000（元）。(3) 未分配利润 = 所有者权益合计 − 实收资本 250 000 − 盈余公积 20 000 = 295 000 − 250 000 − 20 000 = 25 000（元）。验证：负债 220 000 + 所有者权益 295 000 = 515 000（元）= 资产总计，会计等式“资产 = 负债 + 所有者权益”成立。(4) 资产负债表编制的基本要求：根据总账科目和明细科目的余额分析计算填列，不能直接照抄总账余额；资产项目和负债项目一般不得相互抵销，如应收账款应按扣除坏账准备后的净额列示，但不能与预收账款随意抵销；报表项目金额应与账簿记录相衔接，做到数字真实、计算准确、内容完整、编报及时；报表格式和项目应按适用的会计准则和制度规定列示，并按规定披露附注信息；编制前应完成对账、账项调整和结账等工作。答出其中三点即可。评分要点：第(1)问流动资产合计 295 000 元得 2 分，非流动资产合计 220 000 元得 1 分，资产总计 515 000 元得 1 分，共 4 分；第(2)问负债合计 220 000 元得 1 分，所有者权益合计 295 000 元得 1 分，共 2 分；第(3)问未分配利润 25 000 元得 1 分，验证会计等式成立得 1 分，共 2 分；第(4)问答出三点及以上得 2 分（答出两点得 1 分），共 2 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

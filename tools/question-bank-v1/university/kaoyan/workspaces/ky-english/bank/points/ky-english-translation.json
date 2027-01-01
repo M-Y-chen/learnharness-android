@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-english",
+  "clusterTitle": "考研英语（英语一/英语二）",
+  "pointId": "ky-english-translation",
+  "topic": "翻译（英译汉）",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-english-translation-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "Which of the following is the best Chinese translation of the sentence below?\n\nThe belief that a good education should prepare students for a changing world has led many schools to place greater emphasis on learning how to learn than on memorizing facts.",
+      "options": [
+        {"id": "A", "text": "良好教育应让学生为变化的世界做好准备这一信念，已经导致许多学校更重视学习事实，而不是学习如何学习。"},
+        {"id": "B", "text": "许多学校相信，良好教育应为不断变化的世界培养学生，因此更强调记忆事实而非学会学习。"},
+        {"id": "C", "text": "良好教育应当让学生为不断变化的世界做好准备，这一信念促使许多学校更加重视学会学习，而不是死记硬背事实。"},
+        {"id": "D", "text": "良好教育能为变化的世界培养学生，这一信念使许多学校更重视如何学习，而忽视事实的学习。"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。原句主干是 “The belief ... has led many schools to place greater emphasis on A than on B”：that 引导的同位语从句解释 belief 的内容，比较结构 “greater emphasis on learning how to learn than on memorizing facts” 表示“更重视学会学习，而不是死记硬背事实”。C 项准确译出同位语、主句的因果关系和比较关系，中文通顺。A 项把比较关系说反（“更重视学习事实，而不是学习如何学习”）；B 项把 belief 的内容误作“许多学校相信”，且同样颠倒了比较对象；D 项中“能为变化的世界培养学生”误解了 prepare students for a changing world，“而忽视事实的学习”又把“与……相比更重视前者”绝对化为“忽视后者”，均不准确。",
+      "tags": ["句子翻译", "同位语从句", "比较结构", "英译汉"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-english-translation-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "Which of the following is the best Chinese translation of the sentence below?\n\nWhat the report makes clear, however, is that the reluctance of many firms to publish their environmental records is less a matter of secrecy than a reflection of the fact that they have never been required to measure what they release.",
+      "options": [
+        {"id": "A", "text": "然而，这份报告清楚表明：许多企业不愿公开其环境记录，与其说是因为保密，不如说是因为它们从未被要求测量自己的排放量。"},
+        {"id": "B", "text": "然而，这份报告清楚表明：许多企业不愿公开其环境记录，更多是因为保密，而不是因为它们从未被要求测量自己的排放量。"},
+        {"id": "C", "text": "然而，报告清楚表明的是：要求许多企业公开环境记录的呼声并不高，与其说是保密问题，不如说是因为它们从未测量过自己排放的东西。"},
+        {"id": "D", "text": "然而，这份报告清楚表明：许多企业不愿公开其环境记录，与其说是保密问题，不如说是对这样一个事实的反思：它们从未要求测量自己的排放量。"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。全句主干是 “What the report makes clear, however, is that...”，主语由 what 引导的主语从句充当，is 后接 that 引导的表语从句。表语从句的主干是 “the reluctance ... is less a matter of secrecy than a reflection of the fact that...”，其中 less...than... 表示“与其说是前者，不如说是后者”，否定的重心在 secrecy；a reflection of the fact that... 意为“反映出……这一事实”；have never been required to measure 是被动结构“从未被要求测量”，what they release 是 measure 的宾语从句，指企业排放的东西。A 项完整、准确地传达了这些信息。B 项把 less...than... 的轻重关系颠倒为“更多是因为保密”；C 项把 “the reluctance of many firms to publish...” 误译为“要求许多企业公开……的呼声不高”，并漏译了 reflection of the fact；D 项把 “a reflection of the fact” 误作“对……的反思”，又把被动 “have never been required” 误作主动“它们从未要求”，改变了施事与语义。",
+      "tags": ["长句翻译", "主语从句", "比较结构", "被动语态"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-english-translation-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "Translate the following passage into Chinese. Your translation should be faithful and coherent.\n\nPublic libraries have long been valued as places where books are lent and quiet reading is protected. Yet as more information moves online, many libraries have begun to redefine their purpose. They now offer free internet access, host job-search workshops and set aside space for people who simply need a warm room and a reliable connection. For students who have no quiet desk at home, the reading room has become a second place to study. To those who see the library mainly as a storehouse of books, such changes may look like a departure from tradition. But the librarians who run these services argue that they are responding to the same principle that guided the institution from the beginning: knowledge should be available to everyone, not only to those who can afford to buy it. The question, they suggest, is not whether libraries should change, but whether they can adapt quickly enough to serve communities whose needs are themselves changing.",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n参考译文：\n长期以来，公共图书馆一直被视为借阅图书、保障安静阅读的场所。然而，随着越来越多的信息转移到网络上，许多图书馆开始重新定义自己的职能。它们如今提供免费上网服务，举办求职工作坊，还为那些只需要一间温暖的房间和一个稳定网络连接的人留出空间。对于家里没有安静书桌的学生来说，阅览室已经成为另一个学习的地方。在那些主要把图书馆看作藏书库的人看来，这些变化或许像是对传统的背离。但运营这些服务的图书馆员认为，他们是在回应一个从建馆之初就指导着该机构的原则：知识应当向所有人开放，而不是仅限于那些买得起书的人。他们表示，问题不在于图书馆是否应该改变，而在于它们能否足够快地作出调整，以服务那些自身需求也在不断变化的社区。\n评分要点：\n①信息完整：七句的核心信息均须译出——图书馆长期被视为借书与安静阅读的场所；信息上网促使图书馆重新定义职能；免费上网、求职工作坊、为需要温暖房间和稳定网络的人留出空间；无安静书桌的学生把阅览室当学习场所；有人视之为背离传统；馆员认为这是延续“知识向所有人开放”的原则；问题在于能否及时调整以服务需求变化的社区。漏译或明显歪曲一处核心信息，按句扣分。\n②结构与关键词：第 1 句 where 定语从句和被动语态（books are lent / quiet reading is protected）应转为通顺的中文表达；第 2 句 as 引导时间或伴随状语，应译“随着”，不能译成“因为”；第 3 句 who simply need a warm room and a reliable connection 修饰 people，两个需求都要译出；第 5 句 To those who see... 状语提前，a departure from tradition 意为“背离传统”；第 6 句 that guided the institution from the beginning 是定语从句，冒号后是 principle 的具体内容，not only to those who can afford to buy it 须体现“不只是买得起书的人”；第 7 句 not whether... but whether... 为对比结构，themselves 表示“本身/自身”。\n③中文通顺与语序：允许调整语序、拆句或合并短句，但须保持原意与逻辑关系；避免逐词硬译造成病句（如“被借的书”“被保护安静阅读”）；限定与强调成分不能随意删去；中文标点、人称和时态应自然。\n④分值与部分分（满分 15 分）：按句给分并兼顾整体通顺：第 1 句 2 分、第 2 句 2 分、第 3 句 3 分、第 4 句 1 分、第 5 句 2 分、第 6 句 3 分、第 7 句 2 分。每句先看关键信息是否完整，再看结构关系是否准确，最后看中文是否通顺；信息完整但表达略生硬可给该句大部分分数；关键信息漏译或错译按点扣分；中文病句酌情扣 0.5–1 分。\n⑤等价表述：storehouse of books 可译“藏书库/书库/藏书楼”；a departure from tradition 可译“背离传统/偏离传统”；run these services 可译“运营/经营/提供这些服务”；a second place to study 可译“另一个学习的地方/第二个自习去处”；adapt quickly enough 可译“足够快地调整/及时适应”；communities whose needs are themselves changing 可译“需求本身也在变化的社区/自身需求不断变化的社区群体”。不要求与参考译文逐字一致，只要信息完整、结构准确、中文通顺即可得分。",
+      "explanation": "本题考查段落翻译的核心能力。全文围绕公共图书馆在数字时代的职能变化展开，观点与例证层次清楚。翻译步骤：先通读把握“传统角色—新服务—回应质疑—馆员立场—真正问题”的脉络；再逐句找主干，处理 where、who、that、whose 等定语从句和被动结构；然后按中文习惯调整语序，把长定语拆成分句或前置定语，把抽象名词具体化（a reliable connection 译为“稳定的网络连接”，a departure from tradition 译为“对传统的背离”）。易错点：把 as 误译为“因为”；把 “are lent and ... is protected” 硬译为“被借出、被保护”；把 not only to those who can afford to buy it 译成“不仅是对买得起它的人”而漏掉对比；把 The question, they suggest 中的 suggest 误作“建议”而译成“他们建议这个问题”；把 themselves 漏译或误指；把 the institution 误译为“机构”而不交代是指图书馆；以及逐词硬译导致中文不通。评分时信息、结构、通顺三者兼顾，允许等价表达和合理语序调整，不要求唯一译文。",
+      "tags": ["段落翻译", "定语从句", "被动语态", "语序调整"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-english-translation-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "Which of the following Chinese versions of the sentence are faithful and acceptable translations?（多选）\n\n“Although the new policy was introduced with considerable caution, it has done more than any earlier measure to bring the issue of food waste into public view.”",
+      "options": [
+        {"id": "A", "text": "尽管新政策是在相当谨慎的情况下推出的，但它比以往任何措施都更谨慎地把食物浪费问题带入了公众视野。"},
+        {"id": "B", "text": "虽然这项新政策是相当谨慎地推出的，但它在让食物浪费问题进入公众视野方面所起的作用，超过了以往任何措施。"},
+        {"id": "C", "text": "新政策虽然是以相当审慎的方式推出的，但在让食物浪费问题进入公众视野这件事上，它比以往任何举措都做得更多。"},
+        {"id": "D", "text": "尽管新政策推出得非常谨慎，但它把食物浪费问题带入公众视野的程度，还不如以往任何一项措施。"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：B、C。原句是 Although 引导的让步状语从句加主句：新政策“推出时相当谨慎”，但“在把食物浪费问题带入公众视野方面，比以往任何措施做得都多”。with considerable caution 修饰 was introduced，说明推出政策时的态度或方式，并不修饰“把问题带入公众视野”。B 项保留了让步关系（虽然……但……），并把比较结构 has done more than any earlier measure 准确译为“所起的作用超过了以往任何措施”；C 项同样保留了让步与比较，把 has done more 译成“比以往任何举措都做得更多”，并以“相当审慎的方式”处理 with considerable caution，信息完整、中文自然。A 项前半句正确，但后半句“比以往任何措施都更谨慎地把……带入公众视野”把比较结构误作方式状语，添加了原文没有的“更谨慎地”这层意思；D 项把 more...than... 译成“还不如”，比较方向完全相反。",
+      "tags": ["多选", "翻译评价", "让步状语从句", "比较结构"],
+      "source": "原创"
+    }
+  ]
+}

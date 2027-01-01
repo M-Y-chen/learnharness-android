@@ -1,0 +1,33 @@
+# 职业教育-信息技术（voc-it）题库 v1 交接总结
+
+- **覆盖知识点**：5/5（数据透视表、无线网络配置、数据库查询、程序流程设计、二进制）
+- **题目数**：15（single 10 / multi 0 / short 5；basic 5 / standard 10 / challenge 0）
+- **校验**：0 error / 0 warning（`reports/VALIDATION.md`；共享校验器 PASS，最终版在负责人小修后重新生成）
+- **独立验证**：已验证 5/5 点、15/15 题；首轮硬伤 0 项；最终结论均为“通过”（数据透视/无线网络/数据库由 V1 验证，程序流程/二进制由 V2 验证；见证 `reports/verification/*.md`）
+- **修改闭环**：
+  - 负责人采纳验证者建议，对 2 题做最终小修：`voc-it-program-flow-03` 参考答案第(2)问补“并把该笔金额累加到总金额”，评分要点同步为“按条件累计笔数与金额、重复读取并累加”；`tech-binary-03` 评分要点第(3)问由“各举一例说明其编码方式”改为“分别说明文字、图片、声音的编码方式，每种 1 分”。
+  - 验证者 V2 复核确认两处修改准确、与参考答案/评分一致、无硬伤，结论维持“通过”；汇总与 points 已重新生成并核对一致。
+- **文件清单**：
+  - `bank/points/voc-it-pivot-table.json`（负责人样板，V1 独立验证）
+  - `bank/points/voc-it-wireless-network.json`
+  - `bank/points/voc-it-database-query.json`
+  - `bank/points/voc-it-program-flow.json`
+  - `bank/points/tech-binary.json`
+  - `bank/voc-it.json`（校验器生成的星系汇总）
+  - `reports/VALIDATION.md`
+  - `reports/verification/voc-it-pivot-table.md`
+  - `reports/verification/voc-it-wireless-network.md`
+  - `reports/verification/voc-it-database-query.md`
+  - `reports/verification/voc-it-program-flow.md`
+  - `reports/verification/tech-binary.md`
+- **未解决问题**：无（无 `reports/ISSUES.md`）
+- **可选优化（非硬伤、不阻塞、未改动最终题面）**：
+  - `pivot-02` 正确项 C 明显长于其他选项，后续可平衡长度；
+  - `wireless-02` 干扰项 B“合并为同一个无线名称”与题干“准备分开命名”前提相左，可改为“分开命名但两台设备都连 2.4 GHz”；
+  - `wireless-03` 第(4)问如担心学员答“关闭 WPS”等通用措施，可在题干注明“结合本知识卡”或评分说明以卡片风险控制项为准；
+  - `database-03` 评分要点第(2)问末尾例子与前文重复，可精简；参考答案第(1)问可明写 `orders.customer_id = customers.customer_id`。
+- **口径与备注**：
+  - 写手 w-it（余下 4 点）；负责人编写并自检 `voc-it-pivot-table` 样板；独立验证者 V1、V2；负责人负责结构校验、汇总、小修与抽查。
+  - 按 `_shared` 默认口径每点 3 题：`01` single/basic、`02` single/standard、`03` short/standard；未追加多选/挑战题。
+  - 单选答案分布 A 3 / B 3 / C 2 / D 2（无单一字母超过 50%）；所有题目原创，无外部图片/链接/品牌/个人隐私。
+  - 关键核验：二进制 `1101₂=13`、`10101₂=21`；流程题经独立模拟确认原流程仅处理第 1 名学生即结束，正确修改 B 恰好处理 10 人；数据库题基于题设唯一性（每订单号/客户编号唯一）确认连接条件错误导致重复行。

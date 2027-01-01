@@ -1,0 +1,2096 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-data-ops-b",
+  "title": "数据运营专员岗位笔试模拟卷（B卷）",
+  "jobId": "job-data-ops",
+  "jobTitle": "数据运营专员",
+  "familyId": "fam-data",
+  "familyTitle": "数据与人工智能",
+  "directionId": "data",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某店铺向 8000 名会员发放优惠券，实际领取 5600 张，活动期间核销 1400 张，核销订单实付金额合计 112000 元。按“领取率 = 领取张数 ÷ 发放张数”“核销率 = 核销张数 ÷ 领取张数”“核销订单客单价 = 核销订单实付金额 ÷ 核销张数”计算，下列结果正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "领取率 70%，核销率 25%，核销订单客单价 80 元"
+        },
+        {
+          "id": "B",
+          "text": "领取率 70%，核销率 17.5%，核销订单客单价 80 元"
+        },
+        {
+          "id": "C",
+          "text": "领取率 25%，核销率 70%，核销订单客单价 80 元"
+        },
+        {
+          "id": "D",
+          "text": "领取率 70%，核销率 25%，核销订单客单价 20 元"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。领取率 = 5600 ÷ 8000 × 100% = 70%；核销率 = 1400 ÷ 5600 × 100% = 25%；核销订单客单价 = 112000 ÷ 1400 = 80 元。B 把核销率误按发放张数计算（1400 ÷ 8000 = 17.5%）；C 把领取率和核销率对调；D 的客单价误用领取张数作分母（112000 ÷ 5600 = 20 元）。",
+      "tags": [
+        "数据运营",
+        "优惠券",
+        "核销率",
+        "活动分析"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某日运营日报显示：店铺访客数较前一日增长 30%，但支付金额下降 12%。数据运营专员准备分析原因，下列思路最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接认定是系统故障，通知技术部门修复"
+        },
+        {
+          "id": "B",
+          "text": "先核对数据口径与更新时间，再按渠道、新老客、品类和转化漏斗拆解，定位是流量质量下降还是转化环节异常"
+        },
+        {
+          "id": "C",
+          "text": "既然访客增长，支付下降只是正常波动，无需分析"
+        },
+        {
+          "id": "D",
+          "text": "立即加大推广预算，用更多流量弥补支付下降"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。访客增长而支付金额下降，说明流量与成交之间某一环节出了问题；应先排除数据延迟、口径变化等取数问题，再按渠道、新老客、品类和转化漏斗拆解，判断是流量质量下降、转化率下滑还是客单价/退款变化。A 没有证据就归因系统故障；C 把异常当正常波动，可能错过真实问题；D 在未定位原因前加预算，可能放大低质量流量、拉低 ROI。",
+      "tags": [
+        "数据运营",
+        "异常分析",
+        "漏斗拆解",
+        "日报监控"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某店铺 6 月在三家渠道投放拉新广告：甲渠道花费 12000 元，带来新客 400 人；乙渠道花费 18000 元，带来新客 750 人；丙渠道花费 9000 元，带来新客 240 人。暂不考虑新客后续复购与留存差异，仅按“获客成本 = 投放费用 ÷ 新增客户数”判断，下列结论正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "甲渠道获客成本最低，应优先增加甲渠道预算"
+        },
+        {
+          "id": "B",
+          "text": "丙渠道获客成本最低，应优先增加丙渠道预算"
+        },
+        {
+          "id": "C",
+          "text": "乙渠道获客成本最低（24 元/人），可优先评估增加预算；但仍需结合新客留存、复购与客单价综合判断"
+        },
+        {
+          "id": "D",
+          "text": "三个渠道获客成本相同，无需比较"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。甲渠道获客成本 = 12000 ÷ 400 = 30 元/人；乙渠道 = 18000 ÷ 750 = 24 元/人；丙渠道 = 9000 ÷ 240 = 37.5 元/人。乙渠道最低，可优先评估增加预算，但获客成本只是拉新效率指标，还需结合新客留存、复购和客单价判断质量。A、B 的渠道判断与计算不符；D 三个渠道成本明显不同。",
+      "tags": [
+        "数据运营",
+        "渠道分析",
+        "获客成本",
+        "预算分配"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "月度经营会上，数据运营专员将汇报“会员日”活动效果。业务负责人最关心的是“目标是否达成、为什么、下一步怎么做”。下列汇报结构最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先展示所有原始数据表，最后再给结论"
+        },
+        {
+          "id": "B",
+          "text": "先讲活动执行过程，数据放在附录即可"
+        },
+        {
+          "id": "C",
+          "text": "只展示销售额同比增长，不提及成本、退款和口径"
+        },
+        {
+          "id": "D",
+          "text": "先给核心结论与目标达成情况，再用关键指标对比和拆解说明原因，最后给出可执行的下一步建议与风险提示"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。面向业务负责人的复盘汇报应采用“结论先行”的结构：先回答目标是否达成，再用关键指标和拆解说明原因，最后给出下一步建议与风险提示，便于快速决策。A 把结论埋在大量原始数据之后，听众难以抓住重点；B 讲过程多、讲结果少；C 只报喜不报忧，缺少成本、退款和口径，容易误导决策。",
+      "tags": [
+        "数据运营",
+        "复盘汇报",
+        "结论先行",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某品牌 6 月成交客户共 4000 人，其中新客 2400 人、老客 1600 人；5 月成交客户共 3200 人。经匹配，5 月成交客户中有 960 人在 6 月再次成交。按“新客占比 = 新客数 ÷ 6 月成交客户数”“复购率 = 5 月成交客户中 6 月再次成交人数 ÷ 5 月成交客户数”计算，下列结果正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "新客占比 60%，老客占比 40%，5 月客户在 6 月的复购率为 30%"
+        },
+        {
+          "id": "B",
+          "text": "新客占比 40%，老客占比 60%，复购率为 30%"
+        },
+        {
+          "id": "C",
+          "text": "新客占比 60%，老客占比 40%，复购率为 24%"
+        },
+        {
+          "id": "D",
+          "text": "新客占比 60%，老客占比 40%，复购率为 80%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。6 月新客占比 = 2400 ÷ 4000 × 100% = 60%，老客占比 = 1600 ÷ 4000 × 100% = 40%；5 月客户在 6 月的复购率 = 960 ÷ 3200 × 100% = 30%。B 把新老客占比对调；C 的 24% 是误用 960 ÷ 4000；D 的 80% 不是复购率，可能是把未复购比例算反或误用其他分母。",
+      "tags": [
+        "数据运营",
+        "复购率",
+        "新老客",
+        "会员分析"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员发现，同事为方便业务部门查看，把含有用户姓名、手机号和收货地址的订单明细表上传到公共网盘，并设置了“任何人可查看”的分享链接。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要链接没有发到外部，就无需处理"
+        },
+        {
+          "id": "B",
+          "text": "立即取消公开分享并收回外链，向负责人报告，按数据安全制度清理文件、评估泄露风险并改为受控方式（如脱敏后在内部分享）"
+        },
+        {
+          "id": "C",
+          "text": "把链接改成“仅本部门可见”即可，无需报告"
+        },
+        {
+          "id": "D",
+          "text": "将文件转发到个人邮箱保存，方便以后使用"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该表包含姓名、手机号和收货地址等个人信息，一旦公开可能被用于骚扰、诈骗或营销，风险较高，应立即取消公开分享、收回外链、向负责人报告并评估风险，后续改为脱敏或受控分享。A 外链可能被转发或扫描，不能假设“没发出去就安全”；C 仅改可见范围仍不能消除已暴露风险，且应报告评估；D 转存个人邮箱会进一步扩大风险。",
+      "tags": [
+        "数据运营",
+        "数据安全",
+        "个人信息",
+        "合规"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "prompt": "甲、乙两个门店连续 5 天的日销售额（单位：万元）分别为：\n甲：10、12、12、14、12\n乙：6、10、12、14、18\n下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两店平均日销售额相同，但甲店数据波动更小，经营更稳定"
+        },
+        {
+          "id": "B",
+          "text": "甲店的平均日销售额高于乙店"
+        },
+        {
+          "id": "C",
+          "text": "乙店数据更集中，因为它的极差更小"
+        },
+        {
+          "id": "D",
+          "text": "两店平均数相同，因此两组数据的分布完全一样，无需再做对比"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。甲店合计 10 + 12 + 12 + 14 + 12 = 60 万元，平均 60 ÷ 5 = 12 万元；乙店合计 6 + 10 + 12 + 14 + 18 = 60 万元，平均也是 12 万元。甲店极差为 14 − 10 = 4，数据都集中在 10—14 之间；乙店极差为 18 − 6 = 12，波动明显更大，所以甲店经营更稳定，A 正确。B 错误：两店平均数相同；C 错误：乙店极差 12 大于甲店的 4，数据并不更集中；D 错误：平均数相同只说明中心位置相同，两组数据的离散程度差异很大。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "平均数",
+        "极差",
+        "对比分析"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "某订单表的同一订单号可能记录多条状态流水，现要按订单号去重并保留每个订单号的最后一条记录：\n`df = pd.DataFrame({'order_id': [101, 101, 102, 103], 'status': ['待支付', '已支付', '已支付', '已支付'], 'amount': [50, 50, 80, 60]})`\n`result = df.drop_duplicates(subset=['order_id'], keep='last')`\n执行后 `result` 的行数和 `amount` 列合计分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 行，金额合计 190`"
+        },
+        {
+          "id": "B",
+          "text": "`4 行，金额合计 240`"
+        },
+        {
+          "id": "C",
+          "text": "`2 行，金额合计 140`"
+        },
+        {
+          "id": "D",
+          "text": "`3 行，金额合计 240`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`drop_duplicates(subset=['order_id'], keep='last')` 只按订单号判断重复，并保留每个订单号最后出现的一条记录：两条 101 中保留第二条（已支付，50），102 和 103 各保留一条，所以共 3 行，金额合计为 50 + 80 + 60 = 190。B 没有去重，保留了全部 4 行，合计 50 + 50 + 80 + 60 = 240；C 相当于把重复的两条 101 都删掉，只剩 102、103 两行，合计 140；D 行数虽然正确，但合计时把被去掉的第一条 50 也加了进去。",
+      "tags": [
+        "Pandas",
+        "去重",
+        "drop_duplicates",
+        "数据清洗"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "某网店开展推广活动，投入广告费用 2500 元，带来点击 5000 次，成交订单 200 单，客单价为 75 元。若按“投入产出比 = 成交金额 ÷ 广告费用”计算，该次推广的投入产出比为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "6∶1"
+        },
+        {
+          "id": "B",
+          "text": "3∶1"
+        },
+        {
+          "id": "C",
+          "text": "2∶1"
+        },
+        {
+          "id": "D",
+          "text": "约 0.17∶1"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。成交金额 = 200 × 75 = 15000 元，投入产出比 = 15000 ÷ 2500 = 6，即 6∶1，表示每投入 1 元广告费带来 6 元成交金额。B 3∶1 是用成交金额除以点击量（15000 ÷ 5000 = 3），算的是每次点击带来的成交金额，不是投入产出比；C 2∶1 是用点击量除以广告费用（5000 ÷ 2500 = 2）；D 约 0.17∶1 是把广告费用除以成交金额（2500 ÷ 15000 ≈ 0.17），分子分母倒置。",
+      "tags": [
+        "网店运营",
+        "流量推广",
+        "投入产出比",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-04",
+      "topic": "图表选择与可视化规范",
+      "prompt": "某分析师要比较 12 个城市本月的销售额，并找出排名靠前的城市，同时希望图表便于阅读。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用饼图，把 12 个城市全部切成扇区，扇区越多越能体现差异"
+        },
+        {
+          "id": "B",
+          "text": "使用折线图，按城市名称的拼音顺序排列，不需要标注数值"
+        },
+        {
+          "id": "C",
+          "text": "使用条形图，按销售额从高到低排序，必要时只展示前若干名并控制标签密度"
+        },
+        {
+          "id": "D",
+          "text": "使用三维散点图，把城市和销售额放在三个坐标轴上，以增强视觉效果"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。比较多个类别的数量大小适合用柱形图或条形图；按销售额从高到低排序能快速看出排名，城市较多时用横向条形图并只展示前若干名、合理控制标签密度，可提升可读性。A 错误：12 个扇区的饼图切片过细，不适合比较具体数量，也不便于找排名；B 错误：折线图用于连续趋势，城市不是时间序列，且不标数值更难比较；D 错误：三维散点图不适合类别比较，三维效果还可能造成视觉误判。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "条形图",
+        "图表选择"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "执行下列 Pandas 代码后，`result.index.tolist()` 与 `result.loc['南京', 'avg']` 的值依次是（　）。\n`df = pd.DataFrame({'city': ['南京', '南京', '苏州', '苏州', '苏州', '无锡'], 'amount': [120, 80, 90, 60, 150, 70]})`\n`result = df.groupby('city')['amount'].agg(total='sum', avg='mean').sort_values('total', ascending=False)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`['苏州', '南京', '无锡']` 和 `70.0`"
+        },
+        {
+          "id": "B",
+          "text": "`['南京', '苏州', '无锡']` 和 `120.0`"
+        },
+        {
+          "id": "C",
+          "text": "`['苏州', '南京', '无锡']` 和 `100.0`"
+        },
+        {
+          "id": "D",
+          "text": "`['无锡', '南京', '苏州']` 和 `100.0`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。分组后各城市合计与均值分别为：苏州 90 + 60 + 150 = 300、均值 100；南京 120 + 80 = 200、均值 100；无锡 70、均值 70。按 `total` 降序排序后索引依次为 `['苏州', '南京', '无锡']`，南京的 `avg` 为 `(120 + 80) ÷ 2 = 100.0`。A 的均值 70 是无锡的均值；B 没有按合计降序排序，且 120 是南京的第一条记录而不是均值；D 的索引顺序相当于按合计升序排列。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "agg",
+        "排序"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-04",
+      "topic": "客服与售后",
+      "prompt": "消费者收到商品后发现存在与页面描述不符的瑕疵，要求退货。客服处理时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接拒绝，告知消费者“已拆封一律不退”"
+        },
+        {
+          "id": "B",
+          "text": "要求消费者自行联系生产厂家，店铺不再处理"
+        },
+        {
+          "id": "C",
+          "text": "先致歉并核实订单与问题凭证，按规则给出退换货、补发或补偿等处理方案，说明处理时限并持续跟进"
+        },
+        {
+          "id": "D",
+          "text": "不核实具体情况，先要求消费者删除差评，再决定是否处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。商品存在与描述不符的瑕疵，属于售后问题；客服应先致歉、核实订单和问题凭证，再按规则提供退换货、补发或补偿等方案，并说明处理时限、持续跟进，形成服务闭环。A 错误：以“已拆封一律不退”一刀切拒绝，忽视了商品存在瑕疵的实际情况；B 错误：店铺作为销售方应先行处理消费者的售后诉求，不能把责任直接推给生产厂家；D 错误：以删除差评作为处理前提，不是正当的售后处理方式，也不应把评价与售后捆绑。",
+      "tags": [
+        "网店运营",
+        "客服",
+        "售后处理",
+        "商品瑕疵"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-05",
+      "topic": "仪表盘与报表设计",
+      "prompt": "某连锁企业为区域经理制作销售仪表盘，包含销售额、订单量、客单价三个指标卡及一张趋势图。使用中发现同一页面上“销售额”指标卡的数值与趋势图中各点合计不一致。下列排查思路中最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把两个数值都改成两者中的最大值，保证页面看起来一致"
+        },
+        {
+          "id": "B",
+          "text": "仪表盘展示的是汇总结果，无需与明细核对，差异可以忽略"
+        },
+        {
+          "id": "C",
+          "text": "只保留一个数值并删掉趋势图，不必查找原因"
+        },
+        {
+          "id": "D",
+          "text": "检查两个组件的统计口径、时间范围、筛选条件和数据刷新时间是否一致，定位差异后再统一口径"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。同一仪表盘上不同组件数据不一致，常见原因包括统计口径不同（是否含退款、是否含税）、时间范围不同（今日与近 30 天）、筛选条件未联动，或数据刷新时间不同。应先逐项核对这些设置，定位差异来源，再统一口径和刷新机制。A 篡改数值掩盖问题，数据仍不可信；B 忽略差异会让使用者依据错误数据决策；C 删除组件只是掩盖问题，没有解决数据一致性问题。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "仪表盘",
+        "数据一致性",
+        "口径"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-05",
+      "topic": "数据可视化与图表表达",
+      "prompt": "某月各渠道订单量占比分别为：自有商城 45%、合作门店 30%、电话回访 15%、其他 10%。若用饼图展示，则“自有商城”对应的扇形圆心角约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "45°"
+        },
+        {
+          "id": "B",
+          "text": "90°"
+        },
+        {
+          "id": "C",
+          "text": "135°"
+        },
+        {
+          "id": "D",
+          "text": "162°"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。饼图用一个完整圆表示 100%，圆心角共 360°，某部分的圆心角 = 360° × 该部分占比。自有商城占 45%，圆心角为 360° × 45% = 162°。A 把百分比的数值直接当成了角度；B 对应 25% 的占比；C 对应 37.5% 的占比，均与 45% 不符。",
+      "tags": [
+        "Python",
+        "可视化",
+        "饼图",
+        "占比"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-05",
+      "topic": "数据分析与运营复盘",
+      "prompt": "某网店 10 月销售额为 48000 元，11 月销售额为 60000 元。该店 11 月销售额的环比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "80%"
+        },
+        {
+          "id": "C",
+          "text": "125%"
+        },
+        {
+          "id": "D",
+          "text": "25%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。环比增长率 =（本期数 - 上期数）÷ 上期数 × 100% =（60000 - 48000）÷ 48000 × 100% = 25%。A 20% 是用增长额除以本期（11 月）销售额（12000 ÷ 60000），分母用错；B 80% 是用 10 月销售额除以 11 月销售额（48000 ÷ 60000）；C 125% 是用 11 月销售额除以 10 月销售额（60000 ÷ 48000），得到的是本期为上期的 125%，没有减去 1，不是增长率。",
+      "tags": [
+        "网店运营",
+        "数据分析",
+        "增长率",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-06",
+      "topic": "数据故事与常见图表误导",
+      "prompt": "某公司宣称：“使用新流程后，产品合格率从 80% 提高到 90%，提升了 10%。”关于这一说法，下列判断正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "说法正确，90% − 80% = 10%，合格率确实提高了 10%"
+        },
+        {
+          "id": "B",
+          "text": "表述不严谨：合格率提高了 10 个百分点，相对增幅为 12.5%，应说明采用的是哪种口径"
+        },
+        {
+          "id": "C",
+          "text": "合格率提高了 12.5 个百分点，相对增幅为 10%"
+        },
+        {
+          "id": "D",
+          "text": "无法比较，因为合格率不能计算增长率"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。合格率从 80% 提高到 90%，绝对变化是 90% − 80% = 10 个百分点；若按相对增幅计算，则为 (90% − 80%) ÷ 80% × 100% = 10% ÷ 80% × 100% = 12.5%。题干把“10 个百分点”说成“提升了 10%”，容易让读者误以为是相对增长 10%，因此表述不严谨，应注明口径。A 混淆了百分点与百分比；C 把两个数值对调了；D 错误：比率指标同样可以计算增长，只是需要区分绝对变化和相对变化。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "百分点",
+        "增长率",
+        "数据故事"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-06",
+      "topic": "数据分析流程与业务指标",
+      "prompt": "某网店 2026 年 3 月访客数为 25 000 人，其中完成支付的人数为 1 500 人。按“支付转化率 = 支付人数 ÷ 访客数 × 100%”计算，该月支付转化率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.6%"
+        },
+        {
+          "id": "B",
+          "text": "6%"
+        },
+        {
+          "id": "C",
+          "text": "6.7%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。支付转化率 = 1 500 ÷ 25 000 × 100% = 0.06 × 100% = 6%。A 和 D 都是小数点位置出错，A 得到 0.6%，D 得到 60%；C 用 100 ÷ 1 500 约等于 6.7%，把分子、分母的关系弄错了。",
+      "tags": [
+        "数据分析",
+        "业务指标",
+        "转化率"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-06",
+      "topic": "店铺活动与会员运营",
+      "prompt": "某网店开展“满 200 减 30，满 300 减 50”的促销活动。一名会员购买了标价合计 280 元的商品，并有一张 10 元店铺无门槛优惠券，活动规则允许优惠券与满减同享，按先计算满减、再减优惠券的顺序结算。该会员实际需支付（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "230 元"
+        },
+        {
+          "id": "B",
+          "text": "240 元"
+        },
+        {
+          "id": "C",
+          "text": "250 元"
+        },
+        {
+          "id": "D",
+          "text": "270 元"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。280 元达到“满 200 减 30”档，未达到“满 300 减 50”档，因此先减 30 元，剩 250 元；再减 10 元无门槛优惠券，实付 250 - 10 = 240 元。A 230 元是误按“满 300 减 50”计算（280 - 50 = 230）；C 250 元只减了满减，漏减 10 元优惠券；D 270 元只减了 10 元优惠券，漏减“满 200 减 30”。",
+      "tags": [
+        "网店运营",
+        "店铺活动",
+        "满减",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员向业务负责人汇报运营分析结论时，下列做法恰当的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用截断纵轴的柱形图夸大增长幅度，让结论更有冲击力"
+        },
+        {
+          "id": "B",
+          "text": "只汇报对运营有利的指标，对退款、投诉和成本上升不作说明"
+        },
+        {
+          "id": "C",
+          "text": "图表选择服务于表达目的，坐标轴、单位、时间范围和数据来源标注清楚，避免误导"
+        },
+        {
+          "id": "D",
+          "text": "结论与数据证据对应，区分事实、推断与假设，说明局限性和下一步验证计划"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。图表应服务于准确表达，坐标轴、单位、时间范围和数据来源要标注清楚；结论要与证据对应，区分事实、推断和假设，并说明局限性与后续验证计划。A 截断纵轴会夸大视觉差异，属于误导性表达；B 只报有利指标、隐瞒退款、投诉和成本，会让决策者误判经营质量。",
+      "tags": [
+        "数据运营",
+        "可视化",
+        "汇报表达",
+        "数据诚实"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员开展店铺增长分析，下列思路合理的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按“流量—浏览—加购—下单—支付”拆解转化漏斗，定位流失最严重的环节"
+        },
+        {
+          "id": "B",
+          "text": "结合新老客、渠道、品类和客单价等维度分析增长来源，判断增长是否可持续"
+        },
+        {
+          "id": "C",
+          "text": "只要加大广告投放就能带来健康增长，无需关注复购和利润"
+        },
+        {
+          "id": "D",
+          "text": "活动带来的短期增长可以完全等同于用户真实需求增长，不必区分"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。增长分析应先通过转化漏斗定位流失环节，再从新老客、渠道、品类和客单价等维度拆解增长来源，判断增长是否健康、可持续。C 只靠加大投放可能买到低质量流量，忽视复购和利润会损害长期经营；D 短期活动增长可能只是提前透支需求或促销刺激，不能直接等同于真实需求增长。",
+      "tags": [
+        "数据运营",
+        "增长分析",
+        "转化漏斗",
+        "用户分层"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员在日常工作中会接触大量用户和交易数据。下列做法符合数据合规要求的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按工作任务申请最小必要的数据权限，不查看与工作无关的用户信息"
+        },
+        {
+          "id": "B",
+          "text": "为方便同事，把含用户手机号的明细表发到部门大群，并长期保留"
+        },
+        {
+          "id": "C",
+          "text": "对外提供或共享数据前，先确认授权、审批与使用范围，能脱敏的脱敏，能汇总的汇总"
+        },
+        {
+          "id": "D",
+          "text": "导出文件设置访问控制和有效期，使用后及时清理，并留存必要的操作记录"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。数据运营应按最小必要申请权限，对外共享前确认授权审批与使用范围，尽量脱敏或汇总，导出文件要控制访问、设置有效期并及时清理，同时保留操作记录。B 把含手机号的明细发到部门大群并长期保留，既扩大接触范围又难以回收，不符合最小必要和受控管理要求。",
+      "tags": [
+        "数据运营",
+        "数据合规",
+        "最小必要",
+        "权限"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "某实习生整理了 Python 内置数据结构的使用笔记。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表的元素可以修改，也可以用 `append()` 在列表末尾追加元素"
+        },
+        {
+          "id": "B",
+          "text": "字典通过键查找对应的值，同一个字典中键不能重复"
+        },
+        {
+          "id": "C",
+          "text": "元组中的元素可以随时替换，因此常用来保存会频繁变化的数据"
+        },
+        {
+          "id": "D",
+          "text": "集合中的元素按插入顺序保存，并且允许出现重复元素"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。列表是可变序列，可以修改元素，`append()` 用于在末尾追加元素，A 正确；字典是键值对映射，键具有唯一性，B 正确。C 错误：元组不可变，创建后不能替换元素；D 错误：集合无序且元素不重复，不按插入顺序保存，也不允许重复。",
+      "tags": [
+        "Python",
+        "列表",
+        "字典",
+        "元组",
+        "集合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-02",
+      "topic": "数据清洗与异常值处理",
+      "prompt": "关于数据清洗与异常值处理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "缺失值处理需要结合业务含义：关键字段缺失且无法补齐的记录可考虑剔除，非关键字段缺失可考虑填补或单独标注"
+        },
+        {
+          "id": "B",
+          "text": "只要某个数值与其余数据差异较大，就应当立即删除，不需要核实原因"
+        },
+        {
+          "id": "C",
+          "text": "异常值可能是录入错误，也可能是真实的特殊业务事件（如大额团购），应核实后再决定修正、保留或单独分析"
+        },
+        {
+          "id": "D",
+          "text": "对同一字段统一单位、去除多余文字并转换为合适的数据类型，属于数据清洗的常见内容"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。缺失值是否删除或填补要结合字段重要程度、缺失比例和业务含义判断，A 正确；异常值既可能是错误，也可能是真实的特殊业务，应先核实再决定处理方式，C 正确；统一单位、清理多余文字并转换成数值或日期等类型，是数据清洗的基本工作，D 正确。B 错误：差异大不等于错误，直接删除可能丢掉真实的重要业务信息，正确做法是先核实原因。",
+      "tags": [
+        "数据分析",
+        "数据清洗",
+        "缺失值",
+        "异常值"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-02",
+      "topic": "商品上架与详情页",
+      "prompt": "关于商品上架与详情页，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "商品标题应准确描述商品，不使用与商品无关的热门词或虚假承诺"
+        },
+        {
+          "id": "B",
+          "text": "详情页信息越夸张越能提高转化，可以适当隐瞒商品缺陷和使用限制"
+        },
+        {
+          "id": "C",
+          "text": "商品主图、详情页和参数信息应保持一致，避免消费者产生错误预期"
+        },
+        {
+          "id": "D",
+          "text": "上架前应核对类目属性、SKU 库存、价格与售后说明，减少信息错误和后续纠纷"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。商品标题应准确描述商品，不能用无关热门词或虚假承诺吸引点击，A 正确；主图、详情页和参数信息应保持一致，减少消费者的错误预期和售后纠纷，C 正确；上架前核对类目属性、SKU 库存、价格和售后说明，可以降低信息错误和履约风险，D 正确。B 错误：夸大信息、隐瞒商品缺陷和使用限制，容易误导消费者，导致退货、投诉和合规风险，短期转化提升不能弥补长期损失。",
+      "tags": [
+        "网店运营",
+        "商品上架",
+        "详情页",
+        "信息一致"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "关于 Pandas 的数据读取与清洗，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.fillna(0)` 会用每一列的均值自动填补该列的缺失值"
+        },
+        {
+          "id": "B",
+          "text": "用 `df.isna().sum()` 可以统计每一列的缺失值数量"
+        },
+        {
+          "id": "C",
+          "text": "`df.drop_duplicates()` 默认按整行所有列判断重复，并保留第一次出现的记录"
+        },
+        {
+          "id": "D",
+          "text": "用 `pd.read_csv()` 读取文件时，`'1,200'` 这类带千位分隔符的文本会自动转换为整数 1200"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。`df.isna().sum()` 对每一列统计缺失值 True 的个数，B 正确；`drop_duplicates()` 默认在所有列上判断整行是否重复，并保留首次出现的记录，C 正确。A 错误：`fillna(0)` 是用指定的常数 0 填补缺失值，不是用列均值；若要按列均值填补应先计算各列均值再传入。D 错误：带千位分隔符的文本默认不会被自动解析为整数，通常会被读成字符串，需要指定千位分隔符或先去掉逗号再转换为数值。",
+      "tags": [
+        "Pandas",
+        "缺失值",
+        "fillna",
+        "去重",
+        "read_csv"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-04",
+      "topic": "图表选择与可视化规范",
+      "prompt": "关于图表选择与可视化规范，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "要展示两个连续变量之间的关系，首选饼图，因为它能同时体现两个变量的数值"
+        },
+        {
+          "id": "B",
+          "text": "柱形图通常适合比较不同类别的数量大小，横轴类别较多时可改用横向条形图并合理控制标签密度"
+        },
+        {
+          "id": "C",
+          "text": "要展示数据随时间的连续变化趋势，折线图通常比饼图更合适"
+        },
+        {
+          "id": "D",
+          "text": "图表中的坐标轴刻度、单位、图例和标题应清楚标注，避免读者误读"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。柱形图适合类别间数量比较，类别较多时横向条形图更便于容纳标签，B 正确；折线图适合展示随时间连续变化的趋势，C 正确；坐标轴刻度、单位、图例和标题清楚标注是图表规范的基本要求，D 正确。A 错误：展示两个连续变量之间的关系应使用散点图，饼图用于展示部分占整体的构成，不能体现两个变量的对应关系。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "图表选择",
+        "图表规范",
+        "散点图"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "运营部门计划在下月做会员召回：需要从订单和会员数据中筛选“近 90 天有浏览但未支付”的用户，通过短信和电话进行营销。业务希望数据运营专员直接导出用户姓名、手机号、浏览记录和订单明细。请回答：\n(1) 在提供数据前，数据运营专员应确认哪些合规事项？至少写出 4 点。\n(2) 为降低隐私风险，数据应如何最小化和脱敏处理？至少写出 3 点。\n(3) 若业务坚持要求完整明细并称“出了事我们负责”，应如何回应和处理？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 确认营销用途和用户授权范围是否覆盖短信、电话等触达方式；确认数据收集时是否已告知并取得相应同意，是否涉及拒绝营销的用户；确认内部数据导出与共享的审批流程和责任人；确认接收方、使用范围、保存期限和销毁要求；确认触达方式是否符合通信与个人信息保护相关要求；评估是否必须提供完整明细。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(2) 只提供完成召回所需的最小字段，如用内部用户标识代替姓名，手机号按营销系统对接需要脱敏或由系统批量触达；浏览记录和订单明细尽量汇总为标签或分群结果；不在导出文件中同时提供姓名、完整手机号和详细地址；在受控环境内处理，设置访问权限和有效期，使用后及时删除。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(3) 明确告知“出了事由业务负责”不能免除数据运营岗和公司的合规责任；说明风险并提出替代方案（如由系统侧按分群直接触达、提供脱敏名单）；请业务走正式审批并由其负责人确认用途和范围；必要时上报数据安全负责人或法务合规人员；保留沟通和审批记录。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据运营在营销场景中的个人信息保护意识。会员召回需要手机号等联系方式，但并不意味着可以无障碍导出完整明细；应先确认授权与用途，遵循最小必要和受控处理原则，尽量通过系统触达或提供脱敏分群。常见错误是认为“业务需求优先、出了问题业务负责”，忽视数据运营岗自身的合规责任，或把“用户同意”理解为可以无限期、全字段使用。",
+      "tags": [
+        "数据运营",
+        "数据合规",
+        "个人信息",
+        "营销触达"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某店铺 2026 年 5 月、6 月经营数据如下：\n- 5 月：访客数 12 万人，支付订单 2400 单，支付金额 144 万元，退款金额 8 万元；\n- 6 月：访客数 15 万人，支付订单 2880 单，支付金额 180 万元，退款金额 9 万元。\n请回答（要求写出计算过程；客单价以元为单位、净销售额以万元为单位并保留整数，百分比保留一位小数）：\n(1) 5 月和 6 月的客单价（支付金额 ÷ 支付订单数）分别是多少？\n(2) 5 月和 6 月的支付转化率（支付订单数 ÷ 访客数）分别是多少？\n(3) 5 月和 6 月的退款后净销售额（支付金额 - 退款金额）分别是多少？净销售额环比增长率是多少？\n(4) 结合上述指标，指出 6 月增长的主要驱动因素，并说明还需要补看哪些指标才能判断增长质量。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 5 月客单价 = 1440000 ÷ 2400 = 600（元）；6 月客单价 = 1800000 ÷ 2880 = 625（元）。\n(2) 5 月支付转化率 = 2400 ÷ 120000 × 100% = 2.0%；6 月支付转化率 = 2880 ÷ 150000 × 100% = 1.92% ≈ 1.9%。\n(3) 5 月净销售额 = 144 - 8 = 136（万元）；6 月净销售额 = 180 - 9 = 171（万元）；净销售额环比增长率 =（171 - 136）÷ 136 × 100% ≈ 25.7%。\n(4) 6 月访客数由 12 万增至 15 万，增长 25.0%，是净销售额增长的主要驱动因素；客单价由 600 元提升至 625 元（增长约 4.2%），也有正向贡献；支付转化率由 2.0% 降至 1.9%，效率略有下降。还需补看：退款率及其变化、毛利或利润率、新老客结构与获客成本、渠道流量结构与投放费用、复购与留存、活动或促销的可持续性等，以判断增长是否健康、可持续。\n评分要点：第(1)问 600 元、625 元各 1 分，共 2 分；第(2)问 2.0%、1.9% 各 1 分，共 2 分；第(3)问 136 万元、171 万元各 1 分，环比增长率 25.7% 得 1 分，共 3 分；第(4)问指出访客增长为主要驱动得 1 分，说明其他指标贡献得 1 分，补看指标合理得 1 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查运营经营指标的核算与增长质量判断。计算时要注意支付金额与订单数的单位换算、转化率分母是访客数、净销售额要扣除退款、环比增长率应基于净销售额；分析时要看到“流量增长带动规模、转化率略降、客单价微升”的结构。常见错误是用支付金额直接算环比（得到 25.0%）而忽略退款口径差异，或只看到销售额增长就断定经营健康，忽略转化率、利润和获客成本。",
+      "tags": [
+        "数据运营",
+        "客单价",
+        "转化率",
+        "净销售额",
+        "环比"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某公司数据运营团队近期出现以下问题：①每周的经营周报仍需人工从多个系统导数、复制粘贴，耗时两天；②同一指标在不同部门报表中口径不一致；③异常波动往往等业务方发现后才开始排查；④活动复盘报告写了很多，但后续行动项很少落实。请回答：\n(1) 分析上述问题反映出的短板，至少写出 3 点。\n(2) 提出可执行的改进措施，至少写出 4 点。\n(3) 如何评估改进是否有效？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 数据取数与报表流程自动化程度低，过度依赖手工；缺少统一指标口径和指标字典；缺少日常监控与异常预警机制，被动响应业务；复盘缺少行动项跟踪和闭环机制；数据工具、模板和责任分工不清晰。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 梳理周报数据源与指标，建立自动取数、定时刷新和模板化报表，减少重复手工；建立指标字典和口径评审流程，明确责任人及变更通知；设置核心指标监控看板与异常阈值预警，明确谁看、谁查、多久反馈；复盘报告统一行动项模板，记录责任人、完成时间和验收标准，定期跟踪；组织数据工具与分析方法培训；建立数据质量核对和问题台账。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 周报制作时长与人工操作次数是否下降；报表口径争议和返工次数是否减少；异常从发生到发现、响应的时间是否缩短；复盘行动项按期完成率和闭环率；数据错误率或重复投诉次数；业务使用报表和采纳建议的情况等。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据运营工作的流程优化与闭环管理。四个问题分别对应自动化不足、口径不统一、监控预警缺失和复盘不闭环，改进措施应落到工具、文档、阈值、责任人和跟踪表上，并用可量化的指标检验效果。常见错误是只写“提高效率、加强沟通”，没有具体机制；或只做报表自动化，却不解决口径和行动项落地问题。",
+      "tags": [
+        "数据运营",
+        "持续改进",
+        "报表自动化",
+        "闭环管理"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "某数据运营岗的实习生第一次在个人电脑上搭建 Python 分析环境，并整理一份销售流水。请回答：\n(1) 为什么不建议把所有项目的第三方库都装在同一个全局环境里？为每个项目单独建立虚拟环境有什么好处？\n(2) 一条流水记录为 `['2026-03-01', '华东', 1200]`。如果后续只需要按顺序读取、不打算修改其中的元素，适合用列表还是元组？请说明理由。\n(3) 需要保存“商品编号 → 单价”的对应关系，应选用哪种内置数据结构？它由什么组成？\n(4) 有一批会员编号需要去重，选用哪种内置数据结构最直接？该结构中的元素有什么特点？\n(5) 已知 `info = {'a': 10, 'b': 20}`，写出 `info.get('c', 0)` 与 `len(info)` 的值。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。",
+      "explanation": "本题考查 Python 环境隔离与内置数据结构的选用。虚拟环境用于隔离不同项目的依赖；元组有序不可变，列表有序可变；字典按键值对保存映射关系，`get()` 可为不存在的键提供默认值；集合用于去重；`len()` 返回容器中元素的个数。常见错误是把可变列表当作只读记录、把字典当作有序序列，以及误以为 `get()` 访问不存在的键一定会报错。",
+      "tags": [
+        "Python",
+        "虚拟环境",
+        "列表",
+        "元组",
+        "字典",
+        "集合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-04",
+      "topic": "图表选择与可视化规范",
+      "prompt": "某连锁咖啡门店准备制作一季度经营分析图，数据如下（均为文字数据）：\n- 1—3 月销售额（万元）：120、135、150；\n- 各渠道销售额占比：到店 60%、外卖 30%、其他 10%；\n- 各门店 3 月销售额（万元）：中心店 32、东城店 28、西城店 25、南城店 20、大学城店 15；\n- 不同时段客流量（人次）：8—10 点 180、10—12 点 260、12—14 点 420、14—16 点 210、16—18 点 300。\n请回答：\n(1) 展示 1—3 月销售额变化趋势，应选什么图表？说明理由。\n(2) 展示各渠道销售额占比，应选什么图表？使用时有什么前提或注意事项？\n(3) 比较 5 家门店 3 月销售额，应选什么图表？数据应如何排序？\n(4) 展示不同时段客流量的分布，应选什么图表？各柱之间是否可以留间隔？\n(5) 无论选用哪种图表，一份规范的图表至少应包含哪些要素？（至少写出四点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 应选折线图。1—3 月销售额是按时间顺序连续记录的指标，折线图能直观反映销售额随时间上升的走势；图中应标明月份、金额单位，并可在数据点上标注具体数值。\n(2) 应选饼图（或环形图）。饼图适合展示“部分占整体”的构成关系，本题只有 3 个渠道且占比合计为 100%，较适合用饼图，并应标注百分比。前提与注意事项：各分类互不重叠、相加等于整体；类别不宜过多；若类别很多或数值彼此接近，饼图难以比较，应改用条形图。\n(3) 应选柱形图（门店较多或名称较长时可用横向条形图）。按销售额从高到低排序，即中心店 32、东城店 28、西城店 25、南城店 20、大学城店 15，便于快速看出排名；纵轴（数值轴）一般从 0 开始，并标注数值和单位。\n(4) 可选用直方图。题目给出的是连续的时间区间，直方图用相邻的柱表示各区间的频数，柱与柱之间通常不留间隔（或间隔很小），以体现区间的连续性和柱宽所代表的区间长度；如果只是把时段当作彼此独立的类别来比较人次多少，也可以用普通柱形图，此时柱子之间可以留间隔，但表达的是类别比较而不是连续分布。\n(5) 规范图表至少应包含：清晰的标题（说明对象、时间、指标）；坐标轴名称及单位；刻度与数值标注；多系列时的图例；数据来源与统计时间；统一直观的配色、合适的图表类型与排序；避免截断坐标轴等误导性处理。答出任意四点即可。\n评分要点：第(1)问答出折线图及趋势理由得 1 分；第(2)问答出饼图/环形图得 1 分，答出适用前提与类别不宜过多等注意事项得 1 分，共 2 分；第(3)问答出柱形图或条形图得 1 分，答出从高到低排序得 1 分，共 2 分；第(4)问答出直方图及柱间通常不留间隔得 1 分；第(5)问答出任意四个要素得 2 分。意思相近即可。",
+      "explanation": "本题考查不同分析目的下的图表选择与基本规范。时间趋势用折线图，构成占比用饼图（类别不宜多），类别数量比较用柱形图或条形图并排序，连续区间的频数分布用直方图（柱间通常不留间隔）。规范图表应具备标题、坐标轴名称和单位、图例、数值标注、数据来源与统计时间等要素，避免误导。常见错误是对类别比较使用折线图、在类别较多时仍用饼图，以及把直方图与普通柱形图的适用场景混淆。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "图表选择",
+        "图表规范",
+        "直方图"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-06",
+      "topic": "店铺活动与会员运营",
+      "prompt": "某网店在店庆期间开展“满 300 减 50”和会员双倍积分活动。活动前一周日均销售额为 8000 元；活动 3 天的销售额分别为 18000 元、21000 元、25000 元；活动期间新增会员 600 人。活动结束后一周，日均销售额回落到 6500 元，并有会员反映“活动前先涨价、活动时再打折”。请回答：（1）计算活动 3 天的销售额合计、活动期间日均销售额，以及与活动前日均销售额相比的增长幅度（百分数保留一位小数）；（2）活动后日均销售额低于活动前，可能有哪些原因；（3）针对“先涨价后打折”的反映和会员运营，提出改进建议。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）活动 3 天销售额合计 = 18000 + 21000 + 25000 = 64000 元；活动期间日均销售额 = 64000 ÷ 3 ≈ 21333.3 元；与活动前日均销售额 8000 元相比，增长幅度 =（21333.3 - 8000）÷ 8000 × 100% ≈ 166.7%（也可用 64000 与活动前 3 天合计 24000 相比，同样增长约 166.7%）。（2）可能原因：活动期间集中释放了部分消费需求，活动后出现短暂回落；活动结束后价格恢复，对价格敏感的消费者购买意愿下降；部分会员反映“先涨价后打折”，若存在先提价再优惠的情况，会损害消费者信任，降低后续购买意愿；活动期间订单多，可能出现发货慢、客服响应不及时等体验问题，影响复购；新增会员可能尚未建立粘性，缺少后续承接；也可能受到季节、节假日等外部因素影响。（3）改进建议：诚信定价，活动前如实标注价格和优惠条件，不得先涨价再虚构折扣或使用误导性的原价；活动规则清晰透明，满减、积分、优惠券的适用条件和期限要明示；活动前做好库存、客服和物流准备，保障履约体验；对新会员及时做好欢迎、积分查询和使用提醒，提供与其需求相关的权益，而不是只在促销时群发广告；活动后开展数据复盘，比较活动前后销售额、毛利、退款率、获客成本和会员复购，评估活动真实效果；为会员提供分层权益、专属服务、积分兑换和复购优惠，提升长期留存。评分要点：第（1）问合计 1 分、日均 1 分、增长幅度 2 分，共 4 分（数值在合理误差范围内即可）；第（2）问答出三点得 2 分；第（3）问针对价格诚信提出合理建议得 2 分、针对会员运营提出合理建议得 1 分，共 3 分；条理清晰、结合数据得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查店铺活动效果测算与会员运营复盘。活动期销售额合计 64000 元、日均约 21333.3 元，较活动前日均 8000 元增长约 166.7%，说明活动短期拉动明显；但活动后日均回落到 6500 元，可能源于需求透支、价格恢复、履约体验下降、信任受损或新会员承接不足。活动不能只看短期销售额，还要关注毛利、退款、获客成本和会员留存；同时应坚持诚信定价，避免“先涨价后打折”损害消费者信任。常见错误是把活动期总销售额直接与活动前日均相比而不统一时间口径，或只盯销售额而忽略活动后的回落和会员经营。",
+      "tags": [
+        "网店运营",
+        "店铺活动",
+        "会员运营",
+        "数据分析"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-data-ops-07",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-data-ops-08",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-data-ops-09",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-data-ops-10",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-data-ops-11",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-data-ops-12",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-data-viz-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-python-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-ecom-ops-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-data-viz-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-python-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-ecom-ops-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-data-viz-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-python-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-ecom-ops-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-data-viz-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-python-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-ecom-ops-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-data-ops-16",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-data-ops-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-data-ops-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-data-python-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-data-viz-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-ecom-ops-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-data-python-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-data-viz-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-data-ops-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 确认营销用途和用户授权范围是否覆盖短信、电话等触达方式；确认数据收集时是否已告知并取得相应同意，是否涉及拒绝营销的用户；确认内部数据导出与共享的审批流程和责任人；确认接收方、使用范围、保存期限和销毁要求；确认触达方式是否符合通信与个人信息保护相关要求；评估是否必须提供完整明细。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(2) 只提供完成召回所需的最小字段，如用内部用户标识代替姓名，手机号按营销系统对接需要脱敏或由系统批量触达；浏览记录和订单明细尽量汇总为标签或分群结果；不在导出文件中同时提供姓名、完整手机号和详细地址；在受控环境内处理，设置访问权限和有效期，使用后及时删除。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(3) 明确告知“出了事由业务负责”不能免除数据运营岗和公司的合规责任；说明风险并提出替代方案（如由系统侧按分群直接触达、提供脱敏名单）；请业务走正式审批并由其负责人确认用途和范围；必要时上报数据安全负责人或法务合规人员；保留沟通和审批记录。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-data-ops-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 5 月客单价 = 1440000 ÷ 2400 = 600（元）；6 月客单价 = 1800000 ÷ 2880 = 625（元）。\n(2) 5 月支付转化率 = 2400 ÷ 120000 × 100% = 2.0%；6 月支付转化率 = 2880 ÷ 150000 × 100% = 1.92% ≈ 1.9%。\n(3) 5 月净销售额 = 144 - 8 = 136（万元）；6 月净销售额 = 180 - 9 = 171（万元）；净销售额环比增长率 =（171 - 136）÷ 136 × 100% ≈ 25.7%。\n(4) 6 月访客数由 12 万增至 15 万，增长 25.0%，是净销售额增长的主要驱动因素；客单价由 600 元提升至 625 元（增长约 4.2%），也有正向贡献；支付转化率由 2.0% 降至 1.9%，效率略有下降。还需补看：退款率及其变化、毛利或利润率、新老客结构与获客成本、渠道流量结构与投放费用、复购与留存、活动或促销的可持续性等，以判断增长是否健康、可持续。\n评分要点：第(1)问 600 元、625 元各 1 分，共 2 分；第(2)问 2.0%、1.9% 各 1 分，共 2 分；第(3)问 136 万元、171 万元各 1 分，环比增长率 25.7% 得 1 分，共 3 分；第(4)问指出访客增长为主要驱动得 1 分，说明其他指标贡献得 1 分，补看指标合理得 1 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-data-ops-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 数据取数与报表流程自动化程度低，过度依赖手工；缺少统一指标口径和指标字典；缺少日常监控与异常预警机制，被动响应业务；复盘缺少行动项跟踪和闭环机制；数据工具、模板和责任分工不清晰。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 梳理周报数据源与指标，建立自动取数、定时刷新和模板化报表，减少重复手工；建立指标字典和口径评审流程，明确责任人及变更通知；设置核心指标监控看板与异常阈值预警，明确谁看、谁查、多久反馈；复盘报告统一行动项模板，记录责任人、完成时间和验收标准，定期跟踪；组织数据工具与分析方法培训；建立数据质量核对和问题台账。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 周报制作时长与人工操作次数是否下降；报表口径争议和返工次数是否减少；异常从发生到发现、响应的时间是否缩短；复盘行动项按期完成率和闭环率；数据错误率或重复投诉次数；业务使用报表和采纳建议的情况等。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-data-python-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-data-viz-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 应选折线图。1—3 月销售额是按时间顺序连续记录的指标，折线图能直观反映销售额随时间上升的走势；图中应标明月份、金额单位，并可在数据点上标注具体数值。\n(2) 应选饼图（或环形图）。饼图适合展示“部分占整体”的构成关系，本题只有 3 个渠道且占比合计为 100%，较适合用饼图，并应标注百分比。前提与注意事项：各分类互不重叠、相加等于整体；类别不宜过多；若类别很多或数值彼此接近，饼图难以比较，应改用条形图。\n(3) 应选柱形图（门店较多或名称较长时可用横向条形图）。按销售额从高到低排序，即中心店 32、东城店 28、西城店 25、南城店 20、大学城店 15，便于快速看出排名；纵轴（数值轴）一般从 0 开始，并标注数值和单位。\n(4) 可选用直方图。题目给出的是连续的时间区间，直方图用相邻的柱表示各区间的频数，柱与柱之间通常不留间隔（或间隔很小），以体现区间的连续性和柱宽所代表的区间长度；如果只是把时段当作彼此独立的类别来比较人次多少，也可以用普通柱形图，此时柱子之间可以留间隔，但表达的是类别比较而不是连续分布。\n(5) 规范图表至少应包含：清晰的标题（说明对象、时间、指标）；坐标轴名称及单位；刻度与数值标注；多系列时的图例；数据来源与统计时间；统一直观的配色、合适的图表类型与排序；避免截断坐标轴等误导性处理。答出任意四点即可。\n评分要点：第(1)问答出折线图及趋势理由得 1 分；第(2)问答出饼图/环形图得 1 分，答出适用前提与类别不宜过多等注意事项得 1 分，共 2 分；第(3)问答出柱形图或条形图得 1 分，答出从高到低排序得 1 分，共 2 分；第(4)问答出直方图及柱间通常不留间隔得 1 分；第(5)问答出任意四个要素得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-ecom-ops-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）活动 3 天销售额合计 = 18000 + 21000 + 25000 = 64000 元；活动期间日均销售额 = 64000 ÷ 3 ≈ 21333.3 元；与活动前日均销售额 8000 元相比，增长幅度 =（21333.3 - 8000）÷ 8000 × 100% ≈ 166.7%（也可用 64000 与活动前 3 天合计 24000 相比，同样增长约 166.7%）。（2）可能原因：活动期间集中释放了部分消费需求，活动后出现短暂回落；活动结束后价格恢复，对价格敏感的消费者购买意愿下降；部分会员反映“先涨价后打折”，若存在先提价再优惠的情况，会损害消费者信任，降低后续购买意愿；活动期间订单多，可能出现发货慢、客服响应不及时等体验问题，影响复购；新增会员可能尚未建立粘性，缺少后续承接；也可能受到季节、节假日等外部因素影响。（3）改进建议：诚信定价，活动前如实标注价格和优惠条件，不得先涨价再虚构折扣或使用误导性的原价；活动规则清晰透明，满减、积分、优惠券的适用条件和期限要明示；活动前做好库存、客服和物流准备，保障履约体验；对新会员及时做好欢迎、积分查询和使用提醒，提供与其需求相关的权益，而不是只在促销时群发广告；活动后开展数据复盘，比较活动前后销售额、毛利、退款率、获客成本和会员复购，评估活动真实效果；为会员提供分层权益、专属服务、积分兑换和复购优惠，提升长期留存。评分要点：第（1）问合计 1 分、日均 1 分、增长幅度 2 分，共 4 分（数值在合理误差范围内即可）；第（2）问答出三点得 2 分；第（3）问针对价格诚信提出合理建议得 2 分、针对会员运营提出合理建议得 1 分，共 3 分；条理清晰、结合数据得 1 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

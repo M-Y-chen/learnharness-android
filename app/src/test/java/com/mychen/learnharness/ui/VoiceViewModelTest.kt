@@ -8,8 +8,10 @@ import com.mychen.learnharness.network.ChatService
 import com.mychen.learnharness.network.StreamEvent
 import com.mychen.learnharness.voice.AsrResult
 import com.mychen.learnharness.voice.AsrService
+import com.mychen.learnharness.voice.InMemoryVoiceSettingsStore
 import com.mychen.learnharness.voice.RecordOutcome
 import com.mychen.learnharness.voice.VoiceRecorder
+import com.mychen.learnharness.voice.VoiceInputPreference
 import com.mychen.learnharness.voice.VoiceState
 import com.mychen.learnharness.voice.WavEncoder
 import kotlinx.coroutines.CancellationException
@@ -71,6 +73,8 @@ class VoiceViewModelTest {
             streamPersistIntervalMs = 0L,
             voiceRecorder = recorder,
             asrService = asr,
+            // 非 Pro 默认关闭：既有云端语音测试显式开启「语音输入」总开关。
+            voiceSettingsStore = InMemoryVoiceSettingsStore(VoiceInputPreference(userSet = true, enabled = true)),
         )
     }
 
@@ -122,6 +126,7 @@ class VoiceViewModelTest {
         assertTrue("不应自动开始生成", !viewModel.generation.value.isGenerating)
         assertEquals(VoiceState.Idle, viewModel.voiceState.value)
         assertEquals(1, recorder.startCalls)
+        assertEquals("自备 Key 云端来源最长 120 秒", listOf(120_000L), recorder.limits)
         assertEquals(1, asr.calls.size)
         assertEquals("模型服务为 DeepSeek 时复用模型 Key", "sk-deepseek", asr.calls.single().first)
         assertTrue(wavBytes.contentEquals(asr.calls.single().second))
@@ -378,12 +383,14 @@ private class FakeVoiceRecorder : VoiceRecorder {
     var startCalls = 0
     var stopRequests = 0
     var cancelCalls = 0
+    val limits = mutableListOf<Long>()
     var outcome: RecordOutcome = RecordOutcome.Success(WavEncoder.encode(ByteArray(6400)), 200L)
     var ticksBeforeReturn: List<Long> = listOf(200L)
     var gate: CompletableDeferred<Unit>? = null
 
-    override suspend fun record(onTick: (elapsedMs: Long) -> Unit): RecordOutcome {
+    override suspend fun record(onTick: (elapsedMs: Long) -> Unit, maxDurationMs: Long): RecordOutcome {
         startCalls++
+        limits += maxDurationMs
         for (tick in ticksBeforeReturn) onTick(tick)
         gate?.await()
         return outcome

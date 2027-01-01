@@ -1,0 +1,2075 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-net-helpdesk-a",
+  "title": "IT技术支持工程师岗位笔试模拟卷（A卷）",
+  "jobId": "job-net-helpdesk",
+  "jobTitle": "IT技术支持工程师",
+  "familyId": "fam-network",
+  "familyTitle": "网络与安全",
+  "directionId": "net",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-net-helpdesk-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某员工打电话给 IT 服务台：“我的电脑上不了网，下午要开会，快点帮我看看。”作为 IT 技术支持工程师，受理时首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接告诉员工“重启电脑试试”，然后挂断电话"
+        },
+        {
+          "id": "B",
+          "text": "记录报修人、联系方式、故障现象、影响范围与期望时间，创建工单并告知下一步处理安排"
+        },
+        {
+          "id": "C",
+          "text": "让员工自己把电脑搬到机房，排队等待处理"
+        },
+        {
+          "id": "D",
+          "text": "先承诺“10 分钟内一定修好”，无需记录"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。受理报修时应先记录报修人、联系方式、故障现象、影响范围和期望时间，创建工单并说明下一步安排，便于跟踪和交接。A 只给一句建议就挂断，既未记录也无法确认问题是否解决；C 给用户增加负担、影响体验；D 未经评估就过度承诺且不留记录，容易失信和漏单。",
+      "tags": [
+        "IT支持",
+        "工单受理",
+        "服务规范"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-net-helpdesk-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某员工电脑能正常访问公司内部系统，但打开外部网站时提示“找不到服务器”；工程师直接用该网站的 IP 地址访问可以打开。最可能导致该现象的原因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "网卡驱动损坏"
+        },
+        {
+          "id": "B",
+          "text": "浏览器默认主页被修改"
+        },
+        {
+          "id": "C",
+          "text": "本机 DNS 配置错误或 DNS 解析异常"
+        },
+        {
+          "id": "D",
+          "text": "默认网关地址配置错误"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。浏览器用域名访问网站时需要先通过 DNS 把域名解析成 IP 地址；直接用 IP 能打开，说明网络连通和网关基本正常，问题更可能在域名解析环节。A 网卡驱动损坏会影响所有网络访问；B 默认主页被修改只改变打开浏览器时的页面，不会造成“找不到服务器”；D 网关错误会影响访问外部 IP，直接用 IP 也应无法打开。",
+      "tags": [
+        "IT支持",
+        "DNS",
+        "域名解析",
+        "网络基础"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-net-helpdesk-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "IT 支持工程师需要远程控制员工电脑排查问题。操作前最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接连接并操作，不需要告知员工，以免耽误时间"
+        },
+        {
+          "id": "B",
+          "text": "趁员工不在工位时远程查看其个人文件"
+        },
+        {
+          "id": "C",
+          "text": "连接后先把员工桌面文件全部复制到本地备份，再进行操作"
+        },
+        {
+          "id": "D",
+          "text": "说明远程目的与操作范围，征得员工同意并提示保存工作，操作中避免查看与故障无关的个人文件，结束后告知结果"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。远程支持会接触员工终端和个人工作内容，操作前应说明目的与范围、征得同意并提示保存工作，操作中只看与故障相关的信息，结束后告知处理结果。A 未经告知即控制他人电脑，缺乏尊重且易引发纠纷；B 查看与故障无关的个人文件侵犯隐私；C 擅自复制员工文件既不必要也有数据泄露风险。",
+      "tags": [
+        "IT支持",
+        "远程支持",
+        "服务礼仪",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-net-helpdesk-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某员工到 IT 服务台称忘记办公系统登录密码，要求立即重置，并表示“我是某某部门的，直接帮我改一下就行”。工程师最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先核验员工身份和账号归属，按流程重置为临时口令，要求首次登录修改，不向他人透露口令并记录工单"
+        },
+        {
+          "id": "B",
+          "text": "直接把口令改成员工姓名的拼音，方便其记忆"
+        },
+        {
+          "id": "C",
+          "text": "让员工借用同部门同事的账号临时登录"
+        },
+        {
+          "id": "D",
+          "text": "把重置后的口令发到部门群里方便领取"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。重置口令属于账号敏感操作，应先核验身份和账号归属，按流程生成临时口令并要求首次登录修改，同时记录工单，防止冒用和口令泄露。B 使用姓名拼音等弱口令容易被猜测；C 借用他人账号会使操作无法追溯到本人；D 把口令发到群里等于公开，严重违反账号安全要求。",
+      "tags": [
+        "IT支持",
+        "账号管理",
+        "身份核验",
+        "密码重置"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-net-helpdesk-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "IT 支持工程师为新员工准备一台办公电脑，交付前应完成的工作是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要硬件能开机，无需安装软件和进行安全设置"
+        },
+        {
+          "id": "B",
+          "text": "安装岗位所需软件和防病毒软件、更新安全补丁，配置账号权限与屏幕锁定，并登记资产信息"
+        },
+        {
+          "id": "C",
+          "text": "为避免后续麻烦，给新员工本机管理员权限并关闭系统更新"
+        },
+        {
+          "id": "D",
+          "text": "把上一位使用人的个人文件一并保留，方便新员工参考"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。新终端交付前应安装岗位所需软件和防病毒软件、更新安全补丁，按岗位配置账号权限和屏幕锁定，并登记资产，确保设备安全可用、责任清晰。A 只保证开机无法满足办公和安全要求；C 滥给管理员权限、关闭更新会放大安全风险；D 保留前任使用人的个人文件可能泄露隐私和公司信息。",
+      "tags": [
+        "IT支持",
+        "终端交付",
+        "安全配置",
+        "资产管理"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-net-helpdesk-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某部门员工反映共享打印机无法打印，任务一直停留在队列中，打印机屏幕显示“脱机”。作为 IT 支持工程师，首先应检查的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "打印机墨盒或硒鼓余量是否充足"
+        },
+        {
+          "id": "B",
+          "text": "公司所有交换机的配置"
+        },
+        {
+          "id": "C",
+          "text": "打印机电源与网络连接、是否处于脱机状态，以及打印队列和打印服务是否正常"
+        },
+        {
+          "id": "D",
+          "text": "员工电脑的浏览器版本是否最新"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。打印机显示“脱机”且任务积压，应先检查打印机电源、网络连接和脱机状态，再看打印队列与打印服务是否卡住，这是最直接相关的排查方向。A 墨盒或硒鼓余量不足会影响打印质量或导致无法打印，但通常不会让打印机显示“脱机”、任务停留在队列；B 排查全部交换机范围过大，容易影响其他业务；D 浏览器版本与共享打印无关。",
+      "tags": [
+        "IT支持",
+        "打印设备",
+        "故障排查"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-01",
+      "topic": "网络体系结构与OSI/TCP-IP模型",
+      "prompt": "在 OSI 参考模型中，负责逻辑寻址、路由选择并在不同网络之间转发数据包的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "网络层"
+        },
+        {
+          "id": "B",
+          "text": "数据链路层"
+        },
+        {
+          "id": "C",
+          "text": "传输层"
+        },
+        {
+          "id": "D",
+          "text": "应用层"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。网络层负责逻辑寻址、路由选择和分组转发，把数据包从源网络送到目的网络。B 数据链路层负责在相邻节点之间成帧、进行 MAC 地址寻址和差错检测；C 传输层负责端到端的连接、可靠传输与流量控制；D 应用层直接面向用户提供网络服务。",
+      "tags": [
+        "OSI",
+        "网络层",
+        "分层模型"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-sec-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-01",
+      "topic": "网络安全基础与常见威胁",
+      "prompt": "网络安全的基本目标中，确保信息不被未授权用户查看或泄露的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "机密性"
+        },
+        {
+          "id": "B",
+          "text": "完整性"
+        },
+        {
+          "id": "C",
+          "text": "可用性"
+        },
+        {
+          "id": "D",
+          "text": "不可否认性"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。机密性要求信息只能被授权用户访问，防止未授权查看或泄露。B 完整性强调信息在存储和传输过程中不被未授权篡改、丢失或破坏；C 可用性强调授权用户在需要时能够正常访问信息和系统；D 不可否认性（抗抵赖）强调通信双方不能否认已经发生的行为，不属于 CIA 三要素中的基本目标。",
+      "tags": [
+        "网络安全",
+        "机密性",
+        "CIA"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "编写一个标准 HTML 页面时，文件开头用于声明文档类型、告诉浏览器按 HTML 标准解析的语句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<!DOCTYPE html>`"
+        },
+        {
+          "id": "B",
+          "text": "`<html>`"
+        },
+        {
+          "id": "C",
+          "text": "`<head>`"
+        },
+        {
+          "id": "D",
+          "text": "`<body>`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`<!DOCTYPE html>` 是文档类型声明，告诉浏览器按 HTML5 标准解析文档，通常写在文档最前面。B 的 `<html>` 是根元素，包裹整个页面；C 的 `<head>` 存放标题、字符编码等元信息；D 的 `<body>` 存放页面可见内容，它们都不是文档类型声明。",
+      "tags": [
+        "HTML",
+        "DOCTYPE",
+        "文档结构"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-02",
+      "topic": "物理层与传输介质",
+      "prompt": "下列传输介质中，利用光的全反射传输信号、不受电磁干扰影响且适合长距离主干传输的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "非屏蔽双绞线"
+        },
+        {
+          "id": "B",
+          "text": "同轴电缆"
+        },
+        {
+          "id": "C",
+          "text": "光纤"
+        },
+        {
+          "id": "D",
+          "text": "无线电波"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。光纤利用光在纤芯中的全反射传输信号，不受外界电磁干扰影响，传输损耗低、带宽高，常用于楼宇之间或运营商的主干链路。A 非屏蔽双绞线以电信号传输，距离较短且易受电磁干扰；B 同轴电缆同样传输电信号，抗干扰能力有限；D 无线电波需要开放空间传播，易受遮挡和干扰，不适合作为长距离主干介质。",
+      "tags": [
+        "物理层",
+        "光纤",
+        "传输介质"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-sec-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-02",
+      "topic": "防火墙与访问控制",
+      "prompt": "防火墙部署在不同安全区域之间，其主要作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提高内网终端的处理器性能"
+        },
+        {
+          "id": "B",
+          "text": "自动备份服务器上的业务数据"
+        },
+        {
+          "id": "C",
+          "text": "依据安全策略对进出网络的流量进行检查与控制"
+        },
+        {
+          "id": "D",
+          "text": "为无线终端提供信号覆盖和加密接入"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。防火墙位于不同安全区域之间，按照预先配置的安全策略对进出的流量进行检查，允许符合策略的流量通过、拒绝不符合策略的流量，从而控制访问、缩小攻击面。A 与防火墙无关；B 数据备份由备份系统或相关工具完成；D 无线信号覆盖和无线加密接入由无线接入点等设备实现，不是防火墙的主要作用。",
+      "tags": [
+        "防火墙",
+        "安全区域",
+        "访问控制"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "prompt": "某页面中多个提示段落都设置了 `class=\"note\"`。要在 CSS 中统一选中这些元素，应使用的选择器是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`#note`"
+        },
+        {
+          "id": "B",
+          "text": "`note`"
+        },
+        {
+          "id": "C",
+          "text": "`.note`"
+        },
+        {
+          "id": "D",
+          "text": "`*note`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。类选择器以点号开头，`.note` 会选中所有 `class` 属性包含 `note` 的元素。A 的 `#note` 是 id 选择器，只匹配 id 为 `note` 的一个元素；B 的 `note` 是元素（标签）选择器，匹配名为 `note` 的标签而不是 class；D 的 `*note` 不是合法的类选择器写法。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "类选择器"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "以太网交换机在转发数据帧时，主要根据帧中的（　）地址决定从哪个端口转发。",
+      "options": [
+        {
+          "id": "A",
+          "text": "源 IP 地址"
+        },
+        {
+          "id": "B",
+          "text": "目的 MAC 地址"
+        },
+        {
+          "id": "C",
+          "text": "源端口号"
+        },
+        {
+          "id": "D",
+          "text": "目的端口号"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。二层交换机维护 MAC 地址表，转发时查找帧的目的 MAC 地址对应的端口，从而把帧从正确端口送出。A 源 IP 地址和 D 目的端口号属于网络层、传输层及以上信息，不是二层交换机转发帧的依据；C 源端口号用来标识发送方进程，也不用于交换机查找转发端口。",
+      "tags": [
+        "交换机",
+        "MAC 地址",
+        "数据链路层"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-sec-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-03",
+      "topic": "加密、数字签名与证书基础",
+      "prompt": "在对称加密体制中，加密和解密通常使用（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一对不同的公钥和私钥"
+        },
+        {
+          "id": "B",
+          "text": "相同的密钥"
+        },
+        {
+          "id": "C",
+          "text": "只有公钥，不需要其他密钥"
+        },
+        {
+          "id": "D",
+          "text": "待加密数据的哈希值作为密钥"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。对称加密中，发送方和接收方使用相同的密钥进行加密和解密，因此密钥必须通过安全渠道预先共享或协商并妥善保护。A 描述的是非对称加密体制，公钥和私钥成对使用；C 错误：对称加密不能只靠公钥完成双向加解密；D 错误：哈希值是对数据的摘要，不是对称加密的密钥，也不能当作密钥使用。",
+      "tags": [
+        "对称加密",
+        "密钥",
+        "密码学基础"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某导航栏容器设置了 `display: flex;`，未设置 `flex-direction`。其子项默认的排列方向是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "从上到下垂直排列"
+        },
+        {
+          "id": "B",
+          "text": "从左到右水平排列（主轴为水平方向）"
+        },
+        {
+          "id": "C",
+          "text": "从右下到左上沿对角线排列"
+        },
+        {
+          "id": "D",
+          "text": "按子项在 HTML 中出现的顺序随机排列"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`display: flex` 建立 Flex 容器后，`flex-direction` 的默认值为 `row`，即主轴为水平方向，子项从左到右依次排列。A 对应的是 `flex-direction: column`；C、D 都不是 Flex 布局的默认排列方式。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "flex-direction",
+        "页面布局"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某主机配置的 IPv4 地址为 192.168.1.100，子网掩码为 255.255.255.0，该主机所在网段的网络地址是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "192.168.1.255"
+        },
+        {
+          "id": "B",
+          "text": "192.168.0.0"
+        },
+        {
+          "id": "C",
+          "text": "192.168.1.100"
+        },
+        {
+          "id": "D",
+          "text": "192.168.1.0"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。将 IP 地址与子网掩码按位进行与运算：192.168.1.100 与 255.255.255.0 运算后得到 192.168.1.0，即该网段的网络地址。A 192.168.1.255 是该网段的广播地址；B 192.168.0.0 是把第三段也掩去后得到的结果，与 /24 掩码不符；C 192.168.1.100 是主机自身的地址，不是网络地址。",
+      "tags": [
+        "IPv4",
+        "子网掩码",
+        "网络地址"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-sec-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-04",
+      "topic": "Web常见攻击与防护",
+      "prompt": "Web 应用中，攻击者将恶意脚本嵌入网页，其他用户浏览该页面时脚本在浏览器中执行，这类攻击是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "SQL 注入"
+        },
+        {
+          "id": "B",
+          "text": "拒绝服务攻击"
+        },
+        {
+          "id": "C",
+          "text": "暴力破解"
+        },
+        {
+          "id": "D",
+          "text": "跨站脚本攻击（XSS）"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。跨站脚本攻击（XSS）是攻击者把恶意脚本注入网页，当其他用户访问页面时，脚本在用户浏览器中执行，可能窃取会话信息或篡改页面内容。A SQL 注入是把恶意内容注入数据库查询语句，操纵数据库；B 拒绝服务攻击是耗尽目标资源使其无法正常提供服务；C 暴力破解是反复尝试口令或密钥，与在网页中嵌入脚本不同。",
+      "tags": [
+        "XSS",
+        "Web 安全",
+        "跨站脚本"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "prompt": "在 JavaScript 中，希望声明一个只在当前代码块内有效、且后续可以重新赋值的变量，应使用的关键字是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`var`"
+        },
+        {
+          "id": "B",
+          "text": "`const`"
+        },
+        {
+          "id": "C",
+          "text": "`function`"
+        },
+        {
+          "id": "D",
+          "text": "`let`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`let` 声明的变量具有块级作用域，并且可以重新赋值，符合“只在当前代码块内有效、后续可以重新赋值”的要求。A 的 `var` 声明的变量是函数作用域（或全局作用域），不限于当前代码块；B 的 `const` 也是块级作用域，但声明后不能重新赋值；C 的 `function` 用于声明函数，不是声明普通变量的关键字。",
+      "tags": [
+        "JavaScript",
+        "let",
+        "块级作用域",
+        "变量声明"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "IT 服务台受理用户报修时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用户情绪着急时，先承诺“肯定 5 分钟修好”，避免对方继续追问"
+        },
+        {
+          "id": "B",
+          "text": "复述并确认故障现象、发生时间、影响范围、报错信息和联系方式"
+        },
+        {
+          "id": "C",
+          "text": "按影响范围和紧急程度对工单分级，并在工单中记录处理过程和结果"
+        },
+        {
+          "id": "D",
+          "text": "首问负责：不能立即解决的说明下一步安排，转交他人时同步已掌握的信息并跟进"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。受理时应复述确认故障现象、时间、影响范围、报错和联系方式，按影响与紧急程度分级并记录处理过程，同时落实首问负责，转交时同步信息并跟进。A 为安抚用户随口承诺无法保证的时限，兑现不了会损害信任，正确做法是说明处理安排和预计反馈时间。",
+      "tags": [
+        "IT支持",
+        "工单受理",
+        "工单分级",
+        "首问负责"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "IT 支持工程师为员工配置和维护办公终端，下列做法符合安全要求的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "新终端交付前安装防病毒软件、更新安全补丁，并设置屏幕锁定和强口令"
+        },
+        {
+          "id": "B",
+          "text": "为方便员工，把本机管理员账号和口令统一设置成简单口令并贴在显示器上"
+        },
+        {
+          "id": "C",
+          "text": "员工离职后，其账号和邮箱可长期保留，方便同事继续使用"
+        },
+        {
+          "id": "D",
+          "text": "外来 U 盘先查杀病毒并确认用途后再接入办公电脑；重要数据按制度备份"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。终端交付前应装好防病毒软件、更新补丁并设置屏幕锁定和强口令；外来存储介质应先查杀并确认用途，重要数据按制度备份。B 使用简单口令并贴在显示器上，等于公开管理员权限；C 离职账号长期保留会被他人共用，无法追溯且易被冒用，应按流程停用或回收。",
+      "tags": [
+        "IT支持",
+        "终端安全",
+        "补丁",
+        "数据备份"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "用户反映无法访问网络时，IT 支持工程师可采用下列排查方法与工具，其中正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为快速恢复，直接修改公司出口防火墙策略并放开全部端口"
+        },
+        {
+          "id": "B",
+          "text": "只需能 ping 通外部网站，即可断定内网、DNS 和业务系统都正常"
+        },
+        {
+          "id": "C",
+          "text": "先查看本机 IP 地址、子网掩码和默认网关，再用 `ping` 测试网关与外部地址，逐段排查 DNS、交换端口与业务系统"
+        },
+        {
+          "id": "D",
+          "text": "对故障终端与正常终端做对比，检查网线、网卡、无线信号、代理与防火墙策略，逐步缩小范围"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。网络排障应由近到远、分段验证：先看本机地址和网关配置，再测试网关与外部连通性，逐段检查 DNS、端口和业务系统；与正常终端对比能快速缩小范围。A 未定位原因就放开出口防火墙全部端口，会带来严重安全风险；B 仅能 ping 通外部网站，不能证明内网业务系统或 DNS 一定正常，判断过于绝对。",
+      "tags": [
+        "IT支持",
+        "网络排查",
+        "对比法",
+        "连通性测试"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-01",
+      "topic": "网络体系结构与OSI/TCP-IP模型",
+      "prompt": "关于网络体系结构、OSI 参考模型与 TCP/IP 模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分层设计使各层相对独立，某一层的实现发生变化时，其他层受到的影响通常较小"
+        },
+        {
+          "id": "B",
+          "text": "应用层产生的数据向下传递时，传输层会加上相应首部，再交给网际层处理"
+        },
+        {
+          "id": "C",
+          "text": "OSI 参考模型是互联网中实际广泛运行的协议集合，TCP/IP 只是一个理论参考模型"
+        },
+        {
+          "id": "D",
+          "text": "数据链路层负责端到端的可靠传输，传输层负责相邻节点之间的帧传输"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。分层模型的核心思想是把复杂通信任务划分给若干相对独立的层次，每层通过接口为上层提供服务，某层实现变化对其他层影响较小，A 正确；发送方数据从应用层向下传递，传输层添加相应首部（TCP 或 UDP）后交给网际层，B 正确。C 错误：OSI 是理论参考模型，互联网中实际广泛使用的是 TCP/IP 协议族及其体系结构；D 错误：数据链路层负责相邻节点之间的帧传输，传输层负责端到端的数据传输，二者职责被说反了。",
+      "tags": [
+        "OSI",
+        "TCP/IP",
+        "分层模型",
+        "封装"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "关于 HTML 文档结构与常用标签，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<meta charset=\"UTF-8\">` 放在 `<head>` 中，可以告诉浏览器使用 UTF-8 解析文档，减少中文乱码。"
+        },
+        {
+          "id": "B",
+          "text": "`<ol>` 定义有序列表，`<li>` 定义列表项；`<table>` 中 `<tr>` 表示行，`<td>` 表示单元格。"
+        },
+        {
+          "id": "C",
+          "text": "为图片设置的 `alt` 属性会在图片正常显示时作为说明文字显示在图片下方。"
+        },
+        {
+          "id": "D",
+          "text": "`<a>` 标签只能通过 `href` 属性链接到外部网站，不能链接到同一站点内的其他 HTML 文件。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：`<meta charset=\"UTF-8\">` 声明字符编码，浏览器按 UTF-8 解析页面，可减少中文乱码。B 正确：`<ol>` 是有序列表、`<ul>` 是无序列表，`<li>` 表示列表项；表格由 `<tr>` 组织行、`<td>`/`<th>` 组织单元格。C 错误：`alt` 是替代文本，主要在图片无法显示时显示，或供屏幕阅读器朗读，图片正常显示时不会作为说明文字显示在图片下方。D 错误：`<a>` 的 `href` 既可以指向外部地址，也可以指向同一站点内的其他文件（如 `contact.html`），还可以指向页内锚点。",
+      "tags": [
+        "HTML",
+        "meta",
+        "列表",
+        "表格",
+        "超链接"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-02",
+      "topic": "防火墙与访问控制",
+      "prompt": "关于防火墙与访问控制，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "防火墙安全策略通常遵循“默认拒绝、按需放行”的原则，以减少不必要的暴露面"
+        },
+        {
+          "id": "B",
+          "text": "互联网访问 DMZ 中 Web 服务时，为方便排错，应放行所有端口并关闭日志记录"
+        },
+        {
+          "id": "C",
+          "text": "防火墙规则应明确源地址、目的地址、协议、端口、动作和生效方向等要素，规则应尽量具体"
+        },
+        {
+          "id": "D",
+          "text": "防火墙可以按安全区域实施访问控制，但不能替代终端补丁、强口令等措施，需要多层防护"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。默认拒绝、按需放行能减少开放的服务和端口，降低攻击面，A 正确；防火墙规则应明确源、目的、协议、端口、动作和方向等要素，尽量具体，C 正确；防火墙只是边界防护手段，终端补丁、强口令、最小权限和备份等措施同样必要，D 正确。B 错误：为方便排错而放行所有端口并关闭日志会显著扩大攻击面，还会使攻击行为无法追溯；应对 Web 服务只开放必要端口，并保留日志记录。",
+      "tags": [
+        "防火墙",
+        "默认拒绝",
+        "安全策略",
+        "多层防护"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "关于数据链路层与以太网，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "以太网 MAC 地址长度为 32 位，由网络层协议统一分配"
+        },
+        {
+          "id": "B",
+          "text": "以太网帧中除数据字段外，还包括目的 MAC 地址、源 MAC 地址、类型等字段，帧尾包含用于差错检测的校验序列"
+        },
+        {
+          "id": "C",
+          "text": "交换机通过记录“MAC 地址—端口”映射表，可以把已知单播帧从对应端口精确转发出去"
+        },
+        {
+          "id": "D",
+          "text": "交换式全双工以太网中，每个端口仍然必须启用 CSMA/CD 才能正常通信"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。以太网帧封装了目的 MAC 地址、源 MAC 地址、类型、数据和帧校验序列等字段，接收方通过帧校验序列检测传输中的比特差错，B 正确；交换机学习源 MAC 地址与端口的对应关系，查找目的 MAC 地址后可从对应端口精确转发已知单播帧，C 正确。A 错误：MAC 地址长度为 48 位，通常由网卡厂商分配，不是网络层统一分配的 32 位地址；D 错误：交换式全双工以太网中收发各自使用独立通道，端口之间不产生冲突，不需要依赖 CSMA/CD，CSMA/CD 主要针对早期共享式半双工以太网。",
+      "tags": [
+        "以太网帧",
+        "MAC 地址",
+        "交换机",
+        "CSMA/CD"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "关于页面布局与响应式设计，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在 Flex 布局中，`flex: 1` 会让子项固定为 100px 宽，不会随容器宽度变化。"
+        },
+        {
+          "id": "B",
+          "text": "`flex-wrap: wrap;` 允许 Flex 子项在主轴空间不足时换行，而默认值 `nowrap` 会尽量把子项挤在一行。"
+        },
+        {
+          "id": "C",
+          "text": "使用相对单位（如 `%`、`rem`）或媒体查询，可以让页面在不同宽度的屏幕上调整布局；媒体查询依据视口宽度等条件应用不同样式。"
+        },
+        {
+          "id": "D",
+          "text": "响应式设计只依靠设置固定的像素宽度即可实现，不需要考虑视口宽度。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：`flex-wrap` 默认值为 `nowrap`，设置 `wrap` 后子项空间不足时会换到下一行。C 正确：相对单位能随参考尺寸变化，媒体查询能针对不同视口应用不同样式，二者都是响应式设计的常用手段。A 错误：`flex: 1` 是 `flex-grow: 1`、`flex-shrink: 1`、`flex-basis: 0%` 的简写，子项会按比例分配剩余空间，并不是固定 100px。D 错误：只使用固定像素宽度难以适配不同屏幕，响应式设计需要结合视口、相对单位和媒体查询等手段。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "响应式",
+        "媒体查询",
+        "相对单位"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某公司本周有 15 名新员工入职。IT 支持工程师需要为他们完成办公电脑和账号的准备工作。请回答：\n(1) 新员工入职前，IT 支持应准备和确认哪些事项？至少写出 4 项。\n(2) 新员工到岗当天，从设备交付到系统可用，应完成哪些主要步骤？至少写出 3 个步骤。\n(3) 交付完成后，还应做好哪些确认与记录？至少写出 3 项。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 核对入职名单、岗位与到岗时间；准备或检查电脑、显示器、键鼠等设备与外设；按岗位创建账号、邮箱和初始权限；准备办公软件、网络接入和必要的安全设置；登记资产编号；与用人部门确认交付时间、地点和对接人。（答出 4 项及以上得 4 分，每少 1 项扣 1 分）\n(2) 核对身份并办理设备领用登记；交付电脑并检查外观和配件；接入网络并用账号登录，确认网络与账号正常；安装或配置办公软件、邮箱、打印和共享访问；按岗位确认权限；请新员工试用关键操作并确认可用。（答出 3 个及以上合理步骤得 3 分，每少 1 个扣 1 分）\n(3) 请员工在领用单上签字确认；更新资产台账与账号权限记录；提示修改初始口令和终端安全注意事项；告知报修渠道与服务台联系方式；必要时在 1～2 天后回访使用情况并记录。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查 IT 支持的新员工入职交付流程。标准化流程应覆盖入职前准备、到岗当天交付和交付后确认三个环节，既要让员工“拿到能用”，也要做到资产、账号和权限可追溯。常见错误是只装电脑不登记资产、不确认权限，或交付后不告知报修渠道，导致后续问题难以及时定位。",
+      "tags": [
+        "IT支持",
+        "入职支持",
+        "终端交付",
+        "流程"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某公司三楼办公区员工反映：无线网络近一周时断时续，下午高峰时段视频会议经常卡顿，手机和电脑都有类似现象；同一栋楼其他楼层无线基本正常。请回答：\n(1) 接到报修后，需要先收集哪些信息？至少写出 3 项。\n(2) 请写出主要排查步骤和可能原因，至少写出 4 个排查步骤。\n(3) 在排查和整改期间，应如何向用户沟通并减少影响？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 受影响的具体区域、楼层和人数；故障发生的时间规律和持续时长；影响的是特定设备还是所有无线终端；近期是否有人员增加、接入点调整、装修或新增干扰源；用户实际体验（网页、视频会议等）和信号强弱；已有报修记录和此前的处理情况。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n(2) ①现场测试三楼办公区及周边信号强度、信噪比和信道占用，判断是否存在覆盖不足或干扰；②统计接入用户数与接入点负载，确认高峰并发是否超出承载能力；③检查接入点位置、供电、上联链路和配置是否正常，有无重启或掉线记录；④排查周边新增无线设备、微波设备等干扰源，并进行信道调整或功率优化；⑤必要时增补接入点、调整覆盖或启用负载均衡，整改后复测并观察高峰表现。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(3) 说明已确认的情况和正在采取的措施，给出预计处理时间；提供临时替代方式，如优先使用有线网络、调整会议位置或错峰召开视频会议；对关键会议提前做网络检查并提供现场或电话支持；整改后回访并记录效果。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查无线网络故障的排查与用户沟通。由于问题集中在特定楼层且高峰时段加重、其他楼层正常，排查应从覆盖、干扰、并发负载和接入点状态入手，结合现场测试与配置检查定位原因。常见错误是不做测试就盲目增加接入点或重启设备，或只处理技术问题而不为用户提供临时替代方案。",
+      "tags": [
+        "IT支持",
+        "无线网络",
+        "故障排查",
+        "用户沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "一名员工找到 IT 支持工程师，提出三项要求：①在办公电脑上安装一个来源不明的“免费下载”软件；②临时关闭防病毒软件，说是软件安装需要；③把部门共享管理员口令告诉自己，方便“以后自己装软件”。请回答：\n(1) 对上述三项要求，分别应如何判断和答复？至少写出 3 点。\n(2) 如员工确实有软件使用需求，IT 支持应如何按规范处理？至少写出 4 点。\n(3) 若员工坚持并要求“先装了再说”，应如何应对和记录？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①来源不明的软件可能携带恶意程序或侵犯版权，不能直接安装，应说明风险并请其说明真实需求；②防病毒软件是终端安全防护，不能为安装软件而关闭，确需临时调整应由 IT 按审批和受控流程处理；③共享管理员口令属于敏感权限，不能交给个人，应按最小权限申请其所需的具体权限。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 先了解软件名称、用途和版本需求；确认是否有合规授权或公司统一采购的替代软件；由 IT 在测试环境验证兼容性和安全性；按变更或安装审批流程在受控条件下安装并记录；必要时限定使用范围并做好终端防护和备份。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 耐心说明安全与合规要求，不简单对抗；请员工或其负责人说明业务必要性，并按流程提交申请；如员工坚持违规操作，应明确拒绝并报告主管或信息安全负责人；保留沟通和工单记录，必要时提供合规替代方案。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查 IT 支持岗位的终端安全底线与合规处理。面对来源不明软件、关闭防护和索要管理员口令等要求，应坚持安全原则，同时通过了解需求、评估合规替代方案来帮助员工解决问题，而不是一拒了之。常见错误是碍于情面照做，或只口头拒绝却不报告、不记录、不给出替代方案。",
+      "tags": [
+        "IT支持",
+        "终端安全",
+        "合规",
+        "权限管理"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-01",
+      "topic": "网络体系结构与OSI/TCP-IP模型",
+      "prompt": "某单位网络出现故障，网络管理员按“先检查网线和网卡、再检查交换机端口与 MAC 地址、然后检查 IP 地址和路由、最后检查端口与应用服务”的思路逐层排查。请回答：\n(1) 写出 OSI 参考模型从下到上的七层名称，并指出上述排查顺序分别大致对应哪一层。\n(2) 说明分层模型的主要好处。\n(3) 指出 TCP/IP 四层模型与 OSI 参考模型的对应关系。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) OSI 参考模型从下到上依次为：物理层、数据链路层、网络层、传输层、会话层、表示层、应用层。排查顺序中，网线和网卡对应物理层；交换机端口与 MAC 地址对应数据链路层；IP 地址和路由对应网络层；端口对应传输层；应用服务对应应用层。\n(2) 分层把复杂的网络通信拆成若干相对独立的功能层，每层只需完成本层职责并通过接口为上层提供服务；某一层的实现或协议发生变化时，其他层受到的影响较小，便于设计、实现、排错和标准化。\n(3) TCP/IP 四层模型通常分为应用层、传输层、网际层和网络接口层：应用层大致对应 OSI 的应用层、表示层和会话层；传输层对应 OSI 传输层；网际层对应 OSI 网络层；网络接口层对应 OSI 数据链路层和物理层。\n评分要点：第(1)问七层名称及顺序正确得 2 分，检查环节与层次对应正确得 2 分（对应四个及以上即可）；第(2)问答出功能分层、各层相对独立、便于实现与排错、通过接口提供服务等得 1 分；第(3)问答出四层名称及对应关系得 1 分。意思相近即可。",
+      "explanation": "本题考查 OSI 七层模型、TCP/IP 四层模型以及分层排障思路。按物理层、数据链路层、网络层、传输层、应用层由低到高排查，可以把故障定位到具体层次。回答时要注意 TCP/IP 的应用层对应 OSI 的应用层、表示层和会话层，网络接口层对应 OSI 的数据链路层和物理层；分层的好处是降低复杂度、便于标准化和排错，而不是让各层完全无关。",
+      "tags": [
+        "OSI",
+        "TCP/IP",
+        "分层模型",
+        "故障排查"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某网页包含顶部导航栏和下方内容区，希望在手机（视口宽度不大于 768px）上导航项竖向排列，在电脑上横向排列。请回答：\n（1）写出使用 Flex 让导航项在电脑上横向排列的关键 CSS 代码（导航容器类名为 `nav`）。\n（2）说明 `@media` 媒体查询在响应式设计中的作用，并写出一个针对 `max-width: 768px` 的媒体查询结构，使导航项在手机上竖向排列。\n（3）在手机上希望内容区（类名为 `content`）左右各留 12px 内边距，在电脑上左右各留 24px，应如何用媒体查询实现？\n（4）响应式布局中为什么通常还要在 HTML 的 `<head>` 中加入 `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">`？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`.nav { display: flex; flex-direction: row; }`（`flex-direction: row` 是默认值，也可省略；需要时可用 `gap` 设置子项间距）。\n（2）媒体查询可以根据视口宽度等条件应用不同的 CSS 规则，使同一页面适配不同尺寸的设备。示例：`@media (max-width: 768px) { .nav { flex-direction: column; } }`，当视口宽度不大于 768px 时，导航子项改为竖向排列。\n（3）默认样式写 `.content { padding: 0 24px; }`，再在媒体查询中覆盖：`@media (max-width: 768px) { .content { padding: 0 12px; } }`。媒体查询中的规则在条件满足时生效，通常会覆盖前面的同名规则（在优先级相同且书写在后的情况下）。\n（4）这行 `viewport` 元信息告诉移动设备浏览器：布局视口宽度等于设备宽度（`width=device-width`），初始缩放比例为 1.0。这样页面不会被按桌面宽度渲染后整体缩小，媒体查询和响应式布局才能按预期生效，文字和控件也更易读、易操作。\n评分要点：第(1)问写出 `display: flex` 并正确设置横向排列得 1 分；第(2)问答出媒体查询的作用并写出语法正确的 `@media (max-width: 768px)` 结构得 2 分；第(3)问写出两套 `padding` 规则并用媒体查询切换得 1 分；第(4)问答出视口宽度等于设备宽度、初始缩放为 1.0 及作用得 2 分。意思相近即可。",
+      "explanation": "本题考查 Flex 布局与响应式设计基础。Flex 容器通过 `display: flex` 开启，默认主轴为水平方向；`@media` 媒体查询根据视口条件切换样式；`viewport` 元信息让移动设备的布局视口与设备宽度一致，是移动端响应式页面的常见前提。常见错误是漏写 `viewport` 元信息导致手机按桌面宽度缩放、媒体查询断点不生效，或媒体查询中的覆盖规则书写位置不当。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "媒体查询",
+        "响应式",
+        "viewport"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-06",
+      "topic": "安全运维、日志与应急响应",
+      "prompt": "某公司安全监控发现一台办公电脑持续向外部陌生地址发送大量数据，疑似感染恶意程序。请回答：\n(1) 按应急响应的基本流程，写出处置该事件的主要步骤。\n(2) 说明日志在事件处置和溯源中的作用，以及日常应如何做好日志管理（至少写出两点）。\n(3) 事件处置结束后，应如何改进安全运维工作（至少写出三点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 应急响应可按以下步骤进行：① 准备：明确应急组织、联系人、工具和预案；② 检测与确认：根据监控告警和日志确认异常行为，判断事件类型和影响范围；③ 遏制：在不破坏证据的前提下，将受影响主机断网隔离，必要时限制相关账号或网段，防止影响扩大；④ 分析与根除：保留日志、样本和现场数据，分析恶意程序来源和入侵路径，清除恶意程序、修复漏洞、重置相关口令；⑤ 恢复：确认主机和业务安全后恢复网络与业务，并加强监控；⑥ 总结改进：复盘事件原因、处置效果和暴露的问题，更新预案和防护措施。\n(2) 日志的作用：记录设备、系统和安全设备的运行与访问行为，可用于发现异常、还原事件时间线、定位攻击来源和影响范围、保留证据以及满足审计要求。日常日志管理应做到：开启必要的日志记录，避免只记录少量事件；确保各设备时间同步，便于关联分析；集中收集和妥善保存日志，防止日志被本地攻击者删除或篡改；合理设置保存期限和访问权限；定期分析日志并对异常告警进行处置。\n(3) 改进措施示例：为操作系统和应用及时安装安全补丁；加强终端防病毒和异常外联监测；定期备份重要数据并验证可恢复性；遵循最小权限原则，清理不必要的账号和权限；对员工开展安全意识培训，提醒不要打开陌生附件和链接；完善日志留存、集中审计和告警规则；定期开展应急演练，并根据复盘结果更新预案。\n评分要点：第(1)问答出检测确认、遏制隔离、分析根除、恢复、总结改进等主要步骤得 2 分（答出四个及以上得 2 分，三个得 1 分）；第(2)问答出日志在溯源取证或异常发现中的作用得 1 分，答出时间同步、集中保存、防篡改或权限管理等两点得 1 分；第(3)问答出三点及以上合理改进措施得 2 分（两点得 1 分）。意思相近即可。",
+      "explanation": "本题考查安全事件应急响应流程与日志管理。处置疑似恶意程序感染事件时，应先确认事件，再隔离遏制、保留证据、分析根除、恢复业务并总结改进；日志是发现异常和追溯攻击的重要依据，应保证时间同步、集中收集、防篡改和合理留存；事后要从补丁、备份、权限、终端防护、培训和演练等方面完善日常运维。注意不要用“直接格式化重装”代替取证分析，也不要在未确认安全前贸然恢复网络。",
+      "tags": [
+        "应急响应",
+        "日志管理",
+        "安全运维",
+        "事件处置",
+        "溯源"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-net-helpdesk-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-net-helpdesk-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-net-helpdesk-03",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-net-helpdesk-04",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-net-helpdesk-05",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-net-helpdesk-06",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-net-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-net-sec-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-soft-web-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-net-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-net-sec-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-soft-web-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-net-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-net-sec-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-soft-web-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-net-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-net-sec-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-soft-web-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-net-helpdesk-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-net-helpdesk-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-net-helpdesk-15",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-net-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-soft-web-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-net-sec-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-net-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-soft-web-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-net-helpdesk-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 核对入职名单、岗位与到岗时间；准备或检查电脑、显示器、键鼠等设备与外设；按岗位创建账号、邮箱和初始权限；准备办公软件、网络接入和必要的安全设置；登记资产编号；与用人部门确认交付时间、地点和对接人。（答出 4 项及以上得 4 分，每少 1 项扣 1 分）\n(2) 核对身份并办理设备领用登记；交付电脑并检查外观和配件；接入网络并用账号登录，确认网络与账号正常；安装或配置办公软件、邮箱、打印和共享访问；按岗位确认权限；请新员工试用关键操作并确认可用。（答出 3 个及以上合理步骤得 3 分，每少 1 个扣 1 分）\n(3) 请员工在领用单上签字确认；更新资产台账与账号权限记录；提示修改初始口令和终端安全注意事项；告知报修渠道与服务台联系方式；必要时在 1～2 天后回访使用情况并记录。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-net-helpdesk-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 受影响的具体区域、楼层和人数；故障发生的时间规律和持续时长；影响的是特定设备还是所有无线终端；近期是否有人员增加、接入点调整、装修或新增干扰源；用户实际体验（网页、视频会议等）和信号强弱；已有报修记录和此前的处理情况。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n(2) ①现场测试三楼办公区及周边信号强度、信噪比和信道占用，判断是否存在覆盖不足或干扰；②统计接入用户数与接入点负载，确认高峰并发是否超出承载能力；③检查接入点位置、供电、上联链路和配置是否正常，有无重启或掉线记录；④排查周边新增无线设备、微波设备等干扰源，并进行信道调整或功率优化；⑤必要时增补接入点、调整覆盖或启用负载均衡，整改后复测并观察高峰表现。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(3) 说明已确认的情况和正在采取的措施，给出预计处理时间；提供临时替代方式，如优先使用有线网络、调整会议位置或错峰召开视频会议；对关键会议提前做网络检查并提供现场或电话支持；整改后回访并记录效果。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-net-helpdesk-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①来源不明的软件可能携带恶意程序或侵犯版权，不能直接安装，应说明风险并请其说明真实需求；②防病毒软件是终端安全防护，不能为安装软件而关闭，确需临时调整应由 IT 按审批和受控流程处理；③共享管理员口令属于敏感权限，不能交给个人，应按最小权限申请其所需的具体权限。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 先了解软件名称、用途和版本需求；确认是否有合规授权或公司统一采购的替代软件；由 IT 在测试环境验证兼容性和安全性；按变更或安装审批流程在受控条件下安装并记录；必要时限定使用范围并做好终端防护和备份。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 耐心说明安全与合规要求，不简单对抗；请员工或其负责人说明业务必要性，并按流程提交申请；如员工坚持违规操作，应明确拒绝并报告主管或信息安全负责人；保留沟通和工单记录，必要时提供合规替代方案。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-net-basic-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) OSI 参考模型从下到上依次为：物理层、数据链路层、网络层、传输层、会话层、表示层、应用层。排查顺序中，网线和网卡对应物理层；交换机端口与 MAC 地址对应数据链路层；IP 地址和路由对应网络层；端口对应传输层；应用服务对应应用层。\n(2) 分层把复杂的网络通信拆成若干相对独立的功能层，每层只需完成本层职责并通过接口为上层提供服务；某一层的实现或协议发生变化时，其他层受到的影响较小，便于设计、实现、排错和标准化。\n(3) TCP/IP 四层模型通常分为应用层、传输层、网际层和网络接口层：应用层大致对应 OSI 的应用层、表示层和会话层；传输层对应 OSI 传输层；网际层对应 OSI 网络层；网络接口层对应 OSI 数据链路层和物理层。\n评分要点：第(1)问七层名称及顺序正确得 2 分，检查环节与层次对应正确得 2 分（对应四个及以上即可）；第(2)问答出功能分层、各层相对独立、便于实现与排错、通过接口提供服务等得 1 分；第(3)问答出四层名称及对应关系得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-soft-web-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`.nav { display: flex; flex-direction: row; }`（`flex-direction: row` 是默认值，也可省略；需要时可用 `gap` 设置子项间距）。\n（2）媒体查询可以根据视口宽度等条件应用不同的 CSS 规则，使同一页面适配不同尺寸的设备。示例：`@media (max-width: 768px) { .nav { flex-direction: column; } }`，当视口宽度不大于 768px 时，导航子项改为竖向排列。\n（3）默认样式写 `.content { padding: 0 24px; }`，再在媒体查询中覆盖：`@media (max-width: 768px) { .content { padding: 0 12px; } }`。媒体查询中的规则在条件满足时生效，通常会覆盖前面的同名规则（在优先级相同且书写在后的情况下）。\n（4）这行 `viewport` 元信息告诉移动设备浏览器：布局视口宽度等于设备宽度（`width=device-width`），初始缩放比例为 1.0。这样页面不会被按桌面宽度渲染后整体缩小，媒体查询和响应式布局才能按预期生效，文字和控件也更易读、易操作。\n评分要点：第(1)问写出 `display: flex` 并正确设置横向排列得 1 分；第(2)问答出媒体查询的作用并写出语法正确的 `@media (max-width: 768px)` 结构得 2 分；第(3)问写出两套 `padding` 规则并用媒体查询切换得 1 分；第(4)问答出视口宽度等于设备宽度、初始缩放为 1.0 及作用得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-net-sec-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 应急响应可按以下步骤进行：① 准备：明确应急组织、联系人、工具和预案；② 检测与确认：根据监控告警和日志确认异常行为，判断事件类型和影响范围；③ 遏制：在不破坏证据的前提下，将受影响主机断网隔离，必要时限制相关账号或网段，防止影响扩大；④ 分析与根除：保留日志、样本和现场数据，分析恶意程序来源和入侵路径，清除恶意程序、修复漏洞、重置相关口令；⑤ 恢复：确认主机和业务安全后恢复网络与业务，并加强监控；⑥ 总结改进：复盘事件原因、处置效果和暴露的问题，更新预案和防护措施。\n(2) 日志的作用：记录设备、系统和安全设备的运行与访问行为，可用于发现异常、还原事件时间线、定位攻击来源和影响范围、保留证据以及满足审计要求。日常日志管理应做到：开启必要的日志记录，避免只记录少量事件；确保各设备时间同步，便于关联分析；集中收集和妥善保存日志，防止日志被本地攻击者删除或篡改；合理设置保存期限和访问权限；定期分析日志并对异常告警进行处置。\n(3) 改进措施示例：为操作系统和应用及时安装安全补丁；加强终端防病毒和异常外联监测；定期备份重要数据并验证可恢复性；遵循最小权限原则，清理不必要的账号和权限；对员工开展安全意识培训，提醒不要打开陌生附件和链接；完善日志留存、集中审计和告警规则；定期开展应急演练，并根据复盘结果更新预案。\n评分要点：第(1)问答出检测确认、遏制隔离、分析根除、恢复、总结改进等主要步骤得 2 分（答出四个及以上得 2 分，三个得 1 分）；第(2)问答出日志在溯源取证或异常发现中的作用得 1 分，答出时间同步、集中保存、防篡改或权限管理等两点得 1 分；第(3)问答出三点及以上合理改进措施得 2 分（两点得 1 分）。意思相近即可。"
+    }
+  ]
+}

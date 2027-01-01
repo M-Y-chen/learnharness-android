@@ -1,0 +1,2032 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "v2-mock-1.0",
+  "paperId": "mock-mech-b",
+  "title": "机电一体化技术专业企业笔试模拟卷（B卷）",
+  "directionId": "mech",
+  "directionTitle": "机电一体化技术",
+  "category": "机械制造与智能制造",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选，第二、三、四部分为专业能力题。请在答题前先浏览全卷，合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n文中“走过场”一词在文中的意思是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "师傅在车间里来回巡视，检查生产情况"
+        },
+        {
+          "id": "B",
+          "text": "企业按约定节点组织严格的实操考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认等环节流于形式，没有真正起到检验作用"
+        },
+        {
+          "id": "D",
+          "text": "师傅把岗位所需的整体流程详细讲解给徒弟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“走过场”本义是比喻敷衍了事、做做样子，文中说“把签字确认变成走过场，考核只看工时、不看操作规范”，结果是清单填满而徒弟能力没有提高，可见其指相关环节流于形式、未真正起作用，C 项正确。A 项按字面理解为“经过场地”；B 项与“只看工时、不看操作规范”的敷衍情形相反；D 项是文段希望达到的效果而非“走过场”的意思。",
+      "tags": [
+        "词句理解",
+        "语境义",
+        "词语含义"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-01",
+      "topic": "制图基本知识与投影",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "采用正投影法绘制图样时，若一个平面图形与投影面倾斜，则它的投影是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "与实物等大的实形"
+        },
+        {
+          "id": "B",
+          "text": "缩小的类似形"
+        },
+        {
+          "id": "C",
+          "text": "一条直线"
+        },
+        {
+          "id": "D",
+          "text": "一个点"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。正投影具有真实性、积聚性和类似性：平面平行于投影面时投影反映实形；平面垂直于投影面时投影积聚为一条直线；平面倾斜于投影面时投影为缩小的类似形。A 对应平面平行于投影面的情况，C 对应平面垂直于投影面的情况，D 的一个点对应线段垂直于投影面时的投影或点的投影，均不符合“平面图形与投影面倾斜”的条件。",
+      "tags": [
+        "机械制图",
+        "正投影",
+        "类似性"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某曲柄摇杆机构中，摇杆的工作行程时间为 4 s，空回行程时间为 2 s，则该机构的行程速比系数 K 为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1.5"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。行程速比系数 K 等于工作行程时间与空回行程时间之比，也等于空回行程平均速度与工作行程平均速度之比。本题 K = 4 s ÷ 2 s = 2，表示空回行程速度是工作行程速度的 2 倍，机构具有急回特性。A 把工作行程时间与空回行程时间之比写反成 2/4；C、D 没有依据，属于计算错误。由 K = (180° + θ)/(180° − θ) 还可求得极位夹角 θ = 60°。",
+      "tags": [
+        "机械基础",
+        "急回特性",
+        "行程速比系数"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "某位移传感器的满量程输出为 5 V，其实际特性曲线与拟合直线之间的最大偏差为 0.05 V，则该传感器的线性度约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5%"
+        },
+        {
+          "id": "B",
+          "text": "1%"
+        },
+        {
+          "id": "C",
+          "text": "2%"
+        },
+        {
+          "id": "D",
+          "text": "10%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。线性度等于实际特性曲线与拟合直线之间的最大偏差除以满量程输出，再乘以 100%。本题线性度 = 0.05 V ÷ 5 V × 100% = 1%。A 的 0.5% 是计算错误；C、D 均把偏差与满量程输出的比值算错，实际最大偏差仅占满量程的 1%。",
+      "tags": [
+        "传感器",
+        "静态特性",
+        "线性度",
+        "满量程输出"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-02",
+      "topic": "三视图与组合体",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "根据主视图和俯视图绘制左视图时，左视图的宽度和高度应分别与（　）对应。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主视图的宽度、俯视图的高度"
+        },
+        {
+          "id": "B",
+          "text": "主视图的宽度、主视图的高度"
+        },
+        {
+          "id": "C",
+          "text": "俯视图的宽度、俯视图的高度"
+        },
+        {
+          "id": "D",
+          "text": "俯视图的宽度、主视图的高度"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。三视图的投影规律是“长对正、高平齐、宽相等”：主视图与俯视图长对正；主视图与左视图高平齐，所以左视图的高度等于主视图的高度；俯视图与左视图宽相等，所以左视图的宽度等于俯视图的宽度（即机件的前后尺寸）。A 把左视图的宽、高对应关系交叉错配；B 把左视图的宽度误认为等于主视图的宽度；C 把左视图的高度误认为等于俯视图的高度。",
+      "tags": [
+        "机械制图",
+        "三视图",
+        "宽相等",
+        "高平齐"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某平带传动中，主动轮直径 d1 = 100 mm，转速 n1 = 1440 r/min，从动轮直径 d2 = 250 mm。若忽略带的弹性滑动，则从动轮转速 n2 为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3600 r/min"
+        },
+        {
+          "id": "B",
+          "text": "1440 r/min"
+        },
+        {
+          "id": "C",
+          "text": "720 r/min"
+        },
+        {
+          "id": "D",
+          "text": "576 r/min"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。忽略弹性滑动时，带传动满足 n1/n2 = d2/d1，因此 n2 = n1 × d1/d2 = 1440 × 100/250 = 576 r/min。A 把直径比用反，算成 1440 × 250/100 = 3600 r/min；B 误认为转速不变；C 误把从动轮直径当作主动轮的 2 倍，算成 1440 ÷ 2 = 720 r/min。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "传动比",
+        "转速"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-02",
+      "topic": "位置、位移与接近检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "某增量式光电编码器每转输出 1000 个脉冲，与丝杠直连，丝杠导程为 5 mm。若不计传动误差，则每个脉冲对应的直线位移（脉冲当量）为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 mm"
+        },
+        {
+          "id": "B",
+          "text": "0.5 mm"
+        },
+        {
+          "id": "C",
+          "text": "0.05 mm"
+        },
+        {
+          "id": "D",
+          "text": "0.005 mm"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。编码器与丝杠直连，丝杠每转一圈移动一个导程 5 mm，而编码器每转输出 1000 个脉冲，所以每个脉冲对应的直线位移为 5 mm ÷ 1000 = 0.005 mm，即 5 μm。A 误把导程当作脉冲当量；B、C 是小数点位置错误；只有 D 计算正确。",
+      "tags": [
+        "传感器",
+        "编码器",
+        "脉冲当量",
+        "位移检测"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-03",
+      "topic": "剖视图与断面图",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于剖视图与断面图的画法，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "剖视图上剖切平面后方的可见轮廓线应全部画出，不可见轮廓线一般省略不画"
+        },
+        {
+          "id": "B",
+          "text": "剖面线应使用粗实线绘制，以便与轮廓线区分"
+        },
+        {
+          "id": "C",
+          "text": "断面图只能配置在剖切线的延长线上"
+        },
+        {
+          "id": "D",
+          "text": "半剖视图适用于外形简单、内部结构不对称的机件"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。剖视图把剖切平面后方的可见轮廓线全部画出，使内部结构表达清楚；已经表达清楚的不可见轮廓线一般省略不画，A 正确。B 错误：剖面线用细实线绘制，常用与主要轮廓线或剖面区域对称线成 45° 的平行线。C 错误：断面图可以移出配置在剖切线的延长线上，也可按需配置在其他位置，或直接画在视图上成为重合断面图。D 错误：半剖视图适用于内、外形状都对称（或基本对称）的机件；外形简单、内部结构复杂且不对称的机件通常采用全剖视图。",
+      "tags": [
+        "机械制图",
+        "剖视图",
+        "断面图",
+        "半剖视图"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某定轴轮系中，齿轮 1 为主动轮，z1 = 20；齿轮 1 与齿轮 2 外啮合，z2 = 60；齿轮 2 与齿轮 3 同轴固连，z3 = 25；齿轮 3 与齿轮 4 外啮合，z4 = 75。若不计传动损失，则该轮系的总传动比 i14 为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "4.5"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。定轴轮系的总传动比等于各对齿轮传动比的连乘积，i14 = n1/n4 = (z2/z1) × (z4/z3) = (60/20) × (75/25) = 3 × 3 = 9。由于经过两次外啮合，齿轮 4 的转向与齿轮 1 相同。B 的 4.5 和 D 的 18 均为计算错误；C 的 3 只计算了一级传动的传动比，遗漏了另一级。",
+      "tags": [
+        "机械基础",
+        "轮系",
+        "定轴轮系",
+        "传动比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "某热电阻传感器在 0 ℃ 时阻值为 100 Ω，在 0～200 ℃ 范围内其阻值与温度呈线性关系，温度系数为 0.40 Ω/℃。当被测温度为 150 ℃ 时，其阻值为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "160 Ω"
+        },
+        {
+          "id": "B",
+          "text": "140 Ω"
+        },
+        {
+          "id": "C",
+          "text": "170 Ω"
+        },
+        {
+          "id": "D",
+          "text": "150 Ω"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。线性关系下 R = R0 + αt = 100 Ω + 0.40 Ω/℃ × 150 ℃ = 100 Ω + 60 Ω = 160 Ω。B 的 140 Ω 是按温度变化 100 ℃ 计算的；C 的 170 Ω 和 D 的 150 Ω 计算无依据，属于干扰项。",
+      "tags": [
+        "传感器",
+        "温度检测",
+        "热电阻",
+        "阻值计算"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于零件图的尺寸标注，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "零件上所有尺寸都必须从同一个基准出发标注，不得采用其他基准"
+        },
+        {
+          "id": "B",
+          "text": "为了便于加工，同一尺寸可以在不同视图中重复标注多次"
+        },
+        {
+          "id": "C",
+          "text": "零件上的重要尺寸应直接标注，并尽可能符合加工和测量要求"
+        },
+        {
+          "id": "D",
+          "text": "尺寸数字可以随意沿尺寸线方向书写，只要不与图线相交即可"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。零件上的重要尺寸应直接标注出来，并尽量符合加工顺序和测量要求，以保证装配精度和使用性能，C 正确。A 错误：尺寸基准可以有主要基准和辅助基准，应根据设计、加工和测量需要合理选择，并非只能使用一个基准。B 错误：同一尺寸一般只标注一次，重复标注会造成尺寸矛盾并增加识读困难。D 错误：尺寸数字应按国家标准规定的方向书写，一般水平尺寸数字字头朝上，竖直尺寸数字字头朝左，不能随意书写。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "尺寸标注",
+        "尺寸基准"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某齿轮通过 A 型普通平键与轴连接，轴径 45 mm，轮毂长 60 mm。按轴径查表，键的截面尺寸取 14 mm×9 mm。下列键长规格中最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 mm"
+        },
+        {
+          "id": "B",
+          "text": "60 mm"
+        },
+        {
+          "id": "C",
+          "text": "50 mm"
+        },
+        {
+          "id": "D",
+          "text": "20 mm"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。普通平键的键长应根据轮毂长度选取，一般使键长略小于轮毂长度并符合标准长度系列，以保证键能可靠装入且端部不顶住轮毂。轮毂长 60 mm 时，选 50 mm 较合理。A 的 70 mm 超过轮毂长度，无法装入；B 的 60 mm 与轮毂等长，端部容易与轮毂端面干涉、不便装配；D 的 20 mm 过短，挤压面积不足，承载能力低。",
+      "tags": [
+        "机械基础",
+        "平键",
+        "键长",
+        "轴毂连接"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-04",
+      "topic": "光电检测与视觉检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "某光电开关将发射器和接收器分别安装在传送带两侧并相对布置，当工件通过并遮断光束时，接收器输出信号。这种光电开关属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "漫反射式"
+        },
+        {
+          "id": "B",
+          "text": "镜面反射式"
+        },
+        {
+          "id": "C",
+          "text": "对射式"
+        },
+        {
+          "id": "D",
+          "text": "光纤式"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。对射式光电开关的发射器和接收器分离，分别安装在检测区域两侧并相对布置，工件遮挡光路时触发输出信号，检测距离较远、抗环境光干扰能力较强。A 的漫反射式发射器和接收器装在同一侧，靠物体表面漫反射回的光工作；B 的镜面反射式也装在同一侧，靠对面反射镜返回光束；D 的光纤式是按光传输方式划分的类型，不是本题描述的检测方式。",
+      "tags": [
+        "传感器",
+        "光电开关",
+        "对射式",
+        "检测方式"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-05",
+      "topic": "公差配合与表面粗糙度",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "某孔、轴配合的基本尺寸为 40 mm，孔的尺寸为 φ40、上偏差 +0.025 mm、下偏差 0；轴的尺寸为 φ40、上偏差 −0.009 mm、下偏差 −0.025 mm。下列关于该配合的说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "过盈配合，最大过盈为 0.009 mm"
+        },
+        {
+          "id": "B",
+          "text": "过渡配合，最大间隙为 0.034 mm"
+        },
+        {
+          "id": "C",
+          "text": "间隙配合，最小间隙为 0.025 mm"
+        },
+        {
+          "id": "D",
+          "text": "间隙配合，最大间隙为 0.050 mm，最小间隙为 0.009 mm"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。孔的最大极限尺寸为 40 + 0.025 = 40.025 mm，最小极限尺寸为 40.000 mm；轴的最大极限尺寸为 40 − 0.009 = 39.991 mm，最小极限尺寸为 40 − 0.025 = 39.975 mm。孔的公差带完全位于轴的公差带之上，属于间隙配合；最大间隙 = 40.025 − 39.975 = 0.050 mm，最小间隙 = 40.000 − 39.991 = 0.009 mm。A 把最小间隙误当成过盈；B 把最大间隙算成最大孔减最大轴的 0.034 mm，且误判为过渡配合；C 把孔的公差 0.025 mm 误当成最小间隙。",
+      "tags": [
+        "机械制图",
+        "公差配合",
+        "间隙配合",
+        "极限尺寸"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-05",
+      "topic": "螺纹连接与联轴器",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "关于联轴器与离合器的区别及特点，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "联轴器在机器运转过程中可随时使两轴分离或接合"
+        },
+        {
+          "id": "B",
+          "text": "离合器用于把两轴牢固地连接在一起，只有在停车后才能分离"
+        },
+        {
+          "id": "C",
+          "text": "刚性联轴器具有良好的缓冲减振性能，适用于高速有冲击的场合"
+        },
+        {
+          "id": "D",
+          "text": "弹性联轴器可缓冲吸振，并能补偿两轴之间较小的安装偏移"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。弹性联轴器内含弹性元件，能缓冲吸振，并可补偿两轴之间较小的径向、角向或轴向偏移，D 正确。A 错误：联轴器用于把两轴牢固地连接在一起，通常只有在停车并拆卸后才能分离；能在运转中随时分离或接合的是离合器。B 错误：说法正好把联轴器和离合器的功能颠倒了。C 错误：刚性联轴器没有弹性元件，不能缓冲吸振，对两轴对中要求高，不适用于有冲击的场合。",
+      "tags": [
+        "机械基础",
+        "联轴器",
+        "离合器",
+        "弹性联轴器"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-05",
+      "topic": "信号调理与接口电路",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "某压力变送器输出 4～20 mA 电流信号，对应测量范围 0～1.6 MPa，二者呈线性关系。当测得输出电流为 12 mA 时，对应的压力为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.4 MPa"
+        },
+        {
+          "id": "B",
+          "text": "0.64 MPa"
+        },
+        {
+          "id": "C",
+          "text": "1.0 MPa"
+        },
+        {
+          "id": "D",
+          "text": "0.8 MPa"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。4～20 mA 对应 0～1.6 MPa，12 mA 对应的压力为 (12 − 4) ÷ (20 − 4) × 1.6 MPa = 8 ÷ 16 × 1.6 MPa = 0.8 MPa。A 的 0.4 MPa 对应 8 mA；B 的 0.64 MPa 是误用 8/20 比例算出的结果；C 的 1.0 MPa 计算无依据。解题关键是先减去起点电流 4 mA，再按 16 mA 的满量程电流范围换算。",
+      "tags": [
+        "传感器",
+        "信号调理",
+        "4～20mA",
+        "线性换算"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-06-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-06",
+      "topic": "装配图与CAD绘图基础",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于装配图中的零件序号和明细栏，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "零件序号可以随意标注，不必与明细栏中的序号一致"
+        },
+        {
+          "id": "B",
+          "text": "明细栏一般配置在标题栏上方，并自下而上按零件序号顺序填写"
+        },
+        {
+          "id": "C",
+          "text": "明细栏中的零件序号应自上而下依次填写"
+        },
+        {
+          "id": "D",
+          "text": "装配图中只需填写明细栏，不必在图上标注零件序号"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。明细栏一般紧靠在标题栏上方，并自下而上按零件序号顺序填写，以便与图上标注的序号对应，B 正确。A 错误：图上零件序号必须与明细栏中的序号一一对应，且应按一定顺序整齐排列、指引线不能相交。C 错误：明细栏自下而上填写，不是自上而下。D 错误：装配图中必须对每个零件标注序号，再配以明细栏说明零件名称、数量、材料等信息，二者缺一不可。",
+      "tags": [
+        "机械制图",
+        "装配图",
+        "零件序号",
+        "明细栏"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-06-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-06",
+      "topic": "液压与气压传动基础",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某液压泵的输出流量为 20 L/min，系统工作压力为 10 MPa，不计管路损失，则该泵的输出功率约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.33 kW"
+        },
+        {
+          "id": "B",
+          "text": "3.33 kW"
+        },
+        {
+          "id": "C",
+          "text": "4.17 kW"
+        },
+        {
+          "id": "D",
+          "text": "33.3 kW"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。液压功率 P = p × q，其中 q = 20 L/min = 20 × 10⁻³/60 m³/s ≈ 3.33 × 10⁻⁴ m³/s，所以 P = 10 × 10⁶ Pa × 3.33 × 10⁻⁴ m³/s ≈ 3333 W ≈ 3.33 kW。C 的 4.17 kW 是假设泵的总效率为 0.8 时所需的输入功率（3.33 ÷ 0.8 ≈ 4.17 kW），不是输出功率；A、D 是单位换算时小数点出错造成的干扰项。",
+      "tags": [
+        "机械基础",
+        "液压传动",
+        "功率",
+        "流量",
+        "压力"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-06-02",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-06",
+      "topic": "自动化检测系统与抗干扰",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "某检测系统在 0～100 ℃ 量程内的最大引用误差为 0.5%，则该系统在该量程内的最大绝对误差为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.05 ℃"
+        },
+        {
+          "id": "B",
+          "text": "0.5 ℃"
+        },
+        {
+          "id": "C",
+          "text": "5 ℃"
+        },
+        {
+          "id": "D",
+          "text": "50 ℃"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。引用误差等于最大绝对误差与仪表满量程值之比，因此最大绝对误差 = 满量程 × 最大引用误差 = 100 ℃ × 0.5% = 0.5 ℃。A 的 0.05 ℃ 是小数点位置错误；C 的 5 ℃ 是把 0.5% 误当成 5% 计算；D 的 50 ℃ 是把 0.5 误当成 50% 计算。",
+      "tags": [
+        "传感器",
+        "检测系统",
+        "引用误差",
+        "绝对误差"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "关于平面连杆机构与凸轮机构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在满足杆长条件的前提下，铰链四杆机构以最短杆为机架时可得到双曲柄机构"
+        },
+        {
+          "id": "B",
+          "text": "凸轮机构依靠凸轮轮廓与从动件直接接触传递运动，从动件可实现较复杂的运动规律"
+        },
+        {
+          "id": "C",
+          "text": "机构的死点位置传动角最大，因此常用于高速传动"
+        },
+        {
+          "id": "D",
+          "text": "尖顶从动件摩擦阻力小，适用于高速、重载的凸轮机构"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。在满足杆长条件时，以最短杆为机架可得到双曲柄机构，A 正确；凸轮机构属于高副机构，依靠凸轮轮廓与从动件直接接触传递运动，只要合理设计凸轮轮廓，从动件就能实现预期的复杂运动规律，B 正确。C 错误：当摇杆为主动件、曲柄为从动件时，死点出现在曲柄与连杆共线的位置，此时传动角为 0°，机构不能正常传递运动，可能出现卡死或转向不定，通常应避免或设法利用惯性通过，而不是用于高速传动。D 错误：尖顶从动件结构简单，但尖顶处易磨损、摩擦阻力较大，只适用于低速、轻载场合；高速场合宜采用平底从动件或滚子从动件。",
+      "tags": [
+        "机械基础",
+        "双曲柄机构",
+        "凸轮机构",
+        "死点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-02-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-02",
+      "topic": "三视图与组合体",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于组合体三视图的读图与画法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "读组合体视图常用的方法有形体分析法和线面分析法"
+        },
+        {
+          "id": "B",
+          "text": "组合体相邻表面的连接关系有平齐、相切和相交，其中相切处应画出交线"
+        },
+        {
+          "id": "C",
+          "text": "选择主视图时应尽量反映组合体的形状特征，并使主要平面平行于投影面"
+        },
+        {
+          "id": "D",
+          "text": "组合体表面上的截交线、相贯线等交线在视图中应正确画出"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。读组合体视图常用形体分析法分析各组成部分，用线面分析法分析复杂线框和表面，A 正确；选择主视图时应尽量反映形状特征、自然放置并减少虚线，使主要平面平行于投影面，C 正确；截交线、相贯线是组合体表面的交线，在视图中应正确画出，D 正确。B 错误：两表面相切属于光滑过渡，相切处不画分界线或交线；只有相交处才应画出交线。",
+      "tags": [
+        "机械制图",
+        "组合体",
+        "形体分析法",
+        "线面分析法"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-02-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-02",
+      "topic": "位置、位移与接近检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "关于位置、位移与接近检测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "增量式光电编码器输出 A、B 两相脉冲，通过比较两相脉冲的相位关系可判断旋转方向"
+        },
+        {
+          "id": "B",
+          "text": "光栅尺属于接触式测量，测量时必须与工件直接接触"
+        },
+        {
+          "id": "C",
+          "text": "电感式接近开关只能检测金属物体，电容式接近开关还可检测塑料、液体等非金属介质"
+        },
+        {
+          "id": "D",
+          "text": "绝对式编码器断电后位置信息不会丢失，重新上电无需回零即可获得绝对位置"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。增量式光电编码器通常输出 A、B 两相脉冲，两相相位差约为 90°，根据哪一相超前可判断旋转方向，A 正确；电感式接近开关主要检测金属，电容式接近开关还可检测塑料、液体等非金属介质，C 正确；绝对式编码器每个位置对应唯一编码，断电后位置信息不丢失，重新上电无需回零即可获得绝对位置，D 正确。B 错误：光栅尺利用光电原理进行非接触测量，读数头与光栅尺之间保持一定间隙，不需要与工件直接接触。",
+      "tags": [
+        "传感器",
+        "编码器",
+        "光栅尺",
+        "接近开关"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "在减速器齿轮传动与轮系分析中，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一对齿轮啮合时，模数越大，分度圆直径一定越大"
+        },
+        {
+          "id": "B",
+          "text": "渐开线直齿圆柱齿轮外啮合时，传动比的大小等于两轮齿数的反比"
+        },
+        {
+          "id": "C",
+          "text": "周转轮系中，行星轮既绕自身轴线自转，又随行星架绕中心轮轴线公转"
+        },
+        {
+          "id": "D",
+          "text": "齿轮传动中，齿面点蚀通常发生在齿根部分，是因为齿根弯曲应力最大"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。渐开线直齿圆柱齿轮外啮合时，传动比 i12 = n1/n2 = z2/z1，其大小等于两轮齿数的反比，B 正确；周转轮系中的行星轮安装在行星架上，既绕自身轴线自转，又随行星架绕中心轮轴线公转，C 正确。A 错误：分度圆直径 d = mz，模数增大时分度圆直径还取决于齿数，不能一概说“一定越大”。D 错误：齿面点蚀属于齿面接触疲劳失效，多发生在节线附近靠近齿根处，并非因为齿根弯曲应力最大；齿根弯曲应力过大主要导致轮齿折断。",
+      "tags": [
+        "机械基础",
+        "齿轮传动",
+        "周转轮系",
+        "点蚀"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-04-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "某绘图员在整理阶梯轴零件图时，对零件图的内容与尺寸标注有如下认识。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "零件图的视图数量越多越好，视图越多表达越清楚"
+        },
+        {
+          "id": "B",
+          "text": "零件图上应标注表面粗糙度、尺寸公差、形位公差等技术要求"
+        },
+        {
+          "id": "C",
+          "text": "标注尺寸时应避免出现封闭尺寸链，通常把加工误差集中到次要尺寸上"
+        },
+        {
+          "id": "D",
+          "text": "零件上的主要尺寸应从设计基准直接标注，以保证装配精度和使用性能"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。零件图应标注表面粗糙度、尺寸公差、形位公差等技术要求，B 正确；标注尺寸时应避免封闭尺寸链，留出一个次要尺寸不注，使加工误差集中到该尺寸上，C 正确；主要尺寸应从设计基准直接标注，以保证装配精度和使用性能，D 正确。A 错误：视图数量应以能完整、清晰表达零件形状结构为原则，视图过多会增加绘图和识读工作量，并非越多越好。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "技术要求",
+        "尺寸链"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-04-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-04",
+      "topic": "光电检测与视觉检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "关于光电检测与机器视觉检测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "光电开关的检测距离越远越好，选型时只需考虑检测距离最大"
+        },
+        {
+          "id": "B",
+          "text": "对射式光电开关的发射器和接收器分别安装在检测区域两侧，检测距离较远、抗环境光干扰能力较强"
+        },
+        {
+          "id": "C",
+          "text": "机器视觉检测通常属于非接触检测，可用于工件尺寸、缺陷、字符等在线检测"
+        },
+        {
+          "id": "D",
+          "text": "选用视觉系统光源时，应使目标特征与背景形成明显对比，并保持照明稳定"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。对射式光电开关的发射器和接收器分离、相对布置，检测距离较远，抗环境光干扰能力较强，B 正确；机器视觉检测通常为非接触检测，可用于尺寸测量、表面缺陷、字符识别等在线检测，C 正确；视觉检测的光源应突出目标特征、使目标与背景形成明显对比，并保持照明稳定，D 正确。A 错误：光电开关选型不能只看检测距离，还要考虑被测物体的材质、颜色、透明度、安装空间、环境光、响应速度和输出接口等因素，检测距离也不是越远越好。",
+      "tags": [
+        "传感器",
+        "光电开关",
+        "机器视觉",
+        "选型"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-05-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-05",
+      "topic": "螺纹连接与联轴器",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "关于螺纹连接与联轴器，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "螺纹连接的预紧可以增强连接的紧密性和防松能力"
+        },
+        {
+          "id": "B",
+          "text": "弹簧垫圈防松属于机械防松"
+        },
+        {
+          "id": "C",
+          "text": "联轴器在运转中可随时使两轴分离或接合，而离合器不能"
+        },
+        {
+          "id": "D",
+          "text": "弹性柱销联轴器属于弹性联轴器，可缓冲吸振并补偿两轴较小的相对位移"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。螺纹连接预紧后，被连接件之间保持足够的压紧力，可提高连接的紧密性、刚度和防松能力，A 正确；弹性柱销联轴器含有弹性元件，属于弹性联轴器，能缓冲吸振并补偿两轴较小的相对位移，D 正确。B 错误：弹簧垫圈依靠垫圈被压平后产生的弹力和摩擦作用防松，属于摩擦防松，不是机械防松。C 错误：联轴器通常只能在停车拆卸后使两轴分离，离合器才能在机器运转中随时使两轴分离或接合，选项把两者说反了。",
+      "tags": [
+        "机械基础",
+        "螺纹连接",
+        "防松",
+        "联轴器"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-06-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-06",
+      "topic": "装配图与CAD绘图基础",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于装配图与 CAD 绘图基础，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "装配图上应标注出每个零件的全部尺寸，以便直接加工"
+        },
+        {
+          "id": "B",
+          "text": "装配图上一般不标注零件序号，只填写明细栏"
+        },
+        {
+          "id": "C",
+          "text": "装配图中相邻两零件的剖面线方向应相反，或方向相同而间隔不等"
+        },
+        {
+          "id": "D",
+          "text": "在 CAD 中可将粗实线、细实线、中心线、虚线分别放在不同图层并设置相应线型、线宽"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。装配图中相邻两零件的剖面线方向应相反，或方向相同而间隔不等，以区分不同零件，C 正确；CAD 中可按图线用途分层，为各图层设置线型、线宽和颜色，D 正确。A 错误：装配图只标注必要的尺寸（如性能尺寸、装配尺寸、安装尺寸、总体尺寸等），零件的全部尺寸在零件图上标注。B 错误：装配图必须标注零件序号，并与明细栏一一对应。",
+      "tags": [
+        "机械制图",
+        "装配图",
+        "CAD",
+        "剖面线"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-01-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某自动送料装置采用曲柄摇杆机构带动棘轮实现间歇送料，另用盘形凸轮机构控制压紧动作。请回答：\n(1) 铰链四杆机构存在曲柄的条件是什么？\n(2) 什么是急回特性？写出行程速比系数 K 与极位夹角 θ 的关系式。\n(3) 凸轮机构由哪三个基本部分组成？\n(4) 凸轮从动件采用等速运动规律时会产生什么冲击？如何改善？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 铰链四杆机构存在曲柄须同时满足两个条件：① 最短杆与最长杆的长度之和小于或等于其余两杆长度之和，即满足杆长条件；② 最短杆为连架杆或机架。满足杆长条件时，以最短杆为机架可得到双曲柄机构，以最短杆的相邻杆为机架可得到曲柄摇杆机构，以最短杆的对边杆为机架则得到双摇杆机构。\n(2) 急回特性：曲柄等速回转一周，摇杆往复摆动的两个行程平均速度不相等，空回行程速度大于工作行程速度，这种特性称为急回特性，可用于缩短空回时间、提高生产率。行程速比系数 K = 工作行程时间 ÷ 空回行程时间 = (180° + θ) ÷ (180° − θ)，式中 θ 为极位夹角；K > 1 表示机构具有急回特性。\n(3) 凸轮机构由凸轮、从动件和机架三个基本部分组成。\n(4) 等速运动规律在行程开始和终止位置速度发生突变，产生刚性冲击，一般只适用于低速、轻载场合。改善措施：在行程两端加过渡圆弧或采用修正等速运动规律；改用等加速等减速运动规律或简谐运动规律，使冲击减小为柔性冲击；高速场合可采用摆线运动规律或五次多项式运动规律，使加速度连续变化，避免冲击。\n评分要点：第(1)问答出杆长条件得 2 分，答出最短杆为连架杆或机架得 1 分，共 3 分；第(2)问答出急回特性含义得 1 分，写出关系式 K = (180° + θ)/(180° − θ) 得 1 分，共 2 分；第(3)问答出凸轮、从动件、机架得 2 分；第(4)问答出刚性冲击得 1 分，答出两种改善措施得 2 分，共 3 分。意思相近即可。",
+      "explanation": "本题考查平面四杆机构的基本概念和凸轮机构运动规律。曲柄存在条件由杆长条件和最短杆的位置共同决定；急回特性用行程速比系数衡量，K 等于工作行程时间与空回行程时间之比，也等于 (180° + θ)/(180° − θ)。凸轮机构由凸轮、从动件和机架组成。等速运动规律在行程端点产生速度突变，导致刚性冲击；工程上常通过修正运动规律或采用等加速等减速、简谐、摆线等运动规律来减小或避免冲击。常见错误是把 K 写成空回行程时间与工作行程时间之比，或把刚性冲击与柔性冲击混淆：等加速等减速运动规律、简谐运动规律产生柔性冲击，摆线运动规律无冲击。",
+      "tags": [
+        "机械基础",
+        "曲柄存在条件",
+        "急回特性",
+        "凸轮机构"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-02-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-02",
+      "topic": "三视图与组合体",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "某组合体由底板和圆柱凸台组成：底板为长 80 mm、宽 50 mm、高 10 mm 的长方体；凸台为直径 40 mm、高 30 mm 的圆柱，位于底板顶面中央且轴线竖直；凸台中心有一个直径 16 mm 的通孔，从凸台顶面一直贯穿到底板底面。请回答：\n(1) 该组合体属于叠加式、切割式还是综合式组合体？\n(2) 该通孔在俯视图和左视图中应分别画成什么线型？\n(3) 主视图中圆柱凸台的投影为矩形，该矩形的宽度和高度各是多少毫米？\n(4) 简述绘制组合体三视图的一般步骤。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 该组合体由底板和圆柱凸台叠加，并加工出贯穿凸台与底板的通孔，属于综合式组合体（叠加与切割的组合）。\n(2) 通孔在俯视图中表现为可见的圆，画成粗实线圆；在左视图中孔被凸台和底板遮挡，画成两条竖直的虚线，表示不可见轮廓。\n(3) 主视图中凸台投影矩形的宽度等于凸台直径 40 mm，高度等于凸台高度 30 mm；底板厚 10 mm，位于凸台下方。\n(4) 画组合体三视图的一般步骤：① 进行形体分析，弄清组合体的组成和表面连接关系；② 选择主视图，使其反映形状特征、自然放置并尽量减少虚线；③ 选定比例和图幅；④ 合理布置三个视图，先画基准线；⑤ 画底稿，一般先画主要部分后画次要部分、先整体后局部、先实线后虚线；⑥ 检查各视图的投影关系，擦去多余图线，加深图线并标注尺寸。\n评分要点：第(1)问答出综合式（叠加与切割）得 1 分；第(2)问答出俯视图为粗实线、左视图为虚线各得 1 分，共 2 分；第(3)问答出宽 40 mm、高 30 mm 各得 1 分，共 2 分；第(4)问答出形体分析、选择主视图、布置视图、画底稿、检查加深等主要步骤，答出四点以上得 4 分，答出两至三点得 3 分，答出一点得 1 分；步骤条理清楚、表述规范得 1 分，共 5 分。意思相近即可。",
+      "explanation": "本题考查组合体的形体分析、三视图投影对应关系和画图步骤。该组合体由底板与圆柱凸台叠加后再加工出通孔，属于综合式组合体（叠加与切割的组合）；圆柱凸台在主视图中按直径和高度投影为矩形。竖直通孔从上向下看是可见的圆，应画粗实线；从左向右看时孔被凸台和底板遮挡，应画虚线。常见错误是把俯视图中的通孔误画成虚线、把左视图中的孔误画成实线，或把凸台投影宽度写成底板的长度 80 mm。",
+      "tags": [
+        "机械制图",
+        "组合体",
+        "三视图",
+        "形体分析法"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-03-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某减速器采用两级齿轮传动。请回答：\n(1) 与带传动相比，齿轮传动有哪些主要优点（写出三点）和缺点（写出一点）？\n(2) 开式齿轮传动和闭式齿轮传动的主要失效形式有何不同？\n(3) 定轴轮系、周转轮系和复合轮系各有什么特点？各举一个应用实例。\n(4) 一对标准直齿圆柱齿轮的模数 m = 3 mm，齿数 z1 = 20、z2 = 40，按标准安装，求中心距 a。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 齿轮传动的优点：传动比准确；传动效率高；结构紧凑；工作可靠、寿命长；适用的功率和速度范围广；可实现平行轴、相交轴和交错轴之间的传动。缺点：制造和安装精度要求较高，成本较高；不适宜两轴中心距较大的场合；一般没有过载保护；高速时可能产生噪声和振动。\n(2) 开式齿轮传动的主要失效形式是齿面磨损和轮齿折断；闭式软齿面齿轮传动的主要失效形式是齿面点蚀；闭式硬齿面齿轮传动的主要失效形式是轮齿折断。\n(3) 定轴轮系：所有齿轮的轴线位置固定不动，传动比等于各对齿轮传动比的连乘积，常见于普通减速器和变速箱。周转轮系：至少有一个齿轮的轴线绕另一齿轮的轴线回转，即存在行星轮，可获得较大的传动比，常见于行星减速器。复合轮系：由定轴轮系与周转轮系、或几个周转轮系组合而成，计算时需先划分基本轮系再分别求解，常见于汽车变速器和起重机的复合减速装置。\n(4) 标准安装中心距 a = m(z1 + z2)/2 = 3 × (20 + 40)/2 = 90 mm。\n评分要点：第(1)问优点答出三点得 3 分、缺点答出一点得 1 分，共 4 分；第(2)问答出开式齿轮磨损、折断，闭式软齿面点蚀，闭式硬齿面折断，得 2 分；第(3)问三种轮系的特点和实例各 1 分，共 3 分；第(4)问中心距计算正确得 1 分。意思相近即可。",
+      "explanation": "本题考查齿轮传动的特点、失效形式和轮系分类，以及标准直齿圆柱齿轮的中心距计算。齿轮传动靠轮齿啮合工作，传动比准确、效率高，适合减速和变速；开式传动润滑和防护条件差，磨损和折断较突出；闭式软齿面齿轮先发生齿面点蚀，闭式硬齿面齿轮则易发生轮齿折断。定轴轮系、周转轮系和复合轮系的关键区别在于齿轮轴线是否运动，复合轮系必须先正确划分基本轮系。中心距计算中容易漏掉模数乘齿数和后除以 2 的步骤；常见错误还包括把中心距算成 m(z1+z2) 或忘记除以 2。",
+      "tags": [
+        "机械基础",
+        "齿轮传动",
+        "轮系",
+        "中心距",
+        "失效形式"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-04-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "某阶梯轴零件图的轴向尺寸如下：总长 120 mm，左端轴段长 40 mm，右端轴段长 35 mm，中间为轴肩；轴上加工一平键槽（封闭槽），槽长 32 mm，槽的中心距左端面 65 mm。请回答：\n(1) 中间轴肩的长度是多少毫米？\n(2) 分别指出该轴轴向尺寸中的一个总体尺寸、一个定形尺寸和一个定位尺寸。\n(3) 零件图的尺寸标注应满足哪四项基本要求？\n(4) 说明直接标注总长 120 mm 的作用，以及为什么不宜把尺寸链中的每个尺寸都封闭标注。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 中间轴肩长度 = 120 − 40 − 35 = 45 mm。\n(2) 总体尺寸：总长 120 mm；定形尺寸：槽长 32 mm（或左端轴段长 40 mm、右端轴段长 35 mm、轴肩长 45 mm 等）；定位尺寸：键槽中心距左端面 65 mm。\n(3) 尺寸标注应满足正确、完整、清晰、合理四项基本要求：正确指符合国家标准、标注方法无误；完整指不遗漏、不重复；清晰指布局整齐、便于识读；合理指满足设计、加工和测量要求。\n(4) 总长 120 mm 属于总体尺寸，直接标注可以控制零件的总长度，便于毛坯下料、检验和装配，避免由各段尺寸累加产生误差。若尺寸链中每个尺寸都封闭标注，加工误差会累积到某一尺寸上，容易导致重要尺寸超差；通常应留出一个不重要的尺寸不注，使误差集中到该尺寸上，并保证重要尺寸直接标注。\n评分要点：第(1)问计算正确得 2 分；第(2)问三种尺寸各举对一例得 3 分（各 1 分）；第(3)问答出正确、完整、清晰、合理并作简要解释得 3 分；第(4)问答出总长便于下料检验、封闭尺寸链会造成误差累积各得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查零件图尺寸标注的合理性与尺寸分类。阶梯轴各段长度之和应等于总长，题中中间轴肩长度为 120 − 40 − 35 = 45 mm。总长 120 mm 是总体尺寸；槽长 32 mm 和轴段长度等确定各部分大小，是定形尺寸；槽中心距左端面 65 mm 确定键槽位置，是定位尺寸。标注尺寸时应避免封闭尺寸链，以免误差累积、重要尺寸难以保证。常见错误是把中间轴肩长度算成 40 mm 或 35 mm，或把键槽的定位尺寸与定形尺寸混淆。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "尺寸标注",
+        "尺寸链"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-05-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-05",
+      "topic": "螺纹连接与联轴器",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某泵与电动机通过弹性联轴器连接，泵体底座上的地脚螺栓长期承受振动。请回答：\n(1) 螺纹连接常用的防松方法分为哪几类？各举一例。\n(2) 为什么重要螺纹连接需要预紧？预紧力过大或过小分别有什么危害？\n(3) 联轴器安装时为什么要进行对中找正？对中不良会有什么后果？\n(4) 与刚性联轴器相比，弹性联轴器有什么特点？写出两点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 螺纹连接常用的防松方法分为摩擦防松、机械防松和永久防松（破坏螺纹副防松）三类。摩擦防松如弹簧垫圈、双螺母、自锁螺母；机械防松如开口销与六角开槽螺母、止动垫圈、串联钢丝；永久防松如点焊、铆接、粘接或端部冲点等。\n(2) 预紧使螺栓在工作前预先承受拉力，被连接件之间产生压紧力，可提高连接的刚度、紧密性和可靠性，防止工作载荷作用下出现间隙、松动或疲劳破坏。预紧力过小：连接容易松动、密封失效，承受冲击时连接面可能分离；预紧力过大：螺栓和被连接件可能过载、产生塑性变形甚至被拉断，也可能造成螺纹滑扣。\n(3) 联轴器所连接的两轴轴线应尽量重合，安装时必须进行对中找正，调整径向偏移和角向偏移，使两轴同轴。对中不良会使轴和联轴器承受附加弯矩，引起振动、噪声和附加载荷，导致联轴器弹性元件磨损、轴承和密封过早失效，严重时造成轴弯曲或联轴器损坏。找正应在停机、断电并确认设备不会误启动的情况下进行。\n(4) 弹性联轴器可缓冲吸振，并能补偿两轴之间较小的径向、角向或轴向偏移，有利于保护轴系和传动装置；刚性联轴器结构简单、传递转矩大，但没有缓冲吸振能力，对两轴对中要求较高。\n评分要点：第(1)问三类防松方法各 1 分（含正确举例），共 3 分；第(2)问答出预紧作用得 1 分、过小和过大危害得 1 分，共 2 分；第(3)问答出对中找正目的得 1 分、对中不良后果答出两点得 2 分，共 3 分；第(4)问答出缓冲吸振、补偿较小偏移两点得 2 分。意思相近即可。",
+      "explanation": "本题考查螺纹连接的预紧与防松，以及联轴器的安装与特点。承受振动的地脚螺栓容易松动，需要合理预紧并采用可靠防松措施；防松方法按原理分为摩擦防松、机械防松和永久防松。预紧力过小易松动，过大则可能拉断螺栓或损坏被连接件。联轴器安装的关键是两轴对中，对中不良会产生附加弯矩和振动，加速轴承、密封和弹性元件损坏。常见错误是把弹簧垫圈归入机械防松，或把联轴器与离合器的功能混淆；实际维护中应按规定力矩预紧，并在停机、断电状态下进行找正。",
+      "tags": [
+        "机械基础",
+        "螺纹连接",
+        "防松",
+        "预紧",
+        "联轴器",
+        "对中"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-06-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-06",
+      "topic": "装配图与CAD绘图基础",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "某部件的装配图使用 CAD 绘制。请回答：\n(1) 装配图的主要作用是什么？一张完整的装配图通常包括哪几部分内容？\n(2) 除基本视图外，装配图常采用哪些特殊表达方法？请写出三种。\n(3) 在 CAD 中按线型、用途设置图层有什么作用？\n(4) 绘图时开启对象捕捉和正交模式各有什么作用？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 装配图用来表达机器或部件的工作原理、各零件之间的相对位置、连接方式、装配关系以及主要零件的结构形状，是进行装配、调试、检验、使用和维修的重要技术文件。一张完整的装配图通常包括：一组视图、必要的尺寸、技术要求、零件序号和明细栏、标题栏。\n(2) 装配图的特殊表达方法有：拆卸画法（沿零件结合面剖切或拆去某些零件后绘制）、假想画法（用双点画线表示运动极限位置或相邻部件）、夸大画法（对薄片、小间隙等适当放大）、简化画法（对重复出现的螺栓、螺母等只画一处或用中心线表示）、沿零件结合面剖切等，写出其中三种即可。\n(3) 图层用于按图线用途分类管理图元，可为不同图层设置线型、线宽、颜色等；便于绘图、修改、查询和打印控制，使图样规范、清晰，提高绘图效率。\n(4) 对象捕捉可使光标精确捕捉到端点、中点、圆心、交点、切点等特征点，保证图线连接准确；正交模式将光标移动限制在水平或竖直方向，便于绘制水平线和竖直线。\n评分要点：第(1)问答出装配图的作用得 1 分，答出视图、尺寸、技术要求、序号和明细栏、标题栏中的四项以上得 2 分，共 3 分；第(2)问每答出一种特殊画法得 1 分，最多 3 分；第(3)问答出分类管理图元、设置线型线宽颜色、便于修改和打印等得 2 分；第(4)问答出对象捕捉保证精确连接、正交便于画水平线和竖直线各得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查装配图的作用、内容和特殊表达方法，以及 CAD 绘图的基本操作。装配图侧重表达装配关系，因此只标注必要尺寸，并用零件序号和明细栏对应各零件；相邻零件的剖面线应加以区分，接触面只画一条线。CAD 中图层、对象捕捉和正交模式是提高绘图质量与效率的基础设置。常见错误是把装配图与零件图的内容混淆，或认为明细栏可以代替图上的零件序号。",
+      "tags": [
+        "机械制图",
+        "装配图",
+        "CAD",
+        "图层"
+      ],
+      "source": "原创"
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-lang-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-v2-mech-drawing-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-v2-mech-base-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-v2-mech-sensor-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-v2-mech-drawing-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-v2-mech-base-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-v2-mech-sensor-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mech-drawing-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-mech-base-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-mech-sensor-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mech-drawing-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-mech-base-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-mech-sensor-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mech-drawing-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-mech-base-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-mech-sensor-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mech-drawing-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-mech-base-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-mech-sensor-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-v2-mech-base-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-v2-mech-drawing-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-v2-mech-sensor-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-mech-base-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-mech-drawing-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-mech-sensor-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-mech-base-05-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-mech-drawing-06-04",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-v2-mech-base-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 铰链四杆机构存在曲柄须同时满足两个条件：① 最短杆与最长杆的长度之和小于或等于其余两杆长度之和，即满足杆长条件；② 最短杆为连架杆或机架。满足杆长条件时，以最短杆为机架可得到双曲柄机构，以最短杆的相邻杆为机架可得到曲柄摇杆机构，以最短杆的对边杆为机架则得到双摇杆机构。\n(2) 急回特性：曲柄等速回转一周，摇杆往复摆动的两个行程平均速度不相等，空回行程速度大于工作行程速度，这种特性称为急回特性，可用于缩短空回时间、提高生产率。行程速比系数 K = 工作行程时间 ÷ 空回行程时间 = (180° + θ) ÷ (180° − θ)，式中 θ 为极位夹角；K > 1 表示机构具有急回特性。\n(3) 凸轮机构由凸轮、从动件和机架三个基本部分组成。\n(4) 等速运动规律在行程开始和终止位置速度发生突变，产生刚性冲击，一般只适用于低速、轻载场合。改善措施：在行程两端加过渡圆弧或采用修正等速运动规律；改用等加速等减速运动规律或简谐运动规律，使冲击减小为柔性冲击；高速场合可采用摆线运动规律或五次多项式运动规律，使加速度连续变化，避免冲击。\n评分要点：第(1)问答出杆长条件得 2 分，答出最短杆为连架杆或机架得 1 分，共 3 分；第(2)问答出急回特性含义得 1 分，写出关系式 K = (180° + θ)/(180° − θ) 得 1 分，共 2 分；第(3)问答出凸轮、从动件、机架得 2 分；第(4)问答出刚性冲击得 1 分，答出两种改善措施得 2 分，共 3 分。意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-v2-mech-drawing-02-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 该组合体由底板和圆柱凸台叠加，并加工出贯穿凸台与底板的通孔，属于综合式组合体（叠加与切割的组合）。\n(2) 通孔在俯视图中表现为可见的圆，画成粗实线圆；在左视图中孔被凸台和底板遮挡，画成两条竖直的虚线，表示不可见轮廓。\n(3) 主视图中凸台投影矩形的宽度等于凸台直径 40 mm，高度等于凸台高度 30 mm；底板厚 10 mm，位于凸台下方。\n(4) 画组合体三视图的一般步骤：① 进行形体分析，弄清组合体的组成和表面连接关系；② 选择主视图，使其反映形状特征、自然放置并尽量减少虚线；③ 选定比例和图幅；④ 合理布置三个视图，先画基准线；⑤ 画底稿，一般先画主要部分后画次要部分、先整体后局部、先实线后虚线；⑥ 检查各视图的投影关系，擦去多余图线，加深图线并标注尺寸。\n评分要点：第(1)问答出综合式（叠加与切割）得 1 分；第(2)问答出俯视图为粗实线、左视图为虚线各得 1 分，共 2 分；第(3)问答出宽 40 mm、高 30 mm 各得 1 分，共 2 分；第(4)问答出形体分析、选择主视图、布置视图、画底稿、检查加深等主要步骤，答出四点以上得 4 分，答出两至三点得 3 分，答出一点得 1 分；步骤条理清楚、表述规范得 1 分，共 5 分。意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-v2-mech-base-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 齿轮传动的优点：传动比准确；传动效率高；结构紧凑；工作可靠、寿命长；适用的功率和速度范围广；可实现平行轴、相交轴和交错轴之间的传动。缺点：制造和安装精度要求较高，成本较高；不适宜两轴中心距较大的场合；一般没有过载保护；高速时可能产生噪声和振动。\n(2) 开式齿轮传动的主要失效形式是齿面磨损和轮齿折断；闭式软齿面齿轮传动的主要失效形式是齿面点蚀；闭式硬齿面齿轮传动的主要失效形式是轮齿折断。\n(3) 定轴轮系：所有齿轮的轴线位置固定不动，传动比等于各对齿轮传动比的连乘积，常见于普通减速器和变速箱。周转轮系：至少有一个齿轮的轴线绕另一齿轮的轴线回转，即存在行星轮，可获得较大的传动比，常见于行星减速器。复合轮系：由定轴轮系与周转轮系、或几个周转轮系组合而成，计算时需先划分基本轮系再分别求解，常见于汽车变速器和起重机的复合减速装置。\n(4) 标准安装中心距 a = m(z1 + z2)/2 = 3 × (20 + 40)/2 = 90 mm。\n评分要点：第(1)问优点答出三点得 3 分、缺点答出一点得 1 分，共 4 分；第(2)问答出开式齿轮磨损、折断，闭式软齿面点蚀，闭式硬齿面折断，得 2 分；第(3)问三种轮系的特点和实例各 1 分，共 3 分；第(4)问中心距计算正确得 1 分。意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-mech-drawing-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 中间轴肩长度 = 120 − 40 − 35 = 45 mm。\n(2) 总体尺寸：总长 120 mm；定形尺寸：槽长 32 mm（或左端轴段长 40 mm、右端轴段长 35 mm、轴肩长 45 mm 等）；定位尺寸：键槽中心距左端面 65 mm。\n(3) 尺寸标注应满足正确、完整、清晰、合理四项基本要求：正确指符合国家标准、标注方法无误；完整指不遗漏、不重复；清晰指布局整齐、便于识读；合理指满足设计、加工和测量要求。\n(4) 总长 120 mm 属于总体尺寸，直接标注可以控制零件的总长度，便于毛坯下料、检验和装配，避免由各段尺寸累加产生误差。若尺寸链中每个尺寸都封闭标注，加工误差会累积到某一尺寸上，容易导致重要尺寸超差；通常应留出一个不重要的尺寸不注，使误差集中到该尺寸上，并保证重要尺寸直接标注。\n评分要点：第(1)问计算正确得 2 分；第(2)问三种尺寸各举对一例得 3 分（各 1 分）；第(3)问答出正确、完整、清晰、合理并作简要解释得 3 分；第(4)问答出总长便于下料检验、封闭尺寸链会造成误差累积各得 1 分，共 2 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-mech-base-05-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 螺纹连接常用的防松方法分为摩擦防松、机械防松和永久防松（破坏螺纹副防松）三类。摩擦防松如弹簧垫圈、双螺母、自锁螺母；机械防松如开口销与六角开槽螺母、止动垫圈、串联钢丝；永久防松如点焊、铆接、粘接或端部冲点等。\n(2) 预紧使螺栓在工作前预先承受拉力，被连接件之间产生压紧力，可提高连接的刚度、紧密性和可靠性，防止工作载荷作用下出现间隙、松动或疲劳破坏。预紧力过小：连接容易松动、密封失效，承受冲击时连接面可能分离；预紧力过大：螺栓和被连接件可能过载、产生塑性变形甚至被拉断，也可能造成螺纹滑扣。\n(3) 联轴器所连接的两轴轴线应尽量重合，安装时必须进行对中找正，调整径向偏移和角向偏移，使两轴同轴。对中不良会使轴和联轴器承受附加弯矩，引起振动、噪声和附加载荷，导致联轴器弹性元件磨损、轴承和密封过早失效，严重时造成轴弯曲或联轴器损坏。找正应在停机、断电并确认设备不会误启动的情况下进行。\n(4) 弹性联轴器可缓冲吸振，并能补偿两轴之间较小的径向、角向或轴向偏移，有利于保护轴系和传动装置；刚性联轴器结构简单、传递转矩大，但没有缓冲吸振能力，对两轴对中要求较高。\n评分要点：第(1)问三类防松方法各 1 分（含正确举例），共 3 分；第(2)问答出预紧作用得 1 分、过小和过大危害得 1 分，共 2 分；第(3)问答出对中找正目的得 1 分、对中不良后果答出两点得 2 分，共 3 分；第(4)问答出缓冲吸振、补偿较小偏移两点得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-mech-drawing-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 装配图用来表达机器或部件的工作原理、各零件之间的相对位置、连接方式、装配关系以及主要零件的结构形状，是进行装配、调试、检验、使用和维修的重要技术文件。一张完整的装配图通常包括：一组视图、必要的尺寸、技术要求、零件序号和明细栏、标题栏。\n(2) 装配图的特殊表达方法有：拆卸画法（沿零件结合面剖切或拆去某些零件后绘制）、假想画法（用双点画线表示运动极限位置或相邻部件）、夸大画法（对薄片、小间隙等适当放大）、简化画法（对重复出现的螺栓、螺母等只画一处或用中心线表示）、沿零件结合面剖切等，写出其中三种即可。\n(3) 图层用于按图线用途分类管理图元，可为不同图层设置线型、线宽、颜色等；便于绘图、修改、查询和打印控制，使图样规范、清晰，提高绘图效率。\n(4) 对象捕捉可使光标精确捕捉到端点、中点、圆心、交点、切点等特征点，保证图线连接准确；正交模式将光标移动限制在水平或竖直方向，便于绘制水平线和竖直线。\n评分要点：第(1)问答出装配图的作用得 1 分，答出视图、尺寸、技术要求、序号和明细栏、标题栏中的四项以上得 2 分，共 3 分；第(2)问每答出一种特殊画法得 1 分，最多 3 分；第(3)问答出分类管理图元、设置线型线宽颜色、便于修改和打印等得 2 分；第(4)问答出对象捕捉保证精确连接、正交便于画水平线和竖直线各得 1 分，共 2 分。意思相近即可。"
+    }
+  ]
+}

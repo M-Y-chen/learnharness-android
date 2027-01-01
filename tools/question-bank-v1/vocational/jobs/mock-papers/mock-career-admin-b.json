@@ -1,0 +1,2030 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-career-admin-b",
+  "title": "行政文员岗位笔试模拟卷（B卷）",
+  "jobId": "job-career-admin",
+  "jobTitle": "行政文员",
+  "familyId": "fam-support",
+  "familyTitle": "通用职能与商务支持",
+  "directionId": "career",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-office-software-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-software",
+      "topic": "办公软件综合应用",
+      "prompt": "在电子表格中，若要计算单元格区域 B2:B10 中数值的平均值，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "SUM"
+        },
+        {
+          "id": "B",
+          "text": "COUNT"
+        },
+        {
+          "id": "C",
+          "text": "MAX"
+        },
+        {
+          "id": "D",
+          "text": "AVERAGE"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。AVERAGE 用于计算数值的平均值，D 正确。SUM 用于求和，COUNT 用于统计数值单元格的个数，MAX 用于求最大值，A、B、C 均不符合“求平均值”的要求。",
+      "tags": [
+        "电子表格",
+        "常用函数",
+        "AVERAGE"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-office-software-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-software",
+      "topic": "办公软件综合应用",
+      "prompt": "某电子表格中，A 列存放商品单价，B 列存放对应数量，C2 单元格的公式为 `=A2*B2`。将 C2 的公式向下复制到 C3、C4 后，C3 单元格中的公式是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`=A2*B2`"
+        },
+        {
+          "id": "B",
+          "text": "`=$A$2*B3`"
+        },
+        {
+          "id": "C",
+          "text": "`=A3*B3`"
+        },
+        {
+          "id": "D",
+          "text": "`=A3*$B$2`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C2 中的 `=A2*B2` 使用相对引用，向下复制一行时行号随之加 1，因此 C3 中变为 `=A3*B3`，C 正确。A 是没有随复制调整的公式；B、D 引入了原公式中不存在的绝对引用，锁定部分不会随复制变化，均不是 C2 向下复制后的结果。",
+      "tags": [
+        "电子表格",
+        "相对引用",
+        "公式复制"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-office-writing-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-writing",
+      "topic": "常用办公文书写作",
+      "prompt": "某部门就购置一批办公设备一事，向公司领导请求批准并拨付经费，最适宜使用的文种是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "报告"
+        },
+        {
+          "id": "B",
+          "text": "请示"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。请示用于向上级请求指示或批准；购置设备并请求拨付经费属于请求批准事项，应使用请示，B 正确。报告主要用于汇报工作、反映情况或答复询问，一般不得夹带请示事项；通知用于发布、传达要求下级执行或周知的事项；会议纪要用于记载会议主要情况和议定事项，A、C、D 均不适用。",
+      "tags": [
+        "文种辨析",
+        "请示"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-office-writing-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-writing",
+      "topic": "常用办公文书写作",
+      "prompt": "下列关于请示写作的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示应一文一事，一般应在事前提出"
+        },
+        {
+          "id": "B",
+          "text": "为提高效率，可在一份请示中同时请求批准多个互不相关的事项"
+        },
+        {
+          "id": "C",
+          "text": "请示可以越过直接上级，直接报送更高层领导，不必告知直接上级"
+        },
+        {
+          "id": "D",
+          "text": "为节省时间，可以在工作报告中夹带请求批准的事项"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。请示应当一文一事，一般应事前请示，A 正确。B 违反一文一事要求，多个不相关事项应分别请示；C 不符合不越级请示的要求；D 报告一般不得夹带请示事项，否则容易造成批复对象不清、误事。",
+      "tags": [
+        "请示",
+        "报告",
+        "行文规则"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "周四下午公司有两场会议同时申请使用唯一的培训室：甲部门先提交申请，乙部门后提交但称其会议有外部客户参加。行政文员最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把培训室安排给先提交申请的甲部门，不向乙部门说明"
+        },
+        {
+          "id": "B",
+          "text": "核实两场会议的参会人数、时长、外部客户接待需求和可调整时间，按会议室管理制度协调先后顺序或提出改期、换场方案，确认后及时通知双方并更新会议室使用台账"
+        },
+        {
+          "id": "C",
+          "text": "让两个部门自行协商，协商不成再管"
+        },
+        {
+          "id": "D",
+          "text": "未经沟通把两场会议合并为一场"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。会议室冲突属于行政协调的常见情境，应先摸清双方会议的实际需求和时间弹性，依据管理制度和实际情况提出可执行的协调方案，并留下确认和台账记录。A 项不解释、不协调，容易激化部门矛盾；C 项把协调责任推回业务部门，行政文员失去统筹作用；D 项擅自合并会议可能涉及不同议题和客户，极不妥当。",
+      "tags": [
+        "行政文员",
+        "会议室协调",
+        "沟通协调"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "行政文员按季度编制办公用品费用预算。某部门每月预计领用：A4 纸 12 包，单价 25 元/包；笔记本 8 本，单价 12 元/本；签字笔 30 支，单价 2 元/支。按一个季度（3 个月）计算，该部门办公用品预算应为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "456 元"
+        },
+        {
+          "id": "B",
+          "text": "1 280 元"
+        },
+        {
+          "id": "C",
+          "text": "1 368 元"
+        },
+        {
+          "id": "D",
+          "text": "1 500 元"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。先算每月费用：A4 纸 12×25=300 元，笔记本 8×12=96 元，签字笔 30×2=60 元，合计 456 元；一个季度 3 个月，预算为 456×3=1 368 元。A 项只算了单月费用；B、D 项计算无依据，不符合题目给出的单价和数量。",
+      "tags": [
+        "行政文员",
+        "办公用品预算",
+        "费用计算"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "行政文员在档案室整理文件时，一位其他部门同事通过即时通讯工具索要一份标注“内部资料”的会议纪要，并称“领导让我来拿”。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "既然是内部资料，直接转发给同事，不必多问"
+        },
+        {
+          "id": "B",
+          "text": "因为涉及内部资料，直接回绝并结束对话，不说明办理方式"
+        },
+        {
+          "id": "C",
+          "text": "把会议纪要发到部门大群，让大家自行查看"
+        },
+        {
+          "id": "D",
+          "text": "先核实对方身份、用途和知悉范围，按档案借阅或信息提供审批流程办理，经批准后在限定范围内提供并做好登记"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。标注“内部资料”的文件通常有明确的知悉范围，即便对方口头称有领导授权，也应核实身份、用途和审批依据，按流程在限定范围内提供并登记。A 项仅凭口头说明就转发，存在泄密风险；B 项简单拒绝会影响正常工作协作；C 项擅自扩大知悉范围，更不符合保密要求。",
+      "tags": [
+        "行政文员",
+        "档案借阅",
+        "信息保密"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "行政文员根据近 5 个月某类办公用品的领用量编制采购计划。前 5 个月领用量分别为 120 盒、135 盒、128 盒、140 盒、137 盒；当前库存 95 盒，公司要求月末安全库存不低于 100 盒。按近 5 个月平均月领用量测算，为满足下月领用并保留安全库存，本月至少应采购（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "137 盒"
+        },
+        {
+          "id": "B",
+          "text": "132 盒"
+        },
+        {
+          "id": "C",
+          "text": "227 盒"
+        },
+        {
+          "id": "D",
+          "text": "232 盒"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。近 5 个月平均月领用量 =（120+135+128+140+137）÷5=660÷5=132 盒；下月需领用 132 盒，月末还要保留 100 盒安全库存，故至少应采购 132+100-95=137 盒。B 项只给出平均月领用量，未考虑现有库存和安全库存；C 项把现有库存加错方向；D 项未扣除现有库存。",
+      "tags": [
+        "行政文员",
+        "办公用品采购",
+        "安全库存"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "会议开始前 30 分钟，行政文员接到主讲人电话：因交通延误预计迟到 40 分钟，而 30 名参会人员已陆续到场。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先不告知参会人员，让大家继续等待，以免影响会议气氛"
+        },
+        {
+          "id": "B",
+          "text": "立即向会议主持人报告，评估是否调整议程（如先进行其他议题或安排休息），通过会议通知渠道告知参会人员最新安排，并持续跟进主讲人到场时间"
+        },
+        {
+          "id": "C",
+          "text": "直接宣布会议取消，让参会人员各自返回，不再通知"
+        },
+        {
+          "id": "D",
+          "text": "由行政文员代替主讲人讲解其专业议题内容"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。会议临时变故应先报告主持人，由其决定议程调整，同时第一时间把真实情况和最新安排告知参会人员，减少等待焦虑，并持续跟进主讲人动态。A 项隐瞒信息会让参会者久等并产生不满；C 项擅自取消会议超出权限，且不通知会造成更大混乱；D 项行政文员并非议题专家，代讲可能传递错误信息。",
+      "tags": [
+        "行政文员",
+        "会议异常",
+        "应急协调"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "某月公司 3 间会议室，每间每个工作日可安排 4 个时段，该月按 22 个工作日计；系统显示当月共预订 198 个时段，其中 18 个时段因会议改期被取消。该月会议室实际使用率约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "75.0%"
+        },
+        {
+          "id": "B",
+          "text": "65.0%"
+        },
+        {
+          "id": "C",
+          "text": "68.2%"
+        },
+        {
+          "id": "D",
+          "text": "81.8%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。当月可用时段 = 3×22×4 = 264 个；实际使用时段 = 198-18 = 180 个；实际使用率 = 180÷264×100% ≈ 68.18%，约为 68.2%。A 项用预订数 198 除以 264，未扣除已取消的时段；B、D 项计算口径或数值错误。",
+      "tags": [
+        "行政文员",
+        "会议室使用率",
+        "数据统计"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "在团队协作中，不少管理者认为，只要把任务分配清楚、把流程规定细致，协作效率自然就会提高。然而，实际工作中，任务边界往往无法事先划得那么清楚，突发情况也需要成员临时补位。如果每个人都只盯着自己“分内”的事，流程越细，交接环节反而越多，问题越容易被搁置。真正高效的协作，除了清晰的制度，还需要成员在共同目标下主动沟通、互相补位。\n这段文字意在强调（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高效协作既需要清晰制度，也需要成员主动沟通、互相补位"
+        },
+        {
+          "id": "B",
+          "text": "流程规定越细致，团队协作效率越低"
+        },
+        {
+          "id": "C",
+          "text": "任务分配不清是协作效率低下的根本原因"
+        },
+        {
+          "id": "D",
+          "text": "管理者应尽量减少制度对成员的约束"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。文段先提出“只要规定清楚效率就会提高”的看法，再用“然而”转折，指出任务边界难以完全划清、只守分内事会使问题被搁置，最后用“真正高效的协作……还需要……”给出结论，强调制度之外主动沟通与补位的重要性。B 项把“只盯着分内事、流程越细”这一条件下的结果扩大为普遍结论，表述绝对；C 项“根本原因”文中未提及；D 项“减少制度约束”并非文意，文段肯定“清晰的制度”的作用。",
+      "tags": [
+        "主旨概括",
+        "转折关系",
+        "对策"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n文中“走过场”一词在文中的意思是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "师傅在车间里来回巡视，检查生产情况"
+        },
+        {
+          "id": "B",
+          "text": "企业按约定节点组织严格的实操考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认等环节流于形式，没有真正起到检验作用"
+        },
+        {
+          "id": "D",
+          "text": "师傅把岗位所需的整体流程详细讲解给徒弟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“走过场”本义是比喻敷衍了事、做做样子，文中说“把签字确认变成走过场，考核只看工时、不看操作规范”，结果是清单填满而徒弟能力没有提高，可见其指相关环节流于形式、未真正起作用，C 项正确。A 项按字面理解为“经过场地”；B 项与“只看工时、不看操作规范”的敷衍情形相反；D 项是文段希望达到的效果而非“走过场”的意思。",
+      "tags": [
+        "词句理解",
+        "语境义",
+        "词语含义"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "行政文员负责公文收发与流转。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "收文及时签收、登记并附收文处理单，按拟办意见分送承办部门，对需要办理的事项做好催办"
+        },
+        {
+          "id": "B",
+          "text": "发文前核对文种、格式、主送与抄送范围，履行审核签发手续后按确定范围分发"
+        },
+        {
+          "id": "C",
+          "text": "为提高效率，把尚未定稿的涉密文件先发到个人社交账号，请同事帮忙修改"
+        },
+        {
+          "id": "D",
+          "text": "对需要归档的公文，正文与签发单分开存放，重要修改稿用后即丢弃"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。收文要签收登记、分送承办并催办；发文要把好文种、格式、主抄送范围和审核签发关，按范围分发。C 项用个人社交账号传输未定稿涉密文件，脱离保密管理，存在泄密风险；D 项正文、签发单和重要修改稿都是公文形成过程的重要材料，应一并归档，不能随意丢弃。",
+      "tags": [
+        "行政文员",
+        "公文处理",
+        "收发管理"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "行政文员负责办公用品和固定资产管理。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "办公用品按需申领，登记领用人、用途和数量，定期盘点库存并与台账核对"
+        },
+        {
+          "id": "B",
+          "text": "员工离职时，其保管使用的笔记本电脑、门禁卡等可直接带走，无需办理归还或交接"
+        },
+        {
+          "id": "C",
+          "text": "新购电脑、打印机等资产验收后编号贴标，登记使用部门、使用人和存放地点，发生调拨时办理手续"
+        },
+        {
+          "id": "D",
+          "text": "对长期闲置或损坏的资产按规定申请调剂、维修或报废，并保留审批和处置记录"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。办公用品应申领有登记、盘点有核对；固定资产应验收编号、登记责任人和存放地点，调拨、维修、报废按规定办理并留痕。B 项公司资产不会因员工离职而转为个人所有，必须办理归还和交接，否则可能造成资产流失。",
+      "tags": [
+        "行政文员",
+        "固定资产",
+        "办公用品"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "行政文员在日常工作中需要与各部门协调配合。下列做法恰当的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为维护同事关系，对不符合规定的用印、报销请求先答应办理，事后再说"
+        },
+        {
+          "id": "B",
+          "text": "接到跨部门需求时先明确事项、时限、责任人和所需材料，按流程协调并按节点反馈进展"
+        },
+        {
+          "id": "C",
+          "text": "对领导临时交办的事项做好记录，区分轻重缓急，及时回告办理结果"
+        },
+        {
+          "id": "D",
+          "text": "对同事关于会议安排、办公用品领用等询问，统一回复“不清楚”，让其自行查看"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。行政协调应把事项、时限、责任人和材料说清楚，过程有反馈、结果有回告，并对临时交办事项区分轻重缓急。A 项为了人情放宽制度，会让违规用印、报销变成既成事实，风险更大；D 项以“不清楚”推诿，既没有履行岗位服务职责，也影响工作效率。",
+      "tags": [
+        "行政文员",
+        "跨部门协作",
+        "服务意识"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "关于计算与估算技巧，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "计算 101 × 99 时，可转化为 (100 + 1) × (100 − 1) = 10000 − 1 = 9999。"
+        },
+        {
+          "id": "B",
+          "text": "计算 25 × 32 时，可把 32 拆成 4 × 8，先算 25 × 4 = 100，再乘 8 得 800。"
+        },
+        {
+          "id": "C",
+          "text": "在除法估算中，被除数估大、除数估小，所得的商一定比实际商小。"
+        },
+        {
+          "id": "D",
+          "text": "任何估算都必须把数据四舍五入到整数，否则无法进行估算。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 项利用平方差公式，101 × 99 = (100 + 1)(100 − 1) = 10000 − 1 = 9999，正确；B 项利用 25 × 4 = 100 凑整，25 × 32 = 25 × 4 × 8 = 100 × 8 = 800，正确。C 项错误：被除数估大、除数估小，都会使商变大，所以估算的商应比实际商大，而不是小；D 项错误：估算可根据需要取整十、整百、整千或取中间值，并不限于四舍五入到整数。",
+      "tags": [
+        "平方差",
+        "凑整",
+        "估算方法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-02",
+      "topic": "病句与歧义辨析",
+      "prompt": "关于病句与歧义辨析，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“为了防止此类差错再次发生，部门细化了复核流程”没有语病，“防止……再次发生”的否定对象明确。"
+        },
+        {
+          "id": "B",
+          "text": "“通过开展岗位练兵，使员工的操作技能得到了明显提高”成分完整，没有语病。"
+        },
+        {
+          "id": "C",
+          "text": "“老张通知小刘和小王的师傅参加会议”可以有两种理解，属于歧义句。"
+        },
+        {
+          "id": "D",
+          "text": "“这次事故造成的损失大约在十万元左右”中“大约”与“左右”重复，可删去其一。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 项“防止再次发生”是规范表达，否定的是“再次发生”，不存在否定不当；B 项“通过……使……”连用，造成主语残缺，应删去“通过”或“使”；C 项“小刘和小王的师傅”既可指“小刘”与“小王的师傅”两人，也可指“小刘和小王两人的师傅”，存在歧义；D 项“大约”与“左右”都表示约数，同时使用造成成分赘余，删去其一即可。",
+      "tags": [
+        "病句类型",
+        "歧义",
+        "成分赘余"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "关于定义判断，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "定义判断应先拆解定义中的主体、行为、条件、结果等关键要件，再与选项逐一比对。"
+        },
+        {
+          "id": "B",
+          "text": "只要选项中的事例与定义涉及同一领域，就可以判定其符合定义。"
+        },
+        {
+          "id": "C",
+          "text": "定义中出现“只有……才……”“必须”等限定词时，这些条件通常是定义的必要条件，不能遗漏。"
+        },
+        {
+          "id": "D",
+          "text": "选项若只符合定义的部分要件、不符合其他关键要件，应判为不符合定义。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 项，拆解关键要件并逐项比对是定义判断的基本方法；C 项，“只有……才……”“必须”等表述通常限定必要条件，比对时不能忽略；D 项，定义要求各关键要件同时满足，只符合部分要件不能判定符合定义。B 项错误：同一领域的事例不一定符合定义，例如同属“管理”领域的行为未必都构成“工作丰富化”，必须回到定义要件判断。",
+      "tags": [
+        "定义判断",
+        "方法",
+        "必要条件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "关于行程、工程与利润问题，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一项工程，甲单独做需 6 天完成，乙单独做需 3 天完成，两人合作需要 9 天完成。"
+        },
+        {
+          "id": "B",
+          "text": "两车同时从相距 240 千米的两地相向而行，速度分别为 50 千米/时和 70 千米/时，2 小时后相遇。"
+        },
+        {
+          "id": "C",
+          "text": "某商品按进价提高 40% 定价，若按定价的八折出售，则售价仍高于进价。"
+        },
+        {
+          "id": "D",
+          "text": "甲、乙两人的速度之比为 3∶4，在相同时间内，甲、乙所走路程之比为 4∶3。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 项，两车速度和为 50 + 70 = 120（千米/时），相遇时间 = 240 ÷ 120 = 2（小时），正确；C 项，设进价为 1，定价为 1.4，八折售价为 1.4 × 0.8 = 1.12，高于进价，正确。A 项错误：合作效率为 1/6 + 1/3 = 1/2，合作需 2 天，不是 9 天；D 项错误：时间相同时，路程与速度成正比，甲、乙所走路程之比应为 3∶4，而不是 4∶3。",
+      "tags": [
+        "工程",
+        "相遇",
+        "利润",
+        "正比例"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "prompt": "某咨询团队对内部会议做了一次梳理，发现一周内平均每人参加 11 场会议，其中近四成没有明确议题，约三分之一没有形成行动项。团队随后试行新规：除例行会议外，发起会议须提前写明议题、预期产出和参会人分工；会议结束前，主持人要用五分钟确认行动项、责任人和时限；能通过书面同步解决的事项，不再专门开会。试行两个月后，会议总量下降约三成，但员工对“沟通不足”的反映并没有明显减少。团队分析认为，会议减少并不等于沟通充分，有些本应在会上充分讨论的分歧被转到了会后私下沟通，反而拉长了决策时间。于是，新规又补充了一条：涉及多方分歧的事项，应保留面对面讨论环节。\n根据上述材料，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "试行新规后，员工对“沟通不足”的反映明显减少。"
+        },
+        {
+          "id": "B",
+          "text": "试行前，该团队约三分之一的会议没有形成行动项。"
+        },
+        {
+          "id": "C",
+          "text": "团队认为，会议数量减少并不等于沟通已经充分。"
+        },
+        {
+          "id": "D",
+          "text": "新规补充面对面讨论环节，是针对多方分歧被转到私下沟通的问题。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。B 项与原文“约三分之一没有形成行动项”一致；C 项对应“团队分析认为，会议减少并不等于沟通充分”；D 项对应“有些本应在会上充分讨论的分歧被转到了会后私下沟通”以及随后补充的新规。A 项与原文“员工对‘沟通不足’的反映并没有明显减少”相反。",
+      "tags": [
+        "细节判断",
+        "材料阅读",
+        "因果"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "工作日下午，公司办公区突然停电，部分会议室正在开会，前台有来访客户等候，个别员工准备自行查看配电箱。行政文员接到报告后立即赶到现场。请回答：（1）应立即采取哪些处置措施？（至少四点，4 分）（2）应如何做好信息沟通与人员安抚？（至少三点，3 分）（3）恢复供电后应完成哪些后续工作？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①保持冷静，立即联系物业、电工或供电部门查明停电范围和原因，提醒员工不要擅自操作配电箱、合闸；②提醒员工停止使用正在运行的设备并关闭电源，防止恢复供电时设备意外启动或损坏；③查看电梯、会议室、走廊等重点区域，必要时引导人员有序疏散；如有人被困电梯，立即联系专业救援，不强行扒门；④在楼梯口、门口等位置安排人员引导，防止拥挤和碰撞，关注来访客户及身体不适人员；⑤向公司负责人报告，视情况决定是否暂停会议或调整接待安排。\n（2）①通过广播、工作群或现场告知停电情况和预计恢复时间，不猜测、不传播不实信息；②安抚会议室参会人员和来访客户，说明正在处理，提供必要的照明、饮水或休息安排；③提醒员工耐心等待，不乘坐电梯、不进入配电间；持续更新进展，恢复供电后及时告知。\n（3）①确认供电恢复情况，检查空调、电梯、网络和服务器、门禁、冷藏等设备是否正常运行，发现异常及时报修；②检查办公区有无设备损坏、人员受伤或其他安全隐患，做好记录并上报；③核对会议、访客接待等受影响情况并调整安排；④填写值班或突发事件记录，分析原因，提出完善应急照明和停电预案等改进建议。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查行政文员在办公区突发停电时的应急组织、信息沟通和善后能力。处置顺序应是先保障人身安全、控制风险，再查明原因、安抚人员，最后恢复检查和复盘。常见错误是让员工自行查看配电箱或强行处理电梯困人，以及只处理现场而不做信息告知和后续检查。",
+      "tags": [
+        "行政文员",
+        "突发事件",
+        "安全应急"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "行政文员在检查公司档案和文件管理时发现以下情况：①近半年的会议纪要只在个人电脑中保存，未按规定归档；②个别员工把报销单据原件留在自己抽屉里；③一家外部合作单位要求查阅含有其他供应商报价的评标材料，称“只是参考一下”；④档案柜钥匙由一名实习生个人保管，未办理交接。请回答：（1）指出上述情况存在的问题（至少三点，3 分）（2）提出整改措施（至少四点，4 分）（3）外部单位查阅档案应履行哪些手续？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①会议纪要未及时归档，存在丢失、被篡改以及人员离岗后无法追溯的风险；②报销单据原件属于应归档的业务资料，长期留在个人抽屉不符合档案和单据管理要求；③评标材料涉及其他供应商报价等商业秘密，外部单位无审批、无范围限制地查阅，存在泄密和利益冲突风险；④档案柜钥匙由个人保管且未办理交接，保管责任不清，存在失管风险。\n（2）①明确归档范围和时限，要求会议纪要、报销单据等按规定整理移交，电子文件同步归档并备份；②对现有档案进行清查，补齐缺失材料，建立档案目录和保管台账；③严格档案借阅、复制和对外提供审批，涉及商业秘密的材料未经批准不得提供；④档案柜钥匙由专人保管，实行交接登记，必要时双人管理；⑤开展档案与保密培训，明确责任人和违规处理要求。\n（3）①外部单位提出书面查阅申请，说明查阅目的、范围和用途；②按权限报档案管理部门和公司负责人审批，涉及其他供应商商业秘密的须专项批准；③核验查阅人员身份，限定查阅范围，由专人陪同在指定场所查阅；④对查阅、复制情况登记，敏感材料未经允许不得拍照、复制或带离，必要时签署保密承诺；⑤对超出范围或用途的要求予以拒绝并说明理由。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查行政文员对档案齐全归档、商业秘密保护和档案借阅审批的规范意识。行政文员既要保障内部材料及时归档，也要守住对外提供材料的口子，尤其涉及第三方商业秘密时不能仅凭“参考一下”放行。常见错误是只强调材料补齐，忽略借阅授权、陪同和登记；或把其他供应商报价视为公开信息。",
+      "tags": [
+        "行政文员",
+        "档案合规",
+        "商业秘密"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-admin-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-admin",
+      "topic": "岗位专项",
+      "prompt": "某公司行政部对近 3 个月的办公用品领用、会议室预订和办公区能耗情况进行复盘，发现：①打印纸、签字笔等常用耗材多次临时采购，月末库存偏低；②会议室预订冲突 3 次，另有 2 次预订后未实际使用；③办公用品领用仍靠纸质登记本，查找和统计不方便；④办公区空调、照明等能耗费用有所上升。请回答：（1）分析上述问题可能的原因（至少三点，3 分）（2）提出针对性的改进措施（至少四点，4 分）（3）如何评估改进效果？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①缺乏基于历史领用量和安全库存的采购计划，常用耗材补货不及时；②会议室预订、审批和使用确认流程不清晰，缺少取消预订和违规占用的约束；③办公用品仍以手工登记为主，台账更新不及时，难以统计分析和预警；④节能制度和日常巡查不到位，员工节约意识不强，设备可能存在老化或设置不合理。\n（2）①建立常用耗材最低库存和月度、季度采购计划，设定安全库存并定期盘点；②完善会议室预订制度，明确申请、审批、变更和取消要求，预订后未使用及时释放，定期通报冲突情况；③用电子表格或办公系统建立办公用品台账，按部门登记领用并自动汇总；④制定节能措施，如合理设置空调温度、人走灯灭、下班关闭设备，安排专人巡查并记录；⑤定期公示领用和能耗数据，收集员工意见，持续优化流程。答出四点即可。\n（3）①常用耗材临时采购次数、缺货次数和月末库存达标率；②会议室预订冲突次数、预订后未使用率及取消响应时间；③办公用品台账准确率和月度统计耗时；④办公区能耗费用环比变化；⑤员工对行政服务的满意度或意见反馈。评估时应明确统计周期和对比基准。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查行政文员从日常事务数据中发现问题、提出改进并设计评估指标的能力。改进措施要分别对应采购、会议室、台账和能耗四类问题，评估指标要与措施对应、可量化比较。常见错误是只写“加强管理、提高意识”等空泛表述，或提出措施与问题不对应，评估时缺少具体指标。",
+      "tags": [
+        "行政文员",
+        "行政改进",
+        "数据分析"
+      ],
+      "source": "原创",
+      "jobId": "job-career-admin"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "请用简便方法计算，并写出主要过程。\n(1) 2.5 × 3.2 × 125\n(2) 2026 × 99 + 2026\n(3) 估算 598 × 21 时，若把 598 看作 600、把 21 看作 20，估算结果是多少？与精确结果相比，是估大还是估小？请简要说明原因。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 2.5 × 3.2 × 125 = (2.5 × 3.2) × 125 = 8 × 125 = 1000。\n(2) 2026 × 99 + 2026 = 2026 × (99 + 1) = 2026 × 100 = 202600。\n(3) 估算结果 = 600 × 20 = 12000；精确结果 = 598 × 21 = 12558。估算结果比精确结果小 558，属于估小。原因：把 21 看作 20，少乘了一个 598；把 598 看作 600，只多算了 2 × 20 = 40。少算的 598 远大于多算的 40，所以估算结果偏小。\n评分要点：第(1)问结果 1000，拆分或结合合理得 3 分；第(2)问结果 202600，正确提取公因数得 2 分；第(3)问估算结果 12000 得 1 分，判断“估小”得 1 分，说明“少算 598、多算 40”或算出相差 558 得 2 分。意思相近即可。",
+      "explanation": "本题考查乘法交换结合、提取公因数和估算。第(1)题先把 2.5 与 3.2 相乘得 8，再与 125 相乘，可避免繁琐的小数乘法；第(2)题把 2026 看作公共因数，逆用乘法分配律；第(3)题估算时要同时关注两个因数的取整方向及影响大小，不能简单认为“一个估大、一个估小就一定相互抵消”。",
+      "tags": [
+        "简便计算",
+        "乘法分配律",
+        "估算"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "prompt": "在公司内部，报销制度写得并不算少，但员工仍然觉得“看不懂、报不顺”。问题往往不在信息数量，而在信息组织方式：制度按部门职能编排，报销人却按自己的事项查找；同一笔差旅费涉及预订、审批、票据粘贴等多个环节时，要求分散在不同条目下，员工很难拼出完整流程。有的财务团队尝试“以办成一件事”为主线重排指引，把每个环节的条件、材料、时限串起来，并标明常见退回原因。调整后，咨询量并未立刻下降，但一次通过率明显提高。这说明，流程服务的改进不能只做“加法”，也要学会站在使用者的角度重新组织已有信息。\n(1) 文段中“只做‘加法’”指的是什么？\n(2) 员工为什么仍然觉得“看不懂、报不顺”？请根据文段概括。\n(3) 调整后咨询量并未立刻下降，是否说明这次调整没有效果？请说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) “只做‘加法’”指遇到问题时只想着增加制度、指南等信息的数量，而不改变信息的组织方式，不站在使用者角度重新梳理已有信息。\n(2) 原因不在信息数量，而在信息组织方式：制度按部门职能编排，报销人却按自己的事项查找；同一事项涉及多个环节时，要求分散在不同条目下，员工难以拼出完整流程。\n(3) 不能说明调整没有效果。文段明确说调整后“一次通过率明显提高”，说明员工按指引办事的准确性提升；咨询量未立刻下降，可能是员工对新指引还需要熟悉，或咨询内容转变为其他问题，不能仅凭咨询量判断效果。\n评分要点：第(1)问答出只增加信息数量、不改变组织方式，得 2 分；第(2)问答出“信息组织方式”与“按职能编排、按事项查找错位”及“要求分散、难拼出完整流程”两层意思，得 3 分；第(3)问明确表态“不能”，并依据“一次通过率明显提高”或咨询量变化的其他原因说明，得 3 分。意思相近即可。",
+      "explanation": "本题考查词句理解与细节判断。“只做‘加法’”需结合上文“问题往往不在信息数量，而在信息组织方式”理解；“看不懂、报不顺”的原因要回到原文提取；判断调整是否有效，要区分“咨询量”与“一次通过率”两个指标，不能只看其中一个。",
+      "tags": [
+        "词句理解",
+        "细节判断",
+        "原因概括"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某公司新员工入职培训上，负责人强调：“我们鼓励员工提出问题，但更看重带着方案来讨论；允许试错，但出了问题要第一时间如实报告，不隐瞒、不推诿。”\n请结合职业素养与企业文化的有关知识，谈谈你对这段话的理解，并说明在日常工作中应如何做到。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 理解：这段话强调主动思考和责任担当。“带着方案来讨论”要求员工发现问题时先调查、分析，提出可行的解决思路，而不是把问题原样上交；“允许试错”体现企业鼓励尝试、包容失误的文化；“出了问题第一时间如实报告、不隐瞒、不推诿”强调诚信、责任意识和及时纠错，避免小问题演变成大损失。\n(2) 日常做法：①发现问题先了解情况、收集数据，带着至少一个可行方案向负责人汇报；②对经手的工作负责，出现失误时不隐瞒、不推诿，第一时间报告并说明影响范围；③主动参与补救，配合团队查明原因、制定纠正和预防措施，做好复盘；④在制度框架内大胆尝试新方法，同时提前评估风险，重要事项按规定请示；⑤尊重同事，对事不对人，营造开放沟通、允许试错、重视改进的团队氛围。\n评分要点：能分别解读“带着方案来讨论”“允许试错”“如实报告、不隐瞒不推诿”三层含义，得 6 分（每层 2 分）；能结合日常岗位提出至少三条具体可做的行动，得 3 分；语言有条理、价值导向积极得 1 分。意思相近即可，鼓励多角度作答。",
+      "explanation": "本题考查职业素养与企业文化的理解与运用。作答时要先准确解读材料中的价值导向，再落到具体岗位行为。可从主动思考、责任担当、诚信报告、容错与复盘等角度展开，既要有观点，也要有可操作的做法，避免只喊口号。",
+      "tags": [
+        "职业素养",
+        "企业文化",
+        "责任意识",
+        "诚信"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v1-ext-career-office-software-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v1-ext-career-office-software-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v1-ext-career-office-writing-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v1-ext-career-office-writing-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-career-admin-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-career-admin-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-career-admin-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-career-admin-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-career-admin-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-career-admin-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-career-lang-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-career-lang-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-career-admin-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-career-admin-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-career-admin-18",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-career-quant-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-career-lang-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-career-logic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-career-quant-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-career-lang-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-career-admin-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①保持冷静，立即联系物业、电工或供电部门查明停电范围和原因，提醒员工不要擅自操作配电箱、合闸；②提醒员工停止使用正在运行的设备并关闭电源，防止恢复供电时设备意外启动或损坏；③查看电梯、会议室、走廊等重点区域，必要时引导人员有序疏散；如有人被困电梯，立即联系专业救援，不强行扒门；④在楼梯口、门口等位置安排人员引导，防止拥挤和碰撞，关注来访客户及身体不适人员；⑤向公司负责人报告，视情况决定是否暂停会议或调整接待安排。\n（2）①通过广播、工作群或现场告知停电情况和预计恢复时间，不猜测、不传播不实信息；②安抚会议室参会人员和来访客户，说明正在处理，提供必要的照明、饮水或休息安排；③提醒员工耐心等待，不乘坐电梯、不进入配电间；持续更新进展，恢复供电后及时告知。\n（3）①确认供电恢复情况，检查空调、电梯、网络和服务器、门禁、冷藏等设备是否正常运行，发现异常及时报修；②检查办公区有无设备损坏、人员受伤或其他安全隐患，做好记录并上报；③核对会议、访客接待等受影响情况并调整安排；④填写值班或突发事件记录，分析原因，提出完善应急照明和停电预案等改进建议。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-career-admin-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①会议纪要未及时归档，存在丢失、被篡改以及人员离岗后无法追溯的风险；②报销单据原件属于应归档的业务资料，长期留在个人抽屉不符合档案和单据管理要求；③评标材料涉及其他供应商报价等商业秘密，外部单位无审批、无范围限制地查阅，存在泄密和利益冲突风险；④档案柜钥匙由个人保管且未办理交接，保管责任不清，存在失管风险。\n（2）①明确归档范围和时限，要求会议纪要、报销单据等按规定整理移交，电子文件同步归档并备份；②对现有档案进行清查，补齐缺失材料，建立档案目录和保管台账；③严格档案借阅、复制和对外提供审批，涉及商业秘密的材料未经批准不得提供；④档案柜钥匙由专人保管，实行交接登记，必要时双人管理；⑤开展档案与保密培训，明确责任人和违规处理要求。\n（3）①外部单位提出书面查阅申请，说明查阅目的、范围和用途；②按权限报档案管理部门和公司负责人审批，涉及其他供应商商业秘密的须专项批准；③核验查阅人员身份，限定查阅范围，由专人陪同在指定场所查阅；④对查阅、复制情况登记，敏感材料未经允许不得拍照、复制或带离，必要时签署保密承诺；⑤对超出范围或用途的要求予以拒绝并说明理由。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-career-admin-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①缺乏基于历史领用量和安全库存的采购计划，常用耗材补货不及时；②会议室预订、审批和使用确认流程不清晰，缺少取消预订和违规占用的约束；③办公用品仍以手工登记为主，台账更新不及时，难以统计分析和预警；④节能制度和日常巡查不到位，员工节约意识不强，设备可能存在老化或设置不合理。\n（2）①建立常用耗材最低库存和月度、季度采购计划，设定安全库存并定期盘点；②完善会议室预订制度，明确申请、审批、变更和取消要求，预订后未使用及时释放，定期通报冲突情况；③用电子表格或办公系统建立办公用品台账，按部门登记领用并自动汇总；④制定节能措施，如合理设置空调温度、人走灯灭、下班关闭设备，安排专人巡查并记录；⑤定期公示领用和能耗数据，收集员工意见，持续优化流程。答出四点即可。\n（3）①常用耗材临时采购次数、缺货次数和月末库存达标率；②会议室预订冲突次数、预订后未使用率及取消响应时间；③办公用品台账准确率和月度统计耗时；④办公区能耗费用环比变化；⑤员工对行政服务的满意度或意见反馈。评估时应明确统计周期和对比基准。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-career-quant-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 2.5 × 3.2 × 125 = (2.5 × 3.2) × 125 = 8 × 125 = 1000。\n(2) 2026 × 99 + 2026 = 2026 × (99 + 1) = 2026 × 100 = 202600。\n(3) 估算结果 = 600 × 20 = 12000；精确结果 = 598 × 21 = 12558。估算结果比精确结果小 558，属于估小。原因：把 21 看作 20，少乘了一个 598；把 598 看作 600，只多算了 2 × 20 = 40。少算的 598 远大于多算的 40，所以估算结果偏小。\n评分要点：第(1)问结果 1000，拆分或结合合理得 3 分；第(2)问结果 202600，正确提取公因数得 2 分；第(3)问估算结果 12000 得 1 分，判断“估小”得 1 分，说明“少算 598、多算 40”或算出相差 558 得 2 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-career-lang-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) “只做‘加法’”指遇到问题时只想着增加制度、指南等信息的数量，而不改变信息的组织方式，不站在使用者角度重新梳理已有信息。\n(2) 原因不在信息数量，而在信息组织方式：制度按部门职能编排，报销人却按自己的事项查找；同一事项涉及多个环节时，要求分散在不同条目下，员工难以拼出完整流程。\n(3) 不能说明调整没有效果。文段明确说调整后“一次通过率明显提高”，说明员工按指引办事的准确性提升；咨询量未立刻下降，可能是员工对新指引还需要熟悉，或咨询内容转变为其他问题，不能仅凭咨询量判断效果。\n评分要点：第(1)问答出只增加信息数量、不改变组织方式，得 2 分；第(2)问答出“信息组织方式”与“按职能编排、按事项查找错位”及“要求分散、难拼出完整流程”两层意思，得 3 分；第(3)问明确表态“不能”，并依据“一次通过率明显提高”或咨询量变化的其他原因说明，得 3 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-career-logic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 理解：这段话强调主动思考和责任担当。“带着方案来讨论”要求员工发现问题时先调查、分析，提出可行的解决思路，而不是把问题原样上交；“允许试错”体现企业鼓励尝试、包容失误的文化；“出了问题第一时间如实报告、不隐瞒、不推诿”强调诚信、责任意识和及时纠错，避免小问题演变成大损失。\n(2) 日常做法：①发现问题先了解情况、收集数据，带着至少一个可行方案向负责人汇报；②对经手的工作负责，出现失误时不隐瞒、不推诿，第一时间报告并说明影响范围；③主动参与补救，配合团队查明原因、制定纠正和预防措施，做好复盘；④在制度框架内大胆尝试新方法，同时提前评估风险，重要事项按规定请示；⑤尊重同事，对事不对人，营造开放沟通、允许试错、重视改进的团队氛围。\n评分要点：能分别解读“带着方案来讨论”“允许试错”“如实报告、不隐瞒不推诿”三层含义，得 6 分（每层 2 分）；能结合日常岗位提出至少三条具体可做的行动，得 3 分；语言有条理、价值导向积极得 1 分。意思相近即可，鼓励多角度作答。"
+    }
+  ]
+}

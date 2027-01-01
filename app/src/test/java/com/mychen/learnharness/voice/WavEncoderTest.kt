@@ -111,6 +111,24 @@ class WavEncoderTest {
         assertTrue(WavEncoder.MAX_PCM_BYTES < WavEncoder.MAX_BYTES)
     }
 
+    @Test
+    fun `pro duration limit maps to 60 seconds of pcm while default stays 120`() {
+        assertEquals(60_000L, WavEncoder.PRO_MAX_DURATION_MS)
+        assertEquals(1_920_000, WavEncoder.PRO_MAX_PCM_BYTES)
+        assertEquals(WavEncoder.PRO_MAX_PCM_BYTES, WavEncoder.maxPcmBytesForDuration(60_000L))
+        assertEquals(60_000L, WavEncoder.durationMsForPcm(WavEncoder.PRO_MAX_PCM_BYTES))
+        assertEquals(WavEncoder.MAX_PCM_BYTES, WavEncoder.maxPcmBytesForDuration(120_000L))
+        assertEquals("超过 120 秒的上限应封顶", WavEncoder.MAX_PCM_BYTES, WavEncoder.maxPcmBytesForDuration(999_999L))
+        assertEquals(0, WavEncoder.maxPcmBytesForDuration(0L))
+        assertEquals(0, WavEncoder.maxPcmBytesForDuration(-5L))
+
+        assertFalse(WavEncoder.reachedLimit(WavEncoder.PRO_MAX_PCM_BYTES - 1, 60_000L))
+        assertTrue(WavEncoder.reachedLimit(WavEncoder.PRO_MAX_PCM_BYTES, 60_000L))
+        assertTrue(WavEncoder.reachedLimit(WavEncoder.PRO_MAX_PCM_BYTES + 2, 60_000L))
+        // 默认（自备 Key / 本地）仍为 120 秒：60 秒 PCM 不应触发。
+        assertFalse(WavEncoder.reachedLimit(WavEncoder.PRO_MAX_PCM_BYTES))
+    }
+
     // -----------------------------------------------------------------------
     // 语音文本与计时
     // -----------------------------------------------------------------------

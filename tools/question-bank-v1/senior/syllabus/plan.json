@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "syllabusVersion": "gks-1.0",
+  "generatedAt": "2027-01-01",
+  "title": "高考考纲与课标知识库",
+  "description": "按普通高中课程标准（2017年版2020年修订）与高考共通要求整理的9门文化科目全面知识库；以知识内容为主，基准题沿用已验收的 gext-1.0 题组，不按每点5题扩题。",
+  "dataLayout": {
+    "type": "module-files",
+    "pattern": "data/<slug>/<moduleId>.json",
+    "note": "每个学科一个目录；每个模块一个 JSON 文件，文件内包含该模块的全部 points。"
+  },
+  "scopeBasis": [
+    "普通高中课程方案和语文等学科课程标准（2017年版2020年修订）",
+    "中国高考评价体系（仅作能力/情境参照，不是考试大纲）",
+    "新高考3+1+2 / 3+3 共通的9门文化科目；具体以考生所在省份当年考试说明为准"
+  ],
+  "totalTargetPoints": 358,
+  "subjects": [
+    {
+      "id": "gks-chinese",
+      "slug": "chinese",
+      "title": "语文",
+      "gextCategoryId": "gext-chinese",
+      "sourceResourceId": "chinese",
+      "targetPoints": 36,
+      "minPointsPerModule": 5,
+      "scopeNote": "覆盖现代文阅读（信息类、文学类、多文本比较）、古诗文阅读（文言文、古代诗歌、名句默写）、语言文字运用、写作、整本书阅读与文学文化常识。以课标‘学习任务群’和高考语文实践能力为双重线索，不以死记孤立知识点为目标。",
+      "sourceNote": "以课标 PDF 原文为准：课程内容见语文 PDF 第 19–40 页（学习任务群 1–18）；学业质量见第 43–48 页；具体每点页码见 curriculumRef。",
+      "modules": [
+        {"id": "chinese-modern-reading", "title": "现代文阅读", "type": "必修+选择性必修", "summary": "信息类文本、文学类文本（小说/散文/戏剧）、多文本比较与探究。"},
+        {"id": "chinese-classical", "title": "古诗文阅读", "type": "必修+选择性必修", "summary": "文言实词虚词、句式与断句、翻译与概括；古代诗歌形象、语言、手法、情感与比较；名句默写。"},
+        {"id": "chinese-language-use", "title": "语言文字运用", "type": "必修+选择性必修", "summary": "字音字形、词语成语、病句、标点、修辞、语句衔接、补写压缩、句式变换与逻辑连贯。"},
+        {"id": "chinese-writing", "title": "写作", "type": "必修+选择性必修", "summary": "审题立意、结构布局、论证方法、任务驱动型作文、记叙抒情、应用文与语言表达。"},
+        {"id": "chinese-books-culture", "title": "整本书阅读与文学文化常识", "type": "必修+选择性必修", "summary": "《红楼梦》《乡土中国》《论语》等整本书阅读方法、必备文学与文化常识。"}
+      ]
+    },
+    {
+      "id": "gks-math",
+      "slug": "math",
+      "title": "数学",
+      "gextCategoryId": "gext-math",
+      "sourceResourceId": "math",
+      "targetPoints": 42,
+      "minPointsPerModule": 4,
+      "scopeNote": "覆盖必修课程四个主题与选择性必修课程三个主题，以及贯穿其中的数学建模与探究活动。强调概念、定理条件、通性通法与规范表达，不纳入大学微积分、竞赛超纲内容。",
+      "sourceNote": "以课标 PDF 原文为准：内容要求见数学 PDF 第 23 页起（必修主题一至四、选择性必修主题一至三、数学建模与探究）；学业质量见第 82 页起。",
+      "modules": [
+        {"id": "math-comp-preparatory", "title": "必修·预备知识", "type": "必修", "summary": "集合、常用逻辑用语、相等关系与不等式、一元二次函数/方程/不等式。"},
+        {"id": "math-comp-functions", "title": "必修·函数", "type": "必修", "summary": "函数概念与性质、幂/指/对函数、三角函数、函数应用。"},
+        {"id": "math-comp-geometry", "title": "必修·几何与代数", "type": "必修", "summary": "平面向量、复数、立体几何初步。"},
+        {"id": "math-comp-probability", "title": "必修·概率与统计", "type": "必修", "summary": "统计、概率、随机抽样与样本估计。"},
+        {"id": "math-sel-functions", "title": "选择性必修·函数", "type": "选择性必修", "summary": "数列、一元函数导数及其应用。"},
+        {"id": "math-sel-geometry", "title": "选择性必修·几何与代数", "type": "选择性必修", "summary": "空间向量与立体几何、直线和圆、圆锥曲线。"},
+        {"id": "math-sel-probability", "title": "选择性必修·概率与统计", "type": "选择性必修", "summary": "计数原理、概率、统计（成对数据、回归、列联表等）。"},
+        {"id": "math-modeling", "title": "数学建模与探究", "type": "跨模块", "summary": "数学建模流程、数据处理、模型检验、探究与创新综合。"}
+      ]
+    },
+    {
+      "id": "gks-english",
+      "slug": "english",
+      "title": "英语",
+      "gextCategoryId": "gext-english",
+      "sourceResourceId": "english",
+      "targetPoints": 40,
+      "minPointsPerModule": 4,
+      "scopeNote": "按英语语种组织；覆盖听力（文字化训练）、词汇与构词、语法、阅读与七选五、完形、语法填空、应用文与读后续写、文化知识与学习策略。语音与口语以高考听说机考地区的基本要求为限，不替代真实音频与口语训练。",
+      "sourceNote": "以课标 PDF 原文为准：课程内容见英语 PDF 第 20–53 页（主题语境、语篇类型、语言知识、文化知识、语言技能、学习策略）；学业质量见第 54 页起。",
+      "modules": [
+        {"id": "english-listening", "title": "听力理解（文字化训练）", "type": "必修+选择性必修", "summary": "事实信息、场景判断、意图态度、数字与推理；以文字化对话/独白训练，不替代音频。"},
+        {"id": "english-vocabulary", "title": "词汇与构词", "type": "必修+选择性必修", "summary": "课标词汇、话题词汇、构词法、熟词生义、词义猜测与词汇运用。"},
+        {"id": "english-grammar", "title": "语法", "type": "必修+选择性必修", "summary": "名词/代词/冠词、形容词副词、时态语态、情态与虚拟、非谓语、三大从句、特殊句式等。"},
+        {"id": "english-reading", "title": "阅读理解与七选五", "type": "必修+选择性必修", "summary": "细节、主旨、推断、词义、结构、观点态度；七选五语篇衔接。"},
+        {"id": "english-cloze", "title": "完形填空", "type": "必修+选择性必修", "summary": "语境、逻辑、词汇复现、情感与人物、语法搭配。"},
+        {"id": "english-grammar-fill", "title": "语法填空", "type": "必修+选择性必修", "summary": "语篇中的词形变化、语法功能、时态语态与非谓语；有提示词与无提示词。"},
+        {"id": "english-writing", "title": "写作", "type": "必修+选择性必修", "summary": "应用文写作、读后续写、提纲与要点、衔接连贯、语言得体与卷面。"},
+        {"id": "english-culture-strategy", "title": "文化知识与学习策略", "type": "必修+选择性必修", "summary": "中外文化知识、跨文化交际、语篇知识、学习策略与备考方法。"}
+      ]
+    },
+    {
+      "id": "gks-physics",
+      "slug": "physics",
+      "title": "物理",
+      "gextCategoryId": "gext-physics",
+      "sourceResourceId": "physics",
+      "targetPoints": 40,
+      "minPointsPerModule": 3,
+      "scopeNote": "覆盖必修1–3与选择性必修1–3的力学、热学、电磁学、光学、近代物理，以及实验探究和综合建模。强调模型条件、方向、单位、图像与规范推导，不超纲到大学物理。",
+      "sourceNote": "以课标 PDF 原文为准：课程内容见物理 PDF 第 20–53 页（必修1–3、选择性必修1–3）；实验见各模块及‘学生必做实验’；学业质量见第 54 页起。",
+      "modules": [
+        {"id": "physics-compulsory-1", "title": "必修1：机械运动与相互作用", "type": "必修", "summary": "质点、位移速度加速度、匀变速直线运动、自由落体；重力弹力摩擦力、力的合成与分解、共点力平衡、牛顿运动定律、超重失重、单位制。"},
+        {"id": "physics-compulsory-2", "title": "必修2：机械能、曲线运动与万有引力", "type": "必修", "summary": "功和功率、动能定理、重力势能、机械能守恒；曲线运动与抛体运动、圆周运动、万有引力与航天；相对论初步。"},
+        {"id": "physics-compulsory-3", "title": "必修3：静电场、电路与电磁场初步", "type": "必修", "summary": "静电场、电势与电势能、电容与带电粒子运动；恒定电流与电路；电磁场与电磁波初步、能源与可持续发展。"},
+        {"id": "physics-selective-1", "title": "选择性必修1：动量、振动与波、光", "type": "选择性必修", "summary": "动量与动量守恒；简谐运动、机械波；几何光学与光的波动性。"},
+        {"id": "physics-selective-2", "title": "选择性必修2：磁场、电磁感应与电磁波", "type": "选择性必修", "summary": "磁场与安培力、洛伦兹力；电磁感应；交变电流、电磁振荡与电磁波；传感器。"},
+        {"id": "physics-selective-3", "title": "选择性必修3：热学、原子与近代物理", "type": "选择性必修", "summary": "分子动理论、固体液体气体、热力学定律；原子结构与原子核、波粒二象性。"},
+        {"id": "physics-experiments", "title": "物理实验与探究", "type": "跨模块", "summary": "力学、电学、光学、热学、近代物理实验；仪器读数、误差分析、实验设计与数据处理。"},
+        {"id": "physics-comprehensive", "title": "综合建模与多过程问题", "type": "跨模块", "summary": "多过程、多对象、多场耦合、图像信息、临界极值、估算与创新情境。"}
+      ]
+    },
+    {
+      "id": "gks-chemistry",
+      "slug": "chemistry",
+      "title": "化学",
+      "gextCategoryId": "gext-chemistry",
+      "sourceResourceId": "chemistry",
+      "targetPoints": 40,
+      "minPointsPerModule": 3,
+      "scopeNote": "覆盖必修课程五个主题与选择性必修三个模块（化学反应原理、物质结构与性质、有机化学基础），并单列化学实验与探究。强调宏观—微观—符号三重表征、守恒关系、条件控制与规范表达。",
+      "sourceNote": "以课标 PDF 原文为准：课程内容见化学 PDF 第 19–71 页（必修主题1–5、选择性必修模块1–3）；实验要求见各主题‘学生必做实验’；学业质量见第 72 页起。",
+      "modules": [
+        {"id": "chemistry-compulsory-1", "title": "必修·化学科学与实验探究", "type": "必修", "summary": "化学科学特征、科学探究过程、实验基础与安全、物质的量及相关计算。"},
+        {"id": "chemistry-compulsory-2", "title": "必修·常见的无机物及其应用", "type": "必修", "summary": "元素与物质分类、氧化还原、离子反应、钠氯、铁铜等金属、硫氮、硅与无机非金属材料。"},
+        {"id": "chemistry-compulsory-3", "title": "必修·物质结构基础与化学反应规律", "type": "必修", "summary": "原子结构与元素周期律、化学键、化学反应速率与限度、化学能与电能、反应热。"},
+        {"id": "chemistry-compulsory-4", "title": "必修·简单的有机化合物及其应用", "type": "必修", "summary": "有机化合物的碳骨架与官能团、典型烃与烃的衍生物、基本反应类型与同分异构。"},
+        {"id": "chemistry-compulsory-5", "title": "必修·化学与社会发展", "type": "必修", "summary": "化学与能源、材料、环境、健康、资源综合利用；绿色化学与可持续发展。"},
+        {"id": "chemistry-selective-1", "title": "选择性必修1·化学反应原理", "type": "选择性必修", "summary": "反应热与热化学、化学反应速率与平衡、水溶液中的离子平衡、电化学。"},
+        {"id": "chemistry-selective-2", "title": "选择性必修2·物质结构与性质", "type": "选择性必修", "summary": "原子结构、化学键与分子结构、晶体结构、配合物与性质。"},
+        {"id": "chemistry-selective-3", "title": "选择性必修3·有机化学基础", "type": "选择性必修", "summary": "有机物的分类与命名、烃、烃的衍生物、生物大分子、有机合成与推断。"},
+        {"id": "chemistry-experiments", "title": "化学实验与探究", "type": "跨模块", "summary": "仪器与操作、物质制备/分离/检验、实验设计、安全与误差、实验探究与评价。"}
+      ]
+    },
+    {
+      "id": "gks-biology",
+      "slug": "biology",
+      "title": "生物学",
+      "gextCategoryId": "gext-biology",
+      "sourceResourceId": "biology",
+      "targetPoints": 40,
+      "minPointsPerModule": 5,
+      "scopeNote": "覆盖必修1–2与选择性必修1–3（分子与细胞、遗传与进化、稳态与调节、生物与环境、生物技术与工程），并单列实验与探究。强调概念准确、因果链完整、实验设计对照与伦理安全。",
+      "sourceNote": "以课标 PDF 原文为准：必修与选择性必修课程内容见生物学 PDF 第 20–40 页左右（第 41 页起为选修，不纳入共同核心）；实验与探究活动见各模块及教学提示；学业质量见第 60 页起。",
+      "modules": [
+        {"id": "biology-compulsory-1", "title": "必修1·分子与细胞", "type": "必修", "summary": "细胞的分子组成、细胞结构、物质运输、酶与ATP、细胞呼吸与光合作用、细胞增殖与分化。"},
+        {"id": "biology-compulsory-2", "title": "必修2·遗传与进化", "type": "必修", "summary": "减数分裂与受精、孟德尔遗传、伴性遗传、基因本质与表达、变异、育种与进化。"},
+        {"id": "biology-selective-1", "title": "选择性必修1·稳态与调节", "type": "选择性必修", "summary": "内环境与稳态、神经调节、体液调节、免疫调节、植物激素调节。"},
+        {"id": "biology-selective-2", "title": "选择性必修2·生物与环境", "type": "选择性必修", "summary": "种群、群落、生态系统、生态工程、人与环境。"},
+        {"id": "biology-selective-3", "title": "选择性必修3·生物技术与工程", "type": "选择性必修", "summary": "发酵工程、细胞工程、基因工程、生物技术安全与伦理。"},
+        {"id": "biology-experiments", "title": "实验与探究", "type": "跨模块", "summary": "显微观察、物质鉴定、酶与光合呼吸、遗传实验、生态调查、生物技术实验与安全。"}
+      ]
+    },
+    {
+      "id": "gks-politics",
+      "slug": "politics",
+      "title": "思想政治",
+      "gextCategoryId": "gext-politics",
+      "sourceResourceId": "politics",
+      "targetPoints": 40,
+      "minPointsPerModule": 3,
+      "scopeNote": "覆盖必修1–4与选择性必修1–3（中国特色社会主义、经济与社会、政治与法治、哲学与文化、当代国际政治与经济、法律与生活、逻辑与思维），并单列综合探究与规范表达。概念、制度、原理与材料分析统一，使用现行统编教材/课标表述。",
+      "sourceNote": "以课标 PDF 原文为准：课程内容见思想政治 PDF 第 19–43 页（必修模块1–4、选择性必修模块1–3及综合探究）；学业质量见第 44 页起。",
+      "modules": [
+        {"id": "politics-compulsory-1", "title": "必修1·中国特色社会主义", "type": "必修", "summary": "人类社会发展的进程与趋势、中国特色社会主义的开创与发展、新时代与共同富裕方向。"},
+        {"id": "politics-compulsory-2", "title": "必修2·经济与社会", "type": "必修", "summary": "基本经济制度、市场经济、新发展理念、现代化经济体系、收入分配与社会保障。"},
+        {"id": "politics-compulsory-3", "title": "必修3·政治与法治", "type": "必修", "summary": "中国共产党领导、人民当家作主、全面依法治国。"},
+        {"id": "politics-compulsory-4", "title": "必修4·哲学与文化", "type": "必修", "summary": "辩证唯物论、认识论、唯物辩证法、历史唯物主义、文化传承与文化创新。"},
+        {"id": "politics-selective-1", "title": "选择性必修1·当代国际政治与经济", "type": "选择性必修", "summary": "国家制度与国际组织、世界多极化、经济全球化、中国外交与人类命运共同体。"},
+        {"id": "politics-selective-2", "title": "选择性必修2·法律与生活", "type": "选择性必修", "summary": "民事权利与义务、家庭与婚姻、就业与创业、社会争议解决。"},
+        {"id": "politics-selective-3", "title": "选择性必修3·逻辑与思维", "type": "选择性必修", "summary": "形式逻辑、辩证思维、创新思维与科学思维方法。"},
+        {"id": "politics-comprehensive", "title": "综合探究与规范表达", "type": "跨模块", "summary": "跨模块材料分析、议题探究、政治术语规范表达与开放性试题。"}
+      ]
+    },
+    {
+      "id": "gks-history",
+      "slug": "history",
+      "title": "历史",
+      "gextCategoryId": "gext-history",
+      "sourceResourceId": "history",
+      "targetPoints": 40,
+      "minPointsPerModule": 4,
+      "scopeNote": "覆盖《中外历史纲要》中国史与世界史，以及选择性必修国家制度与社会治理、经济与社会生活、文化交流与传播，并单列史料实证与历史解释。史实、年代、人物、因果与评价以统编高中教材和主流共识为准；近现代史表述准确、稳妥。",
+      "sourceNote": "以课标 PDF 原文为准：课程内容见历史 PDF 第 20–48 页（必修内容要求1.1–1.24、选择性必修模块1–3）；方法见核心素养（第 12–15 页）、学业质量（第 49–52 页）、命题建议（第 66–67 页）与附录（第 78–79 页）。",
+      "modules": [
+        {"id": "history-compulsory-ancient", "title": "必修·中国古代史", "type": "必修", "summary": "中华文明起源、先秦、秦汉、魏晋南北朝、隋唐、宋元、明清。"},
+        {"id": "history-compulsory-modern", "title": "必修·中国近现代史", "type": "必修", "summary": "晚清、辛亥革命、新民主主义革命、抗日战争、解放战争、新中国建设与改革开放、新时代。"},
+        {"id": "history-compulsory-world", "title": "必修·世界史", "type": "必修", "summary": "古代文明、中古世界、全球联系、资本主义制度、工业革命、马克思主义、殖民体系、两次大战、冷战与当代世界。"},
+        {"id": "history-selective-1", "title": "选择性必修1·国家制度与社会治理", "type": "选择性必修", "summary": "政治制度、官员选拔与管理、法律教化、民族关系与国家关系、基层治理、货币赋税、社会保障。"},
+        {"id": "history-selective-2", "title": "选择性必修2·经济与社会生活", "type": "选择性必修", "summary": "食物生产、生产工具与劳作、商业贸易、村落城镇与居住、交通、医疗与公共卫生。"},
+        {"id": "history-selective-3", "title": "选择性必修3·文化交流与传播", "type": "选择性必修", "summary": "中华优秀传统文化、多样世界文化、人口迁徙、商路与文化交流、战争与文化碰撞、文化传承与保护。"},
+        {"id": "history-methods", "title": "史料实证、历史解释与开放性论述", "type": "跨模块", "summary": "史料类型与辨析、时空定位、因果与比较、历史解释、开放性论证与规范表达。"}
+      ]
+    },
+    {
+      "id": "gks-geography",
+      "slug": "geography",
+      "title": "地理",
+      "gextCategoryId": "gext-geography",
+      "sourceResourceId": "geography",
+      "targetPoints": 40,
+      "minPointsPerModule": 5,
+      "scopeNote": "覆盖必修1自然地理、必修2人文地理、选择性必修1自然地理基础、选择性必修2区域发展、选择性必修3资源环境与国家安全，并单列地理实践与信息技术。强调人地协调观、综合思维、区域认知与地理实践力；图文材料自包含，不依赖地图图片，不使用有争议边界或实时数据。",
+      "sourceNote": "以课标 PDF 原文为准：课程内容见地理 PDF 第 16–34 页（必修1–2、选择性必修1–3）；地理实践与信息技术见各模块及学业要求；学业质量见第 35 页起。",
+      "modules": [
+        {"id": "geography-compulsory-1", "title": "必修1·自然地理", "type": "必修", "summary": "宇宙环境、地球圈层与演化、地貌、大气、水、土壤、植被、自然灾害。"},
+        {"id": "geography-compulsory-2", "title": "必修2·人文地理", "type": "必修", "summary": "人口、乡村与城镇、产业区位、交通、环境与发展。"},
+        {"id": "geography-selective-1", "title": "选择性必修1·自然地理基础", "type": "选择性必修", "summary": "地球运动、地表形态、大气运动与天气气候、水体运动、自然地理环境整体性差异性。"},
+        {"id": "geography-selective-2", "title": "选择性必修2·区域发展", "type": "选择性必修", "summary": "区域类型与差异、资源环境与区域发展、城市与产业转型、区域协调与重大战略。"},
+        {"id": "geography-selective-3", "title": "选择性必修3·资源、环境与国家安全", "type": "选择性必修", "summary": "资源安全、环境安全、生态安全、国家安全与可持续发展。"},
+        {"id": "geography-practice", "title": "地理实践与信息技术", "type": "跨模块", "summary": "地图/图表判读、地理信息技术、地理调查与实验、区域分析与规范表达。"}
+      ]
+    }
+  ]
+}

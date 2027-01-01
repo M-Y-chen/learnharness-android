@@ -1,0 +1,2081 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-hotel-banquet-b",
+  "title": "宴会会议服务专员岗位笔试模拟卷（B卷）",
+  "jobId": "job-hotel-banquet",
+  "jobTitle": "宴会会议服务专员",
+  "familyId": "fam-tourism",
+  "familyTitle": "旅游与酒店服务",
+  "directionId": "hotel",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "某公司年会原定 18 桌，开席前 40 分钟主办方通知需增加 2 桌，同时增加 2 位重要嘉宾。会议服务专员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接拒绝，说明场地和物资无法增加"
+        },
+        {
+          "id": "B",
+          "text": "让主办方自行解决加桌和加座问题"
+        },
+        {
+          "id": "C",
+          "text": "立即报告宴会主管，确认场地能否容纳并协调加桌、桌椅、餐具、菜单增量、席卡和人员分工，与厨房确认加菜及出菜时间，调整台型和服务通道，及时向主办方反馈"
+        },
+        {
+          "id": "D",
+          "text": "先把两桌客人安排到其他宴会厅，不作说明"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。临时加桌涉及场地、桌椅餐具、厨房备餐、席卡和人员分工，应第一时间报告主管，评估场地和物资条件后协同各岗位调整，并如实向主办方反馈。A 项未核实即拒绝，B 项推给主办方，D 项擅自转场且不说明，均可能造成现场混乱和客人不满。",
+      "tags": [
+        "宴会会议服务专员",
+        "临时加桌",
+        "现场协调"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "会议进行中，主讲人使用的话筒突然没有声音，投影画面也出现卡顿，会议负责人显得着急。会议服务专员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即上台拆修设备，不必联系技术人员"
+        },
+        {
+          "id": "B",
+          "text": "告诉主讲人设备坏了，请其自行调整"
+        },
+        {
+          "id": "C",
+          "text": "等待会议结束后再统一处理"
+        },
+        {
+          "id": "D",
+          "text": "保持冷静，立即联系工程或音响技术人员到场处理，同时为主讲人准备备用话筒、尝试切换备用设备；向会议负责人说明处理进度，必要时协调短暂休息，并做好记录"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。会议设备故障应迅速联系工程或音响技术人员处理，同时准备备用话筒、尝试切换备用设备，向会议负责人说明进度，必要时协调短暂休息，保证会议尽量不中断。A 项非专业人员擅自拆修可能扩大故障或触电；B 项让主讲人自行处理，C 项等会后再处理，都会严重影响会议进行。",
+      "tags": [
+        "宴会会议服务专员",
+        "会议设备",
+        "故障处置"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "宴会开席前 20 分钟，主办方临时告知一位主宾对坚果严重过敏，而此时部分菜品已开始制作。会议服务专员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即报告宴会主管和厨房，核对菜单与原料，确认可调整的菜品或单独制作替代菜品，明确标识并避免交叉污染，上菜时向主宾确认，必要时请主办方和主管共同确认方案"
+        },
+        {
+          "id": "B",
+          "text": "只把菜品中的坚果挑出来，照常上桌"
+        },
+        {
+          "id": "C",
+          "text": "让主宾自己选择能吃的菜，不必通知厨房"
+        },
+        {
+          "id": "D",
+          "text": "认为冷菜不含坚果，热菜照常上即可，不必确认"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。临时告知严重过敏需求时，应立即报告主管和厨房，核对菜单原料，调整或单独制作替代菜品，避免交叉污染，上菜时向主宾确认，必要时请主办方共同确认。B 项只挑出坚果无法消除酱料、碎屑和交叉污染风险；C 项让主宾自行选择，D 项想当然认为菜可照常上，都可能危及客人健康。",
+      "tags": [
+        "宴会会议服务专员",
+        "过敏原",
+        "食品安全",
+        "现场协调"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "某宴会按每桌 10 人安排，共接待 240 位宾客。已知每名值台服务员负责 2 桌，每 4 桌配 1 名传菜员。至少需安排值台服务员和传菜员各多少名？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "值台服务员 10 名、传菜员 4 名"
+        },
+        {
+          "id": "B",
+          "text": "值台服务员 12 名、传菜员 6 名"
+        },
+        {
+          "id": "C",
+          "text": "值台服务员 12 名、传菜员 4 名"
+        },
+        {
+          "id": "D",
+          "text": "值台服务员 24 名、传菜员 12 名"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。240 位宾客按每桌 10 人安排，共 240÷10=24 桌；每名值台服务员负责 2 桌，需 24÷2=12 名；每 4 桌配 1 名传菜员，需 24÷4=6 名。A 项值台人数不足，C 项传菜员不足，D 项把值台和传菜人数放大一倍，均不符合给定配置标准。",
+      "tags": [
+        "宴会会议服务专员",
+        "人员配置",
+        "计算题"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "宴会厅正在举行晚宴，突然发生停电，部分宾客发出惊呼，现场有舞台音响和应急照明。会议服务专员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即点燃蜡烛或使用明火照明，活跃现场气氛"
+        },
+        {
+          "id": "B",
+          "text": "让宾客自行用手机照明乘电梯离开"
+        },
+        {
+          "id": "C",
+          "text": "保持冷静，立即报告主管并联系工程部，启用应急照明，安抚宾客、维持现场秩序，提醒宾客留在原位或按引导有序行动，避免拥挤，必要时按预案引导疏散，不乘电梯、不使用明火"
+        },
+        {
+          "id": "D",
+          "text": "继续上菜和表演，不作任何说明，避免引起宾客注意"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。宴会厅突发停电，应保持冷静，报告主管并联系工程部，启用应急照明，安抚宾客、维持秩序，提醒宾客就地等待或按引导有序行动，必要时按预案疏散，不使用明火、不乘电梯。A 项点蜡烛等明火在人员密集场所极易引发火灾；B 项让宾客自行乘电梯离开，停电时电梯可能困人；D 项不作说明继续活动，会加剧宾客恐慌。",
+      "tags": [
+        "宴会会议服务专员",
+        "停电应急",
+        "现场秩序"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "会议休会期间，会议服务专员在会场座位上发现一份印有“内部资料”字样的会议文件，主办方工作人员正在会场外交谈。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "翻开文件阅读内容，确认是否重要"
+        },
+        {
+          "id": "B",
+          "text": "拍照发到工作群，询问是谁遗失的"
+        },
+        {
+          "id": "C",
+          "text": "把文件随手放在签到台，不告知任何人"
+        },
+        {
+          "id": "D",
+          "text": "不翻看文件内容，立即交给会议负责人或主办方指定人员，说明发现地点并请其签收；不拍照、不外传，做好记录"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。发现会议文件应保持原状、不翻看内容，立即交给会议负责人或主办方指定人员，说明发现地点并请对方签收，不拍照、不外传。A 项翻看内容，B 项拍照发群，C 项随意放置不告知，均可能泄露会议信息，违反保密和宾客隐私保护要求。",
+      "tags": [
+        "宴会会议服务专员",
+        "会议保密",
+        "资料管理"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-03",
+      "topic": "西餐服务与酒水",
+      "prompt": "客人点了一瓶红葡萄酒佐餐。服务员进行酒水服务时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先向客人展示酒标确认酒品，按规范开瓶后请点酒客人品尝确认，再按先宾后主、先女后男的顺序为其他客人斟酒，红葡萄酒斟至杯容量的约三分之一，瓶口不接触杯口"
+        },
+        {
+          "id": "B",
+          "text": "开瓶后直接给每位客人倒满一杯，无需请点酒客人确认"
+        },
+        {
+          "id": "C",
+          "text": "先给所有客人倒满，最后再请点酒客人品尝确认"
+        },
+        {
+          "id": "D",
+          "text": "把整瓶酒一次性倒入大水壶中分给客人，以节省时间"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。葡萄酒服务应遵循“展示酒标—开瓶—请点酒客人品尝确认—按顺序斟酒”的流程：先请点酒客人确认酒品质量，再按先宾后主、先女后男等顺序服务；斟倒红葡萄酒一般为杯容量的约三分之一，瓶口不接触杯口，以保持卫生和酒温。B 未请点酒客人确认且倒得过满；C 顺序颠倒，未先确认就为其他客人斟酒；D 将酒倒入大水壶分装会破坏葡萄酒的香气与品质，也不符合服务规范。",
+      "tags": [
+        "西餐服务",
+        "葡萄酒",
+        "酒水服务"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-03",
+      "topic": "入住登记与退房结账",
+      "prompt": "客人入住某酒店 2 晚，房费为每晚 480 元，入住时已交押金 1000 元；住宿期间在餐厅签单消费 168 元，除此之外无其他费用。客人退房结账时，前台核算后应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请客人补付 128 元，并按规定出具相应票据"
+        },
+        {
+          "id": "B",
+          "text": "退还客人 40 元"
+        },
+        {
+          "id": "C",
+          "text": "请客人补付 168 元"
+        },
+        {
+          "id": "D",
+          "text": "退还客人 128 元"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。房费合计 480×2＝960（元），加上餐饮签单 168 元，消费合计 960＋168＝1128（元）；押金 1000 元，尚需补付 1128－1000＝128（元）。B 只算房费、漏掉餐饮签单，误以为应退 1000－960＝40 元；C 漏掉押金抵扣，把餐饮签单金额直接当作应补金额；D 把应补付误算成应退还，方向弄反。",
+      "tags": [
+        "退房结账",
+        "押金",
+        "账单核算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-03",
+      "topic": "铺床与布草管理",
+      "prompt": "某酒店共有客房 200 间，每间客房配床单 1 条；布草按“在用、洗涤、备用”共 3 套配置；在此基础上，再按床单配置总量的 5% 增加应急备用。该酒店床单的配备总量至少应为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "630 条"
+        },
+        {
+          "id": "B",
+          "text": "600 条"
+        },
+        {
+          "id": "C",
+          "text": "660 条"
+        },
+        {
+          "id": "D",
+          "text": "640 条"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。基础配置量＝200 间×1 条/间×3 套＝600（条）；应急备用＝600×5%＝30（条）；配备总量＝600＋30＝630（条）。B 只算了 3 套基础配置，漏掉 5% 的应急备用；C 相当于按配置总量的 10% 增加备用，比例有误；D 的 640 条没有依据。",
+      "tags": [
+        "布草管理",
+        "布草配备",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-04",
+      "topic": "宴会与会议服务",
+      "prompt": "某公司预订了一间可容纳 100 人的会议室，会议期间需要提供茶水、纸笔和投影设备，并有一位主讲人需提前 30 分钟到场调试。作为会议服务员，下列准备最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等会议开始后再布置桌椅和茶水，设备由主讲人自行解决"
+        },
+        {
+          "id": "B",
+          "text": "只摆放矿泉水，不检查投影设备，也不安排现场值守"
+        },
+        {
+          "id": "C",
+          "text": "提前与会议负责人确认议程、人数和设备需求，按要求摆台并检查投影、话筒、灯光等设备，备好茶水与应急用品，安排专人值守，主讲人提前到场时协助调试"
+        },
+        {
+          "id": "D",
+          "text": "把会议室钥匙交给主办方后不再过问，会议期间不安排服务人员"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。会议服务应在会前与主办方确认议程、人数、台型和设备需求，提前检查并调试投影、话筒、灯光等设备，准备茶水与应急物品；会中安排专人值守，及时响应主讲人和参会者需求，主讲人提前到场调试时应主动协助。A 准备滞后且未承担设备保障；B 忽略设备检查与现场服务；D 交钥匙后不闻不问，无法保障会议顺利进行。",
+      "tags": [
+        "会议服务",
+        "会前准备",
+        "设备检查",
+        "现场值守"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-04",
+      "topic": "礼宾与宾客关系",
+      "prompt": "一位多次入住的常客即将带家人再次到店，客人以往偏好高楼层、远离电梯的安静房间。前台在房源允许的情况下，最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按普通散客随机排房，不必查看客史记录"
+        },
+        {
+          "id": "B",
+          "text": "等客人到店后再询问偏好，之前不做任何准备"
+        },
+        {
+          "id": "C",
+          "text": "提前查看客史档案和相关记录，在房源允许时预留符合偏好的房间，到店时主动问候并确认需求，同时做好信息更新与隐私保护"
+        },
+        {
+          "id": "D",
+          "text": "未经客人同意，把客人的入住习惯和联系方式告知其他住客，以示重视"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。宾客关系管理强调在合法合规和保护隐私的前提下，利用客史信息识别客人偏好，提前做好排房和接待准备，到店时主动确认，提升宾客体验。A 浪费了可用的客史信息，服务缺乏连续性；B 到店后再询问会降低效率，也可能因房源紧张无法满足；D 泄露客人信息，严重违反隐私保护要求。",
+      "tags": [
+        "宾客关系",
+        "客史档案",
+        "个性化服务",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-04",
+      "topic": "公共区域清洁与保养",
+      "prompt": "雨雪天气，酒店大堂入口处的地面容易被宾客带入的水渍弄湿。公共区域清洁人员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等雨雪停止后再统一清洁大堂地面"
+        },
+        {
+          "id": "B",
+          "text": "关闭大堂入口，禁止宾客通行"
+        },
+        {
+          "id": "C",
+          "text": "在入口处铺设吸水地垫并放置防滑警示牌，增加除水频次，及时清理水渍，提醒宾客注意防滑"
+        },
+        {
+          "id": "D",
+          "text": "在大堂入口地面撒上大量洗涤剂，防止宾客滑倒"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。雨雪天应以防滑和及时除水为重点：入口铺设吸水地垫、放置防滑警示牌、增加巡视频次和清理水渍，必要时安排人员引导，既保持环境整洁又降低滑倒风险。A 雨雪期间不处理会使水渍累积，滑倒风险更高；B 关闭入口影响正常经营和宾客通行，不是合适做法；D 洗涤剂会使地面更滑，反而增加危险。",
+      "tags": [
+        "公共区域",
+        "大堂",
+        "防滑",
+        "清洁安全"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-05",
+      "topic": "餐饮营销与成本控制",
+      "prompt": "某餐厅 5 月食品收入为 60 万元，酒水收入为 20 万元，当月食品成本为 21 万元。该餐厅 5 月的食品成本率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "26.25%"
+        },
+        {
+          "id": "B",
+          "text": "30%"
+        },
+        {
+          "id": "C",
+          "text": "33.3%"
+        },
+        {
+          "id": "D",
+          "text": "35%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。食品成本率＝食品成本÷食品收入×100%＝21÷60×100%＝35%。A 用 21÷（60＋20）＝26.25%，把酒水收入也计入了分母；B 的 30% 没有依据；C 用 20÷60≈33.3%，是把酒水收入误作分子计算，均不正确。",
+      "tags": [
+        "成本控制",
+        "食品成本率",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-05",
+      "topic": "前厅投诉与突发事件",
+      "prompt": "夜间，酒店大堂区域突然停电，部分宾客正在前台办理业务。前台人员的下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让客人乘电梯上楼回房，前台继续用手写方式办理业务"
+        },
+        {
+          "id": "B",
+          "text": "立即关闭应急照明，等待电力自行恢复"
+        },
+        {
+          "id": "C",
+          "text": "不作说明，照常办理业务，避免引起客人注意"
+        },
+        {
+          "id": "D",
+          "text": "立即启动停电应急预案，开启应急照明，安抚宾客并做好现场秩序维护，通知工程部和安保部排查，必要时按预案引导宾客，劝阻宾客使用电梯"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。夜间大堂停电属于突发情况，应先启动预案、保障照明和现场秩序，安抚宾客，通知工程部与安保部处置，并防止宾客在停电时使用电梯。A 停电时乘电梯有被困风险；B 关闭应急照明会加剧混乱和安全隐患；C 不说明情况容易引发恐慌，也不利于客人配合。",
+      "tags": [
+        "突发事件",
+        "停电",
+        "应急预案",
+        "前厅安全"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-05",
+      "topic": "客房安全与消防",
+      "prompt": "客房服务员在楼层工作时，发现一间客房的门缝有烟雾渗出并有明显焦糊味。按通用酒店消防应急预案，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即打开房门查看，并用大量水扑救冒烟的电器"
+        },
+        {
+          "id": "B",
+          "text": "逐间敲开附近客房，让宾客自行下楼查看情况"
+        },
+        {
+          "id": "C",
+          "text": "先乘电梯到一楼报告，再返回楼层处理"
+        },
+        {
+          "id": "D",
+          "text": "立即向消防控制室和主管报警并说明位置与情况，提醒附近宾客，按应急预案协助引导疏散，不乘坐电梯，不盲目进入烟雾弥漫的房间"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。发现火情迹象应第一时间报警并报告主管，说明准确位置和现场情况，同时按预案提醒并引导宾客疏散；火场中不乘电梯，不盲目进入烟雾弥漫的房间，确保自身和宾客安全。A 错误：用水扑救可能带电的设备有触电风险，且未报警、未疏散会延误处置；B 错误：让宾客自行下楼查看既不安全，也容易造成混乱；C 错误：火警时严禁乘坐电梯，且应先报警、按预案处置，不能擅自返回火场。",
+      "tags": [
+        "客房安全",
+        "消防",
+        "火警",
+        "应急预案",
+        "疏散"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-06",
+      "topic": "餐饮安全、卫生与投诉处理",
+      "prompt": "客人在餐厅用餐时反映菜品中有异物，情绪较为激动。服务员最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即与客人争辩，说明异物不是酒店造成的"
+        },
+        {
+          "id": "B",
+          "text": "立即致歉并表达关切，稳定客人情绪，保留菜品、异物及相关记录，及时报告主管，按流程核实处理，必要时协助客人就医，不擅自销毁或推诿"
+        },
+        {
+          "id": "C",
+          "text": "趁客人不注意把菜品和异物撤走倒掉，再告诉客人无法处理"
+        },
+        {
+          "id": "D",
+          "text": "只给客人一张优惠券，不记录、不报告，也不核实"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。菜品中出现异物属于食品安全投诉，应先致歉安抚、稳定客人情绪，保留菜品和异物作为核查依据，及时报告主管并按酒店流程处理；如客人身体不适，应协助就医。A 与客人争辩会激化矛盾且回避责任；C 销毁证据、隐瞒问题，既不负责任也影响后续核查；D 仅用优惠券打发、不记录不报告，无法查明原因和防范风险。",
+      "tags": [
+        "餐饮安全",
+        "异物投诉",
+        "投诉处理"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-06",
+      "topic": "前厅收益管理与数字化系统",
+      "prompt": "某酒店共有客房 200 间，其中维修房 20 间不对外出售；某日售出客房 144 间，当日客房总收入为 72000 元。该酒店当日每间可售房收入（RevPAR）为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "360"
+        },
+        {
+          "id": "B",
+          "text": "400"
+        },
+        {
+          "id": "C",
+          "text": "450"
+        },
+        {
+          "id": "D",
+          "text": "500"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。可售房数＝200－20＝180（间），RevPAR＝客房总收入÷可售房数＝72000÷180＝400（元）。A 错误地用客房总数 200 间作分母，得 72000÷200＝360 元；D 的 500 元是平均房价，即 72000÷144＝500 元，不是 RevPAR；C 的 450 元没有依据。本题也可用“平均房价×入住率”检验：入住率＝144÷180＝80%，500×80%＝400（元）。",
+      "tags": [
+        "收益管理",
+        "RevPAR",
+        "可售房",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-06",
+      "topic": "客房服务与个性化需求",
+      "prompt": "住客通过客房电话提出：需要加两瓶饮用水、更换一个低枕，并希望下午 2 点以后再打扫房间。客房服务员最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "统一回复客人无法满足，请其自行解决"
+        },
+        {
+          "id": "B",
+          "text": "记录房号与具体需求，确认可提供后按约定时间送达饮用水和低枕，将清扫时间调整到下午 2 点以后，并做好交接记录"
+        },
+        {
+          "id": "C",
+          "text": "不理会清扫时间要求，按原计划立即进房打扫"
+        },
+        {
+          "id": "D",
+          "text": "让客人自行到前台领取饮用水和枕头，并取消当日清扫"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。个性化服务要在酒店能力范围内及时响应客人合理需求：准确记录、按约定时间送达物品、尊重客人对清扫时间的要求，并通过交接记录确保班次之间信息不断档。A 未核实就拒绝，服务意识不足；C 无视客人约定的清扫时间，可能打扰客人休息；D 让客人自行领取且擅自取消清扫，未履行客房服务职责。",
+      "tags": [
+        "客房服务",
+        "个性化需求",
+        "清扫时间",
+        "交接记录"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "关于宴会与会议场地的安全布置和应急，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为增加座位，可临时占用、堵塞安全出口和疏散通道"
+        },
+        {
+          "id": "B",
+          "text": "舞台和通道的电线可随意横穿，用桌布盖住即可，不必固定"
+        },
+        {
+          "id": "C",
+          "text": "宴会前检查安全出口、疏散通道、灭火器材和应急照明，确保畅通可用，布置时避免遮挡消防设施"
+        },
+        {
+          "id": "D",
+          "text": "发生火警、停电等突发情况时，按预案分工引导宾客疏散或安抚宾客，及时报告并配合处置"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。宴会前要检查安全出口、疏散通道、灭火器材和应急照明，确保畅通可用，布置时避免遮挡消防设施；发生火警、停电等突发情况时按预案分工引导疏散或安抚宾客并及时报告。A 项占用、堵塞安全出口和疏散通道，B 项电线随意横穿且不加固定，都会妨碍疏散甚至引发触电、绊倒和火灾事故。",
+      "tags": [
+        "宴会会议服务专员",
+        "消防安全",
+        "场地安全",
+        "应急预案"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "关于宴会席位安排与现场礼仪，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "席位安排以主办方确认的嘉宾名单和座次方案为依据，提前摆好席卡，主桌置于醒目位置"
+        },
+        {
+          "id": "B",
+          "text": "对临时到场的嘉宾，先确认其身份和主办方意见，再协助安排座位并通知相关人员，不擅自占用主桌席位"
+        },
+        {
+          "id": "C",
+          "text": "宾客询问重要嘉宾的座位或联系方式时，可随意告知"
+        },
+        {
+          "id": "D",
+          "text": "席位方案一经确定，即使主办方提出合理调整也不得变更"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。宴会席位应以主办方确认的名单和座次方案为依据，主桌置于醒目位置；临时到场嘉宾要先确认身份和主办方意见，再协助安排，不擅自占用主桌席位。C 项随意告知重要嘉宾的座位和联系方式，可能泄露隐私并造成打扰；D 项即使主办方提出合理调整也拒绝变更，服务缺乏灵活性。",
+      "tags": [
+        "宴会会议服务专员",
+        "席位安排",
+        "现场礼仪"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "关于宴会与会议结束后的收尾工作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "清点酒店物品和设备，检查有无宾客遗留物品，关闭设备电源，恢复场地原状"
+        },
+        {
+          "id": "B",
+          "text": "收尾只需清理垃圾，不必与主办方核对和交接"
+        },
+        {
+          "id": "C",
+          "text": "与主办方或收银核对餐费、酒水、设备使用等消费项目，按约定方式结算并开具票据"
+        },
+        {
+          "id": "D",
+          "text": "收集主办方意见，记录服务中出现的问题并复盘，提出改进措施"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。宴会和会议结束后应清点物品设备、检查遗留物品、关闭电源并恢复场地，与主办方或收银核对消费项目、按约定结算开票，并收集意见做好复盘。B 项认为收尾只需清理垃圾、不必核对交接，容易造成物品遗失和账务差错。",
+      "tags": [
+        "宴会会议服务专员",
+        "收尾工作",
+        "结算复盘"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-01",
+      "topic": "前厅部组织与岗位职责",
+      "prompt": "关于前厅部的组织与岗位职责，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "前厅部是酒店与宾客接触最频繁的部门之一，承担客房产品销售、接待服务和信息传递等职能"
+        },
+        {
+          "id": "B",
+          "text": "礼宾员负责迎送宾客、行李搬运与寄存等礼宾服务；总机话务员负责电话接转、留言和叫醒等服务"
+        },
+        {
+          "id": "C",
+          "text": "预订员的主要职责是办理退房结账，并负责保管宾客押金和发票"
+        },
+        {
+          "id": "D",
+          "text": "前台接待员在办理入住时不必核对预订信息，只要客人报出姓名即可直接发放房卡"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。前厅部处于酒店接待宾客和传递信息的前沿，兼具销售客房、提供服务与信息枢纽等职能，A 正确；礼宾与总机各有明确分工，B 正确。C 错误：预订员负责受理和管理客房预订，退房结账与押金、发票管理属于收银或前台结账岗位的职责；D 错误：办理入住应核对预订信息与有效身份证件，不能仅凭客人自报姓名发卡。",
+      "tags": [
+        "前厅部",
+        "岗位职责",
+        "预订",
+        "礼宾",
+        "总机"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-02",
+      "topic": "中餐服务与摆台",
+      "prompt": "关于中餐服务与摆台，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "摆台前应检查餐具是否清洁、完好，有缺口、裂纹或污渍的餐具不得摆上餐桌"
+        },
+        {
+          "id": "B",
+          "text": "中餐上菜时为求速度，可以把菜盘随意叠放在一起，压住已有菜品"
+        },
+        {
+          "id": "C",
+          "text": "点菜时应准确记录菜品、数量、做法与忌口要求，复述确认后及时通知厨房，必要时注明上菜顺序"
+        },
+        {
+          "id": "D",
+          "text": "上菜时应先向宾客示意并报菜名，轻拿轻放、避免汤汁溅出，菜盘摆放不重叠、不遮挡宾客视线"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。摆台前检查餐具的清洁与完好，是对外服务的基本要求，A 正确；点菜信息准确、复述确认并及时传达到厨房，能减少上错菜和忌口遗漏，C 正确；上菜应示意报菜名、轻拿轻放、摆放合理，D 正确。B 错误：菜盘随意叠放会压坏菜品、造成洒漏和交叉污染，也不美观，不符合上菜规范。",
+      "tags": [
+        "中餐服务",
+        "摆台",
+        "点菜",
+        "上菜"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-02",
+      "topic": "客房清扫流程与标准",
+      "prompt": "关于客房清扫流程与标准，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "进入客房清扫前应先敲门、报明身份，确认房内无人或经客人同意后进入，并尊重客人隐私"
+        },
+        {
+          "id": "B",
+          "text": "清扫住客房时，为便于整理，可以随意翻看客人的抽屉、文件和私人物品"
+        },
+        {
+          "id": "C",
+          "text": "清洁卫生间时，抹布和清洁工具应按区域分开使用，清洁剂应按说明使用，不随意混配，避免交叉污染和安全隐患"
+        },
+        {
+          "id": "D",
+          "text": "清扫结束后应检查设施设备与客用品，发现故障或客人遗留物品及时上报并记录，按流程报送房态"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。敲门报明身份、确认后进入是客房清扫的基本规范，A 正确；卫生间清洁应做到工具分区、抹布分色、清洁剂不混配，C 正确；清扫结束后的检查、报修、遗留物处理和房态报送是完整流程的一部分，D 正确。B 错误：客人的抽屉、文件和私人物品属于个人隐私，清扫时不得随意翻看或动用，如需整理应按酒店规范并尊重客人意愿。",
+      "tags": [
+        "客房清扫",
+        "服务规范",
+        "卫生间清洁",
+        "交叉污染",
+        "房态"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-03",
+      "topic": "入住登记与退房结账",
+      "prompt": "关于入住登记与退房结账，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，入住时只要客人报出姓名，就可以不核对证件直接发放房卡"
+        },
+        {
+          "id": "B",
+          "text": "办理入住时，应核对预订信息、房型、房价和抵离日期，并向客人说明押金、退房时间等事项，请客人确认"
+        },
+        {
+          "id": "C",
+          "text": "退房时应核对客房消费、迷你吧及餐饮等签单，确认账单无误后再办理收款、退款或开具票据，并及时更新房态"
+        },
+        {
+          "id": "D",
+          "text": "客人退房离开后，房卡和登记资料可以直接丢弃，无需在系统中更新房态或按规定保存"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。入住时核对预订与房价信息、说明押金与退房等事项，可减少后续纠纷，B 正确；退房时核对各项消费、确认账单并更新房态，是结账岗位的基本要求，C 正确。A 错误：入住必须核验有效身份证件，做到人证一致；D 错误：退房后应及时更新房态，并妥善处理房卡与登记资料，不得随意丢弃。",
+      "tags": [
+        "入住登记",
+        "退房结账",
+        "房态",
+        "账单"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-04",
+      "topic": "宴会与会议服务",
+      "prompt": "关于宴会与会议服务，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "宴会菜单确定后，如客人临时提出严重食物过敏，无需告知厨房，按原菜单上菜即可"
+        },
+        {
+          "id": "B",
+          "text": "宴会前应与主办方确认活动名称、时间、人数、台型、菜单、酒水、设备及特殊需求，并形成书面或系统记录"
+        },
+        {
+          "id": "C",
+          "text": "宴会进行中应保持与厨房、传菜、酒吧、工程等岗位沟通，控制上菜节奏与菜品温度，及时更换餐具、补充酒水"
+        },
+        {
+          "id": "D",
+          "text": "会议服务中应提前检查灯光、音响、投影等设备并准备应急预案，服务人员应保持安静、及时响应，不随意翻看会议资料或传播会议内容"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。宴会前逐项确认并留痕，是避免准备偏差的基础，B 正确；宴会进行中需多岗位协同，控制上菜节奏、温度和餐中服务，C 正确；会议服务要保障设备可靠、现场安静并及时响应，同时尊重会议保密要求，D 正确。A 错误：严重食物过敏可能危及客人健康，必须立即告知厨房并核实、调整菜品，不能按原菜单继续上菜。",
+      "tags": [
+        "宴会服务",
+        "会议服务",
+        "会前确认",
+        "过敏",
+        "保密"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "某宴会共 12 桌，每桌 10 人；餐标为 1800 元/桌，酒水按 600 元/桌计，服务费按餐费和酒水费合计的 10% 收取，不考虑其他费用。请回答：\n（1）计算餐费、酒水费、服务费和宴会总费用；\n（2）计算人均消费（保留两位小数）；\n（3）若临时增加 2 桌，按同标准计算增加的费用和新的总费用；\n（4）宴会账单核对和结算时应注意哪些事项（至少两点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）餐费 = 1800×12 = 21600（元）；酒水费 = 600×12 = 7200（元）；餐费与酒水费合计 = 28800（元）；服务费 = 28800×10% = 2880（元）；宴会总费用 = 28800+2880 = 31680（元）。\n（2）用餐人数 = 12×10 = 120（人）；人均消费 = 31680÷120 = 264.00（元/人）。\n（3）增加 2 桌增加费用：餐费 1800×2 = 3600（元），酒水费 600×2 = 1200（元），服务费 (3600+1200)×10% = 480（元），合计增加 3600+1200+480 = 5280（元）；新总费用 = 31680+5280 = 36960（元）。（或按 14 桌直接计算：25200+8400+3360 = 36960 元。）\n（4）①核对宴会确认单、实际桌数、人数、菜单和酒水消费，确认加桌、加菜、加酒等变更均有记录；②核对服务费计收基数和标准是否与约定一致，避免重复计费或漏项；③核对临时增加的话筒、设备、场地延时等项目及费用；④结算前请主办方或其授权人确认账单，按约定方式收款并开具票据，留存签字记录。\n评分要点：第（1）问餐费 21600 元、酒水费 7200 元、服务费 2880 元、总费用 31680 元，每项 1 分，本问最高 4 分；第（2）问 264.00 元/人得 2 分；第（3）问增加费用 5280 元得 1 分、新总费用 36960 元得 1 分，本问最高 2 分；第（4）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查宴会服务专员对宴会费用构成、服务费计收和账单核对的理解。服务费按餐费与酒水费合计的 10% 计算，加桌时同样按同标准增计服务费；人均消费等于总费用除以总人数。常见错误是漏算服务费、加桌时只加餐费不加酒水和服务费，或账单核对时不看实际桌数和变更记录。",
+      "tags": [
+        "宴会会议服务专员",
+        "宴会报价",
+        "费用计算",
+        "账单核对"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "酒店承接一场 200 人会议的自助午宴。开餐 30 分钟后，现场出现以下情况：①部分热菜保温不足、温度偏低；②取餐夹具有的落在菜盘里、有的缺口，部分宾客直接用手取面包；③部分点心未标注主要原料。请回答：\n（1）指出上述情况存在的食品安全风险（至少三点）？\n（2）现场应采取哪些整改措施（至少三点）？\n（3）自助餐服务应落实哪些食品安全与卫生要求（至少三点）？\n（4）应如何与主办方和宾客沟通（至少一点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①热菜保温不足、温度偏低，容易使细菌繁殖，增加食源性疾病风险；②取餐夹具落入菜盘、缺口或不足，以及宾客直接用手取食，容易造成交叉污染；③点心未标注主要原料，过敏宾客无法判断，可能误食过敏原；④自助餐食品长时间暴露且无人监管，还可能受到飞沫、灰尘污染。\n（2）①立即通知厨房对保温不足的热菜重新加热或更换，确保按规定温度保温；②补充足够、洁净完好的取餐夹具，取出落在菜盘中的夹具并更换，安排服务员在取餐区引导宾客使用公夹、不要用手直接取食；③为点心补充标识牌，标明主要原料和可能的过敏原，并向主办方确认信息准确；④检查食品加盖、防尘和台面卫生，及时清理洒落物，必要时暂停取用问题食品。\n（3）①热菜保温、冷菜冷藏，按规定温度存放，食品不宜长时间置于常温；②配备充足洁净的取餐工具，定期更换，避免生熟食品和工具混用；③做好食品留样并记录，发现异常及时报告；④服务人员保持个人卫生，取餐区安排专人巡台，及时补充和清理；⑤按要求标识菜品原料和过敏原，食品加盖防尘防蝇。\n（4）①向主办方如实说明发现的问题和整改情况，请其协助提醒参会人员规范取餐；②对宾客的疑问耐心解释，过敏原标识不清时主动联系厨房核实，不随意猜测；③如已有个别宾客身体不适，及时协助就医并报告，做好记录和后续跟进；④必要时在取餐区设置提示牌或由服务员引导。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分；第（4）问答出一点得 1 分，本问最高 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查宴会自助餐服务人员识别食品安全风险、现场整改和沟通的能力。保温不足、取餐工具和手部直接接触、过敏原未标识都是自助餐常见风险点，应立即纠正并落实温度控制、工具管理、留样和标识制度。常见错误是把保温不足当作口感问题、只补夹子不引导宾客，或对过敏原信息凭经验回答。",
+      "tags": [
+        "宴会会议服务专员",
+        "自助午宴",
+        "食品安全",
+        "过敏原标识"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-banquet-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-banquet",
+      "topic": "岗位专项",
+      "prompt": "某酒店宴会部对近 3 个月承接的 18 场会议服务进行复盘，发现三类高频问题：签到入场排队较久、茶歇补充不及时、设备临时故障。请回答：\n（1）分别分析上述问题可能的原因（至少三点）？\n（2）提出针对性的改进措施（至少三点，分别对应三类问题）？\n（3）如何通过会前检查表和岗位分工把改进措施落实到每场会议（至少两点）？\n（4）可用哪些指标验证改进效果（至少两点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①签到入场排队较久：签到台数量或人员不足、未提前核对参会名单、证件或资料发放流程繁琐、入场时间集中；②茶歇补充不及时：未按人数和茶歇时段备足食品饮品、未安排专人巡台补充、与厨房或供应商交接不畅；③设备临时故障：会前未逐项调试、备用设备准备不足、现场无人值守或与工程音响人员沟通不畅。\n（2）①优化签到流程：提前收集并核对名单，按人数增设签到台和人员，分通道或分批次签到，资料和证件提前分装；②做好茶歇保障：按人数和时段备足茶点饮品，设置专人巡台，明确补充时限和联络方式，提前与厨房确认出品时间；③强化设备保障：会前逐项调试音响、话筒、投影、灯光并准备备用设备，安排工程或音响人员值守，制定设备故障应急处置流程。\n（3）①制定会前检查表，按场地布置、席位资料、设备调试、茶歇准备、人员到岗、应急物品等项目逐项检查并签字确认；②明确岗位分工和责任人，设签到负责人、茶歇负责人、设备保障负责人和现场总协调，交接班时说明未完成事项；③会前与主办方召开碰头会，确认流程、人数和特殊需求，会后回收检查表并记录问题。\n（4）①签到平均等待时间、签到环节投诉数量是否下降；②茶歇补充等待时间、茶点缺货次数和宾客反馈是否改善；③设备故障发生次数、故障处理时间和会议中断时间是否减少；④主办方满意度、回访评分和重复预订情况是否提升。答出两点即可。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 2 分；第（4）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查宴会会议服务专员从复盘发现的问题出发，分析原因、提出改进、落实责任并设计验证指标的能力。签到、茶歇和设备问题分别对应流程设计、物资人员和设备保障，改进要落到检查表和岗位责任人，才能避免停留在口号。常见错误是原因分析笼统、措施与问题不对应，或没有可量化的验证指标。",
+      "tags": [
+        "宴会会议服务专员",
+        "复盘改进",
+        "会议服务",
+        "检查表"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-banquet"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-01",
+      "topic": "前厅部组织与岗位职责",
+      "prompt": "某酒店前厅部新员工入职培训，请回答：\n(1) 前厅部通常设置哪些主要岗位？请写出至少四个岗位及其核心职责。\n(2) 前厅部与客房部、工程部、安保部在日常工作中应如何协作？\n(3) 前台交接班时应重点交接哪些内容？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 前厅部常见岗位及职责：①预订员（预订处）：受理客房预订，核对抵离日期、房型、房价与特殊要求，维护预订记录，处理更改、取消与担保预订；②前台接待员：办理入住登记、排房、制作与发放房卡，提供问询及入住期间的相关服务；③礼宾员（行李员、门童）：迎送宾客、搬运行李、行李寄存、代客叫车等；④收银员：建立与核对宾客账单，办理押金、结账与发票等；⑤总机话务员：接转电话，提供留言、叫醒和信息传递服务；⑥大堂副理或宾客关系人员：接待重要宾客、处理投诉与突发事件、协调跨部门服务。\n(2) 与客房部及时核对房态，确保排房、清扫和维修信息一致；客人报修时按流程通知工程部并跟进反馈；遇可疑人员、财物遗失、火警等情况及时通知安保部并按预案处置；涉及餐饮、商务等需求时准确转交相关部门并跟踪落实。\n(3) 交接班应重点交接：当班房态、可售房及待清扫、维修房情况；待入住、在住重要客人与特殊要求；未完成的预订、退房、结账和投诉事项；押金、票据、备用金与房卡等物品；突发事件及跟进进度；重要留言、叫醒和其他待办事项。\n评分要点：第(1)问写出至少四个岗位且职责基本准确得4分；第(2)问答出房态核对、报修跟进、安全事件联动、需求转交中的至少三个方面得3分；第(3)问答出房态、特殊客人与待办、未结事项、物品与突发事件中的至少三个方面得3分。意思相近即可。",
+      "explanation": "本题考查前厅部的组织架构、岗位职责与协作交接。前厅是酒店与宾客接触最频繁的部门，岗位围绕预订、接待、礼宾、收银、总机和宾客关系展开；同时前厅处于信息枢纽位置，须与客房、工程、安保、餐饮等部门及时互通信息。常见错误是把预订、接待、收银和礼宾的职责混为一谈，或认为交接班只需交接房卡和现金，忽略特殊客人、投诉与待办事项。",
+      "tags": [
+        "前厅部",
+        "岗位职责",
+        "交接班",
+        "跨部门协作"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-04",
+      "topic": "宴会与会议服务",
+      "prompt": "某酒店将承接一场 20 桌婚宴和次日上午的 60 人会议。请回答：\n(1) 宴会前需与主办方确认哪些事项？\n(2) 宴会服务中应如何做好餐前准备、上菜节奏和餐中服务？\n(3) 次日上午的会议服务应做好哪些准备与现场保障？\n(4) 宴会和会议结束后的收尾工作包括哪些？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 宴会前确认：活动名称、日期时间、场地、桌数、预计人数与备桌、台型与主桌要求、菜单与酒水、上菜时间与节奏、特殊饮食需求与过敏信息、舞台或背景、音响投影需求、签到与引导、停车与交通、付款方式与结账联系人、布置与撤场时间等；形成宴会通知单并请主办方确认，重要变更及时通报厨房和相关岗位。\n(2) 宴会服务：餐前按时完成摆台、桌椅定位、餐具检查、酒水与茶水准备，召开班前会明确分工、上菜顺序、主桌服务和特殊要求；上菜时按菜单顺序和约定时间统一指挥、分桌同步，冷菜先上、热菜趁热，控制出菜速度与菜温，避免空盘或堆积；餐中及时分菜、撤换骨碟、添加茶水酒水，关注主桌和老人、儿童等宾客，保持服务安静有序；发现菜品遗漏、上错或客人忌口不符，立即报告并协调更换。\n(3) 会议服务：提前确认会议议程、人数、座位布置（课桌式、剧院式等按要求）、签到台、茶水与茶歇、纸笔和桌牌；检查投影、幕布、音响、话筒、灯光、网络和电源等设备，必要时提前试运行并准备备用方案；安排专人值守，及时添茶、调整设备、处理临时需求；保持会场安静，尊重会议内容与资料保密，不随意翻看或传播；主讲人提前到场时协助调试设备。\n(4) 收尾工作：宴会结束后协助宾客离场、提醒携带物品，检查桌面、椅面、地面有无遗留物；按规范收台，分类回收餐具、布草和剩余酒水，及时送洗与清点，减少浪费；检查设施设备是否损坏、遗失，关闭不需要的电源和水源，做好安全和消防检查；按酒店规定核算宴会账单，与主办方核对消费项目并结账；清扫整理场地、恢复原状；会议结束后及时整理会场、清点设备与物品，归还借用设备，做好记录和交接；收集主办方意见，形成总结并反馈问题。\n评分要点：第(1)问答出时间人数、菜单酒水、台型设备、特殊需求中的 3 项得 2 分；第(2)问答出餐前分工检查、上菜同步与节奏、餐中服务与异常处理中的 3 项得 3 分；第(3)问答出设备检查调试、茶水与值守、保密与安静中的 2 项得 2 分；第(4)问答出遗留物检查、分类收台与设备交接、账单核对、场地恢复与总结中的 3 项得 3 分。意思相近即可。",
+      "explanation": "本题考查宴会与会议服务的前期确认、现场执行和收尾管理。宴会服务的关键是确认清楚、分工明确、上菜同步、餐中细致；会议服务的关键是设备可靠、服务安静、响应及时、尊重保密。常见错误是宴会前不与主办方逐项确认、上菜不统一导致冷热不均或桌面堆积、会议设备不提前试运行、服务人员随意翻看会议资料，以及结束后不检查遗留物品、不核对账单和不做设备交接。",
+      "tags": [
+        "宴会服务",
+        "会议服务",
+        "上菜节奏",
+        "设备保障",
+        "收尾"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-06",
+      "topic": "客房服务与个性化需求",
+      "prompt": "某酒店接待一位带婴幼儿入住的客人，客人希望提供婴儿床、增加饮用水，并希望房间安排在远离电梯的安静位置。请回答：\n(1) 客房服务通常包括哪些基本内容？请写出至少四项。\n(2) 客房服务人员应如何识别并满足客人的个性化需求？\n(3) 面对客人提出的超出常规服务范围的请求（如深夜代购特定物品），应如何妥善处理？\n(4) 提供个性化服务时，应如何保护客人隐私与安全？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 客房服务基本内容：客房清洁整理与夜床服务（按酒店提供）；补充客用品、饮用水和布草；借用物品服务（如熨斗、充电器、转换插头、婴儿床等，按酒店配置）；洗衣与客衣收发（按酒店提供）；叫醒、留言转交、物品转交；报修与设备使用协助；遗留物品处理；住客特殊需求与咨询协助等。至少答出四项。\n(2) 识别与满足：通过预订信息、入住登记、客史档案（合法合规范围内）、客人主动告知和日常沟通了解客人偏好与特殊需求；主动询问、认真记录，不凭主观臆断；核实酒店是否具备相应条件和房源、物品，在能力范围内协调安排，如优先安排远离电梯的安静房间、准备婴儿床和饮用水；明确答复时间并跟进落实，交接班时同步信息；服务完成后回访客人是否满意。\n(3) 超出常规的请求：先耐心倾听、表示理解，不直接生硬拒绝；说明酒店服务范围与安全、合规要求，评估可行性和风险；在酒店允许且力所能及的范围内，可协助联系酒店内相关部门或正规服务渠道（如礼宾代叫车、推荐周边正规商店），不得擅自离岗或代购来源不明物品；无法满足时说明原因并致歉，提供可行的替代方案；涉及食品安全、用药、婴幼儿专用物品等，尤其要谨慎，不擅自推荐或提供。\n(4) 隐私与安全：进入客房先敲门报明身份并确认；不翻看客人文件、电子设备和私人物品，不向他人透露客人房号、行程、联系方式等信息；提供婴儿床、加床等要检查结构和牢固程度，按规范安装摆放，避免靠近危险源；借用电器检查完好，说明用电安全；关注婴幼儿安全，提醒客人看护；客人信息与需求记录仅用于服务，按规定保存和交接。\n评分要点：第(1)问答出四项客房服务得 2 分；第(2)问答出多渠道了解需求、核实条件、协调落实、跟进回访中的 3 项得 3 分；第(3)问答出理解说明、评估可行性与合规、提供替代方案、不擅自离岗或代购来源不明物品中的 2 项得 2 分；第(4)问答出敲门确认、不翻看私人物品、不泄露信息、设施安全检查中的 2 项得 3 分。意思相近即可。",
+      "explanation": "本题考查客房服务内容、个性化需求响应与隐私安全。客房服务的核心是主动、及时、规范；个性化服务则要求在能力范围内回应客人合理需求，并通过交接与回访形成闭环。面对超出常规的请求，要兼顾服务意识与合规安全，不擅自承诺或离岗代购。常见错误是无视客人对清扫时间和物品的要求、未经同意进入客房、随意翻看或传播客人信息，以及提供婴儿床、电器等物品时不检查安全。",
+      "tags": [
+        "客房服务",
+        "个性化需求",
+        "婴幼儿客人",
+        "隐私保护",
+        "安全"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-hotel-banquet-07",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-hotel-banquet-08",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-hotel-banquet-09",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-hotel-banquet-10",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-hotel-banquet-11",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-hotel-banquet-12",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-hotel-food-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-hotel-front-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-hotel-house-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-hotel-food-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-hotel-front-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-hotel-house-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-hotel-food-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-hotel-front-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-hotel-house-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-hotel-food-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-hotel-front-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-hotel-house-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-hotel-banquet-16",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-hotel-banquet-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-hotel-banquet-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-hotel-front-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-hotel-food-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-hotel-house-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-hotel-front-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-hotel-food-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-hotel-banquet-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）餐费 = 1800×12 = 21600（元）；酒水费 = 600×12 = 7200（元）；餐费与酒水费合计 = 28800（元）；服务费 = 28800×10% = 2880（元）；宴会总费用 = 28800+2880 = 31680（元）。\n（2）用餐人数 = 12×10 = 120（人）；人均消费 = 31680÷120 = 264.00（元/人）。\n（3）增加 2 桌增加费用：餐费 1800×2 = 3600（元），酒水费 600×2 = 1200（元），服务费 (3600+1200)×10% = 480（元），合计增加 3600+1200+480 = 5280（元）；新总费用 = 31680+5280 = 36960（元）。（或按 14 桌直接计算：25200+8400+3360 = 36960 元。）\n（4）①核对宴会确认单、实际桌数、人数、菜单和酒水消费，确认加桌、加菜、加酒等变更均有记录；②核对服务费计收基数和标准是否与约定一致，避免重复计费或漏项；③核对临时增加的话筒、设备、场地延时等项目及费用；④结算前请主办方或其授权人确认账单，按约定方式收款并开具票据，留存签字记录。\n评分要点：第（1）问餐费 21600 元、酒水费 7200 元、服务费 2880 元、总费用 31680 元，每项 1 分，本问最高 4 分；第（2）问 264.00 元/人得 2 分；第（3）问增加费用 5280 元得 1 分、新总费用 36960 元得 1 分，本问最高 2 分；第（4）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-hotel-banquet-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①热菜保温不足、温度偏低，容易使细菌繁殖，增加食源性疾病风险；②取餐夹具落入菜盘、缺口或不足，以及宾客直接用手取食，容易造成交叉污染；③点心未标注主要原料，过敏宾客无法判断，可能误食过敏原；④自助餐食品长时间暴露且无人监管，还可能受到飞沫、灰尘污染。\n（2）①立即通知厨房对保温不足的热菜重新加热或更换，确保按规定温度保温；②补充足够、洁净完好的取餐夹具，取出落在菜盘中的夹具并更换，安排服务员在取餐区引导宾客使用公夹、不要用手直接取食；③为点心补充标识牌，标明主要原料和可能的过敏原，并向主办方确认信息准确；④检查食品加盖、防尘和台面卫生，及时清理洒落物，必要时暂停取用问题食品。\n（3）①热菜保温、冷菜冷藏，按规定温度存放，食品不宜长时间置于常温；②配备充足洁净的取餐工具，定期更换，避免生熟食品和工具混用；③做好食品留样并记录，发现异常及时报告；④服务人员保持个人卫生，取餐区安排专人巡台，及时补充和清理；⑤按要求标识菜品原料和过敏原，食品加盖防尘防蝇。\n（4）①向主办方如实说明发现的问题和整改情况，请其协助提醒参会人员规范取餐；②对宾客的疑问耐心解释，过敏原标识不清时主动联系厨房核实，不随意猜测；③如已有个别宾客身体不适，及时协助就医并报告，做好记录和后续跟进；④必要时在取餐区设置提示牌或由服务员引导。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分；第（4）问答出一点得 1 分，本问最高 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-hotel-banquet-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①签到入场排队较久：签到台数量或人员不足、未提前核对参会名单、证件或资料发放流程繁琐、入场时间集中；②茶歇补充不及时：未按人数和茶歇时段备足食品饮品、未安排专人巡台补充、与厨房或供应商交接不畅；③设备临时故障：会前未逐项调试、备用设备准备不足、现场无人值守或与工程音响人员沟通不畅。\n（2）①优化签到流程：提前收集并核对名单，按人数增设签到台和人员，分通道或分批次签到，资料和证件提前分装；②做好茶歇保障：按人数和时段备足茶点饮品，设置专人巡台，明确补充时限和联络方式，提前与厨房确认出品时间；③强化设备保障：会前逐项调试音响、话筒、投影、灯光并准备备用设备，安排工程或音响人员值守，制定设备故障应急处置流程。\n（3）①制定会前检查表，按场地布置、席位资料、设备调试、茶歇准备、人员到岗、应急物品等项目逐项检查并签字确认；②明确岗位分工和责任人，设签到负责人、茶歇负责人、设备保障负责人和现场总协调，交接班时说明未完成事项；③会前与主办方召开碰头会，确认流程、人数和特殊需求，会后回收检查表并记录问题。\n（4）①签到平均等待时间、签到环节投诉数量是否下降；②茶歇补充等待时间、茶点缺货次数和宾客反馈是否改善；③设备故障发生次数、故障处理时间和会议中断时间是否减少；④主办方满意度、回访评分和重复预订情况是否提升。答出两点即可。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 2 分；第（4）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-hotel-front-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 前厅部常见岗位及职责：①预订员（预订处）：受理客房预订，核对抵离日期、房型、房价与特殊要求，维护预订记录，处理更改、取消与担保预订；②前台接待员：办理入住登记、排房、制作与发放房卡，提供问询及入住期间的相关服务；③礼宾员（行李员、门童）：迎送宾客、搬运行李、行李寄存、代客叫车等；④收银员：建立与核对宾客账单，办理押金、结账与发票等；⑤总机话务员：接转电话，提供留言、叫醒和信息传递服务；⑥大堂副理或宾客关系人员：接待重要宾客、处理投诉与突发事件、协调跨部门服务。\n(2) 与客房部及时核对房态，确保排房、清扫和维修信息一致；客人报修时按流程通知工程部并跟进反馈；遇可疑人员、财物遗失、火警等情况及时通知安保部并按预案处置；涉及餐饮、商务等需求时准确转交相关部门并跟踪落实。\n(3) 交接班应重点交接：当班房态、可售房及待清扫、维修房情况；待入住、在住重要客人与特殊要求；未完成的预订、退房、结账和投诉事项；押金、票据、备用金与房卡等物品；突发事件及跟进进度；重要留言、叫醒和其他待办事项。\n评分要点：第(1)问写出至少四个岗位且职责基本准确得4分；第(2)问答出房态核对、报修跟进、安全事件联动、需求转交中的至少三个方面得3分；第(3)问答出房态、特殊客人与待办、未结事项、物品与突发事件中的至少三个方面得3分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-hotel-food-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 宴会前确认：活动名称、日期时间、场地、桌数、预计人数与备桌、台型与主桌要求、菜单与酒水、上菜时间与节奏、特殊饮食需求与过敏信息、舞台或背景、音响投影需求、签到与引导、停车与交通、付款方式与结账联系人、布置与撤场时间等；形成宴会通知单并请主办方确认，重要变更及时通报厨房和相关岗位。\n(2) 宴会服务：餐前按时完成摆台、桌椅定位、餐具检查、酒水与茶水准备，召开班前会明确分工、上菜顺序、主桌服务和特殊要求；上菜时按菜单顺序和约定时间统一指挥、分桌同步，冷菜先上、热菜趁热，控制出菜速度与菜温，避免空盘或堆积；餐中及时分菜、撤换骨碟、添加茶水酒水，关注主桌和老人、儿童等宾客，保持服务安静有序；发现菜品遗漏、上错或客人忌口不符，立即报告并协调更换。\n(3) 会议服务：提前确认会议议程、人数、座位布置（课桌式、剧院式等按要求）、签到台、茶水与茶歇、纸笔和桌牌；检查投影、幕布、音响、话筒、灯光、网络和电源等设备，必要时提前试运行并准备备用方案；安排专人值守，及时添茶、调整设备、处理临时需求；保持会场安静，尊重会议内容与资料保密，不随意翻看或传播；主讲人提前到场时协助调试设备。\n(4) 收尾工作：宴会结束后协助宾客离场、提醒携带物品，检查桌面、椅面、地面有无遗留物；按规范收台，分类回收餐具、布草和剩余酒水，及时送洗与清点，减少浪费；检查设施设备是否损坏、遗失，关闭不需要的电源和水源，做好安全和消防检查；按酒店规定核算宴会账单，与主办方核对消费项目并结账；清扫整理场地、恢复原状；会议结束后及时整理会场、清点设备与物品，归还借用设备，做好记录和交接；收集主办方意见，形成总结并反馈问题。\n评分要点：第(1)问答出时间人数、菜单酒水、台型设备、特殊需求中的 3 项得 2 分；第(2)问答出餐前分工检查、上菜同步与节奏、餐中服务与异常处理中的 3 项得 3 分；第(3)问答出设备检查调试、茶水与值守、保密与安静中的 2 项得 2 分；第(4)问答出遗留物检查、分类收台与设备交接、账单核对、场地恢复与总结中的 3 项得 3 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-hotel-house-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 客房服务基本内容：客房清洁整理与夜床服务（按酒店提供）；补充客用品、饮用水和布草；借用物品服务（如熨斗、充电器、转换插头、婴儿床等，按酒店配置）；洗衣与客衣收发（按酒店提供）；叫醒、留言转交、物品转交；报修与设备使用协助；遗留物品处理；住客特殊需求与咨询协助等。至少答出四项。\n(2) 识别与满足：通过预订信息、入住登记、客史档案（合法合规范围内）、客人主动告知和日常沟通了解客人偏好与特殊需求；主动询问、认真记录，不凭主观臆断；核实酒店是否具备相应条件和房源、物品，在能力范围内协调安排，如优先安排远离电梯的安静房间、准备婴儿床和饮用水；明确答复时间并跟进落实，交接班时同步信息；服务完成后回访客人是否满意。\n(3) 超出常规的请求：先耐心倾听、表示理解，不直接生硬拒绝；说明酒店服务范围与安全、合规要求，评估可行性和风险；在酒店允许且力所能及的范围内，可协助联系酒店内相关部门或正规服务渠道（如礼宾代叫车、推荐周边正规商店），不得擅自离岗或代购来源不明物品；无法满足时说明原因并致歉，提供可行的替代方案；涉及食品安全、用药、婴幼儿专用物品等，尤其要谨慎，不擅自推荐或提供。\n(4) 隐私与安全：进入客房先敲门报明身份并确认；不翻看客人文件、电子设备和私人物品，不向他人透露客人房号、行程、联系方式等信息；提供婴儿床、加床等要检查结构和牢固程度，按规范安装摆放，避免靠近危险源；借用电器检查完好，说明用电安全；关注婴幼儿安全，提醒客人看护；客人信息与需求记录仅用于服务，按规定保存和交接。\n评分要点：第(1)问答出四项客房服务得 2 分；第(2)问答出多渠道了解需求、核实条件、协调落实、跟进回访中的 3 项得 3 分；第(3)问答出理解说明、评估可行性与合规、提供替代方案、不擅自离岗或代购来源不明物品中的 2 项得 2 分；第(4)问答出敲门确认、不翻看私人物品、不泄露信息、设施安全检查中的 2 项得 3 分。意思相近即可。"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "data",
+  "directionTitle": "大数据技术",
+  "courseId": "data-sql",
+  "courseTitle": "SQL与数据仓库",
+  "pointId": "v2-data-sql-04",
+  "topic": "多表连接与子查询",
+  "chapterNo": 4,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-data-sql-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在标准 SQL 中执行 `LEFT JOIN` 时，如果左表的某一行在右表中没有匹配记录，那么结果中该行对应的右表列为（　）。",
+      "options": [
+        {"id": "A", "text": "`0`"},
+        {"id": "B", "text": "空字符串 `''`"},
+        {"id": "C", "text": "该列在表结构中定义的默认值"},
+        {"id": "D", "text": "`NULL`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。`LEFT JOIN` 会保留左表的全部行；左表某一行在右表中找不到匹配记录时，结果中该行来自右表的各列用 `NULL` 填充，表示没有对应的右表数据。A 的 0 是数值，B 的空字符串是具体的字符串值，都不能表示“没有匹配”；C 的默认值只在插入数据时未指定该列值的情况下生效，外连接补位统一使用 NULL。",
+      "tags": ["SQL", "LEFT JOIN", "NULL", "外连接"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "客户表 `customers` 中有 4 位客户：`C01`、`C02`、`C03`、`C04`；订单表 `orders` 中有 5 条订单，对应的客户编号依次为 `C01`、`C01`、`C02`、`C03`、`C05`，其中 `C05` 不在客户表中。执行下列查询后，返回的行数是（　）。\n`SELECT c.customer_id, o.order_id FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id`",
+      "options": [
+        {"id": "A", "text": "`3 行`"},
+        {"id": "B", "text": "`4 行`"},
+        {"id": "C", "text": "`5 行`"},
+        {"id": "D", "text": "`6 行`"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。`LEFT JOIN` 会保留左表 `customers` 的全部 4 位客户，再去匹配订单：`C01` 匹配 2 条订单，产生 2 行；`C02`、`C03` 各匹配 1 条，各产生 1 行；`C04` 没有匹配订单，仍保留 1 行且右表列为 NULL。合计 2 + 1 + 1 + 1 = 5 行。订单 `C05` 在客户表中没有对应记录，左连接不会返回它。A 只算了有订单的 3 位客户；B 只算了客户数；D 是把 `C05` 的订单也保留下来，相当于两表全部保留的连接结果。",
+      "tags": ["SQL", "LEFT JOIN", "多表连接"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某连锁零售企业有客户表 `customers(customer_id, customer_name, city)` 和订单表 `orders(order_id, customer_id, order_date, amount)`。请回答：\n(1) 查询所有客户（包括从未下过订单的客户）的客户编号、客户名称及其订单数，应使用哪种连接？`COUNT` 的哪种写法能保证没有订单的客户也显示为 0？\n(2) 查询 2026 年 3 月没有下过订单的客户（其他月份下过单也算符合），请写出两条不同思路：使用 `NOT IN` 子查询和使用 `NOT EXISTS` 相关子查询（只写关键结构）。\n(3) 查询订单金额高于该客户平均订单金额的订单，应使用哪种子查询？请描述其结构。\n(4) 若 `orders` 表中存在 `customer_id` 不在 `customers` 表中的记录，以 `customers` 为左表的 `LEFT JOIN` 查询会不会把它们显示出来？为什么？\n(5) 使用 `NOT IN` 子查询时，若子查询结果包含 NULL，会有什么隐患？应如何避免？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 使用 `LEFT JOIN`，以 `customers` 为左表、`orders` 为右表，按 `customer_id` 关联。`COUNT` 应写 `COUNT(o.order_id)`（或 `COUNT(o.customer_id)`），只统计右表中非 NULL 的订单标识，未匹配的客户该计数为 0；若写 `COUNT(*)`，未匹配的客户也会因左连接产生一行而计为 1。\n(2) `NOT IN` 思路：`SELECT customer_id, customer_name FROM customers WHERE customer_id NOT IN (SELECT customer_id FROM orders WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01' AND customer_id IS NOT NULL)`。`NOT EXISTS` 思路：`SELECT c.customer_id, c.customer_name FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id AND o.order_date >= DATE '2026-03-01' AND o.order_date < DATE '2026-04-01')`。两式都是找出 3 月没有订单记录的客户。\n(3) 使用相关子查询（相关子查询会引用外层查询当前行的列）。结构示例：`SELECT o.* FROM orders o WHERE o.amount > (SELECT AVG(o2.amount) FROM orders o2 WHERE o2.customer_id = o.customer_id)`；内层按当前订单的 `customer_id` 计算该客户的平均金额，再与外层当前订单金额比较。\n(4) 不会显示。`LEFT JOIN` 以 `customers` 为左表，只保留左表客户并尝试匹配订单；`orders` 中 `customer_id` 不在 `customers` 里的记录没有任何左表行可以匹配，因此不会出现在结果中。若要把这些订单也保留，需要以 `orders` 为左表或使用 `FULL JOIN`。\n(5) 若子查询结果中含 NULL，`x NOT IN (..., NULL)` 的比较结果会变成 UNKNOWN，导致查询可能一行也返回不了。避免方法：在子查询中加 `WHERE customer_id IS NOT NULL` 过滤空值，或改用 `NOT EXISTS`（通常对 NULL 更安全）。\n评分要点：第(1)问答出 `LEFT JOIN` 与 `COUNT(o.order_id)`（或等价的非空列计数）得 2 分；第(2)问 `NOT IN` 与 `NOT EXISTS` 两种写法各 1.5 分，共 3 分；第(3)问答出相关子查询并描述清楚得 1 分；第(4)问回答不会并说明左连接语义得 1 分；第(5)问答出 NULL 导致 UNKNOWN、用 `IS NOT NULL` 或 `NOT EXISTS` 规避得 1 分。意思相近即可。",
+      "explanation": "本题考查外连接、反连接子查询、相关子查询以及 NULL 带来的陷阱。统计所有客户的订单数要用 `LEFT JOIN` 配合 `COUNT(右表非空列)`，才能让无订单客户显示 0；查“没有下过单的客户”可用 `NOT IN` 或 `NOT EXISTS`；与客户平均金额比较的订单查询需要相关子查询；左连接只保留左表行，右表孤立记录不会出现；`NOT IN` 遇到 NULL 会因 UNKNOWN 而失效。常见错误是在左连接统计中使用 `COUNT(*)`、忽略 `NOT IN` 的 NULL 陷阱，以及把相关子查询写成无法引用外层列的独立子查询。",
+      "tags": ["SQL", "LEFT JOIN", "NOT IN", "NOT EXISTS", "相关子查询", "NULL"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "某分析小组在编写多表关联查询时总结了以下经验。其中正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "两表用 `INNER JOIN` 连接时，即使遗漏连接条件，返回的行数也一定与左表行数相同"},
+        {"id": "B", "text": "`LEFT JOIN` 会返回左表的全部行，右表没有匹配时相应右表列为 NULL"},
+        {"id": "C", "text": "相关子查询会引用外层查询的列，通常需要对外层查询的每一行求值一次"},
+        {"id": "D", "text": "`EXISTS` 只判断子查询是否返回行，不关心子查询 `SELECT` 列表中的具体列"}
+      ],
+      "answer": ["B", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。`LEFT JOIN` 保留左表全部行，右表无匹配时以 NULL 补齐，B 正确；相关子查询通过引用外层列与当前行关联，通常按外层行逐行求值，C 正确；`EXISTS` 只关心子查询有没有返回行，`SELECT` 列表写 `1`、`*` 或某列都不影响判断结果，D 正确。A 错误：`INNER JOIN` 遗漏连接条件时，会把左表每一行与右表每一行两两组合（笛卡尔积），返回行数通常远多于左表行数，而不是与左表相同。",
+      "tags": ["SQL", "JOIN", "EXISTS", "相关子查询"],
+      "source": "原创"
+    }
+  ]
+}

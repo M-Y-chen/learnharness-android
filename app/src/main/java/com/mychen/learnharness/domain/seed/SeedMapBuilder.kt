@@ -11,16 +11,19 @@ import com.mychen.learnharness.review.ReviewSources
 import com.mychen.learnharness.review.ReviewUiState
 
 /**
- * 1.9.4 云图/框图合并：种子星系（灰点/领域色微亮/高亮+光晕）+ 用户自己的「我的星团」（中性白星）。
+ * 1.9.5 云图合并：种子星系（灰点/领域色微亮/高亮+光晕）+ 归入学科的自学要点。
  *
  * 点亮规则（与用户确认）：
  *  - 显式关联：从种子卡或云图灰点开始的学习会话记录 `sessionId → seedPointId`；该会话产生的要点/复习归属该种子点。
  *  - 标题自动匹配：用户从对话自学的要点/复习条目，标题与种子点标题或别名一致/包含时归属该种子点。
  *  - 种子点状态：有关联要点或复习记录 → 学习中（领域色微亮）；任一关联复习条目达到既有掌握规则 → 已掌握（高亮+光晕）；
  *    无任何关联 → 未开始（灰点）。
- *  - 未被种子吸收的要点/复习条目交给原 [KnowledgeMapBuilder] 聚成「我的星团」，显示为中性白星（亮度按既有掌握度）。
+ *  - 未被种子吸收的要点/复习条目：按标题与正文的本地文本相似度归入最相近的当前可见学科（[SeedNoteClassifier]）；
+ *    保留为学习要点星点，与种子点使用同一领域色与掌握度样式，并与同学科内最相近的种子点连线；
+ *    不再单独形成「我的星团 / 自学记录」区域或中性星。
  *
- * 只合并/匹配「当前所选学段 + 学习方向」内的种子点；其它种子不显示，用户笔记若不属于当前范围则落回「我的星团」。
+ * 只合并/匹配「当前所选学段 + 学习方向」内的种子点；未选择学段/方向或无种子内容时，
+ * 完全沿用原 [KnowledgeMapBuilder] 普通聚类云图。
  * 纯函数，不做 I/O。
  */
 object SeedMapBuilder {
@@ -143,30 +146,7 @@ object SeedMapBuilder {
             }
         }
 
-        // ---- 4) 构建种子星系（保持目录顺序；节点按点 sortOrder） ----
-        val clusters = ArrayList<KnowledgeCluster>(seedClusters.size + 4)
-        for (cluster in seedClusters) {
-            val points = catalog.pointsForCluster(cluster.id)
-            val nodes = points.map { point ->
-                seedNode(
-                    point = point,
-                    cluster = cluster,
-                    notes = notesByPoint[point.id].orEmpty(),
-                    items = itemsByPoint[point.id].orEmpty(),
-                    relatedPointIds = relatedAdj[point.id].orEmpty().sorted(),
-                )
-            }
-            clusters += KnowledgeCluster(
-                id = seedClusterId(cluster.id),
-                title = cluster.title,
-                nodes = nodes,
-                color = cluster.color,
-                stageId = cluster.stageId,
-                seedCluster = true,
-            )
-        }
-
-        // ---- 5) 未被种子吸收的要点/复习 → 我的星团（沿用既有聚类/掌握度） ----
+        // ---- 4) 未被种子吸收的要点/复习：本地归类到当前可见学科，并与相近种子点连线 ----
         val extraNotes = notes.filter { notePoint[it.id] == null }
         val absorbedItemIds = HashSet<String>()
         for (note in notes) {
@@ -177,7 +157,54 @@ object SeedMapBuilder {
         }
         val extraItems = review.items.filter { it.id !in absorbedItemIds }
         val extras = KnowledgeMapBuilder.build(extraNotes, review.copy(items = extraItems, sources = emptyList()))
-        clusters += extras.clusters
+        val extraNodesByCluster = HashMap<String, MutableList<KnowledgeNode>>()
+        for (extraNode in extras.nodes.sortedWith(compareBy({ it.title }, { it.id }))) {
+            val classification = SeedNoteClassifier.classify(
+                title = extraNode.title,
+                content = extraNode.content,
+                points = selectedPoints,
+                clusters = seedClusters,
+                cards = catalog.cards,
+            ) ?: continue
+            // 只连接同一既有星座连通簇内的相近点：既有 2–3 点星座不会被两条连线强行合并。
+            val top = classification.ranked.firstOrNull { it.score >= SeedNoteClassifier.LINK_THRESHOLD }
+            val component = top?.let { componentOf(it.point.id) }.orEmpty()
+            val linkedPointIds = classification.ranked
+                .filter { it.score >= SeedNoteClassifier.LINK_THRESHOLD && it.point.id in component }
+                .take(SeedNoteClassifier.MAX_LINKS)
+                .map { it.point.id }
+            extraNodesByCluster.getOrPut(classification.cluster.id) { ArrayList() }.add(
+                extraNode.copy(
+                    clusterId = seedClusterId(classification.cluster.id),
+                    clusterTitle = classification.cluster.title,
+                    seedRelatedPointIds = linkedPointIds,
+                ),
+            )
+        }
+
+        // ---- 5) 构建种子星系（保持目录顺序；节点按点 sortOrder，归入的自学要点追加在后） ----
+        val clusters = ArrayList<KnowledgeCluster>(seedClusters.size)
+        for (cluster in seedClusters) {
+            val points = catalog.pointsForCluster(cluster.id)
+            val nodes = points.map { point ->
+                seedNode(
+                    point = point,
+                    cluster = cluster,
+                    notes = notesByPoint[point.id].orEmpty(),
+                    items = itemsByPoint[point.id].orEmpty(),
+                    relatedPointIds = relatedAdj[point.id].orEmpty().sorted(),
+                    constellationName = point.constellationName,
+                )
+            } + extraNodesByCluster[cluster.id].orEmpty()
+            clusters += KnowledgeCluster(
+                id = seedClusterId(cluster.id),
+                title = cluster.title,
+                nodes = nodes,
+                color = cluster.color,
+                stageId = cluster.stageId,
+                seedCluster = true,
+            )
+        }
 
         val allNodes = clusters.flatMap { it.nodes }
         return KnowledgeMapData(clusters = clusters, nodes = allNodes)
@@ -189,6 +216,7 @@ object SeedMapBuilder {
         notes: List<NotePoint>,
         items: List<ReviewItem>,
         relatedPointIds: List<String> = emptyList(),
+        constellationName: String = "",
     ): KnowledgeNode {
         val mastered = items.any { KnowledgeMapBuilder.masteryOf(it) == KnowledgeMastery.MASTERED }
         val mastery = when {
@@ -226,6 +254,7 @@ object SeedMapBuilder {
             seedRecommended = point.recommended,
             linkedNoteTitles = linkedTitles,
             seedRelatedPointIds = relatedPointIds,
+            seedConstellationName = constellationName,
         )
     }
 }

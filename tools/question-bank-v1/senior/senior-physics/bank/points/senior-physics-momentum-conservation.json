@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "senior",
+  "clusterId": "senior-physics",
+  "pointId": "senior-physics-momentum-conservation",
+  "topic": "动量守恒",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-senior-physics-momentum-conservation-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于动量，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "动量是标量，其大小等于质量与速度大小的乘积" },
+        { "id": "B", "text": "动量是矢量，其方向与物体所受合外力的方向相同" },
+        { "id": "C", "text": "动量是矢量，其方向与物体速度的方向相同" },
+        { "id": "D", "text": "动量是矢量，其方向与物体位移的方向相同" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。动量 $p=mv$ 是矢量，方向与物体速度方向相同；质量是标量，只影响动量的大小，不改变其方向。A 把动量误认为标量；B 把动量的方向与合外力方向混淆，合外力决定的是加速度方向，也决定动量变化（冲量）的方向，但动量方向由速度方向决定；D 中位移方向与速度方向不一定相同，例如物体做曲线运动时二者方向可以不同，动量方向不由位移方向决定。",
+      "tags": ["动量", "矢量", "速度方向"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-senior-physics-momentum-conservation-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在光滑水平面上，质量 $m_1=1.0\\ \\mathrm{kg}$ 的小球以 $v_0=6.0\\ \\mathrm{m/s}$ 的速度水平向右运动，与静止的质量 $m_2=4.0\\ \\mathrm{kg}$ 的小球发生对心碰撞。碰后小球 $m_1$ 以 $2.0\\ \\mathrm{m/s}$ 的速度水平向左运动。取水平向右为正方向，则碰后小球 $m_2$ 的速度为（　　）",
+      "options": [
+        { "id": "A", "text": "$2.0\\ \\mathrm{m/s}$，方向水平向右" },
+        { "id": "B", "text": "$2.0\\ \\mathrm{m/s}$，方向水平向左" },
+        { "id": "C", "text": "$1.0\\ \\mathrm{m/s}$，方向水平向右" },
+        { "id": "D", "text": "$1.5\\ \\mathrm{m/s}$，方向水平向右" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。碰撞过程时间极短，系统在水平方向所受合外力为零，动量守恒。取向右为正方向，碰前总动量 $p_i=m_1v_0=1.0\\times6.0\\ \\mathrm{kg}\\cdot\\mathrm{m/s}=6.0\\ \\mathrm{kg}\\cdot\\mathrm{m/s}$；碰后 $m_1$ 的速度 $v_1=-2.0\\ \\mathrm{m/s}$。由 $m_1v_0=m_1v_1+m_2v_2$ 得 $6.0=1.0\\times(-2.0)+4.0v_2$，解得 $v_2=2.0\\ \\mathrm{m/s}$，为正值，方向水平向右。B 把 $m_2$ 速度的符号弄反；C 把碰后 $m_1$ 的速度误取为 $+2.0\\ \\mathrm{m/s}$，得到 $v_2=1.0\\ \\mathrm{m/s}$；D 漏掉了碰撞后 $m_1$ 的动量，错误地由 $6.0=4.0v_2$ 得到 $v_2=1.5\\ \\mathrm{m/s}$。本题中系统动能由 $18\\ \\mathrm{J}$ 减为 $10\\ \\mathrm{J}$，属于非弹性碰撞，与动量守恒并不矛盾。",
+      "tags": ["动量守恒", "碰撞", "正方向"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-senior-physics-momentum-conservation-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在光滑水平面上，质量 $m_A=2.0\\ \\mathrm{kg}$ 的小车 A 以 $v_A=5.0\\ \\mathrm{m/s}$ 的速度水平向右运动，质量 $m_B=1.0\\ \\mathrm{kg}$ 的小车 B 以 $v_B=1.0\\ \\mathrm{m/s}$ 的速度水平向左运动。两车发生对心碰撞后粘在一起运动，碰撞时间极短。取水平向右为正方向。求：\n（1）碰后两车的共同速度大小和方向；\n（2）碰撞过程中系统损失的动能；\n（3）碰撞过程中 B 对 A 的冲量大小和方向。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）两车在光滑水平面上运动，碰撞过程时间极短，系统在水平方向所受合外力为零，动量守恒。取向右为正方向，则 $v_A=+5.0\\ \\mathrm{m/s}$，$v_B=-1.0\\ \\mathrm{m/s}$。由 $m_Av_A+m_Bv_B=(m_A+m_B)v$ 得 $2.0\\times5.0+1.0\\times(-1.0)=(2.0+1.0)v$，即 $9.0=3.0v$，解得 $v=3.0\\ \\mathrm{m/s}$，方向水平向右。\n（2）碰前系统动能 $E_{k1}=\\frac{1}{2}m_Av_A^2+\\frac{1}{2}m_Bv_B^2=\\frac{1}{2}\\times2.0\\times5.0^2+\\frac{1}{2}\\times1.0\\times1.0^2=25.5\\ \\mathrm{J}$；碰后系统动能 $E_{k2}=\\frac{1}{2}(m_A+m_B)v^2=\\frac{1}{2}\\times3.0\\times3.0^2=13.5\\ \\mathrm{J}$；系统损失的动能 $\\Delta E_k=E_{k1}-E_{k2}=25.5\\ \\mathrm{J}-13.5\\ \\mathrm{J}=12.0\\ \\mathrm{J}$。\n（3）对小车 A，水平方向只受 B 对它的作用力，由动量定理，B 对 A 的冲量等于 A 动量的变化量：$I_{BA}=\\Delta p_A=m_Av-m_Av_A=2.0\\times3.0-2.0\\times5.0=-4.0\\ \\mathrm{kg}\\cdot\\mathrm{m/s}=-4.0\\ \\mathrm{N}\\cdot\\mathrm{s}$。即 B 对 A 的冲量大小为 $4.0\\ \\mathrm{N}\\cdot\\mathrm{s}$，方向水平向左（与 A 初速度方向相反）。\n\n评分要点：①正确选取 A、B 组成的系统，并说明水平方向动量守恒（1 分）；②正确规定正方向，把 B 的初速度取为负值（1 分）；③列出动量守恒方程并解出共同速度 $3.0\\ \\mathrm{m/s}$、方向水平向右（2 分）；④分别正确求出碰前、碰后系统的动能，得到损失 $12.0\\ \\mathrm{J}$（2 分）；⑤正确求出 A 的动量变化量或 B 对 A 的冲量，说明大小为 $4.0\\ \\mathrm{N}\\cdot\\mathrm{s}$、方向水平向左（2 分）。本题满分 8 分。",
+      "explanation": "主要思路：碰撞过程内力远大于外力，系统水平方向动量守恒，先规定正方向，再把 B 的初速度取负值代入；碰后粘在一起属于完全非弹性碰撞，动量守恒但动能不守恒，损失动能等于碰前总动能减碰后总动能；求单个物体所受的冲量用动量定理，注意冲量方向与动量变化方向相同。易错点：漏掉 B 的初动量负号；把动量守恒写成动能守恒；计算动能损失时漏算 B 的初动能；求 B 对 A 的冲量时把方向弄反，或只算大小不说明方向。",
+      "tags": ["动量守恒", "完全非弹性碰撞", "动能损失", "冲量"],
+      "source": "原创"
+    }
+  ]
+}

@@ -106,6 +106,7 @@ import com.mychen.learnharness.ui.components.ratingHint
 import com.mychen.learnharness.ui.components.ratingLabel
 import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.voice.VoiceInputSource
 import com.mychen.learnharness.voice.VoiceState
 import com.mychen.learnharness.voice.VoiceText
 import kotlin.math.roundToInt
@@ -133,9 +134,12 @@ fun ChatScreen(
      * 打开隐藏菜单（根组件传入）。为 null 时顶栏保留返回箭头，兼容既有调用/测试。
      */
     onOpenMenu: (() -> Unit)? = null,
-    /** 应用内语音（DeepSeek 云端 ASR）状态与回调；默认 Idle/未配置，便于既有调用与测试。 */
+    /** 应用内语音状态与回调；默认 Idle 且没有可用识别来源，便于既有调用与测试。 */
     voiceState: VoiceState = VoiceState.Idle,
-    asrKeyAvailable: Boolean = false,
+    /** 「语音输入」总开关是否开启。关闭时即使在下方传入来源也不显示麦克风（双重保护）。 */
+    voiceInputEnabled: Boolean = false,
+    /** 当前来源：自备 Key（DeepSeek 直连）→ 理阶 Pro 语音 → 本地模型；NONE 时隐藏麦克风。 */
+    voiceInputSource: VoiceInputSource = VoiceInputSource.NONE,
     onStartVoice: () -> Unit = {},
     onStopVoice: () -> Unit = {},
     onCancelVoice: () -> Unit = {},
@@ -170,6 +174,8 @@ fun ChatScreen(
     var micDenied by rememberSaveable { mutableStateOf(false) }
     var showRatingDialog by rememberSaveable { mutableStateOf(false) }
     var ratingError by rememberSaveable { mutableStateOf<String?>(null) }
+    // 麦克风仅在「语音输入开关开启 且 有可用来源」时显示；开关关/无来源时隐藏死按钮，系统输入法语音仍可用。
+    val micAvailable = voiceInputEnabled && voiceInputSource != VoiceInputSource.NONE
     val ratingChoices = remember(reviewPreview) {
         listOf(1, 2, 3, 4).map { rating ->
             ReviewRatingChoice(
@@ -202,8 +208,14 @@ fun ChatScreen(
     }
 
     fun onMicClick() {
-        if (!asrKeyAvailable) {
-            onVoiceInfo("请先在「设置 → 高级设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
+        if (!micAvailable) {
+            onVoiceInfo(
+                if (!voiceInputEnabled) {
+                    "语音输入已关闭：请先在「设置」打开「语音输入」开关；也可以使用系统输入法语音。"
+                } else {
+                    "当前没有可用的语音识别来源：请在「设置 → 高级设置」填写自己的 DeepSeek 语音识别 Key、开通高级教师使用 Pro 语音，或下载本地语音模型；也可以使用系统输入法语音。"
+                },
+            )
             return
         }
         if (voiceState != VoiceState.Idle) return
@@ -220,8 +232,9 @@ fun ChatScreen(
     val atBottom by remember {
         derivedStateOf { listState.layoutInfo.visibleItemsInfo.any { it.index == 0 } }
     }
+    // 思考过程默认折叠；只按可见正文长度触发自动滚动，避免隐藏的思考增量反复强制滚动造成页面跳动。
     val streamingTick = messages.lastOrNull()?.let { message ->
-        if (message.status == MessageStatus.STREAMING) message.content.length + message.reasoning.length else 0
+        if (message.status == MessageStatus.STREAMING) message.content.length else 0
     } ?: 0
     val imeBottom = WindowInsets.ime.getBottom(LocalDensity.current)
 
@@ -344,6 +357,8 @@ fun ChatScreen(
                 onSend = { onSend(session.draft) },
                 onStop = onStop,
                 voiceState = voiceState,
+                voiceInputSource = voiceInputSource,
+                micAvailable = micAvailable,
                 micDenied = micDenied,
                 onMicClick = { onMicClick() },
                 onStopVoice = onStopVoice,
@@ -592,6 +607,8 @@ private fun ChatInputBar(
     onSend: () -> Unit,
     onStop: () -> Unit,
     voiceState: VoiceState,
+    voiceInputSource: VoiceInputSource,
+    micAvailable: Boolean,
     micDenied: Boolean,
     onMicClick: () -> Unit,
     onStopVoice: () -> Unit,
@@ -616,7 +633,7 @@ private fun ChatInputBar(
                     modifier = Modifier.padding(start = 4.dp, bottom = 6.dp),
                 )
             }
-            if (micDenied && voiceState == VoiceState.Idle) {
+            if (micDenied && voiceState == VoiceState.Idle && micAvailable) {
                 InfoBanner(
                     text = "未授予麦克风权限，无法使用应用内语音；可在系统设置中开启，或使用输入法语音输入。",
                     icon = LearnIcons.Info,
@@ -638,13 +655,22 @@ private fun ChatInputBar(
                         Spacer(Modifier.width(8.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
-                                text = "录音中 ${VoiceText.formatElapsed(voiceState.elapsedMs)} / 最长 2:00",
+                                text = "录音中 ${VoiceText.formatElapsed(voiceState.elapsedMs)} / 最长 " +
+                                    (if (voiceState.source == VoiceInputSource.PRO) "1:00" else "2:00"),
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = colors.onSurface,
                                 fontWeight = FontWeight.Medium,
                             )
                             Text(
-                                text = "录音仅暂存在内存；停止后将上传 DeepSeek 云端识别（按量计费），不会自动发送。",
+                                // 以开始录音时确定的来源为准（模型可能恰在录音期间下载完成，不能误导为“不上传”）。
+                                text = when (voiceState.source) {
+                                    VoiceInputSource.LOCAL ->
+                                        "录音仅暂存在内存；停止后将使用本机模型离线识别（录音不上传），不会自动发送。"
+                                    VoiceInputSource.PRO ->
+                                        "录音仅暂存在内存；停止后将上传至理阶 Pro 语音服务转写（计入 Pro 请求额度），不会自动发送。"
+                                    VoiceInputSource.NONE, VoiceInputSource.CLOUD ->
+                                        "录音仅暂存在内存；停止后将上传 DeepSeek 云端识别（按量计费），不会自动发送。"
+                                },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = colors.onSurfaceVariant,
                             )
@@ -704,17 +730,93 @@ private fun ChatInputBar(
                     }
                 }
 
+                VoiceState.ProTranscribing -> {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("chat_pro_transcribing"),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.size(18.dp),
+                            strokeWidth = 2.dp,
+                            color = colors.primary,
+                        )
+                        Spacer(Modifier.width(10.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "正在识别语音…",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = colors.onSurface,
+                                fontWeight = FontWeight.Medium,
+                            )
+                            Text(
+                                text = "上传至理阶 Pro 语音服务转写（发布者调用 DeepSeek 识别），最多等待 60 秒，不自动重试。",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        LearnIconButton(
+                            icon = LearnIcons.Close,
+                            contentDescription = "取消语音识别",
+                            onClick = onCancelTranscription,
+                            tint = colors.onSurfaceVariant,
+                            modifier = Modifier.testTag("chat_transcribe_cancel"),
+                        )
+                    }
+                }
+
+                VoiceState.LocalTranscribing -> {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("chat_local_transcribing"),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.size(18.dp),
+                            strokeWidth = 2.dp,
+                            color = colors.primary,
+                        )
+                        Spacer(Modifier.width(10.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "本地识别中…",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = colors.onSurface,
+                                fontWeight = FontWeight.Medium,
+                            )
+                            Text(
+                                text = "使用本机 SenseVoice 模型离线识别，录音不上传；不会自动重试。",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        LearnIconButton(
+                            icon = LearnIcons.Close,
+                            contentDescription = "取消语音识别",
+                            onClick = onCancelTranscription,
+                            tint = colors.onSurfaceVariant,
+                            modifier = Modifier.testTag("chat_transcribe_cancel"),
+                        )
+                    }
+                }
+
                 VoiceState.Idle -> Row(verticalAlignment = Alignment.Bottom) {
-                    LearnIconButton(
-                        icon = LearnIcons.Mic,
-                        contentDescription = "语音输入（DeepSeek 云端识别）",
-                        onClick = onMicClick,
-                        enabled = !isAnyGenerating,
-                        tint = if (isAnyGenerating) colors.onSurface.copy(alpha = 0.38f) else colors.onSurfaceVariant,
-                        iconSize = 22.dp,
-                        modifier = Modifier.testTag("chat_mic"),
-                    )
-                    Spacer(Modifier.width(4.dp))
+                    // 语音输入开关关闭或没有可用来源时隐藏麦克风；输入框/发送/系统输入法语音不受影响。
+                    if (micAvailable) {
+                        LearnIconButton(
+                            icon = LearnIcons.Mic,
+                            contentDescription = when (voiceInputSource) {
+                                VoiceInputSource.LOCAL -> "语音输入（本地离线识别）"
+                                VoiceInputSource.PRO -> "语音输入（理阶 Pro 语音）"
+                                VoiceInputSource.CLOUD -> "语音输入（DeepSeek 云端识别）"
+                                VoiceInputSource.NONE -> "语音输入"
+                            },
+                            onClick = onMicClick,
+                            enabled = !isAnyGenerating,
+                            tint = if (isAnyGenerating) colors.onSurface.copy(alpha = 0.38f) else colors.onSurfaceVariant,
+                            iconSize = 22.dp,
+                            modifier = Modifier.testTag("chat_mic"),
+                        )
+                        Spacer(Modifier.width(4.dp))
+                    }
                     OutlinedTextField(
                         value = draft,
                         onValueChange = onDraftChange,
@@ -855,9 +957,10 @@ private fun AssistantMessage(
     }
     val parsed = remember(message.content, parseMode) { MessageParser.parse(message.content, parseMode) }
 
-    // 0 = 跟随默认（思考中自动展开），1 = 用户收起，2 = 用户展开
+    // 0 = 跟随默认（默认折叠；流式思考期间也不再自动展开，保留标题与手动展开入口），1 = 用户收起，2 = 用户展开
     var reasoningChoice by rememberSaveable(message.id) { mutableStateOf(0) }
-    val autoExpandReasoning = streaming && message.content.isBlank() && message.reasoning.isNotBlank()
+    // 对话流式思考过程默认收起：不自动展开，避免打断阅读；用户仍可点「思考过程」手动展开。
+    val autoExpandReasoning = false
     val reasoningExpanded = when (reasoningChoice) {
         1 -> false
         2 -> true
@@ -871,6 +974,7 @@ private fun AssistantMessage(
                     reasoning = message.reasoning,
                     expanded = reasoningExpanded,
                     thinking = streaming && message.content.isBlank(),
+                    fadeNewContent = streaming,
                     onToggle = { reasoningChoice = if (reasoningExpanded) 1 else 2 },
                 )
                 Spacer(Modifier.height(8.dp))
@@ -884,6 +988,7 @@ private fun AssistantMessage(
                                 markdown = segment.markdown,
                                 fontSize = 16.sp,
                                 lineHeightMultiplier = 1.4f,
+                                fadeNewContent = streaming,
                             )
 
                             is MessageSegment.QuestionCard -> {
@@ -966,6 +1071,7 @@ private fun ReasoningSection(
     reasoning: String,
     expanded: Boolean,
     thinking: Boolean,
+    fadeNewContent: Boolean = false,
     onToggle: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -1013,7 +1119,8 @@ private fun ReasoningSection(
                     textColor = colors.onSurfaceVariant,
                     fontSize = 14.sp,
                     lineHeightMultiplier = 1.35f,
-                    throttleMs = 80L,
+                    throttleMs = 100L,
+                    fadeNewContent = fadeNewContent,
                 )
             }
         }

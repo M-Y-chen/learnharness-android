@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-math",
+  "categoryTitle": "数学",
+  "pointId": "jext-math-similarity-trigonometry",
+  "topic": "相似三角形与锐角三角函数",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-math-similarity-trigonometry-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=3$，$BC=4$，则 $\\sin A$ 的值为（ ）",
+      "options": [
+        {"id": "A", "text": "$\\frac{3}{5}$"},
+        {"id": "B", "text": "$\\frac{4}{5}$"},
+        {"id": "C", "text": "$\\frac{3}{4}$"},
+        {"id": "D", "text": "$\\frac{4}{3}$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。由勾股定理得 $AB=\\sqrt{AC^2+BC^2}=\\sqrt{3^2+4^2}=5$。在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle A$ 的对边是 $BC=4$，斜边是 $AB=5$，所以 $\\sin A=\\frac{BC}{AB}=\\frac{4}{5}$。选项 A 的 $\\frac{3}{5}$ 是 $\\cos A=\\frac{AC}{AB}$；选项 D 的 $\\frac{4}{3}$ 是 $\\tan A=\\frac{BC}{AC}$；选项 C 的 $\\frac{3}{4}$ 把对边与邻边的比写成了 $\\frac{AC}{BC}$，即 $\\tan B$，都不是 $\\sin A$。",
+      "tags": ["锐角三角函数", "正弦", "勾股定理"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-similarity-trigonometry-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在 $\\triangle ABC$ 中，点 $D$、$E$ 分别在边 $AB$、$AC$ 上，$DE \\parallel BC$，且 $AD:DB=2:3$，则 $\\triangle ADE$ 与四边形 $DBCE$ 的面积比为（ ）",
+      "options": [
+        {"id": "A", "text": "$4:21$"},
+        {"id": "B", "text": "$4:25$"},
+        {"id": "C", "text": "$2:3$"},
+        {"id": "D", "text": "$4:9$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。因为 $DE \\parallel BC$，所以 $\\triangle ADE \\sim \\triangle ABC$。由 $AD:DB=2:3$ 得 $AD:AB=2:(2+3)=2:5$，所以相似比为 $2:5$，面积比为 $\\left(\\frac{2}{5}\\right)^2=\\frac{4}{25}$，即 $S_{\\triangle ADE}:S_{\\triangle ABC}=4:25$。四边形 $DBCE$ 的面积为 $S_{\\triangle ABC}-S_{\\triangle ADE}$，占 $25-4=21$ 份，所以 $S_{\\triangle ADE}:S_{DBCE}=4:21$。选项 B 的 $4:25$ 是 $\\triangle ADE$ 与 $\\triangle ABC$ 的面积比，没有扣去 $\\triangle ADE$；选项 C 的 $2:3$ 只是 $AD:DB$；选项 D 的 $4:9$ 是把 $AD:DB$ 误当成相似比。",
+      "tags": ["相似三角形", "平行线", "面积比", "相似比"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-similarity-trigonometry-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某数学小组测量一座信号塔 $PC$ 的高度，塔底为 $C$，塔顶为 $P$。在水平地面上的点 $A$ 处测得塔顶 $P$ 的仰角为 $30^\\circ$，沿 $AC$ 方向前进 $20$ 米到达点 $B$，在点 $B$ 处测得塔顶 $P$ 的仰角为 $60^\\circ$。已知点 $A$、$B$、$C$ 在同一水平直线上，且 $B$ 在 $A$、$C$ 之间，$PC$ 垂直于地面。求信号塔 $PC$ 的高度（结果保留根号）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：设信号塔 $PC$ 的高度为 $h$ 米。由题意，$\\angle PAC=30^\\circ$，$\\angle PBC=60^\\circ$，$\\angle PCA=90^\\circ$，$AB=20$ 米。\n在 $\\mathrm{Rt}\\triangle PAC$ 中，$\\tan 30^\\circ=\\frac{PC}{AC}$，所以 $AC=\\frac{h}{\\tan 30^\\circ}=\\sqrt{3}h$。\n在 $\\mathrm{Rt}\\triangle PBC$ 中，$\\tan 60^\\circ=\\frac{PC}{BC}$，所以 $BC=\\frac{h}{\\tan 60^\\circ}=\\frac{\\sqrt{3}}{3}h$。\n因为 $B$ 在 $A$、$C$ 之间，所以 $AB=AC-BC$，即 $20=\\sqrt{3}h-\\frac{\\sqrt{3}}{3}h=\\frac{2\\sqrt{3}}{3}h$，解得 $h=\\frac{20\\times 3}{2\\sqrt{3}}=10\\sqrt{3}$。\n答：信号塔 $PC$ 的高度为 $10\\sqrt{3}$ 米（约 $17.3$ 米）。\n\n评分要点：①在 $\\mathrm{Rt}\\triangle PAC$ 中用仰角表示 $AC=\\sqrt{3}h$（或 $h\\cot 30^\\circ$），得 2 分；②在 $\\mathrm{Rt}\\triangle PBC$ 中表示 $BC=\\frac{\\sqrt{3}}{3}h$（或 $h\\cot 60^\\circ$），得 2 分；③根据 $B$ 在 $A$、$C$ 之间列出方程 $AC-BC=20$，得 2 分；④正确解方程并写出 $10\\sqrt{3}$ 米及单位，得 2 分。若设 $BC=x$，则 $AC=x+20$，由 $\\sqrt{3}x=\\frac{x+20}{\\sqrt{3}}$ 求解，或利用其他等价关系列方程，只要推理正确、结果一致，同等给分。",
+      "explanation": "思路：塔高 $PC$ 是公共的直角边。在含 $30^\\circ$ 角的 $\\mathrm{Rt}\\triangle PAC$ 中，$AC$ 是塔高的 $\\sqrt{3}$ 倍；在含 $60^\\circ$ 角的 $\\mathrm{Rt}\\triangle PBC$ 中，$BC$ 是塔高的 $\\frac{\\sqrt{3}}{3}$ 倍。由 $AB=AC-BC=20$ 建立关于塔高的方程。易错点：一是把 $AB$ 误认为 $AC+BC$；二是三角函数对应错，如把 $\\tan 30^\\circ$ 写成 $\\frac{AC}{PC}$；三是解含根号的方程时漏乘或未化简。",
+      "tags": ["解直角三角形", "仰角", "特殊角三角函数", "测量问题"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-similarity-trigonometry-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于相似三角形与锐角三角函数，下列结论正确的是（多选）（ ）",
+      "options": [
+        {"id": "A", "text": "两个相似三角形的对应中线之比等于它们的相似比"},
+        {"id": "B", "text": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，若 $\\sin A=\\frac{3}{5}$，则 $\\cos A=\\frac{4}{5}$"},
+        {"id": "C", "text": "若两个三角形有两边成比例且有一个角相等，则这两个三角形相似"},
+        {"id": "D", "text": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，若 $BC=3$，$AC=4$，则 $\\tan A=\\frac{4}{3}$"}
+      ],
+      "answer": ["A", "B"],
+      "reference": "",
+      "explanation": "正确答案：AB。A 是相似三角形的性质：相似三角形对应中线的比等于相似比，正确。B 中 $\\angle A$ 为锐角，$\\sin A=\\frac{3}{5}$，设对边为 $3k$、斜边为 $5k$，则邻边为 $\\sqrt{(5k)^2-(3k)^2}=4k$，所以 $\\cos A=\\frac{4}{5}$，正确。C 中两边成比例且有一个角相等，若这个角不是两边的夹角（即“边边角”），两个三角形不一定相似，故 C 错误。D 中 $\\angle C=90^\\circ$，$BC=3$ 是 $\\angle A$ 的对边，$AC=4$ 是 $\\angle A$ 的邻边，所以 $\\tan A=\\frac{BC}{AC}=\\frac{3}{4}$，而不是 $\\frac{4}{3}$，故 D 错误。",
+      "tags": ["相似三角形", "锐角三角函数", "相似判定", "多选辨析"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-similarity-trigonometry-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "在 $\\triangle ABC$ 中，$\\angle B=45^\\circ$，$\\angle C=30^\\circ$，$BC=10$，则 $AB$ 的长为（ ）",
+      "options": [
+        {"id": "A", "text": "$5(\\sqrt{6}+\\sqrt{2})$"},
+        {"id": "B", "text": "$5\\sqrt{2}$"},
+        {"id": "C", "text": "$10(\\sqrt{3}-1)$"},
+        {"id": "D", "text": "$5(\\sqrt{6}-\\sqrt{2})$"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。因为 $\\angle B$、$\\angle C$ 都是锐角，作 $AD \\perp BC$ 于点 $D$，则点 $D$ 在线段 $BC$ 上。设 $AD=h$。在 $\\mathrm{Rt}\\triangle ABD$ 中，$\\angle B=45^\\circ$，所以 $\\angle BAD=45^\\circ$，$BD=AD=h$，$AB=\\sqrt{h^2+h^2}=\\sqrt{2}h$。在 $\\mathrm{Rt}\\triangle ACD$ 中，$\\angle C=30^\\circ$，所以 $\\angle CAD=60^\\circ$，$CD=\\frac{AD}{\\tan 30^\\circ}=\\sqrt{3}h$。因为 $BD+CD=BC=10$，所以 $h+\\sqrt{3}h=10$，即 $h=\\frac{10}{1+\\sqrt{3}}=5(\\sqrt{3}-1)$。于是 $AB=\\sqrt{2}h=5\\sqrt{2}(\\sqrt{3}-1)=5(\\sqrt{6}-\\sqrt{2})$。选项 A 的 $5(\\sqrt{6}+\\sqrt{2})$ 是分母有理化时符号出错的结果；选项 B 的 $5\\sqrt{2}$ 是误取 $h=5$ 得到的；选项 C 的 $10(\\sqrt{3}-1)$ 等于 $2h$，是把 $AD$ 的两倍当成了 $AB$。",
+      "tags": ["解直角三角形", "特殊角", "辅助线", "方程思想"],
+      "source": "原创"
+    }
+  ]
+}

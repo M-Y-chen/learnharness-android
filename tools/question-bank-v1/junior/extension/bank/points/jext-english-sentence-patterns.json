@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-english",
+  "categoryTitle": "英语",
+  "pointId": "jext-english-sentence-patterns",
+  "topic": "句子成分与基本句型",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-english-sentence-patterns-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "There ______ a pen and two books on the desk in the reading room.",
+      "options": [
+        { "id": "A", "text": "are" },
+        { "id": "B", "text": "have" },
+        { "id": "C", "text": "is" },
+        { "id": "D", "text": "has" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。本题考查 there be 句型。there be 表示“某处有某物”，不能与 have/has 混用；be 动词的形式遵循就近原则，离它最近的主语是单数 a pen，所以用 is。are 用于复数主语前，但此处最近的主语是 a pen；have/has 不能用于 there be 句型。",
+      "tags": ["there be 句型", "就近原则", "主谓一致"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-english-sentence-patterns-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "Which of the following sentences has the same sentence pattern as “The news made us very happy”?",
+      "options": [
+        { "id": "A", "text": "The soup tastes delicious." },
+        { "id": "B", "text": "She gave me a nice present." },
+        { "id": "C", "text": "The children are playing football." },
+        { "id": "D", "text": "The story made the children laugh." }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。题干 The news made us very happy 的结构是“主语 + 谓语 + 宾语 + 宾语补足语”（S+V+O+C）：made 是谓语，us 是宾语，very happy 补充说明 us 的状态。D 中 The story made the children laugh 同样是 S+V+O+C：made 后接宾语 the children，laugh 作宾语补足语（make sb do sth）。A 是主系表结构（S+V+P）；B 是双宾语结构（S+V+O+O）；C 是主谓宾结构（S+V+O），都与题干不同。",
+      "tags": ["基本句型", "句型匹配", "宾语补足语"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-english-sentence-patterns-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "指出下列句子中【 】部分在句中所作的成分（从“主语、谓语、宾语、表语、定语、状语、宾语补足语”中选择，其中“宾语补足语”可简写为“宾补”）。\n① 【The old man under the tree】 is my grandpa.\n② My mother 【cooked】 a big dinner for us yesterday.\n③ The little girl is reading 【a story book】 in her room.\n④ The soup tastes 【a little salty】.\n⑤ The girl 【in the blue hat】 is my sister.\n⑥ We found the story 【very interesting】.\n⑦ The students are cleaning the classroom 【happily】.",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：① 主语；② 谓语；③ 宾语；④ 表语；⑤ 定语；⑥ 宾语补足语（宾补）；⑦ 状语。\n评分要点：每小题 1 分，共 7 分；术语正确或使用公认的等义表述（如“宾语补足语”写作“宾补”）均可给分。①【 】标出的是整个句子的主语，under the tree 是修饰 The old man 的后置定语，不单独计分；② cooked 是句子的谓语；③ reading 的宾语是 a story book；④ tastes 是系动词，a little salty 作表语；⑤ in the blue hat 修饰 The girl，作定语；⑥ very interesting 补充说明宾语 the story 的状态，作宾语补足语；⑦ happily 修饰 cleaning，作状语。",
+      "explanation": "思路：先找句子的主干，再看【 】部分与主干的关系。①【The old man under the tree】是说明“谁”的主语（under the tree 只是修饰 the old man 的后置定语）；②【cooked】说明主语发出的动作，是谓语；③【a story book】是 reading 的对象，作宾语；④ tastes 是系动词，【a little salty】说明主语 The soup 的性质，作表语；⑤【in the blue hat】修饰名词 The girl，作定语；⑥【very interesting】补充说明宾语 the story，作宾语补足语；⑦【happily】修饰动词 cleaning，作状语。易错点：① 容易只看到 under the tree 而误答“定语”，要看清【 】标出的是整个主语；④ 容易把 a little salty 误判为宾语；⑥ 容易把 very interesting 误判为表语，注意它补充说明的是宾语 the story；⑦ 容易把 happily 误判为定语，副词修饰动词时作状语。",
+      "tags": ["句子成分", "句子主干", "语法分析"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-english-sentence-patterns-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）下列句子中，结构或主谓一致正确的有（ ）。",
+      "options": [
+        { "id": "A", "text": "There are a book and two pens on the desk." },
+        { "id": "B", "text": "My sister and I is going to the concert tonight." },
+        { "id": "C", "text": "Each of the students in our class has a new dictionary." },
+        { "id": "D", "text": "The news made everyone in the room happy." }
+      ],
+      "answer": ["C", "D"],
+      "reference": "",
+      "explanation": "正确答案：CD。C 中 each of + 复数名词作主语时，谓语用第三人称单数 has，主谓一致正确；D 中 The news 是主语，made 是谓语，everyone in the room 是宾语，happy 是宾语补足语，结构正确（make sb + 形容词）。A 中 there be 句型应遵循就近原则，最近的主语是单数 a book，应改为 There is a book and two pens on the desk；B 中主语 My sister and I 是两个人，谓语应用 are，应改为 My sister and I are going to the concert tonight，因此 A、B 错误。",
+      "tags": ["主谓一致", "there be 句型", "基本句型", "多选"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-english-sentence-patterns-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "Which of the following sentences has a different sentence pattern from the other three?",
+      "options": [
+        { "id": "A", "text": "The teacher asked us to hand in our homework on time." },
+        { "id": "B", "text": "My aunt sent me a postcard from Beijing." },
+        { "id": "C", "text": "The waiter brought us two cups of tea." },
+        { "id": "D", "text": "Grandpa told me an interesting story." }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。A 中 asked 是谓语，us 是宾语，to hand in our homework on time 补充说明 us 要做的动作，作宾语补足语，句子属于 S+V+O+C（主谓宾宾补）结构。B、C、D 都是双宾语结构 S+V+O+O：B 中 me 是间接宾语、a postcard 是直接宾语；C 中 us 是间接宾语、two cups of tea 是直接宾语；D 中 me 是间接宾语、an interesting story 是直接宾语。因此与其他三句句型不同的是 A。",
+      "tags": ["基本句型", "双宾语", "宾语补足语", "句型比较"],
+      "source": "原创"
+    }
+  ]
+}

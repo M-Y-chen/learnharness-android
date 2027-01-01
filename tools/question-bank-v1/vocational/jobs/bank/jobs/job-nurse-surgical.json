@@ -1,0 +1,3910 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "jobs-v1",
+  "stageId": "vocational",
+  "packVersion": "jobs-pack-1.0",
+  "packId": "job-nurse-surgical",
+  "generatedAt": "2027-01-01",
+  "job": {
+    "id": "job-nurse-surgical",
+    "title": "外科护士",
+    "familyId": "fam-health",
+    "familyTitle": "健康照护与养老服务",
+    "directionId": "nurse",
+    "directionTitle": "护理",
+    "description": "负责围手术期护理、伤口/引流观察、疼痛管理和术后康复指导。",
+    "aliases": [
+      "外科护理",
+      "外科护士",
+      "手术室护士"
+    ],
+    "skills": [
+      "围手术期护理",
+      "无菌操作",
+      "伤口观察",
+      "疼痛评估",
+      "康复指导"
+    ],
+    "certificates": [
+      "护士执业资格（按岗位准入要求）"
+    ],
+    "careerPath": "外科护士 → 护师 → 外科护理主管"
+  },
+  "summary": {
+    "jobSpecificCount": 24,
+    "mappedCourseCount": 72,
+    "corePackCount": 96,
+    "mockPaperCount": 2,
+    "mappedCourses": [
+      "nurse-surgical",
+      "nurse-basic",
+      "nurse-internal"
+    ],
+    "questionTypes": {
+      "single": 48,
+      "multi": 24,
+      "short": 24
+    },
+    "difficulty": {
+      "basic": 24,
+      "standard": 72
+    },
+    "mockPaperIds": [
+      "mock-nurse-surgical-a",
+      "mock-nurse-surgical-b"
+    ]
+  },
+  "jobSpecific": {
+    "questionCount": 24,
+    "questionIds": [
+      "qb-job-nurse-surgical-01",
+      "qb-job-nurse-surgical-02",
+      "qb-job-nurse-surgical-03",
+      "qb-job-nurse-surgical-04",
+      "qb-job-nurse-surgical-05",
+      "qb-job-nurse-surgical-06",
+      "qb-job-nurse-surgical-07",
+      "qb-job-nurse-surgical-08",
+      "qb-job-nurse-surgical-09",
+      "qb-job-nurse-surgical-10",
+      "qb-job-nurse-surgical-11",
+      "qb-job-nurse-surgical-12",
+      "qb-job-nurse-surgical-13",
+      "qb-job-nurse-surgical-14",
+      "qb-job-nurse-surgical-15",
+      "qb-job-nurse-surgical-16",
+      "qb-job-nurse-surgical-17",
+      "qb-job-nurse-surgical-18",
+      "qb-job-nurse-surgical-19",
+      "qb-job-nurse-surgical-20",
+      "qb-job-nurse-surgical-21",
+      "qb-job-nurse-surgical-22",
+      "qb-job-nurse-surgical-23",
+      "qb-job-nurse-surgical-24"
+    ],
+    "sourceFile": "jobs/bank/points/job-nurse-surgical.json"
+  },
+  "mappedCourses": [
+    {
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-nurse-surgical-01",
+        "v2-nurse-surgical-02",
+        "v2-nurse-surgical-03",
+        "v2-nurse-surgical-04",
+        "v2-nurse-surgical-05",
+        "v2-nurse-surgical-06"
+      ],
+      "questionIds": [
+        "qb-v2-nurse-surgical-01-01",
+        "qb-v2-nurse-surgical-01-02",
+        "qb-v2-nurse-surgical-01-03",
+        "qb-v2-nurse-surgical-01-04",
+        "qb-v2-nurse-surgical-02-01",
+        "qb-v2-nurse-surgical-02-02",
+        "qb-v2-nurse-surgical-02-03",
+        "qb-v2-nurse-surgical-02-04",
+        "qb-v2-nurse-surgical-03-01",
+        "qb-v2-nurse-surgical-03-02",
+        "qb-v2-nurse-surgical-03-03",
+        "qb-v2-nurse-surgical-03-04",
+        "qb-v2-nurse-surgical-04-01",
+        "qb-v2-nurse-surgical-04-02",
+        "qb-v2-nurse-surgical-04-03",
+        "qb-v2-nurse-surgical-04-04",
+        "qb-v2-nurse-surgical-05-01",
+        "qb-v2-nurse-surgical-05-02",
+        "qb-v2-nurse-surgical-05-03",
+        "qb-v2-nurse-surgical-05-04",
+        "qb-v2-nurse-surgical-06-01",
+        "qb-v2-nurse-surgical-06-02",
+        "qb-v2-nurse-surgical-06-03",
+        "qb-v2-nurse-surgical-06-04"
+      ]
+    },
+    {
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-nurse-basic-01",
+        "v2-nurse-basic-02",
+        "v2-nurse-basic-03",
+        "v2-nurse-basic-04",
+        "v2-nurse-basic-05",
+        "v2-nurse-basic-06"
+      ],
+      "questionIds": [
+        "qb-v2-nurse-basic-01-01",
+        "qb-v2-nurse-basic-01-02",
+        "qb-v2-nurse-basic-01-03",
+        "qb-v2-nurse-basic-01-04",
+        "qb-v2-nurse-basic-02-01",
+        "qb-v2-nurse-basic-02-02",
+        "qb-v2-nurse-basic-02-03",
+        "qb-v2-nurse-basic-02-04",
+        "qb-v2-nurse-basic-03-01",
+        "qb-v2-nurse-basic-03-02",
+        "qb-v2-nurse-basic-03-03",
+        "qb-v2-nurse-basic-03-04",
+        "qb-v2-nurse-basic-04-01",
+        "qb-v2-nurse-basic-04-02",
+        "qb-v2-nurse-basic-04-03",
+        "qb-v2-nurse-basic-04-04",
+        "qb-v2-nurse-basic-05-01",
+        "qb-v2-nurse-basic-05-02",
+        "qb-v2-nurse-basic-05-03",
+        "qb-v2-nurse-basic-05-04",
+        "qb-v2-nurse-basic-06-01",
+        "qb-v2-nurse-basic-06-02",
+        "qb-v2-nurse-basic-06-03",
+        "qb-v2-nurse-basic-06-04"
+      ]
+    },
+    {
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-nurse-internal-01",
+        "v2-nurse-internal-02",
+        "v2-nurse-internal-03",
+        "v2-nurse-internal-04",
+        "v2-nurse-internal-05",
+        "v2-nurse-internal-06"
+      ],
+      "questionIds": [
+        "qb-v2-nurse-internal-01-01",
+        "qb-v2-nurse-internal-01-02",
+        "qb-v2-nurse-internal-01-03",
+        "qb-v2-nurse-internal-01-04",
+        "qb-v2-nurse-internal-02-01",
+        "qb-v2-nurse-internal-02-02",
+        "qb-v2-nurse-internal-02-03",
+        "qb-v2-nurse-internal-02-04",
+        "qb-v2-nurse-internal-03-01",
+        "qb-v2-nurse-internal-03-02",
+        "qb-v2-nurse-internal-03-03",
+        "qb-v2-nurse-internal-03-04",
+        "qb-v2-nurse-internal-04-01",
+        "qb-v2-nurse-internal-04-02",
+        "qb-v2-nurse-internal-04-03",
+        "qb-v2-nurse-internal-04-04",
+        "qb-v2-nurse-internal-05-01",
+        "qb-v2-nurse-internal-05-02",
+        "qb-v2-nurse-internal-05-03",
+        "qb-v2-nurse-internal-05-04",
+        "qb-v2-nurse-internal-06-01",
+        "qb-v2-nurse-internal-06-02",
+        "qb-v2-nurse-internal-06-03",
+        "qb-v2-nurse-internal-06-04"
+      ]
+    }
+  ],
+  "mockPapers": [
+    {
+      "paperId": "mock-nurse-surgical-a",
+      "title": "外科护士岗位笔试模拟卷（A卷）",
+      "variant": "A",
+      "questionCount": 40,
+      "totalScore": 100,
+      "durationMinutes": 90,
+      "file": "jobs/mock-papers/mock-nurse-surgical-a.json"
+    },
+    {
+      "paperId": "mock-nurse-surgical-b",
+      "title": "外科护士岗位笔试模拟卷（B卷）",
+      "variant": "B",
+      "questionCount": 40,
+      "totalScore": 100,
+      "durationMinutes": 90,
+      "file": "jobs/mock-papers/mock-nurse-surgical-b.json"
+    }
+  ],
+  "questions": [
+    {
+      "id": "qb-job-nurse-surgical-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "外科护士为择期手术患者进行术前准备。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "患者确认手术部位后，护士不必再核对腕带和手术通知单"
+        },
+        {
+          "id": "B",
+          "text": "按医嘱核对患者身份、手术部位、手术方式和术前准备完成情况，指导患者取下义齿、饰品等，并告知术前注意事项"
+        },
+        {
+          "id": "C",
+          "text": "术前一日让患者随意进食，无需按医嘱禁食禁水"
+        },
+        {
+          "id": "D",
+          "text": "术前准备由患者自行完成，护士不必查看"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。术前准备应核对患者身份、手术部位、手术方式和术前准备完成情况，指导患者取下义齿、饰品等，并说明术前注意事项。A 项患者确认不能代替护士核对腕带和手术通知单；C 项未按要求禁食禁水会增加麻醉和手术风险；D 项护士应检查并协助落实术前准备。",
+      "tags": [
+        "外科护士",
+        "围手术期护理",
+        "术前准备"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-02",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "外科护士为术后患者观察伤口和引流情况。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为减少引流，可将引流管打折或受压"
+        },
+        {
+          "id": "B",
+          "text": "引流袋应高于引流口平面，便于观察引流液"
+        },
+        {
+          "id": "C",
+          "text": "观察伤口敷料有无渗血、渗液，引流管是否通畅、固定是否妥善，记录引流液的颜色、性质和量，发现异常及时报告"
+        },
+        {
+          "id": "D",
+          "text": "伤口敷料渗湿后直接加盖一层敷料即可，不必查看"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。术后应观察伤口敷料有无渗血、渗液，引流管是否通畅、固定是否妥善，并记录引流液的颜色、性质和量，发现异常及时报告。A 项引流管打折或受压会导致引流不畅；B 项引流袋一般应低于引流口平面，防止逆流；D 项敷料渗湿后应查看渗湿范围和性质，按医嘱处理，不能只加盖敷料掩盖。",
+      "tags": [
+        "外科护士",
+        "伤口观察",
+        "引流护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-03",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "外科护士对术后患者进行疼痛评估。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术后疼痛是正常现象，不必主动评估"
+        },
+        {
+          "id": "B",
+          "text": "只记录生命体征，不必询问患者疼痛感受"
+        },
+        {
+          "id": "C",
+          "text": "患者说“不痛”就无需再评估和记录"
+        },
+        {
+          "id": "D",
+          "text": "结合患者主诉，使用常用疼痛评估工具（如数字评分法）评估疼痛部位、性质、程度、持续时间及影响因素，并记录和动态复评"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。术后疼痛评估应以患者主诉为依据，结合常用评估工具评估疼痛的部位、性质、程度、持续时间和影响因素，并记录、动态复评。A、B 项认为术后疼痛无需评估，会延误镇痛和病情观察；C 项患者说“不痛”也应结合表情、体位和生命体征观察，并在病情变化时复评。",
+      "tags": [
+        "外科护士",
+        "疼痛评估",
+        "术后护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-04",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "外科护士为术后患者换药。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "换药前洗手、戴口罩，核对患者和伤口情况，按无菌原则准备用物；先处理清洁伤口，再处理感染伤口，换下的污染敷料按医疗废物处理"
+        },
+        {
+          "id": "B",
+          "text": "为节省时间，可为多位患者连续换药而不洗手、不更换手套"
+        },
+        {
+          "id": "C",
+          "text": "无菌物品取出后若未用完，可放回无菌容器内继续使用"
+        },
+        {
+          "id": "D",
+          "text": "感染伤口的敷料可与生活垃圾一起丢弃"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。换药应做好手卫生和防护，核对患者和伤口情况，遵循无菌原则；同时处理多个伤口时先清洁后感染，换下的污染敷料按医疗废物处理。B 项连续换药不洗手易造成交叉感染；C 项取出的无菌物品不能放回无菌容器；D 项感染性废物应放入医疗废物容器，不能混入生活垃圾。",
+      "tags": [
+        "外科护士",
+        "换药",
+        "无菌技术"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-05",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "外科护士对腹部术后患者进行康复指导。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术后应一律绝对卧床一周，减少一切活动"
+        },
+        {
+          "id": "B",
+          "text": "评估患者病情和耐受情况，病情允许时鼓励早期床上活动并逐步下床，指导有效咳嗽和深呼吸，活动时防止跌倒和牵拉伤口"
+        },
+        {
+          "id": "C",
+          "text": "为避免切口疼痛，术后不应做深呼吸和咳嗽"
+        },
+        {
+          "id": "D",
+          "text": "患者第一次下床时不必协助，让其自行站起行走"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。术后应在评估病情和耐受情况的基础上，鼓励患者尽早床上活动并逐步下床，指导深呼吸和有效咳嗽，活动时注意防跌倒、保护切口。A 项一律绝对卧床会增加并发症风险；C 项不做深呼吸和咳嗽不利于肺扩张和排痰；D 项初次下床缺少协助易发生头晕、跌倒。",
+      "tags": [
+        "外科护士",
+        "术后康复",
+        "早期活动"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-06",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "外科护士为术后患者进行饮食过渡指导。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术后返回病房即可立即恢复正常饮食"
+        },
+        {
+          "id": "B",
+          "text": "无论何种手术，术后都应长期禁食，直到出院"
+        },
+        {
+          "id": "C",
+          "text": "根据手术方式、麻醉方式、胃肠功能恢复情况和医嘱，逐步由禁食过渡到流质、半流质、普食，少量多餐，观察有无腹胀、恶心呕吐等"
+        },
+        {
+          "id": "D",
+          "text": "只要患者想吃，就可立即进食坚硬难消化的食物"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。术后饮食应根据手术方式、麻醉方式、胃肠功能恢复情况和医嘱逐步过渡，从禁食到流质、半流质、普食，少量多餐，并观察腹胀、恶心呕吐等反应。A 项立即恢复正常饮食可能引起腹胀、呕吐或误吸；B 项长期禁食没有必要，也不利于恢复；D 项过早进食坚硬难消化食物会增加胃肠负担。",
+      "tags": [
+        "外科护士",
+        "术后饮食",
+        "饮食过渡"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-07",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "外科护士巡视一位腹部术后患者，发现切口敷料被鲜红色血液浸透，引流管引出鲜红色液体较多，患者面色苍白、心率增快。护士首先应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续观察，待交班时再报告医生"
+        },
+        {
+          "id": "B",
+          "text": "自行拔除引流管以减轻出血"
+        },
+        {
+          "id": "C",
+          "text": "让患者大量饮水以补充血容量"
+        },
+        {
+          "id": "D",
+          "text": "立即报告医生，协助局部压迫止血，监测生命体征，观察敷料和引流液情况，做好记录和抢救准备"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。术后切口大量鲜红色渗血、引流液呈鲜红色且量多，伴面色苍白、心率增快，提示活动性出血，应立即报告医生，协助局部压迫止血，监测生命体征，观察敷料和引流液情况，做好记录和抢救准备。A 项等待会延误抢救；B 项自行拔管可能加重出血或造成损伤；C 项口服饮水不能及时补充血容量，且可能增加误吸风险。",
+      "tags": [
+        "外科护士",
+        "术后出血",
+        "病情观察",
+        "应急处置"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-08",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者术后诉切口疼痛剧烈，呻吟不止，拒绝下床活动。护士评估疼痛评分为 8 分。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先评估疼痛部位、性质和生命体征，排除异常情况，报告医生并按医嘱给予镇痛措施，观察效果和不良反应，同时给予心理支持，指导翻身、咳嗽时保护切口"
+        },
+        {
+          "id": "B",
+          "text": "告诉患者术后疼痛忍一忍就过去了，不必处理"
+        },
+        {
+          "id": "C",
+          "text": "患者未主动要求镇痛，护士不必处理"
+        },
+        {
+          "id": "D",
+          "text": "让患者自行加大活动量以分散注意力"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。疼痛评分 8 分属于重度疼痛，应先评估疼痛部位、性质和生命体征，排除切口出血、感染等异常情况，报告医生并按医嘱镇痛，观察效果和不良反应，同时给予心理支持并指导保护切口。B、C 项忽视患者疼痛；D 项在疼痛剧烈时强行加大活动量，可能加重疼痛和切口牵拉。",
+      "tags": [
+        "外科护士",
+        "疼痛管理",
+        "术后护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-09",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "术后患者诉排尿困难、下腹胀痛，护士检查发现膀胱区膨隆。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "嘱患者少饮水，等尿液自然减少"
+        },
+        {
+          "id": "B",
+          "text": "评估患者情况，报告医生，遵医嘱采取诱导排尿等措施并观察效果；无效时配合进一步处理，做好记录"
+        },
+        {
+          "id": "C",
+          "text": "让患者自行用力按压下腹部排尿"
+        },
+        {
+          "id": "D",
+          "text": "认为术后排尿困难属正常，等次日再处理"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。术后排尿困难、膀胱区膨隆提示尿潴留，应评估患者情况，报告医生，遵医嘱采取诱导排尿等措施并观察效果，无效时配合进一步处理并记录。A 项少饮水不能解决已发生的尿潴留；C 项用力按压下腹部可能造成损伤；D 项拖延处理会加重膀胱过度充盈和患者不适。",
+      "tags": [
+        "外科护士",
+        "术后尿潴留",
+        "护理处置"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-10",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "术后第 5 天，患者切口局部红肿、发热、疼痛加重，有脓性分泌物，体温 38.3℃。护士应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "自行挤压排脓，再覆盖新的敷料"
+        },
+        {
+          "id": "B",
+          "text": "继续使用原敷料加压包扎，不必处理"
+        },
+        {
+          "id": "C",
+          "text": "报告医生，评估伤口和体温，按医嘱留取分泌物标本，配合换药或清创，严格执行无菌操作和手卫生，观察全身症状并记录"
+        },
+        {
+          "id": "D",
+          "text": "告诉患者这是术后正常反应，不必报告"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。切口局部红肿热痛并有脓性分泌物、体温升高，提示切口感染，应报告医生，评估伤口和体温，按医嘱留取标本，配合换药或清创，严格执行无菌操作和手卫生，观察全身症状并记录。A 项自行挤压可能使感染扩散；B、D 项不处理会延误感染控制。",
+      "tags": [
+        "外科护士",
+        "切口感染",
+        "伤口护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-11",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者翻身时腹腔引流管不慎脱出，护士发现后首先应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将脱出的引流管直接插回原处"
+        },
+        {
+          "id": "B",
+          "text": "不必处理，等医生查房时再说"
+        },
+        {
+          "id": "C",
+          "text": "用普通纸巾覆盖引流口，让患者继续活动"
+        },
+        {
+          "id": "D",
+          "text": "立即用无菌敷料覆盖并保护引流口，报告医生，观察患者生命体征和腹部情况，安抚患者，记录脱出情况，不自行回插"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。引流管脱出后应立即用无菌敷料覆盖并保护引流口，报告医生，观察生命体征和腹部情况，安抚患者并记录，不能自行回插。A 项自行回插可能造成感染或损伤；B 项不处理会延误评估；C 项普通纸巾不无菌，且让患者继续活动不利于观察和处理。",
+      "tags": [
+        "外科护士",
+        "引流管",
+        "管路安全",
+        "应急处置"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-12",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者即将出院，外科护士进行术后康复与伤口护理指导。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "根据手术方式和恢复情况，指导患者保持伤口清洁干燥、按医嘱换药、观察感染征象，合理饮食、循序渐进康复锻炼、按时复诊，出现异常及时就医，并确认患者和家属掌握"
+        },
+        {
+          "id": "B",
+          "text": "告诉患者回家后可立即拆除敷料并泡澡"
+        },
+        {
+          "id": "C",
+          "text": "为尽快恢复，应尽早进行剧烈运动"
+        },
+        {
+          "id": "D",
+          "text": "伤口疼痛加重或渗液增多时不必复诊"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。出院前应根据手术方式和恢复情况，指导患者保持伤口清洁干燥、按医嘱换药、观察感染征象，合理饮食、循序渐进康复锻炼、按时复诊，并确认患者和家属掌握。B 项擅自拆除敷料、泡澡会增加感染风险；C 项剧烈运动可能影响伤口愈合；D 项疼痛加重、渗液增多应及时就医。",
+      "tags": [
+        "外科护士",
+        "出院指导",
+        "术后康复"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-13",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "外科护士为择期手术患者进行术前护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术前晚应让患者进食大量油腻食物，以增强体力"
+        },
+        {
+          "id": "B",
+          "text": "患者有高血压、糖尿病等慢性病，术前可自行停用所有药物，不必告知医生"
+        },
+        {
+          "id": "C",
+          "text": "按医嘱完成禁食禁水、皮肤准备、药物过敏史和术前检查核对等准备，并做好解释"
+        },
+        {
+          "id": "D",
+          "text": "指导患者练习床上翻身、深呼吸、有效咳嗽和床上排便，说明术后配合要点"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。术前应按医嘱完成禁食禁水、皮肤准备、过敏史和术前检查核对等准备，并指导患者练习床上翻身、深呼吸、有效咳嗽和床上排便，说明术后配合要点。A 项术前大量进食油腻食物不符合禁食要求；B 项慢性病用药是否停用应由医生评估，患者不能自行停药或隐瞒。",
+      "tags": [
+        "外科护士",
+        "术前准备",
+        "术前宣教"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-14",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于外科术后伤口与引流管的护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "观察伤口敷料有无渗血、渗液及红肿热痛等感染征象，发现异常及时报告"
+        },
+        {
+          "id": "B",
+          "text": "保持引流管通畅，避免受压、扭曲和牵拉，妥善固定，观察并记录引流液的颜色、性质和量"
+        },
+        {
+          "id": "C",
+          "text": "为方便患者活动，可将引流袋悬挂在高于引流口的床头"
+        },
+        {
+          "id": "D",
+          "text": "引流液突然增多或呈鲜红色时，可先观察至次日晨交班再报告"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。术后应观察伤口敷料有无渗血、渗液及红肿热痛等感染征象；保持引流管通畅、妥善固定，观察并记录引流液的颜色、性质和量。C 项引流袋高于引流口可能导致引流不畅或逆流；D 项引流液突然增多或呈鲜红色提示出血可能，应及时报告。",
+      "tags": [
+        "外科护士",
+        "伤口护理",
+        "引流管护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-15",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "外科护士对术后疼痛患者进行评估和护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "以患者主诉为主要依据，结合表情、体位、生命体征等综合评估疼痛程度"
+        },
+        {
+          "id": "B",
+          "text": "术后疼痛是必然现象，护士不应主动询问或评估"
+        },
+        {
+          "id": "C",
+          "text": "评估疼痛的部位、性质、持续时间、诱因和缓解因素，并记录和动态复评"
+        },
+        {
+          "id": "D",
+          "text": "遵医嘱采取镇痛措施后，观察疼痛缓解情况和有无不良反应，同时指导患者咳嗽、翻身时保护切口"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。术后疼痛评估应以患者主诉为主要依据，结合表情、体位和生命体征综合判断，评估部位、性质、持续时间、诱因和缓解因素，记录并动态复评；镇痛后要观察效果和不良反应，并指导患者保护切口。B 项认为术后疼痛无需评估，会延误疼痛管理和异常情况发现。",
+      "tags": [
+        "外科护士",
+        "疼痛管理",
+        "术后护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-16",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于外科术后患者的早期活动和康复指导，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "所有术后患者都应在术后立即下床活动，以预防并发症"
+        },
+        {
+          "id": "B",
+          "text": "根据手术方式、麻醉恢复、生命体征和疼痛情况，循序渐进地从床上活动过渡到床边站立、行走"
+        },
+        {
+          "id": "C",
+          "text": "指导患者进行深呼吸和有效咳嗽，咳嗽时可用手或软枕轻压保护切口，必要时协助拍背"
+        },
+        {
+          "id": "D",
+          "text": "为避免伤口裂开，术后患者应绝对卧床，避免任何肢体活动"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。术后早期活动应根据手术方式、麻醉恢复、生命体征和疼痛情况循序渐进，从床上活动过渡到床边站立、行走；同时指导深呼吸和有效咳嗽，咳嗽时保护切口，必要时协助拍背。A 项“所有患者立即下床”忽视个体差异和手术类型；D 项绝对卧床会增加肺部感染、下肢深静脉血栓等风险。",
+      "tags": [
+        "外科护士",
+        "术后康复",
+        "早期活动"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-17",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "外科护士为术后卧床患者采取并发症预防措施，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为预防下肢深静脉血栓，应让患者长时间保持下肢下垂不动"
+        },
+        {
+          "id": "B",
+          "text": "评估压力性损伤风险，定时翻身、保持皮肤清洁干燥，使用减压用具"
+        },
+        {
+          "id": "C",
+          "text": "病情允许时鼓励早期活动，进行踝泵运动等下肢功能锻炼，观察下肢肿胀、疼痛等"
+        },
+        {
+          "id": "D",
+          "text": "观察体温和伤口情况，保持切口清洁干燥，按医嘱换药，注意手卫生和无菌操作"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。术后并发症预防包括评估压力性损伤风险并定时翻身、保持皮肤清洁干燥、使用减压用具；病情允许时鼓励早期活动和踝泵运动等下肢锻炼，观察下肢肿胀、疼痛；同时观察体温和伤口，保持切口清洁干燥，按医嘱换药并落实手卫生和无菌操作。A 项长时间下肢下垂不动反而增加深静脉血栓风险。",
+      "tags": [
+        "外科护士",
+        "术后并发症",
+        "康复护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-18",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "外科护士对术前焦虑患者进行护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主动倾听患者的担忧，用通俗语言解释术前准备、麻醉配合和术后康复流程，告知可表达不适，给予心理支持"
+        },
+        {
+          "id": "B",
+          "text": "告诉患者“手术不会有什么风险”，不必了解手术过程"
+        },
+        {
+          "id": "C",
+          "text": "为避免患者紧张，术前不应告知任何配合要点"
+        },
+        {
+          "id": "D",
+          "text": "鼓励家属给予支持，尊重患者知情权和隐私，必要时请医生进一步说明病情和治疗方案"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。术前焦虑患者需要倾听和心理支持，护士可用通俗语言解释术前准备、麻醉配合和术后康复流程，尊重患者知情权和隐私，鼓励家属支持，必要时请医生进一步说明。B 项作出“不会有什么风险”的绝对承诺不符合实际；C 项不告知配合要点会增加患者恐惧和术后配合困难。",
+      "tags": [
+        "外科护士",
+        "心理护理",
+        "术前沟通"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-19",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "外科护士负责一位择期腹部手术患者的围手术期护理。请简述从术前一日准备到术后返回病房接班的主要流程和要点（至少写出五点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 术前评估与核对：核对患者身份、手术部位、手术方式和麻醉方式，了解过敏史、既往史、术前检查结果及心理状态，确认知情同意等手续。\n(2) 按医嘱完成术前准备：落实禁食禁水、皮肤准备、备血、术前用药等，指导患者取下义齿、饰品，妥善保管贵重物品，测量生命体征。\n(3) 术前宣教与心理支持：指导患者练习深呼吸、有效咳嗽、床上翻身和床上排便，说明术后活动、疼痛表达和配合要点，缓解焦虑。\n(4) 术后返回病房交接与体位：与手术室、麻醉人员交接麻醉方式、手术经过、生命体征、伤口敷料、引流管、输液、出入量和皮肤情况；按麻醉和手术要求安置体位，保持呼吸道通畅。\n(5) 术后观察与记录：监测生命体征，观察伤口敷料和引流液，评估疼痛，落实医嘱，观察有无出血、感染、尿潴留等异常，指导早期活动和饮食过渡，做好护理记录和交接班。\n评分要点：答出上述五点，每点 2 分，共 10 分。第(1)点须体现术前评估和身份、手术信息核对；第(2)点须体现按医嘱落实术前准备；第(3)点须体现术前宣教或心理支持；第(4)点须体现术后交接和体位安置；第(5)点须体现术后观察、记录或康复指导。各点意思相近即可，只写“术前准备、术后观察”而未展开的适当扣分。合计 10 分。",
+      "explanation": "本题考查外科护士围手术期护理的主流程。围手术期护理要形成“术前评估与准备—术前宣教—术后交接—术后观察与康复”的连续链条，尤其要重视身份和手术信息核对、麻醉清醒前体位与呼吸道管理、伤口引流和疼痛观察。常见错误是把围手术期护理写成单纯“术前禁食、术后测体温”，遗漏交接、安全核对和康复指导。",
+      "tags": [
+        "外科护士",
+        "围手术期护理",
+        "工作流程"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-20",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者术后返回病房 2 小时，麻醉尚未完全清醒，突然呕吐大量胃内容物。请回答：\n（1）护士应立即采取哪些措施？（至少写出四点）\n（2）应重点观察和记录哪些内容？（至少写出三点）\n（3）如何预防术后呕吐误吸？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 立即处置：① 立即将患者头偏向一侧，清除口鼻腔呕吐物，保持呼吸道通畅；② 必要时使用吸引装置吸出呕吐物，遵医嘱给氧；③ 立即报告医生，评估意识和呼吸；④ 暂停经口进食进水；⑤ 监测生命体征和血氧，安抚患者。\n(2) 观察记录：呼吸频率、节律、血氧、意识和面色；有无呛咳、发绀、呼吸困难；呕吐物的颜色、性质和量；生命体征变化及处理经过和效果。\n(3) 预防措施：① 麻醉未完全清醒时取去枕平卧、头偏向一侧，床旁备好吸引装置；② 清醒后根据手术和病情采取适宜体位，如半卧位；③ 按医嘱和胃肠功能恢复情况逐步进食，少量多餐，避免过早大量进食；④ 观察恶心、呕吐先兆，及时协助处理；⑤ 做好术前宣教和术后观察，必要时遵医嘱采取止吐措施。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须体现头偏一侧、清除呕吐物、保持气道通畅、报告医生和监测；第(2)问答出至少三点，每点 1 分，共 3 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，处置应体现“先保持气道通畅”的安全原则，合计 10 分。",
+      "explanation": "本题考查外科护士对术后麻醉未清醒患者呕吐的应急处置。此时患者吞咽和咳嗽反射未完全恢复，呕吐物极易误吸，护理首要任务是立即将头偏向一侧、清除呕吐物、保持气道通畅并吸引，同时报告医生、监测生命体征；预防则落在体位、床旁吸引装置准备、饮食过渡和恶心先兆观察上。常见错误是先忙于记录或更换被服，而忽视气道；或让麻醉未清醒患者进食进水。",
+      "tags": [
+        "外科护士",
+        "术后呕吐",
+        "误吸预防",
+        "应急处置"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-21",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "术后第 1 天，患者因担心伤口裂开和疼痛，拒绝下床活动，家属也认为“多躺几天更安全”。请回答：\n（1）护士与患者及家属沟通时应把握哪些要点？（至少写出三点）\n（2）可采取哪些具体措施帮助患者安全地早期活动？（至少写出两点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 沟通要点：① 先倾听并理解患者和家属对疼痛、伤口裂开的担忧，表达共情，不指责；② 用通俗语言说明早期活动对预防肺部感染、下肢深静脉血栓、肠粘连等并发症的意义，说明医护人员会采取保护措施；③ 解释活动会循序渐进，根据病情和耐受情况安排，出现不适会及时处理，消除顾虑；④ 告知疼痛可以表达，护士会协助镇痛和保护切口；⑤ 确认患者和家属理解，争取配合。\n(2) 具体措施：① 活动前评估生命体征、疼痛和体力，报告医生确认可以活动；② 制定循序渐进的活动计划，从床上翻身、坐起、床边站立到行走；③ 活动时协助患者，固定好引流管和输液管，保护切口，注意保暖和防跌倒；④ 活动前可遵医嘱采取镇痛措施，活动时观察面色、脉搏及有无头晕、心慌；⑤ 初次下床时专人陪扶，出现不适立即停止并休息，做好记录和交班。\n评分要点：第(1)问答出至少三点，每点 2 分，共 6 分，须体现倾听共情、解释早期活动意义、说明安全保护或确认理解；第(2)问答出至少两点，每点 2 分，共 4 分，须体现活动前评估、循序渐进计划、协助保护或活动观察。各点意思相近即可，合计 10 分。",
+      "explanation": "本题考查外科护士针对术后患者活动顾虑开展沟通和康复指导的能力。患者和家属常因担心疼痛、切口裂开而拒绝活动，沟通要先共情，再解释早期活动的意义和安全保障，并把“安全活动”落到评估、计划、协助、镇痛和观察等具体措施上。常见错误是简单要求患者“必须下床”而不解释、不评估，或迁就患者长期卧床。",
+      "tags": [
+        "外科护士",
+        "术后康复",
+        "护患沟通",
+        "早期活动"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-22",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "外科护士在术前核对时发现：患者腕带上的住院号与手术通知单不一致，患者因紧张也说不清拟手术侧别。请回答：\n（1）该情况存在哪些安全隐患？（至少写出三点）\n（2）护士应如何处置？（至少写出四点）\n（3）如何预防此类情况再次发生？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 安全隐患：① 身份识别错误可能导致手术患者、手术部位或术式错误；② 腕带与手术通知单信息不一致，可能造成接错患者；③ 患者说不清手术侧别时若凭猜测核对，可能导致手术部位错误；④ 可能延误手术、引起患者和家属恐慌，引发医疗纠纷。\n(2) 处置：① 立即暂停相关核对和转运、手术流程，不凭猜测或擅自更改信息；② 报告主管医生、护士长和手术室，核对病历、腕带、手术通知单、术前标识和知情同意书等资料；③ 与患者及家属再次核对身份和手术部位，请家属协助确认；④ 查明不一致原因，按机构规定重新核实、更正腕带和相关信息，双人核对并记录；⑤ 向患者和家属解释、安抚；⑥ 按不良事件或隐患流程上报，并在交接班中重点说明。\n(3) 预防措施：① 严格执行患者身份识别和查对制度，规范佩戴腕带；② 术前做好手术部位标识，由相关人员共同核对确认；③ 加强手术通知单、病历和腕带信息的核对与交接；④ 对患者和家属做好术前宣教，缓解紧张，必要时请家属陪同确认；⑤ 定期开展培训和督查，完善隐患上报与改进机制。\n评分要点：第(1)问答出至少三点，每点 1 分，共 3 分；第(2)问答出至少四点，每点 1 分，共 4 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，处置应体现“暂停流程、不凭猜测、逐项核实、报告记录”，合计 10 分。",
+      "explanation": "本题考查外科护士在术前安全核对中的责任与处置。腕带信息与手术通知单不一致，属于必须立即拦截的安全隐患，核心是暂停流程、逐项核实患者身份和手术部位信息，不凭猜测或擅自更改，并及时报告、记录和交接。常见错误是认为“先做手术、之后再补”，或仅凭床号、患者口述确认，忽视双人核对和制度改进。",
+      "tags": [
+        "外科护士",
+        "患者安全",
+        "身份核对",
+        "手术安全"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-23",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某患者术后 24 小时引流液量：白班 150 mL、小夜班 120 mL、大夜班 80 mL；尿量：白班 600 mL、小夜班 500 mL、大夜班 400 mL；24 小时入量 2000 mL。请计算：\n（1）24 小时引流液总量是多少毫升？\n（2）24 小时尿量是多少毫升？\n（3）按题干所列项目，总出量（引流液＋尿量）是多少毫升？总出量与入量的差值是多少？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 引流液总量＝150＋120＋80＝350（mL）。\n(2) 24 小时尿量＝600＋500＋400＝1500（mL）。\n(3) 总出量＝350＋1500＝1850（mL）；入量与总出量的差值＝2000－1850＝150（mL），即按题干所列项目，总出量比入量少 150 mL。\n评分要点：第(1)问列式正确、结果 350 mL，得 3 分；第(2)问列式正确、结果 1500 mL，得 3 分；第(3)问总出量 1850 mL 得 2 分，差值 150 mL 得 2 分，共 4 分。结果须带单位，计算过程完整；意思相近即可，合计 10 分。",
+      "explanation": "本题考查外科护士对术后引流液和尿量的记录与计算。按班次分别求和得到引流液总量和尿量，再相加得到题干范围内的总出量，最后与入量比较求出差值。记录时应注明统计项目，题干未计入其他出量和不可测量的失水，不能据此直接判断整体液体平衡。常见错误是漏加班次、把引流液和尿量混淆，或丢失单位。",
+      "tags": [
+        "外科护士",
+        "出入液量",
+        "引流液",
+        "数据计算"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-surgical-24",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某外科病区对术后患者开展疼痛管理专项检查，发现疼痛评估记录不完整、部分患者对镇痛效果不满意。护士长组织质量改进。请回答：\n（1）可从哪些方面分析原因？（至少写出三点）\n（2）可采取哪些改进措施？（至少写出四点）\n（3）可用哪些指标评价改进效果？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 原因分析：① 护士对疼痛评估重视不够、主动评估意识不足，或担心镇痛药不良反应；② 评估工具和记录流程不统一，交接班不关注疼痛；③ 患者对疼痛表达不足，担心“忍痛是应该的”或担心成瘾；④ 医护沟通协作不畅，镇痛措施落实和复评不到位；⑤ 培训不足、健康教育不到位、质量督查缺乏。\n(2) 改进措施：① 开展疼痛管理培训，提高护士评估和观察能力；② 统一疼痛评估工具、评估时机和记录要求，术后常规评估并动态复评；③ 主动询问患者疼痛，倾听主诉，结合表情、体位等综合评估；④ 遵医嘱落实镇痛措施，观察效果和不良反应，做好记录和交接；⑤ 开展患者及家属宣教，鼓励表达疼痛，说明镇痛的意义和常见误区；⑥ 加强医护协作和质量督查，定期分析反馈。\n(3) 评价指标：疼痛评估率、疼痛记录完整率、疼痛评估及时率和复评率、中重度疼痛干预及时率、患者疼痛控制满意率、患者疼痛知识知晓率、镇痛相关不良反应观察记录率等。\n评分要点：第(1)问答出至少三点，每点 1 分，共 3 分；第(2)问答出至少四点，每点 1 分，共 4 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，原因、措施和指标应相互对应，合计 10 分。",
+      "explanation": "本题考查外科护士参与术后疼痛管理质量改进的能力。疼痛评估记录不完整、镇痛效果不满意，往往与护士主动评估意识、评估工具和记录流程、患者认知、医护协作及培训督查等多方面因素有关；改进应统一工具和流程、强化主动评估与复评、加强宣教和团队协作，并用评估率、记录完整率和满意率等指标评价。常见错误是把问题归结为患者“怕痛”或只增加镇痛药，忽视评估、记录和复评环节。",
+      "tags": [
+        "外科护士",
+        "疼痛管理",
+        "质量改进",
+        "术后护理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "pointId": "job-nurse-surgical",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "手术前患者按规定禁食、禁水，其主要目的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "防止麻醉或手术过程中呕吐、误吸"
+        },
+        {
+          "id": "B",
+          "text": "减轻患者术前的饥饿感"
+        },
+        {
+          "id": "C",
+          "text": "便于手术野皮肤消毒"
+        },
+        {
+          "id": "D",
+          "text": "预防术后切口感染"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。麻醉后患者的吞咽、咳嗽等保护性反射减弱，胃内容物反流时容易误吸入气道，引起窒息或吸入性肺炎。术前按规定禁食、禁水，主要是使胃排空，防止麻醉或手术过程中发生呕吐和误吸。B 与禁食目的相反；C 皮肤消毒依靠术前皮肤准备，与禁食无关；D 预防切口感染主要依靠无菌操作、皮肤准备和合理使用抗菌药物等，不是禁食的直接目的。",
+      "tags": [
+        "围手术期",
+        "术前准备",
+        "禁食禁水"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-01",
+      "chapterNo": 1,
+      "topic": "围手术期护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者行腹部手术后返回病房，麻醉尚未完全清醒。此时护士应为其安置的体位是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "半坐卧位"
+        },
+        {
+          "id": "B",
+          "text": "去枕仰卧位，头偏向一侧"
+        },
+        {
+          "id": "C",
+          "text": "头低足高位"
+        },
+        {
+          "id": "D",
+          "text": "俯卧位"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。全麻未清醒的患者保护性反射尚未恢复，应取去枕仰卧位，头偏向一侧，以防止呕吐物误吸和舌后坠，保持呼吸道通畅；待患者完全清醒、血压平稳后，再根据手术部位和病情调整体位。A 半坐卧位多用于清醒后的腹部手术后患者，有利于引流和减轻腹壁张力，但麻醉未清醒时不适用；C 头低足高位不能防止误吸，还可能增加颅内压等；D 俯卧位不利于观察病情和保持气道通畅。",
+      "tags": [
+        "围手术期",
+        "术后体位",
+        "麻醉恢复"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-01",
+      "chapterNo": 1,
+      "topic": "围手术期护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，60岁，拟行腹部手术。请回答：\n（1）术前护理应做好哪些准备？\n（2）术后麻醉清醒前和清醒后，护士应重点观察什么？\n（3）为预防术后肺部感染、下肢深静脉血栓和压力性损伤，可采取哪些护理措施？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）术前准备：①评估患者身体状况、心理状态、过敏史和手术耐受性，做好心理护理，向患者及家属说明术前准备的目的和配合方法；②指导患者练习深呼吸、有效咳嗽、床上翻身和床上排便，术前戒烟；③按医嘱做好胃肠道准备（禁食、禁水）和皮肤准备，注意清洁、避免损伤皮肤，必要时按医嘱备血、做药物过敏试验；④取下义齿、眼镜、首饰、手表等，妥善保管贵重物品；⑤核对患者身份、手术部位、手术方式和术前准备情况；⑥按医嘱执行术前用药，观察用药反应；⑦保证充足睡眠，注意保暖，预防感冒；⑧按医嘱完成其他术前准备。\n（2）术后观察：①麻醉未清醒时重点观察意识、呼吸、面色、口唇颜色、血氧饱和度，保持呼吸道通畅，防止呕吐物误吸；②清醒后监测体温、脉搏、呼吸、血压，观察切口敷料有无渗血渗液；③观察引流管是否通畅，引流液的颜色、性状和量；④观察有无恶心、呕吐、腹胀、腹痛、排气排便情况；⑤评估疼痛程度；⑥观察尿量、末梢循环和有无出血征象。\n（3）并发症预防：①肺部感染：鼓励患者深吸气、有效咳嗽和咳痰，翻身拍背，早期下床活动（遵医嘱），保持病室空气清新，注意保暖；②下肢深静脉血栓：鼓励早期活动，做踝泵运动和下肢主动、被动活动，避免久坐久卧，多饮水，观察下肢有无肿胀、疼痛、皮温改变；③压力性损伤：定时翻身，保持床单位平整、干燥，骨突部位减压，保持皮肤清洁干燥，加强营养。\n评分要点：第（1）问答出心理护理、术前练习深呼吸和床上排便、戒烟、胃肠道和皮肤准备中的 3 点得 2 分；第（2）问答出麻醉未清醒时保持呼吸道通畅、观察生命体征、引流和切口中的 3 点得 2 分；第（3）问答出 3 类并发症各 1 点措施得 2 分，意思相近即可。",
+      "explanation": "本题考查围手术期护理。术前准备的核心是评估患者、做好心理护理、训练呼吸和咳痰、戒烟、按医嘱完成胃肠道和皮肤准备并核对身份。术后麻醉未清醒时，重点防误吸和舌后坠；清醒后要监测生命体征、切口、引流、疼痛和排泄情况。预防术后并发症需要早期活动、有效咳嗽、翻身减压和观察下肢循环。常见错误是麻醉未清醒就给患者垫高枕头、术后因怕疼而不咳嗽不活动、以及忽视引流液和下肢肿胀的观察。",
+      "tags": [
+        "围手术期",
+        "术前准备",
+        "术后观察",
+        "并发症预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-01",
+      "chapterNo": 1,
+      "topic": "围手术期护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于围手术期护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术前应指导患者练习深呼吸、有效咳嗽和床上排便，戒烟，并做好心理准备"
+        },
+        {
+          "id": "B",
+          "text": "术后应观察切口敷料有无渗血渗液，保持引流管通畅，观察并记录引流液的颜色、性状和量"
+        },
+        {
+          "id": "C",
+          "text": "术后疼痛时应尽量忍耐，避免采取任何镇痛措施"
+        },
+        {
+          "id": "D",
+          "text": "术后患者应绝对卧床，尽量不下床活动，以促进切口愈合"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。术前训练深呼吸、有效咳嗽和床上排便，有助于术后肺扩张、排痰和适应床上排泄；戒烟可减少呼吸道分泌物和术后肺部并发症，心理准备有助于患者配合，A 正确；术后观察切口敷料和引流情况，保持引流管通畅并记录引流液，是早期发现出血、感染和吻合口漏等并发症的重要措施，B 正确。C 错误：术后疼痛应进行评估和处理，可采取体位调整、放松等非药物措施，并遵医嘱镇痛，过度忍痛会影响休息、咳嗽和活动；D 错误：术后应在病情允许和医生指导下早期下床活动，以促进胃肠功能恢复、预防血栓和肺部并发症，长期绝对卧床反而增加风险。",
+      "tags": [
+        "围手术期",
+        "术前指导",
+        "术后护理",
+        "疼痛管理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-01",
+      "chapterNo": 1,
+      "topic": "围手术期护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "破伤风患者应安置在（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "普通病房，与术后患者同住"
+        },
+        {
+          "id": "B",
+          "text": "阳光充足、人员较多的病房"
+        },
+        {
+          "id": "C",
+          "text": "安静、避光、隔离的病室，减少声光刺激"
+        },
+        {
+          "id": "D",
+          "text": "走廊加床，便于随时观察"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。破伤风患者对声、光、触碰等刺激敏感，轻微刺激即可诱发肌肉痉挛和抽搐，因此应安置在安静、避光、隔离的病室，减少探视和声光刺激，护理操作尽量集中进行，并注意保持呼吸道通畅。A 普通病房人员多、刺激多，且不利于隔离；B 阳光和人员活动会形成较强刺激；D 走廊环境嘈杂、无法隔离和避光，均不恰当。",
+      "tags": [
+        "外科感染",
+        "破伤风",
+        "病室环境"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-02",
+      "chapterNo": 2,
+      "topic": "外科感染与损伤护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者跌倒后手部皮肤擦伤，伤口有少量渗血和泥土污染。现场处理正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即在伤口上涂抹牙膏或酱油"
+        },
+        {
+          "id": "B",
+          "text": "用嘴吸吮伤口以清除污物"
+        },
+        {
+          "id": "C",
+          "text": "用未消毒的毛巾紧紧包裹伤口即可"
+        },
+        {
+          "id": "D",
+          "text": "先用清洁流动水或生理盐水冲洗去除污物，再用无菌敷料覆盖，并尽快就医评估"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。皮肤擦伤后应先用清洁流动水或生理盐水冲洗伤口，去除泥土和异物，减少污染，再用无菌敷料覆盖保护，并尽快就医评估是否需要进一步清创、预防破伤风或抗感染处理。A 错误：牙膏、酱油等不是无菌物品，会污染伤口、刺激组织；B 错误：用嘴吸吮伤口可把口腔细菌带入伤口并增加感染风险；C 错误：未消毒的毛巾可能携带病原体，紧包也不利于观察和清洁。",
+      "tags": [
+        "损伤护理",
+        "擦伤",
+        "伤口处理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-02",
+      "chapterNo": 2,
+      "topic": "外科感染与损伤护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，30岁，足底被生锈铁钉刺伤，伤口较深，来院就诊。请回答：\n（1）护士应如何协助处理伤口并配合破伤风预防？\n（2）伤口护理和病情观察应注意什么？\n（3）应对患者进行哪些健康指导？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）初步处理与破伤风预防：①评估伤口情况、受伤时间和污染程度，核对患者破伤风疫苗接种史和过敏史；②协助医生进行伤口处理，如清洗、清创、引流等，严格按无菌技术操作，配合留取必要标本；③遵医嘱进行破伤风预防处置，严格执行查对、过敏试验和观察要求；④向患者说明破伤风预防的重要性，告知接种后可能出现的反应和注意事项。\n（2）伤口护理与观察：①保持伤口清洁、干燥，按医嘱定期换药，观察伤口有无红肿、热痛、渗出、化脓、异味；②观察有无发热、寒战、乏力等全身感染表现；③观察有无张口困难、咀嚼无力、颈项强直、肌肉痉挛等破伤风早期表现，发现异常立即报告；④抬高患肢，减少活动，促进静脉回流，减轻肿胀；⑤遵医嘱使用抗感染药物，观察疗效和不良反应。\n（3）健康指导：①受伤后及时正确处理伤口并就医，不自行用泥土、香灰等敷伤口，不忽视较深、污染的伤口；②保持伤口清洁干燥，按时换药，不随意抓挠、浸水；③注意休息，加强营养，戒烟限酒；④按医嘱完成后续预防接种和复诊；⑤出现伤口红肿加重、发热、张口困难、肌肉抽搐等情况立即就医；⑥劳动时注意防护，穿合适的鞋，避免赤足或穿拖鞋在工地等环境行走。\n评分要点：第（1）问答出评估伤口和预防接种史、协助医生处理伤口、遵医嘱破伤风预防中的 3 点得 2 分；第（2）问答出保持伤口清洁干燥、观察局部感染、观察全身及破伤风早期表现中的 3 点得 2 分；第（3）问答出及时就医、保持伤口清洁、按时复诊、出现异常及时就医中的 2 点得 2 分，意思相近即可。",
+      "explanation": "本题考查污染伤口的护理和破伤风预防。生锈铁钉刺伤伤口深而窄，容易形成厌氧环境，存在破伤风感染风险，应重视伤口处理和破伤风预防，具体处置遵医嘱。护理中要观察局部红肿热痛、渗出和全身发热，还要警惕张口困难、颈项强直、肌肉痉挛等破伤风早期表现。健康指导强调及时就医、正确处理伤口、不随意敷撒泥土香灰、按时换药和复诊。常见错误是认为伤口小不必处理、用嘴吸伤口、以及忽视破伤风预防和早期症状观察。",
+      "tags": [
+        "外科感染",
+        "破伤风",
+        "损伤护理",
+        "健康指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-02",
+      "chapterNo": 2,
+      "topic": "外科感染与损伤护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于外科感染与损伤护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "局部感染患者可抬高患肢、适当休息，观察局部红、肿、热、痛的范围及有无发热等全身表现"
+        },
+        {
+          "id": "B",
+          "text": "伤口出现脓性分泌物、红肿加重、发热时，可自行挤压排脓并继续观察"
+        },
+        {
+          "id": "C",
+          "text": "破伤风患者的病室应保持安静、避光，护理操作尽量集中，减少声光刺激"
+        },
+        {
+          "id": "D",
+          "text": "护理开放性损伤患者时，应执行标准预防，规范处理污染敷料和锐器，做好手卫生"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。局部感染时抬高患肢、适当休息有助于减轻肿胀和疼痛，观察红肿热痛范围及全身表现可判断病情变化，A 正确；破伤风患者对声光刺激敏感，安静、避光、集中操作可减少抽搐诱发，C 正确；接触开放性伤口和污染敷料时应执行标准预防，正确使用防护用品、规范处理医疗废物并做好手卫生，D 正确。B 错误：伤口化脓、红肿加重伴发热提示感染加重，不能自行挤压排脓，以免感染扩散或引起菌血症，应及时报告医生处理。",
+      "tags": [
+        "外科感染",
+        "损伤护理",
+        "标准预防",
+        "感染观察"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-02",
+      "chapterNo": 2,
+      "topic": "外科感染与损伤护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "腹股沟疝修补术后，为防止疝复发，护士应指导患者（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "术后尽早进行剧烈运动和重体力劳动"
+        },
+        {
+          "id": "B",
+          "text": "避免用力咳嗽、便秘和提重物，保持大便通畅"
+        },
+        {
+          "id": "C",
+          "text": "术后多进食产气食物，促进肠道排气"
+        },
+        {
+          "id": "D",
+          "text": "术后长期卧床不动，避免任何活动"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。腹内压增高是腹外疝复发的重要因素，术后应指导患者避免用力咳嗽、打喷嚏、便秘、提重物和剧烈运动，保持大便通畅，咳嗽时用手轻压切口部位，遵医嘱循序渐进地恢复活动。A 剧烈运动和重体力劳动会增加腹内压，不利于修补部位愈合；C 产气食物易引起腹胀，增加腹内压；D 长期卧床不动增加血栓、肺部感染等风险，也不利于恢复。",
+      "tags": [
+        "普外科",
+        "腹股沟疝",
+        "术后指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-03",
+      "chapterNo": 3,
+      "topic": "普外科疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者，男，25岁，起初感脐周疼痛，数小时后腹痛转移并固定于右下腹，伴恶心、呕吐、发热。护士考虑最可能的疾病是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "急性阑尾炎"
+        },
+        {
+          "id": "B",
+          "text": "急性胃炎"
+        },
+        {
+          "id": "C",
+          "text": "急性胆囊炎"
+        },
+        {
+          "id": "D",
+          "text": "急性胰腺炎"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。转移性右下腹痛是急性阑尾炎的典型表现：疼痛起初多位于上腹部或脐周，数小时后转移并固定于右下腹，常伴恶心、呕吐、发热，查体可有右下腹压痛、反跳痛和肌紧张。B 急性胃炎多表现为上腹部疼痛、恶心呕吐，无转移性右下腹痛；C 急性胆囊炎疼痛多位于右上腹，可向右肩背部放射，常在进食油腻后发作；D 急性胰腺炎多表现为上腹部持续性剧痛，可向腰背部放射，常伴恶心呕吐，均不符合题干特点。",
+      "tags": [
+        "普外科",
+        "急性阑尾炎",
+        "转移性右下腹痛"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-03",
+      "chapterNo": 3,
+      "topic": "普外科疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，40岁，因急性阑尾炎行阑尾切除术，术后返回病房。请回答：\n（1）术后体位与活动应如何指导？\n（2）术后饮食应如何恢复？\n（3）术后应重点观察哪些病情变化？请写出至少 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）体位与活动：①麻醉未清醒时取去枕仰卧位、头偏向一侧，防止误吸；②麻醉清醒、血压平稳后，一般可取半卧位，有利于腹腔引流、减轻腹壁张力和疼痛；③鼓励患者早期下床活动，一般术后尽早开始床边活动，逐渐增加活动量，以促进肠蠕动恢复、预防肠粘连和下肢静脉血栓，具体时间遵医嘱；④活动时注意保护切口，避免剧烈活动，如有头晕、心慌、切口疼痛明显应暂停并报告。\n（2）饮食恢复：①术后初期按医嘱禁食，待肠蠕动恢复、肛门排气后开始进食；②从少量流质（如米汤）开始，逐渐过渡到半流质、软食和普食；③少量多餐，选择清淡、易消化、富含营养的食物；④避免过早进食牛奶、豆浆、甜食等易产气食物，避免油腻、辛辣刺激和生冷食物；⑤观察进食后有无腹胀、腹痛、恶心、呕吐等不适。\n（3）病情观察（答出任意 3 点即可）：①体温、脉搏、呼吸、血压；②腹痛的部位、性质和程度，有无右下腹压痛、反跳痛、肌紧张；③切口敷料有无渗血、渗液、红肿、疼痛，有无切口感染；④有无引流管及其是否通畅，引流液的颜色、性状和量；⑤有无恶心、呕吐、腹胀、排气排便恢复情况；⑥有无发热、寒战、乏力等全身感染表现；⑦有无肠梗阻、腹腔脓肿等并发症表现。\n评分要点：第（1）问答出半卧位、早期下床活动及注意事项得 2 分；第（2）问答出禁食、排气后进食、从流质逐步过渡、少量多餐中的 3 点得 2 分；第（3）问答出 3 个观察要点得 2 分，意思相近即可。",
+      "explanation": "本题考查阑尾切除术后的护理。术后麻醉清醒、血压平稳后取半卧位，可减轻腹壁张力、利于引流；早期下床活动能促进肠蠕动恢复，预防肠粘连。饮食需待肠蠕动恢复、肛门排气后从流质逐步过渡，避免过早进食产气食物。观察重点包括生命体征、腹痛和腹膜刺激征、切口、引流、胃肠道功能和感染征象。常见错误是术后长期平卧不动、未排气就进食、以及忽视切口和腹痛变化的观察。",
+      "tags": [
+        "普外科",
+        "阑尾切除术",
+        "术后护理",
+        "饮食护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-03",
+      "chapterNo": 3,
+      "topic": "普外科疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于普外科疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "腹股沟疝术后患者应尽早搬抬重物，以锻炼腹肌"
+        },
+        {
+          "id": "B",
+          "text": "急性阑尾炎患者应暂禁食、卧床休息，密切观察腹痛部位、性质和体温等变化，未明确诊断前不擅自使用镇痛药"
+        },
+        {
+          "id": "C",
+          "text": "胆囊炎、胆石症患者宜低脂饮食，避免暴饮暴食，观察腹痛、发热和黄疸等情况"
+        },
+        {
+          "id": "D",
+          "text": "肠梗阻患者可随意进食产气食物并大量饮水，以促进肠蠕动"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。急性阑尾炎患者应暂禁食、卧床休息，观察腹痛和全身情况，未明确诊断前不擅自使用镇痛药，以免掩盖病情，B 正确；胆囊炎、胆石症患者低脂饮食、避免暴饮暴食可减少胆囊收缩和疼痛发作，同时应观察腹痛、发热、黄疸等，C 正确。A 错误：腹股沟疝术后早期搬抬重物会增加腹内压，不利于修补愈合，甚至导致复发；D 错误：肠梗阻患者应禁食、胃肠减压，不能随意进食产气食物或大量饮水，以免加重腹胀和梗阻。",
+      "tags": [
+        "普外科",
+        "阑尾炎",
+        "胆囊炎",
+        "肠梗阻"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-03",
+      "chapterNo": 3,
+      "topic": "普外科疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "骨折的专有体征是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "疼痛"
+        },
+        {
+          "id": "B",
+          "text": "肿胀"
+        },
+        {
+          "id": "C",
+          "text": "功能障碍"
+        },
+        {
+          "id": "D",
+          "text": "畸形、反常活动、骨擦音或骨擦感"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。骨折的专有体征包括畸形、反常活动、骨擦音或骨擦感，出现其中一项即可诊断为骨折，但检查时动作应轻柔，避免加重损伤。A 疼痛、B 肿胀、C 功能障碍是骨折的常见表现，但并非骨折所特有，软组织损伤等也可出现，因此不属于专有体征。",
+      "tags": [
+        "骨科",
+        "骨折",
+        "专有体征"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-04",
+      "chapterNo": 4,
+      "topic": "骨科疾病与牵引护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者行下肢牵引治疗，主诉患肢疼痛、麻木，护士观察到足趾发绀、皮温下降。首先应考虑（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "牵引针眼感染"
+        },
+        {
+          "id": "B",
+          "text": "低钙血症"
+        },
+        {
+          "id": "C",
+          "text": "血液循环障碍"
+        },
+        {
+          "id": "D",
+          "text": "肌肉萎缩"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。牵引患者出现患肢疼痛、麻木，足趾发绀、皮温下降，提示可能存在牵引带过紧、体位不当、石膏或敷料压迫等导致的血液循环障碍，应立即报告医生，协助检查牵引装置和肢体受压情况，并观察末梢血运、感觉和运动。A 牵引针眼感染主要表现为针眼红肿、渗液、发热等；B 低钙血症多表现为口周或手足麻木、抽搐等；D 肌肉萎缩是长期制动后的慢性改变，均不符合题干表现。",
+      "tags": [
+        "骨科",
+        "牵引护理",
+        "血液循环观察"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-04",
+      "chapterNo": 4,
+      "topic": "骨科疾病与牵引护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，35岁，因股骨干骨折行持续骨牵引。请回答：\n（1）牵引护理应注意哪些要点，以保证牵引有效？\n（2）应如何观察患肢血液循环和神经功能？\n（3）为预防压力性损伤、坠积性肺炎、下肢深静脉血栓和关节僵硬，可采取哪些护理措施？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）牵引护理要点：①保持牵引有效：牵引锤悬空，不触地、不靠床，牵引绳与患肢长轴方向一致，牵引重量遵医嘱，不可随意增减或放松；②保持正确体位，抬高床尾或患肢（按牵引要求），使反牵引力有效，患者不可随意改变体位或坐起；③观察牵引针眼有无渗血、渗液、红肿、疼痛，保持局部清洁干燥，按无菌操作和医嘱进行护理，防止感染；④保持牵引带、夹板、足部托板等装置位置正确，避免压迫皮肤和神经；⑤经常检查牵引装置是否松动、绳索是否滑脱，发现异常及时报告并处理；⑥做好生活护理，满足患者进食、排泄、清洁等需要，注意保暖。\n（2）观察血液循环和神经功能：①观察患肢远端皮肤颜色、温度、肿胀程度、毛细血管充盈时间；②触摸足背动脉搏动；③询问有无疼痛、麻木、针刺感、感觉减退；④观察足趾活动、踝关节和足趾屈伸运动；⑤若出现肢体剧痛、麻木加重、皮肤苍白或发绀、皮温下降、动脉搏动减弱、活动障碍，应立即报告医生并协助处理；⑥注意与健侧对比。\n（3）并发症预防：①压力性损伤：定时翻身（在保持牵引有效的前提下），使用减压垫，保持床单位平整干燥，观察骶尾部、足跟等受压部位皮肤；②坠积性肺炎：鼓励患者深呼吸、有效咳嗽和咳痰，协助翻身拍背，保持病室空气清新，注意保暖，多饮水；③下肢深静脉血栓：指导患肢肌肉等长收缩和踝泵运动（遵医嘱），协助健侧肢体活动和被动活动，多饮水，避免久坐久卧，观察下肢有无肿胀、疼痛、皮温升高；④关节僵硬和肌肉萎缩：在医生指导下尽早进行功能锻炼，早期以肌肉等长收缩为主，逐渐增加关节活动范围和负重训练，循序渐进，避免暴力被动活动；⑤其他：预防便秘、泌尿系感染，加强营养，做好心理护理。\n评分要点：第（1）问答出牵引锤悬空、重量遵医嘱、牵引绳方向正确、针眼护理中的 3 点得 2 分；第（2）问答出观察皮温、颜色、动脉搏动、感觉和运动中的 3 点得 2 分；第（3）问答出四类并发症各 1 点措施得 2 分，意思相近即可。",
+      "explanation": "本题考查骨牵引的护理。有效牵引依赖于牵引锤悬空、牵引绳方向正确、重量遵医嘱且不随意改变，同时保持正确体位和反牵引力。患肢血运和神经功能观察是重点，出现疼痛、麻木、发绀、皮温下降等要警惕血液循环障碍或神经受压，及时报告。长期卧床牵引患者易发生压力性损伤、肺部感染、深静脉血栓、关节僵硬和肌肉萎缩，应有针对性地翻身减压、鼓励呼吸咳嗽、做肌肉收缩和踝泵运动、尽早功能锻炼。常见错误是随意放松牵引或增减重量、忽视足趾血运观察、以及因怕疼痛而完全不活动患肢。",
+      "tags": [
+        "骨科",
+        "骨牵引",
+        "牵引护理",
+        "并发症预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-04",
+      "chapterNo": 4,
+      "topic": "骨科疾病与牵引护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于骨科疾病与牵引护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "骨折患者复位固定后应长期绝对卧床休息，避免任何功能锻炼"
+        },
+        {
+          "id": "B",
+          "text": "搬运疑似脊柱骨折的伤员时，应保持头、颈、躯干和下肢在同一轴线上，使用硬板担架，避免脊柱扭转"
+        },
+        {
+          "id": "C",
+          "text": "石膏固定患者应观察肢体远端颜色、温度、感觉和肿胀情况，若出现剧痛、麻木、发绀等应及时报告"
+        },
+        {
+          "id": "D",
+          "text": "牵引期间应保持牵引锤悬空、牵引绳与肢体长轴方向一致，不可随意增减牵引重量"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。搬运脊柱骨折伤员时应保持脊柱轴线稳定、使用硬板担架，防止脊髓损伤加重，B 正确；石膏固定后应观察肢体远端血运和神经功能，出现剧痛、麻木、发绀、皮温下降等可能提示石膏过紧或血液循环障碍，应及时报告，C 正确；牵引锤悬空、牵引绳与肢体长轴一致、重量遵医嘱不随意增减，是保证牵引有效的要点，D 正确。A 错误：骨折复位固定后应在医生指导下尽早进行功能锻炼，长期绝对卧床会导致肌肉萎缩、关节僵硬、深静脉血栓等并发症，不是正确处理。",
+      "tags": [
+        "骨科",
+        "骨折",
+        "石膏固定",
+        "牵引护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-04",
+      "chapterNo": 4,
+      "topic": "骨科疾病与牵引护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "留置导尿管的患者，集尿袋应放置在（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "低于膀胱水平的位置，避免尿液逆流"
+        },
+        {
+          "id": "B",
+          "text": "高于膀胱水平的位置，便于观察尿液"
+        },
+        {
+          "id": "C",
+          "text": "患者胸前，方便随时查看"
+        },
+        {
+          "id": "D",
+          "text": "与膀胱同一水平即可，位置不限"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。留置导尿时，集尿袋应始终低于膀胱水平，防止尿液因重力逆流回膀胱和输尿管，减少逆行感染风险；搬运患者时应先夹闭引流管、妥善固定集尿袋，避免高于膀胱。B、C 将集尿袋置于高于膀胱的位置，会增加尿液逆流和感染风险；D 位置不限也不正确，引流袋应保持低于膀胱并避免受压、扭曲。",
+      "tags": [
+        "泌尿外科",
+        "留置导尿",
+        "集尿袋"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-05",
+      "chapterNo": 5,
+      "topic": "泌尿外科护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士对泌尿系结石患者进行健康指导，下列正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "尽量少饮水，以减少排尿时的不适"
+        },
+        {
+          "id": "B",
+          "text": "长期卧床休息，避免任何活动"
+        },
+        {
+          "id": "C",
+          "text": "多吃高草酸、高嘌呤食物，促进结石排出"
+        },
+        {
+          "id": "D",
+          "text": "无禁忌证时保证充足饮水，适当运动，按结石成分调整饮食，并定期复查"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。泌尿系结石患者无禁忌证时宜保证充足饮水，增加尿量，有助于冲刷尿路、预防结石形成和复发；适当运动有助于结石排出和体质改善；同时应根据结石成分调整饮食（如草酸钙结石患者限制高草酸食物等），并定期复查。A 错误：饮水过少会浓缩尿液，促进结石形成；B 错误：长期卧床不利于结石排出，适当活动有益；C 错误：高草酸、高嘌呤食物可能促进相应成分结石形成，应限制而非多吃。",
+      "tags": [
+        "泌尿外科",
+        "泌尿系结石",
+        "健康指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-05",
+      "chapterNo": 5,
+      "topic": "泌尿外科护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，62岁，诊断为良性前列腺增生，表现为夜尿增多、排尿困难。请回答：\n（1）护士应重点观察哪些表现？\n（2）日常生活与排尿方面应给予哪些指导？\n（3）若患者发生急性尿潴留，应如何处理？如留置导尿管，应如何护理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）病情观察：①观察排尿次数、尿量、尿线粗细、排尿费力、尿滴沥、夜尿次数；②观察有无尿频、尿急、尿痛、血尿；③观察下腹部有无胀痛、膨隆，判断有无尿潴留；④观察有无发热、腰痛等泌尿系感染表现；⑤观察全身情况，如肾功能、血压、水肿、食欲等；⑥使用药物后观察排尿改善情况和不良反应，遵医嘱调整。\n（2）生活与排尿指导：①避免憋尿，有尿意及时排尿，睡前适当减少饮水，但白天应保证充足水分；②避免久坐、长时间骑车，适当活动；③注意保暖，避免受凉；④戒烟限酒，避免辛辣刺激性食物，保持大便通畅；⑤遵医嘱规律用药，不自行停药或加量；⑥保持会阴部清洁，预防感染；⑦定期复查，出现排尿困难加重、急性尿潴留、血尿、发热等及时就医。\n（3）急性尿潴留与留置导尿护理：①急性尿潴留时，应安慰患者，嘱其不要过度用力排尿，尽快通知医生，遵医嘱进行导尿等处理；②导尿时严格无菌操作，由医护人员按规范进行，首次放尿不宜过快过多（遵医嘱并按操作规范），避免引起膀胱内压骤降、血尿或虚脱；③留置导尿期间保持引流通畅，防止引流管受压、扭曲、折叠；④集尿袋始终低于膀胱水平，防止尿液逆流；⑤观察并记录尿量、颜色、性状，发现血尿、浑浊、絮状物等及时报告；⑥保持会阴部清洁，做好尿道口护理，按医嘱更换引流装置；⑦鼓励患者适当饮水（无禁忌时），预防感染和结石；⑧尽早评估拔管指征，按医嘱拔管，拔管后观察自主排尿情况；⑨长期留置导尿者按医嘱定期更换导尿管和集尿袋，预防感染。\n评分要点：第（1）问答出排尿困难、夜尿、血尿、下腹胀痛中的 3 点得 2 分；第（2）问答出避免憋尿、避免久坐受凉、戒烟限酒、会阴清洁中的 3 点得 2 分；第（3）问答出急性尿潴留及时报告医生、导尿护理、集尿袋低于膀胱、观察尿量颜色中的 3 点得 2 分，意思相近即可。",
+      "explanation": "本题考查前列腺增生的病情观察和生活指导，以及急性尿潴留、留置导尿的护理。前列腺增生患者主要表现为排尿困难、夜尿增多，严重时可发生急性尿潴留；应观察排尿情况、下腹胀痛和感染征象。日常指导包括不憋尿、避免久坐受凉、戒烟限酒、保持会阴清洁和规律用药。急性尿潴留时不可让患者过度用力排尿，应及时报告医生；留置导尿期间关键是保持引流通畅、集尿袋低于膀胱、观察尿量和尿色、预防感染。常见错误是让患者少喝水、憋尿、导尿后集尿袋高于膀胱以及忽视尿色和尿量观察。",
+      "tags": [
+        "泌尿外科",
+        "前列腺增生",
+        "尿潴留",
+        "留置导尿"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-05",
+      "chapterNo": 5,
+      "topic": "泌尿外科护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于泌尿外科护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "留置导尿管患者应保持引流通畅，集尿袋低于膀胱水平，避免尿液逆流，并观察尿量、尿色"
+        },
+        {
+          "id": "B",
+          "text": "泌尿系结石患者应尽量少饮水，以减少排尿刺激"
+        },
+        {
+          "id": "C",
+          "text": "肾绞痛发作时，应鼓励患者剧烈运动以促进结石排出"
+        },
+        {
+          "id": "D",
+          "text": "前列腺增生患者应避免憋尿、久坐、受凉、饮酒及辛辣刺激，注意观察排尿情况"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。留置导尿时保持引流通畅、集尿袋低于膀胱水平可防止尿液逆流和逆行感染，同时观察尿量、尿色有助于发现出血和感染，A 正确；前列腺增生患者憋尿、久坐、受凉、饮酒和辛辣刺激可加重排尿困难或诱发急性尿潴留，应避免并观察排尿情况，D 正确。B 错误：泌尿系结石患者无禁忌时应多饮水，少饮水会使尿液浓缩，促进结石形成；C 错误：肾绞痛发作时应卧床休息、遵医嘱解痉镇痛，剧烈运动不能缓解绞痛，反而可能加重不适。",
+      "tags": [
+        "泌尿外科",
+        "留置导尿",
+        "泌尿系结石",
+        "前列腺增生"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-05",
+      "chapterNo": 5,
+      "topic": "泌尿外科护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在交通事故现场发现一名伤员，急救人员首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即搬动伤员，送往医院"
+        },
+        {
+          "id": "B",
+          "text": "立即给伤员喂水"
+        },
+        {
+          "id": "C",
+          "text": "评估现场环境是否安全，做好自身防护后再接近伤员"
+        },
+        {
+          "id": "D",
+          "text": "不评估伤情，直接进行包扎"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。现场急救应遵循“先安全、后施救”的原则。急救人员首先要评估现场环境是否安全，如车辆是否熄火、有无二次事故风险、是否存在触电或火灾等危险，并做好自身防护，在确保安全的前提下再接近伤员、评估意识和呼吸循环、呼救并实施急救。A 错误：未评估伤情和现场安全就搬动，可能加重脊柱或骨折损伤；B 错误：伤员可能存在意识障碍或气道问题，喂水易导致误吸；D 错误：应先评估伤情，再有针对性地处理。",
+      "tags": [
+        "急救护理",
+        "现场评估",
+        "环境安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-06",
+      "chapterNo": 6,
+      "topic": "急危重症与急救护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者被热水烫伤前臂，局部皮肤红肿、疼痛，并出现水疱。现场处理正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即在创面上涂抹牙膏、酱油等"
+        },
+        {
+          "id": "B",
+          "text": "迅速脱离热源，用清洁流动冷水持续冲洗降温，保护创面、避免弄破水疱，覆盖清洁敷料并尽快就医"
+        },
+        {
+          "id": "C",
+          "text": "立即用冰块直接敷在创面上"
+        },
+        {
+          "id": "D",
+          "text": "立即用针头刺破水疱，再涂抹药膏"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。烫伤后应迅速脱离热源，用清洁流动冷水持续冲洗创面降温，减轻热力对组织的进一步损伤；不要弄破水疱，可用清洁敷料或干净布单覆盖创面，并尽快就医。A 错误：牙膏、酱油等会污染创面、影响医生判断，还可能增加感染风险；C 错误：冰块直接接触创面可造成冻伤并加重组织损伤，不宜使用；D 错误：自行刺破水疱容易引起感染，也不应随意涂药。",
+      "tags": [
+        "急救护理",
+        "烫伤",
+        "现场处理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-06",
+      "chapterNo": 6,
+      "topic": "急危重症与急救护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，40岁，工作时从高处坠落，意识清楚，右小腿开放性伤口出血较多，局部畸形，可见骨折端外露。请回答：\n（1）现场急救应遵循哪些原则？\n（2）针对出血、伤口和骨折，现场应如何处理？\n（3）搬运和转运途中应注意什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）现场急救原则：①先确认现场环境安全，做好自身防护，迅速呼叫急救电话；②评估伤员意识、呼吸、脉搏和出血情况，优先处理危及生命的问题；③先救命后治伤，先重后轻，先急后缓；④操作迅速、准确、轻柔，尽量减少搬动和二次损伤；⑤注意保暖，保护隐私，给予心理安慰。\n（2）出血、伤口和骨折处理：①出血：立即用清洁敷料或干净布料直接压迫伤口止血，必要时加压包扎；不要随意用泥土、香灰等敷伤口；如出血不止或为喷射状出血，应持续加压并尽快送医，必要时按急救规范使用止血带并记录时间；②伤口：伤口表面可见异物可轻轻清除，外露的骨折端不可回纳伤口内，不要随意探查伤口；用无菌或清洁敷料覆盖、包扎；③骨折：就地固定，可用夹板或硬物固定患肢，固定范围应超过骨折上下关节，固定前用软物衬垫，动作轻柔，不随意复位畸形；④尽早送医进行清创、止血、固定等进一步处理。\n（3）搬运和转运：①搬运前先固定骨折和脊柱，疑似脊柱损伤时保持头、颈、躯干和下肢在同一轴线上，使用硬板担架，避免扭曲、弯折；②搬运时动作协调、平稳，避免拖拽和颠簸；③转运途中保持呼吸道通畅，观察意识、呼吸、脉搏、血压、面色、伤口敷料有无渗血、患肢末梢循环；④注意保暖，配合急救人员做好进一步处理；⑤做好记录和交接，及时向接诊医院说明受伤经过和现场处理情况。\n评分要点：第（1）问答出环境安全、呼叫急救、先救命后治伤中的 3 点得 2 分；第（2）问答出直接压迫止血、覆盖伤口、就地固定、外露骨折端不回纳中的 3 点得 2 分；第（3）问答出脊柱轴线固定、硬板担架、转运观察中的 2 点得 2 分。",
+      "explanation": "本题考查高处坠落伤员的现场急救。现场急救首先要确保环境和自身安全，迅速呼救，按先救命后治伤、先重后轻的顺序处理。开放性伤口出血首选直接压迫止血，外露骨折端不能回纳，骨折应就地固定、不随意复位。高处坠落要警惕脊柱损伤，搬运时应保持轴线稳定、使用硬板担架。转运途中要持续观察生命体征、出血和末梢循环，做好保暖和交接。常见错误是只关注伤口而忽视环境和脊柱保护、强行复位畸形、用泥土香灰敷伤口以及搬运时扭曲身体。",
+      "tags": [
+        "急救护理",
+        "创伤",
+        "止血包扎",
+        "搬运"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-06",
+      "chapterNo": 6,
+      "topic": "急危重症与急救护理"
+    },
+    {
+      "id": "qb-v2-nurse-surgical-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于急危重症与急救护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发现有人突然倒地、呼之不应且无正常呼吸时，应立即将其扶起坐好并喂水"
+        },
+        {
+          "id": "B",
+          "text": "搬运疑似脊柱损伤的伤员时，可由两人分别抬头和抬脚，让伤员身体弯曲前行"
+        },
+        {
+          "id": "C",
+          "text": "休克患者应保持安静、注意保暖，取中凹卧位，并尽快呼救、配合急救处理"
+        },
+        {
+          "id": "D",
+          "text": "转运途中应保持伤员呼吸道通畅，持续观察意识、呼吸、脉搏、血压和伤口情况，并做好记录与交接"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。休克患者应保持安静、注意保暖，取中凹卧位（头胸部适当抬高、下肢抬高），以增加回心血量、保证重要脏器供血，同时尽快呼救并配合医生急救，C 正确；转运途中保持呼吸道通畅、持续观察生命体征和伤口、做好记录与交接，是保证转运安全的重要措施，D 正确。A 错误：突然倒地、无意识且无正常呼吸提示心搏骤停可能，应立即呼救、开始心肺复苏，不能扶起坐好或喂水；B 错误：疑似脊柱损伤者搬运时应保持头、颈、躯干和下肢在同一轴线上，使用硬板担架，两人抬头抬脚、身体弯曲会造成脊柱扭曲，可能加重脊髓损伤。",
+      "tags": [
+        "急救护理",
+        "休克",
+        "脊柱损伤",
+        "转运"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "pointId": "v2-nurse-surgical-06",
+      "chapterNo": 6,
+      "topic": "急危重症与急救护理"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "按照护理程序的步骤，护士为患者实施护理的第一项工作是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "护理评估"
+        },
+        {
+          "id": "B",
+          "text": "护理诊断"
+        },
+        {
+          "id": "C",
+          "text": "护理计划"
+        },
+        {
+          "id": "D",
+          "text": "护理评价"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。护理程序是以促进和恢复患者健康为目标、按系统化步骤进行整体护理的工作方法，依次包括护理评估、护理诊断、护理计划、护理实施和护理评价五个步骤。护士首先要收集患者的健康资料，才能作出护理诊断并制定计划，因此第一项工作是护理评估。B、C、D 分别是评估之后的环节，其中护理评价用于判断预期目标是否达到。",
+      "tags": [
+        "护理程序",
+        "护理评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者说：“我这两天晚上总睡不着，心里很担心明天的手术。”护士在护理记录中写下“患者主诉入睡困难、担心手术”。这些资料属于护理评估中的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客观资料"
+        },
+        {
+          "id": "B",
+          "text": "主观资料"
+        },
+        {
+          "id": "C",
+          "text": "护理诊断"
+        },
+        {
+          "id": "D",
+          "text": "护理目标"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。主观资料是患者本人对其健康状况、感受和需求的陈述，如疼痛、焦虑、入睡困难等，主要通过交谈获得；题干内容来自患者自述，属于主观资料。A 客观资料是护士通过观察、测量、体检等获得的资料，如体温、血压、切口渗血等；C 护理诊断是护士对收集到的资料进行分析后作出的专业判断，题干只是原始资料；D 护理目标是对预期结果的描述。C、D 均不是资料分类。",
+      "tags": [
+        "护理评估",
+        "主观资料",
+        "护理程序"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，52岁，因腹部不适入院，责任护士准备为其进行入院评估和首次护患沟通。请回答：\n（1）护理程序包括哪五个步骤？\n（2）护士与患者沟通时应遵循哪些基本原则或沟通技巧？请写出至少 3 点。\n（3）交谈中患者突然沉默、低头不语，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）护理程序包括护理评估、护理诊断、护理计划、护理实施和护理评价五个步骤。\n（2）沟通原则与技巧（答出任意 3 点即可）：①尊重患者，态度真诚，称呼恰当；②耐心倾听，不随意打断，适当点头或回应；③使用通俗易懂的语言，避免过多专业术语，语速适中；④表达同理心，理解患者的感受，不指责、不评判；⑤注意非语言沟通，如眼神、表情、姿态和适当距离；⑥保护患者隐私，涉及敏感信息时注意环境和保密；⑦必要时通过开放式提问引导患者表达，并核对信息、确认理解。\n（3）患者沉默时，护士可先保持安静并给予陪伴，不急于追问；观察患者的表情和情绪，用温和、开放式的话语鼓励其表达，如“您愿意说说现在的感受吗？”；若患者暂时不愿交谈，可告知会稍后再来，尊重其意愿，并将情况记录、交接。\n评分要点：第（1）问五个步骤齐全、顺序正确得 2 分；第（2）问答出 3 点合理原则或技巧，每点 1 分，共 3 分，意思相近即可；第（3）问答出尊重、陪伴、耐心沟通、不强迫等处理得 1 分。",
+      "explanation": "本题考查护理程序的基本步骤和护患沟通。护理程序是一个动态、循环、以患者为中心的过程，评估是起点，实施和评价过程中仍需不断收集资料；沟通既是评估收集资料的重要途径，也是建立信任关系的基础。答题时先准确写出五个步骤，再结合尊重、倾听、同理、通俗表达、隐私保护等沟通原则作答；面对沉默，应理解患者可能有顾虑或情绪，给予时间和陪伴，而不是追问或指责。常见失分点是步骤顺序写错、把护理诊断等同于医疗诊断、沟通原则只写“态度好”而缺少可操作做法。",
+      "tags": [
+        "护理程序",
+        "护患沟通",
+        "护理评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于护理程序与护患沟通，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "护理评估不仅在第一阶段进行，在实施护理和评价效果的过程中也需要不断收集和补充资料"
+        },
+        {
+          "id": "B",
+          "text": "与患者交谈时，护士应使用通俗易懂的语言，耐心倾听并适时回应"
+        },
+        {
+          "id": "C",
+          "text": "护理诊断是对患者所患疾病的医学诊断，必须由医生独立作出"
+        },
+        {
+          "id": "D",
+          "text": "为提高工作效率，护士可以在其他患者在场时讨论该患者的病情和隐私"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。护理评估是护理程序的起点，但患者的病情和需求会不断变化，护士在实施护理和评价过程中仍需持续收集资料，A 正确；护患沟通应使用患者能理解的语言，认真倾听并给予回应，以建立信任、准确获取信息，B 正确。C 错误：护理诊断是护士对患者健康问题及反应的判断，与医生作出的医疗诊断不同；D 错误：讨论患者病情应注意保护隐私，避免在无关人员或其他患者面前随意谈论。",
+      "tags": [
+        "护理程序",
+        "护患沟通",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "正常成人安静状态下，脉搏频率一般为每分钟（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "30～50 次"
+        },
+        {
+          "id": "B",
+          "text": "50～59 次"
+        },
+        {
+          "id": "C",
+          "text": "60～100 次"
+        },
+        {
+          "id": "D",
+          "text": "110～140 次"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。正常成人安静状态下脉搏频率为 60～100 次/分，平均约 70～80 次/分。A、B 均低于 60 次/分，属于脉搏过缓；D 高于 100 次/分，属于脉搏过速。测量脉搏时还应观察其节律和强弱，并注意运动、情绪、进食等因素对脉搏的影响。",
+      "tags": [
+        "生命体征",
+        "脉搏频率"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士为一位心房颤动患者测量生命体征时，发现同一时间内脉率少于心率。为准确测量心率和脉率，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只测量桡动脉脉搏 30 秒，将结果乘以 2 即可"
+        },
+        {
+          "id": "B",
+          "text": "先由一名护士测心率，再由另一名护士在不同时间测脉率"
+        },
+        {
+          "id": "C",
+          "text": "只记录心率，不必测量脉率"
+        },
+        {
+          "id": "D",
+          "text": "由两名护士同时测量，一人听心率、一人测脉搏，持续 1 分钟"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。脉率少于心率称为脉搏短绌，常见于心房颤动。测量时需由两名护士同时进行，一人用听诊器听心率，一人触诊脉搏，计时 1 分钟，分别记录心率和脉率，才能准确反映两者差异。A 错误：脉搏短绌时脉率不规整，不能只测 30 秒乘 2；B 错误：心率与脉率必须同时测量，先后或不同时间测量无法比较；C 错误：脉搏短绌患者必须同时记录心率和脉率。",
+      "tags": [
+        "生命体征",
+        "脉搏短绌",
+        "脉搏测量"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，60岁，刚入院。责任护士准备为其测量生命体征并进行入院健康评估。请回答：\n（1）测量生命体征前，护士应让患者处于什么状态？为什么？\n（2）测量腋下体温、脉搏和血压时，各应注意哪些要点？请至少写出 3 点。\n（3）若首次测得患者血压为 150/95 mmHg，患者无明显不适，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）测量前应让患者安静休息约 20～30 分钟，避免运动、进食、吸烟、饮咖啡或浓茶、情绪激动等；因为活动和情绪会使心率、呼吸加快、血压升高，影响测量结果的准确性。\n（2）测量要点（答出任意 3 点即可）：①腋下测温前应擦干腋窝汗液，将体温计水银端置于腋窝深处并让患者夹紧上臂，测量约 10 分钟；②测脉搏时以示指、中指、无名指指腹轻按桡动脉，计数 30 秒（异常者测 1 分钟），并注意脉搏的速率、节律和强弱；③测呼吸时可保持诊脉姿势，观察胸腹起伏，不特意告知患者，避免其有意改变呼吸；④测血压前应让患者安静休息，取坐位或卧位，使肱动脉与心脏处于同一水平；袖带平整缠绕，松紧以能插入一指为宜；⑤避免在患侧肢体、输液侧肢体测量血压，读数时视线与刻度保持水平。\n（3）首次测得血压 150/95 mmHg，应让患者安静休息后再次测量，核实测量方法和袖带位置是否正确，并询问既往血压情况、有无不适及服药情况；若复测仍高，应如实记录并及时报告医生，由医生评估处理；同时告知患者不要紧张、不要自行调整降压药，按医嘱规律测量和复诊。\n评分要点：第（1）问答出安静休息 20～30 分钟及原因得 1 分；第（2）问答出 3 点正确要点，每点 1 分，共 3 分，意思相近即可；第（3）问答出休息后复测、核实方法并报告医生得 2 分，擅自诊断或自行给药不得分。",
+      "explanation": "本题考查生命体征测量的准备、操作要点及异常血压的初步处理。体温、脉搏、呼吸、血压都容易受活动、情绪、进食、体位等因素影响，测量前应让患者充分休息；腋温要擦干腋窝并夹紧，脉搏异常时需测 1 分钟，测呼吸时避免患者察觉而改变呼吸，测血压时注意手臂位置、袖带松紧和避免患侧肢体。首次血压偏高不能直接诊断为高血压，也不能自行给药，应规范复测、核实并报告医生。常见错误是未让患者休息、血压袖带位置不当以及首次血压偏高就擅自处理。",
+      "tags": [
+        "生命体征",
+        "血压测量",
+        "体温测量",
+        "健康评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于生命体征测量与健康评估，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "患者刚进食过热饮品时，不宜立即测量口腔温度，应间隔一段时间后再测"
+        },
+        {
+          "id": "B",
+          "text": "患者刚做完剧烈运动，护士应立即测量脉搏，以节省时间"
+        },
+        {
+          "id": "C",
+          "text": "测量血压时，袖带应与心脏处于同一水平，松紧以能插入一指为宜"
+        },
+        {
+          "id": "D",
+          "text": "测量呼吸时，可保持诊脉姿势，不特意告知患者，避免其有意改变呼吸频率"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。进食冷热饮、吸烟等会影响口腔温度，应间隔约 30 分钟后再测，A 正确；测血压时肱动脉应与心脏同高，袖带松紧以能插入一指为宜，C 正确；测呼吸时保持诊脉姿势、不特意告知患者，可避免其因紧张或有意识地控制呼吸而影响结果，D 正确。B 错误：剧烈运动后应让患者安静休息约 20～30 分钟再测脉搏，否则脉搏和心率会偏快，不能反映安静状态下的真实数值。",
+      "tags": [
+        "生命体征",
+        "体温测量",
+        "血压测量",
+        "呼吸测量"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "进行无菌操作时，无菌物品一经取出，即使尚未使用，正确的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "放回原无菌容器内，以免浪费"
+        },
+        {
+          "id": "B",
+          "text": "不得再放回无菌容器内"
+        },
+        {
+          "id": "C",
+          "text": "用消毒液擦拭后放回"
+        },
+        {
+          "id": "D",
+          "text": "只要手未接触物品，即可放回"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。无菌物品一旦从容器中取出，即视为已离开无菌环境，即使未使用也不得再放回无菌容器内，以防污染容器内其余无菌物品。A、C、D 均试图将已取出的物品重新放回，违反无菌技术操作原则；取出的无菌物品如未使用，应按要求更换或按医疗废物处理。",
+      "tags": [
+        "无菌技术",
+        "无菌物品"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士为一位患者进行护理操作，预计可能接触到患者的血液、体液。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按标准预防要求，根据暴露风险选择手套、口罩、护目镜等防护用品，操作后规范处理用物并做好手卫生"
+        },
+        {
+          "id": "B",
+          "text": "只要患者外观看起来健康，就不需要采取任何防护措施"
+        },
+        {
+          "id": "C",
+          "text": "戴手套可以代替手卫生，脱手套后不必再洗手"
+        },
+        {
+          "id": "D",
+          "text": "为方便操作，可将使用过的针头直接放入病室生活垃圾桶"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。标准预防认为所有患者的血液、体液、分泌物、排泄物等均可能含有病原体，护士应根据操作中可能发生的暴露风险选择手套、口罩、护目镜或防护面屏等，操作后正确脱摘防护用品、处理用物并做好手卫生。B 错误：不能以“看起来健康”判断是否具有传染性；C 错误：戴手套不能代替手卫生，脱手套后仍应洗手或手消毒；D 错误：使用过的针头属于损伤性医疗废物，应放入利器盒，不能丢入生活垃圾桶。",
+      "tags": [
+        "标准预防",
+        "感染控制",
+        "职业防护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "护士小林准备为一位术后患者更换切口敷料，需要打开无菌包、取用无菌敷料，并处理换下的污染敷料。请回答：\n（1）无菌技术操作应遵循哪些基本原则？请写出至少 4 条。\n（2）操作前后应如何做好手卫生？\n（3）换下的污染敷料属于哪类医疗废物？应如何处置？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）无菌技术操作原则（答出任意 4 条即可）：①操作前做好准备，环境清洁、光线充足，操作者修剪指甲、洗手、戴口罩帽子，必要时穿隔离衣、戴无菌手套；②明确无菌区与非无菌区，无菌物品与非无菌物品分开放置，无菌物品须存放于清洁干燥处并在有效期内使用；③操作时手臂保持在腰部以上，不可跨越无菌区，身体不可接触无菌物品；④无菌物品一经取出不得再放回原容器，无菌巾、无菌包等被浸湿或疑有污染时应视为污染，停止使用并更换；⑤取用无菌物品应使用无菌持物钳，一套无菌物品仅供一位患者使用；⑥操作中若手套破损、物品被污染，应立即更换或重新处理；⑦操作结束后及时整理用物，按医疗废物分类处理，并做好手卫生。\n（2）操作前应洗手或手消毒；操作后、脱去手套后应再次洗手或手消毒，遵循规范的手卫生方法，注意指尖、指缝、拇指和腕部等部位。\n（3）污染敷料属于感染性医疗废物，应放入黄色医疗废物袋中，不得随意丢弃在生活垃圾中；袋口按要求封扎、标识清楚，由专人按医疗废物管理规定集中收集处理。\n评分要点：第（1）问答出 4 条正确原则，每条 1 分，共 4 分，意思相近即可；第（2）问答出操作前后及脱手套后手卫生得 1 分；第（3）问准确判断感染性医疗废物并答出黄色医疗废物袋、规范封扎处理得 1 分。",
+      "explanation": "本题考查无菌技术操作原则、手卫生和医疗废物处置。无菌技术的核心是防止微生物进入无菌区域：要分清无菌区与非无菌区、不跨越无菌区、不把取出的物品放回、疑有污染立即更换，并做到一人一用。手卫生是预防交叉感染最基本、最有效的措施，操作前后和脱手套后都不能省略。污染敷料属于感染性医疗废物，应使用黄色医疗废物袋规范收集。常见错误是认为“没使用就能放回”、戴手套后不洗手以及把污染敷料混入生活垃圾。",
+      "tags": [
+        "无菌技术",
+        "手卫生",
+        "医疗废物",
+        "消毒隔离"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于消毒隔离与感染控制，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用后的一次性针头应徒手回套针帽后再放入锐器盒"
+        },
+        {
+          "id": "B",
+          "text": "接触患者前后、接触患者血液体液后以及接触患者周围环境后，均应按要求做好手卫生"
+        },
+        {
+          "id": "C",
+          "text": "感染性医疗废物应放入黄色医疗废物袋，损伤性医疗废物应放入利器盒，不得混入生活垃圾"
+        },
+        {
+          "id": "D",
+          "text": "隔离患者使用过的被服可直接与普通患者被服一起清洗，无需预处理"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。手卫生是切断接触传播的重要措施，接触患者前后、接触血液体液后和接触患者周围环境后都应做好手卫生，B 正确；医疗废物应按类别收集，感染性废物放入黄色医疗废物袋，损伤性废物（如针头、玻璃安瓿）放入利器盒，C 正确。A 错误：使用后的针头禁止徒手回套针帽，应直接放入利器盒，以免发生针刺伤；D 错误：隔离患者使用过的被服应按医院感染管理规定单独收集、密闭转运，并按规范进行洗涤消毒处理，不能直接与普通患者被服混洗。",
+      "tags": [
+        "手卫生",
+        "医疗废物",
+        "消毒隔离",
+        "感染控制"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "给药操作中“操作前查、操作中查、操作后查，并对床号、姓名、药名、浓度、剂量、用法、时间进行核对”的制度，通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一查七对"
+        },
+        {
+          "id": "B",
+          "text": "二查七对"
+        },
+        {
+          "id": "C",
+          "text": "三查六对"
+        },
+        {
+          "id": "D",
+          "text": "三查七对"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。临床给药必须严格执行“三查七对”：操作前查、操作中查、操作后查；核对床号、姓名、药名、浓度、剂量、用法和时间。三查强调给药全过程的核对，七对强调核对的具体内容，缺一不可。A、B 的“一查”“二查”不完整；C 的“六对”遗漏了核对项目，均不正确。",
+      "tags": [
+        "给药技术",
+        "三查七对",
+        "用药安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士向患者讲解口服药物的服用时间，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对胃黏膜刺激性较强的药物宜在空腹时服用"
+        },
+        {
+          "id": "B",
+          "text": "口服药物均可用浓茶送服，以促进吸收"
+        },
+        {
+          "id": "C",
+          "text": "催眠药宜在睡前服用"
+        },
+        {
+          "id": "D",
+          "text": "所有口服药物都应在饭前服用"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。催眠药一般宜在睡前服用，以帮助入睡；具体服用时间仍应遵医嘱并参照药品说明书。A 错误：对胃黏膜刺激性较强的药物一般宜饭后服用，以减少对胃的刺激；B 错误：口服药一般用温开水送服，浓茶中的成分可能与药物结合而影响吸收；D 错误：不同药物的服用时间不同，不能一律饭前服用，应按医嘱和说明书执行。",
+      "tags": [
+        "给药技术",
+        "口服给药",
+        "用药指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "护士为一位新入院患者执行口服给药，并准备进行用药指导。请回答：\n（1）安全给药应遵循哪些基本原则？\n（2）发药前发现医嘱字迹不清、剂量或用法有疑问时，护士应如何处理？\n（3）发药时患者提出“这个药我以前吃了过敏”，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）安全给药原则：①按医嘱给药，不擅自更改药物、剂量、用法或停药；②严格执行查对制度，做到操作前、操作中、操作后查，核对床号、姓名、药名、浓度、剂量、用法和时间；③核对患者身份，至少使用两种身份标识（如姓名和住院号或腕带），并检查药品质量、有效期、包装是否完整、有无变质；④安全、正确地给药，掌握给药途径和方法，口服药指导患者用温开水送服，缓释片、肠溶片等一般应整片吞服，不可随意掰开或研碎；⑤给药后密切观察疗效和不良反应，发现异常及时报告并记录；⑥做好用药解释与健康教育，尊重患者知情权，保护隐私。\n（2）发现医嘱字迹不清或有疑问时，护士不得凭猜测执行，应暂停给药，及时向开具医嘱的医生核实，必要时与药师沟通，确认无误后再执行，并做好记录。\n（3）患者提出既往过敏史时，应立即暂停给药，再次核对医嘱和患者过敏史，报告医生和药师，由医生评估是否调整医嘱；在病历、腕带等处做好过敏标识和交接，并对患者进行宣教，不可自行换药或让患者“先试试”。\n评分要点：第（1）问答出 4 点原则，每点 1 分，共 4 分，意思相近即可；第（2）问答出暂停、核实、确认后执行得 1 分；第（3）问答出暂停给药、核对过敏史、报告医生并标识记录得 1 分。",
+      "explanation": "本题考查安全给药原则、疑问医嘱和过敏史的处理。给药安全的关键是按医嘱、严查对、核对身份、检查药品、正确给药和观察反应；对字迹不清或有疑问的医嘱，绝不能凭猜测执行，而应暂停并核实；患者主动提出过敏史时，应视为重要安全信息，立即暂停给药并报告，不应抱有侥幸心理让其“试服”。常见错误是只核对床号、凭记忆给药、发现疑问仍先执行以及忽视患者既往过敏史。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "查对制度",
+        "过敏史"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于给药核对、用药观察与过敏史询问，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，可将不同患者的药物放在同一个药杯内一起发放"
+        },
+        {
+          "id": "B",
+          "text": "发药前应核对患者身份，至少使用两种身份标识，如姓名和住院号"
+        },
+        {
+          "id": "C",
+          "text": "给药后应观察药物疗效和不良反应，出现异常及时报告并记录"
+        },
+        {
+          "id": "D",
+          "text": "对易发生过敏反应的药物，给药前应询问过敏史，并按医嘱做好相应准备"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。发药前使用姓名、住院号或腕带等至少两种身份标识核对，可避免给错患者，B 正确；给药后应观察疗效和不良反应，发现异常及时报告并记录，C 正确；对易致敏药物，给药前应详细询问过敏史，并按医嘱做好相应准备和观察，D 正确。A 错误：不同患者的药物必须分开摆放、分别核对和发放，混放容易导致给药错误和交叉污染。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "用药观察"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "为昏迷或全身麻醉尚未清醒的患者安置卧位时，为防止呕吐物误吸和舌后坠，一般应取（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "去枕仰卧位，头偏向一侧"
+        },
+        {
+          "id": "B",
+          "text": "半坐卧位"
+        },
+        {
+          "id": "C",
+          "text": "头低足高位"
+        },
+        {
+          "id": "D",
+          "text": "俯卧位"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。昏迷或全麻未清醒的患者吞咽和咳嗽反射减弱，去枕仰卧并将头偏向一侧，有利于口腔分泌物和呕吐物流出，防止误吸，同时避免舌后坠阻塞气道。B 半坐卧位适用于呼吸困难、腹部手术后等情况；C 头低足高位适用于某些特殊情况，不能常规用于昏迷患者；D 俯卧位不利于观察病情和保持呼吸道通畅，也不是昏迷患者的常规体位。",
+      "tags": [
+        "卧位",
+        "昏迷护理",
+        "误吸预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者，男，72岁，长期卧床。护士交接班时发现其骶尾部有一处皮肤完整、呈指压不变白的红斑，局部有疼痛感。该表现属于压力性损伤的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 期"
+        },
+        {
+          "id": "B",
+          "text": "3 期"
+        },
+        {
+          "id": "C",
+          "text": "4 期"
+        },
+        {
+          "id": "D",
+          "text": "1 期"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。1 期压力性损伤表现为局部皮肤完整，出现指压不变白的红斑，常伴有疼痛、温度或硬度改变，题干描述符合 1 期。A 2 期已有部分皮层缺失，可表现为浅表开放性溃疡或完整/破损的水疱；B 3 期为全层皮肤缺失，可见皮下脂肪；C 4 期为全层皮肤和组织缺失，可累及肌肉、骨骼等。因此 A、B、C 均不符合“皮肤完整、指压不变白红斑”的特点。",
+      "tags": [
+        "压力性损伤",
+        "分期",
+        "皮肤评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，78岁，脑卒中后长期卧床，大小便失禁，护士需要为其制定压力性损伤预防计划。请回答：\n（1）压力性损伤好发于哪些部位？请写出至少 3 个。\n（2）翻身与体位管理应注意什么？\n（3）针对该患者的皮肤护理和营养支持应怎么做？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）好发部位：骶尾部、坐骨结节、股骨大转子、肩胛部、枕后、足跟、髂嵴、腓骨头、肘部等骨突处，其中骶尾部最常见。\n（2）翻身与体位管理：①根据病情和皮肤情况定时翻身，一般每 2 小时一次，必要时缩短间隔，并建立翻身记录；②翻身时避免拖、拉、拽和推，防止剪切力和摩擦力损伤皮肤；③侧卧位时可在两膝之间垫软枕，避免骨突部位直接受压，尽量采用 30° 左右侧卧位，避免长时间 90° 侧卧压迫大转子；④使用软枕、海绵垫、气垫床等减压装置，保持床单位平整、干燥、无碎屑；⑤除非病情需要，床头抬高角度不宜过大，以减少骶尾部剪切力；⑥翻身前后观察受压部位皮肤情况，发现异常及时报告并处理。\n（3）皮肤护理与营养支持：①失禁后及时用温水和柔软清洁用品清洁皮肤，轻轻拍干，必要时使用皮肤保护剂，避免用力擦洗和长时间潮湿刺激；②保持皮肤清洁干燥，及时更换污染的床单、衣裤和护理垫；③避免在发红或受压部位用力按摩，观察皮肤有无水疱、破损、渗液及感染征象；④与营养师、医生配合评估营养状况，在病情允许时给予高蛋白、高维生素、易消化的食物，保证足够能量和水分，必要时按医嘱进行营养支持；⑤做好交接班和记录，向患者及家属进行预防宣教。\n评分要点：第（1）问答出 3 个正确部位得 1 分；第（2）问答出定时翻身、避免拖拽、骨突减压等 3 点得 3 分，每点 1 分，意思相近即可；第（3）问答出失禁后及时清洁和保护皮肤、保持干燥、营养支持等 2 点得 2 分。",
+      "explanation": "本题考查压力性损伤的好发部位、翻身与皮肤护理。压力性损伤是局部组织长期受压、摩擦、剪切力及潮湿等共同作用的结果，常见于骨突部位，骶尾部最典型。预防的关键是定时翻身、正确体位、减压装置、避免拖拽和保持皮肤干燥清洁；失禁患者要及时清洁和保护皮肤，但不能用力按摩发红部位。营养状况与组织修复密切相关，应在病情允许时保证蛋白质和维生素摄入。常见错误是认为“按摩发红皮肤有好处”、翻身时拖拽患者以及只处理皮肤而忽视营养和减压。",
+      "tags": [
+        "压力性损伤",
+        "翻身",
+        "皮肤护理",
+        "营养支持"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于卧位、搬运与压力性损伤预防，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "长期卧床患者一般可每 2 小时翻身一次，必要时缩短间隔，翻身时避免拖、拉、拽"
+        },
+        {
+          "id": "B",
+          "text": "为减少翻身次数，应让患者长时间保持同一个舒适卧位"
+        },
+        {
+          "id": "C",
+          "text": "搬运患者时，为节省体力，可尽量拖、拉患者"
+        },
+        {
+          "id": "D",
+          "text": "对长期卧床患者可使用软枕、气垫床等减压装置，并保持床单位平整、干燥、无碎屑"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。定时翻身是预防压力性损伤最基本、有效的措施之一，一般每 2 小时翻身一次，皮肤脆弱或病情需要时应缩短间隔；翻身时抬起患者、避免拖拽，可减少摩擦和剪切力，A 正确；合理使用软枕、气垫床等减压装置，保持床单位平整、干燥、无碎屑，可改善局部受压和潮湿环境，D 正确。B 错误：长时间保持同一卧位会使骨突部位持续受压，应定时更换体位；C 错误：拖、拉患者会增加摩擦力、剪切力，加重皮肤损伤风险，搬运时应尽量抬起或使用移位辅具。",
+      "tags": [
+        "卧位",
+        "搬运",
+        "压力性损伤",
+        "减压"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "正常成人 24 小时尿量一般为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "100～300 mL"
+        },
+        {
+          "id": "B",
+          "text": "400～900 mL"
+        },
+        {
+          "id": "C",
+          "text": "1000～2000 mL"
+        },
+        {
+          "id": "D",
+          "text": "2600～4000 mL"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。正常成人 24 小时尿量约为 1000～2000 mL，平均约 1500 mL。A 各数值均少于 400 mL，属于少尿范围（24 小时尿量少于 400 mL 为少尿，少于 100 mL 为无尿）；B 低于正常范围；D 各数值均超过 2500 mL，属于多尿范围（24 小时尿量超过 2500 mL 为多尿）。",
+      "tags": [
+        "排泄",
+        "尿量",
+        "正常值"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士指导一位疑似尿路感染的女患者留取清洁中段尿标本做细菌培养。下列指导正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "留取任意时段的前段尿即可，不需要清洁外阴"
+        },
+        {
+          "id": "B",
+          "text": "清洁外阴后留取中段尿于无菌容器中，并及时送检"
+        },
+        {
+          "id": "C",
+          "text": "留取后放置到次日再送检"
+        },
+        {
+          "id": "D",
+          "text": "留取时可将前段尿一并留入无菌容器，以增加标本量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。留取清洁中段尿细菌培养标本时，应先清洁外阴，弃去前段尿，将中段尿留入无菌容器，避免污染，并按要求及时送检，B 正确。A 错误：前段尿易受外阴部细菌污染，不能反映膀胱内尿液情况；C 错误：标本放置过久会导致细菌繁殖或死亡，影响培养结果，应及时送检；D 错误：前段尿易受尿道口和外阴细菌污染，应弃去前段尿后再留取中段尿。",
+      "tags": [
+        "标本采集",
+        "尿标本",
+        "中段尿"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，45岁，因发热、腹泻入院，医嘱需要留取粪便标本和 24 小时尿标本。请回答：\n（1）标本采集应遵循哪些基本原则？请写出至少 4 点。\n（2）留取粪便标本时应注意什么？\n（3）留取 24 小时尿标本应如何计时和保存？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）标本采集原则（答出任意 4 点即可）：①按医嘱采集，采集前核对患者信息、检验项目和标本容器，向患者说明目的和方法；②根据检验目的选择合适容器，容器应清洁、干燥、无渗漏，必要时使用无菌容器；③采集的标本应具有代表性，注意采集时机、部位和量，避免混入尿液、粪便、污水、经血等；④严格遵守无菌操作和查对制度，防止污染；⑤采集后及时送检，并粘贴清晰标签，注明患者信息、标本种类和采集时间；⑥采集过程中注意患者安全和隐私，做好指导，特殊标本按要求添加防腐剂或保温、避光保存。\n（2）粪便标本：①取新鲜粪便，一般取蚕豆大小即可，尽量挑取脓血、黏液等异常部分；②标本不得混入尿液、污水、消毒液或经血；③留取后放入清洁、干燥、带盖容器中，及时送检；④若检查隐血，应按检验要求提前告知患者清淡饮食，避免动物血、肝脏、瘦肉及含铁药物等干扰因素；⑤腹泻患者应观察并记录粪便的次数、性状、颜色和量。\n（3）24 小时尿标本：①通常于清晨某一固定时间（如早 7 时）排空膀胱，弃去此次尿液，从此开始计时，留取此后至次日同一时间（次日早 7 时）的全部尿液，包括次晨最后一次尿；②容器应清洁、带盖、足够大，置于阴凉处或按要求冷藏，避免粪便、经血等污染；③根据检验项目遵医嘱添加防腐剂，不得自行添加；④准确记录尿量和留取起止时间，及时送检；⑤留尿期间指导患者正常饮食饮水（特殊要求遵医嘱），如有遗漏应及时报告。\n评分要点：第（1）问答出 4 条原则，每条 1 分，共 4 分，意思相近即可；第（2）问答出取新鲜、取异常部位、避免污染、及时送检中的 2 点得 1 分；第（3）问答出起止时间、全部尿液留取、容器和防腐剂按要求得 1 分。",
+      "explanation": "本题考查标本采集原则以及粪便、24 小时尿标本的留取。标本采集直接影响检验结果的准确性，必须核对医嘱和患者、选对容器、保证标本代表性、防止污染并及时送检。粪便标本应取新鲜、异常的脓血黏液部分，避免混入尿液或污水；隐血试验前需按检验要求调整饮食。24 小时尿标本的关键是计时准确、留全全部尿液、容器清洁带盖、按要求防腐保存。常见错误包括只留取部分尿液、将前段尿或粪便混入标本、标本放置过久以及自行添加防腐剂。",
+      "tags": [
+        "标本采集",
+        "粪标本",
+        "24小时尿标本",
+        "排泄护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于营养、排泄与标本采集，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "便秘患者应长期依赖泻药，不必调整饮食和排便习惯"
+        },
+        {
+          "id": "B",
+          "text": "留取粪便隐血试验标本前，应鼓励患者多食动物肝脏和瘦肉，以补充营养"
+        },
+        {
+          "id": "C",
+          "text": "协助吞咽困难的患者进食时，一般宜取坐位或半卧位，进食后保持体位一段时间，防止反流误吸"
+        },
+        {
+          "id": "D",
+          "text": "留取尿标本应使用清洁、干燥、带盖的容器，避免粪便、经血等污染，并按要求及时送检"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。吞咽困难患者进食时取坐位或半卧位，可借助重力减少反流和误吸，进食后保持体位一段时间、少量慢咽，C 正确；尿标本应使用清洁、干燥、带盖容器，避免粪便、经血、污水等污染，留取后及时送检，D 正确。A 错误：便秘应首先通过增加膳食纤维、保证饮水、规律排便和适当活动等方式调整，长期依赖泻药可能引起不良反应，应遵医嘱使用；B 错误：动物肝脏、瘦肉、动物血等富含铁和动物蛋白，可使隐血试验出现假阳性，检查前一般应按检验要求避免食用，而不是鼓励多食。",
+      "tags": [
+        "营养",
+        "排泄",
+        "标本采集",
+        "隐血试验"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "慢性阻塞性肺疾病患者进行长期家庭氧疗时，一般宜采用（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "低流量、低浓度持续吸氧"
+        },
+        {
+          "id": "B",
+          "text": "高流量、高浓度持续吸氧"
+        },
+        {
+          "id": "C",
+          "text": "仅在活动后给予高浓度吸氧"
+        },
+        {
+          "id": "D",
+          "text": "间断给予高流量吸氧，流量越大越好"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。慢性阻塞性肺疾病患者常存在慢性二氧化碳潴留，呼吸中枢对二氧化碳的敏感性降低，主要依靠低氧刺激维持呼吸。高流量、高浓度吸氧可能削弱低氧对呼吸的刺激，导致呼吸抑制、二氧化碳潴留加重，因此一般宜采用低流量、低浓度持续吸氧，具体流量和浓度遵医嘱。B、C、D 均强调高流量或高浓度给氧，存在加重二氧化碳潴留的风险，不正确。",
+      "tags": [
+        "呼吸系统",
+        "慢性阻塞性肺疾病",
+        "氧疗"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士指导慢性阻塞性肺疾病患者进行缩唇呼吸训练，下列方法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用口吸气，用鼻快速呼气，尽量加快呼吸频率"
+        },
+        {
+          "id": "B",
+          "text": "用鼻吸气，呼气时嘴唇缩成吹口哨状，缓慢呼出，吸气与呼气时间之比约为 1:2～1:3"
+        },
+        {
+          "id": "C",
+          "text": "用鼻吸气后屏气，再用口用力快速呼出"
+        },
+        {
+          "id": "D",
+          "text": "吸气时缩唇，呼气时张口，呼吸频率越快越好"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。缩唇呼吸时经鼻吸气，呼气时双唇缩成吹口哨状，缓慢呼气，使呼气时间延长，吸气与呼气时间之比约为 1:2～1:3；这样可增加气道内压、防止小气道过早塌陷，帮助肺泡内气体排出，改善通气。A、D 强调快速呼吸或吸气缩唇，不符合缩唇呼吸的方法；C 要求用力快速呼气，也不能达到延长呼气、防止气道塌陷的目的。",
+      "tags": [
+        "呼吸系统",
+        "慢性阻塞性肺疾病",
+        "缩唇呼吸",
+        "呼吸训练"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，58岁，确诊肺结核，痰涂片阳性，目前有咳嗽、低热、乏力、食欲下降。请回答：\n（1）肺结核主要通过什么途径传播？护士应采取哪些呼吸道隔离措施？\n（2）患者咳嗽、咳痰时应注意什么？痰液应如何处理？\n（3）在休息、营养和用药方面应给予哪些健康指导？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）肺结核主要通过呼吸道飞沫（飞沫核）传播，患者咳嗽、打喷嚏、大声说话时可将结核分枝杆菌排至空气中。隔离措施：①将患者安置在通风良好的单人间，条件不允许时做好床位隔离和通风；②进入病室时按规范佩戴医用防护口罩，必要时穿隔离衣、戴手套；③减少探视，限制无关人员进入，患者外出检查时佩戴口罩；④病室定时通风，物表、地面按规范清洁消毒；⑤做好手卫生，患者使用过的物品按规范处理。\n（2）咳嗽礼仪与痰液处理：咳嗽、打喷嚏时用纸巾或肘部掩住口鼻，不随地吐痰；痰液应吐入带盖的专用容器或纸巾中，按医嘱和医院规定进行消毒处理，纸巾丢入医疗废物容器；操作后做好手卫生；观察痰的量、颜色、性状，记录并及时送检。\n（3）健康指导：①休息与活动：急性期或症状明显时以休息为主，保证充足睡眠，病情好转后逐渐增加活动，避免劳累；②营养：给予高热量、高蛋白、高维生素、易消化的食物，少量多餐，保证水分摄入，改善营养状况；③用药：遵医嘱规律、全程、按时服药，不可自行停药、减量或漏服；观察药物不良反应，如出现胃肠道不适、肝功能异常、视力改变、关节痛等及时报告；④定期复查痰液、胸部影像等，按医嘱随访；⑤遵守咳嗽礼仪，保持居室通风，不随地吐痰，保护家人和他人；⑥保持乐观情绪，戒烟限酒。\n评分要点：第（1）问答出呼吸道传播及 3 点隔离措施得 2 分；第（2）问答出咳嗽礼仪、痰液带盖容器或消毒处理、及时送检得 2 分；第（3）问答出休息、营养、规律全程用药中的 2 点得 2 分，意思相近即可。",
+      "explanation": "本题考查肺结核的传播途径、呼吸道隔离和健康指导。肺结核经呼吸道飞沫传播，因此管理传染源、切断传播途径和保护易感人群是护理重点：病室通风、规范佩戴口罩、减少探视、做好咳嗽礼仪和痰液消毒。患者常有低热、乏力、食欲下降等消耗表现，应保证休息和营养；抗结核治疗强调规律、全程、按时，护士要重点做好用药依从性教育和不良反应观察。常见错误是认为肺结核只需接触隔离、痰液可随意吐入马桶或垃圾桶、症状好转就自行停药。",
+      "tags": [
+        "呼吸系统",
+        "肺结核",
+        "呼吸道隔离",
+        "健康指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于呼吸系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "支气管哮喘患者应尽量避免接触已知过敏原，保持病室空气清新，避免刺激性气体"
+        },
+        {
+          "id": "B",
+          "text": "肺结核患者咳嗽时应掩住口鼻，痰液按要求消毒处理，病室注意通风"
+        },
+        {
+          "id": "C",
+          "text": "对呼吸困难的患者，均应让其取平卧位休息，并尽量减少一切活动"
+        },
+        {
+          "id": "D",
+          "text": "慢性阻塞性肺疾病患者出现烦躁、嗜睡、呼吸浅慢时，应立即给予高流量、高浓度吸氧"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。支气管哮喘常由过敏原或刺激物诱发，避免接触过敏原和刺激性气体有助于减少发作，A 正确；肺结核经呼吸道传播，咳嗽时掩住口鼻、规范处理痰液并保持病室通风，可减少传播，B 正确。C 错误：呼吸困难患者一般取半坐卧位或端坐位，以利于膈肌下降和肺扩张，平卧位反而可能加重呼吸困难；D 错误：慢性阻塞性肺疾病患者出现烦躁、嗜睡、呼吸浅慢，可能提示二氧化碳潴留和肺性脑病，应立即报告医生并配合处理，不宜自行给予高流量、高浓度吸氧，以免加重呼吸抑制。",
+      "tags": [
+        "呼吸系统",
+        "支气管哮喘",
+        "肺结核",
+        "氧疗安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "慢性心力衰竭最常见的诱因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "情绪激动"
+        },
+        {
+          "id": "B",
+          "text": "过度劳累"
+        },
+        {
+          "id": "C",
+          "text": "呼吸道感染"
+        },
+        {
+          "id": "D",
+          "text": "输液过快"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。慢性心力衰竭最常见的诱因是感染，尤其是呼吸道感染；感染引起的发热、缺氧和代谢增加会加重心脏负担，诱发或加重心力衰竭。情绪激动、过度劳累、输液过快等也可诱发心力衰竭，但属于其他常见诱因，不是最常见的。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "诱因"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士指导慢性心力衰竭患者进行自我监测，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "每天在不同时间、使用不同体重秤随意测量体重"
+        },
+        {
+          "id": "B",
+          "text": "体重增加说明营养状况改善，不需要特别关注"
+        },
+        {
+          "id": "C",
+          "text": "出现体重增加时，应自行增加利尿剂用量"
+        },
+        {
+          "id": "D",
+          "text": "每日晨起排尿后、进食前，用同一体重秤测量体重并记录，若短期内体重明显增加应及时报告或就医"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。体重变化是反映体内液体潴留的简便指标。慢性心力衰竭患者应在每天同一条件下测量体重，通常为晨起排尿后、进食前，穿相似衣物，使用同一体重秤并记录；若短期内体重明显增加，提示水肿或液体潴留加重，应及时报告医生或就医。A 错误：测量条件不一致会影响结果判断；B 错误：心力衰竭患者体重短期内增加多与体液潴留有关，不是营养改善；C 错误：利尿剂应按医嘱使用，患者不可自行增加用量，以免引起电解质紊乱等不良反应。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "体重监测"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，65岁，因慢性心力衰竭入院，活动后气促、双下肢水肿。请回答：\n（1）休息与体位护理应注意什么？\n（2）饮食与体液管理有哪些要点？\n（3）应重点观察哪些病情变化？请写出至少 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）休息与体位：根据心功能状态安排休息和活动，急性期或症状明显时卧床休息，病情稳定后循序渐进地活动，避免劳累；呼吸困难时取半坐卧位或端坐位，使膈肌下降、减少回心血量、减轻呼吸困难；卧床期间协助翻身、活动下肢，预防压力性损伤和下肢深静脉血栓；保持病室安静、温暖，保证睡眠。\n（2）饮食与体液管理：①饮食宜低盐、低脂、清淡易消化，少量多餐，避免过饱、暴饮暴食；②限制钠盐摄入，具体量遵医嘱；③控制液体入量，必要时记录 24 小时出入量，遵医嘱限制饮水量；④戒烟限酒，避免浓茶、咖啡；⑤每日监测体重，观察水肿变化；⑥保持大便通畅，避免用力排便；⑦营养支持与电解质监测遵医嘱。\n（3）病情观察（答出任意 3 点即可）：①呼吸困难、咳嗽、咳痰（尤其粉红色泡沫痰）、夜间阵发性呼吸困难；②心率、心律、血压、脉搏、呼吸；③尿量及出入量、体重；④水肿的部位和程度、颈静脉怒张、肝大；⑤肺部啰音、皮肤温度、末梢循环；⑥意识状态、乏力、食欲；⑦用药后的反应及电解质情况；⑧有无心律失常等。\n评分要点：第（1）问答出半坐卧位、休息与活动安排得 2 分；第（2）问答出低盐饮食、控制液体入量、少量多餐中的 2 点得 2 分；第（3）问答出 3 个观察要点得 2 分，意思相近即可。",
+      "explanation": "本题考查慢性心力衰竭的休息与体位、饮食体液管理和病情观察。心衰患者的核心问题是心排血量不足和体液潴留，半坐卧位可减少回心血量、减轻呼吸困难；低盐、控制液体入量、少量多餐有助于减轻心脏负荷；每日体重、尿量、水肿和呼吸困难变化是重要监测指标。还要注意避免感染、劳累、情绪激动等诱因，保持大便通畅。常见错误是让患者完全长期卧床不动、不限制钠盐和液体、以及只在出现明显症状时才观察。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "饮食护理",
+        "病情观察"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于循环系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高血压患者应限制钠盐摄入，控制体重，戒烟限酒，保持情绪稳定"
+        },
+        {
+          "id": "B",
+          "text": "心绞痛发作时应鼓励患者继续活动，以促进血液循环"
+        },
+        {
+          "id": "C",
+          "text": "心力衰竭患者输液时应控制输液速度和总量，遵医嘱慢速滴注，防止诱发急性心力衰竭"
+        },
+        {
+          "id": "D",
+          "text": "长期服用降压药的患者不可自行停药或随意更改剂量，应遵医嘱调整并定期监测血压"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。限制钠盐、控制体重、戒烟限酒和保持情绪稳定是高血压生活方式干预的重要内容，A 正确；心力衰竭患者循环负荷能力下降，输液速度过快或量过多可诱发急性心力衰竭，应严格控制并遵医嘱执行，C 正确；降压药需长期规律服用，自行停药或随意更改剂量可能导致血压波动，D 正确。B 错误：心绞痛发作时应立即停止活动、安静休息，并通知医护人员处理，继续活动会增加心肌耗氧量，加重病情。",
+      "tags": [
+        "循环系统",
+        "高血压",
+        "心力衰竭",
+        "心绞痛"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "十二指肠溃疡患者上腹痛的典型节律是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "进食后立即疼痛，进食不能缓解"
+        },
+        {
+          "id": "B",
+          "text": "饥饿时或夜间疼痛明显，进食后缓解"
+        },
+        {
+          "id": "C",
+          "text": "疼痛与进食无关，持续存在"
+        },
+        {
+          "id": "D",
+          "text": "进食后疼痛加重，呕吐后明显缓解"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。十二指肠溃疡的典型疼痛具有节律性，常表现为饥饿痛和夜间痛，即疼痛多在餐后 2～4 小时或夜间出现，进食后可缓解，呈现“疼痛—进食—缓解”的规律。A 更符合胃溃疡餐后痛的特点；C 疼痛与进食无关多见于其他腹痛疾病；D 进食后加重、呕吐后缓解可见于幽门梗阻等情况，均不是十二指肠溃疡的典型节律。",
+      "tags": [
+        "消化系统",
+        "十二指肠溃疡",
+        "腹痛特点"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者，男，45岁，有消化性溃疡病史。今晨突然呕出咖啡色液体约 200 mL，并解柏油样便。护士首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即协助患者取平卧位、头偏向一侧，保持呼吸道通畅，并迅速报告医生"
+        },
+        {
+          "id": "B",
+          "text": "立即给予腹部热水袋热敷"
+        },
+        {
+          "id": "C",
+          "text": "鼓励患者进食温热、粗糙的食物以补充能量"
+        },
+        {
+          "id": "D",
+          "text": "让患者下床活动，观察病情变化"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。患者有溃疡病史，呕咖啡色液体并解柏油样便，提示上消化道出血。护士首先应保持患者呼吸道通畅，取平卧位并头偏向一侧，防止呕血时误吸，同时立即报告医生，监测生命体征、建立静脉通路等抢救准备遵医嘱进行。B 错误：腹部热敷可能扩张血管、加重出血，不宜使用；C 错误：活动性出血期应暂禁食，不能进食温热、粗糙食物，以免加重出血；D 错误：患者应绝对卧床休息，下床活动可能加重出血或引起晕厥。",
+      "tags": [
+        "消化系统",
+        "上消化道出血",
+        "急救护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，58岁，肝硬化伴腹水。请回答：\n（1）饮食护理有哪些要点？若出现肝性脑病先兆，饮食应如何调整？\n（2）针对腹水，护士应如何观察和护理？\n（3）为预防肝性脑病，应避免哪些常见诱因？请写出至少 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食护理：①给予高热量、高蛋白、高维生素、易消化、清淡的饮食，少量多餐，保证营养；②限制钠盐和水分摄入，具体量遵医嘱；③避免进食粗糙、坚硬、带刺、过烫的食物，防止食管胃底静脉曲张破裂出血；④戒烟限酒，避免浓茶、咖啡和刺激性食物；⑤若出现肝性脑病先兆（如性格行为改变、睡眠颠倒、计算力下降、扑翼样震颤等），应遵医嘱限制蛋白质摄入，以碳水化合物为主保证热量，待病情好转后再逐渐增加蛋白质，具体遵医嘱；⑥必要时遵医嘱给予营养支持。\n（2）腹水护理与观察：①取半卧位，使膈肌下降、减轻呼吸困难；②每日测量体重、腹围，记录 24 小时出入量，观察尿量、水肿和腹围变化；③观察腹部有无膨隆、腹壁紧张、压痛，注意有无呼吸困难、心悸；④做好皮肤护理，保持皮肤清洁干燥，避免长时间受压，防止压力性损伤和皮肤破损；⑤遵医嘱限制钠盐和水分，观察利尿效果及有无电解质紊乱；⑥必要时协助医生进行腹腔穿刺放腹水并做好护理，观察穿刺点有无渗液；⑦加强营养支持，预防感染。\n（3）常见诱因（答出任意 3 点即可）：①上消化道出血；②感染（如自发性腹膜炎、呼吸道感染等）；③便秘，排便用力增加腹压；④高蛋白饮食；⑤大量放腹水；⑥不合理使用利尿剂导致电解质紊乱（如低钾性碱中毒）；⑦使用镇静催眠药等中枢抑制药物；⑧饮酒、劳累、情绪激动；⑨低血糖、低氧血症等。\n评分要点：第（1）问答出高热量高蛋白高维生素易消化、限钠限水、避免粗糙食物中的 2 点得 2 分，答出肝性脑病先兆时限制蛋白质得 1 分；第（2）问答出半卧位、测体重腹围、记录出入量、观察利尿反应中的 3 点得 2 分；第（3）问答出 3 个诱因得 1 分，意思相近即可。",
+      "explanation": "本题考查肝硬化伴腹水的饮食、腹水护理和肝性脑病预防。肝硬化患者既有营养不足，又存在门静脉高压和肝功能减退：饮食要保证热量和维生素、限制钠水、避免粗糙坚硬食物；出现肝性脑病先兆时，应遵医嘱暂时限制蛋白质，减少氨的来源。腹水护理的重点是半卧位、体重腹围和出入量监测、皮肤保护及利尿反应观察。肝性脑病常由出血、感染、便秘、高蛋白饮食、大量放腹水、电解质紊乱等诱发，护理中应主动识别并避免。常见错误是认为肝硬化患者应尽量多吃高蛋白食物、忽视便秘和感染的管理、以及对腹水患者不做体重腹围记录。",
+      "tags": [
+        "消化系统",
+        "肝硬化",
+        "腹水",
+        "肝性脑病"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于消化系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上消化道出血患者应鼓励进食热烫、粗糙的食物，以促进恢复"
+        },
+        {
+          "id": "B",
+          "text": "消化性溃疡患者应规律进食、少量多餐，避免辛辣刺激、过冷过热食物及烟酒、浓茶、咖啡"
+        },
+        {
+          "id": "C",
+          "text": "肝硬化患者应避免进食粗糙、坚硬、带刺的食物，以防食管胃底静脉曲张破裂出血"
+        },
+        {
+          "id": "D",
+          "text": "肝硬化伴大量腹水的患者应取平卧位休息，并尽量减少测量体重和腹围"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。消化性溃疡患者应养成规律进食、少量多餐的习惯，避免辛辣刺激、过冷过热、浓茶咖啡、烟酒等，以减少胃酸刺激和黏膜损伤，B 正确；肝硬化患者存在食管胃底静脉曲张，粗糙、坚硬、带刺食物可能划破曲张静脉引起大出血，C 正确。A 错误：上消化道出血活动期应暂禁食，恢复饮食后也应从温凉、清淡流质逐步过渡，不能进食热烫、粗糙食物；D 错误：大量腹水患者宜取半卧位以减轻呼吸困难，同时应每日测量体重和腹围，评估腹水消长。",
+      "tags": [
+        "消化系统",
+        "消化性溃疡",
+        "肝硬化",
+        "饮食护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "糖尿病患者典型的“三多一少”症状是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "多饮、多食、多尿，体重增加"
+        },
+        {
+          "id": "B",
+          "text": "多饮、少食、多尿，体重减轻"
+        },
+        {
+          "id": "C",
+          "text": "少饮、多食、少尿，体重减轻"
+        },
+        {
+          "id": "D",
+          "text": "多饮、多食、多尿，体重减轻"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。糖尿病由于胰岛素分泌不足或作用障碍，血糖升高，超过肾糖阈后出现渗透性利尿，引起多尿；失水后患者口渴多饮；葡萄糖不能被充分利用，患者常易饥多食；同时脂肪和蛋白质分解增加，导致体重减轻。因此典型表现为多饮、多食、多尿和体重减轻，即“三多一少”。A 的体重增加、B 的少食、C 的少饮少尿均不符合。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "典型症状"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "糖尿病患者在院外出现心悸、出汗、手抖、乏力，意识清楚。此时最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即让患者注射胰岛素"
+        },
+        {
+          "id": "B",
+          "text": "让患者继续活动，观察症状是否自行缓解"
+        },
+        {
+          "id": "C",
+          "text": "立即让患者口服含糖食物或饮料，并监测血糖、及时联系医护人员"
+        },
+        {
+          "id": "D",
+          "text": "让患者大量饮用白开水后卧床休息"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。心悸、出汗、手抖、乏力是低血糖的常见表现。患者意识清楚时，应立即让其口服含糖食物或含糖饮料（如糖水、果汁等），并尽快监测血糖、联系医护人员进一步处理；症状缓解后仍需查明原因、配合医护人员调整后续方案。A 错误：低血糖时注射胰岛素会进一步降低血糖，十分危险；B 错误：继续活动会增加能量消耗，加重低血糖；D 错误：单纯大量饮水不能升高血糖。若患者意识不清，则不可强行喂食，应保持呼吸道通畅并立即呼叫急救。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "低血糖"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，56岁，新诊断为 2 型糖尿病，护士为其进行健康指导。请回答：\n（1）饮食治疗应遵循哪些基本原则？\n（2）运动时应注意什么？\n（3）日常足部护理有哪些要点？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食原则：①在医生或营养师指导下，根据体重、活动量和病情确定总热量，控制体重；②合理分配碳水化合物、蛋白质和脂肪的比例，保证营养均衡；③定时定量、少量多餐，避免暴饮暴食和含糖高的食物；④增加膳食纤维，主食粗细搭配，多吃新鲜蔬菜；⑤限制钠盐摄入，戒烟限酒，少吃油腻、油炸食物；⑥如使用降糖药物，应按医嘱时间进餐，避免因进食不及时发生低血糖；⑦饮食方案应个体化，并定期评估调整。\n（2）运动注意：①在病情稳定、医生允许的情况下进行，以有氧运动为主，如步行、慢跑、太极拳等，循序渐进、量力而行；②一般宜在餐后 1 小时左右运动，避免空腹运动，防止低血糖；③运动时随身携带含糖食品和身份信息卡，最好有人陪同；④运动前检查足部，穿合脚、柔软、透气的鞋袜；⑤出现头晕、心悸、出汗、乏力等不适立即停止运动并处理；⑥血糖控制差、合并严重并发症或感染时，应暂停运动并咨询医生。\n（3）足部护理：①每天检查双足皮肤，包括趾缝、足底，观察有无红肿、破损、水疱、鸡眼等；②每日用温水洗脚，水温适宜，不宜过烫，洗后用柔软毛巾轻轻擦干，尤其注意趾缝；③皮肤干燥时可使用润肤霜，但趾缝间不涂抹；④穿合脚、柔软、透气的鞋袜，不赤脚行走，不穿拖鞋外出；⑤不自行修剪鸡眼、胼胝或使用刺激性药物，不用热水袋、电热毯直接暖脚，防止烫伤；⑥发现足部破损、感染、颜色改变等及时就医。\n评分要点：第（1）问答出控制总热量、定时定量、合理搭配、少食多餐中的 3 点得 2 分；第（2）问答出餐后运动、避免空腹、随身带糖、足部保护中的 2 点得 2 分；第（3）问答出每日检查双足、温水洗脚并擦干、穿合适鞋袜、不赤脚中的 2 点得 2 分，意思相近即可。",
+      "explanation": "本题考查糖尿病的饮食、运动和足部护理。饮食和运动是糖尿病综合管理的基础：饮食要控制总热量、定时定量、营养均衡，运动要循序渐进、避免空腹和低血糖，并随身携带含糖食品。糖尿病患者常合并周围神经病变和血管病变，足部感觉减退、愈合能力差，因此足部护理重点是每日检查、温水洗脚擦干、穿合适鞋袜、防止烫伤和外伤。常见错误是过度节食、空腹运动、赤脚行走或自行处理鸡眼胼胝。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "饮食治疗",
+        "运动",
+        "足部护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于内分泌与代谢疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "糖尿病患者血糖越低越好，应尽量把血糖控制在正常范围以下"
+        },
+        {
+          "id": "B",
+          "text": "糖尿病患者应定时定量进餐，使用降糖药物后按医嘱时间进餐，避免空腹运动，随身携带含糖食品"
+        },
+        {
+          "id": "C",
+          "text": "糖尿病患者应每日检查双足皮肤，穿合脚柔软的鞋袜，洗脚水温适宜并擦干趾缝，避免赤脚行走"
+        },
+        {
+          "id": "D",
+          "text": "甲状腺功能亢进症患者应注意休息，避免精神刺激，遵医嘱用药并观察心率、体重等变化"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。糖尿病患者规律进餐、避免空腹运动、随身携带含糖食品，有助于预防低血糖，B 正确；每日检查双足、穿合适鞋袜、温水洗脚并擦干趾缝、不赤脚行走，可预防糖尿病足，C 正确；甲亢患者代谢率增高、易激动，应注意休息、避免精神刺激，遵医嘱用药并观察心率、体重和甲状腺功能等变化，D 正确。A 错误：血糖并非越低越好，低血糖可引起心悸、出汗、意识障碍甚至危及生命，血糖控制目标应个体化并遵医嘱，不能盲目追求低于正常。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "甲状腺功能亢进",
+        "低血糖预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "急性肾小球肾炎患者水肿最早、最常见的部位是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "眼睑及颜面部"
+        },
+        {
+          "id": "B",
+          "text": "双下肢"
+        },
+        {
+          "id": "C",
+          "text": "腰骶部"
+        },
+        {
+          "id": "D",
+          "text": "腹腔"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。急性肾小球肾炎的水肿多由肾小球滤过率下降、水钠潴留引起，常首先出现在眼睑及颜面部，晨起时较明显，严重时可波及全身。B 双下肢水肿多见于心源性、肝源性或下肢静脉回流障碍等；C 腰骶部水肿常见于长期卧床者的低垂部位水肿；D 腹腔积液不是肾炎水肿最早出现的部位。",
+      "tags": [
+        "泌尿系统",
+        "急性肾小球肾炎",
+        "水肿"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者，男，28岁，有癫痫病史。在病房突然发作，表现为意识丧失、四肢抽搐、口吐白沫。护士此时最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即强行按住患者四肢，制止抽搐"
+        },
+        {
+          "id": "B",
+          "text": "立即撬开患者口腔，塞入毛巾或压舌板，防止咬伤舌头"
+        },
+        {
+          "id": "C",
+          "text": "立即喂水并给予口服药物"
+        },
+        {
+          "id": "D",
+          "text": "让患者就地平卧、头偏向一侧，移开周围危险物品，保持呼吸道通畅，并观察记录发作情况"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。癫痫发作时，护士应就地保护患者，使其平卧、头偏向一侧，解开衣领，移开周围危险物品，保持呼吸道通畅，观察发作持续时间、抽搐部位和意识恢复情况，并及时报告医生。A 错误：强行按压肢体可能导致骨折或软组织损伤；B 错误：不可强行撬开口腔塞入物品，以免造成牙齿损伤、异物误吸或施救者受伤；C 错误：发作时意识不清，喂水喂药易导致误吸，不能进行。",
+      "tags": [
+        "神经系统",
+        "癫痫",
+        "发作护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，32岁，出现尿频、尿急、尿痛，诊断为急性尿路感染。请回答：\n（1）休息与饮水方面应如何指导？\n（2）会阴部清洁和日常卫生应注意什么？\n（3）用药和复诊方面应如何宣教？需要观察哪些异常情况？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）休息与饮水：急性期应适当休息，避免劳累和受凉；无禁忌证时应鼓励多饮水、勤排尿，每日饮水量可遵医嘱保持在充足水平（如 2000 mL 以上），通过增加尿量冲洗尿路、减少细菌停留；但合并心功能不全、肾功能不全等需限制水分的患者应遵医嘱。\n（2）会阴部清洁与卫生：①每日用温水清洗外阴，保持局部清洁干燥，避免使用刺激性洗液；②勤换内裤，内裤宜选择棉质、宽松、透气材质，并单独清洗、阳光下晾晒；③排便后由前向后擦拭，避免将肛门周围细菌带到尿道口；④经期注意卫生用品更换；⑤治疗期间避免性生活，避免盆浴、游泳；⑥不憋尿，有尿意及时排尿。\n（3）用药与复诊：①遵医嘱按时、足量、足疗程用药，不可因症状缓解就自行停药或减量；②观察药物疗效及不良反应，如出现皮疹、恶心、腹泻等及时报告；③观察尿频、尿急、尿痛是否缓解，尿色、尿量有无异常；④若出现发热、寒战、腰痛、血尿、恶心呕吐或症状加重，应及时就医；⑤按医嘱复查尿常规和尿培养，必要时排查诱因；⑥反复发作者应寻找并纠正诱因，如尿路梗阻、糖尿病等，遵医嘱处理。\n评分要点：第（1）问答出适当休息、多饮水勤排尿得 2 分；第（2）问答出温水清洗、勤换棉质内裤、由前向后擦拭、不憋尿中的 3 点得 2 分；第（3）问答出足疗程用药、不自行停药、观察发热腰痛血尿、按时复查中的 3 点得 2 分，意思相近即可。",
+      "explanation": "本题考查急性尿路感染的休息、饮水、会阴卫生和用药宣教。尿路感染常见致病菌多来自肠道或会阴部，女性尿道短而直，更易发生。无禁忌时多饮水、勤排尿可冲洗尿路；保持会阴清洁、由前向后擦拭、不憋尿、勤换棉质内裤可减少细菌入侵。抗菌治疗需遵医嘱足疗程，症状好转不等于治愈，不能自行停药；出现发热、腰痛等提示上尿路感染或病情加重，要及时就医。常见错误是症状一缓解就停药、因怕排尿疼痛而少喝水、以及经期或性生活卫生管理不当。",
+      "tags": [
+        "泌尿系统",
+        "尿路感染",
+        "健康指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于泌尿与神经系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "急性肾小球肾炎患者水肿明显时，应遵医嘱适当限制钠盐和水分摄入，并观察尿量、体重和水肿变化"
+        },
+        {
+          "id": "B",
+          "text": "尿路感染患者应尽量少饮水、减少排尿次数，以减轻尿痛"
+        },
+        {
+          "id": "C",
+          "text": "癫痫患者发作时，应立即强行按压其肢体，以防其乱动"
+        },
+        {
+          "id": "D",
+          "text": "脑卒中后吞咽障碍患者进食时，宜取坐位或床头抬高的半卧位，少量慢咽，进食后保持体位一段时间，防止误吸"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。急性肾小球肾炎水肿与水钠潴留有关，水肿明显时应遵医嘱限制钠盐和水分，并监测尿量、体重和水肿消长，A 正确；脑卒中后吞咽障碍患者进食时取坐位或床头抬高的半卧位，少量慢咽，进食后保持体位一段时间，可减少反流和误吸，D 正确。B 错误：尿路感染患者无禁忌时应多饮水、勤排尿，以冲洗尿路，少饮水会加重感染；C 错误：癫痫发作时强行按压肢体可能导致骨折或软组织损伤，应就地保护、保持呼吸道通畅。",
+      "tags": [
+        "泌尿系统",
+        "神经系统",
+        "肾小球肾炎",
+        "脑卒中",
+        "癫痫"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "缺铁性贫血最常见的病因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "叶酸缺乏"
+        },
+        {
+          "id": "B",
+          "text": "维生素 B12 缺乏"
+        },
+        {
+          "id": "C",
+          "text": "慢性失血"
+        },
+        {
+          "id": "D",
+          "text": "骨髓造血功能障碍"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。铁是合成血红蛋白的重要原料。慢性失血，如月经过多、消化道慢性失血、痔疮出血等，是缺铁性贫血最常见的病因，长期少量失血使铁丢失超过摄入和吸收，最终导致铁储备耗竭。A 叶酸缺乏和 B 维生素 B12 缺乏引起的是巨幼细胞性贫血；D 骨髓造血功能障碍多见于再生障碍性贫血等，不是缺铁性贫血的常见病因。",
+      "tags": [
+        "血液系统",
+        "缺铁性贫血",
+        "病因"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者因白血病接受化疗，复查血常规提示白细胞明显降低。下列护理措施正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "鼓励患者多去人员密集的公共场所活动"
+        },
+        {
+          "id": "B",
+          "text": "做好保护性隔离，减少探视，注意手卫生，指导患者佩戴口罩"
+        },
+        {
+          "id": "C",
+          "text": "出现发热时自行服用退热药，不必报告医生"
+        },
+        {
+          "id": "D",
+          "text": "多进食生冷食物，以补充维生素"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。化疗后白细胞明显降低，患者免疫力低下，易发生感染。应做好保护性隔离，保持病室清洁通风，减少探视，医护人员和探视者注意手卫生、必要时戴口罩，指导患者戴口罩、避免去人员密集场所，并注意口腔、皮肤、会阴护理及体温监测。A 错误：人员密集场所感染风险高；C 错误：化疗后发热可能提示感染，应及时报告医生，不能自行服用退热药掩盖病情；D 错误：生冷食物可能携带病原体，应选择清洁、熟透、易消化的食物。",
+      "tags": [
+        "血液系统",
+        "化疗护理",
+        "骨髓抑制",
+        "感染预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，50岁，白血病接受化疗，出现恶心、食欲下降，复查血常规提示白细胞和血小板减少。请回答：\n（1）化疗期间恶心、食欲下降的饮食与口腔护理要点有哪些？\n（2）针对白细胞减少，应如何预防感染？\n（3）针对血小板减少，应如何预防出血？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食与口腔护理：①饮食宜清淡、易消化、少量多餐，选择患者喜欢的食物，避免油腻、辛辣、过甜和刺激性食物；②化疗前不宜过饱，化疗后根据反应调整进食时间；③保证足够的水分和营养，必要时按医嘱给予止吐、营养支持；④保持口腔清洁，进食前后漱口，使用软毛牙刷，观察口腔黏膜有无充血、糜烂、溃疡；⑤恶心明显时可深呼吸、听音乐转移注意力，保持病室空气清新，及时清理呕吐物，记录呕吐次数和量；⑥进食后避免立即平卧，防止反流。\n（2）预防感染：①评估感染风险，必要时遵医嘱实施保护性隔离，减少探视人数和次数；②保持病室清洁、定期通风和消毒，探视者注意手卫生、戴口罩；③医护人员严格执行手卫生和无菌操作；④指导患者注意个人卫生，勤洗手、戴口罩，避免去人多拥挤场所；⑤做好口腔、皮肤、会阴和肛周护理，保持皮肤清洁干燥，避免抓挠和破损；⑥监测体温及感染征象，如发热、咽痛、咳嗽、口腔溃疡、肛周疼痛等，及时报告医生；⑦必要时遵医嘱使用升白细胞药物或抗感染治疗，注意观察反应。\n（3）预防出血：①血小板明显减少时，指导患者卧床休息，减少活动，避免碰撞、跌倒和剧烈运动；②使用软毛牙刷刷牙，不用牙签、不剔牙，避免用力擤鼻、抠鼻；③避免抓挠皮肤，修剪指甲，不用剃须刀片，必要时使用电动剃须刀；④避免进食坚硬、带刺、过烫食物，防止口腔和消化道出血；⑤保持大便通畅，避免用力排便，必要时遵医嘱使用缓泻剂；⑥避免不必要的有创操作，必要的穿刺后延长按压时间；⑦观察皮肤瘀点瘀斑、牙龈出血、鼻出血、黑便、血尿、头痛呕吐等，出现异常及时报告；⑧必要时遵医嘱输注血小板等血液制品。\n评分要点：第（1）问答出少量多餐清淡饮食、保持口腔清洁、观察口腔黏膜中的 3 点得 2 分；第（2）问答出保护性隔离、手卫生、戴口罩、避免去人多场所、监测体温中的 3 点得 2 分；第（3）问答出软毛牙刷、避免碰撞和抓挠、避免坚硬带刺食物、观察出血征象中的 3 点得 2 分，意思相近即可。",
+      "explanation": "本题考查化疗患者的饮食、口腔护理及骨髓抑制的防护。化疗常引起恶心、呕吐、食欲下降和口腔黏膜炎，应少量多餐、清淡易消化、保持口腔清洁，必要时遵医嘱止吐和营养支持。骨髓抑制时白细胞减少易感染、血小板减少易出血，护理重点是保护性隔离、手卫生、个人卫生和体温监测，以及减少碰撞、使用软毛牙刷、避免坚硬食物和用力排便等出血预防措施。常见错误是让白细胞减少的患者去人多场所、发热自行吃退热药、血小板减少时仍用硬毛牙刷或用力挖鼻。",
+      "tags": [
+        "血液系统",
+        "化疗护理",
+        "骨髓抑制",
+        "感染预防",
+        "出血预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于血液系统疾病护理与化疗护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "缺铁性贫血患者应多饮浓茶，以促进铁的吸收"
+        },
+        {
+          "id": "B",
+          "text": "化疗后血小板明显降低的患者应使用硬毛牙刷、用力擤鼻，以保持清洁"
+        },
+        {
+          "id": "C",
+          "text": "化疗期间应观察血常规变化，出现发热、出血、口腔溃疡等情况及时报告"
+        },
+        {
+          "id": "D",
+          "text": "化疗患者宜少量多餐，选择清淡易消化的食物，保持口腔清洁，必要时按医嘱给予止吐和营养支持"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。化疗药物可抑制骨髓造血，引起白细胞、血小板下降，护士应关注血常规变化，观察发热、出血、口腔溃疡等表现并及时报告，C 正确；化疗患者常有恶心、食欲下降，宜少量多餐、清淡易消化，保持口腔清洁，必要时遵医嘱给予止吐和营养支持，D 正确。A 错误：浓茶中的鞣酸可与铁结合，影响铁的吸收，缺铁性贫血患者不宜多饮浓茶；B 错误：血小板明显降低时使用硬毛牙刷、用力擤鼻易引起牙龈出血和鼻出血，应使用软毛牙刷、避免用力擤鼻。",
+      "tags": [
+        "血液系统",
+        "缺铁性贫血",
+        "化疗护理",
+        "骨髓抑制"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    }
+  ]
+}

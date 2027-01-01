@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-interactions",
+  "topic": "相互作用与共点力平衡",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-interactions-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "一轻质弹簧原长为 $10.0\\ \\mathrm{cm}$，上端固定，在弹性限度内，其下端悬挂重力大小为 $2.0\\ \\mathrm{N}$ 的钩码并保持静止时，弹簧长度变为 $12.0\\ \\mathrm{cm}$。则弹簧的劲度系数为（　　）",
+      "options": [
+        { "id": "A", "text": "$50\\ \\mathrm{N/m}$" },
+        { "id": "B", "text": "$20\\ \\mathrm{N/m}$" },
+        { "id": "C", "text": "$100\\ \\mathrm{N/m}$" },
+        { "id": "D", "text": "$200\\ \\mathrm{N/m}$" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。弹簧的形变量 $x=12.0\\ \\mathrm{cm}-10.0\\ \\mathrm{cm}=2.0\\ \\mathrm{cm}=0.020\\ \\mathrm{m}$。钩码静止时弹簧的拉力大小等于钩码重力 $F=2.0\\ \\mathrm{N}$，由胡克定律 $F=kx$ 得 $k=\\frac{F}{x}=\\frac{2.0}{0.020}\\ \\mathrm{N/m}=100\\ \\mathrm{N/m}$，C 正确。A 项把形变量误取为 $4.0\\ \\mathrm{cm}$，得 $50\\ \\mathrm{N/m}$；B 项把弹簧原长 $10.0\\ \\mathrm{cm}$ 当成形变量，得 $20\\ \\mathrm{N/m}$；D 项把形变量误取为 $1.0\\ \\mathrm{cm}$，得 $200\\ \\mathrm{N/m}$。",
+      "tags": ["胡克定律", "弹力", "劲度系数"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-interactions-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "质量 $m=3.0\\ \\mathrm{kg}$ 的物块放在水平地面上，受到一个与水平方向成 $37^\\circ$ 角斜向上的拉力 $F=10\\ \\mathrm{N}$ 作用，沿水平地面做匀速直线运动。取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。则物块与地面间的动摩擦因数为（　　）",
+      "options": [
+        { "id": "A", "text": "$0.25$" },
+        { "id": "B", "text": "$0.27$" },
+        { "id": "C", "text": "$0.42$" },
+        { "id": "D", "text": "$0.33$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。物块做匀速直线运动，所受合力为零。对物块进行受力分析：竖直方向受重力 $mg=30\\ \\mathrm{N}$、支持力 $N$ 和拉力的竖直分力 $F\\sin37^\\circ=10\\times0.6\\ \\mathrm{N}=6.0\\ \\mathrm{N}$，有 $N+F\\sin37^\\circ=mg$，得 $N=30\\ \\mathrm{N}-6.0\\ \\mathrm{N}=24\\ \\mathrm{N}$；水平方向受拉力的水平分力 $F\\cos37^\\circ=8.0\\ \\mathrm{N}$ 和滑动摩擦力 $f$，有 $f=F\\cos37^\\circ=8.0\\ \\mathrm{N}$。由 $f=\\mu N$ 得 $\\mu=\\frac{f}{N}=\\frac{8.0}{24}=\\frac{1}{3}\\approx0.33$，D 正确。A 项把摩擦力误算为 $f=F\\sin37^\\circ=6.0\\ \\mathrm{N}$，得 $\\mu=0.25$；B 项漏掉拉力的竖直分力、误取 $N=mg=30\\ \\mathrm{N}$，得 $\\mu\\approx0.27$；C 项误取 $f=F=10\\ \\mathrm{N}$，得 $\\mu\\approx0.42$。",
+      "tags": ["共点力平衡", "滑动摩擦力", "正交分解", "动摩擦因数"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-interactions-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "用三段不可伸长的轻绳在同一竖直平面内将一重物悬挂起来，结点为 O，轻绳质量及结点 O 的质量均不计。轻绳 OA 水平，连接结点 O 与左侧竖直墙壁；轻绳 OB 连接结点 O 与右上方天花板，OB 与竖直方向的夹角为 $37^\\circ$；轻绳 OC 竖直悬挂质量 $m=2.0\\ \\mathrm{kg}$ 的重物。系统处于静止状态，取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：\n（1）轻绳 OC 的拉力大小；\n（2）轻绳 OB 的拉力大小；\n（3）轻绳 OA 的拉力大小。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）对重物受力分析，重物受重力 $mg$ 和轻绳 OC 竖直向上的拉力 $T_{OC}$，由平衡条件得 $T_{OC}=mg=2.0\\times10\\ \\mathrm{N}=20\\ \\mathrm{N}$。\n（2）以结点 O 为研究对象，O 点受轻绳 OA 水平向左的拉力 $T_{OA}$、轻绳 OB 沿右上方（与竖直方向成 $37^\\circ$）的拉力 $T_{OB}$、轻绳 OC 竖直向下的拉力 $T_{OC}=20\\ \\mathrm{N}$。建立水平—竖直坐标系，竖直方向：$T_{OB}\\cos37^\\circ=T_{OC}$，得 $T_{OB}=\\frac{20}{0.8}\\ \\mathrm{N}=25\\ \\mathrm{N}$。\n（3）水平方向：$T_{OA}=T_{OB}\\sin37^\\circ=25\\times0.6\\ \\mathrm{N}=15\\ \\mathrm{N}$。\n评分要点：①对重物或结点正确判断 OC 绳拉力 $T_{OC}=mg=20\\ \\mathrm{N}$（2 分）；②选结点 O 为研究对象并正确分析三力方向，竖直方向列 $T_{OB}\\cos37^\\circ=T_{OC}$（2 分）；③求出 $T_{OB}=25\\ \\mathrm{N}$（2 分）；④水平方向列 $T_{OA}=T_{OB}\\sin37^\\circ$ 并求出 $T_{OA}=15\\ \\mathrm{N}$（2 分）。本题满分 8 分；若用力的合成（如 $T_{OA}=mg\\tan37^\\circ$、$T_{OB}=\\frac{mg}{\\cos37^\\circ}$）或其他等价方法得出正确结果，同样给分；只写数值不写依据的酌情扣分。",
+      "explanation": "思路：先对重物求 OC 绳拉力，再以结点 O 为研究对象，把 OB 绳拉力沿水平和竖直方向分解，利用两个方向的平衡方程求解。易错点：把 OB 与竖直方向的夹角误当成与水平方向的夹角，导致正弦、余弦用反；忘记 OC 绳对结点的拉力等于重物重力；只分解 OB 绳拉力却漏掉 OA 绳的水平拉力。",
+      "tags": ["共点力平衡", "轻绳模型", "正交分解", "隔离法"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-interactions-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于摩擦力，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "滑动摩擦力的方向一定与物体相对运动的方向相反" },
+        { "id": "B", "text": "静止的物体一定不受滑动摩擦力" },
+        { "id": "C", "text": "静摩擦力的大小可以在一定范围内变化，最大静摩擦力是它的最大值" },
+        { "id": "D", "text": "动摩擦因数一定时，滑动摩擦力的大小与接触面间的正压力成正比" }
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：ACD。滑动摩擦力的方向总是与物体相对运动的方向相反，A 正确；静止的物体也可能受到滑动摩擦力，例如物块在静止的长木板上滑动时，木板静止但受到物块施加的滑动摩擦力，B 错误；静摩擦力的大小由物体的运动状态和所受其他力决定，在零与最大静摩擦力之间变化，C 正确；由 $f=\\mu N$ 可知，动摩擦因数一定时，滑动摩擦力与正压力成正比，D 正确。",
+      "tags": ["摩擦力", "静摩擦力", "滑动摩擦力", "易错概念"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-interactions-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "将质量 $m=2.0\\ \\mathrm{kg}$ 的物块放在倾角 $\\theta=37^\\circ$ 的固定斜面上，物块与斜面间的动摩擦因数 $\\mu=0.50$，最大静摩擦力等于滑动摩擦力。现对物块施加一个沿斜面向上的推力 $F$，使物块保持静止。取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。则推力 $F$ 的大小应满足（　　）",
+      "options": [
+        { "id": "A", "text": "$4.0\\ \\mathrm{N}\\le F\\le 20\\ \\mathrm{N}$" },
+        { "id": "B", "text": "$4.0\\ \\mathrm{N}\\le F\\le 12\\ \\mathrm{N}$" },
+        { "id": "C", "text": "$12\\ \\mathrm{N}\\le F\\le 20\\ \\mathrm{N}$" },
+        { "id": "D", "text": "$F\\ge4.0\\ \\mathrm{N}$" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。物块在斜面上受重力、支持力、推力和静摩擦力作用。重力沿斜面向下的分力 $mg\\sin37^\\circ=2.0\\times10\\times0.6\\ \\mathrm{N}=12\\ \\mathrm{N}$，垂直斜面的分力 $mg\\cos37^\\circ=16\\ \\mathrm{N}$，最大静摩擦力 $f_{\\max}=\\mu mg\\cos37^\\circ=0.50\\times16\\ \\mathrm{N}=8.0\\ \\mathrm{N}$。当 $F$ 较小、物块有沿斜面下滑趋势时，静摩擦力沿斜面向上，由平衡条件 $F+f_{\\max}=mg\\sin37^\\circ$ 得 $F_{\\min}=12\\ \\mathrm{N}-8.0\\ \\mathrm{N}=4.0\\ \\mathrm{N}$；当 $F$ 较大、物块有沿斜面上滑趋势时，静摩擦力沿斜面向下，由 $F_{\\max}=mg\\sin37^\\circ+f_{\\max}$ 得 $F_{\\max}=20\\ \\mathrm{N}$。因此 $4.0\\ \\mathrm{N}\\le F\\le20\\ \\mathrm{N}$，A 正确。B 项只考虑了静摩擦力沿斜面向上的一种临界情况，漏掉了推力过大时静摩擦力反向的情形；C 项认为推力至少要等于重力沿斜面的分力 $12\\ \\mathrm{N}$，忽略了静摩擦力可以沿斜面向上帮助支持物块；D 项只给出下界，没有考虑推力过大时物块会上滑。",
+      "tags": ["共点力平衡", "静摩擦力", "临界状态", "斜面模型"],
+      "source": "原创"
+    }
+  ]
+}

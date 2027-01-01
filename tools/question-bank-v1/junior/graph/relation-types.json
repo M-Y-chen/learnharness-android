@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "description": "大学知识网络的关系类型注册表。边文件中只能使用这里登记的 type；程序据此判断方向、对称性和是否必须无环。",
+  "types": [
+    {
+      "id": "prerequisite",
+      "label": "先修/前置",
+      "direction": "directed",
+      "symmetric": false,
+      "acyclic": true,
+      "description": "from 是学习 to 之前应掌握的基础；用于生成学习顺序和前置依赖。相关但可独立学习的关系不应写成 prerequisite。",
+      "fromRole": "先修知识点",
+      "toRole": "后续知识点"
+    },
+    {
+      "id": "related",
+      "label": "主题相关",
+      "direction": "undirected",
+      "symmetric": true,
+      "acyclic": false,
+      "description": "两个考点在概念、方法或应用上相关，适合一起复习或横向联系；不表示硬性先后顺序。",
+      "fromRole": "相关知识点之一",
+      "toRole": "相关知识点之一"
+    },
+    {
+      "id": "contrast",
+      "label": "易混对比",
+      "direction": "undirected",
+      "symmetric": true,
+      "acyclic": false,
+      "description": "两个考点容易混淆或适合对比辨析；用于错因分析、对比复习和辨析题。",
+      "fromRole": "对比知识点之一",
+      "toRole": "对比知识点之一"
+    },
+    {
+      "id": "appliesTo",
+      "label": "方法/概念应用",
+      "direction": "directed",
+      "symmetric": false,
+      "acyclic": false,
+      "description": "from 的方法、定理或概念用于解决 to 中的问题；不替代 prerequisite，也不表示必须先学完 from 才能学 to。",
+      "fromRole": "方法/概念来源",
+      "toRole": "应用场景"
+    }
+  ]
+}

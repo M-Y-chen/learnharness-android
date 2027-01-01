@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "university",
+  "clusterId": "uni-physics",
+  "pointId": "uni-physics-circuit-analysis",
+  "topic": "电路分析",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-uni-physics-circuit-analysis-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "阻值分别为 $6\\ \\Omega$ 和 $3\\ \\Omega$ 的两个定值电阻并联，其等效电阻为（ ）",
+      "options": [
+        {"id": "A", "text": "$2\\ \\Omega$"},
+        {"id": "B", "text": "$3\\ \\Omega$"},
+        {"id": "C", "text": "$4.5\\ \\Omega$"},
+        {"id": "D", "text": "$9\\ \\Omega$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。两电阻并联时 $\\frac{1}{R}=\\frac{1}{R_1}+\\frac{1}{R_2}=\\frac{1}{6}+\\frac{1}{3}=\\frac{1}{2}$，所以 $R=2\\ \\Omega$；也可用 $R=\\frac{R_1R_2}{R_1+R_2}=\\frac{6\\times3}{6+3}=2\\ \\Omega$。并联等效电阻小于任一支路电阻。D 项 $9\\ \\Omega$ 是两电阻串联的结果；C 项 $4.5\\ \\Omega$ 是两电阻阻值的算术平均值，不是并联等效电阻；B 项 $3\\ \\Omega$ 只是其中一个电阻的阻值。",
+      "tags": ["并联电路", "等效电阻", "电阻"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-uni-physics-circuit-analysis-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "一只内阻可忽略的直流电源，其两端电压为 $12\\ \\mathrm{V}$。电阻 $R_1=2\\ \\Omega$ 与由 $R_2=6\\ \\Omega$、$R_3=3\\ \\Omega$ 组成的并联部分串联后接在电源两端，导线电阻不计。求通过 $R_1$ 的电流大小。",
+      "options": [
+        {"id": "A", "text": "$1\\ \\mathrm{A}$"},
+        {"id": "B", "text": "$2\\ \\mathrm{A}$"},
+        {"id": "C", "text": "$3\\ \\mathrm{A}$"},
+        {"id": "D", "text": "$6\\ \\mathrm{A}$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。$R_2$ 与 $R_3$ 并联的等效电阻 $R_{23}=\\frac{6\\times3}{6+3}=2\\ \\Omega$；它与 $R_1$ 串联，总电阻 $R_{\\mathrm{eq}}=R_1+R_{23}=2+2=4\\ \\Omega$。电源内阻可忽略，干路电流 $I=\\frac{U}{R_{\\mathrm{eq}}}=\\frac{12}{4}=3\\ \\mathrm{A}$。由于 $R_1$ 与整个并联部分串联，通过 $R_1$ 的电流就是干路电流 $3\\ \\mathrm{A}$。并联部分电压 $U_{23}=IR_{23}=3\\times2=6\\ \\mathrm{V}$，所以通过 $R_2$ 的电流为 $1\\ \\mathrm{A}$（A 项），通过 $R_3$ 的电流为 $2\\ \\mathrm{A}$（B 项）；D 项 $6\\ \\mathrm{A}$ 是忽略 $R_1$ 后直接按并联部分电阻计算出的电流，不符合题意。",
+      "tags": ["混联电路", "等效电阻", "串联与并联", "欧姆定律"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-uni-physics-circuit-analysis-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "直流电源的电动势 $E=12\\ \\mathrm{V}$，内阻 $r=1.0\\ \\Omega$。外电路中，$R_1=6.0\\ \\Omega$ 与 $R_2=3.0\\ \\Omega$ 并联后，再与 $R_3=1.0\\ \\Omega$ 串联，然后接到电源两端，导线电阻不计。求：\n（1）外电路的等效电阻；\n（2）干路电流 $I$ 和路端电压 $U$；\n（3）通过 $R_1$、$R_2$ 的电流 $I_1$、$I_2$；\n（4）电源的总功率、输出功率和内阻消耗的功率，并检验功率是否平衡。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）$R_1$ 与 $R_2$ 并联的等效电阻 $R_{12}=\\frac{R_1R_2}{R_1+R_2}=\\frac{6.0\\times3.0}{6.0+3.0}=2.0\\ \\Omega$；外电路等效电阻 $R_{\\mathrm{ext}}=R_{12}+R_3=2.0+1.0=3.0\\ \\Omega$。\n（2）整个电路的总电阻 $R=R_{\\mathrm{ext}}+r=3.0+1.0=4.0\\ \\Omega$，干路电流 $I=\\frac{E}{R}=\\frac{12}{4.0}=3.0\\ \\mathrm{A}$；路端电压 $U=E-Ir=12-3.0\\times1.0=9.0\\ \\mathrm{V}$（也可由 $U=IR_{\\mathrm{ext}}=3.0\\times3.0=9.0\\ \\mathrm{V}$ 得到）。\n（3）并联部分两端的电压 $U_{12}=U-IR_3=9.0-3.0\\times1.0=6.0\\ \\mathrm{V}$（或 $U_{12}=IR_{12}=3.0\\times2.0=6.0\\ \\mathrm{V}$）；所以 $I_1=\\frac{U_{12}}{R_1}=\\frac{6.0}{6.0}=1.0\\ \\mathrm{A}$，$I_2=\\frac{U_{12}}{R_2}=\\frac{6.0}{3.0}=2.0\\ \\mathrm{A}$。检验：$I_1+I_2=1.0+2.0=3.0\\ \\mathrm{A}=I$，符合节点电流关系。\n（4）电源总功率 $P_{\\mathrm{tot}}=EI=12\\times3.0=36\\ \\mathrm{W}$；内阻消耗功率 $P_r=I^2r=3.0^2\\times1.0=9.0\\ \\mathrm{W}$；输出功率 $P_{\\mathrm{out}}=UI=9.0\\times3.0=27\\ \\mathrm{W}$（也可由 $P_{\\mathrm{out}}=P_{\\mathrm{tot}}-P_r=36-9.0=27\\ \\mathrm{W}$ 得到）。检验：$P_{\\mathrm{tot}}=36\\ \\mathrm{W}=P_{\\mathrm{out}}+P_r=27+9.0=36\\ \\mathrm{W}$；各电阻消耗的功率分别为 $P_1=I_1^2R_1=1.0^2\\times6.0=6.0\\ \\mathrm{W}$、$P_2=I_2^2R_2=2.0^2\\times3.0=12\\ \\mathrm{W}$、$P_3=I^2R_3=3.0^2\\times1.0=9.0\\ \\mathrm{W}$，合计 $6.0+12+9.0=27\\ \\mathrm{W}=P_{\\mathrm{out}}$，功率平衡。\n评分要点：\n①求出并联部分电阻 $2.0\\ \\Omega$ 和外电路等效电阻 $3.0\\ \\Omega$（2 分；误把 $R_1$、$R_2$ 按串联处理等错误不得分）；\n②正确计入内阻，求出 $I=3.0\\ \\mathrm{A}$、$U=9.0\\ \\mathrm{V}$（2 分；漏掉内阻得 $I=4.0\\ \\mathrm{A}$ 扣 1 分）；\n③求出并联部分电压 $6.0\\ \\mathrm{V}$，进而得到 $I_1=1.0\\ \\mathrm{A}$、$I_2=2.0\\ \\mathrm{A}$（2 分；只写出一个支路电流得 1 分）；\n④求出总功率 $36\\ \\mathrm{W}$、输出功率 $27\\ \\mathrm{W}$、内阻功率 $9.0\\ \\mathrm{W}$（2 分），并检验 $P_{\\mathrm{tot}}=P_{\\mathrm{out}}+P_r$ 或 $P_{\\mathrm{out}}$ 等于各电阻功率之和（1 分）。\n等价表述：求路端电压时用 $U=IR_{\\mathrm{ext}}$ 或 $U=E-Ir$ 均可；求支路电流时先求 $U_{12}$ 再分别除以支路电阻，或先由并联分流关系求 $I_1$、$I_2$ 均可；功率用 $P=UI$、$P=I^2R$、$P=EI-I^2r$ 等公式得到相同结果均给分。",
+      "explanation": "主要思路：混联电路先化简，求出并联部分的等效电阻，再与串联电阻相加得到外电路等效电阻；由于电源有内阻，必须把内阻与整个外电路串联后计算干路电流。干路电流求出后，路端电压是外电路两端电压，不等于电动势；并联部分两端电压等于路端电压减去 $R_3$ 上的电压。各并联支路电压相同，据此求支路电流。最后从能量守恒角度检验功率：电源总功率等于输出功率加内阻消耗功率，输出功率等于外电路各电阻消耗功率之和。\n易错点：把 $R_1$、$R_2$ 误当串联；忽略内阻直接用 $12\\ \\mathrm{V}$ 除以 $3.0\\ \\Omega$ 得 $4.0\\ \\mathrm{A}$；求并联支路电流时误用电动势 $12\\ \\mathrm{V}$ 除以支路电阻；功率平衡时漏掉内阻消耗功率或把电源总功率当成输出功率。",
+      "tags": ["混联电路", "电源内阻", "路端电压", "功率平衡"],
+      "source": "原创"
+    }
+  ]
+}

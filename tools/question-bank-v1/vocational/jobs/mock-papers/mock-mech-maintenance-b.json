@@ -1,0 +1,2063 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-mech-maintenance-b",
+  "title": "机电设备维修员岗位笔试模拟卷（B卷）",
+  "jobId": "job-mech-maintenance",
+  "jobTitle": "机电设备维修员",
+  "familyId": "fam-manufacturing",
+  "familyTitle": "机械与汽车制造",
+  "directionId": "mech",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某带式输送机运行中电机运转正常，但输送带速度明显偏低并有焦糊味，机尾附近 V 带轮处有间歇性尖叫声和冒烟。下列最可能的原因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "电源缺相，电机只有两相运行"
+        },
+        {
+          "id": "B",
+          "text": "减速器齿轮断齿"
+        },
+        {
+          "id": "C",
+          "text": "滚筒轴承严重缺油"
+        },
+        {
+          "id": "D",
+          "text": "V 带张紧不足或带轮磨损，导致带与带轮之间打滑"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。V 带张紧不足、带轮磨损或带受油污时，带与带轮之间摩擦不足而打滑，会伴有尖叫声、焦糊味、冒烟和从动轮转速下降；A 项缺相时电机会发出嗡嗡声、发热甚至堵转，通常不能正常运行；B 项齿轮断齿会有周期性冲击和金属撞击声，一般不会在 V 带轮处冒烟；C 项滚筒轴承缺油主要表现为轴承温度升高和异响，不会使 V 带处打滑冒烟。",
+      "tags": [
+        "带传动",
+        "打滑",
+        "故障判断"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某离心风机运行中轴承座温度由 45 ℃ 持续升至 80 ℃，振动值上升并伴有周期性冲击声，检查润滑油量正常、油质无明显变质。最可能的原因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "滚动轴承滚动体或滚道出现点蚀、剥落等损伤"
+        },
+        {
+          "id": "B",
+          "text": "风机叶轮旋转方向接反"
+        },
+        {
+          "id": "C",
+          "text": "电机电源电压偏低"
+        },
+        {
+          "id": "D",
+          "text": "出风口风量偏小"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。轴承温度持续升高、振动上升并出现周期性冲击声，是滚动体或滚道点蚀、剥落等局部损伤的典型特征，即使润滑正常也会发生；B 项旋转方向接反主要表现为风量、风压不足或不出风；C 项电压偏低会使电机电流增大、转速略降，不会产生轴承部位周期性冲击；D 项风量偏小通常与管网阻力或阀门开度有关，不会引起轴承冲击振动。",
+      "tags": [
+        "滚动轴承",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某带式输送机检修后空载试运行。已知主动带轮直径 140 mm、转速 1440 r/min，从动带轮直径 420 mm。运行稳定后用转速表测得从动带轮实际转速为 432 r/min，该 V 带传动正常弹性滑动率一般不超过 2%。下列判断和处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "理论转速为 480 r/min，实测值低约 10%，仍在带传动允许范围内，可继续满载生产"
+        },
+        {
+          "id": "B",
+          "text": "理论转速为 480 r/min，实测值低约 10%，明显超出正常弹性滑动范围，应停机检查带张紧度、带与带轮磨损及有无油污，调整或更换后重新试车"
+        },
+        {
+          "id": "C",
+          "text": "理论转速为 432 r/min，与实测值相符，说明传动比和安装正确"
+        },
+        {
+          "id": "D",
+          "text": "理论转速为 480 r/min，实测值偏低是空载时的正常现象，加载后会自行恢复到 480 r/min"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。不计弹性滑动时，从动轮理论转速 `n2 = n1 d1 / d2 = 1440 × 140 ÷ 420 = 480 r/min`；实测 432 r/min，比理论值低 48 r/min，弹性滑动率约为 `(480 − 432) ÷ 480 × 100% = 10%`，明显超过正常范围（题设一般不超过 2%）。空载时仍出现如此大的转速损失，应停机检查 V 带张紧度、带和带轮磨损、带轮是否沾油及安装对线情况，必要时调整张紧或更换带，再重新试车。A 项把 10% 的滑动误判为允许范围，继续满载会加剧发热和磨损；C 项把实测转速当成理论值，理论转速应为 480 r/min；D 项错误，空载本应是弹性滑动较小的工况，加载后打滑只会加剧，不会自行恢复。",
+      "tags": [
+        "带传动",
+        "弹性滑动",
+        "转速核算",
+        "故障判断"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "机电维修员要为某台新增冷却泵选配接触器和热继电器，需先估算电机额定电流。该电机额定功率 5.5 kW，额定电压 380 V，额定功率因数 0.85，效率 0.88。按 `P = √3 U I cosφ η` 估算，其额定电流约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8.2 A"
+        },
+        {
+          "id": "B",
+          "text": "9.6 A"
+        },
+        {
+          "id": "C",
+          "text": "11.2 A"
+        },
+        {
+          "id": "D",
+          "text": "15.0 A"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。由 `I = P / (√3 U cosφ η)`，代入得 `I = 5500 ÷ (1.732 × 380 × 0.85 × 0.88) ≈ 5500 ÷ 492.3 ≈ 11.2 A`。选配接触器和热继电器时应按此电流及启动情况选择，并留适当裕量。A 项 8.2 A 接近同时忽略效率 η 和功率因数 cosφ 时的估算值 `5500 ÷ (1.732 × 380) ≈ 8.4 A`；B 项 9.6 A 接近漏乘 η 或 cosφ 其中一项时的估算值（约 9.5～9.8 A），两者都会使选配的接触器、热继电器额定值偏小；D 项明显偏大，会使保护整定值过大，起不到应有的过载保护作用。",
+      "tags": [
+        "额定电流",
+        "电气选配",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某液压机工作时系统压力上不去、噪声增大，油箱油位偏低，油液呈乳白色并含有较多气泡。机电维修员首先应重点检查（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "液压缸活塞密封件是否全部更换"
+        },
+        {
+          "id": "B",
+          "text": "电磁换向阀线圈电压是否偏高"
+        },
+        {
+          "id": "C",
+          "text": "压力表量程是否选大"
+        },
+        {
+          "id": "D",
+          "text": "液压泵吸油管路是否漏气、吸油滤油器是否堵塞以及油箱油量是否不足"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。油液乳化、含气泡、噪声大且压力建立不起来，常见原因是吸油管路漏气、滤油器堵塞或油位过低使泵吸空，应优先检查吸油侧并排除后处理油液；A 项液压缸密封损坏通常表现为内泄、保压困难或外漏，不会使油液普遍乳化含气；B 项线圈电压偏高不属于压力上不去和油液含气的直接原因；C 项压力表量程不影响系统实际压力，也不会产生噪声和气泡。",
+      "tags": [
+        "液压系统",
+        "吸空",
+        "故障判断"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某水泵机组运行中振动随转速升高而增大，联轴器处径向振动明显，靠近联轴器的两个轴承温度偏高，地脚螺栓无松动。最可能的原因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "电机轴与泵轴对中不良"
+        },
+        {
+          "id": "B",
+          "text": "泵的旋转方向接反"
+        },
+        {
+          "id": "C",
+          "text": "吸入管路阀门开度太大"
+        },
+        {
+          "id": "D",
+          "text": "轴承润滑脂加注量偏多"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。两轴对中不良会使联轴器及两端轴承承受附加交变力，表现为振动随转速升高、联轴器附近径向振动明显和轴承温度升高，应停机后用百分表或对中仪检查并调整。B 项旋转方向接反主要表现为流量、扬程不足；C 项阀门开度影响工况流量，不会单独引起联轴器处异常振动；D 项润滑脂过多可能使轴承温升偏快，但一般不引起联轴器处明显径向振动。",
+      "tags": [
+        "联轴器",
+        "对中",
+        "故障判断"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "prompt": "某定轴轮系中，齿轮 1 为主动轮，z1 = 20；齿轮 1 与齿轮 2 外啮合，z2 = 60；齿轮 2 与齿轮 3 同轴固连，z3 = 25；齿轮 3 与齿轮 4 外啮合，z4 = 75。若不计传动损失，则该轮系的总传动比 i14 为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "4.5"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。定轴轮系的总传动比等于各对齿轮传动比的连乘积，i14 = n1/n4 = (z2/z1) × (z4/z3) = (60/20) × (75/25) = 3 × 3 = 9。由于经过两次外啮合，齿轮 4 的转向与齿轮 1 相同。B 的 4.5 和 D 的 18 均为计算错误；C 的 3 只计算了一级传动的传动比，遗漏了另一级。",
+      "tags": [
+        "机械基础",
+        "轮系",
+        "定轴轮系",
+        "传动比"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "prompt": "某热电阻传感器在 0 ℃ 时阻值为 100 Ω，在 0～200 ℃ 范围内其阻值与温度呈线性关系，温度系数为 0.40 Ω/℃。当被测温度为 150 ℃ 时，其阻值为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "160 Ω"
+        },
+        {
+          "id": "B",
+          "text": "140 Ω"
+        },
+        {
+          "id": "C",
+          "text": "170 Ω"
+        },
+        {
+          "id": "D",
+          "text": "150 Ω"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。线性关系下 R = R0 + αt = 100 Ω + 0.40 Ω/℃ × 150 ℃ = 100 Ω + 60 Ω = 160 Ω。B 的 140 Ω 是按温度变化 100 ℃ 计算的；C 的 170 Ω 和 D 的 150 Ω 计算无依据，属于干扰项。",
+      "tags": [
+        "传感器",
+        "温度检测",
+        "热电阻",
+        "阻值计算"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-03",
+      "topic": "常用低压电器与电气识图",
+      "prompt": "某控制电路中，交流接触器线圈的额定电压为 AC 220 V。关于其使用，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "线圈两端应施加额定电压，不能把额定电压为 AC 220 V 的线圈直接接到 AC 380 V 电源上"
+        },
+        {
+          "id": "B",
+          "text": "交流接触器可以直接切断主电路的短路电流"
+        },
+        {
+          "id": "C",
+          "text": "接触器的主触头流过的是小电流，线圈中流过的是大电流"
+        },
+        {
+          "id": "D",
+          "text": "接触器线圈失电后，其主触头仍保持闭合"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。接触器线圈必须施加额定电压，额定电压为 AC 220 V 的线圈若直接接到 AC 380 V 电源上，会因过压而发热甚至烧坏。B 错误：交流接触器能频繁通断较大负载电流，但不能切断短路电流，短路保护应由熔断器或断路器承担；C 错误：接触器利用线圈的小电流控制主触头通断大电流，二者说反了；D 错误：线圈失电后电磁吸力消失，主触头在弹簧作用下断开。",
+      "tags": [
+        "交流接触器",
+        "线圈电压",
+        "主触头",
+        "低压电器"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "prompt": "某齿轮通过 A 型普通平键与轴连接，轴径 45 mm，轮毂长 60 mm。按轴径查表，键的截面尺寸取 14 mm×9 mm。下列键长规格中最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 mm"
+        },
+        {
+          "id": "B",
+          "text": "60 mm"
+        },
+        {
+          "id": "C",
+          "text": "50 mm"
+        },
+        {
+          "id": "D",
+          "text": "20 mm"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。普通平键的键长应根据轮毂长度选取，一般使键长略小于轮毂长度并符合标准长度系列，以保证键能可靠装入且端部不顶住轮毂。轮毂长 60 mm 时，选 50 mm 较合理。A 的 70 mm 超过轮毂长度，无法装入；B 的 60 mm 与轮毂等长，端部容易与轮毂端面干涉、不便装配；D 的 20 mm 过短，挤压面积不足，承载能力低。",
+      "tags": [
+        "机械基础",
+        "平键",
+        "键长",
+        "轴毂连接"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-04",
+      "topic": "光电检测与视觉检测",
+      "prompt": "某光电开关将发射器和接收器分别安装在传送带两侧并相对布置，当工件通过并遮断光束时，接收器输出信号。这种光电开关属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "漫反射式"
+        },
+        {
+          "id": "B",
+          "text": "镜面反射式"
+        },
+        {
+          "id": "C",
+          "text": "对射式"
+        },
+        {
+          "id": "D",
+          "text": "光纤式"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。对射式光电开关的发射器和接收器分离，分别安装在检测区域两侧并相对布置，工件遮挡光路时触发输出信号，检测距离较远、抗环境光干扰能力较强。A 的漫反射式发射器和接收器装在同一侧，靠物体表面漫反射回的光工作；B 的镜面反射式也装在同一侧，靠对面反射镜返回光束；D 的光纤式是按光传输方式划分的类型，不是本题描述的检测方式。",
+      "tags": [
+        "传感器",
+        "光电开关",
+        "对射式",
+        "检测方式"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-04",
+      "topic": "电动机正反转与顺序控制",
+      "prompt": "某三相异步电动机正反转控制线路采用按钮与接触器双重互锁。电动机正转运行中，操作人员未先按停止按钮，直接按下反转启动按钮，正常情况下将出现（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "正转接触器保持吸合，反转接触器同时吸合，电动机继续正转"
+        },
+        {
+          "id": "B",
+          "text": "正转接触器不释放，反转接触器不能吸合，电路无任何变化"
+        },
+        {
+          "id": "C",
+          "text": "正转接触器先释放，反转接触器随后吸合，电动机由正转切换为反转"
+        },
+        {
+          "id": "D",
+          "text": "两个接触器同时吸合，造成电源相间短路"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。复合按钮的常闭触点先断开正转接触器线圈回路，使 KM1 释放；按钮的常开触点随后闭合，在 KM1 常闭互锁触点恢复闭合后接通反转接触器 KM2 线圈，KM2 吸合、电动机反转，因此 C 正确。A、D 描述的是互锁失效时两个接触器同时吸合的危险情形；B 错误：虽然接触器互锁先切断了正转回路，但反转按钮动作后反转回路仍能接通，电动机可以换向。",
+      "tags": [
+        "双重互锁",
+        "正反转控制",
+        "复合按钮",
+        "换向"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-05",
+      "topic": "螺纹连接与联轴器",
+      "prompt": "关于联轴器与离合器的区别及特点，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "联轴器在机器运转过程中可随时使两轴分离或接合"
+        },
+        {
+          "id": "B",
+          "text": "离合器用于把两轴牢固地连接在一起，只有在停车后才能分离"
+        },
+        {
+          "id": "C",
+          "text": "刚性联轴器具有良好的缓冲减振性能，适用于高速有冲击的场合"
+        },
+        {
+          "id": "D",
+          "text": "弹性联轴器可缓冲吸振，并能补偿两轴之间较小的安装偏移"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。弹性联轴器内含弹性元件，能缓冲吸振，并可补偿两轴之间较小的径向、角向或轴向偏移，D 正确。A 错误：联轴器用于把两轴牢固地连接在一起，通常只有在停车并拆卸后才能分离；能在运转中随时分离或接合的是离合器。B 错误：说法正好把联轴器和离合器的功能颠倒了。C 错误：刚性联轴器没有弹性元件，不能缓冲吸振，对两轴对中要求高，不适用于有冲击的场合。",
+      "tags": [
+        "机械基础",
+        "联轴器",
+        "离合器",
+        "弹性联轴器"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-05",
+      "topic": "信号调理与接口电路",
+      "prompt": "某压力变送器输出 4～20 mA 电流信号，对应测量范围 0～1.6 MPa，二者呈线性关系。当测得输出电流为 12 mA 时，对应的压力为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.4 MPa"
+        },
+        {
+          "id": "B",
+          "text": "0.64 MPa"
+        },
+        {
+          "id": "C",
+          "text": "1.0 MPa"
+        },
+        {
+          "id": "D",
+          "text": "0.8 MPa"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。4～20 mA 对应 0～1.6 MPa，12 mA 对应的压力为 (12 − 4) ÷ (20 − 4) × 1.6 MPa = 8 ÷ 16 × 1.6 MPa = 0.8 MPa。A 的 0.4 MPa 对应 8 mA；B 的 0.64 MPa 是误用 8/20 比例算出的结果；C 的 1.0 MPa 计算无依据。解题关键是先减去起点电流 4 mA，再按 16 mA 的满量程电流范围换算。",
+      "tags": [
+        "传感器",
+        "信号调理",
+        "4～20mA",
+        "线性换算"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-05",
+      "topic": "电气控制线路故障排查",
+      "prompt": "某控制线路中，按下启动按钮 SB2 时接触器 KM 不能吸合。保持 SB2 按下，由持证电工按规程用万用表交流电压档测量，发现 SB2 两端电压约为 220 V，而 KM 线圈及其他元件两端电压均约为 0 V。该故障最可能是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "接触器线圈断路"
+        },
+        {
+          "id": "B",
+          "text": "停止按钮常闭触点断路"
+        },
+        {
+          "id": "C",
+          "text": "热继电器常闭触点断路"
+        },
+        {
+          "id": "D",
+          "text": "启动按钮 SB2 的常开触点不能闭合"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。控制回路为串联回路，当 SB2 已按下但其常开触点不能闭合时，断点就在 SB2 处，电源电压 220 V 全部降落在 SB2 两端，其余元件（包括 KM 线圈）两端电压约为 0 V，因此 D 最符合。若 KM 线圈断路，220 V 应主要降在线圈两端；若停止按钮或热继电器常闭触点断路，220 V 应降在相应断路元件两端，而闭合的 SB2 两端电压约为 0 V，故 A、B、C 均不符合测量结果。",
+      "tags": [
+        "故障排查",
+        "控制电路",
+        "电压法",
+        "启动按钮"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-06",
+      "topic": "液压与气压传动基础",
+      "prompt": "某液压泵的输出流量为 20 L/min，系统工作压力为 10 MPa，不计管路损失，则该泵的输出功率约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.33 kW"
+        },
+        {
+          "id": "B",
+          "text": "3.33 kW"
+        },
+        {
+          "id": "C",
+          "text": "4.17 kW"
+        },
+        {
+          "id": "D",
+          "text": "33.3 kW"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。液压功率 P = p × q，其中 q = 20 L/min = 20 × 10⁻³/60 m³/s ≈ 3.33 × 10⁻⁴ m³/s，所以 P = 10 × 10⁶ Pa × 3.33 × 10⁻⁴ m³/s ≈ 3333 W ≈ 3.33 kW。C 的 4.17 kW 是假设泵的总效率为 0.8 时所需的输入功率（3.33 ÷ 0.8 ≈ 4.17 kW），不是输出功率；A、D 是单位换算时小数点出错造成的干扰项。",
+      "tags": [
+        "机械基础",
+        "液压传动",
+        "功率",
+        "流量",
+        "压力"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-06",
+      "topic": "自动化检测系统与抗干扰",
+      "prompt": "某检测系统在 0～100 ℃ 量程内的最大引用误差为 0.5%，则该系统在该量程内的最大绝对误差为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.05 ℃"
+        },
+        {
+          "id": "B",
+          "text": "0.5 ℃"
+        },
+        {
+          "id": "C",
+          "text": "5 ℃"
+        },
+        {
+          "id": "D",
+          "text": "50 ℃"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。引用误差等于最大绝对误差与仪表满量程值之比，因此最大绝对误差 = 满量程 × 最大引用误差 = 100 ℃ × 0.5% = 0.5 ℃。A 的 0.05 ℃ 是小数点位置错误；C 的 5 ℃ 是把 0.5% 误当成 5% 计算；D 的 50 ℃ 是把 0.5 误当成 50% 计算。",
+      "tags": [
+        "传感器",
+        "检测系统",
+        "引用误差",
+        "绝对误差"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-06",
+      "topic": "变频器与伺服控制基础",
+      "prompt": "某三相异步电动机额定频率为 50 Hz，额定转速为 1440 r/min，由变频器驱动。当输出频率为 25 Hz 时，其同步转速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1500 r/min"
+        },
+        {
+          "id": "B",
+          "text": "750 r/min"
+        },
+        {
+          "id": "C",
+          "text": "1440 r/min"
+        },
+        {
+          "id": "D",
+          "text": "720 r/min"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。额定频率 50 Hz 时额定转速为 1440 r/min，略低于同步转速，故同步转速为 1500 r/min，对应磁极对数 p = 60 × 50 ÷ 1500 = 2。频率降为 25 Hz 时，n0 = 60f / p = 60 × 25 ÷ 2 = 750 r/min。A 项 1500 r/min 是 50 Hz 时的同步转速；C 项 1440 r/min 是额定转速且不随频率按比例变化；D 项 720 r/min 是按额定转速 1440 r/min 直接减半得到的转子转速近似值，不是同步转速，均不正确。",
+      "tags": [
+        "变频调速",
+        "同步转速",
+        "频率"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "关于维修记录与备件管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "维修工单应记录故障现象、原因分析、处理措施、更换备件和试车结果，便于追溯"
+        },
+        {
+          "id": "B",
+          "text": "关键备件应建立台账，定期核对库存和状态，避免因缺件延长停机时间"
+        },
+        {
+          "id": "C",
+          "text": "维修记录只在设备报废时有用，日常维修不必填写"
+        },
+        {
+          "id": "D",
+          "text": "备件领用无需登记，随用随取即可"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项完整工单既方便追溯故障规律，也为预防性维修提供依据；B 项关键备件台账可保证库存可用、状态合格，缩短故障停机。C 项错误，日常维修记录是分析重复故障、制定检修计划和掌握设备状态的基础；D 项错误，不登记会造成账物不符、重复采购或紧急时找不到备件。",
+      "tags": [
+        "维修记录",
+        "备件管理"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "关于机电设备故障排查，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "排查电气故障应先断电验电，必要时由持证电工按规程作业，严禁带电随意拆接线"
+        },
+        {
+          "id": "B",
+          "text": "为快速判断，可以用手直接触摸运转中的电机外壳、联轴器和带轮来感觉温度"
+        },
+        {
+          "id": "C",
+          "text": "排查前应先向操作者了解故障前后的现象，如有无异响、异味、冒烟、跳闸等，再结合电气图和检测数据缩小范围"
+        },
+        {
+          "id": "D",
+          "text": "更换损坏元件前应查明其损坏原因，防止换上新件后再次损坏"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 项电气作业必须遵守断电验电和持证操作要求；C 项询问操作者并收集现象信息是快速定位故障的重要起点；D 项查清根因再换件，可避免新件重复损坏。B 项错误，运转中的联轴器、带轮等旋转部位严禁触摸，高温外壳也可能烫伤，应使用测温仪并保持安全距离。",
+      "tags": [
+        "故障排查",
+        "电气安全"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "关于维修作业与生产的配合，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "设备带病运行只要还能生产，维修员就不必向操作工说明风险"
+        },
+        {
+          "id": "B",
+          "text": "检修前应与生产、操作人员确认停机时间，办理停机手续，并做好现场隔离与警示"
+        },
+        {
+          "id": "C",
+          "text": "修复后应先进行点动或空载确认，再按工艺要求试运行，正常后交付使用并做好交接"
+        },
+        {
+          "id": "D",
+          "text": "维修产生的废油、废棉纱可直接倒入下水道或混入生活垃圾"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 项检修前确认停机、办理手续和隔离警示可避免误操作和人员伤害；C 项按“点动—空载—试运行”的顺序确认，能防止带病或带载直接启动损坏设备。A 项错误，带病运行存在安全和突然停机风险，维修员有责任如实告知并记录；D 项错误，废油、废棉纱应按规定分类收集处置，不能随意倾倒或混入生活垃圾。",
+      "tags": [
+        "生产配合",
+        "试车交付",
+        "危废处置"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "prompt": "关于传感器基础与信号转换，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传感器通常需要把温度、压力、位移等非电量转换为电量，以便放大、传输和处理"
+        },
+        {
+          "id": "B",
+          "text": "灵敏度越高，传感器对输入变化的响应越灵敏，但选型时还需综合考虑量程和稳定性"
+        },
+        {
+          "id": "C",
+          "text": "迟滞是指传感器正、反行程输出特性曲线重合的程度，迟滞越大说明重合越好"
+        },
+        {
+          "id": "D",
+          "text": "线性度用最大非线性误差与满量程输出之比表示，线性度数值越大说明线性越好"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。传感器的基本任务是把温度、压力、位移等非电量转换为便于测量、放大、传输和处理的电信号，A 正确；灵敏度越高，传感器对输入变化越敏感，但选型时不能只看灵敏度，还要综合考虑量程、线性度、稳定性和环境适应性，B 正确。C 错误：迟滞是传感器正、反行程输出特性曲线不重合的最大差值，迟滞越小说明正反行程输出越接近，而不是越大越好。D 错误：线性度数值越大，说明最大非线性误差占满量程输出的比例越大，线性越差。",
+      "tags": [
+        "传感器",
+        "信号转换",
+        "灵敏度",
+        "迟滞",
+        "线性度"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "prompt": "某输送线需要在带传动和链传动之间选型。关于这两种传动的特点，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "带传动具有过载打滑的特性，可对电动机和其他零件起到过载保护作用"
+        },
+        {
+          "id": "B",
+          "text": "链传动属于摩擦传动，其平均传动比不准确"
+        },
+        {
+          "id": "C",
+          "text": "V 带两侧面与轮槽侧面接触，靠楔形槽面产生的摩擦力传递动力"
+        },
+        {
+          "id": "D",
+          "text": "带传动通常需要张紧装置，张紧力过小会打滑，过大则降低带和轴承寿命"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。带传动过载时带与带轮打滑，可起到过载保护作用，A 正确；普通 V 带的工作面是两侧面，与轮槽两侧面接触，靠楔形槽面产生的摩擦力传递动力，C 正确；带传动需要张紧，张紧力过小会引起打滑，过大则使带和轴承受力增大、寿命降低，D 正确。B 错误：链传动属于啮合传动，平均传动比准确，只是瞬时链速和瞬时传动比存在波动。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "链传动",
+        "张紧"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-02",
+      "topic": "电动机启动、制动与调速基础",
+      "prompt": "关于三相异步电动机的启动、制动与调速，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "笼型异步电动机直接启动时启动电流较大，频繁启动会使绕组发热加剧"
+        },
+        {
+          "id": "B",
+          "text": "反接制动主要用于大容量电动机的平稳停车，制动转矩小、能量消耗少"
+        },
+        {
+          "id": "C",
+          "text": "变频调速通过改变定子电源频率来改变同步转速，可实现平滑调速"
+        },
+        {
+          "id": "D",
+          "text": "星形—三角形降压启动适用于空载或轻载启动的三角形联结笼型异步电动机"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。直接启动时启动电流较大，频繁启动使绕组发热加剧，A 正确；变频调速通过改变定子电源频率改变同步转速，可平滑调速，C 正确；Y-Δ 启动适用于空载或轻载启动的三角形联结笼型电动机，D 正确。B 错误：反接制动制动转矩大、能量消耗较大，通常用于不频繁制动的小容量电动机，而不是大容量电动机的平稳停车；大容量电动机平稳停车多采用能耗制动等方案。",
+      "tags": [
+        "异步电动机",
+        "启动",
+        "制动",
+        "调速"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "prompt": "关于温度、压力与流量检测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电偶测温时不需要冷端温度补偿，直接读取热电势即可得到被测温度"
+        },
+        {
+          "id": "B",
+          "text": "热电阻测温通常采用三线制接法，以减小连接导线电阻对测量结果的影响"
+        },
+        {
+          "id": "C",
+          "text": "弹簧管压力表指示的是表压，若表压为 0.4 MPa、当地大气压约为 0.1 MPa，则绝对压力约为 0.5 MPa"
+        },
+        {
+          "id": "D",
+          "text": "电磁流量计可以测量气体流量"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。热电阻测温通常采用三线制接法，使连接导线电阻分别接入电桥的两个臂，从而减小导线电阻及其温度变化对测量结果的影响，B 正确；弹簧管压力表指示的是表压，绝对压力 = 表压 + 当地大气压 = 0.4 MPa + 0.1 MPa = 0.5 MPa，C 正确。A 错误：热电偶的热电势取决于热端与冷端的温度差，必须进行冷端温度补偿（或保持冷端恒温、使用补偿导线和补偿电路）才能得到被测温度。D 错误：电磁流量计要求被测介质导电，气体通常不导电，不能用于测量气体流量。",
+      "tags": [
+        "传感器",
+        "热电偶",
+        "热电阻",
+        "表压",
+        "电磁流量计"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "prompt": "关于轴、键连接与滚动轴承，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "心轴既承受弯矩又传递转矩，是减速器中最常见的轴"
+        },
+        {
+          "id": "B",
+          "text": "普通平键连接中，键的侧面是工作面，靠挤压传递转矩"
+        },
+        {
+          "id": "C",
+          "text": "滚动轴承一般由外圈、内圈、滚动体和保持架组成"
+        },
+        {
+          "id": "D",
+          "text": "轴上零件轴向固定常采用轴肩、套筒、圆螺母、轴端挡圈等方式"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。普通平键连接中键的侧面为工作面，靠侧面挤压传递转矩，B 正确；滚动轴承一般由外圈、内圈、滚动体和保持架组成，C 正确；轴上零件轴向固定常采用轴肩、套筒、圆螺母、轴端挡圈、弹性挡圈等方式，D 正确。A 错误：心轴只承受弯矩而不传递转矩，既承受弯矩又传递转矩的是转轴。",
+      "tags": [
+        "机械基础",
+        "轴",
+        "平键",
+        "滚动轴承",
+        "轴向固定"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "夜班时一台关键设备突然故障停机，生产班长催着尽快恢复生产，现场只有你和一名新入职的辅助工。有人提议：“先把防护罩拆掉，带电调整一下限位开关试试，应该很快就好。”请回答：\n(1) 作为机电维修员，你应坚持哪些安全原则？（至少 3 点，4 分）\n(2) 写出你的处置步骤。（至少 4 步，4 分）\n(3) 如果生产确实紧急，可以采取哪些合规的临时安排？（至少 2 点，2 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 安全原则：①坚持“安全第一”，拒绝带电拆检和拆除防护罩运行等违章指挥；②停机、切断电源并挂牌上锁、验电，确认运动部件停稳和余能释放后方可作业；③电气作业由持证电工按规程进行，辅助工不得独立从事电工作业，应明确分工和监护；④向班长说明风险，必要时报告设备主管或值班负责人，不能因催产而冒险作业。\n(2) 处置步骤：①向操作工了解故障现象和发生过程，报告班组长或设备主管；②办理停机手续，执行停电、挂牌上锁、验电，设置警示；③按先询问、先外部后内部、先简单后复杂的思路检查限位开关、接线、电源、传感器和机械部分，查明原因；④修复或更换合格备件，恢复防护罩和急停等安全装置；⑤清理现场，先点动、空载试运行，再逐步加载，确认正常后办理交接并填写维修记录。\n(3) 合规的临时安排：①报告设备主管和生产调度，评估能否切换到备用设备或调整生产计划；②故障原因未查明、存在安全或设备损坏风险时不得临时运行；确需临时运行时，须经设备主管和生产负责人审批，在确保安全和不影响设备的前提下按规程采取降负荷、限时运行等措施，明确监控指标、停机条件和整改期限，并加强监视、做好随时停机准备；③安排有资质人员在合适的停机窗口尽快彻底检修，并做好交接班记录和警示标识。\n评分要点：第(1)问写出至少 3 点安全原则得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问写出至少 4 个合理处置步骤得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(3)问写出至少 2 点合规临时安排得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查机电维修员在抢修压力下坚守安全规程、拒绝违章指挥并妥善协调生产的能力。正确做法是明确拒绝带电拆检和拆除防护罩，按停机、隔离、检查、修复、试车的流程处理；紧急情况下通过备用设备、调整计划或经审批的限时监视运行等合规方式缓解，而不是冒险作业。常见错误：碍于情面带电作业；让辅助工独立进行电气操作；只口头答应却不报告和记录。",
+      "tags": [
+        "安全原则",
+        "抢修",
+        "沟通协调"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "你在交接班点检时发现：某设备的带轮防护罩固定螺栓松动，传动带磨损严重、有明显裂纹，而早班生产任务较紧，操作工说“先干完这班，下午再修”。请回答：\n(1) 你会如何与操作工和班组长沟通？请写出沟通要点。（至少 3 点，4 分）\n(2) 说明该隐患不处理的危害。（至少 2 点，2 分）\n(3) 提出处置方案，并说明如何推动隐患闭环。（至少 3 点，4 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 沟通要点：①先说明具体隐患和可能后果：防护罩螺栓松动、传动带磨损开裂，存在人员卷入和带断裂伤人的风险，语气平和、就事论事；②明确自己的职责是保障设备与人员安全，并不是故意影响生产；③与班组长、生产调度沟通，说明预计停机处理时间和影响，商量利用换班、换型或短时停机窗口处理；④记录沟通结果，必要时向设备主管报告，请其协调；⑤如未获同意，坚持隐患未消除前不得拆除防护罩或靠近危险部位运行，并做好警示。\n(2) 危害：①防护罩松动可能脱落或使人体接触带轮、传动带，造成卷入、挤压等伤害；②传动带磨损开裂可能突然断裂甩出伤人，或打滑、脱落导致设备突然停机；③长期不处理会加剧带轮磨损，扩大故障和维修成本。\n(3) 处置与闭环：①能立即处理的，按停机、断电、挂牌上锁程序更换传动带、紧固防护罩螺栓；②无法立即处理的，报告班组长和设备主管，开具隐患整改单，明确责任人和完成时间，做好隔离和警示标识；③在隐患消除前加强巡检，必要时安排降负荷或停机，禁止无防护运行；④整改后试车确认防护罩牢固、带张紧合适，复查并销项；⑤将隐患点和处理情况记入点检、维修记录并在班前会提醒，防止重复发生。\n评分要点：第(1)问写出至少 3 个有效沟通要点得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问说明至少 2 点危害得 2 分，写出 1 点得 1 分；第(3)问写出至少 3 点处置或闭环措施得 4 分，写出 2 点得 3 分，写出 1 点得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查维修员发现传动防护隐患后与生产人员沟通、坚持安全底线并推动整改闭环的能力。关键是说明具体风险和处置时间，争取生产配合；隐患未消除前不得无防护运行，同时通过整改单、责任人和复查销项实现闭环。常见错误：迁就进度留下隐患；只口头提醒不留记录；自行拆除防护罩“先跑起来”。",
+      "tags": [
+        "隐患整改",
+        "沟通",
+        "闭环管理"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某车间对近一个月设备故障停机情况统计如下：因润滑不良造成轴承损坏 3 次，累计停机 9 小时；因接线端子松动、缺相造成电机故障 2 次，累计停机 4 小时；因备件缺货等待造成停机延长 2 次，累计多停机 6 小时；因操作工未按规程清理滤网造成压力不足 2 次，累计停机 2 小时。请回答：\n(1) 根据数据指出主要问题和应优先改进的方向，并说明理由。（3 分）\n(2) 提出至少 4 条改进措施。（4 分）\n(3) 如何跟踪验证改进效果？请写出至少 2 项可衡量的指标或做法。（3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要问题：润滑不良导致的轴承损坏停机时间最长（9 小时）、次数最多（3 次），是优先改进方向；其次是备件缺货造成的停机延长（多停机 6 小时）。理由：润滑和备件问题既造成较大停机损失，又可通过点检、润滑计划和备件储备加以预防；接线松动和滤网清理问题反映点检和操作培训不足，也应同步改进。\n(2) 改进措施：①完善润滑“五定”，明确轴承润滑部位、油品牌号、加注量、周期和责任人，定期检查油位、油质和油温；②修订点检表，把轴承温度、振动、润滑状态以及接线端子发热、松动检查纳入日常和定期点检；③对电气柜接线端子开展定期紧固和红外测温，重点检查接触器、熔断器和电机接线盒，防止缺相；④建立关键备件清单和安全库存，定期盘点、提前采购，缩短领用时间；⑤加强操作工培训，明确滤网清理周期和规程，把清理纳入班前点检；⑥对重复故障开展原因分析，落实整改并跟踪；⑦建立设备故障台账，定期分析停机时间和故障规律，优化预防性维修计划。\n(3) 验证：①统计改进后每月轴承损坏次数、润滑相关故障停机小时数是否下降；②统计因备件缺货造成的停机延长次数和时长；③统计电机因接线松动、缺相故障次数及滤网清理执行率；④检查点检、润滑、备件台账记录的完整性和执行率，并比较月度总停机时间。\n评分要点：第(1)问指出润滑和备件问题并说明理由得 3 分，只指出问题未说明理由得 2 分；第(2)问写出至少 4 条具体可行措施得 4 分，写出 2～3 条得 2 分，写出 1 条得 1 分；第(3)问写出至少 2 项可衡量指标或做法得 3 分，写出 1 项得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查维修员依据故障停机数据识别主要问题、提出预防性改进并用指标验证效果的能力。润滑油品、周期和清洁度问题可通过“五定”和点检解决；备件缺货要靠台账和安全库存；接线松动、滤网清理需通过点检和培训预防。常见错误：只按故障次数排序而忽视停机时长；措施停留在“加强管理”等口号；没有可比较的验证指标。",
+      "tags": [
+        "数据分析",
+        "预防性维修",
+        "改进"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "prompt": "某温度检测装置将温度变化转换为电压信号。请回答：\n(1) 传感器一般由哪三部分组成？各起什么作用？\n(2) 传感器的静态特性主要有哪些指标？写出四个。\n(3) 什么是灵敏度？某温度传感器在量程内温度变化 20 ℃ 时输出电压变化 0.40 V，求该传感器的灵敏度。\n(4) 按基本工作原理，传感器可分为哪些类型？写出四类。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 传感器一般由敏感元件、转换元件和转换电路三部分组成。敏感元件直接感受被测量，并输出与被测量有确定关系的物理量；转换元件将敏感元件的输出转换为电参量或电信号；转换电路将转换元件输出的电信号进行放大、变换和处理，使其便于传输、显示、记录和控制。\n(2) 静态特性指标主要有线性度、灵敏度、迟滞、重复性、漂移、分辨力（分辨率）、阈值、测量范围（量程）等，写出其中四个即可。\n(3) 灵敏度是传感器输出变化量与引起该变化的输入变化量之比，即 S = Δy/Δx。本题中 S = 0.40 V ÷ 20 ℃ = 0.02 V/℃ = 20 mV/℃。\n(4) 按基本工作原理，传感器可分为电阻式、电容式、电感式、压电式、热电式、光电式、磁电式、霍尔式等，写出其中四类即可。\n评分要点：第(1)问三部分及其作用各 1 分，共 3 分；第(2)问每个指标 0.5 分，共 2 分；第(3)问答出灵敏度定义得 1 分、计算结果正确得 2 分，共 3 分；第(4)问每类 0.5 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查传感器的组成、静态特性、灵敏度和分类。传感器通过敏感元件感受被测量，再由转换元件将其转换为电信号，经转换电路处理后输出。灵敏度反映输出对输入变化的响应程度，计算时用输出变化量除以输入变化量，并注意单位：0.40 V ÷ 20 ℃ = 0.02 V/℃，即 20 mV/℃。静态特性指标用于评价传感器在稳态输入下的性能。常见错误是把灵敏度算成输入变化量与输出变化量之比，或把迟滞、重复性等指标的含义混淆。",
+      "tags": [
+        "传感器",
+        "静态特性",
+        "灵敏度",
+        "传感器分类"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "prompt": "某减速器输入轴同时承受弯矩和转矩，轴上装有齿轮（轮毂长 60 mm）和滚动轴承。请回答：\n(1) 该轴属于哪类轴？为什么？\n(2) 普通平键连接的工作原理是什么？其主要失效形式是什么？\n(3) 滚动轴承由哪四部分组成？\n(4) 滚动轴承代号 6208 中，类型代号和内径代号分别表示什么？其内径是多少毫米？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 该轴既承受弯矩又传递转矩，属于转轴。心轴只承受弯矩而不传递转矩，传动轴主要传递转矩而不承受或只承受很小的弯曲作用，均不符合题意。\n(2) 普通平键连接靠键的侧面与轴槽、轮毂槽的侧面相互挤压来传递转矩，键的侧面是工作面。其主要失效形式是较弱零件（通常是轮毂或键）的工作面被压溃；对于导向平键和滑键，主要失效形式是工作面磨损。\n(3) 滚动轴承一般由外圈、内圈、滚动体和保持架四部分组成。外圈与轴承座孔配合，内圈与轴颈配合，滚动体在内外圈滚道之间滚动，保持架使滚动体均匀分布。\n(4) 类型代号“6”表示深沟球轴承；内径代号“08”表示内径为 8 × 5 = 40 mm（内径代号为 04 及以上时，内径 = 代号 × 5 mm）；代号中的“2”（即 02）为尺寸系列代号。\n评分要点：第(1)问判断为转轴并说明既承受弯矩又传递转矩得 2 分；第(2)问答出靠侧面挤压传递转矩得 1 分、答出压溃或工作面磨损得 1 分，共 2 分；第(3)问答出外圈、内圈、滚动体、保持架得 3 分；第(4)问答出深沟球轴承得 1 分、内径 40 mm 得 2 分，共 3 分。意思相近即可。",
+      "explanation": "本题考查轴的分类、平键连接和滚动轴承的基础知识。转轴同时承受弯矩和转矩，是减速器中最常见的轴；心轴只受弯矩，传动轴主要传转矩。普通平键靠侧面挤压传转矩，主要失效是工作面压溃，导向平键和滑键则主要是磨损。滚动轴承由外圈、内圈、滚动体和保持架组成。轴承代号 6208 中，6 为深沟球轴承，08 表示内径 40 mm。常见错误是把心轴和转轴混淆，或把平键的上下表面当作工作面，以及把内径代号直接当作毫米数。",
+      "tags": [
+        "机械基础",
+        "轴",
+        "平键",
+        "滚动轴承",
+        "轴承代号"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-06",
+      "topic": "变频器与伺服控制基础",
+      "prompt": "某三相异步电动机采用变频器调速，铭牌额定频率为 50 Hz、额定转速为 1440 r/min、额定电压为 380 V。请回答：\n(1) 在额定频率以下调速时，变频器为什么通常要同时降低输出电压，使 U/f 基本恒定？\n(2) 写出变频调速的两个主要优点；\n(3) 某数控滑台要求精确的位置定位和速度跟随，应选用变频器驱动还是伺服驱动？说明伺服系统与普通异步电动机变频调速在控制目标上的主要区别；\n(4) 变频器通电调试前应确认哪些安全事项（写出两项）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 电动机感应电动势近似为 E ≈ 4.44fNΦ。若频率 f 降低而电压 U 不随之降低，磁通 Φ 会增大，导致铁芯饱和、励磁电流和铁损急剧增加、电动机过热；因此额定频率以下调速时通常同时降低输出电压，保持 U/f 基本恒定，使磁通基本不变、电动机允许输出转矩基本稳定。\n(2) 主要优点：调速平滑、无级，调速范围宽；效率较高、节能（尤其风机、水泵类负载）；启停平稳、对电网冲击小；便于与 PLC 等配合实现自动控制（写出两点即可）。\n(3) 应选用伺服驱动。伺服系统以位置、速度、转矩的精确闭环控制为目标，通常带编码器等反馈装置，定位精度和动态响应高；普通异步电动机变频调速多为转速开环或简单闭环控制，主要用于风机、水泵、传送带等连续调速场合，定位精度有限。\n(4) 安全事项：确认变频器可靠接地，输入电源端子与电动机输出端子接线正确、紧固，防护罩安装到位；确认电动机参数与变频器设定匹配，合理设置频率范围、加减速时间和输出限幅；先空载或低速试运行，确认转向、电流、温升正常后再带载；改接线必须断电后进行，并由具备资质的人员操作（写出两项即可）。\n评分要点：第(1)问答出频率降低会使磁通增大、铁芯饱和、发热，故保持 U/f 恒定得 3 分；第(2)问写出两个优点得 2 分；第(3)问选伺服并说明位置/速度闭环控制与变频调速目标不同得 2 分；第(4)问写出两项安全事项得 2 分。意思相近即可。",
+      "explanation": "本题考查变频调速的 U/f 控制、特点及与伺服控制的目标差异。异步电动机的磁通由电压和频率共同决定，额定频率以下调速必须保持 U/f 基本恒定，防止低频时磁通增大、铁芯饱和。变频调速平滑、节能，但普通变频驱动多面向连续调速；伺服系统强调精确的位置和速度闭环，带有反馈装置。调试时应注意接地、接线和参数设置，先空载后带载。",
+      "tags": [
+        "变频器",
+        "U/f 控制",
+        "伺服系统",
+        "调试安全"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-mech-maintenance-07",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-mech-maintenance-08",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-mech-maintenance-09",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-mech-maintenance-10",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-mech-maintenance-11",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-mech-maintenance-12",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mech-base-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-mech-sensor-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-elec-motor-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mech-base-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-mech-sensor-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-elec-motor-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mech-base-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-mech-sensor-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-elec-motor-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mech-base-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-mech-sensor-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-elec-motor-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-mech-maintenance-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-mech-maintenance-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-mech-maintenance-18",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-mech-sensor-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-mech-base-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-elec-motor-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-mech-sensor-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-mech-base-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-mech-maintenance-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 安全原则：①坚持“安全第一”，拒绝带电拆检和拆除防护罩运行等违章指挥；②停机、切断电源并挂牌上锁、验电，确认运动部件停稳和余能释放后方可作业；③电气作业由持证电工按规程进行，辅助工不得独立从事电工作业，应明确分工和监护；④向班长说明风险，必要时报告设备主管或值班负责人，不能因催产而冒险作业。\n(2) 处置步骤：①向操作工了解故障现象和发生过程，报告班组长或设备主管；②办理停机手续，执行停电、挂牌上锁、验电，设置警示；③按先询问、先外部后内部、先简单后复杂的思路检查限位开关、接线、电源、传感器和机械部分，查明原因；④修复或更换合格备件，恢复防护罩和急停等安全装置；⑤清理现场，先点动、空载试运行，再逐步加载，确认正常后办理交接并填写维修记录。\n(3) 合规的临时安排：①报告设备主管和生产调度，评估能否切换到备用设备或调整生产计划；②故障原因未查明、存在安全或设备损坏风险时不得临时运行；确需临时运行时，须经设备主管和生产负责人审批，在确保安全和不影响设备的前提下按规程采取降负荷、限时运行等措施，明确监控指标、停机条件和整改期限，并加强监视、做好随时停机准备；③安排有资质人员在合适的停机窗口尽快彻底检修，并做好交接班记录和警示标识。\n评分要点：第(1)问写出至少 3 点安全原则得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问写出至少 4 个合理处置步骤得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(3)问写出至少 2 点合规临时安排得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-mech-maintenance-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 沟通要点：①先说明具体隐患和可能后果：防护罩螺栓松动、传动带磨损开裂，存在人员卷入和带断裂伤人的风险，语气平和、就事论事；②明确自己的职责是保障设备与人员安全，并不是故意影响生产；③与班组长、生产调度沟通，说明预计停机处理时间和影响，商量利用换班、换型或短时停机窗口处理；④记录沟通结果，必要时向设备主管报告，请其协调；⑤如未获同意，坚持隐患未消除前不得拆除防护罩或靠近危险部位运行，并做好警示。\n(2) 危害：①防护罩松动可能脱落或使人体接触带轮、传动带，造成卷入、挤压等伤害；②传动带磨损开裂可能突然断裂甩出伤人，或打滑、脱落导致设备突然停机；③长期不处理会加剧带轮磨损，扩大故障和维修成本。\n(3) 处置与闭环：①能立即处理的，按停机、断电、挂牌上锁程序更换传动带、紧固防护罩螺栓；②无法立即处理的，报告班组长和设备主管，开具隐患整改单，明确责任人和完成时间，做好隔离和警示标识；③在隐患消除前加强巡检，必要时安排降负荷或停机，禁止无防护运行；④整改后试车确认防护罩牢固、带张紧合适，复查并销项；⑤将隐患点和处理情况记入点检、维修记录并在班前会提醒，防止重复发生。\n评分要点：第(1)问写出至少 3 个有效沟通要点得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问说明至少 2 点危害得 2 分，写出 1 点得 1 分；第(3)问写出至少 3 点处置或闭环措施得 4 分，写出 2 点得 3 分，写出 1 点得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-mech-maintenance-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要问题：润滑不良导致的轴承损坏停机时间最长（9 小时）、次数最多（3 次），是优先改进方向；其次是备件缺货造成的停机延长（多停机 6 小时）。理由：润滑和备件问题既造成较大停机损失，又可通过点检、润滑计划和备件储备加以预防；接线松动和滤网清理问题反映点检和操作培训不足，也应同步改进。\n(2) 改进措施：①完善润滑“五定”，明确轴承润滑部位、油品牌号、加注量、周期和责任人，定期检查油位、油质和油温；②修订点检表，把轴承温度、振动、润滑状态以及接线端子发热、松动检查纳入日常和定期点检；③对电气柜接线端子开展定期紧固和红外测温，重点检查接触器、熔断器和电机接线盒，防止缺相；④建立关键备件清单和安全库存，定期盘点、提前采购，缩短领用时间；⑤加强操作工培训，明确滤网清理周期和规程，把清理纳入班前点检；⑥对重复故障开展原因分析，落实整改并跟踪；⑦建立设备故障台账，定期分析停机时间和故障规律，优化预防性维修计划。\n(3) 验证：①统计改进后每月轴承损坏次数、润滑相关故障停机小时数是否下降；②统计因备件缺货造成的停机延长次数和时长；③统计电机因接线松动、缺相故障次数及滤网清理执行率；④检查点检、润滑、备件台账记录的完整性和执行率，并比较月度总停机时间。\n评分要点：第(1)问指出润滑和备件问题并说明理由得 3 分，只指出问题未说明理由得 2 分；第(2)问写出至少 4 条具体可行措施得 4 分，写出 2～3 条得 2 分，写出 1 条得 1 分；第(3)问写出至少 2 项可衡量指标或做法得 3 分，写出 1 项得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-mech-sensor-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 传感器一般由敏感元件、转换元件和转换电路三部分组成。敏感元件直接感受被测量，并输出与被测量有确定关系的物理量；转换元件将敏感元件的输出转换为电参量或电信号；转换电路将转换元件输出的电信号进行放大、变换和处理，使其便于传输、显示、记录和控制。\n(2) 静态特性指标主要有线性度、灵敏度、迟滞、重复性、漂移、分辨力（分辨率）、阈值、测量范围（量程）等，写出其中四个即可。\n(3) 灵敏度是传感器输出变化量与引起该变化的输入变化量之比，即 S = Δy/Δx。本题中 S = 0.40 V ÷ 20 ℃ = 0.02 V/℃ = 20 mV/℃。\n(4) 按基本工作原理，传感器可分为电阻式、电容式、电感式、压电式、热电式、光电式、磁电式、霍尔式等，写出其中四类即可。\n评分要点：第(1)问三部分及其作用各 1 分，共 3 分；第(2)问每个指标 0.5 分，共 2 分；第(3)问答出灵敏度定义得 1 分、计算结果正确得 2 分，共 3 分；第(4)问每类 0.5 分，共 2 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-mech-base-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 该轴既承受弯矩又传递转矩，属于转轴。心轴只承受弯矩而不传递转矩，传动轴主要传递转矩而不承受或只承受很小的弯曲作用，均不符合题意。\n(2) 普通平键连接靠键的侧面与轴槽、轮毂槽的侧面相互挤压来传递转矩，键的侧面是工作面。其主要失效形式是较弱零件（通常是轮毂或键）的工作面被压溃；对于导向平键和滑键，主要失效形式是工作面磨损。\n(3) 滚动轴承一般由外圈、内圈、滚动体和保持架四部分组成。外圈与轴承座孔配合，内圈与轴颈配合，滚动体在内外圈滚道之间滚动，保持架使滚动体均匀分布。\n(4) 类型代号“6”表示深沟球轴承；内径代号“08”表示内径为 8 × 5 = 40 mm（内径代号为 04 及以上时，内径 = 代号 × 5 mm）；代号中的“2”（即 02）为尺寸系列代号。\n评分要点：第(1)问判断为转轴并说明既承受弯矩又传递转矩得 2 分；第(2)问答出靠侧面挤压传递转矩得 1 分、答出压溃或工作面磨损得 1 分，共 2 分；第(3)问答出外圈、内圈、滚动体、保持架得 3 分；第(4)问答出深沟球轴承得 1 分、内径 40 mm 得 2 分，共 3 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-elec-motor-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 电动机感应电动势近似为 E ≈ 4.44fNΦ。若频率 f 降低而电压 U 不随之降低，磁通 Φ 会增大，导致铁芯饱和、励磁电流和铁损急剧增加、电动机过热；因此额定频率以下调速时通常同时降低输出电压，保持 U/f 基本恒定，使磁通基本不变、电动机允许输出转矩基本稳定。\n(2) 主要优点：调速平滑、无级，调速范围宽；效率较高、节能（尤其风机、水泵类负载）；启停平稳、对电网冲击小；便于与 PLC 等配合实现自动控制（写出两点即可）。\n(3) 应选用伺服驱动。伺服系统以位置、速度、转矩的精确闭环控制为目标，通常带编码器等反馈装置，定位精度和动态响应高；普通异步电动机变频调速多为转速开环或简单闭环控制，主要用于风机、水泵、传送带等连续调速场合，定位精度有限。\n(4) 安全事项：确认变频器可靠接地，输入电源端子与电动机输出端子接线正确、紧固，防护罩安装到位；确认电动机参数与变频器设定匹配，合理设置频率范围、加减速时间和输出限幅；先空载或低速试运行，确认转向、电流、温升正常后再带载；改接线必须断电后进行，并由具备资质的人员操作（写出两项即可）。\n评分要点：第(1)问答出频率降低会使磁通增大、铁芯饱和、发热，故保持 U/f 恒定得 3 分；第(2)问写出两个优点得 2 分；第(3)问选伺服并说明位置/速度闭环控制与变频调速目标不同得 2 分；第(4)问写出两项安全事项得 2 分。意思相近即可。"
+    }
+  ]
+}

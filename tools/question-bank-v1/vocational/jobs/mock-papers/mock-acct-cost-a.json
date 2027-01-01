@@ -1,0 +1,2053 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-acct-cost-a",
+  "title": "成本核算员岗位笔试模拟卷（A卷）",
+  "jobId": "job-acct-cost",
+  "jobTitle": "成本核算员",
+  "familyId": "fam-finance",
+  "familyTitle": "财经与税务",
+  "directionId": "acct",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-cost-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "成本核算员在设置产品成本项目时，下列各项中属于产品成本项目的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接材料"
+        },
+        {
+          "id": "B",
+          "text": "管理费用"
+        },
+        {
+          "id": "C",
+          "text": "销售费用"
+        },
+        {
+          "id": "D",
+          "text": "财务费用"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。产品成本项目一般包括直接材料、直接人工和制造费用等，直接材料是构成产品实体的原材料等支出。B、C、D 项的管理费用、销售费用和财务费用属于期间费用，直接计入当期损益，不计入产品生产成本。",
+      "tags": [
+        "成本核算员",
+        "成本项目",
+        "直接材料"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-cost-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "某基本生产车间本月发生下列支出，其中应计入制造费用的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厂部行政管理人员工资"
+        },
+        {
+          "id": "B",
+          "text": "生产车间一般耗用的机物料消耗"
+        },
+        {
+          "id": "C",
+          "text": "专设销售机构人员的工资"
+        },
+        {
+          "id": "D",
+          "text": "企业为筹集资金支付的借款利息"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。制造费用是生产车间为组织和管理生产所发生的间接费用，车间一般耗用的机物料消耗属于制造费用。A 项厂部管理人员工资计入管理费用；C 项专设销售机构人员工资计入销售费用；D 项借款利息计入财务费用。",
+      "tags": [
+        "成本核算员",
+        "制造费用",
+        "费用归属"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-cost-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "成本核算员在归集和分配生产费用时，下列做法符合成本核算要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为简化核算，将管理费用按生产工时平均分配到各种产品成本中"
+        },
+        {
+          "id": "B",
+          "text": "将下月才受益的预付保险费全部计入本月产品成本"
+        },
+        {
+          "id": "C",
+          "text": "能直接确定归属某产品的直接材料，直接计入该产品成本；不能直接归属的制造费用，按合理标准分配计入各产品成本"
+        },
+        {
+          "id": "D",
+          "text": "将所有间接费用按产品数量平均分配，不考虑各产品实际耗用情况"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。成本核算应区分应计入产品成本与期间费用的支出，直接费用直接计入，间接费用按受益原则选择合理标准分配。A 项管理费用属于期间费用，不应分配计入产品成本；B 项预付保险费应按受益期间分摊，不能全部计入本月；D 项不考虑实际耗用而平均分配，会导致成本失真。",
+      "tags": [
+        "成本核算员",
+        "成本归集",
+        "费用分配原则"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-cost-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "成本核算员采用约当产量比例法，将生产费用在完工产品与月末在产品之间进行分配。该方法的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将月末在产品视同完工产品，按实际数量平均分配"
+        },
+        {
+          "id": "B",
+          "text": "只按完工产品数量分配，月末在产品不负担任何成本"
+        },
+        {
+          "id": "C",
+          "text": "按完工产品与在产品的定额费用比例分配，不考虑完工程度"
+        },
+        {
+          "id": "D",
+          "text": "按月末在产品的完工程度将其折算为约当产量，再按完工产品产量与在产品约当产量的比例分配生产费用"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。约当产量比例法是按在产品完工程度折算为相当于完工产品的数量，再按完工产品产量与在产品约当产量的比例分配费用。A 项忽略完工程度；B 项不符合受益原则，在产品也应负担相应成本；C 项描述的是定额比例法，不是约当产量比例法。",
+      "tags": [
+        "成本核算员",
+        "约当产量比例法",
+        "在产品"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-cost-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "成本核算员在归集和分配生产工人工资费用时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "能直接确定归属某产品的生产工人工资直接计入该产品成本；生产多种产品共同发生的计时工资，按合理标准分配计入各产品成本"
+        },
+        {
+          "id": "B",
+          "text": "生产工人的工资全部计入管理费用"
+        },
+        {
+          "id": "C",
+          "text": "生产工人的工资全部计入制造费用，无需区分产品"
+        },
+        {
+          "id": "D",
+          "text": "生产工人工资按各产品售价比例分配，售价高的产品多负担"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。直接人工费用能直接归属某产品的，直接计入该产品成本；共同发生的生产工人工资应按生产工时等合理标准分配。B 项生产工人工资属于产品成本，不是管理费用；C 项直接人工应单独作为成本项目核算，不应全部计入制造费用；D 项售价高低与人工耗用无直接关系，按售价分配不合理。",
+      "tags": [
+        "成本核算员",
+        "直接人工",
+        "工资分配"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-cost-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "某企业生产组织为大量大批单步骤生产，管理上不要求按生产步骤计算产品成本。该企业最适宜采用的成本核算方法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分批法"
+        },
+        {
+          "id": "B",
+          "text": "品种法"
+        },
+        {
+          "id": "C",
+          "text": "分步法"
+        },
+        {
+          "id": "D",
+          "text": "分类法"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。品种法适用于大量大批单步骤生产，或管理上不要求分步计算成本的多步骤生产，按产品品种归集生产费用、计算产品成本。A 项分批法适用于单件小批生产；C 项分步法适用于大量大批多步骤生产且管理上要求分步计算成本的企业；D 项分类法适用于产品品种、规格繁多且可按一定标准分类的企业。",
+      "tags": [
+        "成本核算员",
+        "品种法",
+        "成本核算方法"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "企业现金清查中发现现金短缺，经查明属于无法查明原因的部分，报经批准后应计入（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "管理费用"
+        },
+        {
+          "id": "B",
+          "text": "营业外支出"
+        },
+        {
+          "id": "C",
+          "text": "财务费用"
+        },
+        {
+          "id": "D",
+          "text": "其他应收款"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。现金清查中发现现金短缺，属于应由责任人赔偿或保险公司赔偿的部分，记入“其他应收款”；属于无法查明原因的现金短缺，报经批准后计入“管理费用”。现金溢余中无法查明原因的，计入“营业外收入”。B 营业外支出一般用于核算与日常活动无直接关系的损失，如自然灾害造成的损失等；C 财务费用核算利息、手续费等筹资费用；D 其他应收款用于应收的赔偿、罚款等，均不符合本题无法查明原因现金短缺的处理。",
+      "tags": [
+        "货币资金",
+        "现金清查",
+        "库存现金"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-01",
+      "topic": "会计概念、职能与基本假设",
+      "prompt": "会计的基本职能是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核算（反映）和监督（控制）"
+        },
+        {
+          "id": "B",
+          "text": "预测经济前景和参与经济决策"
+        },
+        {
+          "id": "C",
+          "text": "编制预算和组织资金调度"
+        },
+        {
+          "id": "D",
+          "text": "开展内部审计和外部审计"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。会计的基本职能包括核算（反映）和监督（控制）：核算是对经济业务进行确认、计量、记录和报告，监督是对经济活动及其会计核算的合法性、合理性进行审查。B 的预测经济前景、参与经济决策属于会计拓展职能；C 的预算编制、资金调度属于财务管理等管理活动的职能，不是会计的基本职能；D 审计与会计紧密相关，但审计是独立的经济监督活动，不属于会计的基本职能。",
+      "tags": [
+        "会计职能",
+        "核算",
+        "监督"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-01",
+      "topic": "税收基础与发票管理",
+      "prompt": "税收的三个基本特征通常是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "强制性、无偿性、固定性"
+        },
+        {
+          "id": "B",
+          "text": "自愿性、有偿性、灵活性"
+        },
+        {
+          "id": "C",
+          "text": "强制性、有偿性、临时性"
+        },
+        {
+          "id": "D",
+          "text": "自愿性、无偿性、固定性"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。税收是国家凭借政治权力，按照法律规定强制、无偿地取得财政收入的形式，具有强制性、无偿性和固定性三个基本特征。B、D 中的“自愿性”“有偿性”“灵活性”均不符合税收的基本特征；C 中的“有偿性”“临时性”也不正确，税收不是等价交换，也不是临时性征收。",
+      "tags": [
+        "税收基础",
+        "税收特征"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-02",
+      "topic": "存货核算",
+      "prompt": "下列各项中，一般不应计入外购存货采购成本的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "买价"
+        },
+        {
+          "id": "B",
+          "text": "运输途中的合理损耗"
+        },
+        {
+          "id": "C",
+          "text": "存货入库后的仓储费用"
+        },
+        {
+          "id": "D",
+          "text": "入库前的挑选整理费"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。外购存货的采购成本一般包括购买价款、相关税费、运输费、装卸费、保险费以及其他可归属于存货采购成本的费用，运输途中的合理损耗和入库前的挑选整理费通常可以计入采购成本。存货入库后的仓储费用，一般应在发生时计入当期损益（管理费用），不计入存货采购成本。因此 C 符合题意；A、B、D 一般应计入外购存货采购成本。",
+      "tags": [
+        "存货",
+        "采购成本"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-02",
+      "topic": "会计要素与会计等式",
+      "prompt": "下列项目中，属于企业资产的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "应付职工薪酬"
+        },
+        {
+          "id": "B",
+          "text": "实收资本"
+        },
+        {
+          "id": "C",
+          "text": "应收账款"
+        },
+        {
+          "id": "D",
+          "text": "主营业务收入"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。资产是企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。应收账款是企业因销售商品或提供劳务等应收取的款项，属于资产。A 应付职工薪酬是企业应支付给职工的薪酬，属于负债；B 实收资本是投资者投入企业的资本，属于所有者权益；D 主营业务收入是企业日常经营活动实现的收入，属于损益类项目，不是资产。",
+      "tags": [
+        "会计要素",
+        "资产"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-02",
+      "topic": "增值税基础与计算",
+      "prompt": "下列各项中，属于增值税征税范围的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "单位聘用的员工为本单位提供取得工资的服务"
+        },
+        {
+          "id": "B",
+          "text": "企业取得的财政拨款"
+        },
+        {
+          "id": "C",
+          "text": "企业销售自产货物"
+        },
+        {
+          "id": "D",
+          "text": "个人取得的银行存款利息"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。增值税是对在境内销售货物、服务、无形资产、不动产以及进口货物的单位和个人征收的流转税。企业销售自产货物属于销售货物，应征收增值税，C 正确。A 错误：单位或个体工商户聘用的员工为本单位或雇主提供取得工资的服务，不属于增值税征税范围；B 错误：企业取得的财政拨款一般不属于增值税征税范围；D 错误：个人取得的银行存款利息不征收增值税。",
+      "tags": [
+        "增值税",
+        "征税范围"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "企业购入的下列资产中，通常应作为固定资产核算的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "库存商品"
+        },
+        {
+          "id": "B",
+          "text": "生产车间使用的机器设备"
+        },
+        {
+          "id": "C",
+          "text": "专利权"
+        },
+        {
+          "id": "D",
+          "text": "原材料"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。固定资产是指为生产商品、提供劳务、出租或经营管理而持有的、使用寿命超过一个会计年度的有形资产。生产车间使用的机器设备在使用过程中保持原有实物形态，供企业生产经营长期使用，通常作为固定资产核算。A 库存商品、D 原材料属于存货；C 专利权没有实物形态，属于无形资产。",
+      "tags": [
+        "固定资产",
+        "资产分类"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-03",
+      "topic": "会计科目与借贷记账法",
+      "prompt": "按照借贷记账法的记账规则，下列各项中，应记入账户借方的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "资产的减少"
+        },
+        {
+          "id": "B",
+          "text": "资产的增加"
+        },
+        {
+          "id": "C",
+          "text": "负债的增加"
+        },
+        {
+          "id": "D",
+          "text": "所有者权益的增加"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。借贷记账法下，资产类账户借方登记增加额、贷方登记减少额；负债类、所有者权益类账户一般贷方登记增加额、借方登记减少额。因此资产的增加应记入借方，B 正确；A 资产的减少应记入贷方，C 负债的增加、D 所有者权益的增加均应记入贷方，均不正确。费用类账户借方登记增加额、收入类账户贷方登记增加额，也可以帮助理解借贷方向取决于账户的经济性质。",
+      "tags": [
+        "借贷记账法",
+        "账户结构"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "下列各项中，属于消费税应税消费品的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "食用植物油"
+        },
+        {
+          "id": "B",
+          "text": "白酒"
+        },
+        {
+          "id": "C",
+          "text": "图书"
+        },
+        {
+          "id": "D",
+          "text": "自来水"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。消费税是对特定消费品和消费行为征收的一种流转税，白酒属于消费税应税消费品，应按规定缴纳消费税。A 食用植物油、C 图书、D 自来水均不属于消费税应税消费品，不征收消费税。",
+      "tags": [
+        "消费税",
+        "应税消费品"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-04",
+      "topic": "负债核算",
+      "prompt": "下列各项中，属于流动负债的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "长期借款"
+        },
+        {
+          "id": "B",
+          "text": "应付债券"
+        },
+        {
+          "id": "C",
+          "text": "长期应付款"
+        },
+        {
+          "id": "D",
+          "text": "应付职工薪酬"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。流动负债是指预计在一个正常营业周期中清偿、或者主要为交易目的而持有、或者自资产负债表日起一年内（含一年）到期应予以清偿、或者企业无权自主地将清偿推迟至资产负债表日后一年以上的负债。应付职工薪酬是企业应付给职工的薪酬，通常应在一年内支付，属于流动负债。A 长期借款、B 应付债券、C 长期应付款均属于非流动负债。",
+      "tags": [
+        "负债",
+        "流动负债",
+        "应付职工薪酬"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-04",
+      "topic": "原始凭证与记账凭证",
+      "prompt": "下列各项中，属于原始凭证的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "收款凭证"
+        },
+        {
+          "id": "B",
+          "text": "付款凭证"
+        },
+        {
+          "id": "C",
+          "text": "转账凭证"
+        },
+        {
+          "id": "D",
+          "text": "购货发票"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。原始凭证是在经济业务发生时取得或填制的，用以记录和证明经济业务发生或完成情况的原始凭据，购货发票属于外来原始凭证。A 收款凭证、B 付款凭证、C 转账凭证都是根据审核无误的原始凭证编制的记账凭证，属于记账凭证而非原始凭证。",
+      "tags": [
+        "原始凭证",
+        "记账凭证",
+        "发票"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-04",
+      "topic": "企业所得税基础",
+      "prompt": "下列各项中，属于企业所得税纳税人的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "个人独资企业"
+        },
+        {
+          "id": "B",
+          "text": "合伙企业"
+        },
+        {
+          "id": "C",
+          "text": "个体工商户"
+        },
+        {
+          "id": "D",
+          "text": "有限责任公司"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。企业所得税的纳税人是在中华人民共和国境内，企业和其他取得收入的组织，包括各类有限责任公司、股份有限公司、国有企业、外商投资企业等。个人独资企业、合伙企业以及个体工商户不缴纳企业所得税，其投资者的生产经营所得和其他所得，按规定缴纳个人所得税。因此 A、B、C 不属于企业所得税纳税人，D 正确。",
+      "tags": [
+        "企业所得税",
+        "纳税人"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-cost-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "成本核算员归集生产费用时，下列各项应计入产品生产成本的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厂部行政管理人员的薪酬"
+        },
+        {
+          "id": "B",
+          "text": "生产车间直接从事产品生产的工人工资"
+        },
+        {
+          "id": "C",
+          "text": "生产车间一般耗用的机物料、水电费"
+        },
+        {
+          "id": "D",
+          "text": "专设销售机构人员的工资"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 项属于直接人工，直接计入或分配计入产品成本；C 项属于生产车间间接费用，计入制造费用后分配计入产品成本。A 项厂部管理人员薪酬计入管理费用；D 项专设销售机构人员工资计入销售费用，均属于期间费用，不计入产品成本。",
+      "tags": [
+        "成本核算员",
+        "生产成本",
+        "期间费用"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-cost-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "关于制造费用的归集与分配，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制造费用应全部直接计入当月完工产品成本，月末不得留有余额"
+        },
+        {
+          "id": "B",
+          "text": "制造费用分配标准应与费用的发生具有较密切关系，如生产工时、机器工时、直接人工成本等"
+        },
+        {
+          "id": "C",
+          "text": "分配标准一经确定，应保持相对稳定，不应随意变更；确需变更的应说明理由"
+        },
+        {
+          "id": "D",
+          "text": "若车间只生产一种产品，制造费用可直接计入该产品成本，无需在不同产品之间分配"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 项分配标准应体现受益关系；C 项保持分配标准稳定，便于成本比较分析；D 项单一产品车间无需在不同产品间分配，可直接计入该产品成本。A 项制造费用应先归集、再按合理标准分配计入各产品生产成本；月末如有在产品，已分配费用还会在完工产品与在产品之间划分，不能全部直接计入当月完工产品，故错误。",
+      "tags": [
+        "成本核算员",
+        "制造费用",
+        "分配标准"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-cost-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "关于月末完工产品与在产品之间的费用分配，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "月末在产品数量很小且各月变化不大的，可以不计算月末在产品成本，当月发生的生产费用全部由完工产品负担"
+        },
+        {
+          "id": "B",
+          "text": "采用约当产量比例法时，月末在产品完工程度一律按 100% 计算"
+        },
+        {
+          "id": "C",
+          "text": "材料在生产开始时一次投入的，分配材料费用时在产品的投料程度应按 50% 计算"
+        },
+        {
+          "id": "D",
+          "text": "采用定额比例法时，可按完工产品与月末在产品的定额消耗量或定额费用比例分配实际费用"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项在产品数量很小且稳定时，为简化核算可不计算在产品成本；D 项定额比例法按定额消耗量或定额费用比例分配实际费用。B 项约当产量应按完工程度折算，不一定为 100%；C 项材料在生产开始时一次投入的，在产品投料程度应按 100% 计算，不是 50%。",
+      "tags": [
+        "成本核算员",
+        "完工产品",
+        "在产品",
+        "费用分配"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "关于货币资金与应收款项的核算，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "企业现金清查中发现现金溢余，属于应支付给有关人员或单位的，应记入“其他应付款”"
+        },
+        {
+          "id": "B",
+          "text": "企业持有的不带息应收票据到期收回款项时，应借记“银行存款”，贷记“应收票据”"
+        },
+        {
+          "id": "C",
+          "text": "企业实际发生坏账损失时，应借记“信用减值损失”，贷记“应收账款”"
+        },
+        {
+          "id": "D",
+          "text": "银行存款余额调节表调节后的余额，可以直接作为调整企业银行存款日记账账面记录的依据"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。现金清查中发现现金溢余，属于应支付给有关人员或单位的，应记入“其他应付款”；属于无法查明原因的，计入“营业外收入”，A 正确；不带息应收票据到期收回款项时，按实际收到的金额借记“银行存款”，贷记“应收票据”，B 正确。C 错误：实际发生坏账损失时，应借记“坏账准备”、贷记“应收账款”；计提坏账准备时才是借记“信用减值损失”、贷记“坏账准备”。D 错误：银行存款余额调节表只用于核对账目，不能作为记账依据，不能直接据此调整银行存款日记账。",
+      "tags": [
+        "货币资金",
+        "应收票据",
+        "坏账准备",
+        "银行存款余额调节表"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-01",
+      "topic": "税收基础与发票管理",
+      "prompt": "关于税收特征、税率与发票管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "税收是国家为实现其职能，凭借政治权力，按照法律规定，强制、无偿地取得财政收入的一种形式"
+        },
+        {
+          "id": "B",
+          "text": "发票是购销商品、提供或者接受服务以及从事其他经营活动中，开具、收取的收付款凭证"
+        },
+        {
+          "id": "C",
+          "text": "税率是税收制度的中心环节，我国现行税率只有比例税率一种"
+        },
+        {
+          "id": "D",
+          "text": "企业发生经营业务，只要交易双方协商一致，就可以开具与实际交易内容不符的发票"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。税收具有强制性、无偿性和固定性，是国家凭借政治权力依法取得财政收入的形式，A 正确；发票是购销商品、提供或者接受服务以及从事其他经营活动中，开具、收取的收付款凭证，B 正确。C 错误：税率是税收制度的中心环节，但税率形式包括比例税率、定额税率和累进税率等，并非只有比例税率一种；D 错误：发票必须如实反映实际交易内容，即使双方协商一致，开具与实际经营业务不符的发票也属于不实开票、虚开发票行为，不得为之。",
+      "tags": [
+        "税收基础",
+        "税率",
+        "发票管理"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-02",
+      "topic": "会计要素与会计等式",
+      "prompt": "关于会计要素与会计等式，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "资产 = 负债 + 所有者权益，是编制资产负债表的依据"
+        },
+        {
+          "id": "B",
+          "text": "企业发生的任何经济业务，都会引起资产总额和负债总额同时增加"
+        },
+        {
+          "id": "C",
+          "text": "企业实现收入一般会导致所有者权益增加，且与所有者投入资本无关"
+        },
+        {
+          "id": "D",
+          "text": "一项资产增加、另一项资产减少的业务，不会改变资产总额，也不会影响负债和所有者权益总额"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。资产 = 负债 + 所有者权益是会计基本等式，也是编制资产负债表的依据，A 正确；收入的定义强调其会导致所有者权益增加且与所有者投入资本无关，C 正确；资产内部一增一减的业务（如以银行存款购入原材料）只改变资产结构，资产总额、负债总额和所有者权益总额均不变，D 正确。B 错误：经济业务对会计等式的影响有多种类型，既有资产和负债同增，也有资产和所有者权益同增、资产和负债同减、资产内部一增一减、负债内部一增一减等，并非任何业务都会使资产和负债同时增加。",
+      "tags": [
+        "会计等式",
+        "会计要素",
+        "收入"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "关于固定资产与无形资产的后续计量，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "企业当月增加的固定资产，当月开始计提折旧；当月减少的固定资产，当月不再计提折旧"
+        },
+        {
+          "id": "B",
+          "text": "固定资产使用寿命、预计净残值和折旧方法一经确定，不得随意变更；确需变更的，应当作为会计估计变更处理"
+        },
+        {
+          "id": "C",
+          "text": "使用寿命有限的无形资产，其应摊销金额应当在使用寿命内系统合理摊销；使用寿命不确定的无形资产不应摊销，但应至少每年进行减值测试"
+        },
+        {
+          "id": "D",
+          "text": "企业自行研究开发无形资产发生的开发阶段支出，应当全部费用化计入当期损益"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。固定资产使用寿命、预计净残值和折旧方法一经确定，不得随意变更；确需变更的，应当作为会计估计变更处理，B 正确；使用寿命有限的无形资产应在使用寿命内系统合理摊销，使用寿命不确定的无形资产不应摊销，但应至少每年进行减值测试，C 正确。A 错误：固定资产当月增加的，当月不计提折旧、从下月起计提；当月减少的，当月仍计提折旧、从下月起不计提。D 错误：自行研究开发无形资产的支出应区分研究阶段与开发阶段，研究阶段支出一般费用化，开发阶段支出满足资本化条件的应予资本化，不满足资本化条件的才计入当期损益，不能一律费用化。",
+      "tags": [
+        "固定资产",
+        "无形资产",
+        "折旧",
+        "摊销",
+        "研发支出"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "关于消费税的计征与征收环节，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "消费税属于价外税，其计税依据中不包含消费税本身"
+        },
+        {
+          "id": "B",
+          "text": "纳税人将自产应税消费品用于馈赠、赞助、职工福利等，应按规定视同销售缴纳消费税"
+        },
+        {
+          "id": "C",
+          "text": "消费税一般在应税消费品的生产、委托加工和进口环节征收，部分应税消费品在零售或批发环节征收"
+        },
+        {
+          "id": "D",
+          "text": "所有应税消费品均实行从价定率计征消费税，不实行从量定额或复合计征"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。纳税人将自产应税消费品用于馈赠、赞助、职工福利等方面，属于用于非连续生产应税消费品的其他方面，应于移送使用时视同销售缴纳消费税，B 正确；消费税一般在生产、委托加工和进口环节征收，部分应税消费品（如金银首饰、钻石及钻石饰品在零售环节，卷烟在批发环节，超豪华小汽车在零售环节）还需在相应环节征收，C 正确。A 错误：消费税是价内税，从价定率计征时计税依据中包含消费税本身；D 错误：消费税计税方法包括从价定率、从量定额和复合计征，并非所有应税消费品都实行从价定率计征。",
+      "tags": [
+        "消费税",
+        "征收环节",
+        "视同销售",
+        "复合计征"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-cost-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "某制造企业由成本核算员负责产品成本核算。请简述成本核算员核算产品成本的基本流程和主要工作内容（至少写出五点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 确定成本核算对象和成本项目：根据生产特点和管理要求确定成本核算对象（如产品品种、批别、生产步骤），设置直接材料、直接人工、制造费用等成本项目。\n(2) 归集直接材料与直接人工：审核领料单、退料单、工时记录和工资结算等资料，能直接归属某产品的直接计入，共同耗用的按定额消耗量、生产工时等合理标准分配计入。\n(3) 归集和分配制造费用：归集车间发生的间接费用，选择生产工时、机器工时等合理标准分配计入各产品成本。\n(4) 完工产品与在产品之间分配：采用约当产量法、定额比例法等，将归集的生产费用在完工产品与月末在产品之间分配。\n(5) 计算完工产品总成本和单位成本，编制成本报表并开展分析，按规定结转完工产品成本。\n评分要点：确定成本核算对象和成本项目得 2 分；归集直接材料与直接人工得 2 分；归集和分配制造费用得 2 分；完工产品与在产品之间分配费用得 2 分；计算单位成本、编制成本报表并结转得 2 分。答出上述五点得 10 分，若表述合理、覆盖对应环节可相应给分；意思相近即可，合计 10 分。",
+      "explanation": "本题考查成本核算员核算产品成本的完整流程。主线是“确定对象与项目—归集直接费用—归集分配制造费用—完工与在产品分配—计算单位成本并编报结转”。常见错误是混淆期间费用与产品成本、遗漏在产品费用分配，或只计算总成本而不核算单位成本。",
+      "tags": [
+        "成本核算员",
+        "成本核算流程",
+        "制造费用",
+        "在产品"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-cost-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "某生产车间本月生产甲、乙两种产品，相关资料如下（单位：元）：\n① 直接材料：甲产品 60 000，乙产品 40 000，均直接计入各自成本；\n② 直接人工：甲产品 18 000，乙产品 12 000；\n③ 制造费用合计 35 000，按实际生产工时比例分配，甲产品耗用 1 500 工时，乙产品耗用 1 000 工时；\n④ 甲产品本月完工 300 件，乙产品本月完工 220 件，月末均无在产品。\n要求：\n(1) 计算制造费用分配率及甲、乙产品应分配的制造费用；\n(2) 计算甲、乙产品本月完工产品总成本和单位成本；\n(3) 说明选择制造费用分配标准应遵循的原则（至少两点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 制造费用分配率 = 35 000 ÷ (1 500 + 1 000) = 14（元/工时）；甲产品应分配制造费用 = 1 500 × 14 = 21 000（元）；乙产品应分配制造费用 = 1 000 × 14 = 14 000（元）。\n(2) 甲产品完工总成本 = 60 000 + 18 000 + 21 000 = 99 000（元），单位成本 = 99 000 ÷ 300 = 330（元/件）；乙产品完工总成本 = 40 000 + 12 000 + 14 000 = 66 000（元），单位成本 = 66 000 ÷ 220 = 300（元/件）。\n(3) 原则：分配标准应与制造费用的发生有较密切关系，能体现受益程度；分配标准应易于取得、便于计算和考核；分配标准确定后应保持相对稳定，确需变更应说明理由。\n评分要点：第(1)问分配率 14 元/工时得 2 分，甲产品 21 000 元得 1 分，乙产品 14 000 元得 1 分，共 4 分；第(2)问甲产品总成本 99 000 元得 1 分、单位成本 330 元/件得 1 分，乙产品总成本 66 000 元得 1 分、单位成本 300 元/件得 1 分，共 4 分；第(3)问每答出一点合理原则得 1 分，至少两点得 2 分，共 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查制造费用按生产工时分配以及完工产品总成本和单位成本的计算。分配率由制造费用除以工时总数得到，再按各产品工时分配；产品总成本为直接材料、直接人工和分配来的制造费用之和，单位成本再除以产量。常见错误是分配率分母只取一种产品的工时、漏加制造费用，或单位成本用总成本除以工时。",
+      "tags": [
+        "成本核算员",
+        "制造费用分配",
+        "单位成本",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-cost-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-cost",
+      "topic": "岗位专项",
+      "prompt": "某企业生产甲产品，本月完工 600 件，月末在产品 200 件，在产品平均完工程度为 40%；原材料在生产开始时一次投入。本月月初在产品成本与本月生产费用合计为：直接材料 160 000 元，直接人工 34 000 元，制造费用 34 000 元。各项费用均按约当产量比例法分配。\n要求：\n(1) 分别计算直接材料、直接人工和制造费用的约当产量及分配率；\n(2) 计算本月完工产品总成本和单位成本；\n(3) 计算月末在产品成本，并验证完工产品成本和月末在产品成本之和等于本月生产费用合计。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 直接材料：原材料在生产开始时一次投入，在产品投料程度为 100%，在产品约当产量 = 200 × 100% = 200 件，约当总产量 = 600 + 200 = 800 件，分配率 = 160 000 ÷ 800 = 200（元/件）。直接人工：在产品约当产量 = 200 × 40% = 80 件，约当总产量 = 600 + 80 = 680 件，分配率 = 34 000 ÷ 680 = 50（元/件）。制造费用：约当产量与直接人工相同，为 80 件，分配率 = 34 000 ÷ 680 = 50（元/件）。\n(2) 完工产品直接材料 = 600 × 200 = 120 000（元）；完工产品直接人工 = 600 × 50 = 30 000（元）；完工产品制造费用 = 600 × 50 = 30 000（元）；完工产品总成本 = 120 000 + 30 000 + 30 000 = 180 000（元）；单位成本 = 180 000 ÷ 600 = 300（元/件）。\n(3) 月末在产品成本：直接材料 = 200 × 200 = 40 000（元）；直接人工 = 80 × 50 = 4 000（元）；制造费用 = 80 × 50 = 4 000（元）；合计 = 40 000 + 4 000 + 4 000 = 48 000（元）。完工产品成本 180 000 元 + 月末在产品成本 48 000 元 = 228 000 元，与生产费用合计 160 000 + 34 000 + 34 000 = 228 000 元相等，费用分配正确。\n评分要点：第(1)问材料约当产量 200 件、分配率 200 元/件得 2 分，人工约当产量 80 件、分配率 50 元/件得 2 分，制造费用约当产量 80 件、分配率 50 元/件得 2 分，共 6 分；第(2)问完工总成本 180 000 元得 1 分，单位成本 300 元/件得 1 分，共 2 分；第(3)问月末在产品成本 48 000 元得 1 分，验证 180 000 + 48 000 = 228 000 元成立得 1 分，共 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查约当产量比例法在完工产品与月末在产品之间分配费用的应用。关键在于区分投料程度与完工程度：材料一次投入，在产品材料约当产量按 200 件计算；人工和制造费用按 40% 完工程度折算为 80 件。常见错误是把材料约当产量也按 40% 折算，或在分配人工和制造费用时错误使用 800 件作分母。",
+      "tags": [
+        "成本核算员",
+        "约当产量比例法",
+        "完工产品",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-cost"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "某企业 2026 年 6 月 30 日银行存款日记账余额为 256 000 元，银行对账单余额为 254 000 元。经逐笔核对，发现以下未达账项：(1) 企业已收、银行未收：企业收到客户转账支票 12 000 元，已登记银行存款日记账，银行尚未入账；(2) 企业已付、银行未付：企业开出转账支票 8 000 元，已登记银行存款日记账，持票人尚未到银行办理转账；(3) 银行已收、企业未收：银行代收货款 6 000 元，已记入银行对账单，企业尚未收到收款通知；(4) 银行已付、企业未付：银行代付水电费 4 000 元，已记入银行对账单，企业尚未收到付款通知。要求：(1) 计算调节后的银行存款余额，并列出银行存款余额调节表的计算过程；(2) 说明调节后余额相等的含义，以及企业能否直接依据该调节表调整银行存款日记账；(3) 若调节后双方余额仍不相等，可能的原因有哪些（列出两种），企业应如何处理。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 企业银行存款日记账调节后余额 = 256 000 + 6 000 − 4 000 = 258 000（元）；银行对账单调节后余额 = 254 000 + 12 000 − 8 000 = 258 000（元）。双方调节后余额相等，均为 258 000 元。(2) 调节后余额相等，说明企业银行存款日记账与银行对账单的记录基本一致，未达账项是造成双方账面余额不一致的主要原因，企业银行存款实有数一般为调节后的余额 258 000 元。银行存款余额调节表只用于核对账目，不能作为记账依据；企业不能直接根据调节表调整银行存款日记账，对于未达账项，应待有关结算凭证到达后，再按正常程序进行账务处理。(3) 调节后余额仍不相等，可能的原因有：企业或银行一方或双方存在记账错误，如金额记错、借贷方向记反、漏记或重记；存在尚未查明的未达账项；银行对账单或企业日记账有涂改、计算错误；企业将不属于本企业账户的收支记入该账户等。企业应逐笔核对账簿记录与银行对账单，查明原因后分别处理：属于记账错误的，按规定更正；属于未达账项的，待凭证到达后入账。评分要点：第(1)问企业调节后余额 258 000 元并列出计算过程得 2 分，银行调节后余额 258 000 元并列出计算过程得 2 分，共 4 分；第(2)问答出双方记账基本一致、未达账项是主要原因得 1 分，答出调节表不能作为记账依据、待凭证到达后再入账得 2 分，共 3 分；第(3)问答出两种可能原因得 2 分（每种 1 分），答出应逐笔核对查明原因并正确处理得 1 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查银行存款余额调节表的编制。未达账项包括企业已收银行未收、企业已付银行未付、银行已收企业未收、银行已付企业未付四种。编制调节表时，在企业日记账余额一方，加上银行已收企业未收、减去银行已付企业未付；在银行对账单余额一方，加上企业已收银行未收、减去企业已付银行未付。调节后余额相等，只能说明双方记账基本一致；调节表不是记账凭证，不能据此调整日记账，未达账项应待凭证到达后入账。若调节后仍不相等，应进一步核对是否存在记账错误或未查明的未达账项。",
+      "tags": [
+        "银行存款",
+        "未达账项",
+        "银行存款余额调节表"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "某化妆品生产企业为增值税一般纳税人，生产高档化妆品，消费税税率按本题给定为 15%。本月发生以下业务：(1) 销售自产高档化妆品一批，不含增值税销售额为 300 000 元，款项已收存银行；(2) 将自产高档化妆品一批用于职工福利，该批产品成本为 34 000 元，成本利润率按本题给定为 5%，无同类产品销售价格；(3) 受托加工高档化妆品一批，委托方提供原材料成本 40 000 元，收取加工费 11 000 元（不含增值税），无同类产品售价，受托方已按规定代收代缴消费税。按本题给定：实行从价定率计税的组成计税价格 = 成本 ×（1 + 成本利润率）÷（1 − 消费税税率）；委托加工组成计税价格 =（材料成本 + 加工费）÷（1 − 消费税税率）。要求：(1) 计算业务(1)应纳消费税；(2) 计算业务(2)的组成计税价格和应纳消费税；(3) 计算业务(3)受托方代收代缴的消费税；(4) 说明消费税与增值税在计税依据和征收范围上的主要区别。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 业务(1)应纳消费税 = 300 000 × 15% = 45 000（元）。(2) 业务(2)组成计税价格 = 34 000 ×（1 + 5%）÷（1 − 15%）= 35 700 ÷ 0.85 = 42 000（元）；应纳消费税 = 42 000 × 15% = 6 300（元）。(3) 业务(3)组成计税价格 =（40 000 + 11 000）÷（1 − 15%）= 51 000 ÷ 0.85 = 60 000（元）；受托方代收代缴消费税 = 60 000 × 15% = 9 000（元）。(4) 主要区别：① 计税依据不同。消费税是价内税，其计税依据中包含消费税本身，从价定率计税时按含消费税的销售额计算；增值税是价外税，其计税依据不含增值税。② 征收范围不同。消费税只对特定应税消费品征收，具有选择性；增值税对境内销售货物、服务、无形资产、不动产以及进口货物普遍征收，具有普遍性。③ 征收环节不同。消费税一般在应税消费品的生产、委托加工和进口环节征收（部分应税消费品在零售或批发环节征收）；增值税在商品流转的各个经营环节征收。④ 计税方法不同。消费税有从价定率、从量定额和复合计征等方法；增值税一般按从价定率计算。答出其中两点即可。评分要点：第(1)问应纳消费税 45 000 元得 2 分；第(2)问组成计税价格 42 000 元得 1 分、应纳消费税 6 300 元得 2 分，共 3 分；第(3)问组成计税价格 60 000 元得 1 分、代收代缴消费税 9 000 元得 2 分，共 3 分；第(4)问答出消费税与增值税在计税依据、征收范围等方面的两点区别得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查消费税的计算，包括从价定率、自产自用组成计税价格和委托加工代收代缴。纳税人自产应税消费品用于职工福利等非连续生产应税消费品的情形，应视同销售缴纳消费税，无同类售价的按组成计税价格计税；委托加工应税消费品由受托方代收代缴消费税（受托方为个人除外），无同类售价的按组成计税价格计税。计算时注意消费税为价内税，组成计税价格分母为（1 − 消费税税率）；委托加工组成计税价格中加工费为不含增值税的金额。常见错误是直接按成本乘税率计算，或分母误用（1 + 消费税税率）。",
+      "tags": [
+        "消费税",
+        "组成计税价格",
+        "自产自用",
+        "委托加工"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-06",
+      "topic": "期末结账与财务报表编制基础",
+      "prompt": "某企业月末结账前有关损益类账户的本月发生额如下（单位：元）：主营业务收入 500 000，主营业务成本 320 000，税金及附加 8 000，销售费用 25 000，管理费用 42 000，财务费用 5 000，所得税费用 25 000。假定不考虑营业外收支、投资收益等其他因素，也不考虑纳税调整。要求：(1) 计算该企业本月营业利润、利润总额和净利润；(2) 编制月末将收入类和费用类账户结转至“本年利润”账户的会计分录（可合并编制）；(3) 列出企业在编制财务报表前应完成的期末结账与准备工作（至少三项）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 营业利润 = 500 000 − 320 000 − 8 000 − 25 000 − 42 000 − 5 000 = 100 000（元）；由于不考虑营业外收支等其他因素，利润总额 = 100 000 元；净利润 = 100 000 − 25 000 = 75 000（元）。(2) 结转收入：借：主营业务收入 500 000 元；贷：本年利润 500 000 元。结转成本、费用和所得税费用：借：本年利润 425 000 元；贷：主营业务成本 320 000 元，贷：税金及附加 8 000 元，贷：销售费用 25 000 元，贷：管理费用 42 000 元，贷：财务费用 5 000 元，贷：所得税费用 25 000 元。结转后“本年利润”账户贷方发生额 500 000 元、借方发生额 425 000 元，贷方余额 75 000 元，即本月净利润。(3) 编制财务报表前的准备与结账工作包括：进行账证核对、账账核对、账实核对，必要时进行财产清查；进行期末账项调整，如计提固定资产折旧、摊销无形资产和长期待摊费用、计提职工薪酬、结转已销产品成本、计提相关税费等；结转收入、费用类账户至“本年利润”，计算并结转所得税费用；结出各账户本期发生额和期末余额，按规定办理月结、年结；检查账簿记录是否完整、正确，为编制财务报表提供真实可靠的账簿资料。答出其中三类工作即可。评分要点：第(1)问营业利润 100 000 元得 2 分，利润总额 100 000 元得 1 分，净利润 75 000 元得 2 分，共 5 分（须列出算式或计算过程，结果正确但未写过程的酌情扣 1 分）；第(2)问结转收入分录正确得 1 分，结转成本费用及所得税费用分录正确得 2 分（科目和金额均正确），共 3 分；第(3)问答出三项期末结账与准备工作得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查期末结转损益和利润的计算。营业利润以营业收入为基础，减去营业成本、税金及附加、销售费用、管理费用、财务费用等期间费用；利润总额在营业利润基础上考虑营业外收支；净利润再扣除所得税费用。期末应将收入类账户余额转入“本年利润”贷方，将费用类账户余额转入“本年利润”借方，结转后损益类账户通常无余额。编制财务报表前还应完成对账、账项调整和结账等准备工作。常见错误是把营业外收支计入营业利润，或结转时把借贷方向记反。",
+      "tags": [
+        "期末结账",
+        "本年利润",
+        "利润计算",
+        "财务报表"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-acct-cost-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-acct-cost-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-acct-cost-03",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-acct-cost-04",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-acct-cost-05",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-acct-cost-06",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-acct-finance-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-acct-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-acct-tax-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-acct-finance-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-acct-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-acct-tax-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-acct-finance-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-acct-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-acct-tax-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-acct-finance-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-acct-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-acct-tax-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-acct-cost-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-acct-cost-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-acct-cost-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-acct-finance-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-acct-tax-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-acct-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-acct-finance-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-acct-tax-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-acct-cost-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 确定成本核算对象和成本项目：根据生产特点和管理要求确定成本核算对象（如产品品种、批别、生产步骤），设置直接材料、直接人工、制造费用等成本项目。\n(2) 归集直接材料与直接人工：审核领料单、退料单、工时记录和工资结算等资料，能直接归属某产品的直接计入，共同耗用的按定额消耗量、生产工时等合理标准分配计入。\n(3) 归集和分配制造费用：归集车间发生的间接费用，选择生产工时、机器工时等合理标准分配计入各产品成本。\n(4) 完工产品与在产品之间分配：采用约当产量法、定额比例法等，将归集的生产费用在完工产品与月末在产品之间分配。\n(5) 计算完工产品总成本和单位成本，编制成本报表并开展分析，按规定结转完工产品成本。\n评分要点：确定成本核算对象和成本项目得 2 分；归集直接材料与直接人工得 2 分；归集和分配制造费用得 2 分；完工产品与在产品之间分配费用得 2 分；计算单位成本、编制成本报表并结转得 2 分。答出上述五点得 10 分，若表述合理、覆盖对应环节可相应给分；意思相近即可，合计 10 分。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-acct-cost-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 制造费用分配率 = 35 000 ÷ (1 500 + 1 000) = 14（元/工时）；甲产品应分配制造费用 = 1 500 × 14 = 21 000（元）；乙产品应分配制造费用 = 1 000 × 14 = 14 000（元）。\n(2) 甲产品完工总成本 = 60 000 + 18 000 + 21 000 = 99 000（元），单位成本 = 99 000 ÷ 300 = 330（元/件）；乙产品完工总成本 = 40 000 + 12 000 + 14 000 = 66 000（元），单位成本 = 66 000 ÷ 220 = 300（元/件）。\n(3) 原则：分配标准应与制造费用的发生有较密切关系，能体现受益程度；分配标准应易于取得、便于计算和考核；分配标准确定后应保持相对稳定，确需变更应说明理由。\n评分要点：第(1)问分配率 14 元/工时得 2 分，甲产品 21 000 元得 1 分，乙产品 14 000 元得 1 分，共 4 分；第(2)问甲产品总成本 99 000 元得 1 分、单位成本 330 元/件得 1 分，乙产品总成本 66 000 元得 1 分、单位成本 300 元/件得 1 分，共 4 分；第(3)问每答出一点合理原则得 1 分，至少两点得 2 分，共 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-acct-cost-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 直接材料：原材料在生产开始时一次投入，在产品投料程度为 100%，在产品约当产量 = 200 × 100% = 200 件，约当总产量 = 600 + 200 = 800 件，分配率 = 160 000 ÷ 800 = 200（元/件）。直接人工：在产品约当产量 = 200 × 40% = 80 件，约当总产量 = 600 + 80 = 680 件，分配率 = 34 000 ÷ 680 = 50（元/件）。制造费用：约当产量与直接人工相同，为 80 件，分配率 = 34 000 ÷ 680 = 50（元/件）。\n(2) 完工产品直接材料 = 600 × 200 = 120 000（元）；完工产品直接人工 = 600 × 50 = 30 000（元）；完工产品制造费用 = 600 × 50 = 30 000（元）；完工产品总成本 = 120 000 + 30 000 + 30 000 = 180 000（元）；单位成本 = 180 000 ÷ 600 = 300（元/件）。\n(3) 月末在产品成本：直接材料 = 200 × 200 = 40 000（元）；直接人工 = 80 × 50 = 4 000（元）；制造费用 = 80 × 50 = 4 000（元）；合计 = 40 000 + 4 000 + 4 000 = 48 000（元）。完工产品成本 180 000 元 + 月末在产品成本 48 000 元 = 228 000 元，与生产费用合计 160 000 + 34 000 + 34 000 = 228 000 元相等，费用分配正确。\n评分要点：第(1)问材料约当产量 200 件、分配率 200 元/件得 2 分，人工约当产量 80 件、分配率 50 元/件得 2 分，制造费用约当产量 80 件、分配率 50 元/件得 2 分，共 6 分；第(2)问完工总成本 180 000 元得 1 分，单位成本 300 元/件得 1 分，共 2 分；第(3)问月末在产品成本 48 000 元得 1 分，验证 180 000 + 48 000 = 228 000 元成立得 1 分，共 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-acct-finance-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 企业银行存款日记账调节后余额 = 256 000 + 6 000 − 4 000 = 258 000（元）；银行对账单调节后余额 = 254 000 + 12 000 − 8 000 = 258 000（元）。双方调节后余额相等，均为 258 000 元。(2) 调节后余额相等，说明企业银行存款日记账与银行对账单的记录基本一致，未达账项是造成双方账面余额不一致的主要原因，企业银行存款实有数一般为调节后的余额 258 000 元。银行存款余额调节表只用于核对账目，不能作为记账依据；企业不能直接根据调节表调整银行存款日记账，对于未达账项，应待有关结算凭证到达后，再按正常程序进行账务处理。(3) 调节后余额仍不相等，可能的原因有：企业或银行一方或双方存在记账错误，如金额记错、借贷方向记反、漏记或重记；存在尚未查明的未达账项；银行对账单或企业日记账有涂改、计算错误；企业将不属于本企业账户的收支记入该账户等。企业应逐笔核对账簿记录与银行对账单，查明原因后分别处理：属于记账错误的，按规定更正；属于未达账项的，待凭证到达后入账。评分要点：第(1)问企业调节后余额 258 000 元并列出计算过程得 2 分，银行调节后余额 258 000 元并列出计算过程得 2 分，共 4 分；第(2)问答出双方记账基本一致、未达账项是主要原因得 1 分，答出调节表不能作为记账依据、待凭证到达后再入账得 2 分，共 3 分；第(3)问答出两种可能原因得 2 分（每种 1 分），答出应逐笔核对查明原因并正确处理得 1 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-acct-tax-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 业务(1)应纳消费税 = 300 000 × 15% = 45 000（元）。(2) 业务(2)组成计税价格 = 34 000 ×（1 + 5%）÷（1 − 15%）= 35 700 ÷ 0.85 = 42 000（元）；应纳消费税 = 42 000 × 15% = 6 300（元）。(3) 业务(3)组成计税价格 =（40 000 + 11 000）÷（1 − 15%）= 51 000 ÷ 0.85 = 60 000（元）；受托方代收代缴消费税 = 60 000 × 15% = 9 000（元）。(4) 主要区别：① 计税依据不同。消费税是价内税，其计税依据中包含消费税本身，从价定率计税时按含消费税的销售额计算；增值税是价外税，其计税依据不含增值税。② 征收范围不同。消费税只对特定应税消费品征收，具有选择性；增值税对境内销售货物、服务、无形资产、不动产以及进口货物普遍征收，具有普遍性。③ 征收环节不同。消费税一般在应税消费品的生产、委托加工和进口环节征收（部分应税消费品在零售或批发环节征收）；增值税在商品流转的各个经营环节征收。④ 计税方法不同。消费税有从价定率、从量定额和复合计征等方法；增值税一般按从价定率计算。答出其中两点即可。评分要点：第(1)问应纳消费税 45 000 元得 2 分；第(2)问组成计税价格 42 000 元得 1 分、应纳消费税 6 300 元得 2 分，共 3 分；第(3)问组成计税价格 60 000 元得 1 分、代收代缴消费税 9 000 元得 2 分，共 3 分；第(4)问答出消费税与增值税在计税依据、征收范围等方面的两点区别得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-acct-basic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 营业利润 = 500 000 − 320 000 − 8 000 − 25 000 − 42 000 − 5 000 = 100 000（元）；由于不考虑营业外收支等其他因素，利润总额 = 100 000 元；净利润 = 100 000 − 25 000 = 75 000（元）。(2) 结转收入：借：主营业务收入 500 000 元；贷：本年利润 500 000 元。结转成本、费用和所得税费用：借：本年利润 425 000 元；贷：主营业务成本 320 000 元，贷：税金及附加 8 000 元，贷：销售费用 25 000 元，贷：管理费用 42 000 元，贷：财务费用 5 000 元，贷：所得税费用 25 000 元。结转后“本年利润”账户贷方发生额 500 000 元、借方发生额 425 000 元，贷方余额 75 000 元，即本月净利润。(3) 编制财务报表前的准备与结账工作包括：进行账证核对、账账核对、账实核对，必要时进行财产清查；进行期末账项调整，如计提固定资产折旧、摊销无形资产和长期待摊费用、计提职工薪酬、结转已销产品成本、计提相关税费等；结转收入、费用类账户至“本年利润”，计算并结转所得税费用；结出各账户本期发生额和期末余额，按规定办理月结、年结；检查账簿记录是否完整、正确，为编制财务报表提供真实可靠的账簿资料。答出其中三类工作即可。评分要点：第(1)问营业利润 100 000 元得 2 分，利润总额 100 000 元得 1 分，净利润 75 000 元得 2 分，共 5 分（须列出算式或计算过程，结果正确但未写过程的酌情扣 1 分）；第(2)问结转收入分录正确得 1 分，结转成本费用及所得税费用分录正确得 2 分（科目和金额均正确），共 3 分；第(3)问答出三项期末结账与准备工作得 2 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

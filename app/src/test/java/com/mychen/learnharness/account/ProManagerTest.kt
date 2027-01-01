@@ -219,6 +219,107 @@ class ProManagerTest {
     }
 
     @Test
+    fun `use pro carries separate deepseek asr key into pro settings`() {
+        val auth = FakeAuth(signedIn = true)
+        val service = FakeService().apply {
+            issueOutcome = ApiOutcome.Success(activeStatus("ljpro_key"))
+        }
+        val store = InMemoryProStore()
+        val applied = mutableListOf<ModelSettings>()
+        val withKey = byok.copy(deepseekAsrKey = "sk-asr-keep")
+        val manager = manager(service, store, auth, { withKey }, applied)
+
+        manager.usePro()
+
+        // 启用 Pro 不能丢掉用户已填的独立 DeepSeek 语音识别 Key（Pro 语音可用，但自备 Key 仍优先）。
+        assertEquals("sk-asr-keep", applied.last().deepseekAsrKey)
+        assertEquals(withKey, store.fallbackSettings())
+    }
+
+    @Test
+    fun `redeem carries separate deepseek asr key into pro settings`() {
+        val auth = FakeAuth(signedIn = true)
+        val service = FakeService().apply {
+            redeemOutcome = ApiOutcome.Success(activeStatus("ljpro_key"))
+        }
+        val store = InMemoryProStore()
+        val applied = mutableListOf<ModelSettings>()
+        val withKey = byok.copy(deepseekAsrKey = "sk-asr-keep")
+        val manager = manager(service, store, auth, { withKey }, applied)
+
+        manager.redeem("LJPRO-CODE")
+
+        assertEquals("sk-asr-keep", applied.last().deepseekAsrKey)
+        assertEquals(withKey, store.fallbackSettings())
+    }
+
+    @Test
+    fun `stop pro preserves asr key filled or changed while pro was active`() {
+        val auth = FakeAuth(signedIn = true)
+        val service = FakeService()
+        val fallback = byok.copy(deepseekAsrKey = "sk-asr-old")
+        val store = InMemoryProStore(initialToken = "ljpro_keep", initialFallback = fallback)
+        val applied = mutableListOf<ModelSettings>()
+        val proWithKey = ProTier.settings(config.normalizedUrl, 500L, deepseekAsrKey = "sk-asr-new")
+        val manager = manager(service, store, auth, { proWithKey }, applied)
+
+        manager.stopPro()
+
+        assertEquals("sk-asr-new", applied.last().deepseekAsrKey)
+        assertEquals(999L, applied.last().savedAt)
+    }
+
+    @Test
+    fun `use free preserves asr key filled while pro was active`() {
+        val auth = FakeAuth(signedIn = true)
+        val service = FakeService()
+        val store = InMemoryProStore(initialToken = "ljpro_keep", initialFallback = byok)
+        val applied = mutableListOf<ModelSettings>()
+        val proWithKey = ProTier.settings(config.normalizedUrl, 500L, deepseekAsrKey = "sk-asr-new")
+        val manager = manager(service, store, auth, { proWithKey }, applied)
+
+        manager.useFree()
+
+        assertTrue("应切换为免费体验", FreeTier.isFree(applied.last()))
+        assertEquals("sk-asr-new", applied.last().deepseekAsrKey)
+        assertEquals("ljpro_keep", store.token())
+    }
+
+    @Test
+    fun `stop pro restores fallback asr key when legacy pro settings has none`() {
+        val auth = FakeAuth(signedIn = true)
+        val service = FakeService()
+        val fallback = byok.copy(deepseekAsrKey = "sk-asr-legacy")
+        val store = InMemoryProStore(initialToken = "ljpro_keep", initialFallback = fallback)
+        val applied = mutableListOf<ModelSettings>()
+        // 旧版本启用 Pro 时清空了 deepseekAsrKey；切回原设置时不能丢掉回退快照里的 Key。
+        val legacyPro = ProTier.settings(config.normalizedUrl, 500L)
+        val manager = manager(service, store, auth, { legacyPro }, applied)
+
+        manager.stopPro()
+
+        assertEquals("sk-asr-legacy", applied.last().deepseekAsrKey)
+        assertEquals(fallback.baseUrl, applied.last().baseUrl)
+        assertEquals(999L, applied.last().savedAt)
+    }
+
+    @Test
+    fun `use free restores fallback asr key when legacy pro settings has none`() {
+        val auth = FakeAuth(signedIn = true)
+        val service = FakeService()
+        val fallback = byok.copy(deepseekAsrKey = "sk-asr-legacy")
+        val store = InMemoryProStore(initialToken = "ljpro_keep", initialFallback = fallback)
+        val applied = mutableListOf<ModelSettings>()
+        val legacyPro = ProTier.settings(config.normalizedUrl, 500L)
+        val manager = manager(service, store, auth, { legacyPro }, applied)
+
+        manager.useFree()
+
+        assertTrue("应切换为免费体验", FreeTier.isFree(applied.last()))
+        assertEquals("sk-asr-legacy", applied.last().deepseekAsrKey)
+    }
+
+    @Test
     fun `use free switches to basic teacher and keeps pro entitlement credentials and fallback`() {
         val auth = FakeAuth(signedIn = true)
         val service = FakeService()

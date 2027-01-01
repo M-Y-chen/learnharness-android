@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-math-limits",
+  "clusterTitle": "考研数学·极限专项强化",
+  "pointId": "ky-math-limits-concept-properties",
+  "topic": "极限的概念与性质",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-math-limits-concept-properties-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "设函数 $f(x)$ 在 $x_0$ 的某去心邻域内有定义，且 $\\lim_{x\\to x_0}f(x)=A$（$A$ 为有限实数）。则下列结论正确的是（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$f(x)$ 在 $x_0$ 处必有定义，且 $f(x_0)=A$。"
+        },
+        {
+          "id": "B",
+          "text": "存在 $x_0$ 的某去心邻域，$f(x)$ 在该邻域内有界。"
+        },
+        {
+          "id": "C",
+          "text": "若 $f(x)$ 在 $x_0$ 的某去心邻域内满足 $f(x)>0$，则 $A>0$。"
+        },
+        {
+          "id": "D",
+          "text": "若 $A>0$，则对 $x_0$ 的任意去心邻域，都有 $f(x)>0$。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。极限存在具有局部有界性：若 $\\lim_{x\\to x_0}f(x)=A$，则存在 $x_0$ 的某去心邻域，在该邻域内 $f(x)$ 有界，B 对。A 错：极限只与 $x_0$ 的去心邻域有关，$f(x)$ 在 $x_0$ 处可以没有定义，即使有定义也未必等于 $A$。C 错：在 $x_0$ 的去心邻域内 $f(x)>0$ 只能推出 $A\\ge0$，不能推出 $A>0$；例如 $f(x)=x^2$、$x_0=0$ 时，$f(x)>0$（$x\\ne0$）但 $A=0$。D 错：极限的保号性只保证“存在”某个去心邻域使 $f(x)>0$，而不是对任意去心邻域都成立；例如在 $x_0=0$ 附近取 $f(x)=1$（$|x|<\\frac12$）、$f(x)=-1$（$\\frac12\\le|x|<1$），则 $\\lim_{x\\to0}f(x)=1>0$，但半径大于 $\\frac12$ 的去心邻域内含有函数值为负的点。",
+      "tags": [
+        "极限概念",
+        "局部有界性",
+        "保号性",
+        "极限与函数值"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-concept-properties-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "设 $f(x)=\\sin\\frac1x$（$x\\ne0$）。关于 $\\lim_{x\\to0}f(x)$，下列结论正确的是（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "极限为 $0$，因为 $\\sin\\frac1x$ 是有界函数。"
+        },
+        {
+          "id": "B",
+          "text": "极限为 $1$，因为 $\\sin\\frac1x$ 的最大值为 $1$。"
+        },
+        {
+          "id": "C",
+          "text": "极限为 $-1$，因为当 $x\\to0^-$ 时 $\\frac1x\\to-\\infty$，从而 $\\sin\\frac1x\\to-1$。"
+        },
+        {
+          "id": "D",
+          "text": "极限不存在，因为取 $x_n=\\frac{1}{\\frac\\pi2+2n\\pi}\\to0$ 时 $f(x_n)=1$，取 $y_n=\\frac{1}{n\\pi}\\to0$ 时 $f(y_n)=0$，两个子列极限不同。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。取 $x_n=\\frac{1}{\\frac\\pi2+2n\\pi}$（$n=1,2,\\cdots$），则 $x_n\\to0$ 且 $x_n\\ne0$，$\\sin\\frac1{x_n}=\\sin\\left(\\frac\\pi2+2n\\pi\\right)=1$，故 $f(x_n)\\to1$；取 $y_n=\\frac1{n\\pi}\\to0$，则 $\\sin\\frac1{y_n}=\\sin(n\\pi)=0$，故 $f(y_n)\\to0$。两个都趋于 0 的数列对应的函数值子列极限不同，由海涅定理（归结原则）知 $\\lim_{x\\to0}f(x)$ 不存在，D 对。A 错：有界性不能保证极限存在，且沿上述 $x_n$ 函数值趋于 1 而不是 0。B 错：函数最大值是否为 1 与极限是否存在无关，函数在 0 附近无限振荡，不趋于 1。C 错：当 $x\\to0^-$ 时 $\\frac1x\\to-\\infty$，但 $\\sin\\frac1x$ 并不趋于 $-1$，而是在 $[-1,1]$ 内无限振荡；另外，$f(x)$ 在 $x=0$ 处没有定义并不妨碍极限存在（如 $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$），这里不存在的真正原因是不同子列极限不同。",
+      "tags": [
+        "极限不存在",
+        "子列",
+        "海涅定理",
+        "振荡"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-concept-properties-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "设函数 $f(x)$ 在 $x_0$ 的某去心邻域内有定义，且 $\\lim_{x\\to x_0}f(x)=A>0$。请回答：\n（1）写出 $\\lim_{x\\to x_0}f(x)=A$ 的 $\\varepsilon$-$\\delta$ 定义；\n（2）用该定义证明：存在 $\\delta>0$，当 $0<|x-x_0|<\\delta$ 时，$f(x)>\\frac A2$；\n（3）举例说明：若把条件 $A>0$ 改为 $A=0$，则不一定存在 $x_0$ 的去心邻域使 $f(x)>0$；并指出（2）的结论体现了极限的哪条性质。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）对任意给定的 $\\varepsilon>0$，存在 $\\delta>0$，使得当 $0<|x-x_0|<\\delta$ 时，恒有 $|f(x)-A|<\\varepsilon$。\n（2）因为 $A>0$，取 $\\varepsilon=\\frac A2>0$。由（1）中的定义，存在 $\\delta>0$，当 $0<|x-x_0|<\\delta$ 时，有\n$$|f(x)-A|<\\frac A2.$$\n去掉绝对值得 $A-\\frac A2<f(x)<A+\\frac A2$，即 $f(x)>\\frac A2>0$。因此存在 $\\delta>0$，当 $0<|x-x_0|<\\delta$ 时 $f(x)>\\frac A2$。\n（3）反例：取 $x_0=0$，$f(x)=-x^2$。则 $\\lim_{x\\to0}f(x)=0$，但对任意 $x\\ne0$ 都有 $f(x)<0$，故不存在 $x_0$ 的去心邻域使 $f(x)>0$。这说明当 $A=0$ 时不能保证局部严格为正。结论（2）体现了极限的局部保号性：极限值严格为正（或严格为负）时，函数在充分靠近极限点的去心邻域内保持同号。\n评分要点：\n① 正确写出 $\\varepsilon$-$\\delta$ 定义（3 分；需体现“对任意 $\\varepsilon>0$，存在 $\\delta>0$，当 $0<|x-x_0|<\\delta$ 时 $|f(x)-A|<\\varepsilon$”）；\n② 取 $\\varepsilon=\\frac A2$（或 $0<\\varepsilon\\le\\frac A2$），由定义得到 $\\delta$，并正确推出 $f(x)>\\frac A2>0$（4 分；未说明 $\\varepsilon$ 的选取或未去掉绝对值酌情扣分）；\n③ 给出 $A=0$ 时反例（如 $f(x)=-x^2$），指出不存在去心邻域使 $f(x)>0$，并答出“局部保号性”（3 分）。\n等价表述：取 $\\varepsilon=kA$（$0<k\\le\\frac12$）得到 $f(x)>(1-k)A\\ge\\frac A2>0$ 同样正确；若 $\\frac12<k<1$，只能得到 $f(x)>(1-k)A<\\frac A2$，仅说明局部为正，不足以证明本题的 $f(x)>\\frac A2$；若 $k=1$，只能得到 $0<f(x)<2A$，仍不能推出 $f(x)>\\frac A2$；若 $k>1$，则连 $f(x)>0$ 也不能保证；反例也可用 $f(x)=0$（在 $x\\ne0$ 时）、$f(x)=x^3$（在 0 两侧异号，不能找到整个去心邻域为正）等；结论写“极限的保号性”“局部保号性”均可。",
+      "explanation": "主要思路：保号性的证明关键是取与 $A$ 同号的 $\\varepsilon$，例如 $\\varepsilon=\\frac A2$，把 $|f(x)-A|<\\varepsilon$ 展开为 $A-\\varepsilon<f(x)<A+\\varepsilon$，从而得到 $f(x)>\\frac A2>0$；再说明 $\\varepsilon$ 的选取依赖于 $A>0$。易错点：① 定义中漏写“对任意 $\\varepsilon>0$”或“$0<|x-x_0|<\\delta$”的去心条件；② 取 $\\varepsilon=A$ 时只能得到 $f(x)>0$，不能推出 $f(x)>\\frac A2$；应取 $0<\\varepsilon\\le\\frac A2$（如 $\\frac A2$）；③ 以为极限为正就能推出整个去心邻域为正，忽略“存在某个 $\\delta$”而非“任意邻域”；④ 反例误用 $f(x)=x^2$（它在 $x\\ne0$ 时为正，不能说明问题），应取在 0 附近不保持正号的函数。",
+      "tags": [
+        "保号性",
+        "ε-δ定义",
+        "极限概念",
+        "反例"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-concept-properties-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "下列关于极限概念的叙述中，正确的有（多选）",
+      "options": [
+        {
+          "id": "A",
+          "text": "若 $\\lim_{x\\to x_0}f(x)$ 存在，则存在 $x_0$ 的某去心邻域，$f(x)$ 在该邻域内有界。"
+        },
+        {
+          "id": "B",
+          "text": "若 $\\lim_{x\\to x_0}f(x)$ 存在，则 $f(x)$ 在 $x_0$ 处必连续。"
+        },
+        {
+          "id": "C",
+          "text": "若存在一个数列 $\\{x_n\\}$（$x_n\\ne x_0$，$x_n\\to x_0$）使 $\\lim_{n\\to\\infty}f(x_n)=A$，则 $\\lim_{x\\to x_0}f(x)=A$。"
+        },
+        {
+          "id": "D",
+          "text": "若 $\\lim_{x\\to x_0}f(x)=A$，则 $f(x)-A$ 是当 $x\\to x_0$ 时的无穷小。"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。A 正确：极限存在具有局部有界性。D 正确：由极限定义，$\\lim_{x\\to x_0}[f(x)-A]=0$，即 $f(x)-A$ 是当 $x\\to x_0$ 时的无穷小；这也给出了“$f(x)\\to A$”与“$f(x)=A+\\alpha(x)$，$\\alpha(x)\\to0$”的等价关系。B 错误：极限存在只要求 $f(x)$ 在去心邻域内有定义，$f$ 在 $x_0$ 处可能没有定义，或者有定义但 $f(x_0)\\ne A$，因此不一定连续；例如 $f(x)=0$（$x\\ne0$）、$f(0)=1$，则 $\\lim_{x\\to0}f(x)=0\\ne f(0)$。C 错误：一个数列趋于 $x_0$ 时对应函数值趋于 $A$，不能保证所有趋于 $x_0$ 的数列都如此；极限存在要求对任意满足 $x_n\\ne x_0$、$x_n\\to x_0$ 的数列都有 $f(x_n)\\to A$。例如 $f(x)=\\sin\\frac1x$，取 $x_n=\\frac1{n\\pi}$ 时 $f(x_n)=0$，但 $\\lim_{x\\to0}f(x)$ 不存在。",
+      "tags": [
+        "局部有界性",
+        "极限与连续",
+        "子列",
+        "极限与无穷小"
+      ],
+      "source": "原创"
+    }
+  ]
+}

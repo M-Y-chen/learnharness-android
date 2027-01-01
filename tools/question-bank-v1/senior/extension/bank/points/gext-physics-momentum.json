@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-momentum",
+  "topic": "动量、冲量与动量守恒",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-momentum-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于动量和冲量，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "物体的动量越大，其惯性一定越大" },
+        { "id": "B", "text": "物体速度发生变化时，其动量一定发生变化" },
+        { "id": "C", "text": "物体所受合外力的冲量为零，其动量一定为零" },
+        { "id": "D", "text": "物体所受合外力的冲量越大，其动量变化得越快" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。动量 $p=mv$ 是矢量，速度是矢量，速度发生变化（大小或方向改变）时，动量一定变化，B 正确。惯性大小只由质量决定，与动量大小无关，A 错误；合外力冲量为零时动量变化量为零，物体可保持静止或做匀速直线运动，动量不一定为零，C 错误；冲量是动量变化的原因，冲量越大表示动量变化量越大，而动量变化的快慢取决于合外力，不是冲量大小，D 错误。",
+      "tags": ["动量", "冲量", "动量定理", "矢量性"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-momentum-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "质量 $m=0.50\\ \\mathrm{kg}$ 的滑块沿光滑水平面向右运动，速度大小 $v_0=2.0\\ \\mathrm{m/s}$。某时刻起对滑块施加水平向左的恒力 $F=2.0\\ \\mathrm{N}$，作用时间 $t=2.0\\ \\mathrm{s}$ 后撤去。取向右为正方向，则撤去恒力时滑块的动量（　　）",
+      "options": [
+        { "id": "A", "text": "$3.0\\ \\mathrm{kg\\cdot m/s}$，方向向左" },
+        { "id": "B", "text": "$3.0\\ \\mathrm{kg\\cdot m/s}$，方向向右" },
+        { "id": "C", "text": "$5.0\\ \\mathrm{kg\\cdot m/s}$，方向向左" },
+        { "id": "D", "text": "$1.0\\ \\mathrm{kg\\cdot m/s}$，方向向左" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。取向右为正方向，初动量 $p_0=mv_0=0.50\\times2.0\\ \\mathrm{kg\\cdot m/s}=1.0\\ \\mathrm{kg\\cdot m/s}$；恒力向左，其冲量 $I=-Ft=-2.0\\times2.0\\ \\mathrm{N\\cdot s}=-4.0\\ \\mathrm{N\\cdot s}$。由动量定理 $p-p_0=I$，得 $p=1.0+(-4.0)=-3.0\\ \\mathrm{kg\\cdot m/s}$，负号表示方向向左，大小为 $3.0\\ \\mathrm{kg\\cdot m/s}$，A 正确。B 项把冲量方向取成正方向（或把动量变化方向判断错），得到向右；C 项把初动量大小与冲量大小直接相加，得到 $5.0\\ \\mathrm{kg\\cdot m/s}$；D 项漏掉冲量，误认为动量不变。",
+      "tags": ["动量定理", "冲量", "矢量运算", "正方向"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-momentum-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "质量 $m=1.0\\ \\mathrm{kg}$ 的滑块（可视为质点）以 $v_0=4.0\\ \\mathrm{m/s}$ 的水平速度滑上静止在光滑水平面上的长木板。长木板质量 $M=3.0\\ \\mathrm{kg}$、足够长，滑块与木板间的滑动摩擦力大小恒为 $f=2.0\\ \\mathrm{N}$，最终滑块与木板相对静止。取滑块初速度方向为正方向，$g=10\\ \\mathrm{m/s^2}$。求：\n（1）滑块与木板相对静止时的共同速度大小 $v$；\n（2）从滑块滑上木板到相对静止的过程中，系统损失的机械能 $\\Delta E$；\n（3）该过程中滑块相对木板滑行的距离 $d$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）滑块滑上木板后，系统在水平方向不受外力（竖直方向重力与支持力平衡），水平方向动量守恒。由 $mv_0=(m+M)v$，得 $v=\\frac{m}{m+M}v_0=\\frac{1.0}{1.0+3.0}\\times4.0\\ \\mathrm{m/s}=1.0\\ \\mathrm{m/s}$。\n（2）由能量关系，系统损失的机械能等于初、末动能之差：$\\Delta E=\\frac{1}{2}mv_0^2-\\frac{1}{2}(m+M)v^2=\\frac{1}{2}\\times1.0\\times4.0^2\\ \\mathrm{J}-\\frac{1}{2}\\times(1.0+3.0)\\times1.0^2\\ \\mathrm{J}=8.0\\ \\mathrm{J}-2.0\\ \\mathrm{J}=6.0\\ \\mathrm{J}$。\n（3）滑块相对木板滑动时，一对滑动摩擦力做功使系统机械能减少，产生的内能 $Q=fd$ 等于系统损失的机械能，即 $fd=\\Delta E$，得 $d=\\frac{\\Delta E}{f}=\\frac{6.0}{2.0}\\ \\mathrm{m}=3.0\\ \\mathrm{m}$。由于木板足够长，滑块未滑离木板，结果成立。\n评分要点：①正确判断水平方向动量守恒并求出共同速度 $v=1.0\\ \\mathrm{m/s}$（2 分）；②正确列能量关系并求出 $\\Delta E=6.0\\ \\mathrm{J}$（3 分）；③由 $Q=fd$ 与 $Q=\\Delta E$ 求出 $d=3.0\\ \\mathrm{m}$（3 分）。本题满分 8 分。若用牛顿第二定律和运动学公式分别求滑块、木板的加速度与位移后再求相对位移，方法正确、结果相同同样给分；只写公式未求出数值的，按对应步骤酌情给分。",
+      "explanation": "思路：滑块与木板组成的系统在水平方向动量守恒，可先求共同速度；系统损失的机械能由初、末动能之差求出；滑动摩擦力与相对位移的乘积等于系统产生的内能，也等于损失的机械能，由此求相对位移。易错点：误认为滑块和木板各自的动量守恒；求损失机械能时漏掉木板的末动能；把滑块相对地面的位移当作相对位移；忘记滑动摩擦力做功与相对位移对应。",
+      "tags": ["动量守恒定律", "滑块—木板模型", "能量守恒", "相对位移"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-momentum-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于动量守恒定律及其应用，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "系统所受合外力为零时，系统的总动量守恒" },
+        { "id": "B", "text": "在碰撞、爆炸等过程中，若系统内力远大于外力且作用时间极短，可近似认为系统动量守恒" },
+        { "id": "C", "text": "两物体发生弹性碰撞时，系统动量守恒，系统的动能也守恒" },
+        { "id": "D", "text": "系统所受合外力不为零时，系统在任意方向上的动量都不守恒" }
+      ],
+      "answer": ["A", "B", "C"],
+      "reference": "",
+      "explanation": "正确答案：ABC。系统所受合外力为零时，总动量守恒，A 正确；碰撞、爆炸中内力远大于外力、作用时间极短，外力的冲量可忽略，可近似认为动量守恒，B 正确；弹性碰撞过程中动量守恒，动能也没有损失，C 正确。系统所受合外力不为零时，若在某个方向上合外力的分量为零，该方向上的动量仍可能守恒，例如只受竖直方向外力的系统，其水平方向动量可守恒，因此 D 错误。",
+      "tags": ["动量守恒定律", "守恒条件", "弹性碰撞", "碰撞与爆炸"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-momentum-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "质量 $m=0.20\\ \\mathrm{kg}$ 的小球从距水平地面高 $h_1=1.25\\ \\mathrm{m}$ 处由静止释放，下落过程中空气阻力不计。小球与地面碰撞后竖直弹起，上升的最大高度 $h_2=0.80\\ \\mathrm{m}$。已知小球与地面的碰撞时间 $\\Delta t=0.050\\ \\mathrm{s}$，取竖直向上为正方向，$g=10\\ \\mathrm{m/s^2}$。则碰撞过程中地面对小球的平均作用力大小为（　　）",
+      "options": [
+        { "id": "A", "text": "$34\\ \\mathrm{N}$" },
+        { "id": "B", "text": "$36\\ \\mathrm{N}$" },
+        { "id": "C", "text": "$42\\ \\mathrm{N}$" },
+        { "id": "D", "text": "$38\\ \\mathrm{N}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。小球下落过程做自由落体运动，碰前速度 $v_1=\\sqrt{2gh_1}=\\sqrt{2\\times10\\times1.25}\\ \\mathrm{m/s}=5.0\\ \\mathrm{m/s}$，方向竖直向下，取向上为正方向时 $v_1=-5.0\\ \\mathrm{m/s}$；碰后上升 $h_2$，碰后初速度 $v_2=\\sqrt{2gh_2}=\\sqrt{2\\times10\\times0.80}\\ \\mathrm{m/s}=4.0\\ \\mathrm{m/s}$，方向竖直向上。碰撞过程中动量变化 $\\Delta p=mv_2-mv_1=0.20\\times[4.0-(-5.0)]\\ \\mathrm{kg\\cdot m/s}=1.8\\ \\mathrm{kg\\cdot m/s}$。设地面对小球的平均作用力大小为 $F$，碰撞过程中重力也产生冲量，由动量定理 $(F-mg)\\Delta t=\\Delta p$，得 $F=mg+\\frac{\\Delta p}{\\Delta t}=0.20\\times10\\ \\mathrm{N}+\\frac{1.8}{0.050}\\ \\mathrm{N}=2.0\\ \\mathrm{N}+36\\ \\mathrm{N}=38\\ \\mathrm{N}$，D 正确。A 项把重力冲量的方向弄反，算成 $36\\ \\mathrm{N}-2.0\\ \\mathrm{N}=34\\ \\mathrm{N}$；B 项漏掉碰撞过程中重力的冲量，只得到 $36\\ \\mathrm{N}$；C 项误认为小球与地面碰撞后以 $5.0\\ \\mathrm{m/s}$ 的速率反弹，得到 $\\Delta p'=2.0\\ \\mathrm{kg\\cdot m/s}$、$F'=40\\ \\mathrm{N}+2.0\\ \\mathrm{N}=42\\ \\mathrm{N}$。",
+      "tags": ["动量定理", "重力冲量", "碰撞", "平均作用力"],
+      "source": "原创"
+    }
+  ]
+}

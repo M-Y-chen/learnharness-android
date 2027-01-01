@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-magnetic-field",
+  "topic": "磁场与带电粒子在磁场中的运动",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-magnetic-field-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于磁感应强度和磁感线，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "磁感应强度是标量，只有大小没有方向" },
+        { "id": "B", "text": "磁感线是磁场中真实存在的曲线" },
+        { "id": "C", "text": "某点磁感应强度的方向与放在该点的小磁针 N 极受力方向相反" },
+        { "id": "D", "text": "磁感应强度是描述磁场强弱和方向的物理量，其大小由磁场本身决定，与放入其中的试探电流元无关" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。磁感应强度是矢量，其大小和方向由磁场本身决定，与是否放入试探电流元无关，D 正确、A 错误。磁感线是为了形象描述磁场而假想的曲线，不是真实存在的，B 错误。某点磁感应强度的方向规定为放在该点的小磁针 N 极所受磁场力的方向（静止时 N 极所指的方向），C 错误。",
+      "tags": ["磁感应强度", "磁感线", "磁场方向"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-magnetic-field-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "一带电粒子（比荷 $\\frac{q}{m}=1.0\\times10^8\\ \\mathrm{C/kg}$，不计重力）以速度 $v=2.0\\times10^6\\ \\mathrm{m/s}$ 垂直射入磁感应强度 $B=0.20\\ \\mathrm{T}$ 的匀强磁场，在磁场中做匀速圆周运动。则其轨道半径和周期分别为（　　）",
+      "options": [
+        { "id": "A", "text": "$0.10\\ \\mathrm{m}$，$2\\pi\\times10^{-7}\\ \\mathrm{s}$" },
+        { "id": "B", "text": "$0.20\\ \\mathrm{m}$，$2\\pi\\times10^{-7}\\ \\mathrm{s}$" },
+        { "id": "C", "text": "$0.10\\ \\mathrm{m}$，$\\pi\\times10^{-7}\\ \\mathrm{s}$" },
+        { "id": "D", "text": "$0.20\\ \\mathrm{m}$，$\\pi\\times10^{-7}\\ \\mathrm{s}$" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。带电粒子在匀强磁场中做匀速圆周运动，洛伦兹力提供向心力：$qvB=m\\frac{v^2}{r}$，得 $r=\\frac{mv}{qB}=\\frac{v}{(q/m)B}=\\frac{2.0\\times10^6}{1.0\\times10^8\\times0.20}\\ \\mathrm{m}=0.10\\ \\mathrm{m}$。周期 $T=\\frac{2\\pi m}{qB}=\\frac{2\\pi}{(q/m)B}=\\frac{2\\pi}{1.0\\times10^8\\times0.20}\\ \\mathrm{s}=\\pi\\times10^{-7}\\ \\mathrm{s}$，C 正确。A 项把周期多乘了 2；B 项把比荷误取为 $5.0\\times10^7\\ \\mathrm{C/kg}$，半径和周期均变为原来的 2 倍；D 项只把半径算成 $0.20\\ \\mathrm{m}$（如只在半径公式中把比荷取半）。",
+      "tags": ["洛伦兹力", "匀速圆周运动", "轨道半径", "周期"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-magnetic-field-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在倾角 $\\theta=30^\\circ$ 的光滑绝缘斜面上，固定两根相距 $L=0.50\\ \\mathrm{m}$ 的平行金属导轨。质量 $m=0.10\\ \\mathrm{kg}$ 的导体棒 $ab$ 垂直放在导轨上，棒中通有大小 $I=2.0\\ \\mathrm{A}$ 的恒定电流（由外接电源提供），整个装置处于方向垂直斜面向上的匀强磁场中，导体棒保持静止。取 $g=10\\ \\mathrm{m/s^2}$。求：\n（1）导体棒受到的安培力大小 $F_A$；\n（2）磁感应强度 $B$ 的大小；\n（3）若仅将棒中电流反向（大小不变），导体棒开始运动时加速度的大小和方向。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）导体棒在光滑斜面上静止，受重力、支持力和安培力作用。磁场方向垂直斜面向上，安培力沿斜面方向；要使导体棒静止，安培力必须沿斜面向上，且与重力沿斜面向下的分力平衡：$F_A=mg\\sin\\theta=0.10\\times10\\times\\sin30^\\circ\\ \\mathrm{N}=0.50\\ \\mathrm{N}$。\n（2）安培力 $F_A=BIL$，得 $B=\\frac{F_A}{IL}=\\frac{0.50}{2.0\\times0.50}\\ \\mathrm{T}=0.50\\ \\mathrm{T}$。\n（3）仅将电流反向，安培力反向，变为沿斜面向下，大小仍为 $0.50\\ \\mathrm{N}$。导体棒所受合力沿斜面向下，由牛顿第二定律 $F_A+mg\\sin\\theta=ma$，得 $a=\\frac{0.50+0.50}{0.10}\\ \\mathrm{m/s^2}=10\\ \\mathrm{m/s^2}$，方向沿斜面向下。\n评分要点：①正确判断安培力沿斜面向上并求出 $F_A=0.50\\ \\mathrm{N}$（2 分）；②由 $F_A=BIL$ 求出 $B=0.50\\ \\mathrm{T}$（2 分）；③判断电流反向后安培力沿斜面向下，求出合力 $1.0\\ \\mathrm{N}$（2 分）；④求出 $a=10\\ \\mathrm{m/s^2}$、方向沿斜面向下（2 分）。本题满分 8 分。若第（3）问用 $a=g\\sin\\theta+\\frac{F_A}{m}$ 求解，同样给分。",
+      "explanation": "思路：磁场垂直斜面，安培力沿斜面方向；由导体棒静止可知安培力沿斜面向上并与重力沿斜面向下的分力平衡；由 $F=BIL$ 求磁感应强度；电流反向后安培力反向，由牛顿第二定律求加速度。易错点：误把安培力当作垂直斜面；漏掉重力沿斜面的分力；认为电流反向后加速度方向仍沿斜面向上；把 $BIL$ 中的 $L$ 误取为斜面长度。",
+      "tags": ["安培力", "左手定则", "受力平衡", "牛顿第二定律"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-magnetic-field-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于磁场、安培力和洛伦兹力，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "安培力的方向一定同时垂直于电流方向和磁场方向" },
+        { "id": "B", "text": "运动电荷在磁场中一定受到洛伦兹力的作用" },
+        { "id": "C", "text": "洛伦兹力对运动电荷不做功，因为它始终与电荷的运动方向垂直" },
+        { "id": "D", "text": "带电粒子以垂直于磁场方向的速度射入匀强磁场，若只受洛伦兹力作用，则其动能不变、动量方向不断改变" }
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：ACD。安培力方向由左手定则确定，始终垂直于电流方向和磁场方向所决定的平面，A 正确。洛伦兹力方向始终与电荷的速度方向垂直，因此洛伦兹力不做功，只改变速度方向、不改变速度大小，C 正确。带电粒子垂直于磁场方向射入匀强磁场且只受洛伦兹力时，做匀速圆周运动，动能不变，动量大小不变而方向时刻改变，D 正确。运动电荷在磁场中不一定受洛伦兹力，当电荷的运动方向与磁场方向平行时，洛伦兹力为零，B 错误。",
+      "tags": ["安培力", "洛伦兹力", "左手定则", "匀速圆周运动"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-magnetic-field-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "在真空中，有一方向垂直纸面向里的匀强磁场，磁感应强度 $B=0.20\\ \\mathrm{T}$，磁场区域位于水平直线边界 $MN$ 的上方。一带正电粒子（不计重力，比荷 $\\frac{q}{m}=1.0\\times10^8\\ \\mathrm{C/kg}$）从 $MN$ 上的 $O$ 点以速度 $v=2.0\\times10^6\\ \\mathrm{m/s}$ 射入磁场，速度方向在纸面内且与 $MN$ 成 $30^\\circ$ 角、斜向右上方。粒子经磁场偏转后再次从 $MN$ 射出。则粒子在磁场中运动的时间和射出点与 $O$ 点间的距离分别为（　　）",
+      "options": [
+        { "id": "A", "text": "$\\frac{\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$，$0.10\\ \\mathrm{m}$" },
+        { "id": "B", "text": "$\\frac{5\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$，$0.10\\ \\mathrm{m}$" },
+        { "id": "C", "text": "$\\frac{5\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$，$0.20\\ \\mathrm{m}$" },
+        { "id": "D", "text": "$\\frac{\\pi}{3}\\times10^{-7}\\ \\mathrm{s}$，$0.10\\ \\mathrm{m}$" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。由洛伦兹力提供向心力 $qvB=m\\frac{v^2}{r}$，得轨道半径 $r=\\frac{mv}{qB}=\\frac{v}{(q/m)B}=\\frac{2.0\\times10^6}{1.0\\times10^8\\times0.20}\\ \\mathrm{m}=0.10\\ \\mathrm{m}$。粒子做匀速圆周运动的周期 $T=\\frac{2\\pi m}{qB}=\\frac{2\\pi}{(q/m)B}=\\pi\\times10^{-7}\\ \\mathrm{s}$。粒子从边界上的 $O$ 点斜向右上方射入，磁场垂直纸面向里，由左手定则可知粒子所受洛伦兹力指向左上方，圆心在 $O$ 点左上方，轨迹为位于边界上方的一段大圆弧。由几何关系，入射速度方向与边界 $MN$ 的夹角为 $30^\\circ$，由弦切角关系，弦 $OP$ 所对的圆心角（小角）为 $60^\\circ$，粒子实际转过的圆心角为 $360^\\circ-60^\\circ=300^\\circ$，运动时间 $t=\\frac{300^\\circ}{360^\\circ}T=\\frac{5}{6}T=\\frac{5\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$。弦长 $OP=2r\\sin\\frac{60^\\circ}{2}=2r\\sin30^\\circ=r=0.10\\ \\mathrm{m}$，B 正确。A 项误按小圆弧 $60^\\circ$ 计算时间，得 $\\frac{\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$；C 项把射出点与 $O$ 点间的距离当作直径 $2r=0.20\\ \\mathrm{m}$；D 项把圆心角误取为 $120^\\circ$，得到 $\\frac{\\pi}{3}\\times10^{-7}\\ \\mathrm{s}$。",
+      "tags": ["洛伦兹力", "有界磁场", "圆周运动", "几何关系"],
+      "source": "原创"
+    }
+  ]
+}

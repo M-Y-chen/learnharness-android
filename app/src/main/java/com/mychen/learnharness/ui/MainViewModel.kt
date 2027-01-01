@@ -27,7 +27,9 @@ import com.mychen.learnharness.data.store.LearnRepository
 import com.mychen.learnharness.data.store.DiscoverStore
 import com.mychen.learnharness.data.store.InMemoryDiscoverStore
 import com.mychen.learnharness.data.store.InMemoryProStore
+import com.mychen.learnharness.data.store.InMemoryReviewTestModeStore
 import com.mychen.learnharness.data.store.ProStore
+import com.mychen.learnharness.data.store.ReviewTestModeStore
 import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.data.seed.LearningProfileStore
 import com.mychen.learnharness.data.seed.SeedCatalogStore
@@ -36,6 +38,7 @@ import com.mychen.learnharness.domain.AnswerMessageFormatter
 import com.mychen.learnharness.domain.BaseUrl
 import com.mychen.learnharness.domain.ConversationStart
 import com.mychen.learnharness.domain.FreeTier
+import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.QuestionGrader
 import com.mychen.learnharness.domain.SettingsValidator
@@ -78,13 +81,26 @@ import com.mychen.learnharness.voice.AsrError
 import com.mychen.learnharness.voice.AsrKeys
 import com.mychen.learnharness.voice.AsrResult
 import com.mychen.learnharness.voice.AsrService
+import com.mychen.learnharness.voice.LocalAsrEngine
+import com.mychen.learnharness.voice.LocalAsrModelManager
+import com.mychen.learnharness.voice.LocalAsrState
+import com.mychen.learnharness.voice.InMemoryVoiceSettingsStore
 import com.mychen.learnharness.voice.NoOpAsrService
+import com.mychen.learnharness.voice.NoOpLocalAsrEngine
+import com.mychen.learnharness.voice.NoOpLocalAsrModelManager
+import com.mychen.learnharness.voice.NoOpProAsrService
 import com.mychen.learnharness.voice.NoOpVoiceRecorder
+import com.mychen.learnharness.voice.ProAsrService
 import com.mychen.learnharness.voice.RecordOutcome
+import com.mychen.learnharness.voice.VoiceInputSource
+import com.mychen.learnharness.voice.VoiceInputPreference
 import com.mychen.learnharness.voice.VoiceRecorder
+import com.mychen.learnharness.voice.VoiceRouting
+import com.mychen.learnharness.voice.VoiceSettingsStore
 import com.mychen.learnharness.voice.VoiceState
 import com.mychen.learnharness.voice.VoiceText
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -93,12 +109,15 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -136,9 +155,21 @@ class MainViewModel(
     private val streamPersistIntervalMs: Long = 800L,
     private val voiceRecorder: VoiceRecorder = NoOpVoiceRecorder(),
     private val asrService: AsrService = NoOpAsrService(),
+    /** 本地离线语音识别引擎（SenseVoiceSmall / sherpa-onnx；测试注入假实现）。 */
+    private val localAsrEngine: LocalAsrEngine = NoOpLocalAsrEngine(),
+    /** 本地语音模型管理器（下载/校验/安装/删除；AppContainer 传入应用级实例，测试注入假实现）。 */
+    private val localAsrManager: LocalAsrModelManager = NoOpLocalAsrModelManager,
+    /** 理阶 Pro 语音代理客户端（发布者服务端；测试注入假实现）。 */
+    private val proAsrService: ProAsrService = NoOpProAsrService(),
+    /** 本机「语音输入」总开关偏好；userSet=false 时默认跟随是否高级教师。 */
+    private val voiceSettingsStore: VoiceSettingsStore = InMemoryVoiceSettingsStore(),
+    /** 测试注入 Pro 是否有效（active）；null 时读取真实 ProManager 状态，并要求 ProStore 有本机凭证。 */
+    private val proActiveOverride: StateFlow<Boolean>? = null,
     private val accountDeps: AccountDeps? = null,
     /** 复习数据存储（AppContainer 传入共享实例；为 null 时复习功能禁用，既有本地/账号功能不受影响）。 */
     private val reviewStore: ReviewStore? = null,
+    /** 复习测试模式本机开关（默认关；仅本机、不参与云同步）。 */
+    private val reviewTestModeStore: ReviewTestModeStore = InMemoryReviewTestModeStore(),
     /** 提醒调度（真实实现 = AlarmManager；测试可注入假实现）。 */
     private val reminderScheduling: ReviewReminderScheduling? = null,
     /** 通知发送（测试通知；真实实现 = AndroidReviewNotifier）。 */
@@ -178,6 +209,18 @@ class MainViewModel(
     private val _voiceState = MutableStateFlow<VoiceState>(VoiceState.Idle)
     val voiceState: StateFlow<VoiceState> = _voiceState.asStateFlow()
 
+    /** 本地语音模型状态（未安装/下载中/校验中/已就绪/删除中/失败）；设置页与输入栏麦克风可见性共用。 */
+    val localAsrState: StateFlow<LocalAsrState> = localAsrManager.state
+
+    private val _voicePreference = MutableStateFlow(VoiceInputPreference())
+    private val _voiceInputEnabled = MutableStateFlow(false)
+
+    /**
+     * 「语音输入」总开关是否生效：未手动设置过时默认跟随当前是否高级教师（ProTier.isPro(settings)）；
+     * 手动切换后（userSet=true）以用户选择为准，本机持久化。
+     */
+    val voiceInputEnabled: StateFlow<Boolean> = _voiceInputEnabled.asStateFlow()
+
     /** 要点页勾选、准备用于“用所选要点练习”的要点 id（按勾选顺序）。 */
     private val _selectedNoteIds = MutableStateFlow<List<String>>(emptyList())
     val selectedNoteIds: StateFlow<List<String>> = _selectedNoteIds.asStateFlow()
@@ -205,7 +248,7 @@ class MainViewModel(
             settingsProvider = { _settings.value },
             applySettings = { next ->
                 settingsStorage.save(next)
-                _settings.value = next
+                updateSettingsState(next)
             },
             clearLocalState = { clearLocalStateForAccountSwitch() },
             metaStore = deps.metaStore,
@@ -246,6 +289,49 @@ class MainViewModel(
     private val _emptyPro = MutableStateFlow(ProUiState(available = accountDeps?.config?.isConfigured == true))
     val proState: StateFlow<ProUiState> = proManager?.state ?: _emptyPro.asStateFlow()
 
+    /**
+     * Pro 语音是否可用：Pro 有效（真实 `proState.active` 或测试覆写）且本机 ProStore 有 Pro 凭证。
+     * Pro 凭证不进入 ModelSettings；仅影响语音来源选择，不会改变模型服务配置。
+     */
+    private val proVoiceAvailable: StateFlow<Boolean> = run {
+        val override = proActiveOverride
+        val isActive: (Boolean) -> Boolean = { active -> active && !proStore.token().isNullOrBlank() }
+        if (override != null) {
+            combine(override, _settings) { active, _ -> isActive(active) }
+                .stateIn(viewModelScope, SharingStarted.Eagerly, isActive(override.value))
+        } else {
+            combine(proState, _settings) { pro, _ -> isActive(pro.active) }
+                .stateIn(viewModelScope, SharingStarted.Eagerly, isActive(proState.value.active))
+        }
+    }
+
+    /**
+     * 当前生效的语音输入来源（总开关关闭或无来源为 NONE）：
+     * 自备 Key（DeepSeek 直连）→ 理阶 Pro 语音 → 本地 SenseVoice → NONE。
+     */
+    val voiceInputSource: StateFlow<VoiceInputSource> = combine(
+        _settings,
+        _voiceInputEnabled,
+        proVoiceAvailable,
+        localAsrManager.state,
+    ) { settings, enabled, proAvailable, localState ->
+        VoiceRouting.source(
+            enabled = enabled,
+            ownKeyAvailable = AsrKeys.resolve(settings) != null,
+            proAvailable = proAvailable,
+            localReady = localState is LocalAsrState.Ready,
+        )
+    }.stateIn(
+        viewModelScope,
+        SharingStarted.Eagerly,
+        VoiceRouting.source(
+            enabled = _voiceInputEnabled.value,
+            ownKeyAvailable = AsrKeys.resolve(_settings.value) != null,
+            proAvailable = proVoiceAvailable.value,
+            localReady = localAsrManager.state.value is LocalAsrState.Ready,
+        ),
+    )
+
     private val _emptySync = MutableStateFlow(SyncUiState())
     val syncState: StateFlow<SyncUiState> = accountManager?.sync ?: _emptySync.asStateFlow()
 
@@ -258,6 +344,13 @@ class MainViewModel(
     /** 复习 UI 状态（items/settings/sources/today/dueCount/overdueCount…）；reviewStore 为 null 时保持默认未加载。 */
     private val _review = MutableStateFlow(ReviewUiState())
     val review: StateFlow<ReviewUiState> = _review.asStateFlow()
+
+    private val _reviewTestMode = MutableStateFlow(
+        runCatching { reviewTestModeStore.enabled() }.getOrDefault(false),
+    )
+
+    /** 复习测试模式是否开启（本机开关，默认 false；仅用于测试加速入口，不参与云同步）。 */
+    val reviewTestMode: StateFlow<Boolean> = _reviewTestMode.asStateFlow()
 
     /** 通知点击“打开复习页”事件（MainActivity 读 Intent extra 后调用 [requestOpenReview]；UI 处理后调用 [consumeOpenReview]）。 */
     private val _openReview = MutableStateFlow(false)
@@ -301,6 +394,7 @@ class MainViewModel(
 
     init {
         viewModelScope.launch {
+            _voicePreference.value = runCatching { voiceSettingsStore.load() }.getOrDefault(VoiceInputPreference())
             _learningProfile.value = runCatching { learningProfileStore?.load() }.getOrNull()
             _seedSessionLinks.value = runCatching { seedLinkStore?.load() }.getOrNull() ?: emptyMap()
             val catalogStore = seedCatalogStore
@@ -330,9 +424,9 @@ class MainViewModel(
             }
             if (seededSettings != null) {
                 runCatching { settingsStorage.save(seededSettings) }
-                _settings.value = seededSettings
+                updateSettingsState(seededSettings)
             } else {
-                _settings.value = loadedSettings
+                updateSettingsState(loadedSettings)
             }
             withContext(ioDispatcher) {
                 val repoLoaded = runCatching { repository.load() }.isSuccess
@@ -480,7 +574,7 @@ class MainViewModel(
             // savedAt 仅在此处（用户显式保存）更新；云同步据此判断是否上传 android.settings。
             val saved = normalized.copy(savedAt = clock())
             settingsStorage.save(saved)
-            _settings.value = saved
+            updateSettingsState(saved)
             testJob?.cancel()
             testJob = null
             _connectionTest.value = ConnectionTestState.Idle
@@ -806,7 +900,7 @@ class MainViewModel(
     /** 应用 Pro 或回退设置：保存、更新状态、清测试结果，并触发账号设置同步（设置记录不含 API Key/Pro 凭证）。 */
     private fun applyManagedSettings(next: ModelSettings) {
         settingsStorage.save(next)
-        _settings.value = next
+        updateSettingsState(next)
         testJob?.cancel()
         testJob = null
         _connectionTest.value = ConnectionTestState.Idle
@@ -843,8 +937,12 @@ class MainViewModel(
                 // 1.9.4：种子点显式关联与学习档案也属于本机数据。
                 runCatching { seedLinkStore?.clear() }
                 runCatching { learningProfileStore?.clear() }
+                runCatching { voiceSettingsStore.clear() }
+                runCatching { reviewTestModeStore.setEnabled(false) }
             }
-            _settings.value = ModelSettings()
+            _voicePreference.value = VoiceInputPreference()
+            _reviewTestMode.value = false
+            updateSettingsState(ModelSettings())
             _review.value = ReviewUiState()
             _discover.value = DiscoverUiState()
             discoverAiSnapshot = DiscoverAiSnapshot()
@@ -1228,32 +1326,94 @@ class MainViewModel(
     }
 
     // -----------------------------------------------------------------------
-    // 云端语音输入（DeepSeek ASR；安卓不做本地 SenseVoice）
+    // 应用内语音输入：总开关开启时按 自备 Key → Pro 代理 → 本地模型 选择；都不可用时输入栏隐藏麦克风
     // -----------------------------------------------------------------------
 
     /**
-     * 开始录音。要求：已加载、当前空闲、会话存在、ASR Key 可用（DeepSeek 模型 Key 或独立语音 Key）。
-     * 录音在 IO 线程进行；约每 200ms 更新 [voiceState]；到 120s / 8MiB 由录音器自动停止并转入识别。
+     * 手动切换「语音输入」总开关：userSet=true 后以用户选择为准，不再随老师/Pro 自动改变；仅本机持久化。
+     * 关闭后输入栏隐藏麦克风、startVoiceRecording 不接受；系统输入法语音不受影响。
+     */
+    fun setVoiceInputEnabled(enabled: Boolean) {
+        val preference = VoiceInputPreference(userSet = true, enabled = enabled)
+        _voicePreference.value = preference
+        runCatching { voiceSettingsStore.save(preference) }
+            .onFailure { notifyUser("保存语音输入开关失败，请重试") }
+        syncVoiceInputEnabled()
+    }
+
+    /** 设置状态唯一写入口：同步更新「语音输入」默认值（userSet=false 时跟随是否高级教师）。 */
+    private fun updateSettingsState(next: ModelSettings) {
+        _settings.value = next
+        syncVoiceInputEnabled()
+    }
+
+    private fun syncVoiceInputEnabled() {
+        val preference = _voicePreference.value
+        val next = if (preference.userSet) preference.enabled else ProTier.isPro(_settings.value)
+        if (_voiceInputEnabled.value != next) _voiceInputEnabled.value = next
+    }
+
+    /** 以当前最新状态计算来源（录音开始时固定），不依赖可能滞后一帧的 StateFlow。 */
+    private fun resolveVoiceSourceNow(): VoiceInputSource = VoiceRouting.source(
+        enabled = _voiceInputEnabled.value,
+        ownKeyAvailable = AsrKeys.resolve(_settings.value) != null,
+        proAvailable = proVoiceAvailable.value,
+        localReady = localAsrManager.state.value is LocalAsrState.Ready,
+    )
+
+    /** 下载本地语音模型（仅用户主动触发；由设置页确认后调用）。 */
+    fun downloadLocalAsrModel() {
+        localAsrManager.download()
+    }
+
+    /** 取消本地模型下载/校验，丢弃已下载部分。 */
+    fun cancelLocalAsrModelDownload() {
+        localAsrManager.cancelDownload()
+    }
+
+    /** 删除本地语音模型（由设置页二次确认后调用）；删除后按 自备 Key → Pro 语音 回退，否则麦克风隐藏。 */
+    fun deleteLocalAsrModel() {
+        localAsrManager.delete()
+    }
+
+    /**
+     * 开始录音。要求：已加载、当前空闲、会话存在、「语音输入」总开关开启且有可用来源
+     * （自备 Key → 理阶 Pro 语音 → 本地模型）。Pro 来源最长 60 秒；自备 Key/本地最长 120 秒。
+     * 录音在 IO 线程进行；约每 200ms 更新 [voiceState]；到时长 / 8MiB 上限由录音器自动停止并转入识别。
      * 麦克风权限由界面在调用本方法前请求；未授权时录音器也会返回中文错误。
+     * 识别来源在开始录音时确定并固定：中途来源状态变化（Pro 生效、模型下载完成或被删除等）不会改用其它来源。
      */
     fun startVoiceRecording(sessionId: String) {
         if (!_loaded.value) return
         if (_voiceState.value != VoiceState.Idle) return
         if (repository.session(sessionId) == null) return
-        if (AsrKeys.resolve(_settings.value) == null) {
-            notifyUser("请先在「设置 → 高级设置」配置 DeepSeek 语音识别 Key（模型服务为 DeepSeek 时可直接复用模型 Key）")
+        val source = resolveVoiceSourceNow()
+        if (source == VoiceInputSource.NONE) {
+            notifyUser(
+                if (!_voiceInputEnabled.value) {
+                    "语音输入已关闭：请先在「设置」打开「语音输入」开关；也可以使用系统输入法语音。"
+                } else {
+                    "语音输入已开启，但当前没有可用的识别来源：请在「设置 → 高级设置」填写自己的 DeepSeek 语音识别 Key，或开通高级教师使用 Pro 语音，或下载本地语音模型后重试。"
+                },
+            )
             return
         }
         cancelVoice()
         val token = ++voiceToken
         voiceSessionId = sessionId
-        _voiceState.value = VoiceState.Recording(0L)
+        val limitMs = VoiceRouting.recordingLimitMs(source)
+        _voiceState.value = VoiceState.Recording(0L, source = source)
         voiceJob = viewModelScope.launch(ioDispatcher) {
             try {
                 val outcome = try {
-                    voiceRecorder.record { elapsedMs ->
-                        if (voiceToken == token) _voiceState.value = VoiceState.Recording(elapsedMs)
-                    }
+                    voiceRecorder.record(
+                        onTick = { elapsedMs ->
+                            if (voiceToken == token) {
+                                _voiceState.value = VoiceState.Recording(elapsedMs, source = source)
+                            }
+                        },
+                        maxDurationMs = limitMs,
+                    )
                 } catch (e: CancellationException) {
                     throw e
                 } catch (e: Exception) {
@@ -1272,48 +1432,70 @@ class MainViewModel(
 
                     is RecordOutcome.Success -> {
                         if (outcome.autoStopped) {
-                            notifyUser("录音已达到 120 秒 / 8MB 上限，已自动停止并开始识别。")
-                        }
-                        _voiceState.value = VoiceState.Transcribing
-                        val key = AsrKeys.resolve(_settings.value)
-                        if (key == null) {
-                            notifyUser("请先在「设置 → 高级设置」配置 DeepSeek 语音识别 Key。")
-                            _voiceState.value = VoiceState.Idle
-                            return@launch
-                        }
-                        val result = try {
-                            asrService.transcribe(key, outcome.wav, "voice.wav")
-                        } catch (e: CancellationException) {
-                            throw e
-                        } catch (e: Exception) {
-                            AsrResult.Failure(
-                                AsrError("语音识别失败：${e.message?.takeIf { it.isNotBlank() } ?: "未知错误"}"),
+                            notifyUser(
+                                if (source == VoiceInputSource.PRO) {
+                                    "录音已达到 60 秒上限，已自动停止并开始识别。"
+                                } else {
+                                    "录音已达到 120 秒 / 8MB 上限，已自动停止并开始识别。"
+                                },
                             )
                         }
-                        if (voiceToken != token) return@launch
-                        when (result) {
-                            is AsrResult.Success -> {
-                                val text = result.text.trim()
-                                if (text.isEmpty()) {
-                                    notifyUser("没有识别到语音内容，请靠近麦克风再试一次。")
-                                } else {
-                                    val updated = repository.updateSessionInMemory(sessionId) { current ->
-                                        current.copy(
-                                            draft = VoiceText.append(current.draft, text),
-                                            updatedAt = clock(),
-                                        )
-                                    }
-                                    if (updated != null) {
-                                        // 只写入草稿/输入框，不自动发送；用户检查后可手动发送。失败不自动重试（避免重复计费）。
-                                        persistSessionsAsync()
-                                        onLocalDataChanged()
-                                    }
+                        val result = when (source) {
+                            VoiceInputSource.LOCAL -> {
+                                _voiceState.value = VoiceState.LocalTranscribing
+                                try {
+                                    localAsrEngine.transcribe(outcome.wav)
+                                } catch (e: CancellationException) {
+                                    throw e
+                                } catch (e: Exception) {
+                                    AsrResult.Failure(
+                                        AsrError("本地语音识别失败：${e.message?.takeIf { it.isNotBlank() } ?: "未知错误"}"),
+                                    )
                                 }
                             }
 
-                            is AsrResult.Failure -> notifyUser(result.error.message)
+                            VoiceInputSource.PRO -> {
+                                _voiceState.value = VoiceState.ProTranscribing
+                                try {
+                                    // Pro 凭证来自本机 ProStore；只发给发布者 Pro 语音代理，不发给 DeepSeek 直连。
+                                    proAsrService.transcribe(proStore.token().orEmpty(), outcome.wav, "voice.wav")
+                                } catch (e: CancellationException) {
+                                    throw e
+                                } catch (e: Exception) {
+                                    AsrResult.Failure(
+                                        AsrError("理阶 Pro 语音识别失败：${e.message?.takeIf { it.isNotBlank() } ?: "未知错误"}"),
+                                    )
+                                }
+                            }
+
+                            VoiceInputSource.CLOUD -> {
+                                _voiceState.value = VoiceState.Transcribing
+                                val key = AsrKeys.resolve(_settings.value)
+                                if (key == null) {
+                                    notifyUser("请先在「设置 → 高级设置」配置 DeepSeek 语音识别 Key。")
+                                    _voiceState.value = VoiceState.Idle
+                                    return@launch
+                                }
+                                try {
+                                    asrService.transcribe(key, outcome.wav, "voice.wav")
+                                } catch (e: CancellationException) {
+                                    throw e
+                                } catch (e: Exception) {
+                                    AsrResult.Failure(
+                                        AsrError("语音识别失败：${e.message?.takeIf { it.isNotBlank() } ?: "未知错误"}"),
+                                    )
+                                }
+                            }
+
+                            VoiceInputSource.NONE -> {
+                                notifyUser("当前没有可用的语音识别来源，请检查「语音输入」开关与设置后重试。")
+                                _voiceState.value = VoiceState.Idle
+                                return@launch
+                            }
                         }
-                        _voiceState.value = VoiceState.Idle
+                        if (voiceToken != token) return@launch
+                        deliverVoiceResult(sessionId, result)
+                        if (voiceToken == token) _voiceState.value = VoiceState.Idle
                     }
                 }
             } catch (e: CancellationException) {
@@ -1328,6 +1510,35 @@ class MainViewModel(
         }
     }
 
+    /**
+     * 识别结果统一落位：成功只写入当前会话草稿（不自动发送、不重试）；失败/空文本给中文提示。
+     * 草稿追加沿用 [VoiceText.append]，持久化异步完成。
+     */
+    private fun deliverVoiceResult(sessionId: String, result: AsrResult) {
+        when (result) {
+            is AsrResult.Success -> {
+                val text = result.text.trim()
+                if (text.isEmpty()) {
+                    notifyUser("没有识别到语音内容，请靠近麦克风再试一次。")
+                } else {
+                    val updated = repository.updateSessionInMemory(sessionId) { current ->
+                        current.copy(
+                            draft = VoiceText.append(current.draft, text),
+                            updatedAt = clock(),
+                        )
+                    }
+                    if (updated != null) {
+                        // 只写入草稿/输入框，不自动发送；用户检查后可手动发送。失败不自动重试（避免重复计费）。
+                        persistSessionsAsync()
+                        onLocalDataChanged()
+                    }
+                }
+            }
+
+            is AsrResult.Failure -> notifyUser(result.error.message)
+        }
+    }
+
     /** 停止录音并开始识别（保留已录内容；不自动重试）。 */
     fun stopVoiceRecording() {
         if (_voiceState.value is VoiceState.Recording) voiceRecorder.requestStop()
@@ -1338,9 +1549,15 @@ class MainViewModel(
         if (_voiceState.value is VoiceState.Recording) cancelVoice()
     }
 
-    /** 取消正在进行的云端识别（已发出的请求会被取消；不自动重试）。 */
+    /** 取消正在进行的识别（自备 Key 云端上传、Pro 代理上传或本地解码；不自动重试）。 */
     fun cancelVoiceTranscription() {
-        if (_voiceState.value == VoiceState.Transcribing) cancelVoice()
+        val state = _voiceState.value
+        if (state == VoiceState.Transcribing ||
+            state == VoiceState.ProTranscribing ||
+            state == VoiceState.LocalTranscribing
+        ) {
+            cancelVoice()
+        }
     }
 
     /** 取消当前语音任务（停止录音器、取消协程、复位状态），防止切页/重复点击造成泄漏或并发上传。 */
@@ -1433,10 +1650,14 @@ class MainViewModel(
         draftPersistJob = null
         repository.clearAll()
         runCatching { settingsStorage.clear() }
+        runCatching { voiceSettingsStore.clear() }
+        runCatching { reviewTestModeStore.setEnabled(false) }
         // 换号/清空：review 数据一并清空（不同账号不串复习计划）。
         runCatching { reviewStore?.clearAll() }
         runCatching { reminderScheduling?.scheduleAll() }
-        _settings.value = ModelSettings()
+        _voicePreference.value = VoiceInputPreference()
+        _reviewTestMode.value = false
+        updateSettingsState(ModelSettings())
         proManager?.reset()
         _selectedNoteIds.value = emptyList()
     }
@@ -1471,6 +1692,47 @@ class MainViewModel(
             withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
             if (changed) onLocalDataChanged()
         }
+    }
+
+    /**
+     * 切换「复习测试模式」本机开关（默认关；仅本机持久化，不参与账号同步）。
+     * 关闭后复习页的「测试：全部立即到期」与条目菜单「立即到期（测试）」入口隐藏。
+     */
+    fun setReviewTestMode(enabled: Boolean) {
+        runCatching { reviewTestModeStore.setEnabled(enabled) }
+            .onFailure { notifyUser("保存复习测试模式失败，请重试") }
+        if (_reviewTestMode.value != enabled) _reviewTestMode.value = enabled
+    }
+
+    /**
+     * 复习测试加速：把所有未暂停条目设为今天到期并清除 snooze（只改到期日，不改 FSRS/历史）。
+     * 返回实际修改条数；无变更、写入失败或复习不可用返回 0。有变更时刷新 UI 并触发提醒重排/同步去抖。
+     */
+    fun forceAllReviewsDue(): Int {
+        val store = reviewStore ?: return 0
+        val changed = runCatching { store.forceAllDue(clock()) }.getOrDefault(0)
+        if (changed > 0) {
+            publishReview()
+            onReviewDataLocallyChanged()
+        }
+        return changed
+    }
+
+    /**
+     * 复习测试加速：把单个未暂停条目设为今天到期并清除 snooze（只改到期日，不改 FSRS/历史）。
+     * 条目不存在/已暂停/不可用返回 false；已到期且无 snooze 时保持幂等（返回 true，不做无谓刷新/同步）。
+     */
+    fun forceReviewDue(itemId: String): Boolean {
+        val store = reviewStore ?: return false
+        val before = runCatching { store.currentState().items[itemId] }.getOrNull() ?: return false
+        val ok = runCatching { store.forceDue(itemId, clock()) }.getOrDefault(false)
+        if (!ok) return false
+        val after = runCatching { store.currentState().items[itemId] }.getOrNull() ?: return false
+        if (after != before) {
+            publishReview()
+            onReviewDataLocallyChanged()
+        }
+        return true
     }
 
     /** 保存完整出题/复习设置（规范化、savedAt=now、autoEnroll 关→开重置 reconcile；保存后 reconcile + 重排 + 同步去抖）。 */
@@ -2077,6 +2339,10 @@ class MainViewModel(
     override fun onCleared() {
         // ViewModel 销毁（Activity 真正结束等）：确保录音器停止并释放麦克风。
         runCatching { voiceRecorder.cancel() }
+        // 释放已加载的本地识别模型可能需等待正在进行的原生解码结束，放到后台线程避免阻塞主线程/ANR。
+        runCatching {
+            CoroutineScope(Dispatchers.IO).launch { runCatching { localAsrEngine.release() } }
+        }
         super.onCleared()
     }
 
@@ -2090,8 +2356,14 @@ class MainViewModel(
         private val chatService: ChatService,
         private val voiceRecorder: VoiceRecorder = NoOpVoiceRecorder(),
         private val asrService: AsrService = NoOpAsrService(),
+        private val localAsrEngine: LocalAsrEngine = NoOpLocalAsrEngine(),
+        private val localAsrManager: LocalAsrModelManager = NoOpLocalAsrModelManager,
+        private val proAsrService: ProAsrService = NoOpProAsrService(),
+        private val voiceSettingsStore: VoiceSettingsStore = InMemoryVoiceSettingsStore(),
+        private val proActiveOverride: StateFlow<Boolean>? = null,
         private val accountDeps: AccountDeps? = null,
         private val reviewStore: ReviewStore? = null,
+        private val reviewTestModeStore: ReviewTestModeStore = InMemoryReviewTestModeStore(),
         private val reminderScheduling: ReviewReminderScheduling? = null,
         private val reviewNotifier: ReviewNotifier? = null,
         private val freeTierSupabaseUrl: String = "",
@@ -2110,8 +2382,14 @@ class MainViewModel(
                     chatService = chatService,
                     voiceRecorder = voiceRecorder,
                     asrService = asrService,
+                    localAsrEngine = localAsrEngine,
+                    localAsrManager = localAsrManager,
+                    proAsrService = proAsrService,
+                    voiceSettingsStore = voiceSettingsStore,
+                    proActiveOverride = proActiveOverride,
                     accountDeps = accountDeps,
                     reviewStore = reviewStore,
+                    reviewTestModeStore = reviewTestModeStore,
                     reminderScheduling = reminderScheduling,
                     reviewNotifier = reviewNotifier,
                     freeTierSupabaseUrl = freeTierSupabaseUrl,

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "vocational",
+  "categoryId": "ext-it",
+  "categoryTitle": "信息技术（软件开发与数据应用）",
+  "pointId": "ext-it-sql-dml",
+  "topic": "SQL数据操作与事务基础",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ext-it-sql-dml-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在标准 SQL 中，向数据表中插入一行新数据，应使用的语句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "UPDATE 表名 SET 列名 = 值 WHERE 条件"
+        },
+        {
+          "id": "B",
+          "text": "DELETE FROM 表名 WHERE 条件"
+        },
+        {
+          "id": "C",
+          "text": "SELECT 列名 FROM 表名 WHERE 条件"
+        },
+        {
+          "id": "D",
+          "text": "INSERT INTO 表名 (列名列表) VALUES (值列表)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。INSERT INTO 语句用于向表中插入新行，配合 VALUES 子句给出各列的值。A 的 UPDATE 用于修改已有行的数据；B 的 DELETE 用于删除满足条件的行；C 的 SELECT 用于查询数据，三者都不能插入新行。",
+      "tags": [
+        "SQL",
+        "数据操作",
+        "INSERT"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ext-it-sql-dml-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某公司数据库中有员工表 employees(id, name, salary)。管理员开启一个事务后，依次执行了以下两条语句：\nUPDATE employees SET salary = salary + 500 WHERE id = 1001;\nDELETE FROM employees WHERE id = 1002;\n随后管理员发现操作有误，执行了 ROLLBACK。假设上述语句执行过程中没有发生错误，且事务尚未提交。下列关于执行 ROLLBACK 后结果的描述，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两条语句的修改都已生效，因为语句已经执行过"
+        },
+        {
+          "id": "B",
+          "text": "只有 id 为 1002 的员工被删除，id 为 1001 的员工的工资修改被撤销"
+        },
+        {
+          "id": "C",
+          "text": "两条语句的修改都被撤销，employees 表恢复到该事务开始前的状态"
+        },
+        {
+          "id": "D",
+          "text": "工资修改被撤销，但 id 为 1002 的员工仍被删除，因为 DELETE 操作一旦执行就无法撤销"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。事务中的修改在提交之前并未永久生效，执行 ROLLBACK 会撤销该事务中尚未提交的全部修改，因此工资更新和删除操作都被撤销，employees 表恢复到该事务开始前的状态。A 错误：语句执行不等于事务提交，未提交的修改可以被回滚；B 只撤销了部分修改，不符合事务的原子性；D 错误：DELETE 是事务中的修改操作，在未提交时同样可以随事务回滚而撤销。",
+      "tags": [
+        "SQL",
+        "事务",
+        "ROLLBACK"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ext-it-sql-dml-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某公司数据库中有一张订单表 orders，实习生小赵在维护数据时有以下做法或认识，请判断每条是否正确，并简要说明理由。\n① 执行 UPDATE 或 DELETE 之前，先用 SELECT 查询将要影响的行，确认无误后再执行。\n② 想清空订单表中的所有数据但保留表结构，直接执行 DROP TABLE orders 即可。\n③ 语句 UPDATE orders SET status = '已发货' WHERE id = 2026001; 中的 WHERE 子句用于限定只更新指定的订单，避免误改其他行。\n④ 订单表中的 customer_id 引用了客户表的主键；在启用外键约束的情况下，删除仍有订单关联的客户记录，数据库可能拒绝该删除操作。\n⑤ 事务执行过程中如果其中一条语句失败，之前已执行的其他语句会自动保留，不需要回滚。\n⑥ 在一个事务中，ROLLBACK 可以撤销该事务尚未提交的修改。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：①正确。修改或删除前先查询确认影响范围，可以降低误改、误删数据的风险。②错误。DROP TABLE 会删除表结构及表中数据；只想清空数据而保留表结构，应使用 DELETE FROM orders 等删除行的方法。③正确。WHERE 子句限定更新条件，使 UPDATE 只作用于满足条件的行，避免误改全表。④正确。外键约束用于维护表间引用完整性，当被引用的客户记录仍被订单引用时，数据库可能拒绝删除，以防止出现订单找不到对应客户的情况。⑤错误。事务具有原子性，要么全部成功，要么全部撤销；事务失败后应回滚，数据库也可能自动回滚，不能把已执行的部分当作最终结果保留。⑥正确。ROLLBACK 用于撤销当前事务中尚未提交的修改，使其恢复到事务开始前的状态。\n评分要点：每条判断正确得 1 分，共 6 分；②④⑤须说明正确理由，②答出 DROP 会删除表结构、④答出外键维护引用完整性、⑤答出事务原子性即可，意思相近酌情给分。",
+      "explanation": "本题考查数据修改的安全习惯、DROP 与 DELETE 的区别、WHERE 的作用、外键约束以及事务的原子性和 ROLLBACK。修改和删除前应先查询确认影响范围；DROP TABLE 删除的是表结构，而不只是数据；WHERE 用于限定影响的行；外键约束维护表间引用完整性；事务具有原子性，未提交的修改可被 ROLLBACK 撤销。常见错误是把 DROP TABLE 当作清空数据、执行 UPDATE 或 DELETE 时漏写 WHERE，以及认为事务中部分语句失败后已执行的部分仍会保留。",
+      "tags": [
+        "SQL",
+        "数据修改",
+        "WHERE",
+        "外键约束",
+        "事务"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ext-it-sql-dml-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 SQL 数据操作与事务，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "执行 UPDATE 语句时如果省略 WHERE 子句，数据库会报错并拒绝执行，从而避免误改全表数据"
+        },
+        {
+          "id": "B",
+          "text": "事务的原子性要求事务中的操作要么全部执行成功，要么全部撤销，不能只完成一部分"
+        },
+        {
+          "id": "C",
+          "text": "主键列的值不能为 NULL，且同一张表中不能出现重复值"
+        },
+        {
+          "id": "D",
+          "text": "DELETE FROM 表名 WHERE 条件 只删除满足条件的行，而 DROP TABLE 会删除表结构及其中数据"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。原子性要求事务中的操作要么全部成功，要么全部撤销，B 正确；主键用于唯一标识表中的行，其值不能为 NULL，也不能重复，C 正确；DELETE 按条件删除行，DROP TABLE 则删除表结构及表中数据，D 正确。A 错误：UPDATE 省略 WHERE 子句时通常不会报错，而是更新表中的所有行，极易造成误改全表数据，因此执行前应先用 SELECT 确认影响范围。",
+      "tags": [
+        "SQL",
+        "事务",
+        "主键",
+        "UPDATE",
+        "DROP"
+      ],
+      "source": "原创"
+    }
+  ]
+}

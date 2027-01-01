@@ -1,0 +1,2037 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-auto-inspector-b",
+  "title": "汽车检测诊断师岗位笔试模拟卷（B卷）",
+  "jobId": "job-auto-inspector",
+  "jobTitle": "汽车检测诊断师",
+  "familyId": "fam-manufacturing",
+  "familyTitle": "机械与汽车制造",
+  "directionId": "auto",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某车在制动检测台上测得左前轮制动力为 1800 N、右前轮制动力为 1500 N。按同轴左右轮制动力不平衡率＝（左右轮制动力差值÷较大制动力）×100% 计算，该车前轴制动力不平衡率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.5%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "20.0%"
+        },
+        {
+          "id": "D",
+          "text": "25.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。左右轮制动力差值＝1800－1500＝300（N），不平衡率＝300÷1800×100%≈16.7%。C 误以较小制动力 1500 N 作分母，得 300÷1500×100%＝20%；A、D 的数值与正确列式不符。计算时应按题目给出的公式，以较大制动力为分母。",
+      "tags": [
+        "汽车检测诊断师",
+        "制动数据计算"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某车客户反映高速行驶时方向盘抖动明显，低速时减轻。检测诊断师初步检查发现轮胎有明显磨损不均和平衡块缺失痕迹。下列处理最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接建议更换转向机总成"
+        },
+        {
+          "id": "B",
+          "text": "告诉客户继续使用，等抖动更严重再检查"
+        },
+        {
+          "id": "C",
+          "text": "建议先检查轮胎和轮辋并做轮胎动平衡，排除轮胎因素后再检查传动轴、转向系和悬架等部位"
+        },
+        {
+          "id": "D",
+          "text": "只做四轮定位，不必检查轮胎"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。高速方向盘抖动常见于轮胎动平衡不良、轮胎或轮辋变形等原因，结合已发现轮胎磨损不均和平衡块缺失，应先检查轮胎、轮辋并做动平衡，排除后再检查传动轴、转向系和悬架。A 未排查常见原因就建议更换转向机总成，属于过度维修；B 拖延处理可能加剧轮胎磨损和安全隐患；D 四轮定位主要检查定位参数，不能解决轮胎动平衡问题。",
+      "tags": [
+        "汽车检测诊断师",
+        "行驶抖动诊断"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某车仪表故障提示灯点亮，诊断仪读取到某传感器信号超出正常范围。检测诊断师下一步最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接更换该传感器，问题即可解决"
+        },
+        {
+          "id": "B",
+          "text": "清除提示信息后交车，等客户再反馈"
+        },
+        {
+          "id": "C",
+          "text": "只根据提示判定传感器损坏，不需检查线路"
+        },
+        {
+          "id": "D",
+          "text": "查阅相关电路图和维修资料，结合数据流检查传感器供电、搭铁、信号及插接件，必要时检查相关机械部件，验证原因后再给出维修建议"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。传感器信号异常可能由传感器本身、供电、搭铁、线路、插接件或相关机械部件引起，应查阅电路图和维修资料，结合数据流逐项验证，确认原因后再提维修建议。A 直接换件可能误换正常传感器；B 清除信息不能排除故障，还可能掩盖问题；C 提示信息只说明信号异常，不能直接等同于传感器损坏。",
+      "tags": [
+        "汽车检测诊断师",
+        "故障诊断思路"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "客户委托对一辆曾发生碰撞的二手车进行检测。检测诊断师下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按委托项目检测车身结构件、覆盖件、底盘、动力和电气系统等，记录修复痕迹和异常，客观出具报告"
+        },
+        {
+          "id": "B",
+          "text": "只查看外观漆面，不必检查结构件和底盘"
+        },
+        {
+          "id": "C",
+          "text": "向客户承诺该车绝对没有事故隐患"
+        },
+        {
+          "id": "D",
+          "text": "按卖方要求隐去发现的结构件修复痕迹"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。二手车检测应按委托项目检查车身结构件、覆盖件、底盘、动力和电气系统等，记录修复痕迹和异常，客观出具报告，不隐瞒也不夸大。B 只看漆面无法发现结构件和底盘损伤；C 检测只能反映当前可检查到的状况，不能承诺“绝对没有隐患”；D 按卖方要求隐去修复痕迹，违背客观公正原则，会误导客户。",
+      "tags": [
+        "汽车检测诊断师",
+        "二手车检测"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某车检测发现制动片接近磨损极限、轮胎花纹深度不足，但客户希望报告写成“全部合格”以便尽快办理过户。检测诊断师应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按客户要求写成全部合格，方便客户办理手续"
+        },
+        {
+          "id": "B",
+          "text": "拒绝修改判定，如实记录检测结果，说明安全隐患和维修建议，并按流程与客户沟通"
+        },
+        {
+          "id": "C",
+          "text": "删除制动和轮胎检测项目，回避问题"
+        },
+        {
+          "id": "D",
+          "text": "让客户自行修改报告后再签字"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。检测诊断师应坚持客观公正，拒绝修改判定，如实记录检测结果和安全隐患，给出维修建议并按流程沟通。A 按客户要求写合格会掩盖安全隐患，也损害检测公信力；C 删除检测项目属于漏检和弄虚作假；D 让客户自行修改报告后再签字，同样违背检测人员职责。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测合规"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "检测诊断师准备对一辆纯电动汽车进行常规安全检测，涉及高压部件外观和绝缘状况检查。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接用手触摸高压插接件，确认是否松动"
+        },
+        {
+          "id": "B",
+          "text": "用湿抹布擦拭高压部件，边擦边检查"
+        },
+        {
+          "id": "C",
+          "text": "确认自己具备相应资质和防护条件，按规程检查车辆外观、底部护板和高压线束防护，需要拆检高压部件时交由具备条件的人员处理"
+        },
+        {
+          "id": "D",
+          "text": "让客户自行拆开动力电池包，方便检查内部状态"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。涉及高压部件的检测应先确认自身资质和防护条件，按规程检查外观、底部护板和高压线束防护；需要拆检高压部件时，交由具备条件的人员处理。A 直接用手触摸高压插接件有触电风险；B 湿抹布会降低绝缘，可能引发短路或触电；D 让客户自行拆开电池包既危险又不合规。",
+      "tags": [
+        "汽车检测诊断师",
+        "新能源车辆检测"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-03",
+      "topic": "发动机常见故障诊断",
+      "prompt": "某汽油机怠速时抖动明显、加速无力，检查发现某一缸工作不良。下列检查思路中，比较合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按“先易后难、先外后内”的原则，检查该缸火花塞、点火线圈、喷油器及进气密封情况，必要时做气缸压力对比"
+        },
+        {
+          "id": "B",
+          "text": "直接更换发动机总成，不必做基础检查"
+        },
+        {
+          "id": "C",
+          "text": "只要故障提示灯熄灭，故障就算排除，不必查找原因"
+        },
+        {
+          "id": "D",
+          "text": "先拆解气缸盖检查气缸垫，再检查火花塞和喷油器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。对单缸工作不良的故障，应先从外部、易检查的部位入手，检查该缸火花塞、点火线圈、喷油器和进气密封等，必要时做各缸气缸压力对比，逐步判断是点火、喷油、进气还是气缸密封问题。B 错误，未诊断就更换发动机总成成本高且可能无法解决问题；C 错误，故障提示灯熄灭不等于故障原因已排除；D 错误，拆解气缸盖属于较大作业，应在基础检查之后再决定，不能作为首选。",
+      "tags": [
+        "发动机",
+        "单缸工作不良",
+        "诊断思路"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-03",
+      "topic": "曲柄连杆机构与配气机构",
+      "prompt": "关于四冲程发动机气门间隙的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "气门间隙是为补偿气门等零件受热膨胀而预留的间隙，间隙过小可能导致气门关闭不严"
+        },
+        {
+          "id": "B",
+          "text": "气门间隙过大时，气门开启时刻提前、关闭时刻推迟，有利于提高充气效率"
+        },
+        {
+          "id": "C",
+          "text": "调整气门间隙时应把间隙调为零，以获得最大的气门升程"
+        },
+        {
+          "id": "D",
+          "text": "气门间隙只在排气门上设置，进气门不需要"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。气门间隙用于补偿气门等零件受热后的膨胀量，保证气门在热态下仍能关闭严密；间隙过小，热态时气门可能关闭不严，造成漏气、压缩压力下降、功率下降，甚至气门烧蚀。B 说反了，间隙过大时气门开启时刻推迟、关闭时刻提前，且开度减小，充气不足；C 错误，间隙调为零会使气门热态关闭不严；D 错误，进气门和排气门一般都需要预留气门间隙。",
+      "tags": [
+        "配气机构",
+        "气门间隙",
+        "发动机"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-03",
+      "topic": "照明与信号系统",
+      "prompt": "关于汽车照明与信号系统，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转向信号灯由闪光器控制闪烁，向其他道路使用者指示车辆的转向或变道意图"
+        },
+        {
+          "id": "B",
+          "text": "危险警告灯只能在车辆发生故障时使用，其他情况下不得使用"
+        },
+        {
+          "id": "C",
+          "text": "制动灯和位置灯都由制动踏板直接控制，踩下制动踏板时同时点亮"
+        },
+        {
+          "id": "D",
+          "text": "前雾灯光色通常为蓝色，主要用于夜间高速行驶照明"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。转向信号灯由闪光器控制，以一定频率闪烁，向其他道路使用者指示车辆转弯或变道意图。B 错误，危险警告灯在车辆故障、发生事故、临时停车或能见度很低等情况下均可使用；C 错误，制动灯由制动踏板控制，位置灯由灯光开关控制，二者控制方式不同；D 错误，前雾灯一般为黄色或白色，光色并非蓝色，主要用于雾天等低能见度条件下改善前方照明。",
+      "tags": [
+        "信号系统",
+        "转向信号灯",
+        "危险警告灯",
+        "雾灯"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-04",
+      "topic": "底盘与制动系统故障诊断",
+      "prompt": "某汽车行驶中车轮处发出“嗡嗡”声，车速越高声音越明显，转弯时声音有所变化。下列检查思路中，比较合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接判定为发动机故障，拆检发动机"
+        },
+        {
+          "id": "B",
+          "text": "只要把音响声音调大，就可以不必处理"
+        },
+        {
+          "id": "C",
+          "text": "检查轮胎气压与磨损、车轮轴承间隙及润滑、半轴与等速万向节、制动器是否有干涉，必要时举升车辆转动车轮判断声源"
+        },
+        {
+          "id": "D",
+          "text": "先更换制动片，若无效再检查轮胎"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。车轮处随车速变化的“嗡嗡”声，可能来自轮胎磨损不均或气压异常、车轮轴承磨损松旷、半轴或等速万向节、制动器干涉等；应检查轮胎、轴承、传动部件和制动器，必要时举升车辆转动车轮查找声源。A 错误，声源在车轮处，不应先拆检发动机；B 错误，异响可能是行驶系或制动系故障的早期表现，不能靠调大音响掩盖；D 错误，应先检查再确定维修项目，盲目更换制动片可能无法排除故障。",
+      "tags": [
+        "底盘",
+        "车轮异响",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-04",
+      "topic": "燃油供给与进排气系统",
+      "prompt": "汽油机排气净化中，三元催化转化器的主要作用是把废气中的（　）转化为二氧化碳、水和氮气等无害物质。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一氧化碳转化为二氧化碳"
+        },
+        {
+          "id": "B",
+          "text": "碳氢化合物转化为水"
+        },
+        {
+          "id": "C",
+          "text": "一氧化碳、碳氢化合物和氮氧化物"
+        },
+        {
+          "id": "D",
+          "text": "二氧化碳转化为一氧化碳和氧气"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。三元催化转化器在合适的空燃比条件下，把废气中的一氧化碳、碳氢化合物和氮氧化物通过氧化、还原反应转化为二氧化碳、水和氮气。A、B 都只说出其中一部分转化，不完整；D 把反应方向说反了，三元催化转化器不会把二氧化碳转化为一氧化碳和氧气。",
+      "tags": [
+        "汽油机",
+        "排气净化",
+        "三元催化转化器"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-04",
+      "topic": "仪表与辅助电气",
+      "prompt": "关于汽车仪表与报警装置，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "机油压力报警灯亮起时，说明机油压力正常，可以继续高速行驶"
+        },
+        {
+          "id": "B",
+          "text": "发动机水温过高报警时，应立即打开散热器盖加注冷却液"
+        },
+        {
+          "id": "C",
+          "text": "机油压力报警灯亮起时，应立即安全停车、熄火检查，避免因润滑不足造成发动机损坏"
+        },
+        {
+          "id": "D",
+          "text": "燃油表显示燃油不足时，燃油报警灯点亮表示燃油充足"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。机油压力报警灯亮起说明机油压力过低，应立即在确保安全的前提下停车、熄火检查，避免因润滑不足造成发动机损坏。A 错误，报警灯亮起不是压力正常的标志，不能继续高速行驶；B 错误，水温过高时不能立即打开散热器盖，否则高温冷却液可能喷出烫伤，应停车自然降温后再检查；D 错误，燃油报警灯点亮表示燃油不足，应尽快加注。",
+      "tags": [
+        "仪表",
+        "报警灯",
+        "机油压力",
+        "水温"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-05",
+      "topic": "电气与空调系统故障诊断",
+      "prompt": "某汽车空调制冷效果差。下列排查思路中，比较合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先直接补充制冷剂，不需要检查泄漏和系统压力"
+        },
+        {
+          "id": "B",
+          "text": "只要压缩机转动，就说明制冷系统完全正常"
+        },
+        {
+          "id": "C",
+          "text": "制冷效果差只可能是鼓风机故障"
+        },
+        {
+          "id": "D",
+          "text": "检查空调滤芯是否堵塞、冷凝器表面是否脏污、制冷剂是否不足或泄漏、压缩机及膨胀阀工作是否正常，并结合压力表读数判断"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空调制冷效果差可能由空调滤芯堵塞、冷凝器散热不良、制冷剂不足或泄漏、压缩机工作不良、膨胀阀异常、风门控制异常等多种原因造成，应结合外观检查、压力表读数和必要的数据检测综合判断。A 错误，未检漏就补加制冷剂可能掩盖泄漏，制冷剂还会再次流失；B 错误，压缩机转动不代表其压缩性能和系统压力正常；C 错误，鼓风机只是送风部件，制冷效果差的原因不止一种。",
+      "tags": [
+        "空调系统",
+        "制冷效果差",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-05",
+      "topic": "传动系与行驶系",
+      "prompt": "关于汽车差速器的作用，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使左右驱动轮始终以相同转速旋转，以保证直线行驶稳定"
+        },
+        {
+          "id": "B",
+          "text": "将发动机的动力直接传递给转向轮"
+        },
+        {
+          "id": "C",
+          "text": "主要作用是降低转速、增大扭矩，并改变动力传递方向"
+        },
+        {
+          "id": "D",
+          "text": "在传递动力的同时，允许左右驱动轮以不同转速旋转，以适应汽车转弯或路面不平"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。差速器在传递动力的同时，允许左右驱动轮以不同转速旋转：转弯时外侧车轮行程长、转速高，内侧车轮行程短、转速低。A 错误，差速器并不是让左右轮始终同速；B 错误，动力经主减速器、差速器和半轴传给驱动轮，并非直接传给转向轮；C 描述的是主减速器降速增扭、改变传动方向的作用。",
+      "tags": [
+        "传动系",
+        "差速器",
+        "汽车构造"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-05",
+      "topic": "空调与舒适系统",
+      "prompt": "关于汽车空调制冷系统，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制冷剂在冷凝器中吸收车内热量，在蒸发器中向车外放热"
+        },
+        {
+          "id": "B",
+          "text": "传统燃油汽车的空调压缩机由蓄电池直接驱动，发动机不运转时也能正常工作"
+        },
+        {
+          "id": "C",
+          "text": "制冷剂泄漏到大气中不会影响制冷效果，也不会污染环境"
+        },
+        {
+          "id": "D",
+          "text": "制冷系统一般由压缩机、冷凝器、膨胀阀（或节流装置）、蒸发器等组成，制冷剂在系统内循环实现热量转移"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。汽车空调制冷系统一般由压缩机、冷凝器、膨胀阀（或节流管等节流装置）、蒸发器等组成，制冷剂在密闭系统内循环，把车内热量转移到车外。A 把冷凝器和蒸发器的吸、放热位置说反了；B 错误，传统燃油汽车的空调压缩机通常由发动机通过传动带驱动，发动机不运转时压缩机不工作；C 错误，制冷剂泄漏会导致制冷能力下降，部分制冷剂还会破坏臭氧层或加剧温室效应，必须检漏并按规定回收加注。",
+      "tags": [
+        "空调系统",
+        "制冷剂",
+        "压缩机"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-06",
+      "topic": "新能源汽车基础与安全作业",
+      "prompt": "在进行新能源汽车检修作业前，关于高压安全，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要车辆熄火，高压系统就已完全断电，可以直接拆检高压部件"
+        },
+        {
+          "id": "B",
+          "text": "应由经过培训并具备相应资质的人员按规范执行断电、验电、绝缘防护和挂牌上锁等措施，非专业人员不得擅自拆装高压部件"
+        },
+        {
+          "id": "C",
+          "text": "戴普通棉线手套即可接触高压线束和高压接插件"
+        },
+        {
+          "id": "D",
+          "text": "发现高压线束破损时，可以用手直接拉开检查"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。新能源汽车高压系统电压高、能量大，检修作业应由经过专业培训并具备相应资质的人员进行，按规范执行断电、等待电容放电、验电、挂牌上锁和绝缘防护等措施，非专业人员不得擅自拆装高压部件。A 错误，车辆熄火不等于高压系统已经安全断电，必须按规程确认；C 错误，普通棉线手套不能提供高压绝缘防护，应使用检查合格的绝缘手套；D 错误，高压线束破损时带电部位可能暴露，直接用手触碰极其危险，应远离并交由专业人员处置。",
+      "tags": [
+        "新能源汽车",
+        "高压安全",
+        "维修资质"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-06",
+      "topic": "转向系与制动系",
+      "prompt": "关于汽车制动系统，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "行车制动系统主要用于使已停驶的汽车保持不动"
+        },
+        {
+          "id": "B",
+          "text": "汽车制动时，由于惯性作用，前轴（前轮）载荷通常增加，后轴载荷减小"
+        },
+        {
+          "id": "C",
+          "text": "ABS 的主要作用是缩短所有路面上的制动距离，因此可以完全替代驾驶员制动"
+        },
+        {
+          "id": "D",
+          "text": "汽车制动器只能采用盘式结构，鼓式制动器已不再使用"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。制动时由于惯性，整车载荷向前转移，前轴（前轮）载荷增加、后轴载荷减小，因此前轮制动力通常较大。A 描述的是驻车制动的作用；C 错误，ABS 的主要作用是防止车轮抱死、保持转向能力和方向稳定性，并不能缩短所有路面上的制动距离，也不能替代驾驶员操作；D 错误，鼓式制动器仍用于部分车辆的后轮以及不少商用车。",
+      "tags": [
+        "制动系",
+        "制动载荷",
+        "ABS"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-06",
+      "topic": "汽车电路识图与故障检修",
+      "prompt": "关于汽车电路识图，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "汽车用电设备通常采用串联连接，任何一个用电器断路都会使全部用电器停止工作"
+        },
+        {
+          "id": "B",
+          "text": "读电路图时应先找到电源、熔断器、开关、继电器和用电设备，沿电流路径分析控制关系与搭铁回路"
+        },
+        {
+          "id": "C",
+          "text": "电路图中导线标注的截面积越大，表示导线越细，允许通过的电流越小"
+        },
+        {
+          "id": "D",
+          "text": "搭铁就是电源正极与车身金属直接相连"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。读汽车电路图时，一般先找到电源、熔断器、开关、继电器和用电设备，再沿电流路径分析控制关系和搭铁回路，弄清各支路的工作条件。A 错误，汽车用电设备大多并联连接，各支路可独立工作；C 错误，导线截面积越大，导线越粗，允许通过的电流越大；D 错误，搭铁是电源负极（或电路负极）与车身金属连接，车身作为公共回路。",
+      "tags": [
+        "汽车电路",
+        "电路识图",
+        "搭铁"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "在检测线上进行车辆检测时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "检测前确认车辆制动、转向、轮胎等无明显影响安全的异常，并确认工位无关人员已撤离"
+        },
+        {
+          "id": "B",
+          "text": "按检测线操作规程进行检测，发现异常时立即停止并处置"
+        },
+        {
+          "id": "C",
+          "text": "检测时站在车辆正前方近距离观察"
+        },
+        {
+          "id": "D",
+          "text": "为赶进度，可以省略检测前的安全确认"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。检测前应确认车辆无明显影响安全的异常、工位无关人员已撤离，检测中按操作规程进行，发现异常立即停止处置。C 站在车辆正前方近距离观察，车辆一旦意外移动会造成人身伤害；D 省略安全确认可能使带病车辆进入检测线，引发事故或损坏设备。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测线安全"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "对一辆底部发生过托底的纯电动汽车进行检测，检测诊断师的做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "检查动力电池包底部护板、壳体有无变形、破损、渗漏和紧固件异常"
+        },
+        {
+          "id": "B",
+          "text": "只要车辆还能正常行驶，就可以判定电池包没有损伤"
+        },
+        {
+          "id": "C",
+          "text": "确认自身资质和防护条件，按规程进行绝缘检测等项目，不擅自拆解高压部件"
+        },
+        {
+          "id": "D",
+          "text": "将发现的异常和风险如实写入报告，并建议由具备条件的人员进一步检查处理"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。托底车辆应检查电池包护板、壳体和紧固件状态，按规程进行绝缘检测等项目，不擅自拆解高压部件，并将异常和风险如实写入报告、建议进一步检查。B 车辆还能行驶不能说明电池包未受损，内部结构或密封损伤可能在之后才表现为绝缘下降或渗漏。",
+      "tags": [
+        "汽车检测诊断师",
+        "托底车辆检测"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "检测诊断师向客户或维修部门提出维修建议时，正确的做法有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为增加维修产值，把轻微问题描述成重大故障"
+        },
+        {
+          "id": "B",
+          "text": "按问题严重程度分类，区分需立即维修、建议近期维修和可观察项目"
+        },
+        {
+          "id": "C",
+          "text": "说明维修建议的依据、不维修可能带来的风险以及需要检查或维修的项目，不夸大、不误导"
+        },
+        {
+          "id": "D",
+          "text": "要求客户必须在本店维修，否则不出具报告"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。维修建议应按严重程度分类，说明依据、风险和需要检查或维修的项目，做到客观、可操作，不夸大、不误导。A 把轻微问题描述成重大故障属于误导客户，损害信任；D 以不出具报告相要挟强制客户在本店维修，侵犯客户选择权，也不合规。",
+      "tags": [
+        "汽车检测诊断师",
+        "维修建议"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-01",
+      "topic": "汽车总体构造与分类",
+      "prompt": "关于汽车总体构造与分类，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "汽车底盘一般包括传动系、行驶系、转向系和制动系"
+        },
+        {
+          "id": "B",
+          "text": "纯电动汽车通常以动力电池为能源、驱动电机为动力装置，不再装备传统燃油发动机"
+        },
+        {
+          "id": "C",
+          "text": "发动机是底盘的一部分，负责把动力传递给驱动车轮"
+        },
+        {
+          "id": "D",
+          "text": "汽车行驶系主要由离合器、变速器、万向传动装置和驱动桥组成"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。底盘由传动系、行驶系、转向系和制动系组成，A 正确；纯电动汽车以动力电池为能源、驱动电机为动力装置，不再装备传统燃油发动机，B 正确。C 错误，发动机是汽车的动力装置，不属于底盘；D 错误，离合器、变速器、万向传动装置和驱动桥属于传动系，行驶系主要由车架、车桥、悬架和车轮等组成。",
+      "tags": [
+        "汽车构造",
+        "底盘",
+        "纯电动汽车"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-02",
+      "topic": "常用工具、量具与检测设备",
+      "prompt": "关于常用工具、量具与检测设备，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用扭力扳手紧固螺栓时，应按规定的扭矩值和拧紧顺序操作，避免超拧或漏拧"
+        },
+        {
+          "id": "B",
+          "text": "用万用表测量电阻时，必须保持被测电路通电，才能得到准确读数"
+        },
+        {
+          "id": "C",
+          "text": "使用举升机或千斤顶升起车辆时，应选择正确的支撑点，并在作业前用安全支架可靠支撑"
+        },
+        {
+          "id": "D",
+          "text": "使用诊断仪读取数据流前，应先确认诊断设备与车辆连接正确、点火开关位置合适，再按提示操作"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。扭力扳手应按规定的扭矩值和拧紧顺序紧固螺栓，避免超拧、漏拧或螺栓变形，A 正确；举升车辆应选择正确支撑点并用安全支架可靠支撑，C 正确；使用诊断仪前应确认连接正确、点火开关位置合适并按提示操作，D 正确。B 错误，万用表测电阻必须断电，带电测量会损坏仪表并使读数失去意义。",
+      "tags": [
+        "工具",
+        "扭力扳手",
+        "举升设备",
+        "诊断仪"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-02",
+      "topic": "起动与点火系统",
+      "prompt": "关于起动与点火系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起动机的电磁开关在起动时接通电动机主电路，并推动驱动齿轮与飞轮齿圈啮合"
+        },
+        {
+          "id": "B",
+          "text": "起动机的单向离合器在发动机起动后仍将驱动齿轮锁死在飞轮齿圈上，防止其脱落"
+        },
+        {
+          "id": "C",
+          "text": "点火线圈的作用是将低压电转变为高压电，使火花塞能够产生电火花"
+        },
+        {
+          "id": "D",
+          "text": "传统点火系统中，分电器负责将点火线圈产生的高压电按点火顺序分配给各缸火花塞"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。起动时电磁开关接通起动机主电路，并通过拨叉推动驱动齿轮与飞轮齿圈啮合，A 正确；点火线圈把低压电转变为高压电，C 正确；传统点火系统中分电器按点火顺序把高压电分配给各缸火花塞，D 正确。B 错误，单向离合器只单向传递转矩，发动机起动后会打滑或使驱动齿轮退出啮合，避免发动机反拖起动机。",
+      "tags": [
+        "起动系统",
+        "点火系统",
+        "电磁开关",
+        "分电器"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-03",
+      "topic": "曲柄连杆机构与配气机构",
+      "prompt": "关于曲柄连杆机构与配气机构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "曲轴飞轮组中的飞轮主要用于在进气行程中驱动凸轮轴"
+        },
+        {
+          "id": "B",
+          "text": "活塞环包括气环和油环，气环主要起密封作用，油环兼有刮油和布油作用"
+        },
+        {
+          "id": "C",
+          "text": "四冲程发动机的凸轮轴一般由曲轴通过正时机构驱动，其转速约为曲轴转速的一半"
+        },
+        {
+          "id": "D",
+          "text": "气门间隙越大，气门开度越大，发动机充气效率越高"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。活塞环分为气环和油环，气环主要起密封燃气和导热作用，油环用于刮除气缸壁上多余的机油并布油，B 正确；四冲程发动机的凸轮轴一般由曲轴通过正时带、正时链或齿轮驱动，转速为曲轴的一半，C 正确。A 错误，飞轮用于储存能量、使发动机运转平稳并对外输出动力，并不负责驱动凸轮轴；D 错误，气门间隙过大会使气门开启迟、关闭早、开度减小，充气效率反而下降。",
+      "tags": [
+        "曲柄连杆机构",
+        "配气机构",
+        "活塞环",
+        "凸轮轴"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-04",
+      "topic": "底盘与制动系统故障诊断",
+      "prompt": "关于底盘与制动系统故障诊断，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制动跑偏一定是轮胎气压过高造成的，不需要检查制动器"
+        },
+        {
+          "id": "B",
+          "text": "车辆行驶中制动拖滞可能表现为制动鼓或制动盘发热、油耗增加、加速无力，原因可能包括制动器回位不良、制动液管路堵塞或驻车制动调整不当等"
+        },
+        {
+          "id": "C",
+          "text": "转向时发出“咔咔”声并伴有抖动，可能与半轴等速万向节磨损或转向拉杆球头松旷有关"
+        },
+        {
+          "id": "D",
+          "text": "检查悬架漏油和减振器失效时，可观察减振器筒体有无油迹，并通过按压车身、路试观察回弹情况等辅助判断"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。制动拖滞会使制动鼓或制动盘发热、行驶阻力增大，表现为油耗增加、加速无力，原因可能包括制动器回位不良、制动液管路堵塞或驻车制动调整不当等，B 正确；转向时出现“咔咔”声并伴有抖动，可能与半轴等速万向节磨损或转向拉杆球头松旷有关，C 正确；检查减振器漏油和失效可观察筒体油迹，并通过按压车身、路试观察回弹情况辅助判断，D 正确。A 错误，制动跑偏可能由左右制动力不一致、轮胎气压或磨损差异、悬架或转向系统异常等引起，需要系统检查，不能武断认定。",
+      "tags": [
+        "底盘",
+        "制动系统",
+        "制动拖滞",
+        "悬架"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某检测站对 40 辆营运车辆进行安全检测，结果为：制动不合格 6 辆，灯光不合格 4 辆，其中 2 辆同时存在制动和灯光不合格，其余车辆各项均合格。请计算（写出计算过程）：\n(1) 至少一项不合格的车辆数（2 分）；\n(2) 至少一项不合格的车辆占参检车辆的比例（3 分）；\n(3) 制动不合格车辆占“至少一项不合格”车辆的比例（3 分）；\n(4) 若对不合格车辆维修后复检，有 1 辆制动仍不合格，其余均合格，求此时整车合格率（2 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 至少一项不合格的车辆数：6 + 4 - 2 = 8（辆）。\n(2) 占比：8 ÷ 40 × 100% = 20%。\n(3) 制动不合格车辆占至少一项不合格车辆的比例：6 ÷ 8 × 100% = 75%。\n(4) 复检后仍不合格 1 辆，合格车辆为 40 - 1 = 39（辆），整车合格率：39 ÷ 40 × 100% = 97.5%。\n评分要点：第(1)问正确去重得 2 分；第(2)问列式与结果正确得 3 分；第(3)问列式与结果正确得 3 分；第(4)问按“复检后仅 1 辆仍不合格”计算合格率得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查检测数据的统计与解读。第(1)问需用容斥原理去掉重复计算的 2 辆；第(3)问的分母是“至少一项不合格”的 8 辆，而不是参检的 40 辆；第(4)问复检后只有 1 辆仍不合格，因此合格率为 39÷40。常见错误是把 6+4 直接相加得 10 辆、把第(3)问算成 6÷40，或复检后仍用 8 辆不合格计算合格率。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测数据统计"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "客户对检测报告中“制动性能不合格”的结论不认可，认为车辆平时开起来没有问题，情绪较激动。请写出检测诊断师沟通和处理异议的要点（至少五点，每点 2 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 倾听与安抚：先让客户表达诉求，耐心倾听并记录，尊重客户情绪，不在公共区域与客户争执，必要时请到单独区域沟通。\n(2) 出示依据：向客户说明检测项目、检测过程、设备状态和检测数据，展示判定依据，用通俗语言解释结论。\n(3) 核对过程：复核检测条件（轮胎气压、载重、设备校准、操作方法等）和原始记录，确认检测结果是否可靠、是否存在操作或设备异常。\n(4) 复检与升级：向客户说明可按流程申请复检或由技术负责人复核；复检仍不合格的，坚持客观结论，不擅自修改报告。\n(5) 维修建议与记录：说明制动性能不合格的风险和维修建议，告知维修后复检流程，记录客户异议和沟通过程，保持后续跟踪。\n评分要点：每点 2 分，共 10 分；答出五点且体现尊重客户、依据充分、坚持原则和闭环处理即可得分。意思相近即可。",
+      "explanation": "本题考查检测结论异议的处理。关键是把“客户感受”和“检测结论”分开处理：先安抚倾听，再用数据和过程说明依据，必要时复检复核；若结果仍不合格，应坚持原则、不擅自改报告，并给出维修和复检路径。常见错误是与客户争辩“你开起来没问题不代表合格”，或为平息情绪随意改结论。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测异议处理"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-auto-inspector-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-auto-inspector",
+      "topic": "岗位专项",
+      "prompt": "某检测站近期出现检测报告差错、设备故障停线和客户等待时间较长等问题。作为汽车检测诊断师，请回答：\n(1) 从检测诊断师岗位出发提出至少四条改进建议，并说明每条建议针对的问题（8 分）；\n(2) 说明如何验证改进效果（2 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 改进建议：① 针对报告差错，实行检测数据双人复核或复检制度，使用统一报告模板和检查清单，重要结论由第二人核对后再出具；② 针对设备故障停线，建立设备点检、校准和预防性维护计划，关键设备故障时启用备用设备或调整检测安排；③ 针对等待时间长，优化预约和车辆分流，提前告知等待时间，合理调配人员与检测线，减少排队和重复检测；④ 针对数据与记录管理，完善原始数据留存和分析，定期统计差错和故障原因，开展针对性培训。\n(2) 效果验证：统计并对比改进前后的报告差错率、设备故障停线次数与时长、客户平均等待时间和投诉数量；定期抽查原始数据与报告一致性、设备点检和校准记录；开展客户回访，持续跟踪并调整措施。\n评分要点：第(1)问每条建议及针对的问题得 2 分，最多 8 分；第(2)问答出统计对比、记录抽查或客户回访等可操作的验证方式得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查检测岗位的质量与效率改进。建议要分别对应报告差错、设备停线、等待时间长三类问题，并落到复核制度、点检维护、预约分流和数据管理等可执行措施上；效果要用差错率、停线时长、等待时间和投诉等指标验证。常见失分是只写“认真负责”“加强管理”，没有针对性和可衡量的验证方式。",
+      "tags": [
+        "汽车检测诊断师",
+        "检测站改进"
+      ],
+      "source": "原创",
+      "jobId": "job-auto-inspector"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-structure-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-structure-01",
+      "topic": "汽车总体构造与分类",
+      "prompt": "传统燃油汽车通常由哪几大部分组成？请简述各部分的主要功能，并说明纯电动汽车与传统燃油汽车在动力系统组成上的主要区别。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 传统燃油汽车一般由发动机、底盘、车身和电气设备四大部分组成。\n(2) 发动机是汽车的动力装置，把燃料的化学能转化为机械能；底盘接受发动机的动力，使汽车产生运动并按驾驶员意图行驶，一般包括传动系、行驶系、转向系和制动系；车身用于容纳驾驶员、乘客和货物，并对乘员和货物起保护作用；电气设备包括电源、起动、点火、照明、信号、仪表及辅助电气等，保证汽车正常运行和行车安全。\n(3) 纯电动汽车以动力电池、驱动电机和电机控制器（电控）等代替传统燃油汽车的发动机及燃油供给、进排气、点火等系统，由驱动电机把电能转化为机械能驱动车轮，并可通过外接电源给动力电池充电。纯电动汽车的高压系统电压远高于普通低压电路，维修时必须由具备资质的人员按高压安全规范操作。\n评分要点：答出四大部分得1分；发动机、底盘、车身、电气设备的功能答对三项及以上得2分；答出纯电动汽车以动力电池、驱动电机及电控替代发动机等动力装置得2分；点明高压安全注意事项得1分。意思相近即可。",
+      "explanation": "本题考查汽车的总体构造和动力系统差异。传统燃油汽车按发动机、底盘、车身、电气设备四部分理解，各部分功能要与所在部分对应；纯电动汽车的动力系统以动力电池、驱动电机和电控为核心，不再需要传统燃油发动机及其燃油供给、进排气和点火系统，同时带来高压安全问题。",
+      "tags": [
+        "汽车构造",
+        "总体构造",
+        "纯电动汽车"
+      ],
+      "source": "原创",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-diag-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-diag-04",
+      "topic": "底盘与制动系统故障诊断",
+      "prompt": "某汽车制动时感觉制动踏板行程变长、踏板发软，制动力明显下降。请分析可能的原因，并说明检查与处置原则。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：制动系统内进入空气，例如更换制动液或检修管路后未排净空气；制动液不足或管路、主缸、轮缸（制动钳）泄漏；制动液变质、含水量升高或连续制动产生气阻；主缸或轮缸密封件损坏；制动器间隙过大、摩擦片（制动片）磨损严重或表面有油污；制动助力系统或 ABS 工作异常（视车型）；制动踏板自由行程调整不当等。\n(2) 检查与处置原则：发现制动异常应立即减速，在确保安全的前提下靠边停车，不得带故障继续高速行驶；检查制动液液位和有无泄漏，检查制动片、制动盘（鼓）磨损和制动器间隙；按规定排净系统空气、补充或更换符合要求的制动液；修复泄漏或损坏部件，检查助力装置和 ABS 工作状态；维修后检查踏板自由行程和制动液液位，进行低速路试确认制动性能正常后方可交付。\n(3) 安全提示：制动液有毒、有腐蚀性，避免接触皮肤和眼睛，按环保要求处理废液；不使用不同规格或劣质制动液；制动系统关乎行车安全，没有把握时应由专业维修人员处理。\n评分要点：原因答出系统有空气、制动液不足或泄漏、制动液变质或气阻、密封件损坏、制动器磨损等中三项及以上得3分；处置答出安全停车、检查液位和泄漏、排空气、更换或维修、路试验证中三点及以上得2分；体现安全操作和环保意识得1分。意思相近即可。",
+      "explanation": "本题考查制动踏板发软、行程变长和制动力下降的原因与处置。液压制动系统依靠不可压缩的制动液传递压力，系统中有空气、制动液不足或泄漏、密封件损坏等都会使踏板发软、行程变长；处置时应把安全停车放在首位，查明原因、排空气、修复泄漏并完成路试验证。",
+      "tags": [
+        "制动系统",
+        "踏板发软",
+        "故障诊断",
+        "检修安全"
+      ],
+      "source": "原创",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-auto-elec-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-auto-elec-06",
+      "topic": "汽车电路识图与故障检修",
+      "prompt": "在检修汽车电路时，常用的基本方法有哪些（至少写出三种）？使用试灯或万用表检查电路时应注意哪些事项（至少写出三点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 常用方法：直观检查法，观察线束、插接件、熔断器、用电设备有无松动、破损、烧蚀、异味等；断路法（分段断开法），通过分段断开线路或用电设备判断故障所在；短路法，用导线或工具短接某段线路，观察故障现象变化以判断断路位置（电子电路中慎用）；替换法，用确认良好的同规格元件替换可疑元件；试灯法，用试灯检查电路是否有电；万用表测量法，测量电压、电阻、通断或电流；示波器法，观察信号波形；必要时使用诊断仪读取故障信息或数据流。\n(2) 注意事项：作业前了解电路图、线路走向和连接关系，关闭点火开关并断开相关电源；正确选择万用表的挡位和量程，测电压时表笔并联、注意极性，测电阻和通断时必须断电，禁止用电流挡测电压；试灯应选择合适功率，避免大电流损坏电子控制单元，检查电子电路时优先使用高输入阻抗万用表；不得随意短接线路或加大熔断器规格；涉及安全气囊、新能源汽车高压系统等，应由具备资质的人员按规范操作，不擅自作业；维修后检查线路连接、固定和绝缘，恢复原状后通电验证。\n评分要点：常用方法答出三种及以上得3分；注意事项答出三点及以上得2分；体现先断电、防止损坏电子元件等安全规范得1分。意思相近即可。",
+      "explanation": "本题考查汽车电路检修的基本方法和仪表使用注意事项。检修应遵循先分析原理、后动手检测，先简单后复杂的原则；使用试灯和万用表时要选对挡位和量程，测电阻必须断电，并注意保护电子控制单元和人身安全。",
+      "tags": [
+        "汽车电路",
+        "故障检修",
+        "万用表",
+        "试灯"
+      ],
+      "source": "原创",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-auto-inspector-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-auto-inspector-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-auto-inspector-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-auto-inspector-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-auto-inspector-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-auto-inspector-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-auto-diag-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-auto-structure-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-auto-elec-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-auto-diag-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-auto-structure-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-auto-elec-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-auto-diag-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-auto-structure-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-auto-elec-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-auto-diag-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-auto-structure-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-auto-elec-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-auto-inspector-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-auto-inspector-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-auto-inspector-18",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-auto-structure-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-auto-diag-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-auto-elec-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-auto-structure-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-auto-diag-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-auto-inspector-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 至少一项不合格的车辆数：6 + 4 - 2 = 8（辆）。\n(2) 占比：8 ÷ 40 × 100% = 20%。\n(3) 制动不合格车辆占至少一项不合格车辆的比例：6 ÷ 8 × 100% = 75%。\n(4) 复检后仍不合格 1 辆，合格车辆为 40 - 1 = 39（辆），整车合格率：39 ÷ 40 × 100% = 97.5%。\n评分要点：第(1)问正确去重得 2 分；第(2)问列式与结果正确得 3 分；第(3)问列式与结果正确得 3 分；第(4)问按“复检后仅 1 辆仍不合格”计算合格率得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-auto-inspector-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 倾听与安抚：先让客户表达诉求，耐心倾听并记录，尊重客户情绪，不在公共区域与客户争执，必要时请到单独区域沟通。\n(2) 出示依据：向客户说明检测项目、检测过程、设备状态和检测数据，展示判定依据，用通俗语言解释结论。\n(3) 核对过程：复核检测条件（轮胎气压、载重、设备校准、操作方法等）和原始记录，确认检测结果是否可靠、是否存在操作或设备异常。\n(4) 复检与升级：向客户说明可按流程申请复检或由技术负责人复核；复检仍不合格的，坚持客观结论，不擅自修改报告。\n(5) 维修建议与记录：说明制动性能不合格的风险和维修建议，告知维修后复检流程，记录客户异议和沟通过程，保持后续跟踪。\n评分要点：每点 2 分，共 10 分；答出五点且体现尊重客户、依据充分、坚持原则和闭环处理即可得分。意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-auto-inspector-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 改进建议：① 针对报告差错，实行检测数据双人复核或复检制度，使用统一报告模板和检查清单，重要结论由第二人核对后再出具；② 针对设备故障停线，建立设备点检、校准和预防性维护计划，关键设备故障时启用备用设备或调整检测安排；③ 针对等待时间长，优化预约和车辆分流，提前告知等待时间，合理调配人员与检测线，减少排队和重复检测；④ 针对数据与记录管理，完善原始数据留存和分析，定期统计差错和故障原因，开展针对性培训。\n(2) 效果验证：统计并对比改进前后的报告差错率、设备故障停线次数与时长、客户平均等待时间和投诉数量；定期抽查原始数据与报告一致性、设备点检和校准记录；开展客户回访，持续跟踪并调整措施。\n评分要点：第(1)问每条建议及针对的问题得 2 分，最多 8 分；第(2)问答出统计对比、记录抽查或客户回访等可操作的验证方式得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-auto-structure-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 传统燃油汽车一般由发动机、底盘、车身和电气设备四大部分组成。\n(2) 发动机是汽车的动力装置，把燃料的化学能转化为机械能；底盘接受发动机的动力，使汽车产生运动并按驾驶员意图行驶，一般包括传动系、行驶系、转向系和制动系；车身用于容纳驾驶员、乘客和货物，并对乘员和货物起保护作用；电气设备包括电源、起动、点火、照明、信号、仪表及辅助电气等，保证汽车正常运行和行车安全。\n(3) 纯电动汽车以动力电池、驱动电机和电机控制器（电控）等代替传统燃油汽车的发动机及燃油供给、进排气、点火等系统，由驱动电机把电能转化为机械能驱动车轮，并可通过外接电源给动力电池充电。纯电动汽车的高压系统电压远高于普通低压电路，维修时必须由具备资质的人员按高压安全规范操作。\n评分要点：答出四大部分得1分；发动机、底盘、车身、电气设备的功能答对三项及以上得2分；答出纯电动汽车以动力电池、驱动电机及电控替代发动机等动力装置得2分；点明高压安全注意事项得1分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-auto-diag-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：制动系统内进入空气，例如更换制动液或检修管路后未排净空气；制动液不足或管路、主缸、轮缸（制动钳）泄漏；制动液变质、含水量升高或连续制动产生气阻；主缸或轮缸密封件损坏；制动器间隙过大、摩擦片（制动片）磨损严重或表面有油污；制动助力系统或 ABS 工作异常（视车型）；制动踏板自由行程调整不当等。\n(2) 检查与处置原则：发现制动异常应立即减速，在确保安全的前提下靠边停车，不得带故障继续高速行驶；检查制动液液位和有无泄漏，检查制动片、制动盘（鼓）磨损和制动器间隙；按规定排净系统空气、补充或更换符合要求的制动液；修复泄漏或损坏部件，检查助力装置和 ABS 工作状态；维修后检查踏板自由行程和制动液液位，进行低速路试确认制动性能正常后方可交付。\n(3) 安全提示：制动液有毒、有腐蚀性，避免接触皮肤和眼睛，按环保要求处理废液；不使用不同规格或劣质制动液；制动系统关乎行车安全，没有把握时应由专业维修人员处理。\n评分要点：原因答出系统有空气、制动液不足或泄漏、制动液变质或气阻、密封件损坏、制动器磨损等中三项及以上得3分；处置答出安全停车、检查液位和泄漏、排空气、更换或维修、路试验证中三点及以上得2分；体现安全操作和环保意识得1分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-auto-elec-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 常用方法：直观检查法，观察线束、插接件、熔断器、用电设备有无松动、破损、烧蚀、异味等；断路法（分段断开法），通过分段断开线路或用电设备判断故障所在；短路法，用导线或工具短接某段线路，观察故障现象变化以判断断路位置（电子电路中慎用）；替换法，用确认良好的同规格元件替换可疑元件；试灯法，用试灯检查电路是否有电；万用表测量法，测量电压、电阻、通断或电流；示波器法，观察信号波形；必要时使用诊断仪读取故障信息或数据流。\n(2) 注意事项：作业前了解电路图、线路走向和连接关系，关闭点火开关并断开相关电源；正确选择万用表的挡位和量程，测电压时表笔并联、注意极性，测电阻和通断时必须断电，禁止用电流挡测电压；试灯应选择合适功率，避免大电流损坏电子控制单元，检查电子电路时优先使用高输入阻抗万用表；不得随意短接线路或加大熔断器规格；涉及安全气囊、新能源汽车高压系统等，应由具备资质的人员按规范操作，不擅自作业；维修后检查线路连接、固定和绝缘，恢复原状后通电验证。\n评分要点：常用方法答出三种及以上得3分；注意事项答出三点及以上得2分；体现先断电、防止损坏电子元件等安全规范得1分。意思相近即可。"
+    }
+  ]
+}

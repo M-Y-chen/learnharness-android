@@ -1,0 +1,2060 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-log-scm-a",
+  "title": "供应链专员岗位笔试模拟卷（A卷）",
+  "jobId": "job-log-scm",
+  "jobTitle": "供应链专员",
+  "familyId": "fam-logistics",
+  "familyTitle": "物流与供应链",
+  "directionId": "log",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-scm-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "某制造企业每月由销售、生产、采购、物流和财务等部门共同评审需求预测、供应能力与库存计划，形成一份各方认可的统一运营计划。供应链专员参与的这一跨部门计划协调机制通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "销售与运营计划（S&OP）"
+        },
+        {
+          "id": "B",
+          "text": "经济订货批量（EOQ）"
+        },
+        {
+          "id": "C",
+          "text": "供应商管理库存（VMI）"
+        },
+        {
+          "id": "D",
+          "text": "准时制生产（JIT）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。S&OP 通过销售、生产、采购、物流、财务等部门定期协同，把需求计划与供应计划对齐，形成统一运营计划，是供应链专员参与需求与供应平衡的重要机制。B 项 EOQ 是确定订货批量的方法，不涉及跨部门计划评审；C 项 VMI 是由供应商管理库存的模式；D 项 JIT 是减少库存、按需生产的理念，均不能准确描述题干机制。",
+      "tags": [
+        "供应链专员",
+        "S&OP",
+        "需求与供应协同"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-scm-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "供应链专员为某物料设置安全库存。设置安全库存的主要目的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "降低该物料的采购单价"
+        },
+        {
+          "id": "B",
+          "text": "缓冲需求波动和供应提前期的不确定性，降低缺货或断供风险"
+        },
+        {
+          "id": "C",
+          "text": "替代需求预测，使企业不再需要做滚动计划"
+        },
+        {
+          "id": "D",
+          "text": "提高仓库面积利用率，减少库存资金占用"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。安全库存是应对需求波动、交期波动等不确定性的缓冲库存，用于降低缺货风险。A 项安全库存不直接降低采购单价；C 项安全库存不能替代预测和计划；D 项安全库存会增加而非减少库存资金占用，其目标也不是提高面积利用率。",
+      "tags": [
+        "供应链专员",
+        "安全库存",
+        "库存控制"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-scm-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "供应链专员每月对供应商交付表现进行评价，其中“按承诺日期、按承诺数量完整交付的订单数占应交订单数的比例”对应的指标是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "来料批次合格率"
+        },
+        {
+          "id": "B",
+          "text": "采购价格差异率"
+        },
+        {
+          "id": "C",
+          "text": "准时足量交付率（OTIF）"
+        },
+        {
+          "id": "D",
+          "text": "供应商响应及时率"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。准时足量交付率（OTIF）同时考察交付时间和交付数量是否完整满足承诺，是评价供应商交付绩效的常用指标。A 项来料批次合格率评价质量；B 项采购价格差异率评价价格执行情况；D 项供应商响应及时率评价沟通与响应速度，均不直接反映“按承诺日期、按承诺数量交付”。",
+      "tags": [
+        "供应链专员",
+        "供应商绩效",
+        "OTIF"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-scm-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "某企业准备上市一款全新产品，缺乏历史销售数据。供应链专员在制定首年需求计划时，下列预测方法中最适宜优先采用的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "加权移动平均法"
+        },
+        {
+          "id": "B",
+          "text": "指数平滑法"
+        },
+        {
+          "id": "C",
+          "text": "线性回归预测法"
+        },
+        {
+          "id": "D",
+          "text": "市场调研、专家判断与类比产品分析等定性预测方法"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。新品没有历史销量，定量时间序列方法缺乏数据基础；通过市场调研、专家判断、类似产品类比等定性方法，可以结合市场容量、试用反馈和渠道计划形成首年需求估计。A、B、C 三类定量方法都需要一定长度的历史需求数据，直接用于全新产品预测缺乏依据。",
+      "tags": [
+        "供应链专员",
+        "需求预测",
+        "新品计划"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-scm-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "供应链专员用“期间销售成本 ÷ 期间平均库存余额”这一算式分析库存管理效率，该指标是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "库存周转次数"
+        },
+        {
+          "id": "B",
+          "text": "订单履约周期"
+        },
+        {
+          "id": "C",
+          "text": "现金周转周期"
+        },
+        {
+          "id": "D",
+          "text": "供应商集中度"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。库存周转次数通常用期间销售成本除以平均库存余额计算，反映库存被消耗和补充的快慢。B 项订单履约周期是订单从接收到交付的时长；C 项现金周转周期反映资金从投入到收回的时间；D 项供应商集中度反映供应来源的集中程度，均不是题干算式所指的指标。",
+      "tags": [
+        "供应链专员",
+        "库存周转",
+        "数据分析"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-scm-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "供应链专员在编制物料需求计划时，需要用到采购提前期。在缺货风险与库存管理的语境下，采购提前期通常是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "从供应商发货到货物到达企业仓库的运输时间"
+        },
+        {
+          "id": "B",
+          "text": "从下达采购订单到物料验收入库、可供使用所需的时间"
+        },
+        {
+          "id": "C",
+          "text": "从提出采购需求到完成预算审批的时间"
+        },
+        {
+          "id": "D",
+          "text": "供应商从采购原材料到完成生产的全部周期"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。采购提前期是指从下单到物料到货并完成验收、可供使用的时间，是计算订货点和安排补货的重要依据。A 项只涵盖运输环节，D 项只涵盖供应商生产环节，二者都只是提前期的一部分；C 项属于内部审批时间，不能等同于采购提前期。",
+      "tags": [
+        "供应链专员",
+        "采购提前期",
+        "物料需求计划"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-scm-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-01",
+      "topic": "供应链概念与结构",
+      "prompt": "供应链是围绕（　），通过对物流、信息流和资金流的协调，把供应商、制造商、分销商、零售商直至最终用户连接成一个整体的网链结构。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核心企业"
+        },
+        {
+          "id": "B",
+          "text": "某一座仓库"
+        },
+        {
+          "id": "C",
+          "text": "某一条运输线路"
+        },
+        {
+          "id": "D",
+          "text": "某一个零售门店"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。供应链是围绕核心企业，通过对物流、信息流和资金流的控制与协调，从原材料采购、产品制造到最终销售，将供应商、制造商、分销商、零售商直至最终用户连成一个整体的网链结构。B、C、D 都只是供应链中的某个设施、线路或节点，不能概括供应链围绕的中心和整体结构。",
+      "tags": [
+        "供应链概念",
+        "核心企业",
+        "网链结构"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-01",
+      "topic": "仓库规划与储位管理",
+      "prompt": "某仓库在规划储位时，将出入库频率高、周转快的商品安排在靠近出入口和主通道的储位，将周转慢的商品安排在库区深处。这种做法体现的储位分配原则是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "周转率原则"
+        },
+        {
+          "id": "B",
+          "text": "先进先出原则"
+        },
+        {
+          "id": "C",
+          "text": "重量特性原则"
+        },
+        {
+          "id": "D",
+          "text": "关联性原则"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。周转率原则要求根据商品出入库频率和周转速度分配储位，把周转快、出入库频繁的商品放在靠近出入口和主通道的位置，以缩短搬运距离、提高作业效率。B 先进先出原则强调先入库的商品先出库；C 重量特性原则强调重货放在低层、轻货放在高层，保证货架稳定和作业安全；D 关联性原则强调将经常一起拣选或配套的商品安排在相邻储位，均与题干描述不符。",
+      "tags": [
+        "储位管理",
+        "周转率原则",
+        "仓库规划"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-01",
+      "topic": "物流概念与物流系统",
+      "prompt": "现代物流活动中，物品从供应地向接收地的实体流动过程，以及对运输、储存、装卸搬运、包装、流通加工、配送、信息处理等基本功能实施有机结合的活动，称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物流"
+        },
+        {
+          "id": "B",
+          "text": "商流"
+        },
+        {
+          "id": "C",
+          "text": "资金流"
+        },
+        {
+          "id": "D",
+          "text": "信息流"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。物流是物品从供应地向接收地的实体流动过程，并根据实际需要将运输、储存、装卸搬运、包装、流通加工、配送、信息处理等基本功能有机结合。B 商流主要解决商品所有权转移问题，不直接组织实物的空间和时间移动；C 资金流是伴随交易发生的资金支付与结算活动；D 信息流是物流相关信息的产生、传递和处理，均不是题干所描述的实体流动过程。",
+      "tags": [
+        "物流概念",
+        "商流",
+        "资金流"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-scm-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-02",
+      "topic": "采购与供应商管理",
+      "prompt": "采购部门根据已批准的采购申请，向多家候选供应商询价，比较报价、质量、交期和服务，经谈判后选定供应商并签订采购合同。这一环节属于采购流程中的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "需求确认"
+        },
+        {
+          "id": "B",
+          "text": "订单跟进"
+        },
+        {
+          "id": "C",
+          "text": "供应商选择与采购洽谈"
+        },
+        {
+          "id": "D",
+          "text": "到货验收"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。采购流程一般包括需求确认、供应商选择与采购洽谈、签订合同、订单执行与跟进、到货验收、结算付款等环节。题干描述的是在已确认需求之后，向候选供应商询价比价、谈判并签订合同，属于供应商选择与采购洽谈环节。A 需求确认解决买什么、买多少、何时要的问题；B 订单跟进是签约后跟踪交期和质量；D 到货验收是货物到达后的接收检查，均不符合题干描述。",
+      "tags": [
+        "采购流程",
+        "供应商选择",
+        "采购洽谈"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-02",
+      "topic": "入库验收与保管",
+      "prompt": "货物到库后，仓库工作人员依据送货单、采购订单等，对货物的品名、规格、数量、包装和外观质量进行核对与检查，并办理接收手续，这一环节称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "出库复核"
+        },
+        {
+          "id": "B",
+          "text": "盘点"
+        },
+        {
+          "id": "C",
+          "text": "入库验收"
+        },
+        {
+          "id": "D",
+          "text": "流通加工"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。入库验收是货物到库后、正式入库前，依据合同、送货单和采购订单等对品名、规格、数量、包装、外观质量及随货单证进行核对检查，并办理接收手续的作业。A 出库复核是发货前核对出库商品；B 盘点是对在库商品进行数量清点和账实核对；D 流通加工是对商品进行分装、贴标等增值加工，均不是到货接收检查环节。",
+      "tags": [
+        "入库验收",
+        "仓储作业",
+        "验收内容"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-02",
+      "topic": "物流功能与作业流程",
+      "prompt": "在物流的基本功能中，通过储存保管调节生产与消费在时间上的矛盾、创造“时间效用”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "运输"
+        },
+        {
+          "id": "B",
+          "text": "装卸搬运"
+        },
+        {
+          "id": "C",
+          "text": "储存"
+        },
+        {
+          "id": "D",
+          "text": "流通加工"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。储存是指物品在仓库等场所的存放和保管，主要解决生产与消费在时间上的矛盾，使物品在需要的时间可用，创造时间效用。A 运输主要实现物品在空间上的位移，创造空间效用；B 装卸搬运是物品在节点内短距离的移动和装卸，为运输、储存等环节服务；D 流通加工是对物品进行分装、贴标、简单加工等增值作业，不主要通过存放来调节时间供求。",
+      "tags": [
+        "物流功能",
+        "储存",
+        "时间效用"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-scm-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-03",
+      "topic": "需求预测与计划",
+      "prompt": "某企业将最近 6 个月的实际销售量求算术平均值，作为下个月的需求预测值。这种方法属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "德尔菲法"
+        },
+        {
+          "id": "B",
+          "text": "简单移动平均法"
+        },
+        {
+          "id": "C",
+          "text": "回归分析法"
+        },
+        {
+          "id": "D",
+          "text": "销售人员意见综合法"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。简单移动平均法属于时间序列预测方法，取最近若干期实际值的算术平均值作为下一期预测值，计算简单，能平滑随机波动。A 德尔菲法是请专家匿名多轮判断的定性预测方法；C 回归分析法通过分析需求量与影响因素之间的因果关系建立统计模型进行预测；D 销售人员意见综合法是通过汇总销售人员的判断进行预测，均不是对历史销量求算术平均。",
+      "tags": [
+        "需求预测",
+        "移动平均法",
+        "时间序列"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-03",
+      "topic": "库存控制与盘点",
+      "prompt": "在库存控制中，把库存商品按占用资金多少或重要程度分为 A、B、C 三类，对 A 类商品重点控制、对 C 类商品简化管理，这种库存管理方法称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先进先出法"
+        },
+        {
+          "id": "B",
+          "text": "ABC 分类法"
+        },
+        {
+          "id": "C",
+          "text": "经济订货批量法"
+        },
+        {
+          "id": "D",
+          "text": "定期盘点法"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。ABC 分类法根据库存商品占用资金的多少或对生产经营的重要程度，把商品分为 A、B、C 三类，A 类品种少、占用资金多，作为重点控制对象；B 类次之；C 类品种多、占用资金少，可简化管理。A 先进先出法是一种存货发出计价和批次管理方法；C 经济订货批量法用于确定使订货成本和储存成本之和较低的订货批量；D 定期盘点法是按固定周期清点库存的方法，均不是题目描述的 ABC 分类管理。",
+      "tags": [
+        "库存控制",
+        "ABC 分类法",
+        "库存管理"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-03",
+      "topic": "物流设施与设备",
+      "prompt": "由高层货架、巷道堆垛机、出入库输送系统和控制系统等组成，能够自动完成货物存取作业的仓储设施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "普通平房仓库"
+        },
+        {
+          "id": "B",
+          "text": "自动化立体仓库"
+        },
+        {
+          "id": "C",
+          "text": "保税仓库"
+        },
+        {
+          "id": "D",
+          "text": "露天堆场"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。自动化立体仓库利用高层货架存储货物，通过巷道堆垛机、出入库输送系统和控制系统等自动完成存取，能提高空间利用率和出入库效率。A 普通平房仓库以人工或普通叉车作业为主，不具备自动存取系统；C 保税仓库是经海关批准用于存放保税货物的仓库，按监管属性划分，与是否自动存取无关；D 露天堆场用于存放不怕日晒雨淋的大宗或重型货物，不属于自动化立体仓库。",
+      "tags": [
+        "物流设施",
+        "自动化立体仓库",
+        "仓储设备"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-scm-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-04",
+      "topic": "生产物流与库存协同",
+      "prompt": "在生产企业中，原材料、外购件入库后，经过车间加工、装配到成品下线入库，物料在各工序和各仓库之间流动及相关计划、搬运和储存管理活动，属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "销售物流"
+        },
+        {
+          "id": "B",
+          "text": "回收物流"
+        },
+        {
+          "id": "C",
+          "text": "供应物流"
+        },
+        {
+          "id": "D",
+          "text": "生产物流"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。生产物流是企业在生产过程中，原材料、外购件、半成品和成品在各工序、各仓库之间流转以及相关计划、搬运和储存管理的活动，通常从原材料入库开始，到成品下线入库结束。A 销售物流是成品从企业到客户的过程；B 回收物流是退货、废弃物或周转包装的回收处理；C 供应物流是物料从供应商到企业入库前的采购供应过程，均不符合题干描述。",
+      "tags": [
+        "生产物流",
+        "供应物流",
+        "销售物流"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-04",
+      "topic": "拣货、复核与出库",
+      "prompt": "仓库根据客户订单或出库单，从储位把指定品名、规格和数量的商品拣取出来，并集中到待发货区的作业称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "入库验收"
+        },
+        {
+          "id": "B",
+          "text": "上架存放"
+        },
+        {
+          "id": "C",
+          "text": "盘点"
+        },
+        {
+          "id": "D",
+          "text": "拣货"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。拣货（拣选）是依据订单或出库单，从储位拣取指定品名、规格和数量的商品，并集中到复核区或待发货区的作业，是出库作业的核心环节之一。A 入库验收是货物到库时的接收检查；B 上架存放是把经验收的商品放到指定储位；C 盘点是对在库商品进行清点和账实核对，均不是按订单拣取商品。",
+      "tags": [
+        "拣货",
+        "出库作业",
+        "仓储作业"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-04",
+      "topic": "物流成本与绩效",
+      "prompt": "物流成本的“冰山学说”认为，企业财务报表中直接显现的运输费、仓储费等只是露出水面的一小部分，大量物流成本隐藏在水面以下。这一学说主要说明（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物流成本只有运输和仓储两项"
+        },
+        {
+          "id": "B",
+          "text": "物流成本都可以在财务报表中完整反映"
+        },
+        {
+          "id": "C",
+          "text": "降低物流成本只需压缩运输费用"
+        },
+        {
+          "id": "D",
+          "text": "企业实际发生的物流成本往往大于财务报表中可见的物流费用"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。冰山学说形象地说明，显现于财务报表的运输、仓储等费用只是物流成本的一部分，库存持有、订单处理、信息管理、物流管理等相关成本往往未被单独列示，实际物流成本高于账面可见部分。A 错误：物流成本还包括包装、装卸搬运、配送、信息和管理等费用；B 错误：许多物流成本分散或隐含在其他科目中，难以在报表中直接完整反映；C 错误：物流成本管理应看总成本，只压缩运输费用可能引起仓储或配送费用上升。",
+      "tags": [
+        "物流成本",
+        "冰山学说",
+        "成本构成"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-scm-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "某企业实行月度滚动预测：供应链专员每月根据最新销售、库存和供应情况修正未来 3 个月的需求计划，并记录预测与实际销量的差异。关于这一做法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要预测方法足够复杂，需求预测就可以做到完全准确，无需滚动调整"
+        },
+        {
+          "id": "B",
+          "text": "滚动计划根据最新销售、库存和供应信息定期修正未来计划，有助于提高计划与实际的匹配度"
+        },
+        {
+          "id": "C",
+          "text": "预测误差无法完全消除，供应链专员应记录预测与实际差异，分析偏差原因并持续改进预测"
+        },
+        {
+          "id": "D",
+          "text": "需求预测只是销售部门的工作，供应链专员无需参与预测过程"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B、C 正确：滚动计划强调根据最新信息定期修正，预测误差客观存在，需要记录差异、分析原因并改进。A 项认为预测可以完全准确，忽视了需求与供应环境的不确定性；D 项将预测视为销售部门单独职责，忽视了供应链专员在数据、供应约束和计划协同中的作用。",
+      "tags": [
+        "供应链专员",
+        "需求预测",
+        "滚动计划"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-scm-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "供应链专员在季度供应商绩效评审会上，需要向采购和品控部门说明评价思路与结果应用。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "供应商绩效评价只需比较采购单价，价格最低的供应商就是最优供应商"
+        },
+        {
+          "id": "B",
+          "text": "评价指标应兼顾质量、交付、成本、服务与配合等维度，并与采购物料的重要程度相匹配"
+        },
+        {
+          "id": "C",
+          "text": "绩效评价结果可用于订单分配、供应商分级、改进辅导和年度续签等管理决策"
+        },
+        {
+          "id": "D",
+          "text": "对绩效不达标的供应商，应要求其分析原因、提交改进计划，并跟踪验证改进效果"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B、C、D 分别说明指标设计、结果应用和不合格供应商的改进闭环，均符合供应商绩效管理要求。A 项只比单价，未考虑质量、交期、服务等总成本与供应风险，容易选出低质高风险的供应商。",
+      "tags": [
+        "供应链专员",
+        "供应商绩效",
+        "供应商管理"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-scm-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "某仓库盘点后发现部分物料长期无动销、占用库位，同时另一部分重点物料库存偏低。供应链专员在制定库存管理方案时，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对占用金额高、需求波动大的重点物料，应提高盘点与预测复核频次，并设置合理的订货点和安全库存"
+        },
+        {
+          "id": "B",
+          "text": "为降低库存金额，所有物料都应统一取消安全库存"
+        },
+        {
+          "id": "C",
+          "text": "呆滞库存一经形成，只能报废处理，没有其他消化方式"
+        },
+        {
+          "id": "D",
+          "text": "可对呆滞库存分类处置，例如与销售协商促销、调拨其他区域、退换货或按制度申请报废"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项按物料重要程度分类管理、D 项对呆滞库存分类处置，均有利于在控制风险的同时提高库存效率。B 项“一刀切”取消安全库存会造成缺货；C 项认为只能报废过于绝对，促销、调拨、退换货等均是可行途径。",
+      "tags": [
+        "供应链专员",
+        "库存控制",
+        "呆滞库存"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-01",
+      "topic": "供应链概念与结构",
+      "prompt": "关于供应链概念与结构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "供应链通常包括供应商、制造商、分销商、零售商和最终用户等主体，以及贯穿其中的物流、信息流和资金流"
+        },
+        {
+          "id": "B",
+          "text": "供应链管理强调跨企业协同，追求供应链整体效率和效益，而不是单个环节的最优"
+        },
+        {
+          "id": "C",
+          "text": "供应链只存在于制造业，服务业不存在供应链"
+        },
+        {
+          "id": "D",
+          "text": "供应链中的信息流只能由上游向下游单向传递，下游需求信息不需要反馈"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。供应链包括供应商、制造商、分销商、零售商和最终用户等主体，并贯穿物流、信息流和资金流，A 正确；供应链管理强调跨企业协同和整体最优，而不是单个企业或单个环节的最优，B 正确。C 错误：零售、餐饮、物流、旅游等服务行业同样存在由供应商、服务商和客户构成的供应链；D 错误：供应链信息流是双向的，既包括上游供应信息向下游传递，也包括下游需求、销售和库存信息向上游反馈。",
+      "tags": [
+        "供应链结构",
+        "供应链管理",
+        "信息流"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-01",
+      "topic": "物流概念与物流系统",
+      "prompt": "关于物流与物流系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物流活动既包括运输、储存等实体作业，也包括信息处理等支撑活动"
+        },
+        {
+          "id": "B",
+          "text": "物流系统追求整体最优，需要在服务水平与物流成本之间进行权衡"
+        },
+        {
+          "id": "C",
+          "text": "商流实现商品所有权转移，物流实现物品的实体流动，二者完全无关"
+        },
+        {
+          "id": "D",
+          "text": "物流只发生在流通领域，生产企业的原材料供应和车间物料搬运不属于物流"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。物流既包含运输、储存、装卸搬运、包装、流通加工、配送等实体作业，也包含贯穿其中的信息处理，A 正确；物流系统由相互制约的功能要素构成，应在满足一定服务水平的前提下追求总成本较低，B 正确。C 错误：商流与物流相互依存、相互配合，并非完全无关；D 错误：物流不仅存在于流通领域，也存在于生产领域，原材料供应物流、生产物流和销售物流都属于物流活动。",
+      "tags": [
+        "物流系统",
+        "物流范围",
+        "商流"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-warehouse-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-02",
+      "topic": "入库验收与保管",
+      "prompt": "关于入库验收与保管，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "入库验收通常应核对品名、规格、数量、包装、外观质量以及随货单证等"
+        },
+        {
+          "id": "B",
+          "text": "只要送货单上的数量与货物数量一致，就可以不检查包装和外观质量，直接上架"
+        },
+        {
+          "id": "C",
+          "text": "验收中发现数量短少、破损或质量不符时，应如实记录、单独存放，并按合同和仓库制度及时处理"
+        },
+        {
+          "id": "D",
+          "text": "货物保管应做到分类分区、码放整齐、标识清楚，并做好温湿度、防潮、防虫和先进先出管理"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。入库验收要核对品名、规格、数量、包装、外观质量和随货单证，A 正确；验收发现差异应如实记录、隔离存放并及时按合同和制度处理，C 正确；保管要分类分区、码放整齐、标识清楚，并落实温湿度、防潮防虫和先进先出，D 正确。B 错误：数量相符不代表包装和外观质量合格，不检查包装和外观可能导致破损、受潮、变质或质量不合格商品入库，给后续储存和发货带来损失。",
+      "tags": [
+        "入库验收",
+        "保管",
+        "仓储作业"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-03",
+      "topic": "需求预测与计划",
+      "prompt": "关于需求预测与计划，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "需求预测可以做到与未来实际需求完全一致，不需要保留任何安全库存"
+        },
+        {
+          "id": "B",
+          "text": "加权移动平均法通常给近期数据更高权重，以更快反映需求变化趋势"
+        },
+        {
+          "id": "C",
+          "text": "需求预测存在误差，企业可通过滚动预测、加强产销协同和设置合理安全库存等方式降低影响"
+        },
+        {
+          "id": "D",
+          "text": "需求预测只需由销售部门凭经验完成，不必参考历史数据和市场信息"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。加权移动平均法通过给近期数据较高权重，使预测更快反映需求变化，B 正确；预测不可避免存在误差，滚动预测、产销协同、合理安全库存和缩短提前期等措施可以降低误差影响，C 正确。A 错误：未来需求受多种不确定因素影响，预测不可能与实际完全一致，不能据此取消安全库存；D 错误：需求预测应综合历史数据、市场信息和人员经验，采用定性与定量相结合的方法，不能仅凭经验主观判断。",
+      "tags": [
+        "需求预测",
+        "加权移动平均法",
+        "预测误差",
+        "安全库存"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-03",
+      "topic": "物流设施与设备",
+      "prompt": "关于物流设施与设备，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "仓库按保管条件只能分为普通仓库和危险品仓库两类"
+        },
+        {
+          "id": "B",
+          "text": "货架可以提高仓库的空间利用率，便于商品分类存放和先进先出管理"
+        },
+        {
+          "id": "C",
+          "text": "托盘是实现货物集装化、单元化搬运和储存的重要器具"
+        },
+        {
+          "id": "D",
+          "text": "带式输送机适合远距离、大批量的干线运输，不能用于仓库内部搬运"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。货架向空中发展，可提高空间利用率，并配合层数、货位划分和标识实现分类存放与先进先出，B 正确；托盘把零散货物集装成单元，便于叉车搬运、货架存放和全程机械化作业，C 正确。A 错误：仓库按保管条件还可分为保温仓库、冷藏仓库、恒温恒湿仓库等，并非只有两类；D 错误：带式输送机主要用于仓库、配送中心等场所内部的连续、短距离输送，干线运输一般由货车、铁路车辆、船舶等承担。",
+      "tags": [
+        "物流设施",
+        "货架",
+        "托盘",
+        "输送机"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-scm-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "某制造企业供应链专员负责组织下月需求计划编制与供需平衡评审。请回答：\n（1）需求计划编制与评审的主要步骤有哪些？（至少写出四点）\n（2）编制需求计划时应收集哪些数据和信息？（至少写出三点）\n（3）与销售、生产、采购等部门沟通确认时应注意什么？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①收集并清洗历史销量、当前库存、在途订单和客户需求等数据；②结合销售计划、促销安排、新品上市和市场变化，形成基准需求预测；③与销售、生产、采购、物流等部门开展供需评审，确认供应能力、产能、交期和库存约束；④对存在缺口的品种制定平衡措施（调整排产、补货、调拨、促销或延期交付等）；⑤形成统一的月度运营计划并下发执行，明确滚动复审和调整机制。\n(2) 历史销售与实际需求数据；当前可用库存、在途库存和安全库存设置；客户订单、销售预测与促销、新品计划；供应商交期、采购提前期与供应约束；产能、仓储和运输能力等。\n(3) 用数据说话，说明预测依据与假设，避免只报数字不解释；明确各部门职责与需求确认口径，对分歧形成书面记录和解决方案；对未达成一致或计划变更的情况及时上报，按审批权限确定最终版本，并做好版本管理与后续跟踪。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须覆盖数据收集、形成预测、跨部门评审、制定平衡措施、形成并下发计划等关键步骤；第(2)问答出至少三点，每点 1 分，共 3 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，流程顺序应体现先数据后评审、先平衡后执行。合计 10 分。",
+      "explanation": "本题考查供应链专员组织需求计划与供需评审的流程和协同能力。核心是以数据为基础形成预测，通过跨部门评审平衡需求与供应约束，最终形成可执行、可滚动调整的统一计划。常见错误是把需求计划等同于销售部门报数，或只做预测不处理供需缺口、不记录分歧与版本。",
+      "tags": [
+        "供应链专员",
+        "需求计划",
+        "S&OP",
+        "跨部门协同"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-scm-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "某制造企业供应链专员管理物料 M：日均需求 80 件，采购提前期 6 天，安全库存 240 件；当前可用库存 560 件，在途 100 件（预计在提前期内到货），供应商最小起订量为 400 件。企业采用定量订货方式，当库存状态（当前可用库存＋在途）低于再订货点时触发补货。请回答：\n（1）计算物料 M 的再订货点。\n（2）判断当前是否需要补货，并计算按最小起订量 400 件下单后，预计到货时的库存数量（不考虑其他出入库）。\n（3）若供应商提前期延长至 8 天，其他条件不变，再订货点和当前库存状态缺口分别是多少？按最小起订量下单后预计到货时库存为多少？供应链专员应如何应对？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 再订货点＝日均需求×提前期＋安全库存＝80×6＋240＝720（件）。\n(2) 当前库存状态＝当前可用库存＋在途＝560＋100＝660（件），660＜720，低于再订货点，应触发补货。按最小起订量 400 件下单后，预计到货时库存＝660＋400－80×6＝580（件），高于安全库存 240 件。\n(3) 提前期延长至 8 天后，再订货点＝80×8＋240＝880（件）；当前库存状态 660 件，缺口＝880－660＝220（件）。按 400 件下单后，预计到货时库存＝660＋400－80×8＝420（件），仍高于安全库存 240 件。供应链专员应尽快补货并确认在途到货时间，同时与供应商核实交期延长的原因和恢复时间，评估是否需要增加安全库存、寻找替代供应或调整生产用料计划，并将影响及时同步采购、生产和仓储。\n评分要点：第(1)问正确列式并算出 720 件，得 3 分；第(2)问判断“低于再订货点、需要补货”得 1 分，算出库存状态 660 件得 1 分，算出到货时库存 580 件得 2 分，共 4 分；第(3)问算出再订货点 880 件、缺口 220 件得 1 分，算出到货时库存 420 件得 1 分，给出合理应对措施得 1 分，共 3 分。其中应对措施意思相近即可，例如尽快补货、核实交期、评估增加安全库存或替代供应、同步相关部门。合计 10 分。",
+      "explanation": "本题考查再订货点计算与提前期变化下的补货判断。关键是区分“当前库存状态（现有＋在途）”和“预计到货时库存”，后者还要扣除提前期内的需求。常见错误是漏加安全库存、把在途库存排除在库存状态之外，或把再订货点当成实际库存水平来比较。",
+      "tags": [
+        "供应链专员",
+        "再订货点",
+        "安全库存",
+        "提前期"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-scm-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-scm",
+      "topic": "岗位专项",
+      "prompt": "某企业生产所需的一种关键包装材料由供应商甲独家供应。近期供应商甲因设备检修和原料涨价，连续两次延迟交货，并通知下一次交货可能再推迟 5 天。该物料在库库存仅够维持 4 天生产，生产部门已催问。请回答：\n（1）供应链专员应立即采取哪些应急保供措施？（至少写出四点）\n（2）与供应商甲沟通时，应重点了解和处理什么？（至少写出三点）\n（3）从供应商管理角度，事后应采取哪些改进措施？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①立即核实库存、在途和未来几日生产需求，计算可支撑天数与缺口；②与供应商确认最早可交付时间和可分批交付数量，争取优先排产或紧急调货；③与生产部门沟通，评估调整排产、优先生产急需订单、暂缓非紧急订单的可行性；④评估从其他供应商、贸易商或关联工厂调拨、替代材料的可行性，必要时启动应急采购；⑤向主管报告风险与处置方案，持续跟踪到货，必要时启动缺货预案并通知销售、客户。\n(2) 了解延迟的真实原因、设备恢复和产能恢复时间、可交付数量与时间；表明延迟已影响生产，要求对方给出明确的交付承诺和补救措施；要求供应商提交书面改进计划，明确责任人、时间节点与预防措施；同时保留沟通和交付记录，作为绩效评价和后续处理依据。\n(3) ①评估该物料单一来源风险，开发备选供应商或替代材料，逐步形成多源供应；②合理提高关键物料安全库存或设置战略缓冲库存；③将交付准时率、应急响应等纳入供应商绩效，定期约谈与跟踪改进；④完善采购合同中的交期、违约责任与应急条款，必要时签订供货保障协议；⑤建立风险清单和应急预案，定期演练与复盘。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须体现核实库存与缺口、与供应商确认交期、与生产协同调整、寻找替代或调货、报告与跟踪等关键措施；第(2)问答出至少三点，每点 1 分，共 3 分；第(3)问答出至少三点，每点 1 分，共 3 分，须落到多源供应、安全库存、绩效管理、合同条款、应急预案等供应商管理改进上。各点意思相近即可，应急措施应符合先保生产连续、再追责改进的逻辑。合计 10 分。",
+      "explanation": "本题考查关键物料供应异常下的应急保供与供应商管理。答题应先做影响评估和缺口测算，再在供、产、采、销之间协同处置，事后从单一来源、安全库存、绩效与合同等方面补齐短板。常见错误是只催供应商而不评估生产影响，或事后仅更换供应商、不解决单点供应风险。",
+      "tags": [
+        "供应链专员",
+        "供应异常",
+        "应急保供",
+        "供应商管理"
+      ],
+      "source": "原创",
+      "jobId": "job-log-scm"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-01",
+      "topic": "供应链概念与结构",
+      "prompt": "请说明供应链的基本含义和主要特征（至少三点），并说明供应链与物流的联系和区别；再说明供应链管理的主要目标（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 基本含义：供应链是围绕核心企业，通过对物流、信息流和资金流的控制与协调，从原材料采购开始，经过产品制造、分销和零售，直到把产品送达最终用户的供应商、制造商、分销商、零售商和最终用户等主体连成的整体网链结构。\n(2) 主要特征：以客户需求为导向；多主体、跨组织、多环节的网络结构；物流、信息流和资金流相互交织；强调整体性和协同性，追求供应链整体效益；具有复杂性、动态性和不确定性；对信息共享和信任合作要求较高（答出三点即可）。\n(3) 联系与区别：联系是物流是供应链的重要组成部分和实体载体，供应链的协调离不开物流活动的支撑；区别是供应链范围更广，除物流外还包括采购、生产、销售、信息流、资金流和上下游合作关系等，强调从供应商的供应商到客户的客户的全链条协同，而物流更侧重物品及相关服务的实体流动与作业管理。\n(4) 主要目标：满足客户需求、提高服务水平；降低供应链总成本；缩短响应时间和交货周期；提高资源利用效率和整体竞争力；实现上下游企业信息共享、风险共担和合作共赢；在合规和可持续的前提下实现长期稳定发展（答出三点即可）。\n评分要点：第(1)问答出供应链含义得 2 分；第(2)问答出三点特征得 2 分；第(3)问答出联系得 1 分、区别得 2 分；第(4)问答出三点目标得 2 分；条理清晰得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查供应链的含义、特征、与物流的关系及供应链管理目标。供应链围绕核心企业，把供应商、制造商、分销商、零售商和最终用户连接成网链，强调物流、信息流和资金流的协调；其特征包括跨组织、网络化、以客户需求为导向和整体协同。供应链的范围大于物流，物流是其中的实体流动环节。常见错误是把供应链等同于物流，或只从单个企业角度理解供应链管理，忽视上下游协同和整体目标。",
+      "tags": [
+        "供应链概念",
+        "供应链结构",
+        "物流与供应链",
+        "供应链管理目标"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-03",
+      "topic": "物流设施与设备",
+      "prompt": "某企业拟建设区域仓库并配置装卸搬运设备。请回答：\n(1) 仓库按保管条件可分为哪些类型？写出三类即可。\n(2) 选择装卸搬运设备时应考虑哪些主要因素？至少写出四点。\n(3) 自动化立体仓库有哪些主要优点？对建设和运营条件又有哪些较高要求？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 按保管条件可分为普通仓库、保温仓库、冷藏仓库、恒温恒湿仓库、危险品仓库等（答出三类即可）。\n(2) 选择装卸搬运设备应考虑：货物特性（重量、尺寸、包装形式、是否易碎或危险品）；作业量和作业频率；搬运距离与提升高度；仓库布局、货架形式和通道条件；设备投资及运行维护成本；作业安全与环保要求；操作和维护人员的技能；与信息系统和其他设备的衔接等（答出四点即可）。\n(3) 主要优点：向高空发展，提高仓库空间利用率；出入库作业自动化程度高，作业效率和准确性较高；减少人工搬运和差错，改善作业条件；便于库存信息实时采集和管理。较高要求：土建、货架和设备的安装精度要求高，投资较大；对托盘、包装和货物规格的标准化要求较高；需要配套的信息系统、控制系统和专业运维人员；对作业量稳定性、货物周转和供电等条件有一定要求，一旦发生故障影响面较大。\n评分要点：第(1)问答出三类得 2 分（类别合理、答满三类即可）；第(2)问答出四点得 4 分（每点 1 分）；第(3)问答出优点两点得 2 分、答出条件要求两点得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查仓库分类、装卸搬运设备选择以及自动化立体仓库的优缺点。仓库按保管条件可分为普通仓库、保温或冷藏仓库、恒温恒湿仓库、危险品仓库等；设备选择要综合货物、作业量、高度距离、布局、成本和安全等因素，不能只看价格或单一效率指标。自动化立体仓库可提高空间利用率和作业效率，但投资、标准化和运维要求较高。常见错误是忽略货物和货架条件、把高投资设备当作所有仓库的通用选择。",
+      "tags": [
+        "物流设施",
+        "仓库分类",
+        "装卸搬运设备",
+        "自动化立体仓库"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-warehouse-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-06",
+      "topic": "仓储安全与异常处理",
+      "prompt": "某仓库在一个月内遇到以下异常：① 月末盘点发现某饮料账面库存 480 箱、实盘 456 箱；② 叉车作业时碰倒一组货架，部分纸箱破损；③ 巡检时闻到库区一角有刺激性气味，怀疑一桶标有危险化学品标识的清洁剂包装渗漏；④ 出库复核时发现某订单拣货数量比出库单少 2 件。请回答：\n(1) 仓储异常处理应遵循哪些一般原则？至少写出三点。\n(2) 针对③，说明现场处置要点（按原则作答即可）。\n(3) 针对①和④，分别说明后续处理步骤。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 一般原则：人身安全第一，先排除或隔离危险；立即停止相关作业、保护现场；及时报告并按应急预案和管理权限处置；如实记录、保留证据，不隐瞒、不擅自处理；查明原因、按制度审批后处理并跟踪整改；涉及火灾、危险品泄漏等情况及时报警并由专业人员处置。答出三点即可。\n(2) ③处置要点：立即停止该区域作业，疏散无关人员，设置警戒并禁止烟火；避免开关电器等可能产生火花的行为；不要徒手接触、随意搬动或倾倒渗漏容器，不要随意用水冲洗或与其他化学品混合；立即报告仓库负责人和应急人员，按危险化学品应急预案，由经过培训并佩戴适当防护用品的人员处置泄漏物，必要时报警并联系专业部门；隔离受污染货物和包装，防止泄漏扩散，事后排查原因并整改。\n(3) ①处理步骤：组织复盘，核对账面数、实盘数和收发单据，排除盘点误差；查明差异原因（如入库少记、出库错发、损耗、丢失或记账错误等）；填写盘盈盘亏报告，按审批权限报批后调整账面库存和账务；落实责任并制定改进措施。④处理步骤：暂停该订单发货，重新核对出库单与实物，补拣或更正数量并重新复核；确认无误后再包装发运；如实记录差错原因，反馈拣货、复核人员和主管，开展针对性的培训或流程改进。\n评分要点：第(1)问答出三点原则得 3 分（每点 1 分）；第(2)问答出停止作业、疏散警戒、禁止烟火、不盲目处置、报告专业处置、隔离防扩散等要点得 3 分；第(3)问①答出复盘、查明原因、报告审批、调账整改得 2 分，④答出暂停发货、核实补拣、重新复核、记录改进得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查仓储异常处理原则和典型异常处置。异常处理首先要保障人身安全，涉及危险品泄漏时更不能盲目搬动、冲洗或继续作业，应按预案报告并由专业人员处置；盘点差异不能自行改账或隐瞒，应复盘核实、查明原因、履行审批后调整；出库复核发现数量不符时应暂停发货、核实补拣并重新复核，避免带病出库。常见错误是只顾减少货物损失而忽视安全，或对盘亏、错发不记录、不追溯原因。",
+      "tags": [
+        "仓储安全",
+        "异常处理",
+        "危险品原则",
+        "盘点差异",
+        "出库复核"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-log-scm-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-log-scm-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-log-scm-03",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-log-scm-04",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-log-scm-05",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-log-scm-06",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-log-scm-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-log-warehouse-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-log-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-log-scm-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-log-warehouse-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-log-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-log-scm-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-log-warehouse-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-log-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-log-scm-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-log-warehouse-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-log-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-log-scm-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-log-scm-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-log-scm-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-log-scm-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-log-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-log-warehouse-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-log-scm-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-log-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-log-scm-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①收集并清洗历史销量、当前库存、在途订单和客户需求等数据；②结合销售计划、促销安排、新品上市和市场变化，形成基准需求预测；③与销售、生产、采购、物流等部门开展供需评审，确认供应能力、产能、交期和库存约束；④对存在缺口的品种制定平衡措施（调整排产、补货、调拨、促销或延期交付等）；⑤形成统一的月度运营计划并下发执行，明确滚动复审和调整机制。\n(2) 历史销售与实际需求数据；当前可用库存、在途库存和安全库存设置；客户订单、销售预测与促销、新品计划；供应商交期、采购提前期与供应约束；产能、仓储和运输能力等。\n(3) 用数据说话，说明预测依据与假设，避免只报数字不解释；明确各部门职责与需求确认口径，对分歧形成书面记录和解决方案；对未达成一致或计划变更的情况及时上报，按审批权限确定最终版本，并做好版本管理与后续跟踪。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须覆盖数据收集、形成预测、跨部门评审、制定平衡措施、形成并下发计划等关键步骤；第(2)问答出至少三点，每点 1 分，共 3 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，流程顺序应体现先数据后评审、先平衡后执行。合计 10 分。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-log-scm-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 再订货点＝日均需求×提前期＋安全库存＝80×6＋240＝720（件）。\n(2) 当前库存状态＝当前可用库存＋在途＝560＋100＝660（件），660＜720，低于再订货点，应触发补货。按最小起订量 400 件下单后，预计到货时库存＝660＋400－80×6＝580（件），高于安全库存 240 件。\n(3) 提前期延长至 8 天后，再订货点＝80×8＋240＝880（件）；当前库存状态 660 件，缺口＝880－660＝220（件）。按 400 件下单后，预计到货时库存＝660＋400－80×8＝420（件），仍高于安全库存 240 件。供应链专员应尽快补货并确认在途到货时间，同时与供应商核实交期延长的原因和恢复时间，评估是否需要增加安全库存、寻找替代供应或调整生产用料计划，并将影响及时同步采购、生产和仓储。\n评分要点：第(1)问正确列式并算出 720 件，得 3 分；第(2)问判断“低于再订货点、需要补货”得 1 分，算出库存状态 660 件得 1 分，算出到货时库存 580 件得 2 分，共 4 分；第(3)问算出再订货点 880 件、缺口 220 件得 1 分，算出到货时库存 420 件得 1 分，给出合理应对措施得 1 分，共 3 分。其中应对措施意思相近即可，例如尽快补货、核实交期、评估增加安全库存或替代供应、同步相关部门。合计 10 分。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-log-scm-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①立即核实库存、在途和未来几日生产需求，计算可支撑天数与缺口；②与供应商确认最早可交付时间和可分批交付数量，争取优先排产或紧急调货；③与生产部门沟通，评估调整排产、优先生产急需订单、暂缓非紧急订单的可行性；④评估从其他供应商、贸易商或关联工厂调拨、替代材料的可行性，必要时启动应急采购；⑤向主管报告风险与处置方案，持续跟踪到货，必要时启动缺货预案并通知销售、客户。\n(2) 了解延迟的真实原因、设备恢复和产能恢复时间、可交付数量与时间；表明延迟已影响生产，要求对方给出明确的交付承诺和补救措施；要求供应商提交书面改进计划，明确责任人、时间节点与预防措施；同时保留沟通和交付记录，作为绩效评价和后续处理依据。\n(3) ①评估该物料单一来源风险，开发备选供应商或替代材料，逐步形成多源供应；②合理提高关键物料安全库存或设置战略缓冲库存；③将交付准时率、应急响应等纳入供应商绩效，定期约谈与跟踪改进；④完善采购合同中的交期、违约责任与应急条款，必要时签订供货保障协议；⑤建立风险清单和应急预案，定期演练与复盘。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须体现核实库存与缺口、与供应商确认交期、与生产协同调整、寻找替代或调货、报告与跟踪等关键措施；第(2)问答出至少三点，每点 1 分，共 3 分；第(3)问答出至少三点，每点 1 分，共 3 分，须落到多源供应、安全库存、绩效管理、合同条款、应急预案等供应商管理改进上。各点意思相近即可，应急措施应符合先保生产连续、再追责改进的逻辑。合计 10 分。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-log-scm-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 基本含义：供应链是围绕核心企业，通过对物流、信息流和资金流的控制与协调，从原材料采购开始，经过产品制造、分销和零售，直到把产品送达最终用户的供应商、制造商、分销商、零售商和最终用户等主体连成的整体网链结构。\n(2) 主要特征：以客户需求为导向；多主体、跨组织、多环节的网络结构；物流、信息流和资金流相互交织；强调整体性和协同性，追求供应链整体效益；具有复杂性、动态性和不确定性；对信息共享和信任合作要求较高（答出三点即可）。\n(3) 联系与区别：联系是物流是供应链的重要组成部分和实体载体，供应链的协调离不开物流活动的支撑；区别是供应链范围更广，除物流外还包括采购、生产、销售、信息流、资金流和上下游合作关系等，强调从供应商的供应商到客户的客户的全链条协同，而物流更侧重物品及相关服务的实体流动与作业管理。\n(4) 主要目标：满足客户需求、提高服务水平；降低供应链总成本；缩短响应时间和交货周期；提高资源利用效率和整体竞争力；实现上下游企业信息共享、风险共担和合作共赢；在合规和可持续的前提下实现长期稳定发展（答出三点即可）。\n评分要点：第(1)问答出供应链含义得 2 分；第(2)问答出三点特征得 2 分；第(3)问答出联系得 1 分、区别得 2 分；第(4)问答出三点目标得 2 分；条理清晰得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-log-basic-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 按保管条件可分为普通仓库、保温仓库、冷藏仓库、恒温恒湿仓库、危险品仓库等（答出三类即可）。\n(2) 选择装卸搬运设备应考虑：货物特性（重量、尺寸、包装形式、是否易碎或危险品）；作业量和作业频率；搬运距离与提升高度；仓库布局、货架形式和通道条件；设备投资及运行维护成本；作业安全与环保要求；操作和维护人员的技能；与信息系统和其他设备的衔接等（答出四点即可）。\n(3) 主要优点：向高空发展，提高仓库空间利用率；出入库作业自动化程度高，作业效率和准确性较高；减少人工搬运和差错，改善作业条件；便于库存信息实时采集和管理。较高要求：土建、货架和设备的安装精度要求高，投资较大；对托盘、包装和货物规格的标准化要求较高；需要配套的信息系统、控制系统和专业运维人员；对作业量稳定性、货物周转和供电等条件有一定要求，一旦发生故障影响面较大。\n评分要点：第(1)问答出三类得 2 分（类别合理、答满三类即可）；第(2)问答出四点得 4 分（每点 1 分）；第(3)问答出优点两点得 2 分、答出条件要求两点得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-log-warehouse-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 一般原则：人身安全第一，先排除或隔离危险；立即停止相关作业、保护现场；及时报告并按应急预案和管理权限处置；如实记录、保留证据，不隐瞒、不擅自处理；查明原因、按制度审批后处理并跟踪整改；涉及火灾、危险品泄漏等情况及时报警并由专业人员处置。答出三点即可。\n(2) ③处置要点：立即停止该区域作业，疏散无关人员，设置警戒并禁止烟火；避免开关电器等可能产生火花的行为；不要徒手接触、随意搬动或倾倒渗漏容器，不要随意用水冲洗或与其他化学品混合；立即报告仓库负责人和应急人员，按危险化学品应急预案，由经过培训并佩戴适当防护用品的人员处置泄漏物，必要时报警并联系专业部门；隔离受污染货物和包装，防止泄漏扩散，事后排查原因并整改。\n(3) ①处理步骤：组织复盘，核对账面数、实盘数和收发单据，排除盘点误差；查明差异原因（如入库少记、出库错发、损耗、丢失或记账错误等）；填写盘盈盘亏报告，按审批权限报批后调整账面库存和账务；落实责任并制定改进措施。④处理步骤：暂停该订单发货，重新核对出库单与实物，补拣或更正数量并重新复核；确认无误后再包装发运；如实记录差错原因，反馈拣货、复核人员和主管，开展针对性的培训或流程改进。\n评分要点：第(1)问答出三点原则得 3 分（每点 1 分）；第(2)问答出停止作业、疏散警戒、禁止烟火、不盲目处置、报告专业处置、隔离防扩散等要点得 3 分；第(3)问①答出复盘、查明原因、报告审批、调账整改得 2 分，④答出暂停发货、核实补拣、重新复核、记录改进得 2 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

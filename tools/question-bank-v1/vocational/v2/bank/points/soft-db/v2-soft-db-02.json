@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-db",
+  "courseTitle": "数据库应用",
+  "pointId": "v2-soft-db-02",
+  "topic": "SQL查询与条件筛选",
+  "chapterNo": 2,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-db-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "某门店要查询订单表中出现过哪些客户编号，且每个客户编号只显示一次。在 SQL 的 `SELECT` 后应使用的关键字是（　）。",
+      "options": [
+        {"id": "A", "text": "`UNIQUE`"},
+        {"id": "B", "text": "`ALL`"},
+        {"id": "C", "text": "`DISTINCT`"},
+        {"id": "D", "text": "`ORDER`"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。`DISTINCT` 用于去掉查询结果中的重复行，`SELECT DISTINCT customer_id FROM orders;` 会让每个客户编号只出现一次。A 的 `UNIQUE` 是定义唯一约束时使用的关键字，不是 `SELECT` 的去重关键字；B 的 `ALL` 表示保留重复行，是默认行为；D 的 `ORDER` 用于排序（完整写法为 `ORDER BY`），不能去重。",
+      "tags": ["SQL", "SELECT", "DISTINCT", "去重"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "客户表 customers(id, name, phone, city) 中 phone 允许为 NULL。要查询“城市为上海或杭州、且手机号不为空”的客户，下列 `WHERE` 条件正确的是（　）。",
+      "options": [
+        {"id": "A", "text": "`WHERE city IN ('上海', '杭州') AND phone != NULL`"},
+        {"id": "B", "text": "`WHERE city = '上海' OR city = '杭州' AND phone IS NOT NULL`"},
+        {"id": "C", "text": "`WHERE city IN ('上海', '杭州') OR phone IS NOT NULL`"},
+        {"id": "D", "text": "`WHERE city IN ('上海', '杭州') AND phone IS NOT NULL`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。`city IN ('上海', '杭州')` 等价于 `city = '上海' OR city = '杭州'`，再用 `AND` 与 `phone IS NOT NULL` 连接，正好表示“城市满足其一且手机号不为空”。A 错误：`phone != NULL` 的结果是 UNKNOWN，`WHERE` 只保留结果为真的行，因此筛选不出任何记录，判断空值必须用 `IS NOT NULL`。B 错误：`AND` 优先级高于 `OR`，该条件等价于 `city = '上海' OR (city = '杭州' AND phone IS NOT NULL)`，会把手机号为空的上海客户也查出来。C 错误：用 `OR` 连接两个条件，会查出手机号非空但城市不是上海、杭州的客户。",
+      "tags": ["SQL", "WHERE", "NULL", "IN", "逻辑运算符"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "图书表 books(book_id, title, category, price, stock) 中，price 为价格（单位：元），stock 为库存（缺货时为 NULL）。请根据需求写出 SQL 语句：\n（1）查询“计算机”类且价格在 50 元到 100 元之间（含 50 和 100）的图书，显示书名和价格。\n（2）查询书名以“数据”开头的图书，显示图书编号和书名。\n（3）查询库存为空的图书，显示图书编号和书名。\n（4）查询所有图书的类别，每个类别只显示一次。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`SELECT title, price FROM books WHERE category = '计算机' AND price BETWEEN 50 AND 100;`（也可写成 `price >= 50 AND price <= 100`）。`BETWEEN ... AND ...` 包含两端。\n（2）`SELECT book_id, title FROM books WHERE title LIKE '数据%';`。`%` 匹配任意长度（包括 0 个）的字符，`'数据%'` 表示以“数据”开头。\n（3）`SELECT book_id, title FROM books WHERE stock IS NULL;`。判断空值要用 `IS NULL`，不能写成 `stock = NULL`。\n（4）`SELECT DISTINCT category FROM books;`。`DISTINCT` 会去掉重复的类别。\n评分要点：第(1)问正确使用 `WHERE`、`AND` 与 `BETWEEN`（或等价的 `>=`、`<=`）得 2 分；第(2)问正确使用 `LIKE '数据%'` 得 2 分；第(3)问使用 `IS NULL` 得 1 分；第(4)问使用 `DISTINCT` 得 1 分。字段名、关键字大小写不敏感，语句末尾分号可省略，能实现相同筛选结果的其他等价写法同样给分。",
+      "explanation": "本题考查 SQL 查询中的条件筛选：`WHERE` 用于过滤行，`AND` 要求多个条件同时满足，`BETWEEN` 是闭区间，`LIKE` 配合通配符 `%` 做模糊匹配，`IS NULL` 用于判空，`DISTINCT` 用于结果去重。常见错误包括把 `BETWEEN` 当作开区间、用 `= NULL` 判空，以及漏写 `DISTINCT` 导致类别重复。",
+      "tags": ["SQL", "WHERE", "BETWEEN", "LIKE", "IS NULL", "DISTINCT"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 SQL 中 `WHERE` 子句的写法与筛选结果，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`WHERE price BETWEEN 10 AND 20` 会筛选出 `price` 在 10 到 20 之间（含 10 和 20）的行。"},
+        {"id": "B", "text": "`WHERE name LIKE '张%'` 会匹配所有姓“张”的记录，也会匹配名字以“张”结尾的记录。"},
+        {"id": "C", "text": "`WHERE dept IN ('技术部', '财务部')` 与 `WHERE dept = '技术部' OR dept = '财务部'` 的筛选效果相同。"},
+        {"id": "D", "text": "判断某列是否为空值应使用 `IS NULL`；写成 `= NULL` 通常无法筛选出空值记录。"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：`BETWEEN` 是闭区间，包含边界值 10 和 20。C 正确：`IN` 用于判断某列的值是否属于给定列表，等价于用 `OR` 连接多个相等条件。D 正确：空值表示未知，不能用 `=` 或 `!=` 与 NULL 比较，必须使用 `IS NULL` 或 `IS NOT NULL`。B 错误：`'张%'` 表示以“张”开头、后面跟任意多个字符，只能匹配姓“张”的记录，不能匹配名字以“张”结尾的记录；若要匹配以“张”结尾，应写成 `'%张'`。",
+      "tags": ["SQL", "WHERE", "BETWEEN", "IN", "LIKE", "NULL"],
+      "source": "原创"
+    }
+  ]
+}

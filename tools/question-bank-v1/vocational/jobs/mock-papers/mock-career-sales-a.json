@@ -1,0 +1,2052 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-career-sales-a",
+  "title": "销售助理岗位笔试模拟卷（A卷）",
+  "jobId": "job-career-sales",
+  "jobTitle": "销售助理",
+  "familyId": "fam-support",
+  "familyTitle": "通用职能与商务支持",
+  "directionId": "career",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-sales-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "客户通过邮件发来采购订单后，销售助理首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "不核对内容，直接通知仓库发货"
+        },
+        {
+          "id": "B",
+          "text": "只把订单转发给销售代表，自己不做记录"
+        },
+        {
+          "id": "C",
+          "text": "核对产品名称、规格、数量、单价、交期和收货信息与报价单或合同是否一致，确认无误后按流程录入订单并跟踪审批"
+        },
+        {
+          "id": "D",
+          "text": "先按客户订单安排发货，合同和审批手续以后再补"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。销售助理收到订单后，第一要务是把订单要素与报价单、合同核对清楚，确认无误再按流程录入并跟踪审批，确保后续发货、开票和回款有依据。A 项不核对就发货，容易出现错发、价格不符；B 项只转发不记录，订单无法追踪；D 项先发货后补手续，可能导致未经审批的订单进入履行环节。",
+      "tags": [
+        "销售助理",
+        "订单处理",
+        "订单核对"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-sales-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理根据销售代表提供的折扣申请制作报价单。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按销售代表口头说的折扣直接发出，不必核对审批"
+        },
+        {
+          "id": "B",
+          "text": "为尽快成单，先报低于底价的价格，以后再补审批"
+        },
+        {
+          "id": "C",
+          "text": "把其他客户的报价单一并附给客户参考"
+        },
+        {
+          "id": "D",
+          "text": "核对折扣是否在授权范围内并已履行审批，确认产品、数量、价格、含税说明、运费、交期和报价有效期后发出，并保存审批与发送记录"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。报价单代表公司对外承诺，销售助理必须核对折扣授权和审批情况，确认价格、数量、运费、交期、有效期等关键要素后发出，并保存审批和发送记录。A 项仅凭口头说明发报价，缺少审批依据；B 项先报低价后补审批，属于越权报价；C 项附上其他客户报价，泄露客户信息且可能引发价格争议。",
+      "tags": [
+        "销售助理",
+        "报价单",
+        "价格审批"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-sales-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理负责销售合同归档。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "合同签署后按编号登记合同台账，核对合同份数、签字盖章、金额和附件，将原件归档并跟踪缺失材料"
+        },
+        {
+          "id": "B",
+          "text": "合同只保存在个人电脑中，不建立台账"
+        },
+        {
+          "id": "C",
+          "text": "先让客户拿走全部合同原件，公司不留存档"
+        },
+        {
+          "id": "D",
+          "text": "合同归档后不必登记，等需要时再翻找"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。合同是订单履行、开票和回款的重要依据，签署后应统一编号、登记台账、核对签署要素并归档原件，缺件及时补齐。B 项只存个人电脑，人员变动或设备故障时容易丢失；C 项公司不留合同原件，发生争议时缺乏依据；D 项不登记台账，查找和到期管理都会困难。",
+      "tags": [
+        "销售助理",
+        "合同归档",
+        "合同台账"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-sales-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理维护客户档案和跟进记录。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "把客户资料备份到个人邮箱，离职时再删除"
+        },
+        {
+          "id": "B",
+          "text": "按统一规范录入客户名称、联系人、联系方式、订单和沟通记录等必要信息，及时更新，按权限使用并注意保密"
+        },
+        {
+          "id": "C",
+          "text": "客户信息录入后不再更新，联系人变更也不修改"
+        },
+        {
+          "id": "D",
+          "text": "把客户名单提供给外部机构换取推广资源"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。客户档案应统一规范、及时更新、按权限使用并注意保密，保证销售团队在人员变动或交接时仍能准确了解客户情况。A 项把客户资料存放在个人邮箱，脱离公司管理且存在泄露风险；C 项信息长期不更新，会导致联系和交付出错；D 项擅自向外部提供客户名单，侵犯客户信息权益，也可能违反公司保密要求。",
+      "tags": [
+        "销售助理",
+        "客户资料",
+        "信息保密"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-sales-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "客户来电要求将已提交订单中的 50 件产品增加到 80 件，并将收货地址改到另一城市。销售助理下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "口头答应客户后直接通知仓库按新数量发货，不办理其他手续"
+        },
+        {
+          "id": "B",
+          "text": "仅修改自己电脑上的表格，不通知仓库和财务"
+        },
+        {
+          "id": "C",
+          "text": "确认变更内容和原因，核对库存、价格、交期及已产生的费用，按流程发起订单变更审批，通知仓库、物流、财务等相关方，并取得客户书面确认"
+        },
+        {
+          "id": "D",
+          "text": "直接取消原订单，不做记录，让客户重新下单"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。订单变更会同时影响库存、价格、交期、运费和开票，销售助理应先确认变更内容，核对相关影响，按流程审批并取得客户书面确认，再同步仓库、物流和财务。A 项口头答应直接发货，缺少变更依据，容易发错或产生费用争议；B 项只改个人表格，内部信息不同步；D 项擅自取消原订单且不留记录，会造成订单管理混乱。",
+      "tags": [
+        "销售助理",
+        "订单变更",
+        "跨部门协同"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-sales-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理协助跟进客户回款。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户把货款转到销售助理个人账户，以便尽快确认"
+        },
+        {
+          "id": "B",
+          "text": "客户口头说“已经付了”，销售助理就直接在台账中记为已回款"
+        },
+        {
+          "id": "C",
+          "text": "为完成回款指标，先把未收款项从台账中删除"
+        },
+        {
+          "id": "D",
+          "text": "按合同账期核对订单、发货、开票与回款记录，定期与财务和客户对账；对逾期款项及时提醒销售代表并上报，保留催收和沟通记录"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。回款管理要以合同账期和财务到账为准，销售助理应定期核对发货、开票和回款记录，与客户对账，对逾期款项及时提醒和上报并留存记录。A 项让客户把货款转入个人账户，严重违反资金管理规定；B 项仅凭口头承诺就记为已回款，会导致账实不符；C 项为完成指标删除未收款项，属于弄虚作假。",
+      "tags": [
+        "销售助理",
+        "回款跟进",
+        "对账"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mkt-sales-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-01",
+      "topic": "销售流程与销售礼仪",
+      "prompt": "人员销售的一般流程通常是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "寻找和识别潜在客户→接近客户→需求沟通与产品介绍→处理异议→促成交易→售后服务"
+        },
+        {
+          "id": "B",
+          "text": "产品介绍→寻找潜在客户→促成交易→处理异议→售后服务"
+        },
+        {
+          "id": "C",
+          "text": "寻找潜在客户→促成交易→产品介绍→处理异议→售后服务"
+        },
+        {
+          "id": "D",
+          "text": "处理异议→寻找潜在客户→产品介绍→促成交易→售后服务"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。人员销售通常包括寻找和识别潜在客户、接近客户、需求沟通与产品介绍、处理异议、促成交易和售后服务等环节，A 顺序正确。B 先介绍产品再寻找客户、C 先促成交易再介绍产品、D 从处理异议开始，均不符合销售流程的一般逻辑。",
+      "tags": [
+        "销售流程",
+        "人员销售",
+        "销售环节"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "面对突发设备故障，维修班组没有慌乱，而是______，逐项排查，最终找到了故障原因。填入横线处最恰当的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有条不紊"
+        },
+        {
+          "id": "B",
+          "text": "手忙脚乱"
+        },
+        {
+          "id": "C",
+          "text": "无所适从"
+        },
+        {
+          "id": "D",
+          "text": "半途而废"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。“有条不紊”形容做事有条理、不混乱，与“逐项排查”“最终找到故障原因”的语境相符。B“手忙脚乱”形容慌张而没有条理，C“无所适从”指不知听从哪一个好、不知怎么办，均与“没有慌乱”矛盾；D“半途而废”指事情做到一半就放弃，与“最终找到了故障原因”矛盾。",
+      "tags": [
+        "成语辨析",
+        "语境填空"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mkt-sales-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-02",
+      "topic": "客户开发与需求挖掘",
+      "prompt": "销售人员通过老客户转介绍、行业展会、公开名录和社交平台等途径，寻找可能购买产品的人或组织，这一环节通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "售后服务"
+        },
+        {
+          "id": "B",
+          "text": "客户投诉处理"
+        },
+        {
+          "id": "C",
+          "text": "客户开发（寻找和识别潜在客户）"
+        },
+        {
+          "id": "D",
+          "text": "合同履行管理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。销售人员通过老客户转介绍、行业展会、公开名录、社交平台等途径寻找可能购买产品的人或组织，属于客户开发（寻找和识别潜在客户）。A 售后服务是成交后的安装、维修、回访等；B 客户投诉处理是回应客户不满；D 合同履行管理是围绕已签合同执行交付、付款等事项，均不是寻找潜在客户。",
+      "tags": [
+        "客户开发",
+        "潜在客户",
+        "销售流程"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-02",
+      "topic": "病句与歧义辨析",
+      "prompt": "下列句子中，没有语病的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "通过这次岗位培训，使我掌握了设备巡检的基本流程。"
+        },
+        {
+          "id": "B",
+          "text": "为了防止类似事故不再发生，公司进一步完善了交接班制度。"
+        },
+        {
+          "id": "C",
+          "text": "这份方案既考虑了成本控制，也兼顾了交付周期，得到了评审组的一致认可。"
+        },
+        {
+          "id": "D",
+          "text": "能否严格执行操作规程，是保证生产安全的重要前提。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项结构完整、搭配得当。A 项“通过……使……”连用，导致句子缺少主语，应删去“通过”或“使”；B 项“防止……不再发生”否定不当，应删去“不再”或改为“防止……再次发生”；D 项“能否”包含肯定和否定两方面，与后面“保证生产安全”这一面性表述搭配不当，应删去“能否”或改为“能否严格执行操作规程，是能否保证生产安全的重要前提”。",
+      "tags": [
+        "病句",
+        "成分残缺",
+        "否定不当"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mkt-sales-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-03",
+      "topic": "产品呈现与异议处理",
+      "prompt": "销售人员在介绍产品时，先说明产品的某项特点，再说明它带来的作用和利益，这种产品呈现方法通常概括为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "4P 组合"
+        },
+        {
+          "id": "B",
+          "text": "FAB 法（特点—优势—利益）"
+        },
+        {
+          "id": "C",
+          "text": "SWOT 分析"
+        },
+        {
+          "id": "D",
+          "text": "PDCA 循环"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。FAB 法即特点（Feature）—优势（Advantage）—利益（Benefit），强调先说明产品特点，再说明其优势，最后落到顾客能获得的利益，B 正确。A 4P 组合是产品、价格、渠道、促销；C SWOT 是分析优势、劣势、机会和威胁的工具；D PDCA 是计划、执行、检查、处理的循环管理方法。",
+      "tags": [
+        "产品呈现",
+        "FAB 法",
+        "销售技巧"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "许多人在学习新技能时，习惯先花大量时间搜集资料、比较课程，却迟迟不肯动手练习。事实上，技能的形成离不开反复练习和及时纠错；资料准备得再充分，也不能代替实际动手。因此，与其在准备阶段反复犹豫，不如先完成一个小任务，在实践中发现问题、补齐短板。\n这段文字意在说明（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "搜集资料是学习技能的必要前提"
+        },
+        {
+          "id": "B",
+          "text": "学习技能应重视实践，不宜过度停留在准备阶段"
+        },
+        {
+          "id": "C",
+          "text": "反复练习必然带来技能提升"
+        },
+        {
+          "id": "D",
+          "text": "学习新技能应先做好充分准备"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。文段先指出只准备不动手的现象，再以“事实上”强调练习和纠错不可替代，最后用“因此”落脚到“先完成一个小任务，在实践中发现问题”，主旨是重视实践、不要过度停留在准备阶段。A、D 与文段“资料准备得再充分，也不能代替实际动手”的倾向相反；C 项“必然”表述绝对，且不是文段重点。",
+      "tags": [
+        "主旨概括",
+        "转折",
+        "结论"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mkt-sales-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-04",
+      "topic": "商务谈判准备与策略",
+      "prompt": "在商务谈判前，谈判人员需要确定自己在谈判中能够接受的最低条件，这一最低条件通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "首次报价"
+        },
+        {
+          "id": "B",
+          "text": "期望价格"
+        },
+        {
+          "id": "C",
+          "text": "市场平均价格"
+        },
+        {
+          "id": "D",
+          "text": "保留价格（底线）"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。保留价格（底线）是谈判人员能够接受的最低条件，低于该条件就不应成交，D 正确。A 首次报价通常是谈判开始时报出的价格；B 期望价格是希望达到的理想价格；C 市场平均价格是参考信息，不等于本企业的谈判底线。",
+      "tags": [
+        "商务谈判",
+        "谈判准备",
+        "保留价格"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n根据这段文字，关于新的师徒制，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "新的师徒制已经完全取代了过去由老师傅带徒弟的方式"
+        },
+        {
+          "id": "B",
+          "text": "徒弟只要学到师傅的“拿手活”，就能通过阶段考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认是保证师徒制取得成效的唯一环节"
+        },
+        {
+          "id": "D",
+          "text": "新的师徒制借助技能清单和阶段考核，使经验传承有据可查"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。文段明确指出，新师徒制“配合岗位技能清单和阶段考核”，目的是“让经验传承有据可查”，D 项与原文一致。A 项“完全取代”文中未提，文段只是说“与过去……不同”；B 项与原文相反，文段强调要避免徒弟只学到“拿手活”而对整体流程一知半解；C 项“唯一环节”属于绝对化，文中还提到阶段考核、实操考核等。",
+      "tags": [
+        "细节判断",
+        "偷换概念",
+        "绝对化"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理处理客户订单时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核对产品名称、规格、数量、单价、交期和收货信息，与合同或报价单保持一致"
+        },
+        {
+          "id": "B",
+          "text": "按流程完成订单审批和系统录入，及时将订单信息同步仓库、物流和财务等相关部门"
+        },
+        {
+          "id": "C",
+          "text": "为加快发货，先让仓库发货，订单信息稍后再补录"
+        },
+        {
+          "id": "D",
+          "text": "客户口头说“数量改少一点”，就直接修改系统订单，不确认也不留记录"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。订单处理要做到要素核对准确、审批和录入规范，并及时把订单信息同步到仓库、物流和财务，保证各环节按同一份订单执行。C 项先发货后补录，容易出现错发、漏发和无审批发货；D 项仅凭口头要求就改单且不留记录，后续对账和责任认定都会产生争议。",
+      "tags": [
+        "销售助理",
+        "订单处理",
+        "流程规范"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理负责合同与销售资料管理。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "合同签署前核对双方名称、金额、付款、交付等条款与审批意见是否一致，按权限流转评审"
+        },
+        {
+          "id": "B",
+          "text": "为方便客户，把盖好章的空白合同交给客户自行填写"
+        },
+        {
+          "id": "C",
+          "text": "合同签署后统一编号、登记台账、归档原件，借阅时履行审批和登记手续"
+        },
+        {
+          "id": "D",
+          "text": "对到期或需续签的合同提前提醒销售代表和相关负责人，变更或解除时留存书面文件"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。合同管理要贯穿签署前审核、签署后归档和履行期跟踪：签署前核对关键条款与审批意见，签署后编号登记归档，到期前提醒续签，变更或解除留存书面文件。B 项把盖好章的空白合同交给客户自行填写，合同内容可能被任意添加，风险极大，必须禁止。",
+      "tags": [
+        "销售助理",
+        "合同管理",
+        "合同台账"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理维护客户资料与销售数据。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将客户名单和报价表发给个人朋友，或发到公开群组"
+        },
+        {
+          "id": "B",
+          "text": "按统一模板和权限录入客户信息、跟进记录、订单与回款数据，保持系统与台账一致"
+        },
+        {
+          "id": "C",
+          "text": "对客户联系方式、成交价格等敏感信息限定知悉范围，不擅自复制、外传或用于与工作无关的用途"
+        },
+        {
+          "id": "D",
+          "text": "为方便查找，把客户资料上传到公共网盘且不设置访问权限"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。客户资料和销售数据应统一规范、及时更新、按权限使用，敏感信息限定知悉范围，防止外传。A 项把客户名单和报价发给个人朋友或公开群组，泄露客户信息和公司价格；D 项把客户资料上传到无访问权限控制的公共网盘，任何获得链接的人都可能查看，存在严重泄露风险。",
+      "tags": [
+        "销售助理",
+        "客户信息",
+        "数据安全"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-01",
+      "topic": "销售流程与销售礼仪",
+      "prompt": "关于销售流程与销售礼仪，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "销售流程通常包括寻找客户、接近客户、需求沟通、产品介绍、处理异议、促成交易和售后服务等环节"
+        },
+        {
+          "id": "B",
+          "text": "良好的销售礼仪包括守时、着装得体、尊重客户、使用礼貌用语和注意倾听等"
+        },
+        {
+          "id": "C",
+          "text": "为提高成交率，销售人员可以适度贬低竞争对手并夸大产品功能"
+        },
+        {
+          "id": "D",
+          "text": "销售礼仪只在第一次拜访时重要，签约后就不需要再维护客户关系"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。销售流程通常包括寻找客户、接近客户、需求沟通、产品介绍、处理异议、促成交易和售后服务等环节，A 正确；良好的销售礼仪包括守时、着装得体、尊重客户、使用礼貌用语和注意倾听等，B 正确。C 错误：贬低竞争对手、夸大产品功能违背诚信原则，可能误导客户并带来合规风险；D 错误：销售礼仪和客户关系维护应贯穿始终，签约后仍需做好交付、售后和回访。",
+      "tags": [
+        "销售流程",
+        "销售礼仪",
+        "客户关系"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "关于计算与估算技巧，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "计算 101 × 99 时，可转化为 (100 + 1) × (100 − 1) = 10000 − 1 = 9999。"
+        },
+        {
+          "id": "B",
+          "text": "计算 25 × 32 时，可把 32 拆成 4 × 8，先算 25 × 4 = 100，再乘 8 得 800。"
+        },
+        {
+          "id": "C",
+          "text": "在除法估算中，被除数估大、除数估小，所得的商一定比实际商小。"
+        },
+        {
+          "id": "D",
+          "text": "任何估算都必须把数据四舍五入到整数，否则无法进行估算。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 项利用平方差公式，101 × 99 = (100 + 1)(100 − 1) = 10000 − 1 = 9999，正确；B 项利用 25 × 4 = 100 凑整，25 × 32 = 25 × 4 × 8 = 100 × 8 = 800，正确。C 项错误：被除数估大、除数估小，都会使商变大，所以估算的商应比实际商大，而不是小；D 项错误：估算可根据需要取整十、整百、整千或取中间值，并不限于四舍五入到整数。",
+      "tags": [
+        "平方差",
+        "凑整",
+        "估算方法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-02",
+      "topic": "病句与歧义辨析",
+      "prompt": "关于病句与歧义辨析，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“为了防止此类差错再次发生，部门细化了复核流程”没有语病，“防止……再次发生”的否定对象明确。"
+        },
+        {
+          "id": "B",
+          "text": "“通过开展岗位练兵，使员工的操作技能得到了明显提高”成分完整，没有语病。"
+        },
+        {
+          "id": "C",
+          "text": "“老张通知小刘和小王的师傅参加会议”可以有两种理解，属于歧义句。"
+        },
+        {
+          "id": "D",
+          "text": "“这次事故造成的损失大约在十万元左右”中“大约”与“左右”重复，可删去其一。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 项“防止再次发生”是规范表达，否定的是“再次发生”，不存在否定不当；B 项“通过……使……”连用，造成主语残缺，应删去“通过”或“使”；C 项“小刘和小王的师傅”既可指“小刘”与“小王的师傅”两人，也可指“小刘和小王两人的师傅”，存在歧义；D 项“大约”与“左右”都表示约数，同时使用造成成分赘余，删去其一即可。",
+      "tags": [
+        "病句类型",
+        "歧义",
+        "成分赘余"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-03",
+      "topic": "产品呈现与异议处理",
+      "prompt": "关于产品呈现与异议处理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "产品呈现时应尽可能罗列所有功能和技术参数，信息越多越能打动客户"
+        },
+        {
+          "id": "B",
+          "text": "处理异议时应先倾听和确认，弄清客户的真实顾虑，再有针对性地回应"
+        },
+        {
+          "id": "C",
+          "text": "运用 FAB 法介绍产品，应把产品特点转化为顾客能够感知的利益"
+        },
+        {
+          "id": "D",
+          "text": "客户提出异议说明其不想购买，销售人员应立即结束沟通"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。处理异议时应先倾听和确认，弄清客户的真实顾虑，再有针对性地回应，B 正确；运用 FAB 法介绍产品，应把产品特点转化为顾客能够感知的利益，C 正确。A 错误：产品呈现应以客户需求为中心，突出关键利益，堆砌所有功能和技术参数容易造成信息过载、让客户抓不住重点；D 错误：客户提出异议可能是需要更多信息、证据或保障，是销售沟通的重要机会，不应立即结束沟通。",
+      "tags": [
+        "产品呈现",
+        "FAB 法",
+        "异议处理"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "关于行程、工程与利润问题，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一项工程，甲单独做需 6 天完成，乙单独做需 3 天完成，两人合作需要 9 天完成。"
+        },
+        {
+          "id": "B",
+          "text": "两车同时从相距 240 千米的两地相向而行，速度分别为 50 千米/时和 70 千米/时，2 小时后相遇。"
+        },
+        {
+          "id": "C",
+          "text": "某商品按进价提高 40% 定价，若按定价的八折出售，则售价仍高于进价。"
+        },
+        {
+          "id": "D",
+          "text": "甲、乙两人的速度之比为 3∶4，在相同时间内，甲、乙所走路程之比为 4∶3。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 项，两车速度和为 50 + 70 = 120（千米/时），相遇时间 = 240 ÷ 120 = 2（小时），正确；C 项，设进价为 1，定价为 1.4，八折售价为 1.4 × 0.8 = 1.12，高于进价，正确。A 项错误：合作效率为 1/6 + 1/3 = 1/2，合作需 2 天，不是 9 天；D 项错误：时间相同时，路程与速度成正比，甲、乙所走路程之比应为 3∶4，而不是 4∶3。",
+      "tags": [
+        "工程",
+        "相遇",
+        "利润",
+        "正比例"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "客户通过邮件发来一份采购订单，包含产品名称、规格、数量、单价、交期和收货地址。销售助理负责从接收订单到发货完成的跟进。请回答：（1）主要工作流程有哪些？（至少五点，5 分）（2）订单录入前应重点核对哪些内容？（至少三点，3 分）（3）若客户要求的交期无法满足，应如何处理？（至少两点，2 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①接收并登记客户订单，核对订单要素与报价单、合同是否一致；②核对产品库存、价格、折扣权限、信用和回款条件，确认交期；③按流程完成订单评审或审批并在系统中录入订单；④将订单信息同步仓库、物流、财务等相关部门，跟踪备货、出库和发货；⑤取得物流单号并跟踪运输和签收，及时向客户反馈发货、到货信息；⑥按合同约定跟进开票、对账和回款，订单完成后整理归档。\n（2）①客户名称、收货地址、联系人及电话是否完整准确；②产品名称、规格、数量、单价、折扣、运费和金额是否与报价单或合同一致；③交期、发货方式、特殊包装或随货单据等要求是否明确；④订单是否经客户授权人员确认，折扣或特殊条款是否已履行审批。\n（3）①及时与仓库、采购或生产部门确认可供货时间，评估能否部分先发或分批发货；②如实向客户说明交期情况，提出分批发货、替代规格或调整交期等可选方案，取得客户确认后按订单变更流程处理并留存记录；③同步销售代表和内部相关部门，避免承诺无法兑现。\n评分要点：第（1）问每答出一点得 1 分，本问最高 5 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查销售助理对订单接收、核对、审批录入、跨部门协同和交付跟踪全流程的掌握。订单是后续发货、开票和回款的依据，任何一个要素错误都可能在后续环节放大。常见错误是只把订单转给仓库，不核对价格和审批；或交期无法满足时先答应客户、不按变更流程处理，导致交付纠纷。",
+      "tags": [
+        "销售助理",
+        "订单流程",
+        "交付跟进"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售代表告知销售助理：客户拟采购一批产品，要求在本周内拿到报价单，并希望给予较大折扣；但该折扣超出销售代表的审批权限。请回答：（1）销售助理应如何规范处理这一报价需求？（至少四点，4 分）（2）报价单发出前应核对哪些内容？（至少三点，3 分）（3）报价后客户要求变更配置或数量，应如何处理？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①向销售代表了解客户需求、采购数量、交付要求和期望折扣，确认产品、配置、价格和报价有效期；②核对折扣是否在销售代表权限内，超出权限的按价格审批流程提交上级或相关负责人审批，不先按未批准价格向客户承诺；③在审批完成后制作报价单，按公司模板列明产品、数量、单价、折扣、运费、交期、付款条件和有效期；④发出前复核并由授权人确认，发出后保留审批记录和发送记录。\n（2）①产品名称、规格、配置、数量和价格是否与审批一致；②折扣、含税说明、运费、交期、付款条件和报价有效期是否清晰；③客户名称、报价对象、联系人和报价日期是否准确；④是否注明报价条件及变更需另行确认。\n（3）①确认客户变更的具体内容、原因和时间要求；②重新核对库存、成本、价格、交期和折扣权限，必要时重新履行审批；③更新报价单和客户确认记录，同步销售代表和相关内部部门，避免按旧版本执行。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查销售助理在报价环节的权限意识、流程执行和单证核对能力。报价单是公司对外承诺的重要文件，折扣超权限时必须先审批再报价，不能用“先报出去再说”的方式倒逼审批。常见错误是直接按销售代表要求制作低价报价单、忽略审批记录，或发出前不核对配置、运费和有效期，导致后续合同和订单金额争议。",
+      "tags": [
+        "销售助理",
+        "报价审批",
+        "单证核对"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "某客户合同约定 10 月 20 日前交付 300 件产品。仓库反馈：目前只能先发出 200 件，剩余 100 件预计 10 月 25 日到货。客户来电称，若不能按期交付将追究违约责任。销售助理负责协调。请回答：（1）应立即开展哪些工作？（至少四点，4 分）（2）应如何与客户及内部沟通？（至少三点，3 分）（3）后续应如何改进以减少此类问题？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①核对合同和订单中的交付数量、交付日期、交付方式和违约条款，确认实际发货进度；②与仓库、采购或生产部门核实 200 件库存、剩余 100 件的到货时间和物流时效，评估能否分批发货或加急；③立即向销售代表和相关负责人报告，按权限研究补救方案；④准备订单变更或交付调整的书面说明，必要时按合同与客户协商；⑤记录客户来电内容、内部核实结果和后续处理进展，持续跟踪。\n（2）①先向客户致歉，如实说明当前可交付数量和剩余货物的预计到达时间，不隐瞒、不推诿；②向客户说明正在协调的补救方案，如分批发货、加急补货或调整交付计划，听取客户意见并确认其可接受的方案；③涉及违约责任的，按合同和公司流程由授权人员与客户协商，销售助理不擅自承诺赔偿；④与仓库、物流、财务等内部部门明确时间节点和责任人，及时同步进展。\n（3）①订单评审时核实库存和采购到货时间，对交期风险提前预警；②建立订单交付跟踪表，设置备货、出库、发货和到货节点提醒；③与供应商和仓库明确补货周期及异常反馈机制，保持合理安全库存；④对已发生的延期分析原因，区分销售预测、采购、仓储和物流环节并落实改进；⑤对高风险订单提前与客户约定分批发货或变更条款。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查销售助理在交付延期风险下的核实、协调、沟通和流程改进能力。销售助理虽不直接决定违约责任，但应第一时间核实真实交付能力、报告并推动补救方案，同时把客户诉求和公司意见准确传递。常见错误是向客户作无法兑现的保证、隐瞒库存不足，或擅自答应赔偿；事后改进则要从订单评审、库存预警和节点跟踪入手。",
+      "tags": [
+        "销售助理",
+        "交付延期",
+        "异常协调"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-01",
+      "topic": "销售流程与销售礼仪",
+      "prompt": "某办公设备公司的销售员小陈在行业展会上认识了一家设计公司的行政负责人。对方表示“目前只是随便看看，没有预算”。小陈没有急着报价，而是先约时间上门了解对方会议室数量、设备使用频率和售后要求；第二次拜访时，他提前 10 分钟到达，着装整洁，出示工牌和名片，针对对方关注的“打印成本高、维修响应慢”介绍了计费透明的设备租赁方案和维修响应时效；对方提出“需要再和同事比较”，小陈约定了下次沟通时间，并发送了方案资料。请回答：（1）结合材料说明小陈完成了销售流程中的哪些环节；（2）小陈在销售礼仪和沟通方面有哪些可取之处？（3）如果客户没有当场签约，小陈后续应如何跟进？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）小陈完成的环节包括：寻找和识别潜在客户（在行业展会上认识设计公司行政负责人）；接近客户（约时间上门、提前到达）；需求沟通与需求挖掘（了解会议室数量、设备使用频率和售后要求）；产品呈现（针对打印成本高、维修响应慢介绍计费透明的租赁方案和维修响应时效）；处理异议（客户表示需要和同事比较，小陈未争辩并约定下次沟通）；跟进（发送方案资料、约定下次沟通时间）。售后服务在材料中尚未实际发生，但方案中已涉及服务承诺。（2）可取之处：提前预约、提前到达、着装整洁、出示工牌和名片；先了解需求再推荐，不急于报价；围绕客户痛点介绍方案，信息具体；尊重客户表达，不打断、不贬低竞争对手；对客户“再比较”的顾虑表示理解并约定下一步；表达诚信，不夸大产品功能、不承诺无法兑现的条件。（3）后续跟进：按约定时间联系，频率适度，不骚扰；整理方案要点、报价明细、实施与服务承诺，形成清晰书面材料；了解客户比较的对象和关注点，补充针对性说明、演示或试用；区分使用者、决策者和影响者，分别沟通；确认预算和决策流程，约定明确的下一步动作（演示、试用、参观案例、再次会谈）；记录客户需求和沟通进度，保护客户信息；若客户暂不成交，保持礼貌和适度联系，提供有价值的信息，尊重客户决定，不施压、不夸大承诺。评分要点：第（1）问答出至少四个销售环节并结合材料得 4 分；第（2）问答出至少三点礼仪或沟通优点得 3 分；第（3）问答出至少两点合理跟进做法得 2 分；条理清晰得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查销售流程与销售礼仪。完整的销售流程从寻找和识别潜在客户开始，经过接近、需求沟通、产品呈现、处理异议、促成交易，延伸到售后服务；材料中的小陈没有急于报价，而是先了解需求、再针对痛点介绍方案，并在客户需要比较时约定下一步，体现了以客户为中心的销售流程。销售礼仪贯穿始终，守时、着装、名片、倾听、尊重和不贬低对手都会影响客户信任。没有当场签约并不等于失败，跟进要有节奏、有内容、有明确下一步，同时尊重客户决定。常见错误是把销售等同于“尽快报价和催单”，或认为礼仪只在第一次见面时重要。",
+      "tags": [
+        "销售流程",
+        "销售礼仪",
+        "需求沟通",
+        "客户跟进"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "请解答下列问题，写出必要的计算过程。\n(1) 甲、乙两地相距 180 千米，一辆客车从甲地出发，以 60 千米/时的速度驶向乙地；同时，一辆货车从乙地出发，以 40 千米/时的速度驶向甲地。两车经过多少小时相遇？\n(2) 一项工程，甲队单独做 15 天完成，乙队单独做 10 天完成。两队合作多少天可以完成？\n(3) 某商品进价为 80 元，标价为 120 元，商家按标价的七五折出售。每件商品盈利多少元？利润率是多少？（利润率按“盈利 ÷ 进价”计算）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 两车相向而行，速度和为 60 + 40 = 100（千米/时），相遇时间 = 180 ÷ 100 = 1.8（小时）。\n(2) 把工程总量看作 1，甲队每天完成 1/15，乙队每天完成 1/10，合作效率 = 1/15 + 1/10 = 2/30 + 3/30 = 5/30 = 1/6，合作时间 = 1 ÷ 1/6 = 6（天）。\n(3) 售价 = 120 × 0.75 = 90（元），每件盈利 = 90 − 80 = 10（元），利润率 = 10 ÷ 80 × 100% = 12.5%。\n评分要点：第(1)问答出速度和 100 千米/时、1.8 小时，得 2 分；第(2)问答出效率和 1/6、6 天，得 3 分（列式 2 分、结果 1 分）；第(3)问答出售价 90 元、盈利 10 元、利润率 12.5%，得 3 分（每项 1 分）。意思相近即可。",
+      "explanation": "本题考查行程、工程、利润三类基本数量关系。相遇问题用“路程和 ÷ 速度和”；工程问题把总量设为 1，合作效率等于各队效率之和；利润问题要先根据折扣算出实际售价，再用“售价 − 进价”得盈利，并注意利润率以进价为基数。",
+      "tags": [
+        "相遇问题",
+        "工程问题",
+        "利润问题"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "某公司市场部周一下午召开季度推广复盘会，会上形成以下信息：上季度线上活动带来新增客户 1200 名，但复购率低于预期；与会人员认为主要原因是活动结束后的跟进不及时；会议决定由运营组在两周内制定客户回访方案，由设计组在本周五前更新活动落地页，下次例会由运营组汇报进展。\n请根据以上信息拟写一份会议纪要（200 字左右），并说明会议纪要应具备的基本要素。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n示例会议纪要：\n市场部季度推广复盘会会议纪要\n时间：周一下午（具体日期可按实际补充）；地点：市场部会议室（材料未给出，可按实际填写）；主持人：市场部负责人（可按实际填写）；参会人员：市场部及相关人员（可按实际填写）。\n一、会议情况：上季度线上活动带来新增客户 1200 名，但复购率低于预期，主要原因是活动结束后跟进不及时。\n二、议定事项：1. 运营组在两周内制定客户回访方案；2. 设计组在本周五前更新活动落地页；3. 下次例会由运营组汇报进展。\n三、责任分工：运营组负责回访方案及进展汇报，设计组负责落地页更新，各组按时限完成。\n基本要素：会议时间、地点、主持人或参会人员、会议议题或基本情况、议定事项、责任人与完成时限等（可按单位格式适当增减）。\n评分要点：拟写部分 6 分：写清会议背景或议题得 1 分；完整写出三项议定事项得 3 分（每项 1 分）；明确责任组和完成时限得 1 分；格式、语言简洁准确得 1 分。要素说明部分 4 分：答出时间地点、参会人员、议定事项、责任人与时限等至少四项得 4 分。意思相近即可，日期、地点未给出的可合理略写或按实际补充。",
+      "explanation": "本题考查会议纪要与职场应用文写作。会议纪要属于记载性文书，重点是把会议基本情况、议定事项、责任分工和完成时限写清楚，语言应简明、准确、可执行。拟写时要从材料中提取“问题—原因—决定—责任—时限”五类信息，不加入材料未涉及的内容；日期、地点等材料未给出的要素，可合理略写或按实际补充，不能编造具体事实。",
+      "tags": [
+        "会议纪要",
+        "应用文",
+        "职场表达"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-career-sales-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-career-sales-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-career-sales-03",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-career-sales-04",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-career-sales-05",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-career-sales-06",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mkt-sales-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-career-lang-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mkt-sales-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-career-lang-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mkt-sales-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-career-lang-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mkt-sales-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-career-lang-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-career-sales-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-career-sales-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-career-sales-15",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-mkt-sales-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-career-quant-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-career-lang-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-mkt-sales-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-career-quant-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-career-sales-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①接收并登记客户订单，核对订单要素与报价单、合同是否一致；②核对产品库存、价格、折扣权限、信用和回款条件，确认交期；③按流程完成订单评审或审批并在系统中录入订单；④将订单信息同步仓库、物流、财务等相关部门，跟踪备货、出库和发货；⑤取得物流单号并跟踪运输和签收，及时向客户反馈发货、到货信息；⑥按合同约定跟进开票、对账和回款，订单完成后整理归档。\n（2）①客户名称、收货地址、联系人及电话是否完整准确；②产品名称、规格、数量、单价、折扣、运费和金额是否与报价单或合同一致；③交期、发货方式、特殊包装或随货单据等要求是否明确；④订单是否经客户授权人员确认，折扣或特殊条款是否已履行审批。\n（3）①及时与仓库、采购或生产部门确认可供货时间，评估能否部分先发或分批发货；②如实向客户说明交期情况，提出分批发货、替代规格或调整交期等可选方案，取得客户确认后按订单变更流程处理并留存记录；③同步销售代表和内部相关部门，避免承诺无法兑现。\n评分要点：第（1）问每答出一点得 1 分，本问最高 5 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-career-sales-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①向销售代表了解客户需求、采购数量、交付要求和期望折扣，确认产品、配置、价格和报价有效期；②核对折扣是否在销售代表权限内，超出权限的按价格审批流程提交上级或相关负责人审批，不先按未批准价格向客户承诺；③在审批完成后制作报价单，按公司模板列明产品、数量、单价、折扣、运费、交期、付款条件和有效期；④发出前复核并由授权人确认，发出后保留审批记录和发送记录。\n（2）①产品名称、规格、配置、数量和价格是否与审批一致；②折扣、含税说明、运费、交期、付款条件和报价有效期是否清晰；③客户名称、报价对象、联系人和报价日期是否准确；④是否注明报价条件及变更需另行确认。\n（3）①确认客户变更的具体内容、原因和时间要求；②重新核对库存、成本、价格、交期和折扣权限，必要时重新履行审批；③更新报价单和客户确认记录，同步销售代表和相关内部部门，避免按旧版本执行。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-career-sales-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①核对合同和订单中的交付数量、交付日期、交付方式和违约条款，确认实际发货进度；②与仓库、采购或生产部门核实 200 件库存、剩余 100 件的到货时间和物流时效，评估能否分批发货或加急；③立即向销售代表和相关负责人报告，按权限研究补救方案；④准备订单变更或交付调整的书面说明，必要时按合同与客户协商；⑤记录客户来电内容、内部核实结果和后续处理进展，持续跟踪。\n（2）①先向客户致歉，如实说明当前可交付数量和剩余货物的预计到达时间，不隐瞒、不推诿；②向客户说明正在协调的补救方案，如分批发货、加急补货或调整交付计划，听取客户意见并确认其可接受的方案；③涉及违约责任的，按合同和公司流程由授权人员与客户协商，销售助理不擅自承诺赔偿；④与仓库、物流、财务等内部部门明确时间节点和责任人，及时同步进展。\n（3）①订单评审时核实库存和采购到货时间，对交期风险提前预警；②建立订单交付跟踪表，设置备货、出库、发货和到货节点提醒；③与供应商和仓库明确补货周期及异常反馈机制，保持合理安全库存；④对已发生的延期分析原因，区分销售预测、采购、仓储和物流环节并落实改进；⑤对高风险订单提前与客户约定分批发货或变更条款。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-mkt-sales-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）小陈完成的环节包括：寻找和识别潜在客户（在行业展会上认识设计公司行政负责人）；接近客户（约时间上门、提前到达）；需求沟通与需求挖掘（了解会议室数量、设备使用频率和售后要求）；产品呈现（针对打印成本高、维修响应慢介绍计费透明的租赁方案和维修响应时效）；处理异议（客户表示需要和同事比较，小陈未争辩并约定下次沟通）；跟进（发送方案资料、约定下次沟通时间）。售后服务在材料中尚未实际发生，但方案中已涉及服务承诺。（2）可取之处：提前预约、提前到达、着装整洁、出示工牌和名片；先了解需求再推荐，不急于报价；围绕客户痛点介绍方案，信息具体；尊重客户表达，不打断、不贬低竞争对手；对客户“再比较”的顾虑表示理解并约定下一步；表达诚信，不夸大产品功能、不承诺无法兑现的条件。（3）后续跟进：按约定时间联系，频率适度，不骚扰；整理方案要点、报价明细、实施与服务承诺，形成清晰书面材料；了解客户比较的对象和关注点，补充针对性说明、演示或试用；区分使用者、决策者和影响者，分别沟通；确认预算和决策流程，约定明确的下一步动作（演示、试用、参观案例、再次会谈）；记录客户需求和沟通进度，保护客户信息；若客户暂不成交，保持礼貌和适度联系，提供有价值的信息，尊重客户决定，不施压、不夸大承诺。评分要点：第（1）问答出至少四个销售环节并结合材料得 4 分；第（2）问答出至少三点礼仪或沟通优点得 3 分；第（3）问答出至少两点合理跟进做法得 2 分；条理清晰得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-career-quant-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 两车相向而行，速度和为 60 + 40 = 100（千米/时），相遇时间 = 180 ÷ 100 = 1.8（小时）。\n(2) 把工程总量看作 1，甲队每天完成 1/15，乙队每天完成 1/10，合作效率 = 1/15 + 1/10 = 2/30 + 3/30 = 5/30 = 1/6，合作时间 = 1 ÷ 1/6 = 6（天）。\n(3) 售价 = 120 × 0.75 = 90（元），每件盈利 = 90 − 80 = 10（元），利润率 = 10 ÷ 80 × 100% = 12.5%。\n评分要点：第(1)问答出速度和 100 千米/时、1.8 小时，得 2 分；第(2)问答出效率和 1/6、6 天，得 3 分（列式 2 分、结果 1 分）；第(3)问答出售价 90 元、盈利 10 元、利润率 12.5%，得 3 分（每项 1 分）。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-career-lang-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n示例会议纪要：\n市场部季度推广复盘会会议纪要\n时间：周一下午（具体日期可按实际补充）；地点：市场部会议室（材料未给出，可按实际填写）；主持人：市场部负责人（可按实际填写）；参会人员：市场部及相关人员（可按实际填写）。\n一、会议情况：上季度线上活动带来新增客户 1200 名，但复购率低于预期，主要原因是活动结束后跟进不及时。\n二、议定事项：1. 运营组在两周内制定客户回访方案；2. 设计组在本周五前更新活动落地页；3. 下次例会由运营组汇报进展。\n三、责任分工：运营组负责回访方案及进展汇报，设计组负责落地页更新，各组按时限完成。\n基本要素：会议时间、地点、主持人或参会人员、会议议题或基本情况、议定事项、责任人与完成时限等（可按单位格式适当增减）。\n评分要点：拟写部分 6 分：写清会议背景或议题得 1 分；完整写出三项议定事项得 3 分（每项 1 分）；明确责任组和完成时限得 1 分；格式、语言简洁准确得 1 分。要素说明部分 4 分：答出时间地点、参会人员、议定事项、责任人与时限等至少四项得 4 分。意思相近即可，日期、地点未给出的可合理略写或按实际补充。"
+    }
+  ]
+}

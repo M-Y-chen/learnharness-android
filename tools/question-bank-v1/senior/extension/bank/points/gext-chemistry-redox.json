@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-redox",
+  "topic": "氧化还原反应",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-redox-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列化学反应中，一定有电子转移的是（　　）",
+      "options": [
+        {"id": "A", "text": "$\\mathrm{CaO} + \\mathrm{H_2O} = \\mathrm{Ca(OH)_2}$"},
+        {"id": "B", "text": "$2\\mathrm{Na} + 2\\mathrm{H_2O} = 2\\mathrm{NaOH} + \\mathrm{H_2}\\uparrow$"},
+        {"id": "C", "text": "$\\mathrm{NaOH} + \\mathrm{HCl} = \\mathrm{NaCl} + \\mathrm{H_2O}$"},
+        {"id": "D", "text": "$\\mathrm{CaCO_3} \\xrightarrow{\\Delta} \\mathrm{CaO} + \\mathrm{CO_2}\\uparrow$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。判断化学反应中是否有电子转移，可看反应前后元素化合价是否发生变化。B 项中 Na 由 0 价升高到 +1 价，H 由 +1 价降低到 0 价，有电子转移（属于氧化还原反应），B 正确。A 项中各元素化合价均未变化；C 项为酸碱中和反应，各元素化合价均未变化；D 项为碳酸钙受热分解，Ca、C、O 的化合价均未变化，三者均没有电子转移，不属于氧化还原反应。",
+      "tags": ["氧化还原反应", "化合价", "反应类型判断"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-redox-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "实验室常用高锰酸钾与浓盐酸反应制取氯气，反应的化学方程式为 $2\\mathrm{KMnO_4} + 16\\mathrm{HCl}(\\text{浓}) = 2\\mathrm{KCl} + 2\\mathrm{MnCl_2} + 5\\mathrm{Cl_2}\\uparrow + 8\\mathrm{H_2O}$。下列关于该反应的说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "$\\mathrm{KMnO_4}$ 是氧化剂，每生成 1 mol $\\mathrm{Cl_2}$ 转移 2 mol 电子"},
+        {"id": "B", "text": "浓盐酸在反应中只作还原剂"},
+        {"id": "C", "text": "每消耗 1 mol $\\mathrm{KMnO_4}$，转移 10 mol 电子"},
+        {"id": "D", "text": "被氧化的 $\\mathrm{HCl}$ 与未被氧化的 $\\mathrm{HCl}$ 的物质的量之比为 1:1"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。反应中 Mn 由 +7 价降低到 +2 价，$\\mathrm{KMnO_4}$ 是氧化剂；Cl 由 -1 价升高到 0 价，生成 1 mol $\\mathrm{Cl_2}$ 时有 2 mol $\\mathrm{Cl^-}$ 各失去 1 mol 电子，共转移 2 mol 电子，A 正确。16 mol HCl 中，有 10 mol 被氧化为 5 mol $\\mathrm{Cl_2}$，另外 6 mol 中的氯元素进入 KCl 和 $\\mathrm{MnCl_2}$，起酸的作用，故浓盐酸既作还原剂又作酸，B 错误。每消耗 1 mol $\\mathrm{KMnO_4}$，Mn 得到 5 mol 电子，转移 5 mol 电子，C 错误。被氧化的 HCl 为 10 mol，未被氧化的 HCl 为 6 mol，二者之比为 5:3，D 错误。",
+      "tags": ["氧化还原反应", "氧化剂与还原剂", "电子转移", "高锰酸钾制氯气"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-redox-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "铜与浓硝酸反应的化学方程式可表示为：$\\mathrm{Cu} + \\mathrm{HNO_3}(\\text{浓}) = \\mathrm{Cu(NO_3)_2} + \\mathrm{NO_2}\\uparrow + \\mathrm{H_2O}$（未配平）。请回答：\n(1) 配平上述化学方程式，并用文字说明双线桥法中电子转移的方向和数目（指出化合价变化的元素、得失电子数及配平后转移的电子总数）。\n(2) 指出该反应的氧化剂和还原剂，以及被氧化和被还原的元素。\n(3) 3.2 g Cu 与足量浓硝酸充分反应，计算：① 转移电子的物质的量；② 标准状况下生成 $\\mathrm{NO_2}$ 的体积。\n(4) 若将 3.2 g Cu 与足量稀硝酸反应（还原产物为 NO），转移电子的物质的量是多少？与(3)比较可得什么结论？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 配平后的化学方程式：$\\mathrm{Cu} + 4\\mathrm{HNO_3}(\\text{浓}) = \\mathrm{Cu(NO_3)_2} + 2\\mathrm{NO_2}\\uparrow + 2\\mathrm{H_2O}$。双线桥：一条线由 Cu 指向 $\\mathrm{Cu(NO_3)_2}$ 中的 Cu，标明 Cu 由 0 价升高到 +2 价，失去 2 个电子；另一条线由 $\\mathrm{HNO_3}$ 指向 $\\mathrm{NO_2}$，标明 N 由 +5 价降低到 +4 价，得到 1 个电子（2 mol $\\mathrm{NO_2}$ 共得到 2 mol 电子）。配平后每消耗 1 mol Cu 转移 2 mol 电子。\n(2) 氧化剂是浓硝酸（$\\mathrm{HNO_3}$），还原剂是 Cu；Cu 元素被氧化，N 元素被还原。\n(3) $n(\\mathrm{Cu}) = 3.2\\ \\mathrm{g} \\div 64\\ \\mathrm{g/mol} = 0.050\\ \\mathrm{mol}$。① 每个 Cu 由 0 价升高到 +2 价，失去 2 个电子，故转移电子 $0.050\\ \\mathrm{mol} \\times 2 = 0.10\\ \\mathrm{mol}$。② 由方程式可知 1 mol Cu 生成 2 mol $\\mathrm{NO_2}$，故生成 $\\mathrm{NO_2}$ 为 $0.050 \\times 2 = 0.10\\ \\mathrm{mol}$，标准状况下体积 $V = 0.10\\ \\mathrm{mol} \\times 22.4\\ \\mathrm{L/mol} = 2.24\\ \\mathrm{L}$。\n(4) 转移电子的物质的量仍为 0.10 mol。因为 Cu 与稀硝酸反应时仍由 0 价升高到 +2 价生成 $\\mathrm{Cu(NO_3)_2}$，0.050 mol Cu 失去的电子仍为 0.10 mol；硝酸被还原为 NO 时 N 由 +5 价降到 +2 价，每生成 1 mol NO 得到 3 mol 电子，电子守恒仍成立。这说明一定量 Cu 完全反应生成 $\\mathrm{Cu^{2+}}$ 时失去的电子数由 Cu 的物质的量决定，与硝酸被还原为 $\\mathrm{NO_2}$ 还是 NO 无关。\n评分要点：共 12 分。\n① 正确配平化学方程式（2 分：系数 1、4、1、2、2 全部正确 1 分，条件“(浓)”及气体符号正确 1 分）；正确说明双线桥中 Cu 由 0 价升到 +2 价、失去 2e−，N 由 +5 价降到 +4 价、得到 e−，并得出 1 mol Cu 转移 2 mol 电子（2 分，化合价变化与电子数各 1 分）。\n② 正确指出氧化剂为浓硝酸、还原剂为 Cu（1 分）；被氧化元素为 Cu、被还原元素为 N（1 分）。\n③ 正确算出 $n(\\mathrm{Cu}) = 0.050$ mol（1 分）；转移电子 0.10 mol（1 分）；$\\mathrm{NO_2}$ 为 0.10 mol（1 分）；标准状况下体积为 2.24 L（1 分）。\n④ 答出转移电子仍为 0.10 mol（1 分），并说明 Cu 仍生成 +2 价、失电子数不变（1 分）。\n等价表述同样给分；第(1)问双线桥用文字准确说明即可，不要求画出标准箭头图形。若(3)中 $\\mathrm{NO_2}$ 物质的量错误但体积的计算方法与单位正确，仅给体积的方法分。",
+      "explanation": "思路：先标化合价，Cu 由 0 价升到 +2 价，失 2e−；HNO3 中 N 由 +5 价降到 +4 价，得 e−。由电子守恒配平：1 mol Cu 失 2 mol e−，需 2 mol HNO3 被还原为 NO2，另有 2 mol HNO3 起酸性作用生成 Cu(NO3)2，故系数为 1、4、1、2、2。计算时由 $n = m/M$ 求 Cu 的物质的量，再按“Cu～2e−～2NO2”关系求解。易错点：把氧化剂和还原剂判断反了；配平时漏掉起酸性作用的 HNO3；计算转移电子时漏乘 2；把 3.2 g Cu 的物质的量误算为 0.32 mol；第(4)问误认为稀硝酸得到电子少、转移电子数减小。",
+      "tags": ["氧化还原反应", "硝酸与铜", "双线桥", "电子守恒", "化学方程式配平"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-redox-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于氧化还原反应的说法正确的是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "物质所含元素化合价升高的反应是还原反应"},
+        {"id": "B", "text": "氧化还原反应中，氧化剂得到电子，化合价降低，被还原"},
+        {"id": "C", "text": "氧化还原反应中，氧化剂和还原剂可以是同一种物质"},
+        {"id": "D", "text": "某元素由化合态变为游离态时，该元素一定被还原"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：BC。A 项元素化合价升高的反应是氧化反应，不是还原反应，A 错误。B 项氧化剂得到电子、化合价降低、被还原，B 正确。C 项如 $\\mathrm{Cl_2} + 2\\mathrm{NaOH} = \\mathrm{NaCl} + \\mathrm{NaClO} + \\mathrm{H_2O}$ 中，$\\mathrm{Cl_2}$ 既是氧化剂又是还原剂，C 正确。D 项元素由化合态变为游离态时，可能被氧化也可能被还原，如 $2\\mathrm{Cl^-} \\rightarrow \\mathrm{Cl_2} + 2\\mathrm{e^-}$ 中氯元素被氧化，$\\mathrm{Cu^{2+}} + 2\\mathrm{e^-} = \\mathrm{Cu}$ 中铜元素被还原，不能一概而论，D 错误。",
+      "tags": ["氧化还原反应", "基本概念", "氧化剂与还原剂", "歧化反应"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-redox-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "工业上可用硫与热的 NaOH 溶液反应处理含硫尾气：$3\\mathrm{S} + 6\\mathrm{NaOH} \\xrightarrow{\\Delta} 2\\mathrm{Na_2S} + \\mathrm{Na_2SO_3} + 3\\mathrm{H_2O}$。下列关于该反应的说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "反应中 S 只作氧化剂"},
+        {"id": "B", "text": "每生成 1 mol $\\mathrm{Na_2SO_3}$，转移电子的物质的量为 2 mol"},
+        {"id": "C", "text": "$\\mathrm{Na_2S}$ 是氧化产物"},
+        {"id": "D", "text": "该反应中氧化剂与还原剂的物质的量之比为 2:1"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。反应中硫元素发生歧化：3 mol S 中，2 mol S 由 0 价降低到 -2 价生成 $\\mathrm{Na_2S}$，共得到 4 mol 电子，被还原，S 作氧化剂；1 mol S 由 0 价升高到 +4 价生成 $\\mathrm{Na_2SO_3}$，失去 4 mol 电子，被氧化，S 作还原剂。故氧化剂与还原剂的物质的量之比为 2:1，D 正确。S 既作氧化剂又作还原剂，A 错误；每生成 1 mol $\\mathrm{Na_2SO_3}$，转移电子 4 mol，B 错误；$\\mathrm{Na_2S}$ 中硫元素化合价降低，是还原产物，C 错误。",
+      "tags": ["氧化还原反应", "歧化反应", "电子转移", "硫与氢氧化钠"],
+      "source": "原创"
+    }
+  ]
+}

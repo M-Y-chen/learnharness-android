@@ -1,0 +1,2062 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-elec-tech-b",
+  "title": "电气技术员岗位笔试模拟卷（B卷）",
+  "jobId": "job-elec-tech",
+  "jobTitle": "电气技术员",
+  "familyId": "fam-electrical",
+  "familyTitle": "电子电气与自动化",
+  "directionId": "elec",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "电气技术员在巡检时用钳形电流表测得某台 380 V 三相异步电动机的线电流为 22 A，功率因数约为 0.86。该电动机输入的有功功率约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "7.2 kW"
+        },
+        {
+          "id": "B",
+          "text": "12.5 kW"
+        },
+        {
+          "id": "C",
+          "text": "14.5 kW"
+        },
+        {
+          "id": "D",
+          "text": "16.8 kW"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。三相对称负载输入的有功功率按 `P = √3 × U × I × cosφ = 1.732 × 380 × 22 × 0.86 ≈ 12.5 kW` 计算。A 项漏乘 √3（或误用相电压 220 V），相当于按单相计算；C 项漏乘功率因数，得约 14.5 kW；D 项误把功率因数作除数，得约 16.8 kW。",
+      "tags": [
+        "电气技术员",
+        "有功功率",
+        "巡检",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "一台新安装的 7.5 kW 水泵电动机首次空载试车，按下启动按钮后接触器吸合，但电动机不转，只发出明显“嗡嗡”声。电气技术员应首先采取的措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续通电观察几分钟，看能否自行启动"
+        },
+        {
+          "id": "B",
+          "text": "立即把热继电器整定值调大，防止跳闸"
+        },
+        {
+          "id": "C",
+          "text": "立即按下停止按钮并切断电源，挂“禁止合闸”牌，检查是否缺相、接线错误或机械卡阻，排除后再试车"
+        },
+        {
+          "id": "D",
+          "text": "更换额定电流更大的接触器后再次启动"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。电动机不转且有“嗡嗡”声常见于缺相、接线错误、绕组异常或机械卡阻，长时间堵转会迅速过热烧毁绕组，应先停机断电、挂牌，查明原因并排除后再试车。A 项继续通电会扩大故障；B 项调大热继电器整定值会掩盖故障并失去过载保护；D 项未查明原因就更换接触器既无效又可能扩大故障范围。",
+      "tags": [
+        "电气技术员",
+        "试车异常",
+        "故障处置"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "安装现场需为一台额定功率 4 kW、额定电压 380 V 的三相电阻炉选配供电支路，电阻炉按纯电阻负载（功率因数取 1）计算。其额定电流约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "约 3.5 A"
+        },
+        {
+          "id": "B",
+          "text": "约 10.5 A"
+        },
+        {
+          "id": "C",
+          "text": "约 7.1 A"
+        },
+        {
+          "id": "D",
+          "text": "约 6.1 A"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。三相电阻炉功率因数取 1，`I = P/(√3 × U × cosφ) = 4000/(1.732 × 380 × 1) ≈ 6.1 A`。B 项误用单相公式 `I = P/U`，得约 10.5 A；C 项误取了功率因数 0.85，得约 7.1 A；A 项数值偏小，不符合三相功率与电流关系。",
+      "tags": [
+        "电气技术员",
+        "负荷计算",
+        "支路选配"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "电气技术员完成一台新装动力配电柜的接线，准备首次送电。送电前，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核对电源电压与相序，复测绝缘电阻，检查接线紧固、保护整定、临时接地拆除及柜内无遗留工具，确认无人作业后按程序送电"
+        },
+        {
+          "id": "B",
+          "text": "直接合上总开关，听声音和看指示灯判断是否正常，有问题再查"
+        },
+        {
+          "id": "C",
+          "text": "先送电，再打开柜门测量绝缘电阻和检查端子"
+        },
+        {
+          "id": "D",
+          "text": "为节省时间，只检查指示灯回路，主回路送电后再逐项核对"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。首次送电前必须完成电压、相序、绝缘、接线、保护整定、临时接地与工器具清点以及人员撤离等确认，并按程序送电，才能把短路、触电和设备损坏风险降到最低。B 项“先合闸再查”属于盲目送电；C 项送电后打开柜门测绝缘既危险又无效，绝缘测量必须在停电状态下进行；D 项只查指示回路无法发现主回路接线和保护问题。",
+      "tags": [
+        "电气技术员",
+        "送电检查",
+        "安全规程"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "某输送机由变频器驱动，电动机铭牌额定频率为 50 Hz、额定转速为 1440 r/min。工艺人员要求把上限频率提高到 60 Hz 以提高速度，电气技术员的做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接改为 60 Hz，频率越高电动机转矩越大，不会有问题"
+        },
+        {
+          "id": "B",
+          "text": "先核对电动机和输送机允许的最高转速及负载特性，说明超过额定频率后进入恒功率弱磁区、转矩能力下降，经工艺和设备负责人确认并采取限速、超速保护等措施后再调整"
+        },
+        {
+          "id": "C",
+          "text": "只要电流不超过额定值，就可以长期在 60 Hz 运行"
+        },
+        {
+          "id": "D",
+          "text": "把热继电器整定值调大后即可长期超频运行"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。超过额定频率运行时电动机进入弱磁恒功率区，转矩能力下降，同时轴承、联轴器和输送机机械部件可能超速，必须先核对允许最高转速和负载特性，经确认并采取限速、超速保护等措施后再调整。A 项“频率越高转矩越大”与弱磁区规律相反；C 项电流不超不代表机械允许超速，弱磁后带载能力也可能不足；D 项热继电器整定与超频无关，调大反而失去过载保护。",
+      "tags": [
+        "电气技术员",
+        "变频器",
+        "调速边界"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "某工位由 PLC 控制，接近开关检测工件到位后启动下一动作。最近该工位偶尔出现“未到位却提前动作”。电气技术员现场检查发现传感器支架轻微松动、检测面有铁屑，PLC 输入指示灯随支架晃动时亮时灭。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在 PLC 程序中把该输入信号强制为常通，先保证生产"
+        },
+        {
+          "id": "B",
+          "text": "短接接近开关信号线，让 PLC 一直收到到位信号"
+        },
+        {
+          "id": "C",
+          "text": "停机并停电挂牌后紧固支架、清理铁屑，调整检测距离并复紧，确认信号稳定、联锁有效后再恢复运行"
+        },
+        {
+          "id": "D",
+          "text": "提高设备运行速度，减少信号抖动的影响"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。信号时有时无的直接原因是支架松动、检测面污染和检测距离变化，应在停机停电挂牌后紧固、清洁、调整并验证信号稳定，再恢复运行。A、B 项强制或短接输入信号会绕过到位联锁，使设备在工件未到位时动作，可能造成撞机或人身伤害；D 项提高速度会加剧振动和信号抖动，扩大风险。",
+      "tags": [
+        "电气技术员",
+        "PLC基础",
+        "传感器",
+        "异常处置"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-circuit-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-circuit-03",
+      "topic": "磁路与变压器基础",
+      "prompt": "某单相变压器一次绕组匝数为 1000 匝，二次绕组匝数为 200 匝。一次侧接 220 V 交流电压，忽略漏磁和损耗，则二次侧输出电压为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "44 V"
+        },
+        {
+          "id": "B",
+          "text": "110 V"
+        },
+        {
+          "id": "C",
+          "text": "22 V"
+        },
+        {
+          "id": "D",
+          "text": "1100 V"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。忽略漏磁和损耗时，变压器电压比等于匝数比，即 U1 / U2 = N1 / N2，所以 U2 = U1 × N2 / N1 = 220 V × 200 / 1000 = 44 V。B 项 110 V 是把匝数比误当成 2∶1 折算的结果；C 项 22 V 相当于按 10∶1 折算；D 项 1100 V 是把匝数比颠倒（220 × 1000 / 200）造成的错误。",
+      "tags": [
+        "变压器",
+        "变比",
+        "匝数",
+        "电压计算"
+      ],
+      "source": "原创",
+      "courseId": "elec-circuit",
+      "courseTitle": "电工电子技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-03",
+      "topic": "常用低压电器与电气识图",
+      "prompt": "某控制电路中，交流接触器线圈的额定电压为 AC 220 V。关于其使用，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "线圈两端应施加额定电压，不能把额定电压为 AC 220 V 的线圈直接接到 AC 380 V 电源上"
+        },
+        {
+          "id": "B",
+          "text": "交流接触器可以直接切断主电路的短路电流"
+        },
+        {
+          "id": "C",
+          "text": "接触器的主触头流过的是小电流，线圈中流过的是大电流"
+        },
+        {
+          "id": "D",
+          "text": "接触器线圈失电后，其主触头仍保持闭合"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。接触器线圈必须施加额定电压，额定电压为 AC 220 V 的线圈若直接接到 AC 380 V 电源上，会因过压而发热甚至烧坏。B 错误：交流接触器能频繁通断较大负载电流，但不能切断短路电流，短路保护应由熔断器或断路器承担；C 错误：接触器利用线圈的小电流控制主触头通断大电流，二者说反了；D 错误：线圈失电后电磁吸力消失，主触头在弹簧作用下断开。",
+      "tags": [
+        "交流接触器",
+        "线圈电压",
+        "主触头",
+        "低压电器"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-plc-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-plc-03",
+      "topic": "定时器与计数器",
+      "prompt": "某 PLC 定时器的时间基准（分辨率）为 100 ms，设定值为 50。若定时器当前已累计 30 个时基脉冲，则已延时时间和剩余时间分别为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "已延时 3 s、剩余 2 s"
+        },
+        {
+          "id": "B",
+          "text": "已延时 30 s、剩余 20 s"
+        },
+        {
+          "id": "C",
+          "text": "已延时 3 s、剩余 5 s"
+        },
+        {
+          "id": "D",
+          "text": "已延时 0.3 s、剩余 0.2 s"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。每个时基脉冲为 100 ms = 0.1 s，已累计 30 个脉冲，已延时 30 × 0.1 s = 3 s；设定值 50 对应的总定时时间为 50 × 0.1 s = 5 s，剩余时间为 5 s − 3 s = 2 s。B 项把时基误当作 1 s；C 项把剩余时间误当成总定时时间；D 项把时基误当作 10 ms，均不正确。",
+      "tags": [
+        "定时器",
+        "时基",
+        "定时计算"
+      ],
+      "source": "原创",
+      "courseId": "elec-plc",
+      "courseTitle": "PLC应用技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-circuit-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-circuit-04",
+      "topic": "二极管与三极管基础",
+      "prompt": "某硅二极管正向导通时两端电压约为 0.7 V，正向工作电流为 10 mA。现用 5 V 直流电源经一个限流电阻给该二极管正向供电，忽略电源内阻和导线电阻，则限流电阻的阻值约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 Ω"
+        },
+        {
+          "id": "B",
+          "text": "500 Ω"
+        },
+        {
+          "id": "C",
+          "text": "430 Ω"
+        },
+        {
+          "id": "D",
+          "text": "570 Ω"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。二极管与限流电阻串联，电阻两端电压 U_R = 5 V − 0.7 V = 4.3 V，回路电流为 10 mA = 0.01 A，所以 R = U_R / I = 4.3 V ÷ 0.01 A = 430 Ω。A 项误用二极管压降 0.7 V 计算（0.7 ÷ 0.01 = 70 Ω）；B 项忽略二极管压降（5 ÷ 0.01 = 500 Ω）；D 项把压降与电源电压相加（5.7 ÷ 0.01 = 570 Ω），均不正确。",
+      "tags": [
+        "二极管",
+        "正向导通",
+        "限流电阻",
+        "欧姆定律"
+      ],
+      "source": "原创",
+      "courseId": "elec-circuit",
+      "courseTitle": "电工电子技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-04",
+      "topic": "电动机正反转与顺序控制",
+      "prompt": "某三相异步电动机正反转控制线路采用按钮与接触器双重互锁。电动机正转运行中，操作人员未先按停止按钮，直接按下反转启动按钮，正常情况下将出现（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "正转接触器保持吸合，反转接触器同时吸合，电动机继续正转"
+        },
+        {
+          "id": "B",
+          "text": "正转接触器不释放，反转接触器不能吸合，电路无任何变化"
+        },
+        {
+          "id": "C",
+          "text": "正转接触器先释放，反转接触器随后吸合，电动机由正转切换为反转"
+        },
+        {
+          "id": "D",
+          "text": "两个接触器同时吸合，造成电源相间短路"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。复合按钮的常闭触点先断开正转接触器线圈回路，使 KM1 释放；按钮的常开触点随后闭合，在 KM1 常闭互锁触点恢复闭合后接通反转接触器 KM2 线圈，KM2 吸合、电动机反转，因此 C 正确。A、D 描述的是互锁失效时两个接触器同时吸合的危险情形；B 错误：虽然接触器互锁先切断了正转回路，但反转按钮动作后反转回路仍能接通，电动机可以换向。",
+      "tags": [
+        "双重互锁",
+        "正反转控制",
+        "复合按钮",
+        "换向"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-plc-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-plc-04",
+      "topic": "顺序控制与状态机",
+      "prompt": "某设备采用状态机实现顺序控制，每个扫描周期最多完成一次状态转移。状态转移关系为：S0（待机）—启动信号 X0 = 1→ S1（上料）—物料到位 X1 = 1→ S2（加工）—加工完成 X2 = 1→ S3（下料）—下料完成 X3 = 1→ S0。某时刻系统处于 S1，且此时 X1 = 1、X2 = 1。下一个扫描周期系统将转入（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "S0"
+        },
+        {
+          "id": "B",
+          "text": "S1"
+        },
+        {
+          "id": "C",
+          "text": "S2"
+        },
+        {
+          "id": "D",
+          "text": "S3"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。当前状态为 S1，其转移条件是 X1 = 1，该条件已满足，故下一个扫描周期转入 S2。虽然此时 X2 也为 1，但 X2 是 S2 的转移条件，而每个扫描周期最多完成一次状态转移，系统进入 S2 后要等到再下一个扫描周期才判断 X2，因此不能从 S1 直接跳到 S3。A、B、D 均不符合状态转移规则。",
+      "tags": [
+        "状态机",
+        "状态转移",
+        "扫描周期",
+        "顺序控制"
+      ],
+      "source": "原创",
+      "courseId": "elec-plc",
+      "courseTitle": "PLC应用技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-circuit-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-circuit-05",
+      "topic": "放大电路与集成运放基础",
+      "prompt": "由理想集成运放构成的反相比例运算电路，输入电阻 R1 = 10 kΩ，反馈电阻 Rf = 100 kΩ。若输入电压为 0.5 V，则输出电压为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "+5 V"
+        },
+        {
+          "id": "B",
+          "text": "+0.05 V"
+        },
+        {
+          "id": "C",
+          "text": "-0.05 V"
+        },
+        {
+          "id": "D",
+          "text": "-5 V"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。反相比例运算电路的输出电压 Uo = -(Rf / R1) × Ui = -(100 kΩ ÷ 10 kΩ) × 0.5 V = -10 × 0.5 V = -5 V，负号表示输出与输入反相。A 项忽略了反相（负号）；B 项把放大倍数误算为 0.1；C 项既把倍数算反又忽略相位关系。",
+      "tags": [
+        "集成运放",
+        "反相比例运算",
+        "电压放大倍数"
+      ],
+      "source": "原创",
+      "courseId": "elec-circuit",
+      "courseTitle": "电工电子技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-05",
+      "topic": "电气控制线路故障排查",
+      "prompt": "某控制线路中，按下启动按钮 SB2 时接触器 KM 不能吸合。保持 SB2 按下，由持证电工按规程用万用表交流电压档测量，发现 SB2 两端电压约为 220 V，而 KM 线圈及其他元件两端电压均约为 0 V。该故障最可能是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "接触器线圈断路"
+        },
+        {
+          "id": "B",
+          "text": "停止按钮常闭触点断路"
+        },
+        {
+          "id": "C",
+          "text": "热继电器常闭触点断路"
+        },
+        {
+          "id": "D",
+          "text": "启动按钮 SB2 的常开触点不能闭合"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。控制回路为串联回路，当 SB2 已按下但其常开触点不能闭合时，断点就在 SB2 处，电源电压 220 V 全部降落在 SB2 两端，其余元件（包括 KM 线圈）两端电压约为 0 V，因此 D 最符合。若 KM 线圈断路，220 V 应主要降在线圈两端；若停止按钮或热继电器常闭触点断路，220 V 应降在相应断路元件两端，而闭合的 SB2 两端电压约为 0 V，故 A、B、C 均不符合测量结果。",
+      "tags": [
+        "故障排查",
+        "控制电路",
+        "电压法",
+        "启动按钮"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-plc-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-plc-05",
+      "topic": "模拟量处理与PID基础",
+      "prompt": "某液位变送器输出 4～20 mA 电流信号，对应液位测量范围 0～2.0 m。PLC 模拟量输入模块将 4～20 mA 线性转换为 0～4000 的数字量。当读得的数字量为 2500 时，对应的液位为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.50 m"
+        },
+        {
+          "id": "B",
+          "text": "0.80 m"
+        },
+        {
+          "id": "C",
+          "text": "1.00 m"
+        },
+        {
+          "id": "D",
+          "text": "1.25 m"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。数字量 2500 占满量程 4000 的比例为 2500 ÷ 4000 = 0.625，对应液位为 0.625 × 2.0 m = 1.25 m。A 项 0.50 m 是把 2500 对应为 25% 的误算；B 项 0.80 m 对应数字量 1600；C 项 1.00 m 对应数字量 2000，均为比例换算错误。",
+      "tags": [
+        "模拟量",
+        "量程换算",
+        "液位变送器"
+      ],
+      "source": "原创",
+      "courseId": "elec-plc",
+      "courseTitle": "PLC应用技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-circuit-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-circuit-06",
+      "topic": "数字电路与逻辑门基础",
+      "prompt": "某逻辑电路的输出表达式为 Y = (A + B) · C'，其中 C' 表示对 C 取反。当 A = 1、B = 0、C = 1 时，输出 Y 为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "由 A 决定"
+        },
+        {
+          "id": "D",
+          "text": "高阻态"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。先算括号内的或运算：A + B = 1 + 0 = 1；再对 C 取反得 C' = 0；最后相与：Y = 1 · 0 = 0。A 项没有考虑 C 取反后为 0；C、D 与表达式逻辑无关，组合逻辑输出由输入唯一确定，不是高阻态。",
+      "tags": [
+        "组合逻辑",
+        "逻辑表达式",
+        "与或运算"
+      ],
+      "source": "原创",
+      "courseId": "elec-circuit",
+      "courseTitle": "电工电子技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-06",
+      "topic": "变频器与伺服控制基础",
+      "prompt": "某三相异步电动机额定频率为 50 Hz，额定转速为 1440 r/min，由变频器驱动。当输出频率为 25 Hz 时，其同步转速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1500 r/min"
+        },
+        {
+          "id": "B",
+          "text": "750 r/min"
+        },
+        {
+          "id": "C",
+          "text": "1440 r/min"
+        },
+        {
+          "id": "D",
+          "text": "720 r/min"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。额定频率 50 Hz 时额定转速为 1440 r/min，略低于同步转速，故同步转速为 1500 r/min，对应磁极对数 p = 60 × 50 ÷ 1500 = 2。频率降为 25 Hz 时，n0 = 60f / p = 60 × 25 ÷ 2 = 750 r/min。A 项 1500 r/min 是 50 Hz 时的同步转速；C 项 1440 r/min 是额定转速且不随频率按比例变化；D 项 720 r/min 是按额定转速 1440 r/min 直接减半得到的转子转速近似值，不是同步转速，均不正确。",
+      "tags": [
+        "变频调速",
+        "同步转速",
+        "频率"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-plc-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-plc-06",
+      "topic": "PLC通信、组态与系统调试",
+      "prompt": "某 PLC 通过通信电缆与触摸屏连接，触摸屏上部分数据显示和操作正常，但部分变量不刷新。下列排查措施中，最应优先考虑的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即更换 PLC 主机"
+        },
+        {
+          "id": "B",
+          "text": "检查通信参数及不刷新变量的地址映射、数据类型和刷新设置是否一致"
+        },
+        {
+          "id": "C",
+          "text": "拆除系统所有接地线以提高通信速度"
+        },
+        {
+          "id": "D",
+          "text": "把系统供电电压大幅提高"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。触摸屏部分数据显示和操作正常，说明通信链路和基本通信参数大体正常，应优先检查不刷新变量对应的地址映射、数据类型、寄存器区域及组态刷新设置是否一致。A 项盲目更换 PLC 主机，成本和风险大且不一定解决问题；C 项拆除所有接地线会破坏安全接地和抗干扰措施，可能使通信更不稳定；D 项提高供电电压可能损坏设备，均不可取。",
+      "tags": [
+        "PLC通信",
+        "触摸屏",
+        "组态",
+        "地址映射"
+      ],
+      "source": "原创",
+      "courseId": "elec-plc",
+      "courseTitle": "PLC应用技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "电气技术员在按图施工和整理竣工资料时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发现图纸与现场实际不符时，先记录问题并向技术负责人反馈，按要求办理变更后再施工"
+        },
+        {
+          "id": "B",
+          "text": "隐蔽工程和关键工序完成后及时检查并记录测量数据、照片，经确认后再进入下道工序"
+        },
+        {
+          "id": "C",
+          "text": "为提高效率，可先凭经验接线，竣工后再按实际修改图纸"
+        },
+        {
+          "id": "D",
+          "text": "设备铭牌参数与图纸不一致时，只要容量相近就可直接安装，不必留痕"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项体现按程序处理图纸与现场不符，B 项体现隐蔽工程和关键工序的过程记录与确认，都是保证施工质量和可追溯性的正确做法。C 项先接线后改图会造成图物不符，无法追溯；D 项铭牌参数不一致可能影响保护配合和运行安全，必须核对确认并留下书面记录。",
+      "tags": [
+        "电气技术员",
+        "按图施工",
+        "变更与记录"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "电气技术员参与一台“PLC＋变频器＋接触器”控制柜的送电前检查，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核对 PLC 输入/输出公共端接法、传感器 NPN/PNP 类型及电源极性，防止接错损坏模块"
+        },
+        {
+          "id": "B",
+          "text": "为节省线槽，将变频器输出动力电缆与编码器反馈信号线捆扎在一起敷设"
+        },
+        {
+          "id": "C",
+          "text": "信号线与动力线分槽敷设，屏蔽层按规范接地，变频器动力电缆与编码器电缆保持距离"
+        },
+        {
+          "id": "D",
+          "text": "检查急停、限位等安全回路能独立可靠切断危险动作，而不是仅由 PLC 普通输出控制"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 项核对公共端、传感器类型和极性，可避免模块损坏和信号不动作；C 项分开敷设并规范接地，可减小变频器谐波对编码器信号的干扰；D 项要求急停、限位等安全回路独立可靠，符合安全控制原则。B 项变频器输出电缆含高频谐波，与编码器信号线捆扎并行会产生干扰，导致计数或反馈异常，属于错误做法。",
+      "tags": [
+        "电气技术员",
+        "控制柜",
+        "抗干扰",
+        "安全回路"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "电气技术员完成设备安装调试后与使用方办理交接，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为赶工期，可先交付使用，操作培训等投产后再补"
+        },
+        {
+          "id": "B",
+          "text": "向使用方说明设备操作、日常点检和异常停机处置要点，并留存交底或培训记录"
+        },
+        {
+          "id": "C",
+          "text": "对调试中发现的遗留问题形成书面清单，明确整改措施、责任人和完成时间，并跟踪闭环"
+        },
+        {
+          "id": "D",
+          "text": "验收资料只发电子版、不留签字确认，方便以后随时修改"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 项交底培训能帮助使用方正确操作和处置异常，C 项遗留问题清单与闭环能防止问题被遗忘，二者都是规范交接的必要内容。A 项未经培训就交付使用，易因误操作引发设备损坏或人身事故；D 项验收资料应经双方签认并做好版本管理，电子版不能替代签字确认。",
+      "tags": [
+        "电气技术员",
+        "交接培训",
+        "遗留问题"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-01",
+      "topic": "三相异步电动机结构与原理",
+      "prompt": "关于三相异步电动机的结构与工作原理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "三相异步电动机的转子按结构可分为笼型和绕线型两类"
+        },
+        {
+          "id": "B",
+          "text": "在电动运行状态下，转子转速总是低于旋转磁场的同步转速，存在转差"
+        },
+        {
+          "id": "C",
+          "text": "转差率越大，说明转子转速越接近同步转速"
+        },
+        {
+          "id": "D",
+          "text": "三相异步电动机的定子绕组中通入的是恒定直流电流"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。三相异步电动机转子按结构分为笼型和绕线型两类，A 正确；电动运行状态下，转子必须与旋转磁场有相对运动才能产生电磁转矩，因此 n < n0，B 正确。C 错误：由 s = (n0 − n) / n0 可知，转差率越大，转子转速越低、离同步转速越远；D 错误：三相异步电动机的定子绕组通入的是三相对称交流电流，不是恒定直流电流。",
+      "tags": [
+        "三相异步电动机",
+        "笼型转子",
+        "转差率",
+        "定子绕组"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-circuit-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-circuit-02",
+      "topic": "交流电路与三相电基础",
+      "prompt": "关于正弦交流电与三相电路，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "正弦交流电的有效值等于其最大值（幅值）的 1/√2 倍"
+        },
+        {
+          "id": "B",
+          "text": "在纯电感电路中，电流与电压同相位"
+        },
+        {
+          "id": "C",
+          "text": "对称三相电源的三相电压在相位上互差 120°"
+        },
+        {
+          "id": "D",
+          "text": "三相对称负载采用星形联结时，中性线电流为零"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。正弦量的有效值 U = U_m / √2，A 正确；对称三相电压相位互差 120°，C 正确；三相对称负载星形联结时三相电流相量和为零，中性线电流为零，D 正确。B 错误：纯电感电路中电流滞后电压 90°（纯电容电路中电流超前电压 90°），并非同相位。",
+      "tags": [
+        "交流电",
+        "有效值",
+        "三相电路",
+        "电感"
+      ],
+      "source": "原创",
+      "courseId": "elec-circuit",
+      "courseTitle": "电工电子技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-plc-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-plc-02",
+      "topic": "梯形图与基本逻辑指令",
+      "prompt": "关于梯形图与基本逻辑指令，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "常开触点在其对应的输入/输出继电器状态为 1 时闭合"
+        },
+        {
+          "id": "B",
+          "text": "常闭触点在其对应的继电器状态为 1 时闭合，状态为 0 时断开"
+        },
+        {
+          "id": "C",
+          "text": "两个常开触点串联后驱动线圈，构成“与”逻辑；两个常开触点并联后驱动线圈，构成“或”逻辑"
+        },
+        {
+          "id": "D",
+          "text": "梯形图程序一般按从左到右、从上到下的顺序执行"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。常开触点在其继电器状态为 1 时闭合，A 正确；串联对应“与”、并联对应“或”，C 正确；梯形图程序一般按从左到右、从上到下的顺序执行，D 正确。B 错误：常闭触点在其继电器状态为 0 时闭合、状态为 1 时断开，与常开触点相反。",
+      "tags": [
+        "梯形图",
+        "常开触点",
+        "常闭触点",
+        "扫描顺序"
+      ],
+      "source": "原创",
+      "courseId": "elec-plc",
+      "courseTitle": "PLC应用技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-03",
+      "topic": "常用低压电器与电气识图",
+      "prompt": "关于常用低压电器与电气识图，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "熔断器在电路中主要起过载保护作用，不能用作短路保护"
+        },
+        {
+          "id": "B",
+          "text": "按钮的常闭触点通常用于停止控制，常开触点通常用于启动控制"
+        },
+        {
+          "id": "C",
+          "text": "行程开关可利用机械运动部件的碰撞使其触点动作，实现位置控制和限位保护"
+        },
+        {
+          "id": "D",
+          "text": "电气原理图中，同一接触器的线圈和主触头必须画在相邻位置，不能分开绘制"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。按钮的常闭触点通常用于停止控制，常开触点通常用于启动控制，B 正确；行程开关利用机械碰撞使触点动作，可实现位置控制和限位保护，C 正确。A 错误：熔断器主要用作短路保护，不能把它的主要作用说成过载保护；D 错误：电气原理图中同一电器的线圈和触头可根据功能分别画在不同位置，用同一文字符号标注，不一定画在一起。",
+      "tags": [
+        "低压电器",
+        "按钮",
+        "行程开关",
+        "电气原理图"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-circuit-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-circuit-04",
+      "topic": "二极管与三极管基础",
+      "prompt": "关于二极管和三极管，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "三极管作电子开关使用时，稳态下应工作在放大区"
+        },
+        {
+          "id": "B",
+          "text": "硅二极管的正向导通电压约为 0.7 V，锗二极管约为 0.2～0.3 V"
+        },
+        {
+          "id": "C",
+          "text": "三极管工作在放大区时，集电极电流受基极电流控制，具有电流放大作用"
+        },
+        {
+          "id": "D",
+          "text": "用万用表检测二极管时，若正、反两次测量电阻都很小（接近短路），通常说明二极管已击穿"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。硅二极管正向压降约 0.7 V，锗二极管约 0.2～0.3 V，B 正确；三极管放大区满足 I_C = βI_B，基极电流控制集电极电流，C 正确；二极管正、反向电阻都很小说明 PN 结已击穿短路，D 正确。A 错误：作开关使用的三极管稳态下应工作在截止区或饱和区，而不是放大区。",
+      "tags": [
+        "二极管",
+        "三极管",
+        "放大区",
+        "万用表检测"
+      ],
+      "source": "原创",
+      "courseId": "elec-circuit",
+      "courseTitle": "电工电子技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "电气技术员在为客户交付一套新装空压机电气系统时，客户希望“压缩空载试运行时间，先投产再补做绝缘测试和调试记录”，班组长则要求你按合同节点完成交付。请回答：\n(1) 应如何向客户说明并坚持安全底线？\n(2) 应如何与班组长协调推进？\n(3) 后续应如何做好记录、培训和遗留问题处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 态度明确、语气平和地说明：绝缘测试和空载试运行是送电和带载前的必要安全程序，不能用“先投产再补”替代；绝缘不合格即送电可能造成短路、触电和设备损坏，调试记录缺失会导致问题无法追溯。可向客户解释测试项目、预计用时和风险后果，争取其理解。\n(2) 及时向班组长和项目负责人报告客户诉求与安全要求，说明不能省略测试的原因；提出可行方案，如提前准备测试仪器和资料、与客户协商分时段测试、优化后续工序并行安排，把保安全与保节点结合起来；必要时由项目负责人与客户正式沟通。\n(3) 如实填写绝缘测试、试运行和调试记录，经双方确认签字；向客户操作和维修人员交底培训，说明操作、点检、报警和异常停机处置；对客户提出的遗留需求形成书面清单，明确责任人和完成时间并跟踪闭环。\n评分要点：第(1)问 4 分：答出坚持先测试后送电、说明绝缘及记录缺失风险、提出可执行说明三项，合理即可；第(2)问 3 分：答出向班组长或项目负责人报告、提出并行或分时段方案、不擅自违规承诺三项；第(3)问 3 分：答出记录签认、交底培训、遗留清单闭环三项。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查电气技术员面对工期压力时的沟通协调和安全底线意识。要点逻辑：先说明风险与必要性，再通过报告和方案协调资源，最后用记录、培训、清单闭环。常见错误：为满足客户直接省略测试或事后补签记录；与客户或班组长发生正面冲突、简单拒绝而不给方案；口头承诺后无书面留痕。",
+      "tags": [
+        "电气技术员",
+        "沟通协调",
+        "安全底线",
+        "交付"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "电气技术员为一台新装 15 kW 水泵电动机核算参数。铭牌数据：额定功率 15 kW，额定电压 380 V，额定频率 50 Hz，额定效率 0.90，额定功率因数 0.85，额定转速 1470 r/min，磁极对数 2。请回答：\n(1) 该电动机的额定电流约为多少安（保留一位小数）？\n(2) 该电动机的同步转速和额定转差率分别为多少？\n(3) 若热继电器按电动机额定电流的 1.1 倍整定，整定电流约为多少安（保留一位小数）？并说明整定值过大可能带来的后果。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 额定电流 `I = P/(√3 × U × η × cosφ) = 15000/(1.732 × 380 × 0.90 × 0.85) ≈ 29.8 A`。\n(2) 同步转速 `n1 = 60f/p = 60 × 50/2 = 1500 r/min`；额定转差率 `s = (n1 - n)/n1 = (1500 - 1470)/1500 = 0.02`，即 2%。\n(3) 整定电流约为 `29.8 × 1.1 ≈ 32.8 A`。整定过大时，电动机过载后热继电器不能及时动作，可能使绕组长期过热、绝缘老化甚至烧毁，失去过载保护作用。\n评分要点：第(1)问 3 分：公式正确得 2 分，结果约 29.8 A 得 1 分；第(2)问 3 分：同步转速 1500 r/min 得 1 分，转差率公式及结果 2%（0.02）得 2 分；第(3)问 4 分：整定值约 32.8 A 得 2 分，说明整定过大导致过载保护失效及后果得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查三相异步电动机额定电流、同步转速、转差率计算及热继电器整定的岗位应用。要点逻辑：额定电流必须计入效率和功率因数；同步转速由频率和极对数决定；转差率反映额定转速与同步转速之差；热继电器整定应接近额定电流并留有合理裕量，不能随意放大。常见错误：漏乘效率或功率因数；忘记同步转速公式中的 60；把转差率算成 (1500-1470)/1470；为减少跳闸把整定值随意调大。",
+      "tags": [
+        "电气技术员",
+        "电机参数计算",
+        "热继电器",
+        "整定"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-elec-tech-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-elec-tech",
+      "topic": "岗位专项",
+      "prompt": "某车间统计发现，近一个月电动机过热跳闸次数明显上升。电气技术员查阅巡检记录发现：点检表多为“正常”打勾，没有电流、温度数据；部分电动机散热风扇积尘、通风口被杂物遮挡；检修中发现有热继电器被调大或短接的情况。请回答：\n(1) 分析现有巡检和检修管理存在的问题。\n(2) 提出三项预防性维护改进措施。\n(3) 如何验证改进效果？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 问题：点检“打勾式”走过场，缺少电流、温度、振动等可比较的数据，无法发现趋势性劣化；散热风扇积尘、通风口被堵等环境隐患未纳入点检；热继电器被随意调大或短接，过载保护失效，且无人核查和追责；故障记录不完整，难以分析重复故障原因。\n(2) ①实行数据化点检：按周期记录三相电流、绕组或外壳温度、轴承温度、振动、声音和绝缘电阻，建立趋势台账；②开展预防性维护：清理散热风扇、风道和粉尘，检查接线端子和保护整定，给热继电器加锁或铅封并禁止短接；③建立故障分析与闭环机制：对跳闸和烧毁原因进行分类分析，落实整定值核查、备件质量和人员培训责任。\n(3) 对比改进前后的跳闸次数、烧毁台数、平均无故障运行时间和点检数据（电流不平衡、温升趋势），检查热继电器整定合规率和点检记录完整率；若故障频次下降且趋势稳定，说明改进有效，否则继续分析原因并调整措施。\n评分要点：第(1)问 3 分：答出点检无数据、散热隐患、保护整定失效或短接、记录不全中任意三点，合理即可；第(2)问 4 分：答出数据化点检、预防性维护、故障分析闭环三项，措施具体可行得 4 分；第(3)问 3 分：答出跳闸或烧毁次数、运行时间、点检与整定合规率等对比指标，合理即可。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查电气技术员从故障数据出发改进巡检、维护和保护管理的意识。要点逻辑：以“数据化点检—预防维护—故障闭环”替代“打勾式点检、坏了再修”，用跳闸频次、温升趋势、整定合规率等指标验证。常见错误：只强调更换电动机或增加备件；就事论事处理单次跳闸，不分析热继电器被调大或短接的管理原因；改进措施没有可验证的指标。",
+      "tags": [
+        "电气技术员",
+        "巡检改进",
+        "预防性维护",
+        "闭环"
+      ],
+      "source": "原创",
+      "jobId": "job-elec-tech"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-01",
+      "topic": "三相异步电动机结构与原理",
+      "prompt": "某三相异步电动机铭牌数据为：额定功率 7.5 kW，额定电压 380 V，额定频率 50 Hz，磁极对数 2，额定转速 1440 r/min。请回答：\n(1) 该电动机的同步转速；\n(2) 额定运行时的转差率；\n(3) 简述三相异步电动机的基本工作原理；\n(4) 若电源频率仍为 50 Hz，而磁极对数变为 1，同步转速变为多少？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 同步转速 n0 = 60f / p = 60 × 50 ÷ 2 = 1500 r/min。\n(2) 额定转差率 s = (n0 − n) / n0 = (1500 − 1440) / 1500 = 0.04，即 4%。\n(3) 定子三相对称绕组通入三相对称电流后产生旋转磁场；转子导体（笼型导条或绕线型绕组）与旋转磁场之间有相对运动，切割磁感线产生感应电动势和感应电流；载流转子导体在磁场中受到电磁力作用，形成电磁转矩，驱动转子沿旋转磁场方向旋转。若转子转速达到同步转速，转子与旋转磁场之间没有相对运动，就不产生感应电流和电磁转矩，所以电动运行时转子转速总是低于同步转速，存在转差。\n(4) 当 p = 1、f = 50 Hz 时，n0 = 60 × 50 ÷ 1 = 3000 r/min。\n评分要点：第(1)问求出 1500 r/min 得 2 分；第(2)问求出 s = 0.04（4%）得 2 分；第(3)问答出旋转磁场、转子感应电流、电磁转矩三个关键环节得 3 分；第(4)问求出 3000 r/min 得 1 分。意思相近即可。",
+      "explanation": "本题考查同步转速、转差率和异步电动机的工作原理。同步转速由电源频率和磁极对数决定，转差率反映转子转速偏离同步转速的程度：s = (n0 − n) / n0。异步电动机之所以“异步”，是因为转子必须与旋转磁场存在相对运动才能产生感应电流和电磁转矩，因此电动运行时 n < n0。",
+      "tags": [
+        "三相异步电动机",
+        "同步转速",
+        "转差率",
+        "工作原理"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-circuit-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-circuit-04",
+      "topic": "二极管与三极管基础",
+      "prompt": "某 NPN 型硅三极管在继电器控制电路中作电子开关使用，继电器线圈等效电阻为 200 Ω，接在 12 V 直流电源上，由三极管集电极—发射极回路控制。已知三极管饱和导通时 U_CE ≈ 0.2 V，集电极最大允许电流为 100 mA。请回答：\n(1) 三极管作开关使用时，稳态下应工作在什么状态？\n(2) 若测得该三极管 U_BE ≈ 0.7 V、U_CE ≈ 0.2 V，判断它处于什么工作状态，并简述依据；\n(3) 忽略线圈电感影响，估算继电器线圈中的电流，并判断是否超过集电极最大允许电流；\n(4) 若在继电器线圈两端反向并联续流二极管，其主要作用是什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 三极管作电子开关使用时，稳态下应工作在截止状态（线圈失电）或饱和状态（线圈得电），不应稳定工作在放大区，以减小管耗、保证开关可靠。\n(2) 饱和状态。依据：U_BE ≈ 0.7 V 说明发射结正向偏置；U_CE ≈ 0.2 V 很小且小于 U_BE，说明集电结也处于正向偏置（集电极—发射极间接近饱和压降），符合 NPN 三极管饱和导通的特征。\n(3) 集电极电流即线圈电流，I_C ≈ (12 V − 0.2 V) ÷ 200 Ω = 0.059 A = 59 mA。59 mA 小于 100 mA，未超过集电极最大允许电流。\n(4) 续流二极管反向并联在线圈两端，正常工作时反向截止；当三极管由导通变为截止时，线圈电感中的电流不能突变，续流二极管为电感电流提供释放回路，把线圈两端的反向感应电压钳位，从而保护三极管不被过电压击穿。\n评分要点：第(1)问答出截止或饱和状态得 1 分；第(2)问判断饱和并说明依据得 2 分；第(3)问求出约 59 mA 并判断未超过 100 mA 得 2 分；第(4)问答出为线圈提供续流回路、保护三极管共 2 分。意思相近即可。",
+      "explanation": "本题考查三极管的开关应用和二极管续流作用。作为开关，三极管要么截止要么饱和，此时管压降小或电流小，管耗低；若处于放大区，U_CE 和 I_C 同时较大，管耗大、易发热。估算线圈电流时要注意扣除三极管的饱和压降 U_CE。继电器线圈是感性负载，关断瞬间会产生很高的反向感应电动势，因此需要反向并联续流二极管。",
+      "tags": [
+        "三极管",
+        "饱和",
+        "开关电路",
+        "续流二极管"
+      ],
+      "source": "原创",
+      "courseId": "elec-circuit",
+      "courseTitle": "电工电子技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-plc-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-plc-06",
+      "topic": "PLC通信、组态与系统调试",
+      "prompt": "某新建自动化生产线采用“PLC + 触摸屏 + 变频器”控制，现进入系统调试阶段。请回答：\n(1) 系统调试前应做好哪些准备和安全检查（写出三项）；\n(2) 说明“先手动后自动、先单机后联机、先空载后带载”的调试原则及理由；\n(3) 通信与组态调试主要包括哪些内容（写出三项）；\n(4) 调试完成后应做好哪些交接与归档工作（写出两项）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 调试前准备与安全检查：核对电气原理图与实际接线，检查电源、接地和绝缘；确认急停、限位、热继电器、漏电保护等安全装置有效；确认变频器与电动机参数设置正确、机械部件安装牢固、防护罩到位；准备调试方案、仪表和通信线缆，明确人员分工，由具备资质的人员操作（写出三项即可）。\n(2) 先手动后自动：先点动或手动确认各执行机构动作方向、行程和联锁正常，再投入自动程序，防止程序错误导致设备失控；先单机后联机：逐台设备单机试车，确认正常后再联动，便于定位故障、避免相互影响；先空载后带载：先不接负载或空载运行，检查动作、转向、电流、温度正常后再带载，防止过载或机械损坏。\n(3) 通信与组态调试内容：设定并核对 PLC、触摸屏、变频器等设备的通信协议、站号、波特率、数据位和校验位等参数，保证一致；核对组态画面变量与 PLC 地址、数据类型的对应关系；检查通信线缆、终端电阻和屏蔽接地；观察通信指示灯和错误信息，测试数据读写与刷新是否正常；检查通信负载和偶发中断情况（写出三项即可）。\n(4) 交接与归档：备份 PLC 程序、触摸屏组态工程和变频器参数；整理调试记录、参数设置清单和竣工图纸；进行操作与维护培训，移交备件与技术资料，办理验收手续（写出两项即可）。\n评分要点：第(1)问写出三项准备与安全检查得 3 分；第(2)问答出三条调试原则及理由得 3 分；第(3)问写出三项通信与组态调试内容得 2 分；第(4)问写出两项交接归档工作得 2 分。意思相近即可。",
+      "explanation": "本题考查 PLC 系统调试的组织原则、通信组态内容和交接归档。系统调试要在安全确认的前提下进行，遵循先手动后自动、先单机后联机、先空载后带载的原则，逐步暴露和排除问题。通信与组态要保证各设备参数一致、变量地址和数据类型对应正确。调试完成后应备份程序和参数、整理资料并做好培训交接，便于后续维护。",
+      "tags": [
+        "PLC通信",
+        "组态",
+        "系统调试",
+        "交接归档"
+      ],
+      "source": "原创",
+      "courseId": "elec-plc",
+      "courseTitle": "PLC应用技术",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-elec-tech-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-elec-tech-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-elec-tech-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-elec-tech-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-elec-tech-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-elec-tech-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-elec-circuit-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-elec-motor-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-elec-plc-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-elec-circuit-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-elec-motor-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-elec-plc-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-elec-circuit-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-elec-motor-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-elec-plc-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-elec-circuit-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-elec-motor-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-elec-plc-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-elec-tech-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-elec-tech-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-elec-tech-18",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-elec-motor-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-elec-circuit-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-elec-plc-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-elec-motor-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-elec-circuit-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-elec-tech-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 态度明确、语气平和地说明：绝缘测试和空载试运行是送电和带载前的必要安全程序，不能用“先投产再补”替代；绝缘不合格即送电可能造成短路、触电和设备损坏，调试记录缺失会导致问题无法追溯。可向客户解释测试项目、预计用时和风险后果，争取其理解。\n(2) 及时向班组长和项目负责人报告客户诉求与安全要求，说明不能省略测试的原因；提出可行方案，如提前准备测试仪器和资料、与客户协商分时段测试、优化后续工序并行安排，把保安全与保节点结合起来；必要时由项目负责人与客户正式沟通。\n(3) 如实填写绝缘测试、试运行和调试记录，经双方确认签字；向客户操作和维修人员交底培训，说明操作、点检、报警和异常停机处置；对客户提出的遗留需求形成书面清单，明确责任人和完成时间并跟踪闭环。\n评分要点：第(1)问 4 分：答出坚持先测试后送电、说明绝缘及记录缺失风险、提出可执行说明三项，合理即可；第(2)问 3 分：答出向班组长或项目负责人报告、提出并行或分时段方案、不擅自违规承诺三项；第(3)问 3 分：答出记录签认、交底培训、遗留清单闭环三项。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-elec-tech-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 额定电流 `I = P/(√3 × U × η × cosφ) = 15000/(1.732 × 380 × 0.90 × 0.85) ≈ 29.8 A`。\n(2) 同步转速 `n1 = 60f/p = 60 × 50/2 = 1500 r/min`；额定转差率 `s = (n1 - n)/n1 = (1500 - 1470)/1500 = 0.02`，即 2%。\n(3) 整定电流约为 `29.8 × 1.1 ≈ 32.8 A`。整定过大时，电动机过载后热继电器不能及时动作，可能使绕组长期过热、绝缘老化甚至烧毁，失去过载保护作用。\n评分要点：第(1)问 3 分：公式正确得 2 分，结果约 29.8 A 得 1 分；第(2)问 3 分：同步转速 1500 r/min 得 1 分，转差率公式及结果 2%（0.02）得 2 分；第(3)问 4 分：整定值约 32.8 A 得 2 分，说明整定过大导致过载保护失效及后果得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-elec-tech-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 问题：点检“打勾式”走过场，缺少电流、温度、振动等可比较的数据，无法发现趋势性劣化；散热风扇积尘、通风口被堵等环境隐患未纳入点检；热继电器被随意调大或短接，过载保护失效，且无人核查和追责；故障记录不完整，难以分析重复故障原因。\n(2) ①实行数据化点检：按周期记录三相电流、绕组或外壳温度、轴承温度、振动、声音和绝缘电阻，建立趋势台账；②开展预防性维护：清理散热风扇、风道和粉尘，检查接线端子和保护整定，给热继电器加锁或铅封并禁止短接；③建立故障分析与闭环机制：对跳闸和烧毁原因进行分类分析，落实整定值核查、备件质量和人员培训责任。\n(3) 对比改进前后的跳闸次数、烧毁台数、平均无故障运行时间和点检数据（电流不平衡、温升趋势），检查热继电器整定合规率和点检记录完整率；若故障频次下降且趋势稳定，说明改进有效，否则继续分析原因并调整措施。\n评分要点：第(1)问 3 分：答出点检无数据、散热隐患、保护整定失效或短接、记录不全中任意三点，合理即可；第(2)问 4 分：答出数据化点检、预防性维护、故障分析闭环三项，措施具体可行得 4 分；第(3)问 3 分：答出跳闸或烧毁次数、运行时间、点检与整定合规率等对比指标，合理即可。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-elec-motor-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 同步转速 n0 = 60f / p = 60 × 50 ÷ 2 = 1500 r/min。\n(2) 额定转差率 s = (n0 − n) / n0 = (1500 − 1440) / 1500 = 0.04，即 4%。\n(3) 定子三相对称绕组通入三相对称电流后产生旋转磁场；转子导体（笼型导条或绕线型绕组）与旋转磁场之间有相对运动，切割磁感线产生感应电动势和感应电流；载流转子导体在磁场中受到电磁力作用，形成电磁转矩，驱动转子沿旋转磁场方向旋转。若转子转速达到同步转速，转子与旋转磁场之间没有相对运动，就不产生感应电流和电磁转矩，所以电动运行时转子转速总是低于同步转速，存在转差。\n(4) 当 p = 1、f = 50 Hz 时，n0 = 60 × 50 ÷ 1 = 3000 r/min。\n评分要点：第(1)问求出 1500 r/min 得 2 分；第(2)问求出 s = 0.04（4%）得 2 分；第(3)问答出旋转磁场、转子感应电流、电磁转矩三个关键环节得 3 分；第(4)问求出 3000 r/min 得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-elec-circuit-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 三极管作电子开关使用时，稳态下应工作在截止状态（线圈失电）或饱和状态（线圈得电），不应稳定工作在放大区，以减小管耗、保证开关可靠。\n(2) 饱和状态。依据：U_BE ≈ 0.7 V 说明发射结正向偏置；U_CE ≈ 0.2 V 很小且小于 U_BE，说明集电结也处于正向偏置（集电极—发射极间接近饱和压降），符合 NPN 三极管饱和导通的特征。\n(3) 集电极电流即线圈电流，I_C ≈ (12 V − 0.2 V) ÷ 200 Ω = 0.059 A = 59 mA。59 mA 小于 100 mA，未超过集电极最大允许电流。\n(4) 续流二极管反向并联在线圈两端，正常工作时反向截止；当三极管由导通变为截止时，线圈电感中的电流不能突变，续流二极管为电感电流提供释放回路，把线圈两端的反向感应电压钳位，从而保护三极管不被过电压击穿。\n评分要点：第(1)问答出截止或饱和状态得 1 分；第(2)问判断饱和并说明依据得 2 分；第(3)问求出约 59 mA 并判断未超过 100 mA 得 2 分；第(4)问答出为线圈提供续流回路、保护三极管共 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-elec-plc-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 调试前准备与安全检查：核对电气原理图与实际接线，检查电源、接地和绝缘；确认急停、限位、热继电器、漏电保护等安全装置有效；确认变频器与电动机参数设置正确、机械部件安装牢固、防护罩到位；准备调试方案、仪表和通信线缆，明确人员分工，由具备资质的人员操作（写出三项即可）。\n(2) 先手动后自动：先点动或手动确认各执行机构动作方向、行程和联锁正常，再投入自动程序，防止程序错误导致设备失控；先单机后联机：逐台设备单机试车，确认正常后再联动，便于定位故障、避免相互影响；先空载后带载：先不接负载或空载运行，检查动作、转向、电流、温度正常后再带载，防止过载或机械损坏。\n(3) 通信与组态调试内容：设定并核对 PLC、触摸屏、变频器等设备的通信协议、站号、波特率、数据位和校验位等参数，保证一致；核对组态画面变量与 PLC 地址、数据类型的对应关系；检查通信线缆、终端电阻和屏蔽接地；观察通信指示灯和错误信息，测试数据读写与刷新是否正常；检查通信负载和偶发中断情况（写出三项即可）。\n(4) 交接与归档：备份 PLC 程序、触摸屏组态工程和变频器参数；整理调试记录、参数设置清单和竣工图纸；进行操作与维护培训，移交备件与技术资料，办理验收手续（写出两项即可）。\n评分要点：第(1)问写出三项准备与安全检查得 3 分；第(2)问答出三条调试原则及理由得 3 分；第(3)问写出三项通信与组态调试内容得 2 分；第(4)问写出两项交接归档工作得 2 分。意思相近即可。"
+    }
+  ]
+}

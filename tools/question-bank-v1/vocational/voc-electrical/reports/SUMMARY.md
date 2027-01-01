@@ -1,0 +1,33 @@
+# 职业教育-电子电气（voc-electrical）题库 v1 交接总结
+
+- **覆盖知识点**：4/4（安全用电与触电急救、万用表使用、电动机正反转控制、传感器应用）
+- **题目数**：12（single 8 / multi 0 / short 4；basic 4 / standard 8 / challenge 0）
+- **校验**：0 error / 0 warning（`reports/VALIDATION.md`；共享校验器 PASS，最终版在负责人小修后重新生成）
+- **独立验证**：已验证 4/4 点、12/12 题；首轮硬伤 0 项；最终结论均为“通过”（验证者 V3，见证 `reports/verification/*.md`）
+- **修改闭环**：
+  - 负责人采纳验证者关于“电容式接近开关也能检测部分非金属”的提醒，对 `voc-electrical-sensors-01` 做最终小修：选项 C 由“接近开关”改为“电感式接近开关”，解析同步改为“C 电感式接近开关主要用于检测金属物体靠近，纸箱为非金属，一般不宜选用”；答案仍为 D，其余选项与题干未变。
+  - 验证者 V3 复核确认修改准确、答案 D 仍唯一、解析一致、无硬伤，结论维持“通过”；`multimeter`、`motor-control`、`safety` 未改动；汇总与 points 已重新生成并核对一致。
+- **文件清单**：
+  - `bank/points/voc-electrical-safety.json`
+  - `bank/points/voc-electrical-multimeter.json`
+  - `bank/points/voc-electrical-motor-control.json`
+  - `bank/points/voc-electrical-sensors.json`
+  - `bank/voc-electrical.json`（校验器生成的星系汇总）
+  - `reports/VALIDATION.md`
+  - `reports/verification/voc-electrical-safety.md`
+  - `reports/verification/voc-electrical-multimeter.md`
+  - `reports/verification/voc-electrical-motor-control.md`
+  - `reports/verification/voc-electrical-sensors.md`
+- **未解决问题**：无（无 `reports/ISSUES.md`）
+- **可选优化（非硬伤、不阻塞、未改动最终题面）**：
+  - `multimeter-02` 解析可点明“表笔接触不良也会显示‘1’”以呼应 D；正确项 D 篇幅偏长，可平衡选项长度；
+  - `multimeter-03` 第(2)问参考答案可补“含电容时先放电、注意并联支路影响”；
+  - `motor-control-03` 第(3)问可补“热继电器按额定电流整定、动作后查明原因再复位；线圈电压不匹配可能不吸合或烧毁线圈”，第(2)问可补“直接由正转切反转会产生较大冲击电流和机械冲击”；
+  - `sensors-02` 正确项 B 偏长；`sensors-03` 第(1)问评分可明确“光电检测到位、温度传感器测温”的对应分值；
+  - `safety-03` 第(3)问可拓展“挂牌上锁、专人监护”，知识卡范围外，不属于必改项。
+- **口径与备注**：
+  - 写手 w-elec，独立验证者 v-elec；负责人负责样板/规范、结构校验、汇总、小修与抽查。
+  - 按 `_shared` 默认口径每点 3 题：`01` single/basic、`02` single/standard、`03` short/standard；未追加多选/挑战题。
+  - 单选答案分布 A 2 / B 2 / C 2 / D 2；所有题目原创，无外部图片/链接/品牌/个人隐私。
+  - 安全表述审慎：触电急救坚持“先脱离电源→检查呼吸心跳→必要时 CPR 并呼救”，绝不直接手拉；危险动作只出现在被否定的干扰项中。
+  - 关键核验：三相异步电动机任意对调两相可反转，三线循环轮换相序不变（D 不反转）；万用表 20 V 档测 24 V 显示“1”按超量程处理；NPN/PNP 与常开/常闭是两组不同属性。

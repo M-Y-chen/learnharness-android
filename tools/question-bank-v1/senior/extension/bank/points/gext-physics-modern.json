@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-modern",
+  "topic": "波粒二象性、原子结构与原子核",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-modern-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于光电效应，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "入射光越强，光电子的最大初动能越大" },
+        { "id": "B", "text": "只要入射光照射时间足够长，任何金属都能发生光电效应" },
+        { "id": "C", "text": "光电效应中逸出的光电子就是入射光的光子" },
+        { "id": "D", "text": "能否发生光电效应取决于入射光的频率是否达到或超过金属的极限频率" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。是否发生光电效应取决于入射光频率是否达到或超过该金属的极限频率，与光照强度和照射时间无关，D 正确。在频率一定时，增大入射光强度只能增加单位时间内逸出的光电子数，光电子的最大初动能不变；最大初动能由入射光频率和金属逸出功决定，A 错误。若入射光频率低于极限频率，无论照射时间多长都不能发生光电效应，B 错误。光电子是金属中的电子吸收光子能量后逸出的，不是光子本身，C 错误。",
+      "tags": ["光电效应", "极限频率", "光电子", "最大初动能"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-modern-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某金属的逸出功为 $W_0=2.00\\ \\mathrm{eV}$。用波长 $\\lambda=400\\ \\mathrm{nm}$ 的单色光照射该金属，已知普朗克常量 $h=6.63\\times10^{-34}\\ \\mathrm{J\\cdot s}$，真空中光速 $c=3.0\\times10^8\\ \\mathrm{m/s}$，元电荷 $e=1.60\\times10^{-19}\\ \\mathrm{C}$。则该金属表面逸出的光电子的最大初动能为（　　）",
+      "options": [
+        { "id": "A", "text": "$3.11\\ \\mathrm{eV}$" },
+        { "id": "B", "text": "$2.00\\ \\mathrm{eV}$" },
+        { "id": "C", "text": "$1.11\\ \\mathrm{eV}$" },
+        { "id": "D", "text": "$5.11\\ \\mathrm{eV}$" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。入射光子的能量 $E=h\\nu=\\frac{hc}{\\lambda}=\\frac{6.63\\times10^{-34}\\times3.0\\times10^8}{400\\times10^{-9}}\\ \\mathrm{J}\\approx4.97\\times10^{-19}\\ \\mathrm{J}\\approx3.11\\ \\mathrm{eV}$。由爱因斯坦光电效应方程 $E_k=E-W_0\\approx3.11\\ \\mathrm{eV}-2.00\\ \\mathrm{eV}=1.11\\ \\mathrm{eV}$，C 正确。A 项把入射光子的能量当作光电子的最大初动能；B 项把逸出功当作光电子的最大初动能；D 项误将光子能量与逸出功相加。",
+      "tags": ["光电效应方程", "光子能量", "逸出功", "最大初动能"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-modern-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "静止的铀核 $^{238}_{92}\\mathrm{U}$ 发生一次 $\\alpha$ 衰变，生成钍核 $^{234}_{90}\\mathrm{Th}$ 和 $\\alpha$ 粒子。已知 $^{238}_{92}\\mathrm{U}$、$^{234}_{90}\\mathrm{Th}$、$^{4}_{2}\\mathrm{He}$ 的质量分别为 $238.05079\\ \\mathrm{u}$、$234.04360\\ \\mathrm{u}$、$4.00260\\ \\mathrm{u}$，$1\\ \\mathrm{u}$ 相当于 $931.5\\ \\mathrm{MeV}$，衰变释放的核能全部转化为钍核和 $\\alpha$ 粒子的动能。求：\n（1）写出该 $\\alpha$ 衰变的核反应方程；\n（2）该衰变释放的核能（结果保留三位有效数字，用 MeV 表示）；\n（3）衰变后 $\\alpha$ 粒子与钍核的动能之比，以及 $\\alpha$ 粒子的动能（结果保留三位有效数字，用 MeV 表示）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）核反应方程为 $^{238}_{92}\\mathrm{U}\\to^{234}_{90}\\mathrm{Th}+^{4}_{2}\\mathrm{He}$。\n（2）质量亏损 $\\Delta m=238.05079\\ \\mathrm{u}-234.04360\\ \\mathrm{u}-4.00260\\ \\mathrm{u}=0.00459\\ \\mathrm{u}$；释放的核能 $\\Delta E=\\Delta m\\times931.5\\ \\mathrm{MeV}=0.00459\\times931.5\\ \\mathrm{MeV}\\approx4.28\\ \\mathrm{MeV}$。\n（3）衰变前铀核静止，由动量守恒定律，衰变后钍核与 $\\alpha$ 粒子的动量大小相等、方向相反，即 $m_{\\mathrm{Th}}v_{\\mathrm{Th}}=m_{\\alpha}v_{\\alpha}$。两粒子的动能之比 $\\frac{E_{\\alpha}}{E_{\\mathrm{Th}}}=\\frac{m_{\\mathrm{Th}}}{m_{\\alpha}}=\\frac{234}{4}=\\frac{117}{2}$（即 $58.5:1$）。又 $E_{\\alpha}+E_{\\mathrm{Th}}=\\Delta E$，所以 $E_{\\alpha}=\\frac{m_{\\mathrm{Th}}}{m_{\\mathrm{Th}}+m_{\\alpha}}\\Delta E=\\frac{234}{238}\\times4.28\\ \\mathrm{MeV}\\approx4.21\\ \\mathrm{MeV}$；若用未取整的 $\\Delta E\\approx4.2756\\ \\mathrm{MeV}$ 计算，得 $E_{\\alpha}\\approx4.20\\ \\mathrm{MeV}$，两种结果均正确。\n评分要点：①正确写出核反应方程，质量数守恒、电荷数守恒（2 分，质量数、电荷数各 1 分）；②正确求出质量亏损 $0.00459\\ \\mathrm{u}$（2 分）并求出释放的核能约 $4.28\\ \\mathrm{MeV}$（2 分）；③由动量守恒得出两粒子动量大小相等（1 分），求得动能比 $117:2$（1 分），求得 $E_{\\alpha}\\approx4.20\\ \\mathrm{MeV}$（2 分，4.20～4.21 MeV 均可）。本题满分 10 分。第（3）问用 $E=\\frac{p^2}{2m}$ 推出动能与质量成反比同样给分；只写动能比而未求 $E_{\\alpha}$ 扣 2 分。",
+      "explanation": "思路：α衰变满足质量数守恒和电荷数守恒；释放的核能由质量亏损和质能方程求出；静止原子核衰变前后动量守恒，两粒子动能与质量成反比。易错点：核反应方程漏写质量数或电荷数；质量亏损计算时漏减某一粒子的质量；误认为α粒子与钍核动能相等，或把动能之比写成质量比 $4:234$；忽略“静止”条件而无法使用动量守恒。",
+      "tags": ["α衰变", "核反应方程", "质量亏损", "质能方程", "动量守恒"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-modern-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于光电效应、原子跃迁和原子核，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "在光电效应中，保持入射光频率不变，增大入射光强度，光电子的最大初动能增大" },
+        { "id": "B", "text": "β衰变中放出的β射线是原子核外电子脱离原子后形成的电子流" },
+        { "id": "C", "text": "氢原子从高能级向低能级跃迁时，辐射光子的能量等于两个能级的能量之差" },
+        { "id": "D", "text": "放射性元素的半衰期由原子核内部因素决定，与原子所处的化学状态及外部温度、压强无关" }
+      ],
+      "answer": ["C", "D"],
+      "reference": "",
+      "explanation": "正确答案：CD。光电效应中，入射光频率不变时，光电子的最大初动能不变；增大光强只增加单位时间内逸出的光电子数，A 错误。β衰变是原子核内的中子转化为质子时放出一个电子，β射线来自原子核内部，不是核外电子，B 错误。由玻尔理论，原子从高能级向低能级跃迁时辐射的光子能量 $h\\nu=E_m-E_n$，等于两能级能量之差，C 正确。半衰期是大量原子核中有半数发生衰变所需的时间，由原子核内部结构决定，与化学状态、温度、压强等外部条件无关，D 正确。",
+      "tags": ["光电效应", "β衰变", "能级跃迁", "半衰期"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-modern-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "一群处于 $n=4$ 能级的氢原子向低能级跃迁。已知氢原子第 $n$ 能级的能量为 $E_n=-\\frac{13.6}{n^2}\\ \\mathrm{eV}$。用这群氢原子跃迁所辐射的光照射逸出功为 $W_0=2.25\\ \\mathrm{eV}$ 的某金属，则能使该金属发生光电效应的光子种类数，以及逸出光电子的最大初动能分别为（　　）",
+      "options": [
+        { "id": "A", "text": "4 种，$12.75\\ \\mathrm{eV}$" },
+        { "id": "B", "text": "4 种，$10.50\\ \\mathrm{eV}$" },
+        { "id": "C", "text": "3 种，$10.50\\ \\mathrm{eV}$" },
+        { "id": "D", "text": "6 种，$10.50\\ \\mathrm{eV}$" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。一群处于 $n=4$ 能级的氢原子向低能级跃迁，可能辐射的光子能量（记 $E_{mn}=E_m-E_n$）为：$E_{41}=12.75\\ \\mathrm{eV}$，$E_{42}=2.55\\ \\mathrm{eV}$，$E_{43}=0.66\\ \\mathrm{eV}$，$E_{31}=12.09\\ \\mathrm{eV}$，$E_{32}=1.89\\ \\mathrm{eV}$，$E_{21}=10.20\\ \\mathrm{eV}$，共 6 种不同频率的光子。发生光电效应需满足 $h\\nu>W_0=2.25\\ \\mathrm{eV}$，符合条件的为 $12.75\\ \\mathrm{eV}$、$2.55\\ \\mathrm{eV}$、$12.09\\ \\mathrm{eV}$、$10.20\\ \\mathrm{eV}$，共 4 种，故 C、D 项错误。其中能量最大的光子为 $12.75\\ \\mathrm{eV}$，由光电效应方程，光电子的最大初动能 $E_k=12.75\\ \\mathrm{eV}-2.25\\ \\mathrm{eV}=10.50\\ \\mathrm{eV}$，B 正确。A 项漏减逸出功，错把最大光子能量 $12.75\\ \\mathrm{eV}$ 当作最大初动能。",
+      "tags": ["氢原子能级", "跃迁", "光电效应", "光子能量"],
+      "source": "原创"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-math",
+  "categoryTitle": "数学",
+  "pointId": "jext-math-circles",
+  "topic": "圆",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-math-circles-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 $\\odot O$ 中，$AB$ 是直径，点 $C$ 在 $\\odot O$ 上（不与 $A$、$B$ 重合），若 $\\angle ABC=35^\\circ$，则 $\\angle BAC$ 的度数为（ ）",
+      "options": [
+        {"id": "A", "text": "$55^\\circ$"},
+        {"id": "B", "text": "$35^\\circ$"},
+        {"id": "C", "text": "$45^\\circ$"},
+        {"id": "D", "text": "$145^\\circ$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。因为 $AB$ 是 $\\odot O$ 的直径，所以直径所对的圆周角 $\\angle ACB=90^\\circ$。在 $\\triangle ABC$ 中，$\\angle BAC=180^\\circ-\\angle ACB-\\angle ABC=180^\\circ-90^\\circ-35^\\circ=55^\\circ$。选项 B 的 $35^\\circ$ 是 $\\angle ABC$，没有使用直径所对圆周角为直角；选项 C 的 $45^\\circ$ 是把 $\\triangle ABC$ 误当成等腰直角三角形；选项 D 的 $145^\\circ$ 是 $180^\\circ-35^\\circ$，误把 $\\angle BAC$ 与 $\\angle ABC$ 当成互补的角。",
+      "tags": ["圆周角定理", "直径", "三角形内角和"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-circles-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在 $\\odot O$ 中，弦 $AB$ 的长为 $16$，圆心 $O$ 到弦 $AB$ 的距离为 $6$，则 $\\odot O$ 的半径为（ ）",
+      "options": [
+        {"id": "A", "text": "$8$"},
+        {"id": "B", "text": "$10$"},
+        {"id": "C", "text": "$6$"},
+        {"id": "D", "text": "$2\\sqrt{7}$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。过点 $O$ 作 $OC \\perp AB$ 于点 $C$，连接 $OA$。由垂径定理得 $AC=BC=\\frac{1}{2}AB=8$。在 $\\mathrm{Rt}\\triangle OAC$ 中，$OC=6$，由勾股定理得 $OA=\\sqrt{AC^2+OC^2}=\\sqrt{8^2+6^2}=10$，即 $\\odot O$ 的半径为 $10$。选项 A 的 $8$ 只是弦长的一半；选项 C 的 $6$ 是圆心到弦的距离；选项 D 的 $2\\sqrt{7}$ 是用 $\\sqrt{8^2-6^2}=\\sqrt{28}=2\\sqrt{7}$ 算出来的，把半径当成了较小的边，勾股关系用错。",
+      "tags": ["垂径定理", "勾股定理", "圆的半径"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-circles-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知：$AB$ 是 $\\odot O$ 的直径，点 $C$ 在 $\\odot O$ 上（不与 $A$、$B$ 重合），点 $D$ 在 $\\odot O$ 外，且 $AD \\perp CD$ 于点 $D$，$AC$ 平分 $\\angle DAB$。求证：$CD$ 是 $\\odot O$ 的切线。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n证明：连接 $OC$。因为 $OA=OC$（同圆的半径相等），所以 $\\angle OAC=\\angle OCA$。\n因为 $AC$ 平分 $\\angle DAB$，所以 $\\angle DAC=\\angle OAC$，从而 $\\angle DAC=\\angle OCA$，所以 $AD \\parallel OC$（内错角相等，两直线平行）。\n因为 $AD \\perp CD$，所以 $OC \\perp CD$。\n又点 $C$ 在 $\\odot O$ 上，$OC$ 是半径，所以 $CD$ 经过半径 $OC$ 的外端点 $C$ 且垂直于 $OC$，因此 $CD$ 是 $\\odot O$ 的切线。\n\n评分要点：①连接 $OC$，由 $OA=OC$ 得 $\\angle OAC=\\angle OCA$，得 2 分；②结合 $AC$ 平分 $\\angle DAB$ 推出 $\\angle DAC=\\angle OCA$，得 2 分；③由内错角相等判定 $AD \\parallel OC$，得 2 分；④由 $AD \\perp CD$ 转化得 $OC \\perp CD$，并说明 $C$ 在圆上、$OC$ 为半径，从而判定切线，得 2 分。若通过其他等价方式证明 $OC \\perp CD$ 且说明切线判定条件，只要推理正确、条件完整，同等给分。",
+      "explanation": "思路：要证 $CD$ 是切线，已知 $C$ 在圆上，只需证 $OC \\perp CD$。连接 $OC$ 后，由半径相等得等腰三角形 $OAC$，再结合角平分线把 $\\angle DAC$ 转化为与 $\\angle OCA$ 相等，得到 $AD \\parallel OC$；由 $AD \\perp CD$ 即得 $OC \\perp CD$。易错点：一是只写 $OC \\perp CD$ 而不说明 $C$ 在圆上、$OC$ 是半径；二是把 $AD \\parallel OC$ 的依据写错；三是忽略“经过半径外端点且垂直于半径”这一切线判定条件。",
+      "tags": ["切线判定", "等腰三角形", "角平分线", "几何证明"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-circles-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于圆的性质与切线，下列说法正确的是（多选）（ ）",
+      "options": [
+        {"id": "A", "text": "平分弦的直径垂直于弦"},
+        {"id": "B", "text": "同弧所对的圆周角相等"},
+        {"id": "C", "text": "圆的切线垂直于经过切点的半径"},
+        {"id": "D", "text": "经过任意三点的圆有且只有一个"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：BC。B 是圆周角定理的推论：同弧所对的圆周角相等，正确。C 是切线的性质定理：圆的切线垂直于经过切点的半径，正确。A 错误：若被平分的弦本身是直径，则另一条直径虽然平分它，却不一定与它垂直；垂径定理的推论中“平分弦（不是直径）的直径垂直于弦”必须强调弦不是直径，故 A 不一定成立。D 错误：只有不在同一条直线上的三个点才能确定一个圆；若三点共线，则经过这三点的圆不存在。",
+      "tags": ["垂径定理", "圆周角", "切线性质", "确定圆的条件"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-circles-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "在 $\\odot O$ 中，$AB$ 是直径，点 $C$ 在 $\\odot O$ 上（不与 $A$、$B$ 重合），$AD$ 平分 $\\angle BAC$ 交 $\\odot O$ 于点 $D$，过点 $D$ 作 $DE \\perp AC$，交 $AC$ 的延长线于点 $E$。若 $AC=6$，$AB=10$，则 $DE$ 的长为（ ）",
+      "options": [
+        {"id": "A", "text": "$3$"},
+        {"id": "B", "text": "$\\frac{24}{5}$"},
+        {"id": "C", "text": "$4$"},
+        {"id": "D", "text": "$5$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。连接 $OD$、$BC$。因为 $AB$ 是直径，所以 $\\angle ACB=90^\\circ$，由勾股定理得 $BC=\\sqrt{AB^2-AC^2}=\\sqrt{10^2-6^2}=8$。由 $AD$ 平分 $\\angle BAC$ 得 $\\angle BAD=\\angle DAC$；又 $OA=OD$，所以 $\\angle OAD=\\angle ODA$，从而 $\\angle ODA=\\angle DAC$，故 $OD \\parallel AC$。过点 $O$ 作 $OH \\perp AC$ 于点 $H$。因为 $O$ 是 $AB$ 的中点，$OH \\parallel BC$（都垂直于 $AC$），所以 $H$ 是 $AC$ 的中点，$OH=\\frac{1}{2}BC=4$。又 $DE \\perp AC$，$OD \\parallel AC$，所以 $OD \\parallel EH$，$DE \\parallel OH$，四边形 $ODEH$ 是矩形，故 $DE=OH=4$。选项 A 的 $3$ 是 $AC$ 的一半；选项 B 的 $\\frac{24}{5}$ 是 $\\mathrm{Rt}\\triangle ABC$ 斜边 $AB$ 上的高；选项 D 的 $5$ 是圆的半径，都不是 $DE$ 的长。",
+      "tags": ["圆周角", "角平分线", "平行线", "矩形", "圆的综合"],
+      "source": "原创"
+    }
+  ]
+}

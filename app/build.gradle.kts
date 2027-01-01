@@ -30,8 +30,8 @@ android {
         applicationId = "com.mychen.qingxue"
         minSdk = 26
         targetSdk = 36
-        versionCode = 14
-        versionName = "1.9.4-preview"
+    versionCode = 15
+    versionName = "1.9.5-preview"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
@@ -76,6 +76,11 @@ android {
     }
 
     packaging {
+        jniLibs {
+            // sherpa-onnx AAR 含 4 个 ABI；APK 只保留 arm64-v8a（真机）与 x86_64（模拟器/单元测试），
+            // 排除 armeabi-v7a 与 x86 以显著减小安装包（本地语音识别需要 64 位设备）。
+            excludes += setOf("lib/armeabi-v7a/**", "lib/x86/**")
+        }
         resources {
             excludes += setOf(
                 "/META-INF/{AL2.0,LGPL2.1}",
@@ -130,6 +135,9 @@ dependencies {
     implementation(libs.okhttp)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
+
+    // 本地离线语音识别：sherpa-onnx（SenseVoiceSmall），模型由用户在设置页按需下载，不随 APK 打包。
+    implementation(files("libs/sherpa-onnx-2.0.4.aar"))
 
     // Markdown + LaTeX rendering (AndroidView + Markwon).
     implementation(libs.markwon.core)

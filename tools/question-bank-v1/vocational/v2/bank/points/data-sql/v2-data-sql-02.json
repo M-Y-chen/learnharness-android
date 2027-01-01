@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "data",
+  "directionTitle": "大数据技术",
+  "courseId": "data-sql",
+  "courseTitle": "SQL与数据仓库",
+  "pointId": "v2-data-sql-02",
+  "topic": "SQL查询与条件过滤",
+  "chapterNo": 2,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-data-sql-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在标准 SQL 中，要查询 `orders` 表中 `amount` 大于或等于 100 且小于 200 的订单，下列 `WHERE` 条件写法正确的是（　）。",
+      "options": [
+        {"id": "A", "text": "`WHERE amount > 100 AND amount < 200`"},
+        {"id": "B", "text": "`WHERE amount >= 100 OR amount <= 200`"},
+        {"id": "C", "text": "`WHERE amount >= 100 AND amount < 200`"},
+        {"id": "D", "text": "`WHERE amount BETWEEN 100 AND 200`"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。题干要求金额大于或等于 100（含 100）且小于 200（不含 200），应写成 `amount >= 100 AND amount < 200`。A 的 `> 100` 会漏掉金额恰好为 100 的订单；B 使用 `OR`，只要满足任一条件就会返回，范围被大大放宽；D 的 `BETWEEN` 在标准 SQL 中包含两端，即等价于 `amount >= 100 AND amount <= 200`，会多出金额恰好为 200 的订单。",
+      "tags": ["SQL", "WHERE", "BETWEEN", "条件过滤"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某订单表 `orders` 中有 6 条记录，依次为订单号、状态、金额：`(101, '已支付', 120)`、`(102, '待支付', 40)`、`(103, '已取消', 50)`、`(104, '已支付', 200)`、`(105, NULL, 90)`、`(106, '已支付', 60)`。执行下列查询后，返回的订单号及行数是（　）。\n`SELECT order_id FROM orders WHERE status <> '已取消' AND amount >= 60 ORDER BY amount DESC`",
+      "options": [
+        {"id": "A", "text": "`104、101、105、106，共 4 行`"},
+        {"id": "B", "text": "`104、101、106、102，共 4 行`"},
+        {"id": "C", "text": "`106、101、104，共 3 行`"},
+        {"id": "D", "text": "`104、101、106，共 3 行`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。逐行判断：101 状态为已支付且金额 120，满足；102 金额 40 不满足 `amount >= 60`；103 状态为已取消，不满足；104 满足；105 的 `status` 为 NULL，`NULL <> '已取消'` 的结果是 UNKNOWN，不能通过 WHERE 筛选，因此不返回；106 满足。符合条件的订单为 104（200）、101（120）、106（60），按金额降序排列即 `104、101、106`，共 3 行。A 误把 NULL 当作满足条件；B 漏掉了金额筛选条件，把 102 也计入；C 把金额排序方向写反成了升序。",
+      "tags": ["SQL", "WHERE", "NULL", "ORDER BY"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某连锁超市的订单表 `orders` 字段为：`order_id`（订单号）、`store_id`（门店编号）、`order_date`（下单日期）、`channel`（渠道：线上/线下）、`amount`（金额）、`coupon_code`（优惠券编码，可为空）。另有门店表 `stores(store_id, store_name)`。请回答下列查询需求的关键条件或子句（不需要写完整 SQL）：\n(1) 查询 2026 年 3 月金额在 100 元及以上（含 100 元）的线上订单，`WHERE` 条件应怎么写？\n(2) 查询使用了优惠券的订单，`coupon_code` 应如何判断？\n(3) 查询没有使用优惠券的订单，为什么不能写 `coupon_code = NULL`？应怎么写？\n(4) 查询门店名称以“东”开头的门店，`LIKE` 模式怎么写？如果名称本身包含下划线 `_`，直接写 `_` 会有什么问题？应如何匹配字面下划线？\n(5) 查询金额最高的 3 笔订单的订单号和金额，按金额从高到低排列，写出标准 SQL 的排序与取行子句。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可写 `WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01' AND channel = '线上' AND amount >= 100`。用“大于等于月初、小于下月初”的半开区间，可以完整覆盖 3 月且不受时间部分影响；也可用 `EXTRACT(YEAR FROM order_date) = 2026 AND EXTRACT(MONTH FROM order_date) = 3` 表达年月，但范围写法通常更利于利用日期索引。\n(2) 使用 `coupon_code IS NOT NULL` 判断优惠券编码不为空；若业务用空字符串表示未使用，还应结合 `coupon_code <> ''` 排除空字符串（具体按实际存储约定）。\n(3) 因为 NULL 表示未知或缺失，`coupon_code = NULL` 的结果是 UNKNOWN，而不是真，WHERE 不会保留这些行；应使用 `coupon_code IS NULL`（SQL 中判断空值要用 `IS NULL` / `IS NOT NULL`，不能用 `=` 或 `<>` 与 NULL 比较）。\n(4) 名称以“东”开头可写 `WHERE store_name LIKE '东%'`，其中 `%` 匹配任意长度的字符序列（包括零个字符）。`_` 在 `LIKE` 中是通配符，匹配任意单个字符，直接写 `_` 并不能只匹配字面下划线；若要匹配字面下划线，应使用 `ESCAPE` 指定转义符，例如 `WHERE store_name LIKE '%!_%' ESCAPE '!'`。\n(5) 在标准 SQL 中可写 `ORDER BY amount DESC FETCH FIRST 3 ROWS ONLY`。若第 3 名存在并列、业务希望全部保留，可在支持时使用 `FETCH FIRST 3 ROWS WITH TIES` 或按业务规则处理并列。\n评分要点：第(1)问日期范围、渠道、金额条件正确得 2 分；第(2)问答出 `IS NOT NULL` 得 1 分；第(3)问答出 NULL 比较结果为 UNKNOWN、需用 `IS NULL` 得 2 分；第(4)问答出 `LIKE '东%'` 得 1 分，答出 `_` 是通配符及使用 `ESCAPE` 匹配字面下划线得 1 分，共 2 分；第(5)问答出 `ORDER BY amount DESC` 与 `FETCH FIRST 3 ROWS ONLY` 得 1 分。意思相近即可。",
+      "explanation": "本题考查 SQL 条件过滤中的日期范围、NULL 判断、LIKE 通配符与标准取行写法。日期区间宜用半开区间；判断空值必须用 `IS NULL` / `IS NOT NULL`；`LIKE` 中 `%` 匹配任意长度序列、`_` 匹配任意单个字符，匹配字面下划线需要 `ESCAPE`；标准 SQL 可用 `FETCH FIRST n ROWS ONLY` 限制返回行数，并配合 `ORDER BY` 使用。常见错误是写 `= NULL`、把 `_` 当作普通字符，以及日期条件只写到上界而漏掉整月覆盖。",
+      "tags": ["SQL", "WHERE", "NULL", "LIKE", "FETCH FIRST", "条件过滤"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 SQL 查询与条件过滤，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`WHERE` 子句在 `ORDER BY` 排序之前对行进行筛选，被过滤掉的行不会出现在查询结果中"},
+        {"id": "B", "text": "在 `WHERE` 条件中，`AND` 的优先级低于 `OR`，所以 `a = 1 OR b = 2 AND c = 3` 等价于 `(a = 1 OR b = 2) AND c = 3`"},
+        {"id": "C", "text": "`SELECT DISTINCT city FROM stores` 会返回去重后的城市列表"},
+        {"id": "D", "text": "`ORDER BY amount DESC, order_date ASC` 表示先按金额降序排列，金额相同时再按日期升序排列"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。`WHERE` 在排序前筛选行，不满足条件的行不会进入后续处理，A 正确；`DISTINCT` 会去除结果中的重复值，C 正确；`ORDER BY` 指定多列时依次排序，前一列值相同再按后一列排序，D 正确。B 错误：`AND` 的优先级高于 `OR`，`a = 1 OR b = 2 AND c = 3` 实际等价于 `a = 1 OR (b = 2 AND c = 3)`；若想表达先或后与，需要加括号。",
+      "tags": ["SQL", "WHERE", "优先级", "DISTINCT", "ORDER BY"],
+      "source": "原创"
+    }
+  ]
+}

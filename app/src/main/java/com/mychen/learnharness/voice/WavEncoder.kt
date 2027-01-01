@@ -17,11 +17,17 @@ object WavEncoder {
     /** 录音时长上限：120 秒。 */
     const val MAX_DURATION_MS = 120_000L
 
+    /** 理阶 Pro 语音单次时长上限：60 秒（服务端也会校验）。 */
+    const val PRO_MAX_DURATION_MS = 60_000L
+
     /** 上传/录音字节上限：8 MiB。 */
     const val MAX_BYTES = 8 * 1024 * 1024
 
     /** 120 秒 PCM 数据的字节数（3,840,000 < 8 MiB，因此时长上限先于大小上限生效）。 */
     const val MAX_PCM_BYTES = BYTES_PER_SECOND * 120
+
+    /** 60 秒 PCM 数据的字节数（Pro 语音上限）。 */
+    const val PRO_MAX_PCM_BYTES = BYTES_PER_SECOND * 60
 
     /** 把 PCM16 little-endian 数据封装为带 44 字节头的 WAV。 */
     fun encode(pcm16: ByteArray, sampleRate: Int = SAMPLE_RATE): ByteArray {
@@ -46,9 +52,15 @@ object WavEncoder {
 
     fun durationMsForPcm(pcmBytes: Int): Long = pcmBytes.toLong() * 1000L / BYTES_PER_SECOND.toLong()
 
-    /** 录音循环的自动停止条件：到达 120 秒或（含头的）WAV 超过 8 MiB。 */
-    fun reachedLimit(pcmBytes: Int): Boolean =
-        pcmBytes >= MAX_PCM_BYTES || HEADER_SIZE.toLong() + pcmBytes > MAX_BYTES
+    /** 指定时长上限对应的 PCM 字节数（上限封顶在 120 秒 / 8 MiB）。 */
+    fun maxPcmBytesForDuration(maxDurationMs: Long): Int {
+        val cappedMs = maxDurationMs.coerceIn(0L, MAX_DURATION_MS)
+        return minOf(cappedMs * BYTES_PER_SECOND / 1000L, MAX_PCM_BYTES.toLong()).toInt()
+    }
+
+    /** 录音循环的自动停止条件：到达时长上限（默认 120 秒；Pro 60 秒）或（含头的）WAV 超过 8 MiB。 */
+    fun reachedLimit(pcmBytes: Int, maxDurationMs: Long = MAX_DURATION_MS): Boolean =
+        pcmBytes >= maxPcmBytesForDuration(maxDurationMs) || HEADER_SIZE.toLong() + pcmBytes > MAX_BYTES
 
     sealed interface Inspection {
         data class Valid(val durationMs: Long, val pcmBytes: Int) : Inspection

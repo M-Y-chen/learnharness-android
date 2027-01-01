@@ -1,0 +1,2065 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-net-security-b",
+  "title": "网络安全运维工程师岗位笔试模拟卷（B卷）",
+  "jobId": "job-net-security",
+  "jobTitle": "网络安全运维工程师",
+  "familyId": "fam-network",
+  "familyTitle": "网络与安全",
+  "directionId": "net",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "安全运维人员分析认证日志时发现：凌晨 2:00 至 2:20，同一外部来源地址对某管理员账号连续发起 400 余次登录尝试，其中失败 398 次，随后出现 1 次成功登录。下列判断与处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "属于正常现象，无需处理，继续观察即可"
+        },
+        {
+          "id": "B",
+          "text": "疑似口令被猜测或账号凭证泄露，应立即核实账号状态，按预案锁定账号、改密并排查成功登录后的会话与操作"
+        },
+        {
+          "id": "C",
+          "text": "直接重启该业务系统，等待日志自动恢复"
+        },
+        {
+          "id": "D",
+          "text": "删除相关认证日志，避免账号信息泄露"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。短时间大量失败后紧跟成功登录，是账号被暴力尝试或凭证泄露的典型特征，应立即核实并锁定、改密、排查成功登录后的操作与影响。A 会错过止损时机；C 重启不能解决账号被突破的问题，还可能丢失内存证据；D 删除日志会破坏溯源证据，属于严重错误做法。",
+      "tags": [
+        "网络安全运维工程师",
+        "日志分析",
+        "账号安全"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "安全运维人员审核防火墙策略时，发现一条允许互联网任意地址访问内网数据库服务器 3306 端口的规则已生效。下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "保持现状，数据库有口令保护即可"
+        },
+        {
+          "id": "B",
+          "text": "把该规则放宽到允许全部端口，便于业务排障"
+        },
+        {
+          "id": "C",
+          "text": "核实业务是否确需外网直连，无必要则立即下线该规则；确需访问的应收窄来源地址、启用访问控制与审计，并履行审批"
+        },
+        {
+          "id": "D",
+          "text": "只修改规则名称，不做其他调整"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。数据库端口不应暴露给互联网任意地址；应按业务必要性核查，非必要即下线，确有必要时限定来源并配合认证、加密和审计，同时走审批。A 把安全完全寄托于数据库口令，忽视暴露面和弱口令风险；B 扩大放行范围更危险；D 改名不能改变规则实际放行效果。",
+      "tags": [
+        "网络安全运维工程师",
+        "防火墙策略",
+        "策略审计"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "安全运维平台统计某日日志：某来源对业务系统发起 3000 次登录尝试，其中失败 2985 次、成功 15 次。该来源登录尝试的失败率约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5%"
+        },
+        {
+          "id": "B",
+          "text": "15%"
+        },
+        {
+          "id": "C",
+          "text": "1.5%"
+        },
+        {
+          "id": "D",
+          "text": "99.5%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。失败率＝失败次数÷总尝试次数＝2985÷3000×100%＝99.5%。A 把成功 15 次所占的 0.5% 误当成失败率；B 直接拿成功次数 15 当百分数；C 属于简单数字拼凑，没有计算依据。",
+      "tags": [
+        "网络安全运维工程师",
+        "日志统计",
+        "失败率计算"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "某内部业务系统的 TLS 证书有效期至 2027 年 3 月 15 日。安全运维制度要求至少提前 30 天启动证书更换。最迟应在哪一天启动更换工作？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "2027 年 2 月 13 日"
+        },
+        {
+          "id": "B",
+          "text": "2027 年 2 月 15 日"
+        },
+        {
+          "id": "C",
+          "text": "2027 年 3 月 1 日"
+        },
+        {
+          "id": "D",
+          "text": "2027 年 3 月 15 日"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。2027 年为平年，2 月有 28 天。从 3 月 15 日往前推 30 天：3 月 15 日前推 15 天为 2 月 28 日，再前推 15 天为 2 月 13 日，因此最迟应在 2027 年 2 月 13 日启动更换。B 只提前 28 天，不满足提前 30 天的要求；C 只提前 14 天；D 到期当天再换已无法保证业务不中断。",
+      "tags": [
+        "网络安全运维工程师",
+        "证书管理",
+        "日期计算"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "某次漏洞排查发现三类问题：①对外提供服务的服务器存在可被远程利用的高危漏洞；②内网办公终端的几个中危漏洞；③测试环境的一处低危信息泄露。在修复资源有限的情况下，应优先处理（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "③测试环境低危信息泄露"
+        },
+        {
+          "id": "B",
+          "text": "①对外服务器可被远程利用的高危漏洞"
+        },
+        {
+          "id": "C",
+          "text": "②内网办公终端中危漏洞"
+        },
+        {
+          "id": "D",
+          "text": "三类问题都可暂不处理，等统一采购后再说"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。漏洞修复优先级应结合危害程度、暴露面和被利用可能性：互联网暴露的高危远程漏洞影响大、门槛低，应最先修复或临时缓解。A 的测试环境低危信息泄露影响相对有限；C 中危且在内网，通常排在互联网高危之后，但也不可长期搁置；D 不处理会让高危漏洞持续暴露。",
+      "tags": [
+        "网络安全运维工程师",
+        "漏洞修复",
+        "优先级"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "安全运维值班人员发现核心业务系统在短时间内出现大量异常外联，疑似发生数据外泄。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先自行调查数天，确认后再决定是否上报"
+        },
+        {
+          "id": "B",
+          "text": "立即断开企业全部互联网出口，不区分业务"
+        },
+        {
+          "id": "C",
+          "text": "按应急预案立即上报并启动响应，保护现场与证据，评估影响后经批准采取隔离、阻断等遏制措施"
+        },
+        {
+          "id": "D",
+          "text": "先删除异常外联日志，避免检查时被发现问题"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。疑似数据外泄属于需要立即响应的事件，应第一时间上报、启动预案，保护证据，在评估影响后按批准方案遏制，兼顾止损与业务连续性。A 延迟上报会扩大数据外泄风险；B 不区分业务切断全部出口，可能造成更大范围停摆，应精准遏制；D 删除日志属于破坏证据，严重违反事件处置要求。",
+      "tags": [
+        "网络安全运维工程师",
+        "事件上报",
+        "应急响应"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-03",
+      "topic": "加密、数字签名与证书基础",
+      "prompt": "某公司员工向审批系统提交电子报销单，系统使用员工的私钥对报销单摘要进行签名，接收方使用该员工的公钥验证签名。该机制主要能够保证（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "报销单内容未被篡改，并且可以确认签名来自该员工，员工不能否认"
+        },
+        {
+          "id": "B",
+          "text": "报销单内容被加密，除该员工外任何人都无法查看"
+        },
+        {
+          "id": "C",
+          "text": "报销单在网络中传输的速度更快"
+        },
+        {
+          "id": "D",
+          "text": "员工的私钥会被自动备份，不会丢失"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。数字签名通常先对消息计算摘要，再用签名者的私钥对摘要进行签名处理；接收方用签名者的公钥验证签名。若验证通过，说明消息内容与签名时一致、未被篡改，并且签名只能用对应私钥生成，因此可实现身份认证和不可否认性，A 正确。B 错误：数字签名主要解决完整性、身份认证和不可否认性，不提供加密保护，任何人都可能看到报销单内容；C 错误：签名与验签需要额外计算，不会使传输更快；D 错误：签名机制不负责自动备份私钥，私钥需要员工或系统自行妥善保管。",
+      "tags": [
+        "数字签名",
+        "私钥",
+        "公钥",
+        "不可否认性"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "某早期共享式以太网使用集线器连接多台主机，主机采用 CSMA/CD 机制发送数据。下列关于其发送过程的描述中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机发送前先监听信道，信道空闲时开始发送；发送过程中继续检测冲突，检测到冲突后停止发送并等待随机时间后重试"
+        },
+        {
+          "id": "B",
+          "text": "主机随时可以发送，即使信道上已有其他主机在发送，也不会产生冲突"
+        },
+        {
+          "id": "C",
+          "text": "主机检测到冲突后立即停止发送，并在固定时间后重试，不需要随机退避"
+        },
+        {
+          "id": "D",
+          "text": "CSMA/CD 依靠交换机端口隔离冲突域，因此集线器网络中不会发生冲突"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。共享式以太网中所有主机处于同一个冲突域，CSMA/CD 的工作过程可概括为“先听后发、边发边听、冲突停发、随机重发”：发送前监听信道，空闲时发送；发送期间检测冲突，一旦检测到冲突就停止发送、发出阻塞信号，并等待随机长度的退避时间后重试，A 正确。B 错误：共享信道上同时发送会产生冲突；C 错误：冲突后需要随机退避而不是固定时间重试，固定时间容易让多台主机再次同时发送；D 错误：集线器不隔离冲突域，交换机端口才隔离冲突域，且集线器网络中仍会发生冲突。",
+      "tags": [
+        "CSMA/CD",
+        "以太网",
+        "冲突域"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-03",
+      "topic": "静态路由与默认路由",
+      "prompt": "路由器收到目的地址为 10.1.2.3 的 IP 分组，其路由表中存在以下可达且优先级相同的匹配项：10.0.0.0/8、10.1.0.0/16、10.1.2.0/24 和默认路由 0.0.0.0/0。路由器应选择（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "10.1.2.0/24，因为它是匹配该目的地址的最长前缀路由"
+        },
+        {
+          "id": "B",
+          "text": "10.1.0.0/16，因为它是第一个匹配的汇总路由"
+        },
+        {
+          "id": "C",
+          "text": "10.0.0.0/8，因为它的地址范围最大、优先级最高"
+        },
+        {
+          "id": "D",
+          "text": "0.0.0.0/0，因为默认路由可以匹配所有目的地址，优先级最高"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。10.1.2.3 同时落在 10.0.0.0/8、10.1.0.0/16、10.1.2.0/24 和默认路由 0.0.0.0/0 的范围内。路由器采用最长前缀匹配原则，在都匹配的路由中选择前缀最长的一条，即 10.1.2.0/24，A 正确。B、C 的前缀分别只有 16 位和 8 位，不如 /24 具体；D 错误：默认路由虽然能匹配所有目的地址，但前缀长度为 0，只在没有更具体匹配路由时才使用，优先级并不高于明细路由。",
+      "tags": [
+        "最长前缀匹配",
+        "路由查找",
+        "默认路由"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-04",
+      "topic": "Web常见攻击与防护",
+      "prompt": "某网站登录接口把用户输入的用户名和密码直接拼接成 SQL 语句，攻击者输入特殊构造的内容后绕过了登录验证。该漏洞及防护措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "跨站脚本攻击，应对输出进行 HTML 转义"
+        },
+        {
+          "id": "B",
+          "text": "跨站请求伪造，应增加随机令牌"
+        },
+        {
+          "id": "C",
+          "text": "SQL 注入，应使用参数化查询（预编译语句）并对输入进行校验"
+        },
+        {
+          "id": "D",
+          "text": "文件上传漏洞，应限制上传文件的类型和大小"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。登录接口把用户输入直接拼接进 SQL 语句，攻击者可以构造特殊输入改变原语句的逻辑，从而绕过验证，这属于 SQL 注入。防护的核心是使用参数化查询或预编译语句，使用户输入作为数据处理而不是当作 SQL 代码执行，同时配合输入校验、最小权限数据库账号等措施，C 正确。A 跨站脚本攻击针对浏览器端脚本执行；B 跨站请求伪造是借用用户已登录的身份发起非预期请求；D 文件上传漏洞与上传功能相关，均不符合本题“拼接 SQL 语句绕过登录”的描述。",
+      "tags": [
+        "SQL 注入",
+        "参数化查询",
+        "Web 防护"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某企业要把 192.168.10.0/24 划分成 4 个大小相等的子网，每个子网可用的主机地址数量相同。划分后每个子网的子网掩码和可用主机地址数分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "255.255.255.128，126"
+        },
+        {
+          "id": "B",
+          "text": "255.255.255.192，64"
+        },
+        {
+          "id": "C",
+          "text": "255.255.255.192，62"
+        },
+        {
+          "id": "D",
+          "text": "255.255.255.240，14"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。把 /24 划分成 4 个等长子网，需要从主机号中借 2 位作为子网号，前缀变为 /26，对应子网掩码 255.255.255.192。每个子网共有 2 的 6 次方即 64 个地址，扣除网络地址和广播地址后，可用主机地址为 62 个。A 的 /25 只能划分出 2 个子网；B 把 64 个地址全部当成可用主机地址，没有扣除网络地址和广播地址；D 的 /28 每个子网只有 14 个可用地址，不符合划分 4 个等长子网的要求。",
+      "tags": [
+        "子网划分",
+        "子网掩码",
+        "IPv4"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-04",
+      "topic": "动态路由基础（RIP/OSPF）",
+      "prompt": "RIP 使用距离矢量算法，为防止路由环路采用了多种机制。下列关于 RIP 的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "RIP 允许的最大跳数为 16，超过 16 跳的网络仍可通过"
+        },
+        {
+          "id": "B",
+          "text": "RIP 是链路状态协议，每台路由器都会向全网泛洪链路状态信息"
+        },
+        {
+          "id": "C",
+          "text": "RIP 通过水平分割、毒性逆转和触发更新等机制减少路由环路的影响，最大有效跳数为 15，16 跳视为不可达"
+        },
+        {
+          "id": "D",
+          "text": "OSPF 以跳数作为唯一度量值，因此总是选择经过路由器数量最少的路径"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。RIP 是距离矢量协议，通过水平分割、毒性逆转、触发更新以及最大跳数限制等机制减少路由环路的影响；最大有效跳数为 15，16 跳视为不可达，C 正确。A 错误：RIP 最大有效跳数是 15，达到 16 跳即视为不可达，不存在“超过 16 跳仍可通过”；B 错误：RIP 是距离矢量协议，向相邻路由器通告路由信息，不是泛洪链路状态信息的链路状态协议；D 错误：OSPF 是链路状态协议，常用基于带宽计算的链路开销作为度量值，不以跳数作为唯一度量值。",
+      "tags": [
+        "RIP",
+        "路由环路",
+        "距离矢量"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-05",
+      "topic": "无线与终端安全",
+      "prompt": "某员工在咖啡厅连接免费无线网络后登录公司邮箱，随后怀疑账号被窃听。下列关于该风险与防护的说法中，最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主要风险是手机电池耗电加快，关闭蓝牙即可解决"
+        },
+        {
+          "id": "B",
+          "text": "主要风险是无线信号弱，靠近热点即可解决"
+        },
+        {
+          "id": "C",
+          "text": "公共无线网络只会影响上网速度，不会影响账号安全，无需处理"
+        },
+        {
+          "id": "D",
+          "text": "公共无线网络可能被伪造热点或遭到窃听，应避免直接处理敏感业务，必要时使用可信 VPN 并启用多因素认证"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。公共无线网络环境中，攻击者可能搭建名称相似的伪造热点，或对无线流量进行窃听，员工登录邮箱等敏感操作可能泄露账号口令或会话信息；应尽量避免在公共网络处理敏感业务，必须使用时通过可信 VPN 加密传输，并为账号启用多因素认证，D 正确。A、B 把问题归为电池或信号，与账号被窃听的风险无关；C 错误：公共无线网络的风险不仅是速度，还包括窃听、会话劫持和伪造热点等账号安全风险。",
+      "tags": [
+        "公共无线网络",
+        "中间人攻击",
+        "VPN",
+        "多因素认证"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-05",
+      "topic": "传输层TCP与UDP",
+      "prompt": "TCP 建立连接采用三次握手。某次连接中，客户端选择的初始序号为 1000，服务端选择的初始序号为 5000，客户端发送的第一个 SYN 报文不携带数据。服务端回复的 SYN+ACK 报文中，确认号字段的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "5000"
+        },
+        {
+          "id": "B",
+          "text": "5001"
+        },
+        {
+          "id": "C",
+          "text": "1000"
+        },
+        {
+          "id": "D",
+          "text": "1001"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。SYN 报文虽然不携带数据，但要占用一个序号。客户端初始序号为 1000，服务端收到后应确认序号 1000 加 1，即确认号为 1001，表示已收到客户端的 SYN 并期待下一个字节序号为 1001。A 5000 是服务端自己的初始序号；B 5001 是客户端收到服务端 SYN+ACK 后应回复的确认号，不是服务端此时给出的确认号；C 1000 没有把 SYN 占用的一个序号计算在内。",
+      "tags": [
+        "TCP",
+        "三次握手",
+        "序号"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-05",
+      "topic": "访问控制列表ACL",
+      "prompt": "某接口入方向应用了一条 ACL，规则按顺序为：①拒绝源地址 192.168.1.10；②允许源地址 192.168.1.0/24；③允许所有源地址。主机 192.168.1.10 发出的报文到达该接口时，处理结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "允许，因为该地址属于 192.168.1.0/24，会命中第②条规则"
+        },
+        {
+          "id": "B",
+          "text": "拒绝，因为 ACL 默认拒绝所有流量，前三条规则不生效"
+        },
+        {
+          "id": "C",
+          "text": "允许，因为最后一条规则允许所有源地址"
+        },
+        {
+          "id": "D",
+          "text": "拒绝，因为 ACL 按顺序自上而下匹配，该地址先命中第①条拒绝规则"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。ACL 规则按配置顺序自上而下逐条匹配，报文一旦命中某条规则就按该规则处理，不再继续向下匹配。192.168.1.10 先命中第①条拒绝规则，因此被拒绝，D 正确。A 错误：虽然该地址属于 192.168.1.0/24，但第②条在第①条之后，不会被执行；B 错误：ACL 末尾通常有隐式拒绝所有流量，但本题中报文已经明确命中第①条，不是因为默认拒绝而被拒绝；C 错误：第③条位于第①条之后，报文不会继续匹配到它。",
+      "tags": [
+        "ACL",
+        "规则顺序",
+        "匹配"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-06",
+      "topic": "安全运维、日志与应急响应",
+      "prompt": "某次安全事件调查中，管理员发现服务器、防火墙和终端日志的时间不一致，给攻击路径还原带来困难。为改善该问题，最合适的措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关闭部分设备的日志功能，以减少时间差异"
+        },
+        {
+          "id": "B",
+          "text": "为网络设备、服务器和终端配置统一的时钟源，使日志时间保持一致"
+        },
+        {
+          "id": "C",
+          "text": "只保留一台设备的日志，其他设备不再记录"
+        },
+        {
+          "id": "D",
+          "text": "改为人工记录关键操作时间，不再使用系统日志"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。日志时间不一致会影响事件关联分析，应让网络设备、服务器和终端使用统一的时钟源（如配置网络时间同步），使各设备日志的时间基准一致，便于按时间顺序还原攻击过程，B 正确。A 错误：关闭日志会损失审计和溯源信息，不能解决时间不一致问题；C 错误：只保留一台设备的日志无法形成完整的证据链；D 错误：人工记录效率低、易出错且难以覆盖大量设备，不能用它替代系统日志的时间同步。",
+      "tags": [
+        "日志",
+        "时间同步",
+        "溯源"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-06",
+      "topic": "应用层协议与常见网络服务",
+      "prompt": "某新接入办公网的主机设置为自动获取 IP 地址，开机后通过 DHCP 获取配置。下列关于该过程的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机启动后首先以单播方式发送 DHCP Discover 报文，因为此时它已经知道 DHCP 服务器的地址"
+        },
+        {
+          "id": "B",
+          "text": "若主机与 DHCP 服务器不在同一网段，可由 DHCP 中继代理转发 DHCP 报文"
+        },
+        {
+          "id": "C",
+          "text": "DHCP 服务器只分配 IP 地址，不提供子网掩码和默认网关等参数"
+        },
+        {
+          "id": "D",
+          "text": "主机获得 IP 地址后该地址永久归其使用，不再需要续租"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。当主机与 DHCP 服务器位于不同网段时，可在网关或三层设备上配置 DHCP 中继，将 DHCP 报文转发给服务器，B 正确。A 错误：主机刚启动时没有 IP 地址，也不知道 DHCP 服务器地址，DHCP Discover 以广播方式发送；C 错误：DHCP 除 IP 地址外，还可以分配子网掩码、默认网关、DNS 服务器地址等参数；D 错误：DHCP 分配的地址通常有租约期限，客户端需要在租期到期前续租，并非永久占有。",
+      "tags": [
+        "DHCP",
+        "中继",
+        "租约"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-06",
+      "topic": "NAT与网络互联配置",
+      "prompt": "某企业内网使用 192.168.1.0/24，出口路由器启用源 NAT，让内网主机访问互联网。下列关于该场景的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "互联网上的主机可以直接主动访问内网 192.168.1.10 上的 Web 服务，不需要额外配置"
+        },
+        {
+          "id": "B",
+          "text": "内网主机访问互联网时，出口设备会把源 IP 地址（以及端口）转换为公网地址，并在返回流量到达时转换回来"
+        },
+        {
+          "id": "C",
+          "text": "启用源 NAT 后，内网主机发往互联网的报文源 IP 地址仍然是 192.168.1.10"
+        },
+        {
+          "id": "D",
+          "text": "静态 NAT 只能实现多对多的动态地址转换，不能为内网服务器固定映射公网地址"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。启用源 NAT（常见为 NAPT）后，内网主机访问互联网时，出口设备把报文的源 IP 地址（以及源端口）转换为公网地址和端口，并记录转换表项；互联网主机的返回流量到达时，再根据表项把目的地址和端口转换回内网主机的地址和端口，B 正确。A 错误：私有地址不能直接在互联网上路由，外部主机主动访问内网服务需要配置目的 NAT（端口映射或静态映射）等，不能默认直接访问；C 错误：转换后发往互联网的报文源 IP 地址已变为公网地址，而不是 192.168.1.10；D 错误：静态 NAT 通常是一对一的固定映射，正适合为内网服务器发布固定的公网地址，多对多动态转换属于动态 NAT 或 NAPT 的范畴。",
+      "tags": [
+        "源 NAT",
+        "NAPT",
+        "地址转换"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "关于漏洞排查与修复管理，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "建立资产清单，明确漏洞对应的资产、责任人和修复期限"
+        },
+        {
+          "id": "B",
+          "text": "所有漏洞都必须在发现当天修复，无需评估影响和修复条件"
+        },
+        {
+          "id": "C",
+          "text": "漏洞扫描结果可直接发到公开群组，方便所有人查看"
+        },
+        {
+          "id": "D",
+          "text": "修复后进行复测验证；暂不能及时修复的，采取临时缓解措施并持续跟踪"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。漏洞管理要落到资产、责任人和期限，修复后复测，无法立即修复的要有临时缓解与跟踪。B 不区分漏洞危害与业务影响，要求当天全部修复不现实，也不利于合理安排窗口；C 公开漏洞详情可能暴露内部资产信息，应控制知悉范围，按制度向相关责任人通报。",
+      "tags": [
+        "网络安全运维工程师",
+        "漏洞管理",
+        "修复闭环"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "关于加密、数字证书与密钥管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对称加密的密钥可以通过明文邮件群发给所有相关人员，方便使用"
+        },
+        {
+          "id": "B",
+          "text": "为提高协作效率，可将服务器私钥和口令保存在公开共享文档中"
+        },
+        {
+          "id": "C",
+          "text": "应建立证书台账，记录用途、责任人、有效期和部署位置，到期前续期并验证"
+        },
+        {
+          "id": "D",
+          "text": "密钥和口令应最小授权、专人保管、定期轮换，并留存使用和交接记录"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。证书要建台账、提前续期并验证，密钥要最小授权、专人保管、定期轮换并留痕，这是密钥全生命周期管理的基本要求。A 明文群发对称密钥、B 公开保存私钥和口令，都会造成密钥泄露，使加密形同虚设，明显错误。",
+      "tags": [
+        "网络安全运维工程师",
+        "加密",
+        "证书与密钥"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "安全运维人员需要向业务部门通报漏洞或安全事件，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用业务人员能理解的语言说明风险、影响范围、修复建议和时限，并明确联系人"
+        },
+        {
+          "id": "B",
+          "text": "涉及个人信息的事件按制度上报，控制知悉范围，避免在通报中泄露敏感信息"
+        },
+        {
+          "id": "C",
+          "text": "把受影响系统的内部地址、漏洞细节和处置进展直接发布到公开社交平台"
+        },
+        {
+          "id": "D",
+          "text": "未经授权直接采集员工个人聊天记录用于排查"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。对业务部门通报要讲清风险和行动项，涉及个人信息的事件要按制度上报并控制知悉范围。C 在公开社交平台披露内部地址和漏洞细节会增加被利用风险，也违反信息发布管理；D 未经授权采集个人聊天记录侵犯个人信息权益，应依法依规按审批范围取证。",
+      "tags": [
+        "网络安全运维工程师",
+        "安全通报",
+        "合规"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-01",
+      "topic": "网络体系结构与OSI/TCP-IP模型",
+      "prompt": "关于网络体系结构、OSI 参考模型与 TCP/IP 模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分层设计使各层相对独立，某一层的实现发生变化时，其他层受到的影响通常较小"
+        },
+        {
+          "id": "B",
+          "text": "应用层产生的数据向下传递时，传输层会加上相应首部，再交给网际层处理"
+        },
+        {
+          "id": "C",
+          "text": "OSI 参考模型是互联网中实际广泛运行的协议集合，TCP/IP 只是一个理论参考模型"
+        },
+        {
+          "id": "D",
+          "text": "数据链路层负责端到端的可靠传输，传输层负责相邻节点之间的帧传输"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。分层模型的核心思想是把复杂通信任务划分给若干相对独立的层次，每层通过接口为上层提供服务，某层实现变化对其他层影响较小，A 正确；发送方数据从应用层向下传递，传输层添加相应首部（TCP 或 UDP）后交给网际层，B 正确。C 错误：OSI 是理论参考模型，互联网中实际广泛使用的是 TCP/IP 协议族及其体系结构；D 错误：数据链路层负责相邻节点之间的帧传输，传输层负责端到端的数据传输，二者职责被说反了。",
+      "tags": [
+        "OSI",
+        "TCP/IP",
+        "分层模型",
+        "封装"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-02",
+      "topic": "防火墙与访问控制",
+      "prompt": "关于防火墙与访问控制，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "防火墙安全策略通常遵循“默认拒绝、按需放行”的原则，以减少不必要的暴露面"
+        },
+        {
+          "id": "B",
+          "text": "互联网访问 DMZ 中 Web 服务时，为方便排错，应放行所有端口并关闭日志记录"
+        },
+        {
+          "id": "C",
+          "text": "防火墙规则应明确源地址、目的地址、协议、端口、动作和生效方向等要素，规则应尽量具体"
+        },
+        {
+          "id": "D",
+          "text": "防火墙可以按安全区域实施访问控制，但不能替代终端补丁、强口令等措施，需要多层防护"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。默认拒绝、按需放行能减少开放的服务和端口，降低攻击面，A 正确；防火墙规则应明确源、目的、协议、端口、动作和方向等要素，尽量具体，C 正确；防火墙只是边界防护手段，终端补丁、强口令、最小权限和备份等措施同样必要，D 正确。B 错误：为方便排错而放行所有端口并关闭日志会显著扩大攻击面，还会使攻击行为无法追溯；应对 Web 服务只开放必要端口，并保留日志记录。",
+      "tags": [
+        "防火墙",
+        "默认拒绝",
+        "安全策略",
+        "多层防护"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-02",
+      "topic": "生成树与链路聚合基础",
+      "prompt": "关于生成树协议（STP）与链路聚合，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "STP 通过交换机之间交换 BPDU 报文选举根桥，并通过阻塞部分端口来打破二层环路"
+        },
+        {
+          "id": "B",
+          "text": "运行 STP 的网络中，所有交换机的所有端口都应保持转发状态，以获得最大带宽"
+        },
+        {
+          "id": "C",
+          "text": "链路聚合把多条物理链路捆绑为一条逻辑链路，STP 通常将其视为一个逻辑端口处理"
+        },
+        {
+          "id": "D",
+          "text": "链路聚合中某条成员链路发生故障时，流量可以由其余成员链路继续转发，提高网络可靠性"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。STP 通过 BPDU 交换拓扑信息并选举根桥，阻塞冗余端口，使二层拓扑无环，A 正确；链路聚合后的多条物理链路在逻辑上是一条链路，STP 通常把它当作一个逻辑端口处理，C 正确；聚合组内某条成员链路故障时，其余成员链路可继续承载流量，提高了链路的冗余性，D 正确。B 错误：如果所有端口都转发，冗余链路仍会构成环路并引发广播风暴，STP 正是要通过阻塞部分端口来消除环路。",
+      "tags": [
+        "STP",
+        "BPDU",
+        "链路聚合",
+        "冗余"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "关于数据链路层与以太网，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "以太网 MAC 地址长度为 32 位，由网络层协议统一分配"
+        },
+        {
+          "id": "B",
+          "text": "以太网帧中除数据字段外，还包括目的 MAC 地址、源 MAC 地址、类型等字段，帧尾包含用于差错检测的校验序列"
+        },
+        {
+          "id": "C",
+          "text": "交换机通过记录“MAC 地址—端口”映射表，可以把已知单播帧从对应端口精确转发出去"
+        },
+        {
+          "id": "D",
+          "text": "交换式全双工以太网中，每个端口仍然必须启用 CSMA/CD 才能正常通信"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。以太网帧封装了目的 MAC 地址、源 MAC 地址、类型、数据和帧校验序列等字段，接收方通过帧校验序列检测传输中的比特差错，B 正确；交换机学习源 MAC 地址与端口的对应关系，查找目的 MAC 地址后可从对应端口精确转发已知单播帧，C 正确。A 错误：MAC 地址长度为 48 位，通常由网卡厂商分配，不是网络层统一分配的 32 位地址；D 错误：交换式全双工以太网中收发各自使用独立通道，端口之间不产生冲突，不需要依赖 CSMA/CD，CSMA/CD 主要针对早期共享式半双工以太网。",
+      "tags": [
+        "以太网帧",
+        "MAC 地址",
+        "交换机",
+        "CSMA/CD"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-04",
+      "topic": "Web常见攻击与防护",
+      "prompt": "关于 Web 常见攻击与防护，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要在浏览器端用脚本对用户输入做了校验，服务端就不需要再校验，即可防止 SQL 注入"
+        },
+        {
+          "id": "B",
+          "text": "存储型 XSS 的恶意脚本可能被保存在服务器数据库中，其他用户访问相关页面时被触发执行"
+        },
+        {
+          "id": "C",
+          "text": "使用参数化查询（预编译语句）可以让用户输入作为数据而不是 SQL 代码执行，从而降低 SQL 注入风险"
+        },
+        {
+          "id": "D",
+          "text": "为重要操作增加 CSRF 令牌并校验请求来源，可以降低跨站请求伪造风险"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。存储型 XSS 的恶意内容被保存到服务器数据库中，用户访问相关页面时脚本被触发，B 正确；参数化查询把 SQL 语句结构与用户数据分离，使用户输入不会被当作 SQL 代码执行，C 正确；CSRF 令牌和来源校验可以降低攻击者借用用户登录状态伪造请求的风险，D 正确。A 错误：浏览器端校验可以被攻击者绕过，服务端必须重新校验输入并使用参数化查询等防护措施，不能仅依赖前端校验。",
+      "tags": [
+        "XSS",
+        "SQL 注入",
+        "CSRF",
+        "参数化查询"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "安全运维人员通过漏洞扫描发现某业务系统存在高危漏洞，业务部门担心停机影响业务，不愿配合立即修复。作为安全运维工程师，请回答：\n(1) 向业务部门说明风险与紧迫性时，至少应讲清哪三点；\n(2) 协商修复窗口和临时缓解方案时，至少应提出哪三点；\n(3) 若业务部门仍坚持不修复，至少应做好哪两点留痕与升级；\n(4) 修复完成后，至少应做哪两点验证与反馈。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险说明：用业务语言说明漏洞可能导致的后果（系统被入侵、数据泄露、业务中断等）和影响范围；说明漏洞的暴露面与利用条件，解释为何需要优先处理；说明不修复可能带来的合规与声誉风险及处置时限要求。\n(2) 协商：与业务部门共同确定低峰期窗口，必要时采用灰度或分阶段修复；提出临时缓解措施，如收窄访问来源、增加访问控制、加强监控与告警、临时下线非必要功能；明确修复步骤、预计耗时、回退方案与双方联系人；如需停机，提前通知受影响用户。\n(3) 留痕与升级：以书面形式记录风险告知、业务方意见、建议措施和时间要求；按制度向安全负责人、业务分管领导或风险管理归口部门升级报告，并跟踪督办。\n(4) 验证与反馈：修复后复测漏洞是否消除、业务功能是否正常；将修复结果、复测记录和遗留风险反馈给业务部门，并更新漏洞台账和资产记录。\n评分要点：第(1)问每答出一点得 1 分，共 3 分；第(2)问每答出一点得 1 分，共 3 分；第(3)问每答出一点得 1 分，共 2 分；第(4)问每答出一点得 1 分，共 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查安全运维人员在推动漏洞修复时的沟通协调与风险留痕能力。要兼顾安全要求与业务连续性，用风险语言促成共识，提供分批修复、临时缓解和回退方案，并对不修复的风险书面留痕、按制度升级。常见错误是只发通知不沟通、强行停机修复，或口头提醒后无记录、无跟踪。",
+      "tags": [
+        "网络安全运维工程师",
+        "漏洞修复",
+        "沟通协调"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "某安全运营平台统计某月（按 30 天计）告警情况：共产生告警 12000 条，经分析其中误报 10800 条，其余为有效告警；有效告警中高危 30 条、中危 60 条、低危 1110 条。请回答：\n(1) 计算误报率和有效告警率；\n(2) 高危告警占有效告警的百分比是多少？\n(3) 平均每天产生多少条有效告警？\n(4) 若通过规则调优将误报率降至 85%，且告警总量不变，误报和有效告警各为多少条？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 误报率＝10800÷12000×100%＝90%；有效告警率＝(12000－10800)÷12000×100%＝10%（有效告警 1200 条）。\n(2) 高危告警占有效告警比例＝30÷1200×100%＝2.5%。\n(3) 平均每天有效告警＝1200÷30＝40 条。\n(4) 误报率降至 85% 时，误报＝12000×85%＝10200 条；有效告警＝12000－10200＝1800 条（有效告警率 15%）。\n评分要点：第(1)问误报率 90% 得 1 分、有效告警率 10% 得 1 分，共 2 分；第(2)问算出 2.5% 得 2 分；第(3)问算出 40 条得 2 分；第(4)问误报 10200 条得 2 分、有效告警 1800 条得 2 分，共 4 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查安全运营中的基础数据计算和用数据评估告警质量。要点是分清“总告警、误报、有效告警”的基数，有效告警率与误报率互补，比例的分母要选对。常见错误是把高危 30 条除以总告警 12000 得到 0.25%，或把误报率 85% 直接当作有效告警率来计算条数。",
+      "tags": [
+        "网络安全运维工程师",
+        "告警统计",
+        "数据计算"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-security-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-security",
+      "topic": "岗位专项",
+      "prompt": "某企业安全运维工作存在四个问题：资产台账不清、漏洞修复周期长、日志分散在各类设备、缺少员工安全意识培训。请回答：\n(1) 针对上述四个问题，各提出至少一条改进措施（共至少四点）；\n(2) 如何确定改进优先级与阶段性目标（至少三点）；\n(3) 至少用哪三个指标衡量改进效果。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 措施：资产台账——建立并定期更新资产清单，明确设备或系统、责任人、位置、暴露面和软件版本；漏洞修复——分级分类管理，明确修复时限、责任人和复测闭环，暂不能修的落实缓解；日志——建设集中日志采集与关联分析，统一时间同步、保留期限和访问权限；安全意识——定期开展钓鱼识别、口令与终端安全等培训与演练，并纳入新员工入职教育。\n(2) 优先级与目标：先解决高风险、易被利用且改造成本可控的问题（如互联网暴露资产和台账缺失）；结合业务影响与合规要求排序；分阶段设定可量化目标（如先完成核心资产梳理和互联网暴露面收敛，再扩展到全网），明确责任人、时间表和检查节点。\n(3) 指标：资产台账覆盖率与准确率；高危漏洞按期修复率、平均修复时长；日志接入覆盖率与告警平均响应时间；培训覆盖率、演练参与率及模拟钓鱼点击率变化；安全事件数量与重复发生率。\n评分要点：第(1)问每针对一个问题提出一条合理措施得 1 分，共 4 分；第(2)问每答出一点优先级或阶段目标做法得 1 分，共 3 分；第(3)问每答出一个指标得 1 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查安全运维的体系化改进能力，要求将资产、漏洞、日志和人员意识作为整体来治理，并用优先级和指标推动落地。常见错误是四个问题只用一句“加强管理”概括、不区分优先级，或指标只写“更安全”而不可量化。",
+      "tags": [
+        "网络安全运维工程师",
+        "安全运营改进",
+        "指标体系"
+      ],
+      "source": "原创",
+      "jobId": "job-net-security"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-01",
+      "topic": "网络体系结构与OSI/TCP-IP模型",
+      "prompt": "某单位网络出现故障，网络管理员按“先检查网线和网卡、再检查交换机端口与 MAC 地址、然后检查 IP 地址和路由、最后检查端口与应用服务”的思路逐层排查。请回答：\n(1) 写出 OSI 参考模型从下到上的七层名称，并指出上述排查顺序分别大致对应哪一层。\n(2) 说明分层模型的主要好处。\n(3) 指出 TCP/IP 四层模型与 OSI 参考模型的对应关系。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) OSI 参考模型从下到上依次为：物理层、数据链路层、网络层、传输层、会话层、表示层、应用层。排查顺序中，网线和网卡对应物理层；交换机端口与 MAC 地址对应数据链路层；IP 地址和路由对应网络层；端口对应传输层；应用服务对应应用层。\n(2) 分层把复杂的网络通信拆成若干相对独立的功能层，每层只需完成本层职责并通过接口为上层提供服务；某一层的实现或协议发生变化时，其他层受到的影响较小，便于设计、实现、排错和标准化。\n(3) TCP/IP 四层模型通常分为应用层、传输层、网际层和网络接口层：应用层大致对应 OSI 的应用层、表示层和会话层；传输层对应 OSI 传输层；网际层对应 OSI 网络层；网络接口层对应 OSI 数据链路层和物理层。\n评分要点：第(1)问七层名称及顺序正确得 2 分，检查环节与层次对应正确得 2 分（对应四个及以上即可）；第(2)问答出功能分层、各层相对独立、便于实现与排错、通过接口提供服务等得 1 分；第(3)问答出四层名称及对应关系得 1 分。意思相近即可。",
+      "explanation": "本题考查 OSI 七层模型、TCP/IP 四层模型以及分层排障思路。按物理层、数据链路层、网络层、传输层、应用层由低到高排查，可以把故障定位到具体层次。回答时要注意 TCP/IP 的应用层对应 OSI 的应用层、表示层和会话层，网络接口层对应 OSI 的数据链路层和物理层；分层的好处是降低复杂度、便于标准化和排错，而不是让各层完全无关。",
+      "tags": [
+        "OSI",
+        "TCP/IP",
+        "分层模型",
+        "故障排查"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-04",
+      "topic": "Web常见攻击与防护",
+      "prompt": "某企业网站在上线前进行安全检查，发现以下情况：\n① 用户评论直接原样显示在页面上；\n② 后台登录接口采用字符串拼接方式构造 SQL 语句；\n③ 修改资料接口在用户登录后，只要请求中携带他人的用户编号即可修改他人资料，且未校验请求来源；\n④ 头像上传功能未限制文件类型和大小，上传后的文件保存在网站可直接访问的目录中。\n请回答：\n(1) 分别指出上述情况对应的主要安全风险。\n(2) 针对每一种情况，各写出一条主要防护措施。\n(3) 为什么这些防护不能只依赖浏览器端的脚本校验？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 跨站脚本攻击风险（存储型 XSS），恶意内容可能被保存并在其他用户浏览时执行；② SQL 注入风险；③ 越权访问和跨站请求伪造（CSRF）风险：未校验当前用户是否有权修改目标资料，且未校验请求是否来自可信页面；④ 文件上传漏洞风险，攻击者可能上传恶意脚本或可执行文件，并通过直接访问使其执行。\n(2) ① 对用户输入进行校验，输出到页面前按上下文进行 HTML 转义或编码，必要时启用内容安全策略，并避免把不可信内容直接当作脚本执行；② 使用参数化查询或预编译语句，对输入进行校验，数据库账号只授予必要权限；③ 在服务端强制校验当前登录用户是否有权修改目标资料，不能只依据请求中的用户编号；同时为重要操作增加 CSRF 令牌、校验请求来源，并合理设置 Cookie 属性；④ 在服务端限制上传文件的类型和大小，采用白名单校验文件内容，重命名文件，把上传文件存储在 Web 根目录之外或禁止该目录执行脚本，并对上传文件进行病毒扫描。\n(3) 浏览器端校验运行在用户浏览器中，攻击者可以直接修改请求、绕过页面脚本或构造任意 HTTP 请求，因此前端校验只能改善用户体验、不能作为安全边界。所有与安全相关的校验和权限判断都必须在服务端重新执行，并对输出进行正确处理。\n评分要点：第(1)问四种风险判断正确得 2 分（每项 0.5 分）；第(2)问每项防护措施合理得 2 分（每项 0.5 分）；第(3)问答出前端校验可被绕过、安全校验必须在服务端执行得 2 分。意思相近即可。",
+      "explanation": "本题考查 Web 常见漏洞的识别与防护。评论原样显示可能导致存储型 XSS；拼接 SQL 可能导致 SQL 注入；仅凭请求中的用户编号修改他人资料属于越权访问，未校验来源还存在 CSRF 风险；上传目录可直接访问且不限制类型大小，可能导致恶意文件上传和执行。防护的共同原则是“不信任用户输入”：在服务端做输入校验、参数化查询、输出编码和权限校验，对上传文件做类型、存储位置和执行权限限制。前端校验可被绕过，不能作为安全边界。",
+      "tags": [
+        "XSS",
+        "SQL 注入",
+        "CSRF",
+        "越权访问",
+        "文件上传"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-06",
+      "topic": "NAT与网络互联配置",
+      "prompt": "某公司内网使用 192.168.1.0/24，出口路由器连接互联网的公网接口地址为 202.100.1.1。公司需要满足两个需求：一是内网主机可以访问互联网；二是外部用户可以通过公网地址 202.100.1.1 访问内网 Web 服务器 192.168.1.100 的 TCP 80 端口。请回答：\n(1) 说明为什么内网私有地址不能直接用于访问互联网，NAT 解决了什么问题。\n(2) 针对两个需求，分别应使用哪种 NAT 方式？说明转换关系。\n(3) 外部访问 Web 服务器时，出口路由器如何把报文交给内网服务器？需要记录什么信息？\n(4) 写出一种验证配置是否生效的方法，并说明启用 NAT 后是否还需要防火墙等安全策略。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 192.168.1.0/24 属于私有地址，私有地址只允许在内部网络中使用，互联网上的路由器不会为私有地址维护正确路由，因此内网主机直接使用私有源地址访问互联网时，返回流量无法正确回到内网。NAT 在出口设备上把私有地址转换为公网地址（及端口），并在返回流量到达时反向转换，使内网主机能够共享公网地址访问互联网。\n(2) 需求一使用源 NAT，具体可采用 NAPT：出口路由器把内网主机报文的源地址 192.168.1.x 和源端口转换为公网地址 202.100.1.1 和对应端口，并记录转换表项。需求二使用目的 NAT（端口映射）：把访问公网地址 202.100.1.1 的 TCP 80 端口的流量映射到内网服务器 192.168.1.100 的 TCP 80 端口。\n(3) 外部用户发往 202.100.1.1 的 TCP 80 端口报文到达出口路由器后，路由器根据目的 NAT 规则把目的 IP 地址转换为 192.168.1.100、目的端口按映射保持为 80，并把报文转发给内网 Web 服务器；设备需要维护 NAT 转换表项，记录内部地址、端口与外部地址、端口以及协议等对应关系，以便把服务器返回的报文正确转换回公网地址并转发给外部用户。\n(4) 验证方法示例：从内网主机访问互联网地址，检查出口设备的 NAT 转换表项是否生成且流量计数增加；从外部网络访问 202.100.1.1 的 80 端口，确认能够打开内网 Web 页面，并结合抓包或转换表项核对地址端口映射是否正确。启用 NAT 后仍然需要防火墙等安全策略：NAT 主要解决地址转换和地址复用，不能替代访问控制；应只映射必要的端口，限制可访问的来源，并配合防火墙规则、日志审计和服务器自身加固。\n评分要点：第(1)问答出私有地址不能在互联网路由、NAT 完成地址（端口）转换得 2 分；第(2)问答出源 NAT 和目的 NAT（端口映射）得 2 分（各 1 分）；第(3)问答出根据转换表项修改目的地址并转发、记录映射关系得 1 分；第(4)问答出验证方法得 0.5 分，答出仍需防火墙等安全策略得 0.5 分。意思相近即可。",
+      "explanation": "本题考查 NAT 的原理与配置思路。私有地址不能在互联网上直接路由，源 NAT（尤其是 NAPT）让多台内网主机共享公网地址访问互联网；外部主动访问内网服务器则需要目的 NAT（端口映射），把公网地址和端口映射到内网服务器。NAT 设备要维护转换表项，以正确转换往返流量；NAT 解决的是地址转换问题，不能替代防火墙、访问控制和服务器加固。回答时注意区分“内网主动访问互联网”和“外部主动访问内网服务”两种方向。",
+      "tags": [
+        "NAT",
+        "NAPT",
+        "源 NAT",
+        "目的 NAT",
+        "端口映射"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-net-security-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-net-security-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-net-security-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-net-security-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-net-security-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-net-security-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-net-sec-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-net-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-net-route-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-net-sec-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-net-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-net-route-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-net-sec-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-net-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-net-route-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-net-sec-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-net-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-net-route-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-net-security-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-net-security-17",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-net-security-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-net-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-net-sec-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-net-route-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-net-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-net-sec-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-net-security-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险说明：用业务语言说明漏洞可能导致的后果（系统被入侵、数据泄露、业务中断等）和影响范围；说明漏洞的暴露面与利用条件，解释为何需要优先处理；说明不修复可能带来的合规与声誉风险及处置时限要求。\n(2) 协商：与业务部门共同确定低峰期窗口，必要时采用灰度或分阶段修复；提出临时缓解措施，如收窄访问来源、增加访问控制、加强监控与告警、临时下线非必要功能；明确修复步骤、预计耗时、回退方案与双方联系人；如需停机，提前通知受影响用户。\n(3) 留痕与升级：以书面形式记录风险告知、业务方意见、建议措施和时间要求；按制度向安全负责人、业务分管领导或风险管理归口部门升级报告，并跟踪督办。\n(4) 验证与反馈：修复后复测漏洞是否消除、业务功能是否正常；将修复结果、复测记录和遗留风险反馈给业务部门，并更新漏洞台账和资产记录。\n评分要点：第(1)问每答出一点得 1 分，共 3 分；第(2)问每答出一点得 1 分，共 3 分；第(3)问每答出一点得 1 分，共 2 分；第(4)问每答出一点得 1 分，共 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-net-security-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 误报率＝10800÷12000×100%＝90%；有效告警率＝(12000－10800)÷12000×100%＝10%（有效告警 1200 条）。\n(2) 高危告警占有效告警比例＝30÷1200×100%＝2.5%。\n(3) 平均每天有效告警＝1200÷30＝40 条。\n(4) 误报率降至 85% 时，误报＝12000×85%＝10200 条；有效告警＝12000－10200＝1800 条（有效告警率 15%）。\n评分要点：第(1)问误报率 90% 得 1 分、有效告警率 10% 得 1 分，共 2 分；第(2)问算出 2.5% 得 2 分；第(3)问算出 40 条得 2 分；第(4)问误报 10200 条得 2 分、有效告警 1800 条得 2 分，共 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-net-security-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 措施：资产台账——建立并定期更新资产清单，明确设备或系统、责任人、位置、暴露面和软件版本；漏洞修复——分级分类管理，明确修复时限、责任人和复测闭环，暂不能修的落实缓解；日志——建设集中日志采集与关联分析，统一时间同步、保留期限和访问权限；安全意识——定期开展钓鱼识别、口令与终端安全等培训与演练，并纳入新员工入职教育。\n(2) 优先级与目标：先解决高风险、易被利用且改造成本可控的问题（如互联网暴露资产和台账缺失）；结合业务影响与合规要求排序；分阶段设定可量化目标（如先完成核心资产梳理和互联网暴露面收敛，再扩展到全网），明确责任人、时间表和检查节点。\n(3) 指标：资产台账覆盖率与准确率；高危漏洞按期修复率、平均修复时长；日志接入覆盖率与告警平均响应时间；培训覆盖率、演练参与率及模拟钓鱼点击率变化；安全事件数量与重复发生率。\n评分要点：第(1)问每针对一个问题提出一条合理措施得 1 分，共 4 分；第(2)问每答出一点优先级或阶段目标做法得 1 分，共 3 分；第(3)问每答出一个指标得 1 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-net-basic-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) OSI 参考模型从下到上依次为：物理层、数据链路层、网络层、传输层、会话层、表示层、应用层。排查顺序中，网线和网卡对应物理层；交换机端口与 MAC 地址对应数据链路层；IP 地址和路由对应网络层；端口对应传输层；应用服务对应应用层。\n(2) 分层把复杂的网络通信拆成若干相对独立的功能层，每层只需完成本层职责并通过接口为上层提供服务；某一层的实现或协议发生变化时，其他层受到的影响较小，便于设计、实现、排错和标准化。\n(3) TCP/IP 四层模型通常分为应用层、传输层、网际层和网络接口层：应用层大致对应 OSI 的应用层、表示层和会话层；传输层对应 OSI 传输层；网际层对应 OSI 网络层；网络接口层对应 OSI 数据链路层和物理层。\n评分要点：第(1)问七层名称及顺序正确得 2 分，检查环节与层次对应正确得 2 分（对应四个及以上即可）；第(2)问答出功能分层、各层相对独立、便于实现与排错、通过接口提供服务等得 1 分；第(3)问答出四层名称及对应关系得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-net-sec-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 跨站脚本攻击风险（存储型 XSS），恶意内容可能被保存并在其他用户浏览时执行；② SQL 注入风险；③ 越权访问和跨站请求伪造（CSRF）风险：未校验当前用户是否有权修改目标资料，且未校验请求是否来自可信页面；④ 文件上传漏洞风险，攻击者可能上传恶意脚本或可执行文件，并通过直接访问使其执行。\n(2) ① 对用户输入进行校验，输出到页面前按上下文进行 HTML 转义或编码，必要时启用内容安全策略，并避免把不可信内容直接当作脚本执行；② 使用参数化查询或预编译语句，对输入进行校验，数据库账号只授予必要权限；③ 在服务端强制校验当前登录用户是否有权修改目标资料，不能只依据请求中的用户编号；同时为重要操作增加 CSRF 令牌、校验请求来源，并合理设置 Cookie 属性；④ 在服务端限制上传文件的类型和大小，采用白名单校验文件内容，重命名文件，把上传文件存储在 Web 根目录之外或禁止该目录执行脚本，并对上传文件进行病毒扫描。\n(3) 浏览器端校验运行在用户浏览器中，攻击者可以直接修改请求、绕过页面脚本或构造任意 HTTP 请求，因此前端校验只能改善用户体验、不能作为安全边界。所有与安全相关的校验和权限判断都必须在服务端重新执行，并对输出进行正确处理。\n评分要点：第(1)问四种风险判断正确得 2 分（每项 0.5 分）；第(2)问每项防护措施合理得 2 分（每项 0.5 分）；第(3)问答出前端校验可被绕过、安全校验必须在服务端执行得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-net-route-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 192.168.1.0/24 属于私有地址，私有地址只允许在内部网络中使用，互联网上的路由器不会为私有地址维护正确路由，因此内网主机直接使用私有源地址访问互联网时，返回流量无法正确回到内网。NAT 在出口设备上把私有地址转换为公网地址（及端口），并在返回流量到达时反向转换，使内网主机能够共享公网地址访问互联网。\n(2) 需求一使用源 NAT，具体可采用 NAPT：出口路由器把内网主机报文的源地址 192.168.1.x 和源端口转换为公网地址 202.100.1.1 和对应端口，并记录转换表项。需求二使用目的 NAT（端口映射）：把访问公网地址 202.100.1.1 的 TCP 80 端口的流量映射到内网服务器 192.168.1.100 的 TCP 80 端口。\n(3) 外部用户发往 202.100.1.1 的 TCP 80 端口报文到达出口路由器后，路由器根据目的 NAT 规则把目的 IP 地址转换为 192.168.1.100、目的端口按映射保持为 80，并把报文转发给内网 Web 服务器；设备需要维护 NAT 转换表项，记录内部地址、端口与外部地址、端口以及协议等对应关系，以便把服务器返回的报文正确转换回公网地址并转发给外部用户。\n(4) 验证方法示例：从内网主机访问互联网地址，检查出口设备的 NAT 转换表项是否生成且流量计数增加；从外部网络访问 202.100.1.1 的 80 端口，确认能够打开内网 Web 页面，并结合抓包或转换表项核对地址端口映射是否正确。启用 NAT 后仍然需要防火墙等安全策略：NAT 主要解决地址转换和地址复用，不能替代访问控制；应只映射必要的端口，限制可访问的来源，并配合防火墙规则、日志审计和服务器自身加固。\n评分要点：第(1)问答出私有地址不能在互联网路由、NAT 完成地址（端口）转换得 2 分；第(2)问答出源 NAT 和目的 NAT（端口映射）得 2 分（各 1 分）；第(3)问答出根据转换表项修改目的地址并转发、记录映射关系得 1 分；第(4)问答出验证方法得 0.5 分，答出仍需防火墙等安全策略得 0.5 分。意思相近即可。"
+    }
+  ]
+}

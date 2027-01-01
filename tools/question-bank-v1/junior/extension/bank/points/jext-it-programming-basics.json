@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-it",
+  "categoryTitle": "信息科技",
+  "pointId": "jext-it-programming-basics",
+  "topic": "变量、数据类型与顺序结构",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-it-programming-basics-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 Python 3 中，下列变量名符合命名规则的是（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "`2score`"
+        },
+        {
+          "id": "B",
+          "text": "`total_score`"
+        },
+        {
+          "id": "C",
+          "text": "`for`"
+        },
+        {
+          "id": "D",
+          "text": "`my-score`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。按初中常用的变量命名规范，变量名由英文字母、数字和下划线组成，不能以数字开头，也不能使用 Python 关键字。`total_score` 由英文字母和下划线组成、不以数字开头、不是关键字，符合规范。`2score` 以数字开头，不合法；`for` 是 Python 关键字，不能用作变量名；`my-score` 中含有减号，会被当作减法运算，不合法。",
+      "tags": [
+        "变量命名",
+        "Python 3",
+        "语法规则"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-programming-basics-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "小明用 Python 3 编写了下面的程序：\n`a = input()`\n`b = input()`\n`print(a + b)`\n运行程序后依次输入 `12` 和 `30`（每次输入后按回车），屏幕上显示的结果是（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "1230"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "12 30"
+        },
+        {
+          "id": "D",
+          "text": "3012"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`input()` 返回的是字符串，所以执行 `a = input()` 后 a 是字符串 `'12'`，b 是字符串 `'30'`。两个字符串用 `+` 连接，得到字符串 `'1230'`，`print` 输出时不带引号、也不会自动添加空格，因此屏幕显示 1230。B 是把输入当成整数相加得到 42；C 是 `print(a, b)` 以空格分隔输出时的结果，与 `a + b` 不同；D 把两个字符串的连接顺序颠倒了。",
+      "tags": [
+        "input()",
+        "字符串",
+        "数据类型",
+        "输出"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-programming-basics-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "用 Python 3 编写程序：从键盘输入一个三位正整数，依次输出它的百位数字、十位数字、个位数字以及这三个数字之和。例如，输入 `365` 时，程序应能输出百位数字 3、十位数字 6、个位数字 5 以及数字之和 14。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：程序示例如下：\n`n = int(input('请输入一个三位正整数：'))`\n`hundreds = n // 100`\n`tens = n // 10 % 10`\n`ones = n % 10`\n`print('百位数字', hundreds)`\n`print('十位数字', tens)`\n`print('个位数字', ones)`\n`print('数字之和', hundreds + tens + ones)`\n输入 `365` 时，依次输出：\n`百位数字 3`\n`十位数字 6`\n`个位数字 5`\n`数字之和 14`\n评分要点：①用 `int(input(...))` 或先输入再用 `int()` 转换，得到整数 n，得 1 分；②用 `n // 100` 得到百位数字，得 1 分；③用 `n // 10 % 10` 或 `(n // 10) % 10` 得到十位数字，得 2 分；④用 `n % 10` 得到个位数字，得 1 分；⑤正确计算三个数字之和并输出，得 2 分；⑥程序完整、按顺序输出四个结果，得 1 分。输出可用空格或逗号分隔，也可使用 f-string 等方式，只要依次正确输出四个数即可；若用 `n // 100 % 10`、`n % 100 // 10` 等等价表达式求各位数字，同样给分。",
+      "explanation": "思路：先用 `int()` 把输入转换成整数，再用整除和取余拆出各位数字。百位是 `n // 100`；十位是 `n // 10` 去掉个位后再对 10 取余；个位是 `n % 10`。易错点：忘记把 `input()` 的结果转换成整数，导致后续运算出错；把十位写成 `n % 10` 或 `n // 10`；输出顺序与题目要求不一致。以 365 为例：365 // 100=3，365 // 10 % 10=36 % 10=6，365 % 10=5，三者之和为 14。",
+      "tags": [
+        "顺序结构",
+        "整除与取余",
+        "输入输出",
+        "Python 3"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-programming-basics-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于 Python 3 数据类型与运算的说法，正确的是（多选）",
+      "options": [
+        {
+          "id": "A",
+          "text": "`input()` 函数返回的结果一定是整数，可以直接用 `+` 进行数学加法"
+        },
+        {
+          "id": "B",
+          "text": "表达式 `7 / 2` 的值为 `3.5`，表达式 `7 // 2` 的值为 `3`"
+        },
+        {
+          "id": "C",
+          "text": "表达式 `'3' + '4'` 的值为字符串 `'34'`；若要得到数值 7，可写成 `int('3') + int('4')`"
+        },
+        {
+          "id": "D",
+          "text": "`type(3.0)` 的结果是 `<class 'int'>`，说明 `3.0` 是整数类型"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。`7 / 2` 进行普通除法，结果是浮点数 3.5；`7 // 2` 进行整除，结果是 3，B 正确。两个字符串用 `+` 连接得到新字符串 `'34'`，用 `int()` 转换后相加得到 7，C 正确。`input()` 返回字符串，不是整数，若要参与数学加法需要先用 `int()` 或 `float()` 转换，A 错误。`3.0` 带小数点，是浮点数，`type(3.0)` 的结果是 `<class 'float'>`，D 错误。",
+      "tags": [
+        "数据类型",
+        "算术运算",
+        "类型转换",
+        "input()"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-programming-basics-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "某校读书节开展“集章换书”活动：每集满 3 枚章可兑换 1 本图书，不足 3 枚的章每枚可抵 1 个积分；每兑换 1 本图书另得 5 个积分。小华用 Python 3 编写程序，根据输入的集章数计算兑换结果和兑换码，程序如下：\n`s = input()`\n`n = int(s)`\n`books = n // 3`\n`left = n % 3`\n`points = books * 5 + left`\n`code = s + str(points)`\n`print(books, left, code)`\n运行后输入 `20`，屏幕上显示的结果是（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "`6 2 32`"
+        },
+        {
+          "id": "B",
+          "text": "`6 2 2030`"
+        },
+        {
+          "id": "C",
+          "text": "`6 2 20`"
+        },
+        {
+          "id": "D",
+          "text": "`6 2 2032`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。输入 20 后，`s` 是字符串 `'20'`，`n = int(s)` 得到整数 20。`books = 20 // 3 = 6`，`left = 20 % 3 = 2`，即兑换 6 本图书、剩下 2 枚章。`points = 6 * 5 + 2 = 32`；`code = s + str(points)` 把字符串 `'20'` 和字符串 `'32'` 连接起来，得到 `'2032'`。`print(books, left, code)` 用空格分隔输出，所以显示 `6 2 2032`。A 只输出了积分 32，漏掉了兑换码前面的原集章数；B 计算积分时漏加了余下 2 枚章对应的积分；C 的兑换码只保留了原集章数，漏掉了积分部分。",
+      "tags": [
+        "顺序结构",
+        "整数除法",
+        "取余",
+        "类型转换",
+        "字符串连接"
+      ],
+      "source": "原创"
+    }
+  ]
+}

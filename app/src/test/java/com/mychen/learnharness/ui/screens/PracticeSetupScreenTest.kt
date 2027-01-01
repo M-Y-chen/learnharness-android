@@ -1,5 +1,12 @@
 package com.mychen.learnharness.ui.screens
 
+import android.text.Spanned
+import android.text.style.ReplacementSpan
+import android.view.View
+import android.view.ViewGroup
+import android.widget.TextView
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertTextContains
@@ -16,7 +23,10 @@ import com.mychen.learnharness.review.QuizPrefs
 import com.mychen.learnharness.review.StudyOverrides
 import com.mychen.learnharness.ui.theme.LearnHarnessTheme
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -33,6 +43,7 @@ class PracticeSetupScreenTest {
 
     private var started: Triple<String, List<String>, StudyOverrides?>? = null
     private var menuClicks = 0
+    private var hostView: View? = null
 
     private fun note(id: String, title: String, content: String = "内容") = NotePoint(
         id = id,
@@ -49,7 +60,10 @@ class PracticeSetupScreenTest {
         quiz: QuizPrefs = QuizPrefs(),
         startResult: Boolean = true,
     ) {
+        hostView = null
         composeRule.setContent {
+            val view = LocalView.current
+            SideEffect { hostView = view }
             LearnHarnessTheme(darkTheme = false) {
                 PracticeSetupScreen(
                     notes = notes,
@@ -65,6 +79,19 @@ class PracticeSetupScreenTest {
             }
         }
         composeRule.waitForIdle()
+    }
+
+    private fun allTextViews(): List<TextView> {
+        val root = hostView?.rootView ?: return emptyList()
+        val result = mutableListOf<TextView>()
+        fun collect(view: View) {
+            if (view is TextView) result += view
+            if (view is ViewGroup) {
+                for (index in 0 until view.childCount) collect(view.getChildAt(index))
+            }
+        }
+        collect(root)
+        return result
     }
 
     @Test
@@ -175,5 +202,63 @@ class PracticeSetupScreenTest {
             assertEquals("窄屏练习", started?.first)
             assertEquals(4, started?.third?.practiceCount)
         }
+    }
+
+    @Test
+    fun `note preview renders latex formula through MarkdownText and row stays selectable`() {
+        val formula = "条件概率 \$P(A|B)=\\frac{P(A \\cap B)}{P(B)}\$ 表示在事件 B 发生的条件下事件 A 发生的概率。"
+        setPractice(notes = listOf(note("n1", "条件概率", formula)))
+
+        // 标题与来源等原有信息仍在。
+        composeRule.onNodeWithText("条件概率").assertExists()
+        composeRule.onNodeWithText("来自：旧课程", substring = true).assertExists()
+        // 原始 LaTeX 源码不能作为 Compose Text 出现。
+        composeRule.onNodeWithText("\\frac", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithText("\$P(A|B)", substring = true).assertDoesNotExist()
+
+        // MarkdownText 通过 AndroidView 渲染：找到承载正文的 TextView。
+        // Markwon 的 LaTeX 占位文本会保留在 Spanned 中（由 ReplacementSpan 负责绘制公式），
+        // 因此这里验证公式区间被 LaTeX 替换 span 完整覆盖、TextView 不含 $ 定界符，而不是要求底层文本无 \frac。
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            allTextViews().any { it.text.toString().contains("条件概率") }
+        }
+        val rendered = allTextViews().map { it.text.toString() }
+        val previewView = allTextViews().firstOrNull { it.text.toString().contains("条件概率") }
+        assertNotNull("简介应由 MarkdownText 的 AndroidView 渲染：$rendered", previewView)
+        val previewText = previewView!!.text
+        val text = previewText.toString()
+        assertFalse("TextView 不应残留 \$ 公式定界符：$text", text.contains("$"))
+        assertTrue("简介应保留公式外的正文：$text", text.contains("表示"))
+        val spanned = previewText as? Spanned
+        assertNotNull("MarkdownText 应产出 Spanned 文本：$text", spanned)
+        val formulaText = "P(A|B)=\\frac{P(A \\cap B)}{P(B)}"
+        val formulaStart = text.indexOf(formulaText)
+        assertTrue("TextView 应包含公式占位文本：$text", formulaStart >= 0)
+        val spans = spanned!!.getSpans(0, spanned.length, ReplacementSpan::class.java)
+        val covering = spans.firstOrNull {
+            spanned.getSpanStart(it) <= formulaStart && spanned.getSpanEnd(it) >= formulaStart + formulaText.length
+        }
+        val latexSpan = covering ?: throw AssertionError(
+            "公式应被 LaTeX ReplacementSpan 完整覆盖绘制：$text spans=${spans.map { it.javaClass.name }}",
+        )
+        assertTrue("公式替换 span 应来自 LaTeX 插件：${latexSpan.javaClass.name}", latexSpan.javaClass.name.contains("Latex"))
+
+        // 预览区可点（AndroidView 会拦截触摸，需由覆盖层保证整行切换）。
+        composeRule.onNodeWithTag("practice_note_preview_n1", useUnmergedTree = true).assertExists()
+        composeRule.onNodeWithTag("practice_note_preview_n1", useUnmergedTree = true).performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithText("已选 1 条").assertExists()
+
+        // 再点预览区取消；点标题选中；点复选框取消。
+        composeRule.onNodeWithTag("practice_note_preview_n1", useUnmergedTree = true).performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithText("已选 1 条").assertDoesNotExist()
+        composeRule.onNodeWithText("条件概率").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithText("已选 1 条").assertExists()
+        composeRule.onNodeWithTag("practice_note_check_n1", useUnmergedTree = true).performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithText("已选 1 条").assertDoesNotExist()
+        composeRule.runOnIdle { assertNull(started) }
     }
 }

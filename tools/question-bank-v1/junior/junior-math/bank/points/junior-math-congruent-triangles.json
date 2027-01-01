@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "junior",
+  "clusterId": "junior-math",
+  "pointId": "junior-math-congruent-triangles",
+  "topic": "全等三角形",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-junior-math-congruent-triangles-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列各组条件中，能判定两个三角形全等的是（ ）",
+      "options": [
+        {"id": "A", "text": "三个角分别相等"},
+        {"id": "B", "text": "两边及其中一边的对角分别相等"},
+        {"id": "C", "text": "两角及其中一角的对边分别相等"},
+        {"id": "D", "text": "两条边分别相等"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。两角及其中一角的对边分别相等，即“角角边”（AAS）：由三角形内角和定理可知第三组角也分别相等，于是可以转化为“角边角”（ASA）来判定全等。选项 A 中三个角分别相等只能说明两个三角形形状相同，边长不一定对应相等，不能判定全等；选项 B 是“边边角”，两边及其中一边的对角分别相等时，符合条件的三角形可能不唯一，不能判定全等；选项 D 只有两条边分别相等，缺少夹角或第三边的条件，也不能判定全等。",
+      "tags": ["全等三角形", "全等判定", "判定方法辨析"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-junior-math-congruent-triangles-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，已知 $AB=DE$，$\\angle A=\\angle D$。若再添加一个条件，使得可以直接根据“边角边”判定 $\\triangle ABC \\cong \\triangle DEF$，则添加的条件是（ ）",
+      "options": [
+        {"id": "A", "text": "$\\angle B=\\angle E$"},
+        {"id": "B", "text": "$AC=DF$"},
+        {"id": "C", "text": "$BC=EF$"},
+        {"id": "D", "text": "$\\angle C=\\angle F$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。在 $\\triangle ABC$ 中，$\\angle A$ 是边 $AB$ 与 $AC$ 的夹角；在 $\\triangle DEF$ 中，$\\angle D$ 是边 $DE$ 与 $DF$ 的夹角。添加 $AC=DF$ 后，有 $AB=DE$，$\\angle A=\\angle D$，$AC=DF$，正好满足“边角边”（SAS），所以可直接根据 SAS 判定 $\\triangle ABC \\cong \\triangle DEF$。选项 A 配合已知条件满足的是“角边角”（ASA），选项 D 满足的是“角角边”（AAS），虽然也能判定全等，但依据不是“边角边”；选项 C 中 $BC$ 与 $EF$ 分别是 $\\angle A$ 与 $\\angle D$ 的对边，属于“边边角”，不能作为一般三角形全等的判定依据，故错误。",
+      "tags": ["全等三角形", "边角边", "全等判定"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-junior-math-congruent-triangles-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知：$AB=AD$，$AC=AE$，$\\angle BAC=\\angle DAE$。求证：$BC=DE$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n证明：在 $\\triangle ABC$ 和 $\\triangle ADE$ 中，\n$\\begin{cases} AB=AD \\\\ \\angle BAC=\\angle DAE \\\\ AC=AE \\end{cases}$\n所以 $\\triangle ABC \\cong \\triangle ADE$（SAS）。\n所以 $BC=DE$（全等三角形的对应边相等）。\n\n评分要点：①正确指出要证明 $\\triangle ABC$ 与 $\\triangle ADE$ 全等，得 1 分；②按“边—角—边”的顺序列出三组条件 $AB=AD$、$\\angle BAC=\\angle DAE$、$AC=AE$，并说明 $\\angle BAC$ 与 $\\angle DAE$ 分别是两组对应边的夹角，得 3 分；③写出全等结论 $\\triangle ABC \\cong \\triangle ADE$，并注明依据“SAS”，得 2 分；④由全等得出 $BC=DE$，并注明“全等三角形的对应边相等”，得 2 分。若写成“在 $\\triangle ACB$ 和 $\\triangle AED$ 中”并按对应顺序列条件，只要全等符号两边的对应顶点一致、对应边找对，同等给分。",
+      "explanation": "思路：要证 $BC=DE$，可以证明它们所在的两个三角形 $\\triangle ABC$ 与 $\\triangle ADE$ 全等。已知 $AB=AD$、$AC=AE$ 两组边分别相等，只需再说明这两组边的夹角相等：$\\angle BAC$ 是 $AB$ 与 $AC$ 的夹角，$\\angle DAE$ 是 $AD$ 与 $AE$ 的夹角，而题设给出 $\\angle BAC=\\angle DAE$，所以符合“边角边”（SAS）。易错点：一是没有认清夹角，把条件错当成“边边角”；二是全等后对应边找错，例如把 $BC$ 的对应边写成 $AD$ 或 $AE$。书写全等时对应顶点要写在对应位置：$\\triangle ABC \\cong \\triangle ADE$ 中，$A$ 与 $A$、$B$ 与 $D$、$C$ 与 $E$ 分别对应，因此 $BC$ 与 $DE$ 对应。",
+      "tags": ["全等三角形", "全等证明", "边角边", "对应边"],
+      "source": "原创"
+    }
+  ]
+}

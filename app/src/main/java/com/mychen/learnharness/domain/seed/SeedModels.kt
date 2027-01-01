@@ -47,6 +47,11 @@ data class SeedPoint(
      * 双向对称、每点最多 2 个。星图据此把小簇画在一起，只连相关点；同一学习会话的关联由 App 运行时补充。
      */
     val relatedPointIds: List<String> = emptyList(),
+    /**
+     * 1.9.5 内容 v3：3D 星图里的星座主题名（2–6 个汉字）。
+     * 同一内容关联簇的新点共用同一个非空主题名；孤立点与仅经典孤立点为空（不显示星座名）。
+     */
+    val constellationName: String = "",
     val level: DiscoverLevel = DiscoverLevel.BASIC,
     /** true = 种子推荐卡（首次进入「推荐」展示；每学科 2 张）。 */
     val recommended: Boolean = false,

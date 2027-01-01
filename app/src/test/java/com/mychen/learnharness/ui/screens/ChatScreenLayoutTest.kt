@@ -12,6 +12,7 @@ import com.mychen.learnharness.data.model.MessageStatus
 import com.mychen.learnharness.data.model.Session
 import com.mychen.learnharness.data.model.SessionMode
 import com.mychen.learnharness.ui.theme.LearnHarnessTheme
+import com.mychen.learnharness.voice.VoiceInputSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -55,7 +56,11 @@ class ChatScreenLayoutTest {
     private var menuClicks = 0
     private var backClicks = 0
 
-    private fun setChat(openMenu: Boolean = true) {
+    private fun setChat(
+        openMenu: Boolean = true,
+        voiceInputEnabled: Boolean = true,
+        voiceInputSource: VoiceInputSource = VoiceInputSource.CLOUD,
+    ) {
         composeRule.setContent {
             LearnHarnessTheme(darkTheme = false) {
                 ChatScreen(
@@ -72,10 +77,35 @@ class ChatScreenLayoutTest {
                     onSubmitAnswer = { _, _, _, _ -> },
                     onDraftChange = {},
                     onDelete = {},
+                    voiceInputEnabled = voiceInputEnabled,
+                    voiceInputSource = voiceInputSource,
                 )
             }
         }
         composeRule.waitForIdle()
+    }
+
+    @Test
+    fun `input bar hides mic when no asr is available but input and send stay usable`() {
+        setChat(voiceInputEnabled = true, voiceInputSource = VoiceInputSource.NONE)
+
+        composeRule.onNodeWithTag("chat_mic").assertDoesNotExist()
+        val root = composeRule.onRoot().getUnclippedBoundsInRoot()
+        val input = composeRule.onNodeWithTag("chat_input").getUnclippedBoundsInRoot()
+        val send = composeRule.onNodeWithTag("chat_send").getUnclippedBoundsInRoot()
+        val inputLeft = (input.left - root.left).value
+        val sendRight = (root.right - send.right).value
+        assertTrue("隐藏麦克风后输入框左边距应仍接近 12dp，实际 $inputLeft", inputLeft in 8f..16f)
+        assertTrue("发送按钮右边距应仍接近 12dp，实际 $sendRight", sendRight in 8f..16f)
+    }
+
+    @Test
+    fun `input bar hides mic when switch is off but keeps input and send`() {
+        setChat(voiceInputEnabled = false, voiceInputSource = VoiceInputSource.CLOUD)
+
+        composeRule.onNodeWithTag("chat_mic").assertDoesNotExist()
+        composeRule.onNodeWithTag("chat_input").assertExists()
+        composeRule.onNodeWithTag("chat_send").assertExists()
     }
 
     @Test

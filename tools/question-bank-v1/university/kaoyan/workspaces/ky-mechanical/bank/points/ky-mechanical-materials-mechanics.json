@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-mechanical",
+  "clusterTitle": "机械工程（力学与机械设计）",
+  "pointId": "ky-mechanical-materials-mechanics",
+  "topic": "材料力学",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-mechanical-materials-mechanics-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "一根等直钢杆，横截面为 $20\\,\\text{mm}\\times10\\,\\text{mm}$ 的矩形，杆长 $l=1.2\\,\\text{m}$，承受轴向拉力 $F=30\\,\\text{kN}$。钢材弹性模量 $E=200\\,\\text{GPa}$，则杆的轴向伸长量为（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0.45\\,\\text{mm}$"
+        },
+        {
+          "id": "B",
+          "text": "$0.90\\,\\text{mm}$"
+        },
+        {
+          "id": "C",
+          "text": "$1.80\\,\\text{mm}$"
+        },
+        {
+          "id": "D",
+          "text": "$0.09\\,\\text{mm}$"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。杆的横截面积 $A=20\\times10=200\\,\\text{mm}^2$，横截面上的正应力 $\\sigma=\\frac{F}{A}=\\frac{30\\times10^3}{200}=150\\,\\text{MPa}$，轴向线应变 $\\varepsilon=\\frac{\\sigma}{E}=\\frac{150}{200\\times10^3}=7.5\\times10^{-4}$，故轴向伸长量 $\\Delta l=\\varepsilon l=7.5\\times10^{-4}\\times1200=0.90\\,\\text{mm}$。也可直接由 $\\Delta l=\\frac{Fl}{EA}$ 计算。A 项相当于把横截面积放大为 $400\\,\\text{mm}^2$，C 项相当于把横截面积缩小为 $100\\,\\text{mm}^2$，D 项为小数点位置错误；三者均不正确。",
+      "tags": [
+        "轴向拉伸",
+        "胡克定律",
+        "轴向变形",
+        "弹性模量"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-mechanical-materials-mechanics-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "矩形截面简支梁的跨度 $l=4\\,\\text{m}$，截面宽 $b=60\\,\\text{mm}$、高 $h=120\\,\\text{mm}$（$h$ 沿竖直方向）。梁的全跨作用有竖直向下的均布载荷 $q=6\\,\\text{kN/m}$，跨中另作用竖直向下的集中力 $F=8\\,\\text{kN}$，二者均位于梁的竖向对称平面内，梁的自重不计。则梁内最大弯曲正应力为（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$69.4\\,\\text{MPa}$"
+        },
+        {
+          "id": "B",
+          "text": "$83.3\\,\\text{MPa}$"
+        },
+        {
+          "id": "C",
+          "text": "$55.6\\,\\text{MPa}$"
+        },
+        {
+          "id": "D",
+          "text": "$138.9\\,\\text{MPa}$"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。简支梁两支座反力均为 $R_A=R_B=\\frac{ql+F}{2}=\\frac{6\\times4+8}{2}=16\\,\\text{kN}$。均布载荷在跨中产生的弯矩为 $\\frac{ql^2}{8}=\\frac{6\\times4^2}{8}=12\\,\\text{kN}\\cdot\\text{m}$，跨中集中力产生的弯矩为 $\\frac{Fl}{4}=\\frac{8\\times4}{4}=8\\,\\text{kN}\\cdot\\text{m}$，故最大弯矩在跨中，$M_{\\max}=12+8=20\\,\\text{kN}\\cdot\\text{m}$。矩形截面的抗弯截面系数 $W=\\frac{bh^2}{6}=\\frac{60\\times120^2}{6}=1.44\\times10^5\\,\\text{mm}^3$，最大弯曲正应力 $\\sigma_{\\max}=\\frac{M_{\\max}}{W}=\\frac{20\\times10^6}{1.44\\times10^5}\\approx138.9\\,\\text{MPa}$。B 项只计算了均布载荷产生的应力（$83.3\\,\\text{MPa}$）；C 项只计算了集中力产生的应力（$55.6\\,\\text{MPa}$）；A 项把抗弯截面系数误用为 $bh^2/3$，得到 $69.4\\,\\text{MPa}$。",
+      "tags": [
+        "弯曲正应力",
+        "简支梁",
+        "叠加法",
+        "抗弯截面系数"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-mechanical-materials-mechanics-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "一根两端为球铰的等直钢柱，长度 $l=2.0\\,\\text{m}$，横截面为 $40\\,\\text{mm}\\times60\\,\\text{mm}$ 的矩形，两端可在任意方向失稳（长度因数取 $\\mu=1$）。钢材弹性模量 $E=200\\,\\text{GPa}$，比例极限 $\\sigma_p=200\\,\\text{MPa}$，稳定安全系数 $n_{st}=3.0$。求：\n（1）柱绕弱轴失稳时的最小惯性矩 $I_{\\min}$、惯性半径 $i_{\\min}$ 和柔度 $\\lambda$；\n（2）临界载荷 $P_{cr}$ 及临界应力 $\\sigma_{cr}$，并判断欧拉公式是否适用；\n（3）柱的稳定许用载荷 $[P]$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）取矩形截面的较小边 $b=40\\,\\text{mm}$、较大边 $h=60\\,\\text{mm}$。弱轴为平行于 $60\\,\\text{mm}$ 边的形心轴，最小惯性矩 $I_{\\min}=\\frac{hb^3}{12}=\\frac{60\\times40^3}{12}=3.20\\times10^5\\,\\text{mm}^4$。横截面积 $A=40\\times60=2400\\,\\text{mm}^2$，惯性半径 $i_{\\min}=\\sqrt{\\frac{I_{\\min}}{A}}=\\sqrt{\\frac{3.20\\times10^5}{2400}}\\approx11.55\\,\\text{mm}$。柔度 $\\lambda=\\frac{\\mu l}{i_{\\min}}=\\frac{1\\times2000}{11.55}\\approx173.2$。\n（2）欧拉临界载荷 $P_{cr}=\\frac{\\pi^2EI_{\\min}}{(\\mu l)^2}=\\frac{\\pi^2\\times2.0\\times10^5\\times3.20\\times10^5}{2000^2}\\approx1.58\\times10^5\\,\\text{N}=157.9\\,\\text{kN}$，临界应力 $\\sigma_{cr}=\\frac{P_{cr}}{A}\\approx\\frac{157913.7}{2400}\\approx65.8\\,\\text{MPa}$。判断欧拉公式适用范围：$\\lambda_p=\\pi\\sqrt{\\frac{E}{\\sigma_p}}=\\pi\\sqrt{\\frac{200\\times10^3}{200}}\\approx99.3$。因为 $\\lambda\\approx173.2>\\lambda_p\\approx99.3$（等价地，$\\sigma_{cr}\\approx65.8\\,\\text{MPa}<\\sigma_p=200\\,\\text{MPa}$），压杆属于大柔度杆，欧拉公式适用。\n（3）稳定许用载荷 $[P]=\\frac{P_{cr}}{n_{st}}=\\frac{157.9}{3.0}\\approx52.6\\,\\text{kN}$。\n评分要点：\n（本题满分10分）\n①正确写出 $I_{\\min}=\\frac{hb^3}{12}=3.20\\times10^5\\,\\text{mm}^4$ 并求出 $i_{\\min}\\approx11.55\\,\\text{mm}$，得2分；\n②求得柔度 $\\lambda\\approx173.2$，得1分；\n③正确使用欧拉公式求得 $P_{cr}\\approx157.9\\,\\text{kN}$ 和 $\\sigma_{cr}\\approx65.8\\,\\text{MPa}$，得3分；\n④正确计算 $\\lambda_p\\approx99.3$（或比较 $\\sigma_{cr}$ 与 $\\sigma_p$），判断欧拉公式适用，得2分；\n⑤求得稳定许用载荷 $[P]\\approx52.6\\,\\text{kN}$，得2分。\n等价表述：惯性矩可写为 $\\frac{bh^3}{12}$ 与 $\\frac{hb^3}{12}$ 中取小值；$P_{cr}$ 可用 $\\frac{\\pi^2EI_{\\min}}{l^2}$（$\\mu=1$）计算；$P_{cr}$ 在 $157.9$–$158.0\\,\\text{kN}$、$\\sigma_{cr}$ 在 $65.7$–$65.8\\,\\text{MPa}$、$[P]$ 在 $52.6\\,\\text{kN}$ 附近的合理舍入均给分。若误用强轴惯性矩 $I_{\\max}=7.20\\times10^5\\,\\text{mm}^4$，则 $P_{cr}$ 等结果不得分；若未检验 $\\lambda>\\lambda_p$（或 $\\sigma_{cr}<\\sigma_p$）直接使用欧拉公式，扣相应判断分。",
+      "explanation": "本题按“弱轴惯性矩—柔度—临界载荷—适用范围—许用载荷”的顺序求解。两端球铰且可在任意方向失稳时，压杆绕弱轴弯曲，故 $I_{\\min}$ 取矩形截面的较小惯性矩 $hb^3/12$（$b=40\\,\\text{mm}$ 为较小边）；由 $i=\\sqrt{I/A}$ 和 $\\lambda=\\mu l/i$ 求柔度；再用欧拉公式 $P_{cr}=\\pi^2EI/(\\mu l)^2$。求出临界应力后必须与比例极限比较，或计算 $\\lambda_p=\\pi\\sqrt{E/\\sigma_p}$ 并检查 $\\lambda>\\lambda_p$；本题 $\\sigma_{cr}\\approx65.8\\,\\text{MPa}<200\\,\\text{MPa}$，欧拉公式适用。稳定许用载荷为临界载荷除以稳定安全系数。常见错误：把矩形截面的两个惯性矩取反，误用强轴 $I_{\\max}$；单位不统一（长度用 mm、$E$ 用 GPa、力用 N）；把稳定安全系数乘到载荷上；或未检验欧拉公式适用性就直接套用。",
+      "tags": [
+        "压杆稳定",
+        "欧拉公式",
+        "柔度",
+        "临界载荷",
+        "稳定安全系数"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-mechanical-materials-mechanics-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "（多选）关于圆轴扭转、梁的弯曲正应力、强度理论和压杆稳定，下列表述正确的有（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "实心圆轴在纯扭转、线弹性范围内，横截面上只存在切应力，切应力沿半径按线性规律分布，圆心处为零、外边缘处最大"
+        },
+        {
+          "id": "B",
+          "text": "梁在平面弯曲时，横截面上正应力沿高度按线性规律分布，中性轴处正应力最大"
+        },
+        {
+          "id": "C",
+          "text": "对于同时承受弯曲正应力 $\\sigma$ 和扭转切应力 $\\tau$ 的圆轴表面点，按第三强度理论计算的等效应力为 $\\sigma_{r3}=\\sqrt{\\sigma^2+4\\tau^2}$"
+        },
+        {
+          "id": "D",
+          "text": "提高压杆稳定性的措施包括减小压杆计算长度、增大弱轴方向的惯性矩以及选用弹性模量较大的材料；在欧拉公式适用范围内，临界载荷与弹性模量 $E$ 成正比"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。实心圆轴在纯扭转、线弹性范围内，横截面上只有切应力，切应力大小与半径成正比，圆心处为零、外边缘处最大，A 正确。对同时承受弯曲正应力 $\\sigma$ 和扭转切应力 $\\tau$ 的圆轴表面点，第三强度理论（最大切应力理论）的等效应力为 $\\sigma_{r3}=\\sqrt{\\sigma^2+4\\tau^2}$，C 正确。压杆临界载荷 $P_{cr}=\\pi^2EI/(\\mu l)^2$，减小计算长度 $\\mu l$、增大弱轴惯性矩 $I$、选用弹性模量 $E$ 较大的材料均可提高稳定性，且在欧拉公式适用范围内 $P_{cr}$ 与 $E$ 成正比，D 正确。B 错误：梁平面弯曲时横截面上正应力沿高度按线性规律分布，中性轴处正应力为零，离中性轴最远处正应力最大。",
+      "tags": [
+        "圆轴扭转",
+        "弯曲正应力",
+        "强度理论",
+        "压杆稳定"
+      ],
+      "source": "原创"
+    }
+  ]
+}

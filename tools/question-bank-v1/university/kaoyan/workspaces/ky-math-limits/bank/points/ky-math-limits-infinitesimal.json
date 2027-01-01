@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-math-limits",
+  "clusterTitle": "考研数学·极限专项强化",
+  "pointId": "ky-math-limits-infinitesimal",
+  "topic": "无穷小与无穷大及其比较",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-math-limits-infinitesimal-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "当 $x\\to0$ 时，下列无穷小中与 $x$ 同阶但不等价的是（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\ln(1+2x)$"
+        },
+        {
+          "id": "B",
+          "text": "$\\sin x$"
+        },
+        {
+          "id": "C",
+          "text": "$1-\\cos x$"
+        },
+        {
+          "id": "D",
+          "text": "$x^2+x^3$"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。$\\lim_{x\\to0}\\frac{\\ln(1+2x)}{x}=\\lim_{x\\to0}\\frac{2x+o(x)}{x}=2$，比值趋于非零常数 2 且不等于 1，故 $\\ln(1+2x)$ 与 $x$ 同阶但不等价，A 对。B 项 $\\sin x\\sim x$，与 $x$ 等价；C 项 $1-\\cos x\\sim\\frac{x^2}{2}$，与 $x$ 之比趋于 0，是比 $x$ 高阶的无穷小；D 项 $x^2+x^3\\sim x^2$，同样与 $x$ 之比趋于 0，是比 $x$ 高阶的无穷小。",
+      "tags": [
+        "无穷小的阶",
+        "同阶无穷小",
+        "等价无穷小",
+        "常见等价无穷小"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-infinitesimal-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "当 $x\\to+\\infty$ 时，下列无穷大量中阶数最高（增长最快）的是（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$x^2\\ln x$"
+        },
+        {
+          "id": "B",
+          "text": "$x^3$"
+        },
+        {
+          "id": "C",
+          "text": "$2^x$"
+        },
+        {
+          "id": "D",
+          "text": "$e^{\\sqrt x}$"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。比较无穷大量的阶可考察比值的极限或取对数。$x\\to+\\infty$ 时，$\\frac{x^3}{x^2\\ln x}=\\frac{x}{\\ln x}\\to+\\infty$，故 $x^3$ 比 $x^2\\ln x$ 高阶；$\\frac{e^{\\sqrt x}}{x^3}\\to+\\infty$，故 $e^{\\sqrt x}$ 比 $x^3$ 高阶；又 $2^x=e^{x\\ln2}$，由于 $x\\ln2-\\sqrt x\\to+\\infty$，所以 $\\frac{2^x}{e^{\\sqrt x}}=e^{x\\ln2-\\sqrt x}\\to+\\infty$，$2^x$ 比 $e^{\\sqrt x}$ 更高阶。因此 $2^x$ 增长最快。A、B 属于幂函数（或幂函数乘对数），D 的指数为 $\\sqrt x$，它们的增长均慢于底数大于 1 的指数函数 $2^x$。",
+      "tags": [
+        "无穷大量的阶",
+        "增长速度",
+        "指数函数",
+        "幂函数"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-infinitesimal-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "当 $x\\to0$ 时，设 $\\alpha(x)=e^x-1-x$，$\\beta(x)=\\ln(1+x^2)$，$\\gamma(x)=\\tan x-x$。请回答：\n（1）分别求 $\\alpha(x)$、$\\beta(x)$、$\\gamma(x)$ 关于 $x$ 的阶数与主部；\n（2）比较三者的阶，指出哪些是同阶无穷小、哪个阶数最高；\n（3）求极限 $\\lim_{x\\to0}\\frac{\\alpha(x)+\\gamma(x)}{\\beta(x)}$，并说明为什么在分子为加减项时需要比较各无穷小的阶。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）由泰勒展开：\n$$\\alpha(x)=e^x-1-x=\\frac{x^2}{2}+\\frac{x^3}{6}+o(x^3),$$ 故 $\\alpha$ 是二阶无穷小，主部为 $\\frac{x^2}{2}$；\n$$\\beta(x)=\\ln(1+x^2)=x^2+o(x^2),$$ 故 $\\beta$ 是二阶无穷小，主部为 $x^2$；\n$$\\gamma(x)=\\tan x-x=\\frac{x^3}{3}+o(x^3),$$ 故 $\\gamma$ 是三阶无穷小，主部为 $\\frac{x^3}{3}$。\n（2）$\\alpha$ 与 $\\beta$ 同为二阶无穷小，但 $\\lim_{x\\to0}\\frac{\\alpha(x)}{\\beta(x)}=\\frac12\\ne1$，故二者同阶而不等价；$\\gamma$ 是三阶无穷小，阶数高于 $\\alpha$ 与 $\\beta$。\n（3）在分子 $\\alpha+\\gamma$ 中，$\\alpha$ 为二阶无穷小、$\\gamma$ 为三阶无穷小，$\\gamma=o(\\alpha)$，因此 $\\alpha+\\gamma\\sim\\alpha\\sim\\frac{x^2}{2}$；分母 $\\beta\\sim x^2$。所以\n$$\\lim_{x\\to0}\\frac{\\alpha(x)+\\gamma(x)}{\\beta(x)}=\\lim_{x\\to0}\\frac{\\frac{x^2}{2}}{x^2}=\\frac12.$$\n分子是加减项，不能不做阶的比较就逐项等价代换：若低阶项相消，高阶项会决定极限；本题中低阶的 $\\alpha$ 占主导，高阶的 $\\gamma$ 可以忽略，故上述主部法成立。\n评分要点：\n① 正确写出三个展开式，指出阶数分别为 2、2、3，主部分别为 $\\frac{x^2}{2}$、$x^2$、$\\frac{x^3}{3}$（6 分；每个 2 分）；\n② 指出 $\\alpha,\\beta$ 同阶但不等价，$\\gamma$ 阶数最高（2 分）；\n③ 正确求得极限 $\\frac12$，并说明加减项需比较阶数、低阶项主导的合理性（2 分）。\n等价表述：主部写成“首项”或等价无穷小 $cx^k$ 均可；$\\gamma=o(\\alpha)$ 写成“$\\gamma$ 比 $\\alpha$ 高阶”亦可；先用洛必达法则验证极限后再判断阶数同样可接受。",
+      "explanation": "主要思路：判断无穷小的阶与主部，关键是找到 $\\alpha(x)\\sim cx^k$ 中的 $k$ 与 $c$，可用泰勒展开到首个非零项。加减项的极限要先看各部分的阶：低阶项主导，高阶项可忽略；若同阶项相消，则需继续展开。易错点：① 把 $e^x-1-x$ 误认为与 $x$ 同阶（漏掉 $x^2/2$ 项）；② 把 $\\tan x-x$ 与 $\\sin x-x$ 混淆（前者主部为 $x^3/3$，后者为 $-x^3/6$）；③ 认为 $\\alpha$ 与 $\\beta$ 等价（实际比值趋于 $\\frac12$）；④ 在分子加减项中不做阶的比较就直接逐项代换，忽略可能出现的首项相消。",
+      "tags": [
+        "无穷小的阶",
+        "主部",
+        "泰勒展开",
+        "等价无穷小",
+        "加减项代换"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-infinitesimal-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "下列关于无穷小与无穷大的叙述中，正确的有（多选）",
+      "options": [
+        {
+          "id": "A",
+          "text": "两个无穷小的商必为无穷小。"
+        },
+        {
+          "id": "B",
+          "text": "有界函数与无穷小的乘积仍为无穷小。"
+        },
+        {
+          "id": "C",
+          "text": "当 $x\\to0$ 时，$\\ln(1+x)-x$ 与 $x^2$ 是同阶无穷小。"
+        },
+        {
+          "id": "D",
+          "text": "当 $x\\to+\\infty$ 时，$2^x$ 是比 $x^{100}$ 低阶的无穷大。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。A 错误：两个无穷小的商不一定是无穷小；例如当 $x\\to0$ 时，$x$ 与 $x^2$ 都是无穷小，但 $\\frac{x}{x^2}=\\frac1x\\to\\infty$（不是无穷小），而 $\\frac{x^2}{x}=x\\to0$ 又是无穷小，说明商的阶取决于二者阶的比较。B 正确：在同一变化过程中，若 $|g(x)|\\le M$ 且 $\\alpha(x)\\to0$，则 $|g(x)\\alpha(x)|\\le M|\\alpha(x)|\\to0$，故乘积仍为无穷小。C 正确：$\\ln(1+x)-x=-\\frac{x^2}{2}+o(x^2)$，与 $x^2$ 之比趋于 $-\\frac12$，是非零常数，故二者同阶但不等价。D 错误：$2^x$ 的增长速度远快于任何多项式，$\\frac{2^x}{x^{100}}\\to+\\infty$，故 $2^x$ 是比 $x^{100}$ 高阶的无穷大，而不是低阶。",
+      "tags": [
+        "无穷小的性质",
+        "无穷小的阶",
+        "无穷大的阶",
+        "有界量乘无穷小"
+      ],
+      "source": "原创"
+    }
+  ]
+}

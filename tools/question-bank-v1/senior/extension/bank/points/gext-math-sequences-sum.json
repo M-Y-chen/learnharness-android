@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-math",
+  "categoryTitle": "数学",
+  "pointId": "gext-math-sequences-sum",
+  "topic": "数列求和与递推",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-math-sequences-sum-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+1$，则 $a_5=$（　　）",
+      "options": [
+        {"id": "A", "text": "$7$"},
+        {"id": "B", "text": "$10$"},
+        {"id": "C", "text": "$16$"},
+        {"id": "D", "text": "$9$"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。当 $n\\ge2$ 时，$a_n=S_n-S_{n-1}$，所以 $a_5=S_5-S_4=(25+1)-(16+1)=9$，选 D。A 项 $7$ 是 $a_4$，属于下标错位；B 项 $10$ 是误用 $a_n=2n$ 所得；C 项 $16$ 是 $S_5-S_3=a_4+a_5$，多算了一项。注意 $S_n$ 中的常数 $1$ 在相减时抵消。",
+      "tags": ["前n项和", "通项公式", "下标"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-sequences-sum-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在数列 $\\{a_n\\}$ 中，$a_1=1$，$a_{n+1}=a_n+2n$，则 $a_{10}=$（　　）",
+      "options": [
+        {"id": "A", "text": "$90$"},
+        {"id": "B", "text": "$73$"},
+        {"id": "C", "text": "$91$"},
+        {"id": "D", "text": "$100$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。由 $a_{n+1}-a_n=2n$，用累加法得 $a_{10}=a_1+\\sum_{k=1}^{9}(a_{k+1}-a_k)=1+2(1+2+\\cdots+9)=1+2\\times45=91$，选 C。A 项 $90$ 漏加了首项 $a_1=1$；B 项 $73$ 只累加到 $2\\times8$，漏掉 $k=9$ 时的差 $18$；D 项为计算错误。",
+      "tags": ["递推", "累加法", "通项"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-sequences-sum-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知数列 $\\{a_n\\}$ 的通项公式为 $a_n=\\frac{1}{n(n+2)}$。\n（1）求数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n$；\n（2）求证：对任意 $n\\in\\mathbf N^*$，都有 $S_n<\\frac34$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）$S_n=\\frac34-\\frac{1}{2(n+1)}-\\frac{1}{2(n+2)}$；（2）证明见下。\n（1）因为 $a_n=\\frac{1}{n(n+2)}=\\frac12\\left(\\frac1n-\\frac{1}{n+2}\\right)$，所以\n$$S_n=\\frac12\\left[\\left(1-\\frac13\\right)+\\left(\\frac12-\\frac14\\right)+\\left(\\frac13-\\frac15\\right)+\\cdots+\\left(\\frac1n-\\frac{1}{n+2}\\right)\\right].$$\n中间项相消，得\n$$S_n=\\frac12\\left(1+\\frac12-\\frac{1}{n+1}-\\frac{1}{n+2}\\right)=\\frac34-\\frac{1}{2(n+1)}-\\frac{1}{2(n+2)}.$$\n（2）由（1）知 $S_n=\\frac34-\\frac{1}{2(n+1)}-\\frac{1}{2(n+2)}$。因为 $n\\in\\mathbf N^*$，所以 $\\frac{1}{2(n+1)}>0$，$\\frac{1}{2(n+2)}>0$，从而 $S_n<\\frac34$。\n评分要点：①正确裂项为 $\\frac12\\left(\\frac1n-\\frac{1}{n+2}\\right)$，得 2 分；②写出相消过程并保留首尾项，得 2 分；③化简得 $S_n=\\frac34-\\frac{1}{2(n+1)}-\\frac{1}{2(n+2)}$，得 3 分（结果写成 $\\frac{3n^2+5n}{4(n+1)(n+2)}$ 等等价形式同样给分）；④由两个分式均为正得出 $S_n<\\frac34$，得 3 分（只举特殊值验证最多得 1 分）。本题满分 10 分。",
+      "explanation": "思路：第（1）问使用裂项相消，注意 $\\frac{1}{n(n+2)}=\\frac12\\left(\\frac1n-\\frac{1}{n+2}\\right)$，相消后剩前两项与后两项；第（2）问直接由 $S_n$ 的表达式判断余项符号。易错点：裂项时漏掉系数 $\\frac12$；相消后只保留首尾各一项（把 $k$ 与 $k+2$ 的错位相消误当成相邻相消）；用放缩法证明时未说明理由。",
+      "tags": ["裂项相消", "数列求和", "不等式证明"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-sequences-sum-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于数列求和与递推的说法中，正确的有（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "数列 $\\{a_n\\}$ 的通项为 $a_n=\\frac{1}{(2n-1)(2n+1)}$，则其前 $n$ 项和为 $\\frac{n}{2n+1}$"},
+        {"id": "B", "text": "若数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+n$，则 $a_n=n$"},
+        {"id": "C", "text": "若 $a_n=2^n+2n-1$，则其前 $n$ 项和 $S_n=2^{n+1}+n^2-2$"},
+        {"id": "D", "text": "若数列 $\\{a_n\\}$ 满足 $a_1=1$，$a_{n+1}=2a_n+1$，则 $a_n=2^n-1$"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 正确：$a_n=\\frac12\\left(\\frac{1}{2n-1}-\\frac{1}{2n+1}\\right)$，裂项相消得 $S_n=\\frac12\\left(1-\\frac{1}{2n+1}\\right)=\\frac{n}{2n+1}$。B 错误：$a_1=S_1=2$；当 $n\\ge2$ 时，$a_n=S_n-S_{n-1}=(n^2+n)-[(n-1)^2+(n-1)]=2n$，故 $a_n=2n$，不是 $a_n=n$。C 正确：$S_n=\\sum_{k=1}^n(2^k+2k-1)=(2^{n+1}-2)+n^2=2^{n+1}+n^2-2$。D 正确：由 $a_{n+1}=2a_n+1$ 得 $a_{n+1}+1=2(a_n+1)$，又 $a_1+1=2$，所以 $\\{a_n+1\\}$ 是首项为 $2$、公比为 $2$ 的等比数列，$a_n+1=2^n$，即 $a_n=2^n-1$。",
+      "tags": ["裂项相消", "分组求和", "由Sn求an", "构造等比数列"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-sequences-sum-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "已知数列 $\\{a_n\\}$ 的通项公式为 $a_n=n\\cdot 2^{n-1}$，则其前 $n$ 项和 $S_n=$（　　）",
+      "options": [
+        {"id": "A", "text": "$(n-1)2^{n+1}+1$"},
+        {"id": "B", "text": "$(n-1)2^n+1$"},
+        {"id": "C", "text": "$n2^n+1$"},
+        {"id": "D", "text": "$(n-1)2^n-1$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。设 $S_n=1\\times2^0+2\\times2^1+3\\times2^2+\\cdots+n\\times2^{n-1}$，则 $2S_n=1\\times2^1+2\\times2^2+\\cdots+(n-1)\\times2^{n-1}+n\\times2^n$。两式相减得\n$$S_n=n\\times2^n-(2^1+2^2+\\cdots+2^{n-1})-1=n\\times2^n-(2^n-2)-1=(n-1)2^n+1,$$\n选 B。A 项把 $2^n$ 误写成 $2^{n+1}$；C 项没有减去等比部分的求和结果；D 项常数项符号错误。也可用 $n=1$ 检验：$S_1=1$，排除 C、D；再用 $n=2$ 得 $S_2=5$，排除 A。",
+      "tags": ["错位相减", "数列求和", "等差乘等比"],
+      "source": "原创"
+    }
+  ]
+}

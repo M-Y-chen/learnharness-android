@@ -1,5 +1,8 @@
 package com.mychen.learnharness.ui.screens
 
+import androidx.compose.foundation.LocalIndication
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -27,6 +30,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -34,8 +38,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.mychen.learnharness.data.model.NotePoint
 import com.mychen.learnharness.review.Override
 import com.mychen.learnharness.review.QuizPrefs
@@ -44,12 +50,12 @@ import com.mychen.learnharness.ui.components.LearnAlertDialog
 import com.mychen.learnharness.ui.components.LearnButton
 import com.mychen.learnharness.ui.components.LearnCheckbox
 import com.mychen.learnharness.ui.components.LearnIconButton
+import com.mychen.learnharness.ui.components.MarkdownText
 import com.mychen.learnharness.ui.components.QuizOverrideDraft
 import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
 import com.mychen.learnharness.ui.components.QuizOverridesSection
 import com.mychen.learnharness.ui.components.errors
 import com.mychen.learnharness.ui.components.isEmptyOverride
-import com.mychen.learnharness.ui.components.plainText
 import com.mychen.learnharness.ui.components.practiceOverrides
 import com.mychen.learnharness.ui.theme.LearnIcons
 
@@ -191,43 +197,71 @@ fun PracticeSetupScreen(
                             }
                             if (practiceError.isNotEmpty()) practiceError = ""
                         }
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clip(rowShape)
-                                .toggleable(
-                                    value = checked,
-                                    role = Role.Checkbox,
-                                    onValueChange = onToggle,
+                        Box(modifier = Modifier.fillMaxWidth()) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(rowShape)
+                                    .toggleable(
+                                        value = checked,
+                                        role = Role.Checkbox,
+                                        onValueChange = onToggle,
+                                    )
+                                    .testTag("practice_note_row_${note.id}")
+                                    .padding(horizontal = 4.dp, vertical = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                LearnCheckbox(
+                                    checked = checked,
+                                    onCheckedChange = onToggle,
+                                    modifier = Modifier.testTag("practice_note_check_${note.id}"),
                                 )
-                                .padding(horizontal = 4.dp, vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            LearnCheckbox(checked = checked, onCheckedChange = onToggle)
-                            Spacer(Modifier.width(8.dp))
-                            Column(modifier = Modifier.weight(1f)) {
-                                Text(
-                                    text = note.title,
-                                    style = MaterialTheme.typography.titleSmall,
-                                    color = colors.onSurface,
-                                    maxLines = 2,
-                                    overflow = TextOverflow.Ellipsis,
-                                )
-                                Text(
-                                    text = "来自：${note.sessionTitle}",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = colors.onSurfaceVariant,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis,
-                                )
-                                Text(
-                                    text = plainText(note.content),
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = colors.onSurfaceVariant,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis,
-                                )
+                                Spacer(Modifier.width(8.dp))
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = note.title,
+                                        style = MaterialTheme.typography.titleSmall,
+                                        color = colors.onSurface,
+                                        maxLines = 2,
+                                        overflow = TextOverflow.Ellipsis,
+                                    )
+                                    Text(
+                                        text = "来自：${note.sessionTitle}",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = colors.onSurfaceVariant,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis,
+                                    )
+                                    // 要点正文是 Markdown + LaTeX：用渲染后的公式预览替代原始源码，
+                                    // 仍限制两行并关闭链接点击，保持列表紧凑。
+                                    MarkdownText(
+                                        markdown = note.content,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .testTag("practice_note_preview_${note.id}"),
+                                        textColor = colors.onSurfaceVariant,
+                                        fontSize = 13.sp,
+                                        lineHeightMultiplier = 1.3f,
+                                        throttleMs = 0L,
+                                        linksClickable = false,
+                                        maxLines = 2,
+                                    )
+                                }
                             }
+                            // AndroidView（公式预览）会拦截触摸；覆盖一层透明点击层，保证点击标题、复选框
+                            // 或公式预览都能切换选中。无障碍语义仍由下方 Row 的 toggleable 提供。
+                            Box(
+                                modifier = Modifier
+                                    .matchParentSize()
+                                    .clip(rowShape)
+                                    .clickable(
+                                        interactionSource = remember { MutableInteractionSource() },
+                                        indication = LocalIndication.current,
+                                        role = Role.Checkbox,
+                                        onClick = { onToggle(!checked) },
+                                    )
+                                    .clearAndSetSemantics { },
+                            )
                         }
                     }
                     Spacer(Modifier.height(6.dp))

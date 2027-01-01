@@ -137,7 +137,12 @@ class ProManager(
                             runCatching { store.saveFallbackSettings(current) }
                         }
                         store.saveToken(issued)
-                        val next = ProTier.settings(config.normalizedUrl, clock())
+                        // 保留用户已填的独立 DeepSeek 语音识别 Key：Pro 语音可用，但自备 Key 仍优先且不应丢失。
+                        val next = ProTier.settings(
+                            supabaseUrl = config.normalizedUrl,
+                            nowMs = clock(),
+                            deepseekAsrKey = current.deepseekAsrKey,
+                        )
                         val applied = runCatching { applySettings(next) }
                         if (applied.isFailure) {
                             _state.update { it.copy(busy = false, error = "高级教师凭证已保存，但切换模型设置失败，请重试。") }
@@ -155,9 +160,16 @@ class ProManager(
     /** 切回启用 Pro 前的模型设置（无快照时回退到免费体验；不做网络请求，保留 Pro 权益与凭证）。 */
     fun stopPro() {
         if (!ProTier.isPro(settingsProvider())) return
+        val current = settingsProvider()
         val fallback = runCatching { store.fallbackSettings() }.getOrNull()
         // 恢复的旧设置必须带新的 savedAt：否则账号同步会把云端较新的 Pro 设置按 LWW 再应用回来。
-        val next = (fallback ?: freeFallback()).copy(savedAt = clock())
+        // 同时保留当前（Pro 期间可能新填/修改的）独立语音 Key，避免切回后丢失。
+        // 兼容旧版本：Pro 设置曾清空 Key，此时回退到启用 Pro 前快照里保存的 Key。
+        val preservedAsrKey = current.deepseekAsrKey.ifBlank { fallback?.deepseekAsrKey.orEmpty() }
+        val next = (fallback ?: freeFallback()).copy(
+            savedAt = clock(),
+            deepseekAsrKey = preservedAsrKey,
+        )
         runCatching { applySettings(next) }
         // 保留回退快照直到下次启用 Pro：若同步/网络异常导致设置被远端覆盖，用户可再次切回。
         _state.update { it.copy(notice = "已切回原设置；高级教师权益仍保留，可随时再次启用。", error = null) }
@@ -174,7 +186,12 @@ class ProManager(
             return
         }
         // 保留独立的 DeepSeek 语音识别 Key：切到初级教师不应丢掉用户已保存的语音配置。
-        val next = freeFallback().copy(savedAt = clock(), deepseekAsrKey = settingsProvider().deepseekAsrKey)
+        // 当前值为空时（旧版本 Pro 设置曾清空 Key）回退到启用 Pro 前的快照。
+        val currentAsrKey = settingsProvider().deepseekAsrKey
+        val preservedAsrKey = currentAsrKey.ifBlank {
+            runCatching { store.fallbackSettings()?.deepseekAsrKey }.getOrNull().orEmpty()
+        }
+        val next = freeFallback().copy(savedAt = clock(), deepseekAsrKey = preservedAsrKey)
         val applied = runCatching { applySettings(next) }
         if (applied.isFailure) {
             _state.update { it.copy(error = "切换到初级教师失败，请重试。", busy = false) }

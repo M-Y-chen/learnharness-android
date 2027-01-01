@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-prog",
+  "courseTitle": "程序设计基础（Python）",
+  "pointId": "v2-soft-prog-06",
+  "topic": "面向对象基础与异常处理",
+  "chapterNo": 6,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-prog-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "某程序要定义一个表示“图书”的类 `Book`，应使用的 Python 关键字是（　）。",
+      "options": [
+        {"id": "A", "text": "`new`"},
+        {"id": "B", "text": "`object`"},
+        {"id": "C", "text": "`class`"},
+        {"id": "D", "text": "`struct`"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。Python 使用 `class` 关键字定义类，基本形式为 `class Book:` 后接类体。A 的 `new`、B 的 `object`、D 的 `struct` 都不是 Python 定义类的关键字；`object` 是许多类的基类名称，但不能代替 `class`。",
+      "tags": ["Python", "面向对象", "class"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`class Counter:`\n`    total = 0`\n`    def __init__(self):`\n`        self.count = 0`\n`    def add(self, n=1):`\n`        self.count += n`\n`        Counter.total += n`\n`c = Counter()`\n`c.add()`\n`c.add(3)`\n`print(c.count, Counter.total)`",
+      "options": [
+        {"id": "A", "text": "`1 4`"},
+        {"id": "B", "text": "`4 4`"},
+        {"id": "C", "text": "`4 0`"},
+        {"id": "D", "text": "`4 3`"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。`c = Counter()` 时 `__init__` 把实例属性 `count` 初始化为 0；`c.add()` 使用默认参数 `n=1`，实例属性 `count` 变为 1，类属性 `Counter.total` 也变为 1；`c.add(3)` 使 `count` 变为 4，`total` 变为 4，所以输出 `4 4`。A 误把 `self.count += n` 当成每次都重新赋值为 1；C 误以为类属性 `total` 不会被修改；D 漏算了 `c.add()` 对 `Counter.total` 的贡献。",
+      "tags": ["Python", "类", "实例属性", "类属性", "方法"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某程序用类描述账户，代码片段如下：\n`class Account:`\n`    def __init__(self, owner, balance=0):`\n`        self.owner = owner`\n`        self.balance = balance`\n`    def withdraw(self, amount):`\n`        if amount > self.balance:`\n`            raise ValueError('余额不足')`\n`        self.balance -= amount`\n`        return self.balance`\n`acc = Account('小陈', 200)`\n`print(acc.withdraw(50))`\n`try:`\n`    acc.withdraw(300)`\n`except ValueError as e:`\n`    print('取款失败：', e)`\n`print(acc.balance)`\n请回答：\n（1）`__init__` 方法在什么时候被调用？它在这里起什么作用？\n（2）方法中的 `self` 代表什么？\n（3）程序依次输出什么？请说明第二次调用 `withdraw(300)` 时发生了什么。\n（4）`try...except` 在这里起到什么作用？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`__init__` 在创建实例时自动调用（本题执行 `acc = Account('小陈', 200)` 时调用）；它用于初始化实例属性，这里把 `owner` 设为 `'小陈'`、把 `balance` 设为 200。\n（2）`self` 代表当前正在调用该方法的实例对象，通过 `self.owner`、`self.balance` 访问和修改该实例自己的属性；本题中即 `acc` 所引用的对象。\n（3）程序依次输出：`150`、`取款失败： 余额不足`、`150`。第一次 `withdraw(50)` 时 50 不大于 200，余额变为 150 并返回 150，所以第一行输出 150；第二次 `withdraw(300)` 时 300 大于 150，方法抛出 `ValueError('余额不足')`，余额没有减少；该异常被 `except ValueError as e` 捕获，`e` 为异常对象，`print('取款失败：', e)` 以空格分隔两个参数输出，最后 `acc.balance` 仍为 150。\n（4）`try...except` 把可能出错的取款操作放在 `try` 中，一旦抛出 `ValueError`，程序不会终止，而是转到 `except` 分支处理并给出提示，使后续代码继续执行，从而增强程序的容错能力。\n评分要点：第(1)问答出创建实例时自动调用、用于初始化属性得 1 分；第(2)问答出 `self` 指当前实例得 1 分；第(3)问答出三行输出并说明抛出异常后余额不变得 2 分；第(4)问答出捕获指定异常、避免程序中断得 2 分。意思相近即可，输出中 `取款失败： 余额不足` 的空格与 `print` 多参数输出一致即可。",
+      "explanation": "本题考查类的定义、`__init__`、实例属性、方法调用以及异常处理。`__init__` 在实例化时自动执行；`self` 指向调用方法的实例；`withdraw` 在余额不足时用 `raise` 抛出 `ValueError`，调用方用 `try...except ValueError` 捕获，异常中断了该方法的执行，因此余额不会被扣减。常见错误是忽略 `print` 多参数之间的空格，或认为抛出异常后 `self.balance -= amount` 仍会执行。",
+      "tags": ["Python", "面向对象", "__init__", "异常处理", "ValueError"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 Python 面向对象与异常处理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "在 Python 中，一个类只能创建一个实例对象；再次用类名创建对象会覆盖原来的对象。"},
+        {"id": "B", "text": "`try` 代码块中一旦抛出异常，程序一定会立即终止并退出，`except` 代码块无法捕获。"},
+        {"id": "C", "text": "子类继承父类后，可以复用父类中定义的方法，也可以根据需要在子类中重写这些方法。"},
+        {"id": "D", "text": "`except ZeroDivisionError:` 只处理除零错误；若要处理多种异常，可以写多个 `except` 分支，或在一个 `except` 中列出多个异常类型。"}
+      ],
+      "answer": ["C", "D"],
+      "reference": "",
+      "explanation": "正确答案：C、D。C 正确：子类继承父类后可以直接使用父类的方法，也可以重写父类方法实现不同的行为。D 正确：`except` 可以指定具体异常类型，多个 `except` 分支分别处理不同异常，也可以写成 `except (ZeroDivisionError, ValueError):` 一次捕获多种异常。A 错误：一个类可以创建任意多个实例，每次用类名创建都会得到新对象，不会覆盖已有对象。B 错误：`try` 中抛出异常后，如果匹配到 `except` 分支，异常会被捕获并处理，程序不会立即终止。",
+      "tags": ["Python", "继承", "异常处理", "try-except"],
+      "source": "原创"
+    }
+  ]
+}

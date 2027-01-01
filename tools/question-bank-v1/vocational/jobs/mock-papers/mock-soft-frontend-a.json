@@ -1,0 +1,2087 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-soft-frontend-a",
+  "title": "前端开发工程师岗位笔试模拟卷（A卷）",
+  "jobId": "job-soft-frontend",
+  "jobTitle": "前端开发工程师",
+  "familyId": "fam-software",
+  "familyTitle": "互联网与软件",
+  "directionId": "soft",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "将下列句子组成一段语意连贯的文字，排序最恰当的一项是（　）。\n①一旦发现异常，员工要拍照并上传系统，同时通知班组长。\n②这套流程让隐患从发现到处置都有据可查。\n③巡检前，员工先领取当天的检查清单。\n④随后，他按清单逐项检查设备运行状况。\n⑤检查完成后，他还要在系统中确认本次巡检记录。",
+      "options": [
+        {
+          "id": "A",
+          "text": "③④①⑤②"
+        },
+        {
+          "id": "B",
+          "text": "③①④⑤②"
+        },
+        {
+          "id": "C",
+          "text": "④③①⑤②"
+        },
+        {
+          "id": "D",
+          "text": "③④⑤①②"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。③以“巡检前”领清单开头，④用“随后”承接“按清单逐项检查”，①“一旦发现异常”发生在检查过程中，⑤“检查完成后”承接检查结束并作记录确认，②“这套流程”总括说明意义，放在末尾。B 项把“发现异常”放在“按清单检查”之前，时序不合；C 项开头“按清单检查”缺少领清单的前提；D 项把“检查完成后确认记录”放在“发现异常”之前，逻辑顺序不当。",
+      "tags": [
+        "语句排序",
+        "时间顺序",
+        "指代词"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "某部门要告知全体员工下周五下午进行消防演练，要求各岗位提前安排好工作并按时参加。下列文种中最适合使用的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示"
+        },
+        {
+          "id": "B",
+          "text": "报告"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。通知适用于发布、传达要求下级机关或有关单位、人员执行或周知的事项；告知全体员工演练安排并提出参加要求，应使用通知。A 项“请示”用于向上级请求指示或批准；B 项“报告”用于向上级汇报工作、反映情况；D 项“会议纪要”用于记载会议主要情况和议定事项，均不符合此处“告知并布置事项”的用途。",
+      "tags": [
+        "应用文",
+        "文种",
+        "通知"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "某门店 3 月营业额为 48.6 万元，4 月营业额比 3 月增长 12.5%。4 月营业额约为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "53.5"
+        },
+        {
+          "id": "B",
+          "text": "54.7"
+        },
+        {
+          "id": "C",
+          "text": "55.8"
+        },
+        {
+          "id": "D",
+          "text": "57.2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。12.5% = 1/8，4 月营业额 = 48.6 × (1 + 1/8) = 48.6 + 6.075 = 54.675 ≈ 54.7（万元）。A 项 53.5 接近把 12.5% 误当作 10% 的结果（48.6 × 1.1 = 53.46）；C 项 55.8、D 项 57.2 均高于正确值，相当于把增长率误算为约 14.8% 和 17.7%，不符合题意。",
+      "tags": [
+        "百分数",
+        "估算",
+        "拆分"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-frontend-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "前端开发一个后台管理系统的页面框架：顶部为系统标识与用户信息区，左侧为功能导航，中间为主内容区，底部为版权信息。下列 HTML 标签组合最符合语义化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "全部使用 `<div>`，再通过类名区分各区域"
+        },
+        {
+          "id": "B",
+          "text": "顶部用 `<header>`、左侧导航用 `<nav>`、中间用 `<main>`、底部用 `<footer>`"
+        },
+        {
+          "id": "C",
+          "text": "整个页面用 `<table>` 布局，再用 `<span>` 包裹各区域"
+        },
+        {
+          "id": "D",
+          "text": "四个区域统一使用 `<section>`，并用 `<p>` 承载导航链接"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`<header>`、`<nav>`、`<main>`、`<footer>` 分别对应页头、导航、主内容和页脚，能让结构与含义清晰，便于样式维护、辅助技术和搜索引擎理解。A 虽然能实现布局，但全部用 `<div>` 丢失了区域语义，不是最符合语义化的选择；C 用表格做整页布局不符合现代页面开发规范；D 中 `<section>` 无法准确表达导航和页脚角色，用 `<p>` 承载链接也不合适。",
+      "tags": [
+        "前端开发",
+        "HTML语义化",
+        "页面结构"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-frontend-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "测试人员反馈：某移动端活动页在 375px 宽的屏幕上可以左右拖动，出现横向滚动。前端排查到活动卡片的 `width` 为 360px、左右 `padding` 各 16px、左右 `border` 各 2px，且 `box-sizing` 为 `content-box`，页面没有其他影响卡片宽度的样式。下列判断和处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "卡片宽度为 360px，小于 375px 视口，不会导致横向滚动，应继续排查其他元素"
+        },
+        {
+          "id": "B",
+          "text": "卡片总计占用 376px（360 + 16），仅比视口宽 1px，把 `padding` 改为 15px 即可"
+        },
+        {
+          "id": "C",
+          "text": "卡片总计占用 360 + 16×2 + 2×2 = 396px，超过 375px 视口，会造成横向滚动；可改为 `box-sizing: border-box`，或在保持 `content-box` 时把 `width` 收窄到 339px 以内"
+        },
+        {
+          "id": "D",
+          "text": "`box-sizing: border-box` 会让 `width` 只表示内容区宽度，内边距和边框仍额外计算，因此改成它也仍然超出视口"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`content-box` 下 `width: 360px` 只表示内容区宽度，左右内边距共 16×2 = 32px、左右边框共 2×2 = 4px 需额外计入，卡片总宽 = 360 + 32 + 4 = 396px，超过 375px 视口，会造成横向滚动；改为 `box-sizing: border-box` 后卡片总宽即为 360px（小于 375px），或在 `content-box` 下把 `width` 收窄到 339px（339 + 32 + 4 = 375px）以内，均可消除溢出。A 忽略了内边距和边框；B 只算了单侧内边距且漏掉边框，得到 376px；D 把两种盒模型说反了，`border-box` 是把内边距和边框包含在 `width` 内，不会额外增加宽度。",
+      "tags": [
+        "前端开发",
+        "CSS盒模型",
+        "content-box",
+        "移动端适配",
+        "问题排查"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-frontend-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "前端在“订单导出”表单中点击“导出”按钮时，希望先校验已选择的日期范围，再调用导出接口；但当前点击后页面立即整页刷新，校验逻辑没有执行。在表单 `submit` 事件的处理函数中，为阻止浏览器默认提交行为，首先应调用的方法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`event.stopPropagation()`"
+        },
+        {
+          "id": "B",
+          "text": "`event.target.reset()`"
+        },
+        {
+          "id": "C",
+          "text": "`event.currentTarget.remove()`"
+        },
+        {
+          "id": "D",
+          "text": "`event.preventDefault()`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。监听表单 `submit` 事件后，调用 `event.preventDefault()` 可以阻止浏览器执行默认的整页提交行为，从而让日期范围校验先执行，再按校验结果决定是否调用导出接口。A 的 `stopPropagation()` 只阻止事件冒泡，并不取消默认提交；B 的 `reset()` 是清空表单；C 的 `remove()` 会移除表单元素，均不能实现“阻止默认提交”。",
+      "tags": [
+        "前端开发",
+        "表单提交",
+        "事件",
+        "preventDefault"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-frontend-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "前端需要调用后端订单列表接口，按分页条件获取 JSON 数据并渲染到表格中。浏览器原生提供的、常用于发送 HTTP 请求的 API 是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`fetch()`"
+        },
+        {
+          "id": "B",
+          "text": "`localStorage`"
+        },
+        {
+          "id": "C",
+          "text": "`JSON.stringify()`"
+        },
+        {
+          "id": "D",
+          "text": "`document.querySelector()`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`fetch()` 是浏览器提供的原生网络请求 API，可向后端接口发送请求并读取返回的 JSON 数据。B 的 `localStorage` 用于浏览器本地存储键值数据；C 的 `JSON.stringify()` 用于把 JavaScript 对象转换为 JSON 字符串；D 的 `querySelector()` 用于查询页面元素，三者都不负责发起 HTTP 请求。",
+      "tags": [
+        "前端开发",
+        "接口调用",
+        "fetch",
+        "联调"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-frontend-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "测试人员反馈：在订单列表页点击“导出”按钮后提示失败，怀疑接口返回了错误。前端要查看这次请求的地址、请求参数、响应状态码和返回内容，应在浏览器开发者工具中主要使用（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elements（元素）面板"
+        },
+        {
+          "id": "B",
+          "text": "Network（网络）面板"
+        },
+        {
+          "id": "C",
+          "text": "Application（应用）面板"
+        },
+        {
+          "id": "D",
+          "text": "Performance（性能）面板"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。Network 面板记录页面发出的网络请求，可查看请求地址、方法、参数、请求头、响应状态码和响应内容，是排查接口失败的首选。A 的 Elements 面板用于查看和修改页面 DOM 与样式；C 的 Application 面板主要用于查看本地存储、Cookie、缓存等；D 的 Performance 面板用于分析页面运行性能，均不直接展示接口请求明细。",
+      "tags": [
+        "前端开发",
+        "浏览器调试",
+        "Network面板",
+        "接口排查"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-frontend-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "管理系统需要适配手机端：在窄屏下，原本左右排列的筛选条件和结果列表改为上下排列，并适当隐藏次要说明文字。下列 CSS 技术组合最合适的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用绝对定位固定所有元素的坐标"
+        },
+        {
+          "id": "B",
+          "text": "用 `<table>` 重新实现整个页面布局"
+        },
+        {
+          "id": "C",
+          "text": "使用媒体查询 `@media` 根据视口宽度调整布局，并配合 Flex 或 Grid 实现自动换行和排列"
+        },
+        {
+          "id": "D",
+          "text": "给所有元素设置 `position: fixed` 和 `z-index`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。媒体查询可以在不同视口宽度下应用不同样式，配合 Flex 或 Grid 的换行、方向调整能力，能自然实现窄屏上下堆叠并隐藏次要内容。A 用绝对定位固定坐标，屏幕变化时极易重叠或溢出；B 用表格做整页布局不具响应能力；D 把所有元素固定定位会破坏文档流，导致元素互相遮挡。",
+      "tags": [
+        "前端开发",
+        "响应式布局",
+        "媒体查询",
+        "Flex"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "编写一个标准 HTML 页面时，文件开头用于声明文档类型、告诉浏览器按 HTML 标准解析的语句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<!DOCTYPE html>`"
+        },
+        {
+          "id": "B",
+          "text": "`<html>`"
+        },
+        {
+          "id": "C",
+          "text": "`<head>`"
+        },
+        {
+          "id": "D",
+          "text": "`<body>`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`<!DOCTYPE html>` 是文档类型声明，告诉浏览器按 HTML5 标准解析文档，通常写在文档最前面。B 的 `<html>` 是根元素，包裹整个页面；C 的 `<head>` 存放标题、字符编码等元信息；D 的 `<body>` 存放页面可见内容，它们都不是文档类型声明。",
+      "tags": [
+        "HTML",
+        "DOCTYPE",
+        "文档结构"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "prompt": "在 Python 中执行 `x = input('请输入：')` 后，变量 `x` 的数据类型是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "字符串（str）"
+        },
+        {
+          "id": "B",
+          "text": "整数（int）"
+        },
+        {
+          "id": "C",
+          "text": "浮点数（float）"
+        },
+        {
+          "id": "D",
+          "text": "布尔值（bool）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。Python 的 `input()` 函数把用户输入的内容按字符串返回，即使用户输入的是数字，得到的也是字符串（str），需要参与数值计算时通常要用 `int()` 或 `float()` 转换。B、C、D 都是数值或布尔类型，不是 `input()` 的默认返回类型。",
+      "tags": [
+        "Python",
+        "input",
+        "数据类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "某学校数据库中有一张学生表，表中一行保存一名学生的学号、姓名和班级。在关系模型中，这样的一行称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "元组（记录）"
+        },
+        {
+          "id": "B",
+          "text": "属性（字段）"
+        },
+        {
+          "id": "C",
+          "text": "域"
+        },
+        {
+          "id": "D",
+          "text": "关系模式"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。关系模型把一张二维表称为关系，表中的一行称为元组（也常称为记录），一列称为属性（字段）。B 属性对应表中的列；C 域是属性的取值范围；D 关系模式是对关系结构的描述（如关系名及属性组成），都不是指表中的一行。",
+      "tags": [
+        "数据库",
+        "关系模型",
+        "元组",
+        "属性"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "prompt": "某页面中多个提示段落都设置了 `class=\"note\"`。要在 CSS 中统一选中这些元素，应使用的选择器是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`#note`"
+        },
+        {
+          "id": "B",
+          "text": "`note`"
+        },
+        {
+          "id": "C",
+          "text": "`.note`"
+        },
+        {
+          "id": "D",
+          "text": "`*note`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。类选择器以点号开头，`.note` 会选中所有 `class` 属性包含 `note` 的元素。A 的 `#note` 是 id 选择器，只匹配 id 为 `note` 的一个元素；B 的 `note` 是元素（标签）选择器，匹配名为 `note` 的标签而不是 class；D 的 `*note` 不是合法的类选择器写法。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "类选择器"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "prompt": "某程序用 Python 计算 10 除以 3 的余数，表达式 `10 % 3` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`"
+        },
+        {
+          "id": "B",
+          "text": "`3`"
+        },
+        {
+          "id": "C",
+          "text": "`1`"
+        },
+        {
+          "id": "D",
+          "text": "`1.0`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`%` 是取余运算符，10 除以 3 的商为 3、余数为 1，且两个整数取余的结果仍是整数，所以 `10 % 3` 的值为 1。A 误把余数当作 0；B 把商 3 当成了余数；D 忽略了整数取余的结果应为整数，误写成浮点数 `1.0`。",
+      "tags": [
+        "Python",
+        "运算符",
+        "取余"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-02",
+      "topic": "SQL查询与条件筛选",
+      "prompt": "某门店要查询订单表中出现过哪些客户编号，且每个客户编号只显示一次。在 SQL 的 `SELECT` 后应使用的关键字是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`UNIQUE`"
+        },
+        {
+          "id": "B",
+          "text": "`ALL`"
+        },
+        {
+          "id": "C",
+          "text": "`DISTINCT`"
+        },
+        {
+          "id": "D",
+          "text": "`ORDER`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`DISTINCT` 用于去掉查询结果中的重复行，`SELECT DISTINCT customer_id FROM orders;` 会让每个客户编号只出现一次。A 的 `UNIQUE` 是定义唯一约束时使用的关键字，不是 `SELECT` 的去重关键字；B 的 `ALL` 表示保留重复行，是默认行为；D 的 `ORDER` 用于排序（完整写法为 `ORDER BY`），不能去重。",
+      "tags": [
+        "SQL",
+        "SELECT",
+        "DISTINCT",
+        "去重"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某导航栏容器设置了 `display: flex;`，未设置 `flex-direction`。其子项默认的排列方向是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "从上到下垂直排列"
+        },
+        {
+          "id": "B",
+          "text": "从左到右水平排列（主轴为水平方向）"
+        },
+        {
+          "id": "C",
+          "text": "从右下到左上沿对角线排列"
+        },
+        {
+          "id": "D",
+          "text": "按子项在 HTML 中出现的顺序随机排列"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`display: flex` 建立 Flex 容器后，`flex-direction` 的默认值为 `row`，即主轴为水平方向，子项从左到右依次排列。A 对应的是 `flex-direction: column`；C、D 都不是 Flex 布局的默认排列方式。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "flex-direction",
+        "页面布局"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`total = 0`\n`for i in range(1, 5):`\n`    total += i`\n`print(total)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`6`"
+        },
+        {
+          "id": "B",
+          "text": "`10`"
+        },
+        {
+          "id": "C",
+          "text": "`15`"
+        },
+        {
+          "id": "D",
+          "text": "`4`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`range(1, 5)` 生成的整数是 1、2、3、4（不包含上界 5），循环中依次累加：0+1=1、1+2=3、3+3=6、6+4=10，所以 `print(total)` 输出 10。A 误把范围当成 1 到 3，得到 1+2+3=6；C 误以为包含 5，得到 1+2+3+4+5=15；D 把循环次数 4 直接当成了累加结果。",
+      "tags": [
+        "Python",
+        "for循环",
+        "range",
+        "累加"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "某报表需要统计订单表中共有多少条订单记录，应使用的 SQL 聚合函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`SUM()`"
+        },
+        {
+          "id": "B",
+          "text": "`COUNT()`"
+        },
+        {
+          "id": "C",
+          "text": "`AVG()`"
+        },
+        {
+          "id": "D",
+          "text": "`MAX()`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`COUNT()` 用于统计行数或非空值的个数，`COUNT(*)` 可以统计订单表中的记录条数。A 的 `SUM()` 用于求和，C 的 `AVG()` 用于求平均值，D 的 `MAX()` 用于求最大值，它们都不能直接得到记录条数。",
+      "tags": [
+        "SQL",
+        "聚合函数",
+        "COUNT"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "prompt": "在 JavaScript 中，希望声明一个只在当前代码块内有效、且后续可以重新赋值的变量，应使用的关键字是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`var`"
+        },
+        {
+          "id": "B",
+          "text": "`const`"
+        },
+        {
+          "id": "C",
+          "text": "`function`"
+        },
+        {
+          "id": "D",
+          "text": "`let`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`let` 声明的变量具有块级作用域，并且可以重新赋值，符合“只在当前代码块内有效、后续可以重新赋值”的要求。A 的 `var` 声明的变量是函数作用域（或全局作用域），不限于当前代码块；B 的 `const` 也是块级作用域，但声明后不能重新赋值；C 的 `function` 用于声明函数，不是声明普通变量的关键字。",
+      "tags": [
+        "JavaScript",
+        "let",
+        "块级作用域",
+        "变量声明"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "某程序需要保存一组创建后不允许修改的配置项序列，下列 Python 数据类型中最适合的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表（list）"
+        },
+        {
+          "id": "B",
+          "text": "字典（dict）"
+        },
+        {
+          "id": "C",
+          "text": "集合（set）"
+        },
+        {
+          "id": "D",
+          "text": "元组（tuple）"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。元组是不可变序列，创建后不能增删或替换其中的元素，适合保存不希望被修改的固定配置项。A 列表是可变序列，可随时增删改元素；B 字典保存键值对映射，且本身可变；C 集合保存不重复元素、无序，也支持增删，都不符合“不可变序列”的要求。",
+      "tags": [
+        "Python",
+        "元组",
+        "列表",
+        "数据类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-04",
+      "topic": "多表连接与子查询",
+      "prompt": "员工表与部门表通过部门编号关联。若要查询“有对应部门记录的员工”，即只返回两表连接条件能够匹配上的记录，应使用的连接是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`LEFT JOIN`"
+        },
+        {
+          "id": "B",
+          "text": "`RIGHT JOIN`"
+        },
+        {
+          "id": "C",
+          "text": "`FULL JOIN`"
+        },
+        {
+          "id": "D",
+          "text": "`INNER JOIN`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`INNER JOIN`（内连接）只返回两表连接条件匹配成功的行，正好满足“只返回匹配记录”的要求。A 的 `LEFT JOIN` 会保留左表全部行，左表中没有匹配的行也会出现（右表列为 NULL）；B 的 `RIGHT JOIN` 会保留右表全部行；C 的 `FULL JOIN` 会保留两表所有未匹配的行。",
+      "tags": [
+        "SQL",
+        "INNER JOIN",
+        "多表连接"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-frontend-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "关于管理系统的响应式布局与浏览器兼容，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "布局中合理使用相对单位、弹性布局或网格布局，使页面能随视口宽度自适应"
+        },
+        {
+          "id": "B",
+          "text": "为每个目标浏览器各写一套完全重复的页面代码，不做特性检测和公共样式"
+        },
+        {
+          "id": "C",
+          "text": "可使用媒体查询在窄屏下调整布局、隐藏次要内容或调整字号"
+        },
+        {
+          "id": "D",
+          "text": "发布前应在目标浏览器和常见分辨率下验证关键页面，并记录已知兼容差异"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 用相对单位、Flex 或 Grid 做自适应布局，是响应式的基础；C 用媒体查询针对窄屏调整布局、隐藏次要内容或调整字号，是常用手段；D 发布前在目标浏览器和常见分辨率下验证并记录差异，能提前发现兼容问题。B 错误：为每个浏览器维护完全重复的代码会大幅增加维护成本且容易不一致，应通过特性检测、渐进增强和公共样式解决兼容问题。",
+      "tags": [
+        "前端开发",
+        "响应式布局",
+        "浏览器兼容",
+        "发布检查"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-frontend-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "关于表单交互与页面可访问性，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "输入框只要旁边有文字说明即可，不需要 `<label>` 或可访问名称"
+        },
+        {
+          "id": "B",
+          "text": "表单控件应通过 `<label for>` 或包裹方式与标签关联，方便键盘用户和辅助技术识别"
+        },
+        {
+          "id": "C",
+          "text": "校验错误应在对应控件附近用文字说明，不能只靠颜色变化提示"
+        },
+        {
+          "id": "D",
+          "text": "表单提交只能支持鼠标点击，键盘无法操作也没有关系"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 正确：用 `<label for>` 或包裹方式把标签与控件关联，点击标签可聚焦控件，辅助技术也能读出字段含义。C 正确：错误提示应给出文字说明，只靠颜色变化对色觉障碍用户不友好，也不够明确。A 错误：仅“旁边有文字”并未建立语义关联，屏幕阅读器无法可靠识别字段名称；D 错误：表单应支持键盘操作，这既是可访问性要求，也是基本可用性。",
+      "tags": [
+        "前端开发",
+        "表单交互",
+        "可访问性",
+        "label"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-frontend-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "前后端联调阶段，某前端工程师的下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "后端接口尚未完成时先使用写死的数据开发，上线时也保留假数据不再对接真实接口"
+        },
+        {
+          "id": "B",
+          "text": "联调前先核对接口文档中的请求方法、参数、返回字段和错误码，明确字段类型与单位"
+        },
+        {
+          "id": "C",
+          "text": "用浏览器开发者工具查看请求参数、响应数据和状态码，必要时先用模拟数据完成页面开发"
+        },
+        {
+          "id": "D",
+          "text": "对接口返回的空数据、超时和业务错误分别设计加载中、空状态和错误提示"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 正确：联调前核对接口文档并明确字段类型与单位，能避免大量返工；C 正确：用开发者工具检查真实请求和响应，必要时用模拟数据先行开发，是合理的联调方式；D 正确：为加载中、空数据、超时和错误分别设计状态，页面才完整可用。A 错误：上线仍保留假数据会导致页面与真实业务脱节，属于严重缺陷。",
+      "tags": [
+        "前端开发",
+        "接口联调",
+        "模拟数据",
+        "异常状态"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "关于 HTML 文档结构与常用标签，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<meta charset=\"UTF-8\">` 放在 `<head>` 中，可以告诉浏览器使用 UTF-8 解析文档，减少中文乱码。"
+        },
+        {
+          "id": "B",
+          "text": "`<ol>` 定义有序列表，`<li>` 定义列表项；`<table>` 中 `<tr>` 表示行，`<td>` 表示单元格。"
+        },
+        {
+          "id": "C",
+          "text": "为图片设置的 `alt` 属性会在图片正常显示时作为说明文字显示在图片下方。"
+        },
+        {
+          "id": "D",
+          "text": "`<a>` 标签只能通过 `href` 属性链接到外部网站，不能链接到同一站点内的其他 HTML 文件。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：`<meta charset=\"UTF-8\">` 声明字符编码，浏览器按 UTF-8 解析页面，可减少中文乱码。B 正确：`<ol>` 是有序列表、`<ul>` 是无序列表，`<li>` 表示列表项；表格由 `<tr>` 组织行、`<td>`/`<th>` 组织单元格。C 错误：`alt` 是替代文本，主要在图片无法显示时显示，或供屏幕阅读器朗读，图片正常显示时不会作为说明文字显示在图片下方。D 错误：`<a>` 的 `href` 既可以指向外部地址，也可以指向同一站点内的其他文件（如 `contact.html`），还可以指向页内锚点。",
+      "tags": [
+        "HTML",
+        "meta",
+        "列表",
+        "表格",
+        "超链接"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "关于关系模型的基本概念与完整性约束，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关系模型要求每个属性都是不可再分的原子值，表中不允许出现嵌套表。"
+        },
+        {
+          "id": "B",
+          "text": "在未设置非空约束的情况下，外键的值可以为空，也可以取被参照表中已存在的主键值。"
+        },
+        {
+          "id": "C",
+          "text": "在关系模型中，同一个关系允许出现两行所有属性值都完全相同的元组，因为关系可以包含重复记录。"
+        },
+        {
+          "id": "D",
+          "text": "一张表的主键只能由单个字段组成，不能由多个字段组合而成。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：关系模型要求属性具有原子性，每个分量不可再分，表中不能出现嵌套表，这是规范化的基本要求。B 正确：参照完整性允许外键为空（在未设置非空约束时），或取被参照表中已存在的主键值，不能引用不存在的主键。C 错误：关系是元组的集合，元组不能重复，同一关系中不允许出现两行所有属性值完全相同的记录。D 错误：主键可以由多个字段组合而成，即复合主键；例如选课表的（学号, 课程号）就是复合主键。",
+      "tags": [
+        "数据库",
+        "关系模型",
+        "完整性约束",
+        "主键",
+        "外键"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "prompt": "关于 Python 运算符的运算规则与优先级，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`15 // 4` 的结果是 `3`，`15 % 4` 的结果是 `3`。"
+        },
+        {
+          "id": "B",
+          "text": "表达式 `2 ** 3 ** 2` 的结果是 `64`。"
+        },
+        {
+          "id": "C",
+          "text": "表达式 `3 == 3.0` 的结果是 `True`，表达式 `'3' == 3` 的结果是 `False`。"
+        },
+        {
+          "id": "D",
+          "text": "逻辑运算符 `and` 的优先级高于 `or`，因此 `True or False and False` 的结果是 `True`。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：15 除以 4 商为 3、余数为 3，`//` 得 3，`%` 得 3。B 错误：幂运算 `**` 是右结合的，`2 ** 3 ** 2` 等价于 `2 ** (3 ** 2)`，即 `2 ** 9`，结果为 512，而不是按 `(2 ** 3) ** 2` 算出的 64。C 正确：`==` 比较数值是否相等，整数 3 与浮点数 3.0 的值相等，结果为 `True`；整数与字符串类型不同，`'3' == 3` 为 `False`。D 正确：`and` 的优先级高于 `or`，先算 `False and False` 得 `False`，再算 `True or False` 得 `True`。",
+      "tags": [
+        "Python",
+        "运算符",
+        "优先级",
+        "比较运算"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "关于页面布局与响应式设计，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在 Flex 布局中，`flex: 1` 会让子项固定为 100px 宽，不会随容器宽度变化。"
+        },
+        {
+          "id": "B",
+          "text": "`flex-wrap: wrap;` 允许 Flex 子项在主轴空间不足时换行，而默认值 `nowrap` 会尽量把子项挤在一行。"
+        },
+        {
+          "id": "C",
+          "text": "使用相对单位（如 `%`、`rem`）或媒体查询，可以让页面在不同宽度的屏幕上调整布局；媒体查询依据视口宽度等条件应用不同样式。"
+        },
+        {
+          "id": "D",
+          "text": "响应式设计只依靠设置固定的像素宽度即可实现，不需要考虑视口宽度。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：`flex-wrap` 默认值为 `nowrap`，设置 `wrap` 后子项空间不足时会换到下一行。C 正确：相对单位能随参考尺寸变化，媒体查询能针对不同视口应用不同样式，二者都是响应式设计的常用手段。A 错误：`flex: 1` 是 `flex-grow: 1`、`flex-shrink: 1`、`flex-basis: 0%` 的简写，子项会按比例分配剩余空间，并不是固定 100px。D 错误：只使用固定像素宽度难以适配不同屏幕，响应式设计需要结合视口、相对单位和媒体查询等手段。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "响应式",
+        "媒体查询",
+        "相对单位"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "关于 SQL 聚合函数、`GROUP BY` 与 `ORDER BY`，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE` 子句可以直接对聚合函数的结果进行筛选，例如 `WHERE COUNT(*) > 3`。"
+        },
+        {
+          "id": "B",
+          "text": "使用 `GROUP BY` 后，`SELECT` 列表中非聚合的列通常必须出现在 `GROUP BY` 子句中。"
+        },
+        {
+          "id": "C",
+          "text": "`ORDER BY` 默认按升序排序，若要降序需使用 `DESC`；`ORDER BY` 通常写在 `GROUP BY` 和 `HAVING` 之后。"
+        },
+        {
+          "id": "D",
+          "text": "`COUNT(*)` 会忽略值为 NULL 的行，而 `COUNT(列名)` 会统计所有行。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：按标准 SQL，使用 `GROUP BY` 后，`SELECT` 中出现的非聚合列应包含在 `GROUP BY` 子句中，否则分组后的取值不确定。C 正确：`ORDER BY` 默认升序，降序需加 `DESC`，其书写顺序通常在 `GROUP BY`、`HAVING` 之后。A 错误：`WHERE` 在分组前筛选原始行，不能使用聚合函数；对聚合结果筛选应使用 `HAVING`。D 错误：说法正好相反，`COUNT(*)` 统计行数、不忽略 NULL，`COUNT(列名)` 才会忽略该列为 NULL 的行。",
+      "tags": [
+        "SQL",
+        "聚合",
+        "GROUP BY",
+        "ORDER BY",
+        "HAVING"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-frontend-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "测试人员提交一个问题：订单列表页在电脑端显示正常，但在宽度为 375px 的手机上出现三个现象：① 页面可以左右拖动，部分内容超出屏幕；② 筛选区的下拉框和按钮被挤出屏幕；③ 表格列过多，右侧“操作”列看不到。请回答：\n(1) 你会如何在浏览器开发者工具中定位这些问题？（至少 2 点）\n(2) 请针对三个现象分别给出可能原因和一个可行的修复办法。\n(3) 修复后如何验证才算通过？（至少 2 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 打开开发者工具并切换到移动设备视图，将视口宽度设为 375px；用 Elements（元素）面板选中导致溢出的元素，查看其盒模型、实际宽度、`min-width`、`overflow` 等样式，逐层检查父容器是否为固定宽度或负边距；检查页面是否缺少 `viewport` 元信息；在设备视图中实际操作页面，观察哪些元素超出视口并定位到对应节点。\n(2) ① 页面整体可左右拖动：常见原因是缺少 `viewport` 声明，或页面中存在超过视口宽度的固定宽度元素、绝对定位、负边距。修复：补充 `viewport` 声明，将固定宽度改为百分比或 `max-width: 100%`，为根容器设置合适的 `overflow-x` 并逐一修正超宽元素。② 筛选区下拉框和按钮被挤出：常见原因是筛选项设置了固定宽度且父容器不换行。修复：给筛选容器设置 `flex-wrap: wrap`，子项设置 `flex: 1 1 auto` 或 `min-width: 0`，窄屏下改为纵向排列或折叠筛选面板。③ 表格操作列看不到：常见原因是多列固定宽度合计超出屏幕，外层容器未提供横向滚动。修复：为表格外层容器设置 `overflow-x: auto`，精简冗余列或使用卡片式布局展示，必要时将操作列固定在右侧。\n(3) 在 375px 及常见窄屏宽度下验证页面不再出现横向滚动，筛选区完整可见且可操作，表格可以横向滚动或已卡片化且操作按钮可点击；回归电脑端和中等宽度（如 768px、1024px、1440px）的布局，确认没有引入新的错位或遮挡；使用真实业务数据（长文本、多列、极端值）和至少两种常见移动浏览器再验证一次，并请测试复核。\n评分要点：第(1)问答出设备视图、元素面板查看尺寸与样式等 2 点及以上得 2 分（每点 1 分）；第(2)问每个现象答出合理原因得 1 分、给出可行修复办法得 1 分，共 6 分；第(3)问答出 2 点及以上验证方法得 2 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查前端响应式布局与兼容问题的定位和修复。排查时应先在移动设备视图中复现，再用元素面板逐层检查尺寸与样式；常见根因集中在缺少视口声明、固定宽度、不换行和表格未设置滚动容器。常见错误是不分析原因就随手加 `overflow: hidden` 掩盖溢出，导致内容被裁剪、用户看不到；修复后只在一个宽度下看一眼就提交，缺少多宽度与真实数据回归。",
+      "tags": [
+        "前端开发",
+        "页面兼容",
+        "响应式布局",
+        "浏览器调试"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-frontend-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "前端开发“订单列表”页面，联调时发现：接口文档写返回 `orderNo`、`amount`（单位：元）、`createdAt`（时间戳，毫秒），而实际接口返回 `order_no`、`amount`（单位：分）以及 `create_time`（字符串）。距离测试开始只剩半天。作为前端开发，你会如何处理？请回答：\n(1) 你会采取哪些步骤确认问题并推动解决？（至少 4 点）\n(2) 在接口修改完成前，前端可以如何降低阻塞风险？（至少 2 点）\n(3) 联调完成后，应补充哪些约定或改进以避免类似问题？（至少 4 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 用真实请求的响应与接口文档逐字段对比，整理差异清单（字段名、类型、单位、时间格式）；② 向接口负责人确认哪套命名、金额单位与时间格式是最终口径，并明确修改方案和完成时间；③ 同步测试和项目负责人，说明对测试开始时间的影响；④ 按最终口径调整前端代码，并用真实数据回归金额与时间显示；⑤ 把确认结论写入联调记录或接口文档，避免口头约定。\n(2) 先用模拟数据按最终约定开发并自测页面逻辑；把字段映射、金额换算、时间格式化封装成独立的数据适配层，接口字段变化时只改一处；保留加载中、空状态和错误提示，接口未就绪时页面不白屏；如短期需要兼容后端字段，标记清楚并在联调后清理。\n(3) 接口文档更新与版本管理；联调前增加字段核对清单（字段名、类型、单位、示例值）；统一字段命名、金额单位和时间格式约定；接口变更提前通知并同步文档；补充接口自动化测试或契约校验，防止实现与文档不一致。\n评分要点：第(1)问答出 4 点及以上合理步骤得 4 分（每点 1 分）；第(2)问答出 2 点及以上降低阻塞的做法得 2 分（每点 1 分）；第(3)问答出 4 点及以上约定或改进得 4 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查前端接口联调中的字段不一致处理。应先逐字段核对形成差异清单，请负责人确认最终口径并同步测试与项目进度，再调整代码和回归；同时可通过模拟数据和数据适配层减少阻塞。常见错误是前后端在群内争论而不确认最终口径，或前端直接把字段写散在页面各处，导致每次接口变更都要大改；事后改进应落到文档、核对清单、统一约定和自动化校验。",
+      "tags": [
+        "前端开发",
+        "接口联调",
+        "字段口径",
+        "沟通协作"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-frontend-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-frontend",
+      "topic": "岗位专项",
+      "prompt": "某列表页首屏需要加载的资源如下：图片 12 张，每张 400 KB；脚本文件 3 个，合计 600 KB；样式文件 2 个，合计 120 KB；首屏接口返回的 JSON 数据 90 KB。优化后：图片压缩为每张 120 KB，脚本合并压缩为 240 KB，样式压缩为 80 KB，接口通过字段裁剪减为 60 KB。请回答（资源大小按 KB 计，百分数保留一位小数）：\n(1) 优化前首屏总传输量是多少 KB？\n(2) 优化后首屏总传输量是多少 KB？\n(3) 优化后比优化前减少了多少 KB？\n(4) 首屏总传输量降低了百分之几？\n(5) 除压缩资源外，再写出两种可改善首屏体验的前端优化手段。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 优化前：图片 12 × 400 = 4800 KB，加脚本 600 KB、样式 120 KB、接口 90 KB，合计 4800 + 600 + 120 + 90 = 5610 KB。\n(2) 优化后：图片 12 × 120 = 1440 KB，加脚本 240 KB、样式 80 KB、接口 60 KB，合计 1440 + 240 + 80 + 60 = 1820 KB。\n(3) 减少量：5610 - 1820 = 3790 KB。\n(4) 降幅：3790 ÷ 5610 × 100% ≈ 67.6%。\n(5) 图片懒加载或按需加载；脚本代码分割与路由懒加载；为静态资源配置合理缓存（如文件名带内容哈希、长期缓存）；接口分页或字段裁剪；使用内容分发网络加速静态资源；减少首屏阻塞渲染的脚本与样式等（答出任意两种即可）。\n评分要点：第(1)问 5610 KB 得 2 分；第(2)问 1820 KB 得 2 分；第(3)问 3790 KB 得 2 分；第(4)问 67.6% 得 2 分（结果错误不得分；计算正确但未按题意保留一位小数的，得 1 分）；第(5)问答出两种合理优化手段得 2 分（每种 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查前端首屏资源量的计算与优化意识。按“图片数量×单张大小 + 脚本 + 样式 + 接口数据”分别求和，再做差与求降幅；优化后为 1820 KB，降幅约 67.6%。常见错误是漏算某类资源、把 12 张图片只算一张，或降幅用减少量除以优化后数值；第(5)问应给出懒加载、代码分割、缓存等可落地的首屏优化手段，而不是泛泛写“优化代码”。",
+      "tags": [
+        "前端开发",
+        "首屏优化",
+        "资源计算",
+        "性能"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-frontend"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "某企业官网首页需要展示以下内容：页面标题“公司简介”、一段公司介绍、三项核心业务的无序列表、一张两行两列的信息表格，以及一个可点击跳转到“联系我们”页面（文件名为 `contact.html`）的链接。请回答：\n（1）写出 HTML 文档的基本结构，并指出 `<head>` 与 `<body>` 中分别放什么内容。\n（2）写出实现“三项核心业务”的无序列表的 HTML 片段（业务名称可用“软件开发”“系统集成”“技术咨询”）。\n（3）写出实现“两行两列”表格的 HTML 片段，并说明表头单元格与普通数据单元格分别使用的标签。\n（4）写出跳转到 `contact.html` 的链接标签。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）基本结构示例：\n`<!DOCTYPE html>`\n`<html lang=\"zh-CN\">`\n`<head>`\n`  <meta charset=\"UTF-8\">`\n`  <title>公司简介</title>`\n`</head>`\n`<body>`\n`  <!-- 页面可见内容 -->`\n`</body>`\n`</html>`\n`<head>` 中放文档的元信息，如字符编码声明、页面标题、样式表或脚本的引用等；`<body>` 中放用户在页面上看到的内容，如标题、段落、列表、表格、链接等。\n（2）用 `<ul>` 包裹三个 `<li>`：`<ul><li>软件开发</li><li>系统集成</li><li>技术咨询</li></ul>`（分行书写亦可）。\n（3）表格用 `<table>` 包裹，每一行用 `<tr>`，表头单元格用 `<th>`，普通数据单元格用 `<td>`。示例：`<table><tr><th>部门</th><th>办公地点</th></tr><tr><td>市场部</td><td>一楼</td></tr></table>`，共两行两列，第一行为表头。\n（4）`<a href=\"contact.html\">联系我们</a>`。\n评分要点：第(1)问写出 `<!DOCTYPE html>`、`<html>`、`<head>`、`<body>` 等基本结构并说明各自内容得 2 分；第(2)问正确使用 `<ul>` 与 `<li>` 得 1 分；第(3)问正确使用 `<table>`、`<tr>`、`<th>`、`<td>` 并区分表头与数据单元格得 2 分；第(4)问写出 `<a href=\"contact.html\">联系我们</a>` 得 1 分。标签大小写、属性引号形式与合理等价写法不影响评分。",
+      "explanation": "本题考查 HTML 文档基本结构与常用标签。标准文档以 `<!DOCTYPE html>` 开头，`<html>` 为根元素，`<head>` 放元信息，`<body>` 放可见内容；无序列表由 `<ul>` 和 `<li>` 组成；表格由 `<table>`、`<tr>`、`<th>`、`<td>` 组织；超链接使用 `<a>` 及其 `href` 属性。常见错误是把 `<title>` 写进 `<body>`、漏写 `<table>` 或 `<tr>`，以及混淆 `<th>` 与 `<td>`。",
+      "tags": [
+        "HTML",
+        "文档结构",
+        "列表",
+        "表格",
+        "链接"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "学生成绩表 scores(student_id, course, score)，每名学生每门课至多有一条成绩记录，缺考时 score 为 NULL。请回答：\n（1）写出查询每门课程平均分（显示课程名和平均分），并按平均分从高到低排序的 SQL 语句。\n（2）写出查询选课人数不少于 3 人的课程名及人数的 SQL 语句。\n（3）`COUNT(score)` 与 `COUNT(*)` 有什么区别？\n（4）若要对分组后的结果按“平均分不低于 80 分”筛选，应使用 `WHERE` 还是 `HAVING`？为什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`SELECT course, AVG(score) AS avg_score FROM scores GROUP BY course ORDER BY avg_score DESC;`（也可写成 `ORDER BY AVG(score) DESC`）。`GROUP BY course` 按课程分组，`AVG(score)` 计算每门课程的平均分，`ORDER BY ... DESC` 实现降序。\n（2）`SELECT course, COUNT(*) AS cnt FROM scores GROUP BY course HAVING COUNT(*) >= 3;`。先按课程分组，再用 `HAVING` 筛选出记录数不少于 3 的分组；由于每名学生每门课至多一条记录，记录数即选课人数。\n（3）`COUNT(*)` 统计结果集中的行数，不忽略 NULL；`COUNT(score)` 只统计 `score` 列不为 NULL 的行数，会忽略缺考（NULL）记录。因此同一门课程中，两者结果可能不同。\n（4）应使用 `HAVING`。`WHERE` 在分组之前对原始行进行筛选，不能直接使用 `AVG()`、`COUNT()` 等聚合函数的结果；`HAVING` 在分组之后对分组结果进行筛选，可以写 `HAVING AVG(score) >= 80`。\n评分要点：第(1)问正确使用 `GROUP BY`、`AVG` 和 `ORDER BY ... DESC` 得 2 分；第(2)问正确使用 `GROUP BY` 与 `HAVING COUNT(*) >= 3` 得 2 分；第(3)问答出 `COUNT(*)` 统计行数、`COUNT(score)` 忽略 NULL 得 1 分；第(4)问答出 `HAVING` 并说明分组前后筛选的区别得 1 分。字段别名、关键字大小写和末尾分号不影响评分，等价写法同样给分。",
+      "explanation": "本题考查聚合函数、分组与排序的配合。`GROUP BY` 按列值分组，聚合函数对每组计算一个结果；`WHERE` 在分组前过滤行，`HAVING` 在分组后过滤组；`ORDER BY` 对最终结果排序，默认升序，降序需加 `DESC`。注意 `COUNT(*)` 与 `COUNT(列名)` 对 NULL 的处理不同，`AVG` 也会忽略 NULL。",
+      "tags": [
+        "SQL",
+        "GROUP BY",
+        "HAVING",
+        "ORDER BY",
+        "AVG",
+        "COUNT"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-06",
+      "topic": "面向对象基础与异常处理",
+      "prompt": "某程序用类描述账户，代码片段如下：\n`class Account:`\n`    def __init__(self, owner, balance=0):`\n`        self.owner = owner`\n`        self.balance = balance`\n`    def withdraw(self, amount):`\n`        if amount > self.balance:`\n`            raise ValueError('余额不足')`\n`        self.balance -= amount`\n`        return self.balance`\n`acc = Account('小陈', 200)`\n`print(acc.withdraw(50))`\n`try:`\n`    acc.withdraw(300)`\n`except ValueError as e:`\n`    print('取款失败：', e)`\n`print(acc.balance)`\n请回答：\n（1）`__init__` 方法在什么时候被调用？它在这里起什么作用？\n（2）方法中的 `self` 代表什么？\n（3）程序依次输出什么？请说明第二次调用 `withdraw(300)` 时发生了什么。\n（4）`try...except` 在这里起到什么作用？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`__init__` 在创建实例时自动调用（本题执行 `acc = Account('小陈', 200)` 时调用）；它用于初始化实例属性，这里把 `owner` 设为 `'小陈'`、把 `balance` 设为 200。\n（2）`self` 代表当前正在调用该方法的实例对象，通过 `self.owner`、`self.balance` 访问和修改该实例自己的属性；本题中即 `acc` 所引用的对象。\n（3）程序依次输出：`150`、`取款失败： 余额不足`、`150`。第一次 `withdraw(50)` 时 50 不大于 200，余额变为 150 并返回 150，所以第一行输出 150；第二次 `withdraw(300)` 时 300 大于 150，方法抛出 `ValueError('余额不足')`，余额没有减少；该异常被 `except ValueError as e` 捕获，`e` 为异常对象，`print('取款失败：', e)` 以空格分隔两个参数输出，最后 `acc.balance` 仍为 150。\n（4）`try...except` 把可能出错的取款操作放在 `try` 中，一旦抛出 `ValueError`，程序不会终止，而是转到 `except` 分支处理并给出提示，使后续代码继续执行，从而增强程序的容错能力。\n评分要点：第(1)问答出创建实例时自动调用、用于初始化属性得 1 分；第(2)问答出 `self` 指当前实例得 1 分；第(3)问答出三行输出并说明抛出异常后余额不变得 2 分；第(4)问答出捕获指定异常、避免程序中断得 2 分。意思相近即可，输出中 `取款失败： 余额不足` 的空格与 `print` 多参数输出一致即可。",
+      "explanation": "本题考查类的定义、`__init__`、实例属性、方法调用以及异常处理。`__init__` 在实例化时自动执行；`self` 指向调用方法的实例；`withdraw` 在余额不足时用 `raise` 抛出 `ValueError`，调用方用 `try...except ValueError` 捕获，异常中断了该方法的执行，因此余额不会被扣减。常见错误是忽略 `print` 多参数之间的空格，或认为抛出异常后 `self.balance -= amount` 仍会执行。",
+      "tags": [
+        "Python",
+        "面向对象",
+        "__init__",
+        "异常处理",
+        "ValueError"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-lang-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-lang-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-soft-frontend-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-soft-frontend-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-soft-frontend-03",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-soft-frontend-04",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-soft-frontend-05",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-soft-frontend-06",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-soft-web-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-soft-prog-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-soft-db-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-soft-web-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-soft-prog-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-soft-db-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-soft-web-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-soft-prog-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-soft-db-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-soft-web-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-soft-prog-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-soft-db-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-soft-frontend-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-soft-frontend-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-soft-frontend-15",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-soft-web-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-soft-db-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-soft-prog-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-soft-web-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-soft-db-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-soft-frontend-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 打开开发者工具并切换到移动设备视图，将视口宽度设为 375px；用 Elements（元素）面板选中导致溢出的元素，查看其盒模型、实际宽度、`min-width`、`overflow` 等样式，逐层检查父容器是否为固定宽度或负边距；检查页面是否缺少 `viewport` 元信息；在设备视图中实际操作页面，观察哪些元素超出视口并定位到对应节点。\n(2) ① 页面整体可左右拖动：常见原因是缺少 `viewport` 声明，或页面中存在超过视口宽度的固定宽度元素、绝对定位、负边距。修复：补充 `viewport` 声明，将固定宽度改为百分比或 `max-width: 100%`，为根容器设置合适的 `overflow-x` 并逐一修正超宽元素。② 筛选区下拉框和按钮被挤出：常见原因是筛选项设置了固定宽度且父容器不换行。修复：给筛选容器设置 `flex-wrap: wrap`，子项设置 `flex: 1 1 auto` 或 `min-width: 0`，窄屏下改为纵向排列或折叠筛选面板。③ 表格操作列看不到：常见原因是多列固定宽度合计超出屏幕，外层容器未提供横向滚动。修复：为表格外层容器设置 `overflow-x: auto`，精简冗余列或使用卡片式布局展示，必要时将操作列固定在右侧。\n(3) 在 375px 及常见窄屏宽度下验证页面不再出现横向滚动，筛选区完整可见且可操作，表格可以横向滚动或已卡片化且操作按钮可点击；回归电脑端和中等宽度（如 768px、1024px、1440px）的布局，确认没有引入新的错位或遮挡；使用真实业务数据（长文本、多列、极端值）和至少两种常见移动浏览器再验证一次，并请测试复核。\n评分要点：第(1)问答出设备视图、元素面板查看尺寸与样式等 2 点及以上得 2 分（每点 1 分）；第(2)问每个现象答出合理原因得 1 分、给出可行修复办法得 1 分，共 6 分；第(3)问答出 2 点及以上验证方法得 2 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-soft-frontend-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 用真实请求的响应与接口文档逐字段对比，整理差异清单（字段名、类型、单位、时间格式）；② 向接口负责人确认哪套命名、金额单位与时间格式是最终口径，并明确修改方案和完成时间；③ 同步测试和项目负责人，说明对测试开始时间的影响；④ 按最终口径调整前端代码，并用真实数据回归金额与时间显示；⑤ 把确认结论写入联调记录或接口文档，避免口头约定。\n(2) 先用模拟数据按最终约定开发并自测页面逻辑；把字段映射、金额换算、时间格式化封装成独立的数据适配层，接口字段变化时只改一处；保留加载中、空状态和错误提示，接口未就绪时页面不白屏；如短期需要兼容后端字段，标记清楚并在联调后清理。\n(3) 接口文档更新与版本管理；联调前增加字段核对清单（字段名、类型、单位、示例值）；统一字段命名、金额单位和时间格式约定；接口变更提前通知并同步文档；补充接口自动化测试或契约校验，防止实现与文档不一致。\n评分要点：第(1)问答出 4 点及以上合理步骤得 4 分（每点 1 分）；第(2)问答出 2 点及以上降低阻塞的做法得 2 分（每点 1 分）；第(3)问答出 4 点及以上约定或改进得 4 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-soft-frontend-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 优化前：图片 12 × 400 = 4800 KB，加脚本 600 KB、样式 120 KB、接口 90 KB，合计 4800 + 600 + 120 + 90 = 5610 KB。\n(2) 优化后：图片 12 × 120 = 1440 KB，加脚本 240 KB、样式 80 KB、接口 60 KB，合计 1440 + 240 + 80 + 60 = 1820 KB。\n(3) 减少量：5610 - 1820 = 3790 KB。\n(4) 降幅：3790 ÷ 5610 × 100% ≈ 67.6%。\n(5) 图片懒加载或按需加载；脚本代码分割与路由懒加载；为静态资源配置合理缓存（如文件名带内容哈希、长期缓存）；接口分页或字段裁剪；使用内容分发网络加速静态资源；减少首屏阻塞渲染的脚本与样式等（答出任意两种即可）。\n评分要点：第(1)问 5610 KB 得 2 分；第(2)问 1820 KB 得 2 分；第(3)问 3790 KB 得 2 分；第(4)问 67.6% 得 2 分（结果错误不得分；计算正确但未按题意保留一位小数的，得 1 分）；第(5)问答出两种合理优化手段得 2 分（每种 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-soft-web-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）基本结构示例：\n`<!DOCTYPE html>`\n`<html lang=\"zh-CN\">`\n`<head>`\n`  <meta charset=\"UTF-8\">`\n`  <title>公司简介</title>`\n`</head>`\n`<body>`\n`  <!-- 页面可见内容 -->`\n`</body>`\n`</html>`\n`<head>` 中放文档的元信息，如字符编码声明、页面标题、样式表或脚本的引用等；`<body>` 中放用户在页面上看到的内容，如标题、段落、列表、表格、链接等。\n（2）用 `<ul>` 包裹三个 `<li>`：`<ul><li>软件开发</li><li>系统集成</li><li>技术咨询</li></ul>`（分行书写亦可）。\n（3）表格用 `<table>` 包裹，每一行用 `<tr>`，表头单元格用 `<th>`，普通数据单元格用 `<td>`。示例：`<table><tr><th>部门</th><th>办公地点</th></tr><tr><td>市场部</td><td>一楼</td></tr></table>`，共两行两列，第一行为表头。\n（4）`<a href=\"contact.html\">联系我们</a>`。\n评分要点：第(1)问写出 `<!DOCTYPE html>`、`<html>`、`<head>`、`<body>` 等基本结构并说明各自内容得 2 分；第(2)问正确使用 `<ul>` 与 `<li>` 得 1 分；第(3)问正确使用 `<table>`、`<tr>`、`<th>`、`<td>` 并区分表头与数据单元格得 2 分；第(4)问写出 `<a href=\"contact.html\">联系我们</a>` 得 1 分。标签大小写、属性引号形式与合理等价写法不影响评分。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-soft-db-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`SELECT course, AVG(score) AS avg_score FROM scores GROUP BY course ORDER BY avg_score DESC;`（也可写成 `ORDER BY AVG(score) DESC`）。`GROUP BY course` 按课程分组，`AVG(score)` 计算每门课程的平均分，`ORDER BY ... DESC` 实现降序。\n（2）`SELECT course, COUNT(*) AS cnt FROM scores GROUP BY course HAVING COUNT(*) >= 3;`。先按课程分组，再用 `HAVING` 筛选出记录数不少于 3 的分组；由于每名学生每门课至多一条记录，记录数即选课人数。\n（3）`COUNT(*)` 统计结果集中的行数，不忽略 NULL；`COUNT(score)` 只统计 `score` 列不为 NULL 的行数，会忽略缺考（NULL）记录。因此同一门课程中，两者结果可能不同。\n（4）应使用 `HAVING`。`WHERE` 在分组之前对原始行进行筛选，不能直接使用 `AVG()`、`COUNT()` 等聚合函数的结果；`HAVING` 在分组之后对分组结果进行筛选，可以写 `HAVING AVG(score) >= 80`。\n评分要点：第(1)问正确使用 `GROUP BY`、`AVG` 和 `ORDER BY ... DESC` 得 2 分；第(2)问正确使用 `GROUP BY` 与 `HAVING COUNT(*) >= 3` 得 2 分；第(3)问答出 `COUNT(*)` 统计行数、`COUNT(score)` 忽略 NULL 得 1 分；第(4)问答出 `HAVING` 并说明分组前后筛选的区别得 1 分。字段别名、关键字大小写和末尾分号不影响评分，等价写法同样给分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-soft-prog-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`__init__` 在创建实例时自动调用（本题执行 `acc = Account('小陈', 200)` 时调用）；它用于初始化实例属性，这里把 `owner` 设为 `'小陈'`、把 `balance` 设为 200。\n（2）`self` 代表当前正在调用该方法的实例对象，通过 `self.owner`、`self.balance` 访问和修改该实例自己的属性；本题中即 `acc` 所引用的对象。\n（3）程序依次输出：`150`、`取款失败： 余额不足`、`150`。第一次 `withdraw(50)` 时 50 不大于 200，余额变为 150 并返回 150，所以第一行输出 150；第二次 `withdraw(300)` 时 300 大于 150，方法抛出 `ValueError('余额不足')`，余额没有减少；该异常被 `except ValueError as e` 捕获，`e` 为异常对象，`print('取款失败：', e)` 以空格分隔两个参数输出，最后 `acc.balance` 仍为 150。\n（4）`try...except` 把可能出错的取款操作放在 `try` 中，一旦抛出 `ValueError`，程序不会终止，而是转到 `except` 分支处理并给出提示，使后续代码继续执行，从而增强程序的容错能力。\n评分要点：第(1)问答出创建实例时自动调用、用于初始化属性得 1 分；第(2)问答出 `self` 指当前实例得 1 分；第(3)问答出三行输出并说明抛出异常后余额不变得 2 分；第(4)问答出捕获指定异常、避免程序中断得 2 分。意思相近即可，输出中 `取款失败： 余额不足` 的空格与 `print` 多参数输出一致即可。"
+    }
+  ]
+}

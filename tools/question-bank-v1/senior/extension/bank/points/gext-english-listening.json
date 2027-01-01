@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-english",
+  "categoryTitle": "英语",
+  "pointId": "gext-english-listening",
+  "topic": "听力理解与情景交际（文本化训练）",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-english-listening-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "Read the short dialogue and choose the best answer.\n\nW: Hi, Tom. Are we still meeting at the library at four this afternoon?\nM: Four is a bit late for me. The science report is due at five, so could we make it three thirty?\nW: Sure. See you at the library then!\n\nWhat time will the speakers meet?",
+      "options": [
+        {"id": "A", "text": "At 3:30."},
+        {"id": "B", "text": "At 4:00."},
+        {"id": "C", "text": "At 4:30."},
+        {"id": "D", "text": "At 5:00."}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。女士原提议四点（at four）在图书馆见面，男士说四点太晚，因为科学报告五点截止（due at five），建议改为三点半（three thirty），女士回答 Sure 表示同意，所以见面时间是 3:30。B 是女士最初提议的时间，被男士否定；C 在对话中未出现；D 是报告截止时间，不是见面时间。",
+      "tags": ["听力理解", "时间信息", "短对话"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-listening-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "Read the short dialogue and choose the best answer.\n\nM: Hello, this is the Riverside Community Sports Centre. How can I help you?\nW: Hello. I'd like to book a swimming class for my daughter. She's eight.\nM: The children's class is at ten on Saturday mornings. This week's class is full, but there are two places left for next Saturday.\nW: Next Saturday is fine. Is it forty-five yuan per lesson?\nM: It's fifty yuan for non-members, and forty-five for members.\nW: I see. My daughter isn't a member yet.\n\nHow much will the woman pay for the lesson?",
+      "options": [
+        {"id": "A", "text": "40 yuan."},
+        {"id": "B", "text": "50 yuan."},
+        {"id": "C", "text": "45 yuan."},
+        {"id": "D", "text": "55 yuan."}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。女士询问每节课是否 45 元，男士说明非会员 50 元、会员 45 元；女士最后说女儿还不是会员，因此应按非会员价支付 50 元。C 的 45 元是会员价，是主要干扰项；A 的 40 元与 D 的 55 元在对话中没有依据，属于利用数字设置的干扰。",
+      "tags": ["听力理解", "数字信息", "价格计算"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-listening-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "Read the phone message and answer the three questions in English.\n\nHello, this is Greenfield Community Library. This message is for Mr. David Chen. The book you reserved, A Short History of Greenfield, has arrived. Please collect it at the front desk before this Sunday, because we will return it to the main library on Monday. The library is open from nine in the morning to six in the evening, Tuesday to Sunday. When you come, please bring your library card and the reservation number 4-2-7-6. If you have any questions, please call us during opening hours. Thank you for using our library.\n\nQuestions:\n(1) Why is the library calling Mr. Chen?\n(2) What are the library's opening hours?\n(3) What should Mr. Chen bring when he collects the book?",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) Because the book he reserved, A Short History of Greenfield, has arrived and is waiting for him at the front desk.\n(2) The library is open from nine in the morning to six in the evening, Tuesday to Sunday. (From 9 a.m. to 6 p.m., Tuesday to Sunday.)\n(3) He should bring his library card and the reservation number 4-2-7-6.\n评分要点：满分6分。第(1)题2分，答出“预订的书已到”即可得2分；只笼统写 The book has arrived 给1分；答成“通知他参加活动”等无关内容不给分。第(2)题2分，“9:00—18:00”与“周二至周日”各1分，缺一项扣1分；用 9 a.m.—6 p.m.、Tuesday through Sunday 等等价表达均可。第(3)题2分，图书馆证与预约号各1分；预约号 4-2-7-6 写错或漏写扣1分。答案须用英语表达，信息对应正确但拼写小错不影响理解的可不扣分；照抄原文且信息正确可得分；只写零散关键词、不能成句的每处酌扣0.5分。",
+      "explanation": "思路：第(1)题抓住开头 The book you reserved ... has arrived 与 Please collect it at the front desk；第(2)题由 from nine in the morning to six in the evening, Tuesday to Sunday 定位；第(3)题由 When you come, please bring your library card and the reservation number 4-2-7-6 定位。易错点：不要把“周一归还给总馆”误当成开放日；不要把闭馆时间或来电目的张冠李戴；预约号要逐位核对。",
+      "tags": ["听力理解", "独白信息", "信息记录"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-listening-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "Read the dialogue and choose the statements that are true.\n\nM: Did you enjoy your weekend in the hills, Anna?\nW: I did, although we had to change our plan. The weather report said it would be sunny, but it started raining on Saturday morning.\nM: So you stayed in the hotel?\nW: No. We waited until noon for the rain to stop and then took the shorter path up to the lake. We were back before dark.\nM: Did you take many photos?\nW: My phone died halfway, so most of the photos were taken by Daniel. But the view from the hilltop was worth the wet shoes!\n\nWhich of the following statements are true about the conversation? （多选）",
+      "options": [
+        {"id": "A", "text": "Anna went hiking in the hills last weekend."},
+        {"id": "B", "text": "The walkers started their walk later than planned because of the rain."},
+        {"id": "C", "text": "Anna took most of the photos with her phone."},
+        {"id": "D", "text": "The walkers failed to reach the lake."}
+      ],
+      "answer": ["A", "B"],
+      "reference": "",
+      "explanation": "正确答案：AB。A 正确：男士问 Did you enjoy your weekend in the hills, Anna?，女士回答 I did 并讲述雨天徒步、走小路上山到湖边，说明她周末去山里徒步了。B 正确：因周六上午下雨，他们不得不改变计划，等到中午雨停后才出发，比原计划晚；原文 had to change our plan 与 waited until noon for the rain to stop 可作依据。C 错误：女士说 My phone died halfway, so most of the photos were taken by Daniel，拍照的主要是 Daniel 而不是她；D 错误：他们走的就是通往湖的路线，且说 the view from the hilltop was worth the wet shoes，说明到达了目的地。",
+      "tags": ["听力理解", "长对话", "信息判断"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-listening-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "Read the dialogue and choose the best answer.\n\nMark: You look worried, Lily. Is the group project going badly?\nLily: Not badly, exactly. We've finished the research, but our presentation is on Friday, and Sam's part isn't ready yet.\nMark: Have you talked to him about it?\nLily: I emailed him twice. He says he's been busy with the basketball final and that he'll 'try' to finish it tonight.\nMark: That doesn't sound very reassuring. Why don't you and I work on his slides together after school?\nLily: I'd rather not take over his part without talking to him first. But if he hasn't sent anything by tomorrow noon, I'll ask Mr. Hall to move Sam to the research part and let me do the slides.\nMark: That sounds fair. And I can help you check the slides on Thursday evening.\n\nWhat will Lily most probably do next?",
+      "options": [
+        {"id": "A", "text": "Finish Sam's slides for him tonight."},
+        {"id": "B", "text": "Ask Mark to talk to Sam about the problem."},
+        {"id": "C", "text": "Wait until tomorrow noon before taking further action."},
+        {"id": "D", "text": "Ask Mr. Hall to move her to the research group."}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。Lily 说如果 Sam 到明天中午还没发来任何内容（if he hasn't sent anything by tomorrow noon），她才请 Hall 老师把 Sam 调到资料部分、由自己来做幻灯片；而现在她只是给 Sam 发过两封邮件，所以接下来最可能先等到明天中午再决定，C 正确。A 错误：Mark 提议两人一起做 Sam 的幻灯片，但 Lily 说 I'd rather not take over his part without talking to him first，并未同意替 Sam 完成；B 错误：Mark 提议的是帮忙做幻灯片，并未提议去找 Sam 谈；D 错误：Lily 说的是把 Sam 调到资料部分（move Sam to the research part），不是把自己调过去。",
+      "tags": ["听力理解", "长对话", "意图推断", "挑战"],
+      "source": "原创"
+    }
+  ]
+}

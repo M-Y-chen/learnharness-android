@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "senior",
+  "clusterId": "senior-tech",
+  "pointId": "senior-tech-propositional-logic",
+  "topic": "命题逻辑与真值表",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-senior-tech-propositional-logic-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "已知命题 $p$ 为真、命题 $q$ 为假，则下列复合命题中为真的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "$p \\to q$"
+        },
+        {
+          "id": "B",
+          "text": "$p \\land q$"
+        },
+        {
+          "id": "C",
+          "text": "$\\neg q \\to p$"
+        },
+        {
+          "id": "D",
+          "text": "$\\neg p \\lor q$"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。$q$ 为假，所以 $\\neg q$ 为真；$p$ 为真，因此 $\\neg q \\to p$ 是“真→真”，为真。A 中 $p \\to q$ 是“真→假”，根据“如果 $p$ 那么 $q$ 只在 $p$ 真而 $q$ 假时为假”，A 为假；B 中 $p\\land q$ 有假即为假；D 中 $\\neg p$ 为假、$q$ 为假，$\\neg p\\lor q$ 为“假或假”，为假。",
+      "tags": [
+        "复合命题",
+        "真值",
+        "蕴含"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-senior-tech-propositional-logic-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "设 $p$ 表示“今天下雨”，$q$ 表示“地面会湿”。下列推理中，形式有效的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "如果 $p$ 那么 $q$；非 $q$；所以非 $p$"
+        },
+        {
+          "id": "B",
+          "text": "如果 $p$ 那么 $q$；$q$；所以 $p$"
+        },
+        {
+          "id": "C",
+          "text": "如果 $p$ 那么 $q$；非 $p$；所以非 $q$"
+        },
+        {
+          "id": "D",
+          "text": "如果 $p$ 那么 $q$；$p$；所以非 $q$"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。A 的形式是“如果 $p$ 那么 $q$；非 $q$；所以非 $p$”。若两个前提都真，则 $q$ 为假；而 $p \\to q$ 为真且 $q$ 为假时，$p$ 只能是假，所以非 $p$ 必真，推理有效。B 是肯定后件：$q$ 为真不能保证 $p$ 为真，例如“今天没下雨但地面因洒水而湿”，此时两个前提都真而结论 $p$ 为假，无效；C 是否定前件：$p$ 为假时 $q$ 仍可能为真，同一情形下两个前提都真而结论非 $q$ 为假，无效；D 由 $p$ 和 $p\\to q$ 应推出 $q$，推不出非 $q$：当 $p$ 真、$q$ 真时两个前提都真，而结论非 $q$ 为假，无效。",
+      "tags": [
+        "推理有效性",
+        "蕴含",
+        "肯定后件"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-senior-tech-propositional-logic-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "设 $p$、$q$ 为两个命题。\n（1）列出复合命题 $\\neg(p \\land q)$ 与 $\\neg p \\lor \\neg q$ 的真值表（$p$、$q$ 的四种取值都要列出），并判断二者是否逻辑等价。\n（2）用真值表检验推理“$p$ 或 $q$；非 $p$；所以 $q$”是否有效，并说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）真值表如下（“真”记作 T，“假”记作 F）：\n\n| $p$ | $q$ | $p\\land q$ | $\\neg(p\\land q)$ | $\\neg p$ | $\\neg q$ | $\\neg p\\lor\\neg q$ |\n|---|---|---|---|---|---|---|\n| T | T | T | F | F | F | F |\n| T | F | F | T | F | T | T |\n| F | T | F | T | T | F | T |\n| F | F | F | T | T | T | T |\n\n由表可见，$\\neg(p\\land q)$ 与 $\\neg p\\lor\\neg q$ 在四种取值下真值都相同，因此二者逻辑等价（这就是德摩根律之一）。\n（2）列出推理的真值情况：\n\n| $p$ | $q$ | $p\\lor q$ | $\\neg p$ | $q$ |\n|---|---|---|---|---|\n| T | T | T | F | T |\n| T | F | T | F | F |\n| F | T | T | T | T |\n| F | F | F | T | F |\n\n两个前提 $p\\lor q$ 与 $\\neg p$ 同时为真的情况只有 $p$ 假、$q$ 真这一行，此时结论 $q$ 也为真；不存在“前提全真而结论为假”的情况，所以该推理有效。\n评分要点：满分 10 分。\n①（4 分）真值表四行完整、各列取值正确（3 分），判断出二者逻辑等价（1 分）；漏行、错值按处扣分，扣完为止。\n②（5 分）正确列出 $p\\lor q$、$\\neg p$ 与 $q$ 的真值（3 分）；指出只有“$p$ 假、$q$ 真”时两个前提同时为真且此时结论为真，或等价地指出不存在前提全真而结论为假的情况（2 分）。\n③（1 分）结论明确：推理有效；仅写“有效”而无真值表或理由的，不得过程分。\n接受用 1/0 或其他一致记号表示真值；第（2）问也可直接指出“$p$ 或 $q$ 且非 $p$”等价于 $q$，说明该推理有效，但须有真值表或等值推导支持。",
+      "explanation": "本题考查真值表的列写和用真值表检验推理有效性。第（1）问先分别算出 $p\\land q$，再取否定；也可以先画表对比 $\\neg(p\\land q)$ 与 $\\neg p\\lor\\neg q$，会发现两列完全相同，这正是德摩根律。第（2）问把两个前提和结论放在同一张真值表中，只检查“两个前提都真”的行：只有 $p$ 假、$q$ 真这一行，此时结论 $q$ 为真，没有反例，所以推理有效。常见错误：把 $\\neg(p\\land q)$ 误写成 $\\neg p\\land\\neg q$，或把 $\\neg p\\lor\\neg q$ 误认为与 $\\neg(p\\lor q)$ 等价；检验有效性时只看某一行或只看结论、不看前提全真的情况，或者把“找不到反例”误解为“前提和结论事实上都为真”。",
+      "tags": [
+        "真值表",
+        "逻辑等价",
+        "德摩根律",
+        "推理有效性"
+      ],
+      "source": "原创"
+    }
+  ]
+}

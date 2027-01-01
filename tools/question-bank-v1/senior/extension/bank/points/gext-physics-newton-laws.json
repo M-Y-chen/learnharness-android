@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-newton-laws",
+  "topic": "牛顿运动定律及其应用",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-newton-laws-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于惯性，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "物体运动得越快，惯性越大" },
+        { "id": "B", "text": "物体的质量越大，惯性越大" },
+        { "id": "C", "text": "物体只有不受力时才有惯性" },
+        { "id": "D", "text": "物体由静止变为运动后，惯性增大" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。惯性是物体保持原来运动状态的性质，是物体的固有属性，一切物体在任何情况下都有惯性，其大小只由质量决定，与物体是否受力、是否运动以及速度大小均无关。质量越大，惯性越大，B 正确；A、D 把惯性与速度或运动状态的变化联系起来，错误；C 否认了惯性的普遍性，错误。",
+      "tags": ["惯性", "牛顿第一定律", "质量"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-newton-laws-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "质量 $m=2.0\\ \\mathrm{kg}$ 的物块放在水平地面上，物块与地面间的动摩擦因数 $\\mu=0.20$。现用一水平向右的恒力 $F$ 拉物块，使物块由静止开始做匀加速直线运动，测得 $2.0\\ \\mathrm{s}$ 内通过的位移为 $4.0\\ \\mathrm{m}$。取 $g=10\\ \\mathrm{m/s^2}$，最大静摩擦力等于滑动摩擦力。则 $F$ 的大小为（　　）",
+      "options": [
+        { "id": "A", "text": "$8.0\\ \\mathrm{N}$" },
+        { "id": "B", "text": "$4.0\\ \\mathrm{N}$" },
+        { "id": "C", "text": "$6.0\\ \\mathrm{N}$" },
+        { "id": "D", "text": "$12.0\\ \\mathrm{N}$" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。由匀变速直线运动位移公式 $x=\\frac{1}{2}at^2$ 得物块的加速度 $a=\\frac{2x}{t^2}=\\frac{2\\times4.0}{2.0^2}\\ \\mathrm{m/s^2}=2.0\\ \\mathrm{m/s^2}$。物块受到的滑动摩擦力 $f=\\mu mg=0.20\\times2.0\\times10\\ \\mathrm{N}=4.0\\ \\mathrm{N}$。由牛顿第二定律 $F-f=ma$ 得 $F=f+ma=4.0\\ \\mathrm{N}+2.0\\times2.0\\ \\mathrm{N}=8.0\\ \\mathrm{N}$，A 正确。B 项只算出滑动摩擦力 $4.0\\ \\mathrm{N}$，漏掉了提供加速度所需的合力；C 项把加速度误算为 $1.0\\ \\mathrm{m/s^2}$（位移公式漏掉系数 $\\frac{1}{2}$），得到 $F=2.0\\ \\mathrm{N}+4.0\\ \\mathrm{N}=6.0\\ \\mathrm{N}$；D 项把位移 $4.0\\ \\mathrm{m}$ 的数值直接当成加速度，得到 $F=8.0\\ \\mathrm{N}+4.0\\ \\mathrm{N}=12.0\\ \\mathrm{N}$。",
+      "tags": ["牛顿第二定律", "滑动摩擦力", "匀变速直线运动", "动力学两类问题"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-newton-laws-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "质量 $m=2.0\\ \\mathrm{kg}$ 的物块从倾角 $\\theta=37^\\circ$ 的固定斜面顶端由静止开始下滑，斜面足够长，物块可视为质点。物块与斜面间的动摩擦因数 $\\mu=0.25$。取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：\n（1）物块下滑时的加速度大小；\n（2）物块下滑 $2.0\\ \\mathrm{s}$ 时的速度大小和 $2.0\\ \\mathrm{s}$ 内下滑的距离；\n（3）若 $2.0\\ \\mathrm{s}$ 末后斜面变为光滑，求此后物块下滑的加速度大小。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）物块沿斜面下滑时受重力、支持力和沿斜面向上的滑动摩擦力。沿斜面方向，由牛顿第二定律 $mg\\sin37^\\circ-\\mu mg\\cos37^\\circ=ma$，得 $a=g(\\sin37^\\circ-\\mu\\cos37^\\circ)=10\\times(0.6-0.25\\times0.8)\\ \\mathrm{m/s^2}=4.0\\ \\mathrm{m/s^2}$，方向沿斜面向下。\n（2）由匀加速直线运动公式，$v=at=4.0\\times2.0\\ \\mathrm{m/s}=8.0\\ \\mathrm{m/s}$，方向沿斜面向下；$x=\\frac{1}{2}at^2=\\frac{1}{2}\\times4.0\\times2.0^2\\ \\mathrm{m}=8.0\\ \\mathrm{m}$。\n（3）$2.0\\ \\mathrm{s}$ 末后斜面光滑，摩擦力消失，物块只受重力和支持力，沿斜面方向的合力为 $mg\\sin37^\\circ$。由牛顿第二定律 $mg\\sin37^\\circ=ma'$，得 $a'=g\\sin37^\\circ=10\\times0.6\\ \\mathrm{m/s^2}=6.0\\ \\mathrm{m/s^2}$，方向沿斜面向下。\n评分要点：①正确受力分析并沿斜面方向列 $mg\\sin37^\\circ-\\mu mg\\cos37^\\circ=ma$（或先求合力再求加速度）（2 分）；②求出 $a=4.0\\ \\mathrm{m/s^2}$（2 分）；③求出 $v=8.0\\ \\mathrm{m/s}$、$x=8.0\\ \\mathrm{m}$（各 1 分，共 2 分）；④斜面光滑后正确判断摩擦力消失，求出 $a'=6.0\\ \\mathrm{m/s^2}$（2 分）。本题满分 8 分；加速度均沿斜面向下，漏写方向的酌情扣分；第（3）问若仍沿用动摩擦因数计算不得分。",
+      "explanation": "思路：先对物块进行受力分析，把重力沿斜面和垂直斜面方向分解，由牛顿第二定律求加速度，再结合运动学公式求速度和位移；末态斜面变光滑后要重新进行受力分析，不能用原来的加速度。易错点：把支持力写成 $mg$；漏掉摩擦力或把摩擦力方向画成沿斜面向下；误用 $a=g\\sin37^\\circ$ 而忽略摩擦；斜面变光滑后仍减去 $\\mu mg\\cos37^\\circ$。",
+      "tags": ["牛顿第二定律", "斜面模型", "滑动摩擦力", "匀变速直线运动"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-newton-laws-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于牛顿运动定律，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "作用力与反作用力大小相等、方向相反，作用在同一个物体上" },
+        { "id": "B", "text": "物体处于超重状态时，其对支持物的压力（或对悬挂物的拉力）大于其自身重力" },
+        { "id": "C", "text": "物体所受合外力的方向与加速度的方向始终相同" },
+        { "id": "D", "text": "物体的速度为零时，所受合外力一定为零" }
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：BC。作用力与反作用力大小相等、方向相反，作用在两个相互作用的物体上，而不是同一个物体上，A 错误；物体处于超重状态时，其对支持物的压力（或对悬挂物的拉力）大于其自身重力，B 正确；由牛顿第二定律 $F=ma$ 可知，加速度方向与合外力方向始终相同，C 正确；速度为零时合外力不一定为零，例如竖直上抛的物体到达最高点时速度为零，但仍受重力作用，合外力不为零，D 错误。",
+      "tags": ["牛顿第三定律", "超重与失重", "牛顿第二定律", "易错概念"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-newton-laws-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "水平传送带沿水平向右方向以 $v=4.0\\ \\mathrm{m/s}$ 的速度匀速运行，传送带左右两端间的距离 $L=12\\ \\mathrm{m}$。将质量 $m=1.0\\ \\mathrm{kg}$ 的物块（可视为质点）无初速度地轻放在传送带左端，物块与传送带间的动摩擦因数 $\\mu=0.20$，最大静摩擦力等于滑动摩擦力。取 $g=10\\ \\mathrm{m/s^2}$。物块从放上传送带到离开传送带所用的时间为（　　）",
+      "options": [
+        { "id": "A", "text": "$2.0\\ \\mathrm{s}$" },
+        { "id": "B", "text": "$3.0\\ \\mathrm{s}$" },
+        { "id": "C", "text": "$3.5\\ \\mathrm{s}$" },
+        { "id": "D", "text": "$4.0\\ \\mathrm{s}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。物块轻放在传送带上后，相对传送带向左滑动，受到向右的滑动摩擦力，加速度 $a=\\frac{\\mu mg}{m}=\\mu g=0.20\\times10\\ \\mathrm{m/s^2}=2.0\\ \\mathrm{m/s^2}$。物块加速到与传送带速度相同所需时间 $t_1=\\frac{v}{a}=\\frac{4.0}{2.0}\\ \\mathrm{s}=2.0\\ \\mathrm{s}$，此过程位移 $x_1=\\frac{1}{2}at_1^2=\\frac{1}{2}\\times2.0\\times2.0^2\\ \\mathrm{m}=4.0\\ \\mathrm{m}$。因为 $x_1=4.0\\ \\mathrm{m}<L=12\\ \\mathrm{m}$，物块在到达右端前已与传送带共速，之后随传送带做匀速直线运动。剩余位移 $x_2=L-x_1=8.0\\ \\mathrm{m}$，所用时间 $t_2=\\frac{x_2}{v}=\\frac{8.0}{4.0}\\ \\mathrm{s}=2.0\\ \\mathrm{s}$，总时间 $t=t_1+t_2=4.0\\ \\mathrm{s}$，D 正确。A 项只计算了加速阶段的时间；B 项误认为物块全程以 $4.0\\ \\mathrm{m/s}$ 匀速运动；C 项误认为物块全程以 $2.0\\ \\mathrm{m/s^2}$ 匀加速，由 $L=\\frac{1}{2}at^2$ 得 $t=\\sqrt{12}\\ \\mathrm{s}\\approx3.5\\ \\mathrm{s}$，没有考虑速度不能超过传送带速度。",
+      "tags": ["牛顿第二定律", "传送带模型", "摩擦力", "多阶段运动"],
+      "source": "原创"
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "groupId": "C2",
+  "label": "会计与财务管理、管理学",
+  "edges": [
+    {
+      "from": "accounting-principles-01",
+      "to": "accounting-principles-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "会计基本假设、会计目标与信息质量要求是理解会计要素、会计等式和计量属性的理论基础。"
+    },
+    {
+      "from": "accounting-principles-02",
+      "to": "accounting-principles-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "会计要素与会计等式是设置会计科目、账户和运用借贷记账法的前提。"
+    },
+    {
+      "from": "accounting-principles-03",
+      "to": "accounting-principles-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "借贷记账法、会计分录与过账是完成会计循环、期末调整和编制报表的基础。"
+    },
+    {
+      "from": "accounting-principles-04",
+      "to": "accounting-principles-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "会计循环与期末账项调整的结果最终汇总为财务报表，先理解循环再学报表编制。"
+    },
+    {
+      "from": "accounting-principles-13",
+      "to": "accounting-principles-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "收入、费用与利润的确认和结转直接形成利润表，并影响资产负债表留存收益。"
+    },
+    {
+      "from": "accounting-principles-14",
+      "to": "accounting-principles-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "会计政策、会计估计变更与差错更正最终调整财务报表，先掌握财务报告再学会计调整。"
+    },
+    {
+      "from": "accounting-principles-03",
+      "to": "accounting-principles-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "货币资金与应收款项的核算需要运用会计科目、借贷记账法和坏账准备等账户处理。"
+    },
+    {
+      "from": "accounting-principles-03",
+      "to": "accounting-principles-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "存货的取得、发出和跌价准备核算依赖借贷记账法与账户体系。"
+    },
+    {
+      "from": "accounting-principles-03",
+      "to": "accounting-principles-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "固定资产的取得、折旧和处置核算需要以借贷记账法为基础。"
+    },
+    {
+      "from": "accounting-principles-03",
+      "to": "accounting-principles-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "短期借款、应付职工薪酬、应交税费等负债核算需先掌握账户与借贷记账法。"
+    },
+    {
+      "from": "accounting-principles-02",
+      "to": "accounting-principles-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "金融资产的分类、初始计量与后续计量以会计要素确认和计量属性为基础。"
+    },
+    {
+      "from": "accounting-principles-02",
+      "to": "accounting-principles-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "长期股权投资的初始计量、成本法与权益法以会计要素和计量属性为基础。"
+    },
+    {
+      "from": "accounting-principles-08",
+      "to": "accounting-principles-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "固定资产的折旧与减值概念是无形资产、投资性房地产后续计量和资产减值测试的基础。"
+    },
+    {
+      "from": "accounting-principles-11",
+      "to": "accounting-principles-12",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "负债与所有者权益同为资金来源，但清偿义务、剩余索取权和核算规则不同，适合对比辨析。"
+    },
+    {
+      "from": "accounting-principles-05",
+      "to": "accounting-principles-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "货币资金、应收款项与存货同属流动资产，计价与减值处理可横向比较。"
+    },
+    {
+      "from": "accounting-principles-07",
+      "to": "accounting-principles-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "金融资产的分类与计量是学习长期股权投资成本法、权益法的重要基础。"
+    },
+    {
+      "from": "accounting-principles-09",
+      "to": "accounting-principles-10",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无形资产、投资性房地产与资产减值同属非流动资产后续计量，长期股权投资亦需进行减值测试。"
+    },
+    {
+      "from": "accounting-principles-01",
+      "to": "accounting-principles-15",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "会计信息质量要求（尤其可比性、可靠性）与会计政策、会计估计变更及差错更正密切相关。"
+    },
+    {
+      "from": "accounting-principles-12",
+      "to": "accounting-principles-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "所有者权益中的留存收益、利润分配与利润形成和分配相互衔接。"
+    },
+    {
+      "from": "accounting-principles-14",
+      "to": "accounting-financial-management-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务比率分析需要先读懂资产负债表、利润表和现金流量表，是会计学与财务管理的跨课程先修边。"
+    },
+    {
+      "from": "accounting-financial-management-01",
+      "to": "accounting-financial-management-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "股东财富最大化、企业价值最大化目标用于评价资本预算决策指标与项目取舍。"
+    },
+    {
+      "from": "accounting-financial-management-01",
+      "to": "accounting-financial-management-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "财务管理目标与代理问题（股东—债权人、股东—经营者）是资本结构权衡与代理成本理论的基础。"
+    },
+    {
+      "from": "accounting-financial-management-01",
+      "to": "accounting-financial-management-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "企业价值最大化目标直接引出企业价值评估的对象与方法选择。"
+    },
+    {
+      "from": "accounting-financial-management-01",
+      "to": "accounting-financial-management-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "财务管理目标与代理理论同股利政策中的信号传递、代理理论密切相关。"
+    },
+    {
+      "from": "accounting-financial-management-02",
+      "to": "accounting-financial-management-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "货币时间价值与年金折现是计算 NPV、IRR 和动态投资回收期的基础。"
+    },
+    {
+      "from": "accounting-financial-management-02",
+      "to": "accounting-financial-management-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "现金流量折现法依赖货币时间价值与折现率概念。"
+    },
+    {
+      "from": "accounting-financial-management-02",
+      "to": "accounting-management-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "管理会计长期投资决策中的 NPV、IRR 与回收期计算需要货币时间价值基础（跨课程）。"
+    },
+    {
+      "from": "accounting-financial-management-03",
+      "to": "accounting-financial-management-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "CAPM 与风险收益衡量用于估计普通股资本成本，是计算 WACC 的基础。"
+    },
+    {
+      "from": "accounting-financial-management-03",
+      "to": "accounting-financial-management-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "风险与收益、CAPM 用于确定资本预算的折现率和风险调整。"
+    },
+    {
+      "from": "accounting-financial-management-04",
+      "to": "accounting-financial-management-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "项目现金流量估算（初始、营业、终结现金流量）是计算 NPV、IRR 与回收期的前提。"
+    },
+    {
+      "from": "accounting-financial-management-04",
+      "to": "accounting-financial-management-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "企业自由现金流量估算与项目现金流量估算在增量现金流原则上相通。"
+    },
+    {
+      "from": "accounting-financial-management-04",
+      "to": "accounting-management-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "营业现金净流量与项目现金流估算是管理会计长期投资决策的基础（跨课程）。"
+    },
+    {
+      "from": "accounting-financial-management-05",
+      "to": "accounting-management-07",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务管理资本预算与管理会计长期投资决策均以 NPV、IRR、回收期为决策指标（跨课程同主题）。"
+    },
+    {
+      "from": "accounting-financial-management-06",
+      "to": "accounting-financial-management-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "WACC 与资本成本是资本结构决策（比较资本成本法、最优资本结构）的基础。"
+    },
+    {
+      "from": "accounting-financial-management-06",
+      "to": "accounting-financial-management-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "WACC 常用作企业价值评估中自由现金流量的折现率。"
+    },
+    {
+      "from": "accounting-financial-management-06",
+      "to": "accounting-financial-management-05",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "WACC 作为折现率用于资本预算项目的 NPV 与 IRR 决策。"
+    },
+    {
+      "from": "accounting-financial-management-07",
+      "to": "accounting-financial-management-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "经营杠杆、财务杠杆和总杠杆是分析资本结构风险与每股收益的基础。"
+    },
+    {
+      "from": "accounting-financial-management-07",
+      "to": "accounting-financial-management-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "财务杠杆通过权益乘数影响 ROE，是杜邦分析的重要驱动因素。"
+    },
+    {
+      "from": "accounting-management-02",
+      "to": "accounting-financial-management-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "成本性态（固定成本与变动成本划分）是理解经营杠杆与经营风险的基础（跨课程）。"
+    },
+    {
+      "from": "accounting-financial-management-08",
+      "to": "accounting-financial-management-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "资本结构决策与股利政策同属公司融资决策，存在相互影响。"
+    },
+    {
+      "from": "accounting-financial-management-09",
+      "to": "accounting-financial-management-10",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "营运资金管理包括流动资产管理与短期融资策略，二者共同决定营运资金净额。"
+    },
+    {
+      "from": "accounting-financial-management-09",
+      "to": "accounting-financial-management-12",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "流动资产管理效率直接影响流动比率、速动比率及存货与应收账款周转率等财务比率。"
+    },
+    {
+      "from": "accounting-financial-management-10",
+      "to": "accounting-financial-management-12",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "短期融资规模与结构影响流动负债、流动比率和短期偿债能力分析。"
+    },
+    {
+      "from": "accounting-financial-management-12",
+      "to": "accounting-financial-management-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务比率分析是杜邦分析体系分解 ROE 的基础。"
+    },
+    {
+      "from": "accounting-financial-management-12",
+      "to": "accounting-financial-management-14",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "市盈率、市净率等财务比率用于相对价值法估值。"
+    },
+    {
+      "from": "accounting-management-01",
+      "to": "accounting-management-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "管理会计的职能与成本信息需求是学习成本性态与成本分类的基础。"
+    },
+    {
+      "from": "accounting-management-01",
+      "to": "accounting-management-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "管理会计的规划与控制职能是全面预算体系的理论基础。"
+    },
+    {
+      "from": "accounting-management-02",
+      "to": "accounting-management-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "成本性态分类与总成本模型是开展本量利分析的前提。"
+    },
+    {
+      "from": "accounting-management-02",
+      "to": "accounting-management-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "变动成本法与完全成本法的区分建立在成本性态分析之上。"
+    },
+    {
+      "from": "accounting-management-02",
+      "to": "accounting-management-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "固定成本、变动成本与混合成本的划分是弹性预算和成本控制的基础。"
+    },
+    {
+      "from": "accounting-management-03",
+      "to": "accounting-management-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "本量利分析与变动成本法都以成本性态和边际贡献为核心，适合一起复习。"
+    },
+    {
+      "from": "accounting-management-03",
+      "to": "accounting-management-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "本量利分析用于利润预测、目标利润与利润敏感性分析。"
+    },
+    {
+      "from": "accounting-management-03",
+      "to": "accounting-management-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "边际贡献、保本点与成本性态分析是短期经营决策的基础。"
+    },
+    {
+      "from": "accounting-management-05",
+      "to": "accounting-management-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "销售、成本与利润预测为短期经营决策提供依据。"
+    },
+    {
+      "from": "accounting-management-05",
+      "to": "accounting-management-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "销售预测是全面预算中销售预算、生产预算和现金预算的起点。"
+    },
+    {
+      "from": "accounting-management-06",
+      "to": "accounting-management-07",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "短期经营决策与长期投资决策在时间跨度、现金流折现和决策方法上不同，适合对比。"
+    },
+    {
+      "from": "accounting-management-08",
+      "to": "accounting-management-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "全面预算体系与编制方法是具体编制营业预算和财务预算的前提。"
+    },
+    {
+      "from": "accounting-management-09",
+      "to": "accounting-management-10",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "标准成本为预算编制提供成本标准，预算差异与标准成本差异分析相互衔接。"
+    },
+    {
+      "from": "accounting-management-09",
+      "to": "accounting-management-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "营业预算与财务预算是责任预算、责任中心业绩评价的基础。"
+    },
+    {
+      "from": "accounting-management-10",
+      "to": "accounting-management-11",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "标准成本差异分析用于责任中心的成本控制、差异责任归属与业绩评价。"
+    },
+    {
+      "from": "accounting-management-10",
+      "to": "accounting-management-12",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "标准成本、成本差异等指标用于业绩评价与绩效考核。"
+    },
+    {
+      "from": "accounting-management-11",
+      "to": "accounting-management-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "责任中心划分与责任会计是设计 EVA、BSC、KPI 等业绩评价体系的基础。"
+    },
+    {
+      "from": "accounting-management-13",
+      "to": "accounting-management-06",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "作业成本法提供更准确的产品成本信息，用于定价、产品组合等短期经营决策。"
+    },
+    {
+      "from": "accounting-management-10",
+      "to": "accounting-management-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "标准成本法与作业成本法同属成本核算与成本控制方法，可从成本动因和分配基础比较。"
+    },
+    {
+      "from": "accounting-management-12",
+      "to": "management-principles-15",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "平衡计分卡与业绩评价在管理会计和管理学原理中均出现，本边连接两课程同一主题。"
+    },
+    {
+      "from": "accounting-management-11",
+      "to": "management-principles-14",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "责任会计与责任中心是控制过程和组织控制体系在管理会计中的体现。"
+    },
+    {
+      "from": "management-principles-01",
+      "to": "management-principles-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "管理的概念、职能与管理者角色是理解管理理论演进的基础。"
+    },
+    {
+      "from": "management-principles-01",
+      "to": "management-principles-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "决策是管理的首要职能，管理职能与管理者技能是学习决策过程的前提。"
+    },
+    {
+      "from": "management-principles-01",
+      "to": "management-principles-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "组织职能是组织设计与组织结构设计的出发点。"
+    },
+    {
+      "from": "management-principles-01",
+      "to": "management-principles-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "控制职能是学习控制过程、控制类型与控制系统的基础。"
+    },
+    {
+      "from": "management-principles-01",
+      "to": "management-principles-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "领导职能是学习领导理论、激励与沟通的起点。"
+    },
+    {
+      "from": "management-principles-02",
+      "to": "management-principles-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "管理理论演进中的行为科学、人际关系学说与领导理论一脉相承，适合横向联系。"
+    },
+    {
+      "from": "management-principles-03",
+      "to": "management-principles-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "管理环境分析（PEST、环境不确定性）是战略分析与战略管理过程的直接基础。"
+    },
+    {
+      "from": "management-principles-03",
+      "to": "management-principles-15",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "企业社会责任与管理伦理影响绩效评价目标与平衡计分卡的指标设计。"
+    },
+    {
+      "from": "management-principles-04",
+      "to": "management-principles-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "决策过程、理性与有限理性理论是学习和选择决策方法、构建决策树的基础。"
+    },
+    {
+      "from": "management-principles-04",
+      "to": "management-principles-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "决策与计划相互关联，计划过程包含目标设定与方案选择，二者适合结合复习。"
+    },
+    {
+      "from": "management-principles-05",
+      "to": "management-principles-07",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "决策树、期望值等决策方法用于战略方案评价与战略选择。"
+    },
+    {
+      "from": "management-principles-06",
+      "to": "management-principles-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "计划工作、目标管理与战略计划是战略管理过程的基础。"
+    },
+    {
+      "from": "management-principles-06",
+      "to": "management-principles-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "计划为控制提供目标和标准，控制过程以计划为前提。"
+    },
+    {
+      "from": "management-principles-07",
+      "to": "management-principles-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "战略分析（PEST、SWOT、五力）是选择竞争战略与公司层战略的基础。"
+    },
+    {
+      "from": "management-principles-07",
+      "to": "management-principles-09",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "战略分析与战略选择影响组织结构设计，结构应服从战略。"
+    },
+    {
+      "from": "management-principles-08",
+      "to": "management-principles-15",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "竞争战略与公司层战略通过平衡计分卡等绩效评价工具转化为可衡量指标。"
+    },
+    {
+      "from": "management-principles-09",
+      "to": "management-principles-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "组织设计、职位设计与部门化是人力资源规划、工作分析和招聘的基础。"
+    },
+    {
+      "from": "management-principles-10",
+      "to": "management-principles-15",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "绩效管理与绩效考核是控制与绩效评价体系的重要环节。"
+    },
+    {
+      "from": "management-principles-11",
+      "to": "management-principles-12",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "领导理论与激励理论同属领导职能，分别解释领导行为与员工动机。"
+    },
+    {
+      "from": "management-principles-11",
+      "to": "management-principles-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "领导过程依赖沟通与谈判，领导理论与沟通理论相互关联。"
+    },
+    {
+      "from": "management-principles-12",
+      "to": "management-principles-10",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "激励理论用于薪酬福利设计、绩效管理和员工激励。"
+    },
+    {
+      "from": "management-principles-14",
+      "to": "management-principles-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "控制过程与控制系统是选择预算、审计、平衡计分卡等控制方法与绩效评价的基础。"
+    },
+    {
+      "from": "management-organizational-behavior-13",
+      "to": "management-principles-09",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "组织结构与设计在管理学原理和组织行为学中均出现，前者侧重设计，后者侧重结构对行为的影响。"
+    },
+    {
+      "from": "management-organizational-behavior-07",
+      "to": "management-principles-11",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "领导理论在管理学原理和组织行为学中均出现，可互为补充。"
+    },
+    {
+      "from": "management-organizational-behavior-06",
+      "to": "management-principles-12",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "过程型激励理论（期望、公平、目标设置、强化）在管理学原理激励理论中也有覆盖。"
+    },
+    {
+      "from": "management-organizational-behavior-05",
+      "to": "management-principles-12",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "内容型激励理论（需要层次、双因素、成就需要）在管理学原理激励理论中也有覆盖。"
+    },
+    {
+      "from": "management-organizational-behavior-08",
+      "to": "management-principles-13",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "沟通过程与谈判在管理学原理和组织行为学中均出现，可互为补充。"
+    },
+    {
+      "from": "management-organizational-behavior-02",
+      "to": "management-principles-10",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "能力、人格与价值观的个体差异分析用于人力资源管理的人员甄选与配置。"
+    },
+    {
+      "from": "management-organizational-behavior-01",
+      "to": "management-organizational-behavior-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "组织行为学的个体层次是学习个体差异、能力人格与价值观的框架。"
+    },
+    {
+      "from": "management-organizational-behavior-01",
+      "to": "management-organizational-behavior-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "组织行为学的群体层次是学习群体与团队基础的前提。"
+    },
+    {
+      "from": "management-organizational-behavior-01",
+      "to": "management-organizational-behavior-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "组织行为学的组织层次是学习组织结构、文化与变革的前提。"
+    },
+    {
+      "from": "management-organizational-behavior-02",
+      "to": "management-organizational-behavior-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "能力、人格与价值观等个体差异影响知觉与归因过程。"
+    },
+    {
+      "from": "management-organizational-behavior-03",
+      "to": "management-organizational-behavior-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "知觉与归因是形成态度、工作满意度和情绪反应的基础。"
+    },
+    {
+      "from": "management-organizational-behavior-04",
+      "to": "management-organizational-behavior-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "工作满意度与内容型激励理论都关注员工需要与工作态度，适合结合复习。"
+    },
+    {
+      "from": "management-organizational-behavior-05",
+      "to": "management-organizational-behavior-06",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "内容型激励理论（需要层次、双因素、成就需要）与过程型激励理论（期望、公平、目标设置、强化）着眼点不同，适合对比辨析。"
+    },
+    {
+      "from": "management-organizational-behavior-06",
+      "to": "management-organizational-behavior-07",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "激励理论与领导理论都解释个体与群体行为动力，适合横向联系。"
+    },
+    {
+      "from": "management-organizational-behavior-07",
+      "to": "management-organizational-behavior-08",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "领导过程依赖沟通，领导理论与沟通理论相互关联。"
+    },
+    {
+      "from": "management-organizational-behavior-08",
+      "to": "management-organizational-behavior-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "沟通过程、渠道与障碍分析是学习谈判中的信息传递与说服的基础。"
+    },
+    {
+      "from": "management-organizational-behavior-10",
+      "to": "management-organizational-behavior-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "群体规范、角色、凝聚力等群体基础是理解群体决策与群体思维的前提。"
+    },
+    {
+      "from": "management-organizational-behavior-11",
+      "to": "management-organizational-behavior-12",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "群体决策、群体思维与冲突管理、权力政治相互关联。"
+    },
+    {
+      "from": "management-organizational-behavior-10",
+      "to": "management-organizational-behavior-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "组织结构影响群体与团队的形成、沟通和协作方式。"
+    },
+    {
+      "from": "management-organizational-behavior-13",
+      "to": "management-organizational-behavior-14",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "组织结构与组织文化相互影响，结构塑造文化，文化也影响结构选择。"
+    },
+    {
+      "from": "management-organizational-behavior-14",
+      "to": "management-organizational-behavior-15",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "组织文化影响组织变革的阻力来源、变革策略与成效。"
+    },
+    {
+      "from": "management-organizational-behavior-09",
+      "to": "management-organizational-behavior-12",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "谈判是冲突管理与解决的重要方式，二者适合结合学习。"
+    },
+    {
+      "from": "management-organizational-behavior-07",
+      "to": "management-organizational-behavior-15",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "领导理论用于分析变革领导、推动组织变革和降低变革阻力。"
+    },
+    {
+      "from": "accounting-financial-management-03",
+      "to": "finance-investments-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务管理风险与收益、CAPM 考点与投资学 CAPM 考点同源，跨组连接便于对照学习。"
+    },
+    {
+      "from": "accounting-financial-management-05",
+      "to": "finance-corporate-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务管理资本预算决策指标与公司金融资本预算方法（NPV、IRR、回收期）内容高度重合。"
+    },
+    {
+      "from": "accounting-financial-management-06",
+      "to": "finance-corporate-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务管理个别资本成本与 WACC 同公司金融资本成本（CAPM 与 WACC）直接对应。"
+    },
+    {
+      "from": "accounting-financial-management-08",
+      "to": "finance-corporate-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务管理资本结构理论与公司金融资本结构与 MM 定理直接对应，跨组连接便于统一复习。"
+    },
+    {
+      "from": "econ-microeconomics-12",
+      "to": "management-principles-07",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "微观经济学的市场结构比较与竞争政策为管理学战略分析中的五力模型和行业竞争判断提供经济学基础。"
+    }
+  ],
+  "notes": [
+    "本组 C2（会计与财务管理、管理学）5 门课程、72 个考点，共提交 116 条关系边：prerequisite 59、appliesTo 15、related 39、contrast 3；全部 source 为 editorial，全部带 note。组内同课程边 98 条、组内跨课程边 13 条、跨组边 5 条；72 个考点全部覆盖（未覆盖 0），每点至少 2 条关联边。",
+    "跨组边（5 条，均为 related）：accounting-financial-management-03 ↔ finance-investments-04（CAPM）；accounting-financial-management-05 ↔ finance-corporate-03（NPV/IRR/回收期）；accounting-financial-management-06 ↔ finance-corporate-05（CAPM 与 WACC）；accounting-financial-management-08 ↔ finance-corporate-06（资本结构与 MM 定理）；econ-microeconomics-12 ↔ management-principles-07（市场结构与竞争政策 ↔ 战略分析与五力模型）。前 4 条均为财务管理 ↔ 公司金融/投资学同主题考点，最后 1 条连接经济学与管理学。",
+    "组内跨课程边 13 条：accounting-principles-14 → accounting-financial-management-12（报表编制 → 财务比率分析，prerequisite）；accounting-financial-management-02/04 → accounting-management-07、accounting-financial-management-05 ↔ accounting-management-07（财务管理 ↔ 管理会计长期投资决策）；accounting-management-02 → accounting-financial-management-07（成本性态 → 经营杠杆）；accounting-management-11 ↔ management-principles-14、accounting-management-12 ↔ management-principles-15（责任会计/业绩评价 ↔ 控制与绩效评价）；management-organizational-behavior-13 ↔ management-principles-09、-07 ↔ -11、-06 ↔ -12、-05 ↔ -12、-08 ↔ -13、-02 → -10（组织行为学 ↔ 管理学原理的结构、领导、激励、沟通、个体差异主题）。",
+    "先修边尊重课程与章节学习顺序，已按有向图检查无环；跨组边全部为 related，不引入跨组先修依赖。related/contrast 均按 from < to 存储；未使用注册表之外的边字段或关系类型。",
+    "【待决一·跨组边预算】按指南“建议 2–5 条”控制了 5 条跨组边，因此以下同样高置信度的同主题重叠未单独建跨组边：货币时间价值（accounting-financial-management-02 ↔ finance-corporate-02）、项目现金流估算（accounting-financial-management-04 ↔ finance-corporate-04）、股利政策（accounting-financial-management-11 ↔ finance-corporate-08）、企业价值评估（accounting-financial-management-14 ↔ finance-corporate-11）、CAPM 与 WACC（accounting-financial-management-03 ↔ finance-corporate-05）、杠杆与资本结构权衡（accounting-financial-management-07 ↔ finance-corporate-07）、管理会计长期投资决策 ↔ 公司金融资本预算（accounting-management-07 ↔ finance-corporate-03）。C1 组若从另一侧补边，合并时可去重或保留双视角；如负责人希望 C2 侧补齐，可在合并阶段增补 2–3 条。",
+    "【待决二·管理学原理与组织行为学同主题】两课程在领导理论、激励理论、沟通与谈判、组织结构与设计上存在有意保留的内容重叠；本稿用 5 条 related 和 1 条 appliesTo（个体差异 → 人员甄选）跨课程边标注/连接，未写成 prerequisite，避免形成虚假的先后依赖。若后续希望区分两课程深度（管理学原理概览、组织行为学深化），可在合并时调整这些边的 strength/note。",
+    "【待决三·管理会计长期投资决策】accounting-management-07 依上一阶段待决方案保留；本稿为它连了 4 条边：accounting-financial-management-02 → -07、accounting-financial-management-04 → -07、accounting-financial-management-05 ↔ -07、accounting-management-06 ↔ -07（contrast）。若负责人最终删除 accounting-management-07，需同步删除这 4 条边并复核先修环。",
+    "【待决四·跨组候选补充】组织行为学激励/领导/归因与心理学、教育学存在真实交叉（如 management-organizational-behavior-05/06 ↔ psychology-general-09、management-organizational-behavior-03 ↔ psychology-general-14、management-principles-10 ↔ psychology-general-11/12）。本次受 5 条跨组边预算限制未加入，供合并阶段决定是否补充。",
+    "【待决五·端点稳定性】本稿所有端点均取自当前 taxonomy-plan.json 的 72 个 C2 考点及 5 个外组考点；若后续合并/改名与上一阶段待决调整（如删除 accounting-management-07、调整会计学/管理学原理考点粒度）同步进行，需重新运行校验并复核环与覆盖。",
+    "本稿未新增或修改 taxonomy 节点，未改动 relation-types.json、groups.json、relations.pilot.json 或其他组草稿；边数 116 为点数 72 的约 1.61 倍，在 1.0–1.6 倍建议附近、远低于 2 倍上限。"
+  ]
+}

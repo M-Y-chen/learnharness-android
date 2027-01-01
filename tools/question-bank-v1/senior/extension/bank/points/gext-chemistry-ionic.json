@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-ionic",
+  "topic": "离子反应",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-ionic-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列物质中，属于电解质的是（　　）",
+      "options": [
+        {"id": "A", "text": "铜丝"},
+        {"id": "B", "text": "蔗糖"},
+        {"id": "C", "text": "熔融的氯化钠"},
+        {"id": "D", "text": "稀盐酸"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。电解质是在水溶液里或熔融状态下能导电的化合物。熔融的氯化钠能电离出自由移动的 $\\mathrm{Na^+}$ 和 $\\mathrm{Cl^-}$，能导电，属于电解质，C 正确。铜丝是单质，既不是电解质也不是非电解质；蔗糖在水溶液和熔融状态下都不导电，属于非电解质；稀盐酸是 $\\mathrm{HCl}$ 的水溶液，属于混合物，虽然能导电，但不能称为电解质（其中 $\\mathrm{HCl}$ 是电解质）。",
+      "tags": ["电解质", "非电解质", "物质分类"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-ionic-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "下列离子方程式书写正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "铁与稀盐酸反应：$2\\mathrm{Fe} + 6\\mathrm{H^+} = 2\\mathrm{Fe^{3+}} + 3\\mathrm{H_2}\\uparrow$"},
+        {"id": "B", "text": "碳酸钙与稀盐酸反应：$\\mathrm{CO_3^{2-}} + 2\\mathrm{H^+} = \\mathrm{CO_2}\\uparrow + \\mathrm{H_2O}$"},
+        {"id": "C", "text": "氢氧化钡溶液与稀硫酸反应：$\\mathrm{Ba^{2+}} + \\mathrm{SO_4^{2-}} = \\mathrm{BaSO_4}\\downarrow$"},
+        {"id": "D", "text": "氯化铁溶液与氢氧化钠溶液反应：$\\mathrm{Fe^{3+}} + 3\\mathrm{OH^-} = \\mathrm{Fe(OH)_3}\\downarrow$"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。$\\mathrm{FeCl_3}$ 与 $\\mathrm{NaOH}$ 均为强电解质，在溶液中拆成离子，反应生成 $\\mathrm{Fe(OH)_3}$ 沉淀，离子方程式为 $\\mathrm{Fe^{3+}} + 3\\mathrm{OH^-} = \\mathrm{Fe(OH)_3}\\downarrow$，D 正确。A 项铁与稀盐酸反应生成 $\\mathrm{Fe^{2+}}$ 和 $\\mathrm{H_2}$，正确写法为 $\\mathrm{Fe} + 2\\mathrm{H^+} = \\mathrm{Fe^{2+}} + \\mathrm{H_2}\\uparrow$；B 项 $\\mathrm{CaCO_3}$ 难溶于水，应保留化学式，正确写法为 $\\mathrm{CaCO_3} + 2\\mathrm{H^+} = \\mathrm{Ca^{2+}} + \\mathrm{CO_2}\\uparrow + \\mathrm{H_2O}$；C 项漏写了 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 生成水的反应，正确写法为 $\\mathrm{Ba^{2+}} + 2\\mathrm{OH^-} + 2\\mathrm{H^+} + \\mathrm{SO_4^{2-}} = \\mathrm{BaSO_4}\\downarrow + 2\\mathrm{H_2O}$。",
+      "tags": ["离子方程式", "正误判断", "复分解反应", "铁离子"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-ionic-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某无色透明溶液中可能含有 $\\mathrm{Na^+}$、$\\mathrm{Ba^{2+}}$、$\\mathrm{Cu^{2+}}$、$\\mathrm{Cl^-}$、$\\mathrm{CO_3^{2-}}$、$\\mathrm{SO_4^{2-}}$ 中的若干种。取少量该溶液进行如下实验：\n① 观察：溶液无色透明；\n② 向其中加入过量稀盐酸，有气泡产生，得到无色溶液；\n③ 向②所得溶液中滴加 $\\mathrm{BaCl_2}$ 溶液，有白色沉淀生成。\n请回答：\n(1) 由实验①可知，原溶液中一定不含的离子是______；由实验②可知，原溶液中一定含有的阴离子是______，一定不含的阳离子是______；写出②中产生气泡的离子方程式。\n(2) 实验③能否说明原溶液中一定含有 $\\mathrm{SO_4^{2-}}$？请说明理由，并写出生成白色沉淀的离子方程式。\n(3) 综合上述实验，原溶液中一定含有的离子是______，可能含有的离子是______；请从溶液呈电中性的角度说明 $\\mathrm{Na^+}$ 一定存在的理由。\n(4) 若要确认可能含有的离子是否存在，请简述实验操作、现象和结论（可供选用的试剂：稀硝酸、$\\mathrm{Ba(NO_3)_2}$ 溶液、$\\mathrm{AgNO_3}$ 溶液）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) $\\mathrm{Cu^{2+}}$；$\\mathrm{CO_3^{2-}}$；$\\mathrm{Ba^{2+}}$（$\\mathrm{Cu^{2+}}$ 已由①排除，此处写出 $\\mathrm{Cu^{2+}}$ 不额外扣分）。产生气泡的离子方程式：$\\mathrm{CO_3^{2-}} + 2\\mathrm{H^+} = \\mathrm{CO_2}\\uparrow + \\mathrm{H_2O}$。\n(2) 能确定。②中加入的是过量稀盐酸，$\\mathrm{CO_3^{2-}}$ 已完全转化为 $\\mathrm{CO_2}$ 逸出；且原溶液含 $\\mathrm{CO_3^{2-}}$，$\\mathrm{Ba^{2+}}$ 不能与其大量共存（溶液无色透明），故③中白色沉淀不可能是 $\\mathrm{BaCO_3}$，只能是 $\\mathrm{BaSO_4}$，说明原溶液中一定含有 $\\mathrm{SO_4^{2-}}$。离子方程式：$\\mathrm{Ba^{2+}} + \\mathrm{SO_4^{2-}} = \\mathrm{BaSO_4}\\downarrow$。\n(3) 一定含有 $\\mathrm{Na^+}$、$\\mathrm{CO_3^{2-}}$、$\\mathrm{SO_4^{2-}}$；可能含有 $\\mathrm{Cl^-}$。理由：溶液中已确定存在 $\\mathrm{CO_3^{2-}}$ 和 $\\mathrm{SO_4^{2-}}$ 两种阴离子，为保持溶液呈电中性，必须有阳离子存在；$\\mathrm{Cu^{2+}}$ 因溶液无色被排除，$\\mathrm{Ba^{2+}}$ 因与 $\\mathrm{CO_3^{2-}}$ 生成沉淀不能大量共存而被排除，所给离子中只剩 $\\mathrm{Na^+}$，故 $\\mathrm{Na^+}$ 一定存在。\n(4) 取少量原溶液于试管中，加入过量 $\\mathrm{Ba(NO_3)_2}$ 溶液，充分反应后过滤（或静置后取上层清液）；向滤液（或上层清液）中滴加稀硝酸，再滴加 $\\mathrm{AgNO_3}$ 溶液。若产生白色沉淀，则原溶液中含有 $\\mathrm{Cl^-}$；若无白色沉淀，则不含 $\\mathrm{Cl^-}$。\n评分要点：共 12 分。\n① 正确答出 $\\mathrm{Cu^{2+}}$（1 分）、$\\mathrm{CO_3^{2-}}$（1 分）、$\\mathrm{Ba^{2+}}$（1 分；同时写出 $\\mathrm{Cu^{2+}}$ 不扣分）；正确书写产生气泡的离子方程式（1 分，化学式与配平正确即可，未标气体符号不扣分）。\n② 答出“能确定”（1 分）；理由正确（1 分，需说明过量盐酸已除去 $\\mathrm{CO_3^{2-}}$ 且 $\\mathrm{Ba^{2+}}$ 已被排除）；正确书写 $\\mathrm{Ba^{2+}} + \\mathrm{SO_4^{2-}} = \\mathrm{BaSO_4}\\downarrow$（1 分）。\n③ 一定含有的离子全部答对（1 分，漏答或错答不得分）；可能含有的离子答出 $\\mathrm{Cl^-}$（1 分）；电中性理由正确（1 分，答出阴离子已确定、$\\mathrm{Cu^{2+}}$ 和 $\\mathrm{Ba^{2+}}$ 被排除、只剩 $\\mathrm{Na^+}$ 即可）。\n④ 操作正确（1 分：先加过量 $\\mathrm{Ba(NO_3)_2}$ 除去 $\\mathrm{SO_4^{2-}}$、$\\mathrm{CO_3^{2-}}$，再取清液检验）；现象与结论正确（1 分：白色沉淀则含 $\\mathrm{Cl^-}$，无白色沉淀则不含）。\n若学生用其他合理操作（如先加过量 $\\mathrm{Ba(NO_3)_2}$ 后取清液直接滴加 $\\mathrm{AgNO_3}$，只要已除尽干扰离子且不引入 $\\mathrm{Cl^-}$）可等价给分；若使用 $\\mathrm{BaCl_2}$ 或直接向原溶液滴加 $\\mathrm{AgNO_3}$ 而未排除干扰，不得分。",
+      "explanation": "思路：①无色说明不含 $\\mathrm{Cu^{2+}}$；②加过量盐酸产生气体，说明含 $\\mathrm{CO_3^{2-}}$，同时因 $\\mathrm{Ba^{2+}}$ 与 $\\mathrm{CO_3^{2-}}$ 不能大量共存而排除 $\\mathrm{Ba^{2+}}$；③中盐酸已过量，$\\mathrm{CO_3^{2-}}$ 已除尽，白色沉淀只能是 $\\mathrm{BaSO_4}$，说明含 $\\mathrm{SO_4^{2-}}$；再由溶液电中性确定 $\\mathrm{Na^+}$ 一定存在，$\\mathrm{Cl^-}$ 无法确定。易错点：直接根据③的白色沉淀判断含 $\\mathrm{SO_4^{2-}}$ 而不说明 $\\mathrm{CO_3^{2-}}$ 已除尽；漏掉由电中性确定 $\\mathrm{Na^+}$；检验 $\\mathrm{Cl^-}$ 时用 $\\mathrm{BaCl_2}$ 引入 $\\mathrm{Cl^-}$，或直接加 $\\mathrm{AgNO_3}$ 使 $\\mathrm{Ag_2CO_3}$、$\\mathrm{Ag_2SO_4}$ 干扰检验。",
+      "tags": ["离子共存", "离子检验", "离子方程式", "电中性"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-ionic-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "常温下，下列给定条件下能大量共存的离子组是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "无色透明溶液中：$\\mathrm{Na^+}$、$\\mathrm{K^+}$、$\\mathrm{SO_4^{2-}}$、$\\mathrm{NO_3^-}$"},
+        {"id": "B", "text": "滴加酚酞变红的溶液中：$\\mathrm{NH_4^+}$、$\\mathrm{Fe^{3+}}$、$\\mathrm{Cl^-}$、$\\mathrm{SO_4^{2-}}$"},
+        {"id": "C", "text": "滴加紫色石蕊变红的溶液中：$\\mathrm{K^+}$、$\\mathrm{Na^+}$、$\\mathrm{Cl^-}$、$\\mathrm{SO_4^{2-}}$"},
+        {"id": "D", "text": "滴加酚酞变红的溶液中：$\\mathrm{Na^+}$、$\\mathrm{K^+}$、$\\mathrm{CO_3^{2-}}$、$\\mathrm{Cl^-}$"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 项四种离子均为无色，彼此不发生反应，能大量共存；C 项石蕊变红说明溶液呈酸性，$\\mathrm{K^+}$、$\\mathrm{Na^+}$、$\\mathrm{Cl^-}$、$\\mathrm{SO_4^{2-}}$ 与 $\\mathrm{H^+}$ 均不反应，能大量共存；D 项酚酞变红说明溶液呈碱性，$\\mathrm{Na^+}$、$\\mathrm{K^+}$、$\\mathrm{CO_3^{2-}}$、$\\mathrm{Cl^-}$ 与 $\\mathrm{OH^-}$ 均不反应，能大量共存。B 项酚酞变红说明溶液呈碱性，$\\mathrm{NH_4^+}$ 与 $\\mathrm{OH^-}$ 反应生成一水合氨，$\\mathrm{Fe^{3+}}$ 与 $\\mathrm{OH^-}$ 生成 $\\mathrm{Fe(OH)_3}$ 沉淀，不能大量共存。",
+      "tags": ["离子共存", "酸碱性", "铵根", "铁离子"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-ionic-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "向 100 mL 某浓度的 $\\mathrm{Ba(OH)_2}$ 溶液中逐滴加入 0.10 mol/L $\\mathrm{NaHSO_4}$ 溶液。当沉淀质量恰好达到最大时，消耗 $\\mathrm{NaHSO_4}$ 溶液 100 mL；继续滴加至溶液恰好呈中性，又消耗 $\\mathrm{NaHSO_4}$ 溶液 100 mL。忽略混合时溶液体积变化。下列说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "原 $\\mathrm{Ba(OH)_2}$ 溶液的物质的量浓度为 0.10 mol/L"},
+        {"id": "B", "text": "沉淀质量最大时，生成沉淀的质量为 4.66 g"},
+        {"id": "C", "text": "溶液恰好呈中性时，溶液中 $\\mathrm{Na^+}$ 的物质的量浓度为 0.20 mol/L"},
+        {"id": "D", "text": "沉淀质量最大时，溶液中 $\\mathrm{OH^-}$ 的物质的量为 0.020 mol"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。在水溶液中 $\\mathrm{NaHSO_4}$ 完全电离为 $\\mathrm{Na^+}$、$\\mathrm{H^+}$、$\\mathrm{SO_4^{2-}}$。第一次消耗 $\\mathrm{NaHSO_4}$ 的物质的量为 $0.10\\ \\mathrm{mol/L} \\times 0.100\\ \\mathrm{L} = 0.010\\ \\mathrm{mol}$。沉淀质量最大时，$\\mathrm{Ba^{2+}}$ 恰好完全沉淀为 $\\mathrm{BaSO_4}$，故原溶液中 $n(\\mathrm{Ba^{2+}}) = n(\\mathrm{SO_4^{2-}}) = 0.010\\ \\mathrm{mol}$，即 $n(\\mathrm{Ba(OH)_2}) = 0.010\\ \\mathrm{mol}$，$c(\\mathrm{Ba(OH)_2}) = 0.010\\ \\mathrm{mol} \\div 0.100\\ \\mathrm{L} = 0.10\\ \\mathrm{mol/L}$，A 正确。此时加入的 0.010 mol $\\mathrm{H^+}$ 恰好中和 0.010 mol $\\mathrm{OH^-}$，而原溶液中 $n(\\mathrm{OH^-}) = 0.020\\ \\mathrm{mol}$，故剩余 $n(\\mathrm{OH^-}) = 0.010\\ \\mathrm{mol}$，D 错误。生成 $\\mathrm{BaSO_4}$ 0.010 mol，质量为 $0.010 \\times 233 = 2.33$ g，B 错误。继续加入 100 mL $\\mathrm{NaHSO_4}$ 溶液，又引入 0.010 mol $\\mathrm{H^+}$ 和 0.010 mol $\\mathrm{Na^+}$，恰好中和剩余的 $\\mathrm{OH^-}$；此时溶液总体积为 0.300 L，$n(\\mathrm{Na^+}) = 0.020\\ \\mathrm{mol}$，$c(\\mathrm{Na^+}) = 0.020 \\div 0.300 \\approx 0.067\\ \\mathrm{mol/L}$，C 错误。",
+      "tags": ["离子反应", "与量有关", "硫酸氢钠", "氢氧化钡"],
+      "source": "原创"
+    }
+  ]
+}

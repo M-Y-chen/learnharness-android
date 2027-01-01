@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "university",
+  "clusterId": "uni-math",
+  "pointId": "uni-math-matrix-transformation",
+  "topic": "矩阵与线性变换",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-uni-math-matrix-transformation-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "设线性变换 $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ 满足 $T(x,y)=(2x-y,\\;x+3y)$，则 $T$ 在标准基 $\\mathbf{e}_1=(1,0)$、$\\mathbf{e}_2=(0,1)$ 下对应的矩阵为（ ）",
+      "options": [
+        {"id": "A", "text": "$\\begin{pmatrix} 2 & 1 \\\\ -1 & 3 \\end{pmatrix}$"},
+        {"id": "B", "text": "$\\begin{pmatrix} 2 & -1 \\\\ 1 & 3 \\end{pmatrix}$"},
+        {"id": "C", "text": "$\\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$"},
+        {"id": "D", "text": "$\\begin{pmatrix} 2 & -1 \\\\ 3 & 1 \\end{pmatrix}$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。线性变换由它在一组基上的作用唯一确定：矩阵的第一列是 $T(\\mathbf{e}_1)$ 的坐标，第二列是 $T(\\mathbf{e}_2)$ 的坐标。由 $T(1,0)=(2,1)$、$T(0,1)=(-1,3)$，得对应矩阵为 $\\begin{pmatrix} 2 & -1 \\\\ 1 & 3 \\end{pmatrix}$，B 正确。A 项把两个像向量写成了行，得到的是正确矩阵的转置；C 项漏掉了 $-y$ 中的负号；D 项把第二行的两个数写反，其第一列与 $T(\\mathbf{e}_1)=(2,1)$ 不符。",
+      "tags": ["线性变换", "矩阵表示", "基向量"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-uni-math-matrix-transformation-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在平面直角坐标系中，变换 $T$ 先将向量正交投影到 $x$ 轴上，再将所得向量绕原点逆时针旋转 $90^\\circ$。则 $T$ 对应的矩阵为（ ）",
+      "options": [
+        {"id": "A", "text": "$\\begin{pmatrix} 0 & 0 \\\\ 1 & 0 \\end{pmatrix}$"},
+        {"id": "B", "text": "$\\begin{pmatrix} 0 & -1 \\\\ 0 & 0 \\end{pmatrix}$"},
+        {"id": "C", "text": "$\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$"},
+        {"id": "D", "text": "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 0 \\end{pmatrix}$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。正交投影到 $x$ 轴对应的矩阵为 $P=\\begin{pmatrix} 1 & 0 \\\\ 0 & 0 \\end{pmatrix}$，绕原点逆时针旋转 $90^\\circ$ 对应的矩阵为 $R=\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$。先投影、后旋转，对应矩阵乘积为 $RP$，即\n$$RP=\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}\\begin{pmatrix} 1 & 0 \\\\ 0 & 0 \\end{pmatrix}=\\begin{pmatrix} 0 & 0 \\\\ 1 & 0 \\end{pmatrix},$$\n所以选 A。也可直接验证：$T(x,y)=(0,x)$，故 $T(1,0)=(0,1)$、$T(0,1)=(0,0)$，矩阵的两列依次为 $\\begin{pmatrix} 0 \\\\ 1 \\end{pmatrix}$ 和 $\\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}$。B 项对应反过来的顺序 $PR$（先旋转后投影）；C 项只做了旋转、漏掉投影；D 项只做了投影、漏掉旋转。",
+      "tags": ["线性变换", "矩阵乘法", "旋转", "投影"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-uni-math-matrix-transformation-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知矩阵 $A=\\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$，向量 $\\mathbf{b}=\\begin{pmatrix} 5 \\\\ 4 \\end{pmatrix}$。\n（1）求 $A$ 的全部特征值，并分别写出对应的一个非零特征向量；\n（2）判断 $A$ 是否可逆；若可逆，求 $A^{-1}$；\n（3）解线性方程组 $A\\mathbf{x}=\\mathbf{b}$，并说明解为什么是唯一的。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）$A$ 的特征多项式为\n$$\\det(A-\\lambda I)=\\begin{vmatrix} 2-\\lambda & 1 \\\\ 1 & 2-\\lambda \\end{vmatrix}=(2-\\lambda)^2-1=\\lambda^2-4\\lambda+3=(\\lambda-1)(\\lambda-3),$$\n令 $\\det(A-\\lambda I)=0$，得特征值 $\\lambda_1=1$，$\\lambda_2=3$。\n当 $\\lambda_1=1$ 时，解齐次方程组 $(A-I)\\mathbf{x}=\\mathbf{0}$：$\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}\\begin{pmatrix} x_1 \\\\ x_2 \\end{pmatrix}=\\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}$，得 $x_1+x_2=0$，可取一个非零特征向量 $\\mathbf{v}_1=\\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}$。\n当 $\\lambda_2=3$ 时，解齐次方程组 $(A-3I)\\mathbf{x}=\\mathbf{0}$：$\\begin{pmatrix} -1 & 1 \\\\ 1 & -1 \\end{pmatrix}\\begin{pmatrix} x_1 \\\\ x_2 \\end{pmatrix}=\\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}$，得 $x_1=x_2$，可取一个非零特征向量 $\\mathbf{v}_2=\\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$。\n（2）$\\det A=2\\times 2-1\\times 1=3\\ne 0$，所以 $A$ 可逆，且\n$$A^{-1}=\\frac{1}{\\det A}\\begin{pmatrix} 2 & -1 \\\\ -1 & 2 \\end{pmatrix}=\\frac{1}{3}\\begin{pmatrix} 2 & -1 \\\\ -1 & 2 \\end{pmatrix}.$$\n（3）因为 $A$ 可逆，方程组 $A\\mathbf{x}=\\mathbf{b}$ 有唯一解\n$$\\mathbf{x}=A^{-1}\\mathbf{b}=\\frac{1}{3}\\begin{pmatrix} 2 & -1 \\\\ -1 & 2 \\end{pmatrix}\\begin{pmatrix} 5 \\\\ 4 \\end{pmatrix}=\\frac{1}{3}\\begin{pmatrix} 6 \\\\ 3 \\end{pmatrix}=\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix},$$\n即 $x_1=2$，$x_2=1$。也可对增广矩阵 $(A\\mid\\mathbf{b})$ 作行消元得到同一结果。解唯一，是因为 $\\det A=3\\ne 0$，$A$ 可逆（等价地，$A$ 的两个特征值 $1,3$ 都不为零）。\n评分要点：\n① 写出特征方程 $(2-\\lambda)^2-1=0$（或 $\\lambda^2-4\\lambda+3=0$），正确求出两个特征值 $1$ 和 $3$；\n② 分别求出对应的特征向量，如 $\\lambda=1$ 对应 $(1,-1)^{\\mathrm{T}}$、$\\lambda=3$ 对应 $(1,1)^{\\mathrm{T}}$（写出一个非零特征向量即可；若写成一般形式 $c(1,-1)^{\\mathrm{T}}$、$c(1,1)^{\\mathrm{T}}$，须注明 $c\\ne 0$）；\n③ 由 $\\det A=3\\ne 0$ 判断 $A$ 可逆，并正确求出 $A^{-1}=\\dfrac{1}{3}\\begin{pmatrix} 2 & -1 \\\\ -1 & 2 \\end{pmatrix}$；\n④ 求出 $\\mathbf{x}=(2,1)^{\\mathrm{T}}$（或 $x_1=2$，$x_2=1$），并说明唯一性来自 $A$ 可逆（$\\det A\\ne 0$）。\n等价表述：特征向量写成 $c(1,-1)^{\\mathrm{T}}$、$c(1,1)^{\\mathrm{T}}$（$c\\ne 0$）或其他非零倍数均给分；用行消元解第（3）问同样正确；唯一性答“系数矩阵行列式不为零”或“系数矩阵可逆”均可。",
+      "explanation": "主要思路：特征值由特征方程 $\\det(A-\\lambda I)=0$ 求出，再分别解齐次方程组 $(A-\\lambda I)\\mathbf{x}=\\mathbf{0}$ 得到特征向量；判断矩阵是否可逆看行列式是否非零；解 $A\\mathbf{x}=\\mathbf{b}$ 时，可利用逆矩阵或行消元。易错点：①特征向量不能取零向量，且同一特征值对应的特征向量不唯一，写成任一非零倍数都可以；②容易把 $\\lambda=1$ 与 $\\lambda=3$ 对应的特征向量弄反，应代回 $A\\mathbf{v}=\\lambda\\mathbf{v}$ 检验；③二阶矩阵求逆时忘记除以行列式，或把伴随矩阵中的符号写错；④说明解唯一时要指出 $\\det A\\ne 0$（即 $A$ 可逆），不能只说“算出了一个解”。",
+      "tags": ["特征值", "特征向量", "矩阵求逆", "线性方程组"],
+      "source": "原创"
+    }
+  ]
+}

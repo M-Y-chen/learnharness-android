@@ -1,0 +1,2058 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-data-analyst-a",
+  "title": "数据分析师岗位笔试模拟卷（A卷）",
+  "jobId": "job-data-analyst",
+  "jobTitle": "数据分析师",
+  "familyId": "fam-data",
+  "familyTitle": "数据与人工智能",
+  "directionId": "data",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-analyst-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "某业务部门负责人找到数据分析师，说“最近订单好像变少了，帮我看看”。从分析工作的规范流程看，分析师首先应当做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接从订单表中导出全部字段，按日期画一张折线图交给业务方"
+        },
+        {
+          "id": "B",
+          "text": "先建立销量预测模型，用模型结果解释订单下降的原因"
+        },
+        {
+          "id": "C",
+          "text": "与业务方确认问题背景、关注的时间范围、指标口径和决策用途，再把问题拆成可验证的分析假设"
+        },
+        {
+          "id": "D",
+          "text": "先回复“订单下降属于正常波动”，待业务方提供更多数据后再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。分析工作应从业务问题出发，先明确目标、范围、口径和用途，再设计分析路径，否则容易做成“为画图而画图”。A 项未明确问题就导出全量数据，容易产生大量无关字段且结论无法支撑决策；B 项在问题尚未定义、数据未核实前就建预测模型，模型无法替代业务问题拆解；D 项未核实数据就下“正常波动”的结论，属于主观臆断，均不恰当。",
+      "tags": [
+        "数据分析师",
+        "需求澄清",
+        "分析流程"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-analyst-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "分析师团队要统一“活跃用户数”“付费用户数”等指标的口径。下列关于指标口径说明的做法，最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "口径只要口头和业务方说清楚即可，不必写入文档，以免限制后续调整"
+        },
+        {
+          "id": "B",
+          "text": "口径说明只需写明指标名称，过滤条件和统计周期由取数人自行把握"
+        },
+        {
+          "id": "C",
+          "text": "口径一旦确定就永不修改，即使业务规则变化也必须沿用原定义"
+        },
+        {
+          "id": "D",
+          "text": "口径应写明业务定义、计算公式、统计对象、时间窗口、过滤条件、去重规则和数据来源，经业务确认后版本化管理"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。指标口径是分析结论可比较、可复用的前提，必须写清业务定义、公式、统计对象、时间窗口、过滤条件、去重规则与数据来源，并在业务确认后版本化管理。A 项仅口头沟通，人员变动或时间一长极易产生歧义；B 项把关键过滤条件交给取数人自行把握，不同人取出的数字无法对齐；C 项把口径僵化，业务规则变化时应按变更流程更新版本，而不是拒绝调整。",
+      "tags": [
+        "数据分析师",
+        "指标口径"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-analyst-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "订单表 `orders(order_id, user_id, city, order_time, amount)` 记录了每笔订单。分析师要统计 2026 年 6 月各城市的“下单用户数”，下列 SQL 聚合写法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`SELECT city, COUNT(DISTINCT user_id) FROM orders WHERE order_time >= '2026-06-01' AND order_time < '2026-07-01' GROUP BY city;`"
+        },
+        {
+          "id": "B",
+          "text": "`SELECT city, COUNT(user_id) FROM orders WHERE order_time >= '2026-06-01' AND order_time < '2026-07-01' GROUP BY city;`"
+        },
+        {
+          "id": "C",
+          "text": "`SELECT city, SUM(user_id) FROM orders WHERE order_time >= '2026-06-01' AND order_time < '2026-07-01' GROUP BY city;`"
+        },
+        {
+          "id": "D",
+          "text": "`SELECT city, COUNT(*) FROM orders WHERE order_time >= '2026-06-01' AND order_time < '2026-07-01' GROUP BY city;`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。“下单用户数”是按用户去重后的人数，对同一用户的多笔订单只能计一次，因此应使用 `COUNT(DISTINCT user_id)`，并按城市分组、用左闭右开区间限定 6 月。B 项 `COUNT(user_id)` 统计的是有 `user_id` 的订单条数，同一用户下多单会被重复计数；C 项对用户编号求和没有业务含义；D 项 `COUNT(*)` 统计的是订单总数，不是用户数。",
+      "tags": [
+        "数据分析师",
+        "SQL取数",
+        "去重统计"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-analyst-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "分析师每周都要从数仓取数并用 Python/Pandas 清洗成同一套周报底表。为保证结果可复现、便于复核和交接，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "每次在查询工具中手工修改日期并复制结果到表格，只保留最终数字"
+        },
+        {
+          "id": "B",
+          "text": "把取数 SQL 与 Pandas 清洗脚本写成带注释和口径说明的文件并纳入版本管理，保存关键中间结果与处理步骤"
+        },
+        {
+          "id": "C",
+          "text": "把上期结果另存后手工调整，使本周数字与上期衔接一致"
+        },
+        {
+          "id": "D",
+          "text": "只保留最终报表，不保存取数脚本，避免别人随意改动"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。可复现的分析要求把取数 SQL 与 Pandas 清洗逻辑固化为带注释、可审查的脚本并纳入版本管理，配合中间结果留存，出现差异时才能追溯和复核。A 项依赖手工改数、只留结果，无法复算；C 项手工调整数字使前后衔接，属于人为修饰数据，会掩盖真实波动；D 项不保存脚本，人员交接或口径核对时无法还原过程，都不符合分析规范。",
+      "tags": [
+        "数据分析师",
+        "取数规范",
+        "可复现"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-analyst-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "分析师用 Pandas 读取一张门店销售明细表后，发现金额列有少量负数记录和一些空值。下列处理方式最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "负数不符合常识，直接全部删除，不做记录"
+        },
+        {
+          "id": "B",
+          "text": "空值统一填 0，负数统一取绝对值，保证数据整齐"
+        },
+        {
+          "id": "C",
+          "text": "先核对业务含义和数据来源，区分退款、测试单、录入错误等情况，按规则分别处理并记录处理口径与影响范围"
+        },
+        {
+          "id": "D",
+          "text": "把所有含负数或空值的门店整体剔除，避免影响分析结果"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。负数可能是退款冲销、优惠折让，也可能是录入错误，空值可能来自系统未回传或漏记，必须先查清业务含义，再按既定规则处理并留痕，必要时与数据开发或业务方确认。A 项一律删除会丢掉正常的退款记录；B 项把空值填 0、负数取绝对值会篡改原始业务含义；D 项整店剔除会造成样本选择偏差，且没有解决根因。",
+      "tags": [
+        "数据分析师",
+        "Pandas",
+        "数据清洗",
+        "异常值"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-analyst-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "分析师在周报中写“本周销售额环比增长 12%”。这里的“环比”是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "与去年同一周相比的增长"
+        },
+        {
+          "id": "B",
+          "text": "与全年平均水平相比的增长"
+        },
+        {
+          "id": "C",
+          "text": "与目标值相比的完成情况"
+        },
+        {
+          "id": "D",
+          "text": "与相邻的上一周相比的增长"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。环比是与相邻的上一统计周期比较，如本周对上周、本月对上月；同比则是与上年同期比较。A 项描述的是同比；B 项是与均值比较，不属于同比或环比；C 项是目标达成率的概念。写报告时应同时说明比较基期，避免读者误解。",
+      "tags": [
+        "数据分析师",
+        "同比环比",
+        "指标概念"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "在 Python 中，以“键—值”对形式保存数据、并可通过键查找对应值的内置数据结构是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "字典（dict）"
+        },
+        {
+          "id": "B",
+          "text": "列表（list）"
+        },
+        {
+          "id": "C",
+          "text": "元组（tuple）"
+        },
+        {
+          "id": "D",
+          "text": "集合（set）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。字典由键值对组成，通过唯一的键可以查找对应的值，键不能重复。B 的列表是按位置索引的有序序列，元素可以修改和增删；C 的元组是有序但不可变的序列，不能按键查找值；D 的集合用于保存不重复的元素，元素无序，也不采用键值对形式。",
+      "tags": [
+        "Python",
+        "数据结构",
+        "字典"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-01",
+      "topic": "数据库与数据仓库基础",
+      "prompt": "在关系数据库中，`orders` 表的 `order_id` 用于唯一标识每一行订单记录，且不允许为空、不允许重复。实现这一作用的约束是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主键约束（PRIMARY KEY）"
+        },
+        {
+          "id": "B",
+          "text": "外键约束（FOREIGN KEY）"
+        },
+        {
+          "id": "C",
+          "text": "检查约束（CHECK）"
+        },
+        {
+          "id": "D",
+          "text": "默认值约束（DEFAULT）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。主键用于唯一标识表中的每一行记录，其值不能为 NULL，也不能重复，正好满足题干要求。B 的外键用于建立表与表之间的引用关系并维护参照完整性；C 的检查约束用于限定列值满足某个条件，如取值范围；D 的默认值约束用于在插入时未指定值的情况下自动填入默认值，三者都不能保证唯一标识。",
+      "tags": [
+        "SQL",
+        "数据库",
+        "主键"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "prompt": "在经营分析指标体系中，下列指标通常属于反映最终经营结果的“结果指标”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "本月销售额"
+        },
+        {
+          "id": "B",
+          "text": "本月网站访问量"
+        },
+        {
+          "id": "C",
+          "text": "本月广告曝光次数"
+        },
+        {
+          "id": "D",
+          "text": "本月新增线索数"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。销售额是客户完成购买后形成的最终经营成果，属于结果指标（滞后指标）。B 的访问量、C 的广告曝光次数、D 的新增线索数都发生在交易之前，更多属于过程指标或先行指标，用来观察获客与转化的前端情况，本身不等于最终经营结果。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "结果指标"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-02",
+      "topic": "NumPy数组与向量化计算",
+      "prompt": "在 NumPy 中执行 `a = np.array([1, 2, 3, 4])` 后，`a.shape` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`(1, 4)`"
+        },
+        {
+          "id": "B",
+          "text": "`[4]`"
+        },
+        {
+          "id": "C",
+          "text": "`(4,)`"
+        },
+        {
+          "id": "D",
+          "text": "`4`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`np.array([1, 2, 3, 4])` 创建的是一维数组，长度为 4，`shape` 以元组形式返回各维度的长度，因此是 `(4,)`。A 是二维数组（1 行 4 列）的形状，多写了一个维度；B 使用了列表而不是元组，不是 `shape` 的返回形式；D 只给出了元素个数，缺少表示维度的元组结构，元素个数应由 `a.size` 得到。",
+      "tags": [
+        "NumPy",
+        "数组",
+        "shape"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-02",
+      "topic": "SQL查询与条件过滤",
+      "prompt": "在标准 SQL 中，要查询 `orders` 表中 `amount` 大于或等于 100 且小于 200 的订单，下列 `WHERE` 条件写法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE amount > 100 AND amount < 200`"
+        },
+        {
+          "id": "B",
+          "text": "`WHERE amount >= 100 OR amount <= 200`"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE amount >= 100 AND amount < 200`"
+        },
+        {
+          "id": "D",
+          "text": "`WHERE amount BETWEEN 100 AND 200`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。题干要求金额大于或等于 100（含 100）且小于 200（不含 200），应写成 `amount >= 100 AND amount < 200`。A 的 `> 100` 会漏掉金额恰好为 100 的订单；B 使用 `OR`，只要满足任一条件就会返回，范围被大大放宽；D 的 `BETWEEN` 在标准 SQL 中包含两端，即等价于 `amount >= 100 AND amount <= 200`，会多出金额恰好为 200 的订单。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "BETWEEN",
+        "条件过滤"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-02",
+      "topic": "数据清洗与异常值处理",
+      "prompt": "数据清洗时发现表中存在若干完全重复的记录，下列处理方式最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接保留所有重复记录，不做任何处理"
+        },
+        {
+          "id": "B",
+          "text": "不做核实，直接删除所有包含空值的行"
+        },
+        {
+          "id": "C",
+          "text": "核实重复原因后去重，只保留一条有效记录"
+        },
+        {
+          "id": "D",
+          "text": "把重复记录的数值相加后合并成一条记录"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。发现完全重复的记录时，应先核实是否由重复导出、重复录入等原因造成，确认后去重并只保留一条有效记录（必要时按业务保留最新或最完整的一条），同时记录处理规则。A 保留重复记录会让汇总结果被重复计算；B 与重复问题无关，而且缺失值不一定都要删除；D 把重复记录相加等于人为放大数值，会造成严重偏差。",
+      "tags": [
+        "数据分析",
+        "数据清洗",
+        "去重"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "某分析任务需要把 `orders.csv` 读入 Pandas 的 DataFrame，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.to_csv()`"
+        },
+        {
+          "id": "B",
+          "text": "`pd.read_csv()`"
+        },
+        {
+          "id": "C",
+          "text": "`pd.read_json()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.describe()`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`pd.read_csv()` 是 Pandas 读取逗号分隔文本文件并返回 DataFrame 的常用函数。A 的 `to_csv()` 用于把已有数据写出为 CSV 文件，方向相反；C 的 `read_json()` 用于读取 JSON 格式数据，不是读取 CSV；D 的 `describe()` 用于对数值列做描述性统计，不能读入文件。",
+      "tags": [
+        "Pandas",
+        "read_csv",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "prompt": "在标准 SQL 的 `SELECT` 查询中，要对“分组后的结果”按聚合值进行筛选，应使用的子句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE`"
+        },
+        {
+          "id": "B",
+          "text": "`HAVING`"
+        },
+        {
+          "id": "C",
+          "text": "`ORDER BY`"
+        },
+        {
+          "id": "D",
+          "text": "`GROUP BY`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`HAVING` 用于对 `GROUP BY` 分组后的各组进行筛选，条件中可以使用 `SUM()`、`COUNT()` 等聚合函数。A 的 `WHERE` 在分组之前对原始行进行筛选，不能直接筛选聚合结果；C 的 `ORDER BY` 用于对最终结果排序；D 的 `GROUP BY` 用于指定分组列，本身不负责按聚合值筛选。",
+      "tags": [
+        "SQL",
+        "HAVING",
+        "GROUP BY",
+        "聚合"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "prompt": "某 5 家门店某日的订单量从小到大依次为：5、7、8、12、20。这组数据的中位数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10.4"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。中位数是把数据从小到大排列后位于中间位置的数。这组数据共有 5 个数，已经从小到大排好，第 3 个数是 8，因此中位数为 8。A 的 6 不是这组数据的中间值；C 的 9 没有对应计算依据；D 的 10.4 是平均数，即 (5 + 7 + 8 + 12 + 20) ÷ 5 = 52 ÷ 5 = 10.4，注意不要把它当成中位数。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "中位数"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "在 Pandas 中，要按 `city` 列把销售数据分组并计算每组的销售额均值，下列写法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.groupby('amount')['city'].mean()`"
+        },
+        {
+          "id": "B",
+          "text": "`df.groupby('city')['amount'].sum()`"
+        },
+        {
+          "id": "C",
+          "text": "`df.groupby('city')['amount'].count()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.groupby('city')['amount'].mean()`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`groupby('city')` 按城市分组，`['amount']` 选出要聚合的销售额列，`.mean()` 计算每组的均值，写法完整正确。A 把分组键和聚合列弄反了，按金额分组去求城市的均值没有业务意义且通常无法计算；B 虽然按城市分组正确，但 `sum()` 求的是合计而不是均值；C 的 `count()` 统计的是每组非空记录数，也不是均值。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "均值"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-04",
+      "topic": "多表连接与子查询",
+      "prompt": "在标准 SQL 中执行 `LEFT JOIN` 时，如果左表的某一行在右表中没有匹配记录，那么结果中该行对应的右表列为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`"
+        },
+        {
+          "id": "B",
+          "text": "空字符串 `''`"
+        },
+        {
+          "id": "C",
+          "text": "该列在表结构中定义的默认值"
+        },
+        {
+          "id": "D",
+          "text": "`NULL`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`LEFT JOIN` 会保留左表的全部行；左表某一行在右表中找不到匹配记录时，结果中该行来自右表的各列用 `NULL` 填充，表示没有对应的右表数据。A 的 0 是数值，B 的空字符串是具体的字符串值，都不能表示“没有匹配”；C 的默认值只在插入数据时未指定该列值的情况下生效，外连接补位统一使用 NULL。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "NULL",
+        "外连接"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-04",
+      "topic": "图表选择与可视化规范",
+      "prompt": "要展示某班 40 名学生身高在 150—160、160—170、170—180、180—190 等区间的人数分布，最合适的图表是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "饼图"
+        },
+        {
+          "id": "B",
+          "text": "折线图"
+        },
+        {
+          "id": "C",
+          "text": "散点图"
+        },
+        {
+          "id": "D",
+          "text": "直方图"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。直方图用连续相邻的矩形表示各数值区间内数据的频数，适合展示连续型数据在不同区间上的人数分布。A 的饼图用于展示各类别占整体的比例；B 的折线图主要用于展示指标随时间变化的趋势；C 的散点图用于观察两个变量之间的对应关系，三者都不能直观呈现身高区间的人数分布。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "直方图",
+        "图表选择"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-analyst-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "分析师在交付月度经营分析前，对数据准备与核对环节有如下做法。其中正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "与业务方确认指标定义、统计范围和时间窗口，并把确认后的口径记录下来"
+        },
+        {
+          "id": "B",
+          "text": "为了使报告按时交付，对发现的异常值可以先删除，不必记录处理过程"
+        },
+        {
+          "id": "C",
+          "text": "只要 SQL 在数据库中能顺利执行，结果就不需要再与源系统明细或历史报表核对"
+        },
+        {
+          "id": "D",
+          "text": "对关键指标与源系统明细、历史报表做交叉校验，发现差异先定位原因再使用数据"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项先确认并记录口径，是后续结果可解释、可复用的前提；D 项通过明细与历史数据交叉校验，能尽早发现口径错误、抽取重复或延迟。B 项未经核实就删除异常值且不留痕，可能删掉真实的退款或大额订单，也无法向业务解释；C 项“SQL 能执行”只代表语法正确，不代表过滤条件、连接方式和去重逻辑符合口径，必须校验。",
+      "tags": [
+        "数据分析师",
+        "数据核对",
+        "分析流程"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-analyst-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "分析师向管理层汇报 6 月区域销售分析，在图表表达与报告撰写上有以下做法。其中恰当的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为体现信息全面，在一张图上叠加十几个指标，不做取舍"
+        },
+        {
+          "id": "B",
+          "text": "为了让差异更醒目，把柱形图纵轴从任意非零值开始截断，不必说明"
+        },
+        {
+          "id": "C",
+          "text": "图表标题直接写出结论，如“华东区 6 月销售额环比增长 12%”，并在正文用数据支撑"
+        },
+        {
+          "id": "D",
+          "text": "关键结论注明数据来源、统计口径与时间范围，方便业务方复核和引用"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项用结论式标题帮助读者迅速抓住重点，正文再给证据，符合面向管理层的表达习惯；D 项注明来源、口径与时间范围，是结论可复核、可引用的基础。A 项把十几个指标堆在一张图上，信息过载反而看不出重点；B 项任意截断纵轴会放大视觉差异，容易误导读者，若确需截断应明确标注或改用更合适的表达。",
+      "tags": [
+        "数据分析师",
+        "分析报告",
+        "图表表达"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-analyst-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "分析师在编写取数 SQL 时总结了以下经验。其中正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "需要取每个用户的首次下单时间时，可以按用户分组求 `MIN(order_time)`，也可以用窗口函数按用户排序后取第一条"
+        },
+        {
+          "id": "B",
+          "text": "统计去重用户数用 `COUNT(DISTINCT user_id)`；按天分别去重后的用户数不能直接相加当作全周期去重用户数"
+        },
+        {
+          "id": "C",
+          "text": "多表连接后结果行数变多时，只要在外层套一个 `SELECT DISTINCT` 就能保证所有指标口径正确"
+        },
+        {
+          "id": "D",
+          "text": "要对分组后的结果按聚合值筛选，可以在 `WHERE` 子句中直接写 `COUNT(*) > 10`"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项求每个用户最早下单时间，用分组求 `MIN` 或窗口函数取第一条都能实现；B 项正确指出跨天去重用户数不能由各天去重数相加得到，否则同一用户会被重复计数。C 项错误，`DISTINCT` 只对结果整行去重，无法修复连接条件不当造成的指标重复计算，还可能误删正常的重复行；D 项错误，`WHERE` 在分组前逐行过滤，不能直接使用聚合函数筛选分组结果，应使用 `HAVING` 或子查询/窗口函数。",
+      "tags": [
+        "数据分析师",
+        "SQL取数",
+        "聚合与窗口函数"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "某实习生整理了 Python 内置数据结构的使用笔记。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表的元素可以修改，也可以用 `append()` 在列表末尾追加元素"
+        },
+        {
+          "id": "B",
+          "text": "字典通过键查找对应的值，同一个字典中键不能重复"
+        },
+        {
+          "id": "C",
+          "text": "元组中的元素可以随时替换，因此常用来保存会频繁变化的数据"
+        },
+        {
+          "id": "D",
+          "text": "集合中的元素按插入顺序保存，并且允许出现重复元素"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。列表是可变序列，可以修改元素，`append()` 用于在末尾追加元素，A 正确；字典是键值对映射，键具有唯一性，B 正确。C 错误：元组不可变，创建后不能替换元素；D 错误：集合无序且元素不重复，不按插入顺序保存，也不允许重复。",
+      "tags": [
+        "Python",
+        "列表",
+        "字典",
+        "元组",
+        "集合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "prompt": "关于数据分析流程与指标体系建设，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分析前先明确业务问题和指标口径，有助于避免“数据很多但结论与决策无关”"
+        },
+        {
+          "id": "B",
+          "text": "同一指标在不同报表中口径不一致，会导致数据无法对比，甚至得出矛盾结论"
+        },
+        {
+          "id": "C",
+          "text": "指标体系中的指标越多越好，把所有能采集到的数据都做成指标，就能保证分析有效"
+        },
+        {
+          "id": "D",
+          "text": "指标一旦设定就不应再调整，即使业务目标发生变化也要保持不变"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。先明确业务问题和口径，才能让数据和分析服务于决策，A 正确；同一指标口径不一致会让不同报表的数据无法对比，甚至互相矛盾，B 正确。C 错误：指标并非越多越好，堆砌指标会分散重点、增加维护和解释成本，关键是选择与目标相关的核心指标；D 错误：指标应随业务目标、统计范围和数据条件的变化进行评审和调整，僵化不变会脱离实际。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "数据口径",
+        "指标设计"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-02",
+      "topic": "SQL查询与条件过滤",
+      "prompt": "关于 SQL 查询与条件过滤，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE` 子句在 `ORDER BY` 排序之前对行进行筛选，被过滤掉的行不会出现在查询结果中"
+        },
+        {
+          "id": "B",
+          "text": "在 `WHERE` 条件中，`AND` 的优先级低于 `OR`，所以 `a = 1 OR b = 2 AND c = 3` 等价于 `(a = 1 OR b = 2) AND c = 3`"
+        },
+        {
+          "id": "C",
+          "text": "`SELECT DISTINCT city FROM stores` 会返回去重后的城市列表"
+        },
+        {
+          "id": "D",
+          "text": "`ORDER BY amount DESC, order_date ASC` 表示先按金额降序排列，金额相同时再按日期升序排列"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。`WHERE` 在排序前筛选行，不满足条件的行不会进入后续处理，A 正确；`DISTINCT` 会去除结果中的重复值，C 正确；`ORDER BY` 指定多列时依次排序，前一列值相同再按后一列排序，D 正确。B 错误：`AND` 的优先级高于 `OR`，`a = 1 OR b = 2 AND c = 3` 实际等价于 `a = 1 OR (b = 2 AND c = 3)`；若想表达先或后与，需要加括号。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "优先级",
+        "DISTINCT",
+        "ORDER BY"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "关于 Pandas 的数据读取与清洗，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.fillna(0)` 会用每一列的均值自动填补该列的缺失值"
+        },
+        {
+          "id": "B",
+          "text": "用 `df.isna().sum()` 可以统计每一列的缺失值数量"
+        },
+        {
+          "id": "C",
+          "text": "`df.drop_duplicates()` 默认按整行所有列判断重复，并保留第一次出现的记录"
+        },
+        {
+          "id": "D",
+          "text": "用 `pd.read_csv()` 读取文件时，`'1,200'` 这类带千位分隔符的文本会自动转换为整数 1200"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。`df.isna().sum()` 对每一列统计缺失值 True 的个数，B 正确；`drop_duplicates()` 默认在所有列上判断整行是否重复，并保留首次出现的记录，C 正确。A 错误：`fillna(0)` 是用指定的常数 0 填补缺失值，不是用列均值；若要按列均值填补应先计算各列均值再传入。D 错误：带千位分隔符的文本默认不会被自动解析为整数，通常会被读成字符串，需要指定千位分隔符或先去掉逗号再转换为数值。",
+      "tags": [
+        "Pandas",
+        "缺失值",
+        "fillna",
+        "去重",
+        "read_csv"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "prompt": "关于描述性统计与对比分析，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两组数据的平均数相同，说明两组数据的分布和波动情况一定相同"
+        },
+        {
+          "id": "B",
+          "text": "中位数不受极端值影响，当数据中存在明显极端值时，用中位数描述一般水平往往更稳健"
+        },
+        {
+          "id": "C",
+          "text": "比较两组数据的差异时，除了看平均数，还应结合标准差、极差、样本量等，避免只凭单一指标下结论"
+        },
+        {
+          "id": "D",
+          "text": "标准差越大，说明数据越集中，平均数越有代表性"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。中位数只由排序后的中间位置决定，极端值大小变化通常不会改变中位数，因此在有极端值时更稳健，B 正确；对比分析不能只看平均数，还要看离散程度、样本量等，C 正确。A 错误：平均数相同只说明中心位置相同，两组数据的波动和分布可能差异很大；D 错误：标准差越大表示数据越分散，平均数对个体的代表性通常越弱，而不是越集中、越有代表性。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "中位数",
+        "标准差",
+        "对比分析"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-analyst-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "某连锁零售企业区域运营团队向数据分析师提出需求，希望了解 2026 年 6 月销售下滑的原因。现有数据如下：\n- 2026 年 6 月销售额 900 万元，2026 年 5 月销售额 1 000 万元，2025 年 6 月销售额 750 万元；\n- 2026 年 6 月订单量 30 万单，2026 年 5 月订单量 40 万单。\n请回答：\n(1) 分别计算 2026 年 6 月销售额的同比增速和环比增速（百分数保留整数或一位小数均可）。\n(2) 分别计算 2026 年 6 月和 5 月的客单价（客单价 = 销售额 ÷ 订单量），并说明客单价与订单量对销售额环比变化的贡献。\n(3) 为进一步判断下滑原因，至少提出两条需要补充的分析或排查方向。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 同比增速 =（2026 年 6 月销售额 − 2025 年 6 月销售额）÷ 2025 年 6 月销售额 × 100% =（900 − 750）÷ 750 × 100% = 20%；环比增速 =（2026 年 6 月销售额 − 2026 年 5 月销售额）÷ 2026 年 5 月销售额 × 100% =（900 − 1 000）÷ 1 000 × 100% = −10%。即同比增长 20%，环比下降 10%。\n(2) 6 月客单价 = 900 万元 ÷ 30 万单 = 30 元/单；5 月客单价 = 1 000 万元 ÷ 40 万单 = 25 元/单。客单价上升 5 元，升幅 20%；订单量由 40 万单降至 30 万单，降幅 25%。由于（1 + 20%）×（1 − 25%）− 1 = −10%，说明销售额环比下降主要由订单量减少造成，客单价上升只起到部分抵消作用。\n(3) 可从以下方向中任答两条：①按渠道、区域、品类、新老客等维度拆解订单量下降的贡献；②排查 6 月是否有促销活动结束、价格调整、库存缺货、营销投放变化或门店数量变化；③核对数据口径与采集完整性，确认是否因统计范围调整或数据延迟造成下降；④对比去年同期并分析季节性波动；⑤与业务方沟通，结合业务动作解释量价变化。\n评分要点：第(1)问同比增速 2 分、环比增速 2 分，共 4 分，公式与结果均正确才得分；第(2)问两个客单价各 1 分、量价贡献分析 1 分，共 3 分；第(3)问每条合理方向得 1.5 分，答出两条得 3 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查分析师在真实经营场景中的同比、环比、客单价计算能力，以及把计算结果转化为量价分析和排查方向的能力。关键逻辑是先算清同比为正、环比为负，再通过“销售额 = 订单量 × 客单价”的拆解发现订单量下降是主因；常见错误包括同比环比基期混用、客单价单位漏写或将环比下降误判为量价齐跌。",
+      "tags": [
+        "数据分析师",
+        "同比环比",
+        "客单价",
+        "案例计算"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-analyst-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "某在线教育业务负责人要求数据分析师“做一份用户流失分析，明天上午汇报”。请回答：\n(1) 正式取数分析前，至少需要与业务方确认哪三个关键问题？\n(2) 请给出从明确问题到形成结论的主要分析步骤（至少四步）。\n(3) 汇报时如何组织结论和建议，才能便于业务方决策？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 需确认的关键问题（答出三点即可）：①“流失”的业务定义与判定标准（如连续多少天未登录或未续费）；②分析对象范围（全部用户，还是某课程、某渠道、某时间段的新老用户）；③关注的时间窗口与对比基期；④业务方希望回答的核心问题和决策用途；⑤可用数据源、字段口径及数据截止时间；⑥交付形式与汇报对象。\n(2) 主要步骤：①明确业务问题与分析目标，写出可验证的假设；②确认指标口径并取数，检查数据质量（缺失、重复、口径一致性）；③描述现状，包括流失率、趋势和分群差异；④拆解原因，按用户画像、行为路径、渠道、课程、付费周期、服务体验等维度对比；⑤形成结论，区分相关性与因果线索并评估证据强度；⑥提出可执行建议，沟通汇报并跟进落地与效果。\n(3) 汇报组织：结论先行，用一页说明核心发现和流失关键人群；再展示关键证据，如趋势、分群对比和贡献拆解；最后给出按优先级排序、可落地的建议，并说明风险、数据局限、所需协同资源及后续验证方式；根据听众关注点调整详略，避免堆砌图表。\n评分要点：第(1)问每答出一个合理关键问题得 1 分，最多 3 分；第(2)问每个有效步骤得 1 分，最多 4 分（只写“取数—画图—汇报”等笼统表述酌情扣分）；第(3)问结论先行 1 分、证据支撑与建议可执行 2 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查分析师承接模糊需求时的需求澄清、分析流程设计与汇报沟通能力。要点在于先把“流失”这一概念操作化，再按“问题—数据—现状—原因—结论—建议”推进；常见错误是未定义流失口径就取数、只描述现象不拆解原因，或汇报时从头讲数据、结论藏在最后。",
+      "tags": [
+        "数据分析师",
+        "分析流程",
+        "需求沟通",
+        "流失分析"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-analyst-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-analyst",
+      "topic": "岗位专项",
+      "prompt": "某业务人员要求数据分析师把包含用户姓名、手机号、订单地址的全量用户明细导出到个人邮箱，并称“要发给外部合作方做联合营销”。请回答：\n(1) 面对这一要求，分析师应当如何判断和处理？\n(2) 如果业务确有联合营销分析需要，可以采取哪些合规的替代方式（至少三点）？\n(3) 若发现此前已有部分用户明细被误发到外部邮箱，应如何处置？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 不应直接照做。该要求涉及个人信息对外提供，且导出到个人邮箱、字段超出分析所需，应先核实是否有合法依据、用户授权或合同约定以及相应审批流程；分析师应拒绝通过个人邮箱发送，暂缓导出，并向直接上级以及数据安全或合规负责人报告，请业务方说明用途、所需最小字段、接收方和使用期限，按规定走数据导出审批。\n(2) 合规替代方式（答出三点即可）：①由业务明确分析目的，仅提供汇总统计、分群标签或去标识化数据；②在受控数据环境中由分析师完成分析，只交付分析结果而非原始明细；③对手机号等敏感字段脱敏、掩码或加密；④通过单位统一的数据共享流程和受控渠道向合作方提供，签订数据处理与保密约定，明确使用范围、保存期限与销毁要求；⑤确认已取得用户同意或其他合法依据；⑥按最小必要原则减少字段和记录范围。\n(3) 误发处置：立即停止进一步传播，报告上级与数据安全或合规负责人，记录误发时间、内容和接收方；联系接收方删除并取得确认，评估影响范围和是否需要通知相关方；按单位个人信息保护与应急管理制度处理，复盘原因并完善导出审批、权限控制与提醒机制。\n评分要点：第(1)问明确指出不应直接导出发送得 1 分，说明核实授权与审批、向负责人报告得 2 分，共 3 分；第(2)问每答出一个合规替代方式得 1 分，最多 3 分；第(3)问及时止损并报告得 1 分、联系删除并记录评估得 2 分、复盘改进得 1 分，共 4 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查分析师对个人信息保护、数据导出审批和最小必要原则的掌握，以及面对不当要求时的沟通与处置能力。要点是“不直接照做、走审批与授权、提供脱敏或汇总替代方案、误发后及时止损和报告”；常见错误是认为“业务需要就可以直接发”，或只提醒同事却不上报、不记录。",
+      "tags": [
+        "数据分析师",
+        "数据合规",
+        "个人信息保护"
+      ],
+      "source": "原创",
+      "jobId": "job-data-analyst"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "某数据运营岗的实习生第一次在个人电脑上搭建 Python 分析环境，并整理一份销售流水。请回答：\n(1) 为什么不建议把所有项目的第三方库都装在同一个全局环境里？为每个项目单独建立虚拟环境有什么好处？\n(2) 一条流水记录为 `['2026-03-01', '华东', 1200]`。如果后续只需要按顺序读取、不打算修改其中的元素，适合用列表还是元组？请说明理由。\n(3) 需要保存“商品编号 → 单价”的对应关系，应选用哪种内置数据结构？它由什么组成？\n(4) 有一批会员编号需要去重，选用哪种内置数据结构最直接？该结构中的元素有什么特点？\n(5) 已知 `info = {'a': 10, 'b': 20}`，写出 `info.get('c', 0)` 与 `len(info)` 的值。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。",
+      "explanation": "本题考查 Python 环境隔离与内置数据结构的选用。虚拟环境用于隔离不同项目的依赖；元组有序不可变，列表有序可变；字典按键值对保存映射关系，`get()` 可为不存在的键提供默认值；集合用于去重；`len()` 返回容器中元素的个数。常见错误是把可变列表当作只读记录、把字典当作有序序列，以及误以为 `get()` 访问不存在的键一定会报错。",
+      "tags": [
+        "Python",
+        "虚拟环境",
+        "列表",
+        "元组",
+        "字典",
+        "集合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "prompt": "某公司有 A、B 两个客服小组，某周每天处理的工单量如下：\nA 组：40、42、44、46、48\nB 组：20、35、45、55、70\n请回答：\n(1) 分别计算两组的平均数和中位数。\n(2) 哪一组的平均数更能代表本组每天的一般水平？为什么？\n(3) 分别计算两组的极差，并比较哪组数据波动更大。\n(4) 若按总体标准差（除以数据个数 n）计算，预计哪组的标准差更大？说明理由，并给出两组标准差的近似值（保留两位小数）。\n(5) 比较两组工作量时，除了平均数，还应结合哪些统计量或信息？（至少写出两点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) A 组：合计 40 + 42 + 44 + 46 + 48 = 220，平均数 = 220 ÷ 5 = 44；中间位置为第 3 个数，中位数 = 44。B 组：合计 20 + 35 + 45 + 55 + 70 = 225，平均数 = 225 ÷ 5 = 45；中间位置为第 3 个数，中位数 = 45。\n(2) A 组的平均数更能代表本组每天的一般水平。A 组数据集中在 40—48 之间，极差仅 8，各天与平均数 44 的偏差较小；B 组虽然平均数为 45、中位数也为 45，但数据从 20 到 70 分布很分散，极差为 50，平均数对个别天数的代表性较弱。\n(3) A 组极差 = 48 − 40 = 8；B 组极差 = 70 − 20 = 50。B 组极差更大，波动更大。\n(4) B 组的标准差更大。B 组各数据偏离平均数更远，极差和离散程度都明显更大。计算得 A 组标准差约为 2.83（方差 8），B 组标准差约为 17.03（方差 290），B 组远大于 A 组。\n(5) 还可结合中位数、极差、方差或标准差、分位数、样本量以及数据的分布形态等；同时要结合业务背景判断可比性，例如两组是否处理同类型工单、统计天数是否一致。答出任意两点即可。\n评分要点：第(1)问两组的平均数与中位数都正确得 2 分；第(2)问判断 A 组并说明数据集中、波动小得 2 分；第(3)问两个极差正确并指出 B 组波动大得 1 分；第(4)问判断 B 组并说明理由得 0.5 分，两个标准差近似值正确得 0.5 分，共 1 分；第(5)问答出任意两点得 2 分。意思相近即可。",
+      "explanation": "本题考查平均数、中位数、极差和标准差等描述性统计量及对比分析。A 组平均数与中位数均为 44，数据集中在 40—48，极差 8，标准差约 2.83；B 组平均数与中位数均为 45，但数据跨度 20—70，极差 50，标准差约 17.03。平均值相同或相近不代表分布相同，比较两组数据时要同时关注中心位置和离散程度；此外还要结合中位数、分位数、样本量和业务可比性综合判断。常见错误是只比较平均数就下结论，或把极差大小与数据集中程度说反。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "平均数",
+        "中位数",
+        "极差",
+        "标准差"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-06",
+      "topic": "索引、分区与查询优化基础",
+      "prompt": "某电商平台的订单表 `orders` 已积累约 2 亿行数据，常用查询是按 `order_date` 查询最近一个月的订单，并统计各城市销售额。表的主键为 `order_id`，目前按日期查询较慢。请回答：\n(1) 在 `order_date` 列上建立索引，为什么能加快按日期范围的查询？\n(2) 若按 `order_date` 做按月范围分区，查询“2026 年 3 月订单”时可能获得什么优化效果？查询“按城市统计所有年份销售额”时，分区是否一定能提速？为什么？\n(3) 有人写了 `WHERE EXTRACT(YEAR FROM order_date) = 2026 AND EXTRACT(MONTH FROM order_date) = 3`，导致索引或分区过滤效果不佳。请改写该条件。\n(4) 查询只统计各城市销售额时，为什么应避免 `SELECT *`？引入覆盖索引有什么好处？\n(5) 如何判断一条查询是否用到了索引？应查看什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 在 `order_date` 上建立索引后，索引按日期值有序组织，范围查询可以先在索引中定位起始日期和结束日期的位置，只扫描落在该范围内的索引项，再回表取出对应行，避免扫描整张表的 2 亿行数据；当条件选择性较好时，扫描量会显著减少。\n(2) 按月范围分区后，查询“2026 年 3 月订单”时，数据库可以利用分区裁剪，只扫描 2026 年 3 月对应的分区，而不必扫描全部历史分区，从而减少 I/O 和扫描数据量。查询“按城市统计所有年份销售额”时，条件中没有针对分区键 `order_date` 的过滤，数据库通常需要扫描所有分区，分区裁剪无法发挥作用，因此不一定提速（仍可能因并行等略有收益，但不能保证）。\n(3) 改写为直接对列的范围条件：`WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01'`。这样索引和分区键可以直接用于范围定位与裁剪，避免在列上套函数。\n(4) `SELECT *` 会读取并返回所有列，其中可能包含大量本次统计不需要的字段，增加磁盘 I/O、内存占用和数据传输量，也可能妨碍使用覆盖索引。覆盖索引包含查询所需的全部列（例如包含 `city`、`amount` 等），数据库只需读取索引即可完成统计，不必再回表读取整行，可减少随机 I/O；查询时只写需要的列（如 `SELECT city, SUM(amount) ...`）更利于利用覆盖索引。\n(5) 应查看数据库优化器给出的执行计划（如使用 `EXPLAIN` 查看计划），关注是否进行了全表扫描、是否使用了索引、是否发生分区裁剪、预估扫描行数等信息；也可结合实际的执行时间、扫描行数等监控指标，对比优化前后的差异来验证效果。\n评分要点：第(1)问答出索引有序、可定位范围减少扫描得 2 分；第(2)问答出分区裁剪得 1 分、答出无分区键条件时不一定提速得 1 分，共 2 分；第(3)问改写为日期范围条件得 1 分；第(4)问答出减少不必要列读取、覆盖索引免回表各 1 分，共 2 分；第(5)问答出查看执行计划（如 `EXPLAIN`）得 1 分。意思相近即可。",
+      "explanation": "本题考查索引、分区裁剪与查询优化的基本思路。索引让数据库能够按有序键快速定位范围，避免全表扫描；分区裁剪只在查询条件能针对分区键过滤时有效，没有分区键条件通常要扫描全部分区；对索引列套函数会妨碍普通索引和分区裁剪，应改写为对列本身的半开区间；只查需要的列、利用覆盖索引可以减少 I/O 和回表；通过执行计划可判断索引是否生效。常见错误是认为分区对所有查询都能提速，以及在索引列上使用函数后仍期待普通索引生效。",
+      "tags": [
+        "SQL",
+        "索引",
+        "分区",
+        "执行计划",
+        "查询优化"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-data-analyst-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-data-analyst-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-data-analyst-03",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-data-analyst-04",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-data-analyst-05",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-data-analyst-06",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-data-python-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-sql-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-data-viz-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-data-python-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-sql-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-data-viz-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-data-python-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-sql-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-data-viz-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-data-python-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-sql-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-data-viz-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-data-analyst-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-data-analyst-14",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-data-analyst-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-data-python-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-data-viz-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-data-sql-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-data-python-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-data-viz-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-data-analyst-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 同比增速 =（2026 年 6 月销售额 − 2025 年 6 月销售额）÷ 2025 年 6 月销售额 × 100% =（900 − 750）÷ 750 × 100% = 20%；环比增速 =（2026 年 6 月销售额 − 2026 年 5 月销售额）÷ 2026 年 5 月销售额 × 100% =（900 − 1 000）÷ 1 000 × 100% = −10%。即同比增长 20%，环比下降 10%。\n(2) 6 月客单价 = 900 万元 ÷ 30 万单 = 30 元/单；5 月客单价 = 1 000 万元 ÷ 40 万单 = 25 元/单。客单价上升 5 元，升幅 20%；订单量由 40 万单降至 30 万单，降幅 25%。由于（1 + 20%）×（1 − 25%）− 1 = −10%，说明销售额环比下降主要由订单量减少造成，客单价上升只起到部分抵消作用。\n(3) 可从以下方向中任答两条：①按渠道、区域、品类、新老客等维度拆解订单量下降的贡献；②排查 6 月是否有促销活动结束、价格调整、库存缺货、营销投放变化或门店数量变化；③核对数据口径与采集完整性，确认是否因统计范围调整或数据延迟造成下降；④对比去年同期并分析季节性波动；⑤与业务方沟通，结合业务动作解释量价变化。\n评分要点：第(1)问同比增速 2 分、环比增速 2 分，共 4 分，公式与结果均正确才得分；第(2)问两个客单价各 1 分、量价贡献分析 1 分，共 3 分；第(3)问每条合理方向得 1.5 分，答出两条得 3 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-data-analyst-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 需确认的关键问题（答出三点即可）：①“流失”的业务定义与判定标准（如连续多少天未登录或未续费）；②分析对象范围（全部用户，还是某课程、某渠道、某时间段的新老用户）；③关注的时间窗口与对比基期；④业务方希望回答的核心问题和决策用途；⑤可用数据源、字段口径及数据截止时间；⑥交付形式与汇报对象。\n(2) 主要步骤：①明确业务问题与分析目标，写出可验证的假设；②确认指标口径并取数，检查数据质量（缺失、重复、口径一致性）；③描述现状，包括流失率、趋势和分群差异；④拆解原因，按用户画像、行为路径、渠道、课程、付费周期、服务体验等维度对比；⑤形成结论，区分相关性与因果线索并评估证据强度；⑥提出可执行建议，沟通汇报并跟进落地与效果。\n(3) 汇报组织：结论先行，用一页说明核心发现和流失关键人群；再展示关键证据，如趋势、分群对比和贡献拆解；最后给出按优先级排序、可落地的建议，并说明风险、数据局限、所需协同资源及后续验证方式；根据听众关注点调整详略，避免堆砌图表。\n评分要点：第(1)问每答出一个合理关键问题得 1 分，最多 3 分；第(2)问每个有效步骤得 1 分，最多 4 分（只写“取数—画图—汇报”等笼统表述酌情扣分）；第(3)问结论先行 1 分、证据支撑与建议可执行 2 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-data-analyst-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 不应直接照做。该要求涉及个人信息对外提供，且导出到个人邮箱、字段超出分析所需，应先核实是否有合法依据、用户授权或合同约定以及相应审批流程；分析师应拒绝通过个人邮箱发送，暂缓导出，并向直接上级以及数据安全或合规负责人报告，请业务方说明用途、所需最小字段、接收方和使用期限，按规定走数据导出审批。\n(2) 合规替代方式（答出三点即可）：①由业务明确分析目的，仅提供汇总统计、分群标签或去标识化数据；②在受控数据环境中由分析师完成分析，只交付分析结果而非原始明细；③对手机号等敏感字段脱敏、掩码或加密；④通过单位统一的数据共享流程和受控渠道向合作方提供，签订数据处理与保密约定，明确使用范围、保存期限与销毁要求；⑤确认已取得用户同意或其他合法依据；⑥按最小必要原则减少字段和记录范围。\n(3) 误发处置：立即停止进一步传播，报告上级与数据安全或合规负责人，记录误发时间、内容和接收方；联系接收方删除并取得确认，评估影响范围和是否需要通知相关方；按单位个人信息保护与应急管理制度处理，复盘原因并完善导出审批、权限控制与提醒机制。\n评分要点：第(1)问明确指出不应直接导出发送得 1 分，说明核实授权与审批、向负责人报告得 2 分，共 3 分；第(2)问每答出一个合规替代方式得 1 分，最多 3 分；第(3)问及时止损并报告得 1 分、联系删除并记录评估得 2 分、复盘改进得 1 分，共 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-data-python-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-data-viz-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) A 组：合计 40 + 42 + 44 + 46 + 48 = 220，平均数 = 220 ÷ 5 = 44；中间位置为第 3 个数，中位数 = 44。B 组：合计 20 + 35 + 45 + 55 + 70 = 225，平均数 = 225 ÷ 5 = 45；中间位置为第 3 个数，中位数 = 45。\n(2) A 组的平均数更能代表本组每天的一般水平。A 组数据集中在 40—48 之间，极差仅 8，各天与平均数 44 的偏差较小；B 组虽然平均数为 45、中位数也为 45，但数据从 20 到 70 分布很分散，极差为 50，平均数对个别天数的代表性较弱。\n(3) A 组极差 = 48 − 40 = 8；B 组极差 = 70 − 20 = 50。B 组极差更大，波动更大。\n(4) B 组的标准差更大。B 组各数据偏离平均数更远，极差和离散程度都明显更大。计算得 A 组标准差约为 2.83（方差 8），B 组标准差约为 17.03（方差 290），B 组远大于 A 组。\n(5) 还可结合中位数、极差、方差或标准差、分位数、样本量以及数据的分布形态等；同时要结合业务背景判断可比性，例如两组是否处理同类型工单、统计天数是否一致。答出任意两点即可。\n评分要点：第(1)问两组的平均数与中位数都正确得 2 分；第(2)问判断 A 组并说明数据集中、波动小得 2 分；第(3)问两个极差正确并指出 B 组波动大得 1 分；第(4)问判断 B 组并说明理由得 0.5 分，两个标准差近似值正确得 0.5 分，共 1 分；第(5)问答出任意两点得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-data-sql-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 在 `order_date` 上建立索引后，索引按日期值有序组织，范围查询可以先在索引中定位起始日期和结束日期的位置，只扫描落在该范围内的索引项，再回表取出对应行，避免扫描整张表的 2 亿行数据；当条件选择性较好时，扫描量会显著减少。\n(2) 按月范围分区后，查询“2026 年 3 月订单”时，数据库可以利用分区裁剪，只扫描 2026 年 3 月对应的分区，而不必扫描全部历史分区，从而减少 I/O 和扫描数据量。查询“按城市统计所有年份销售额”时，条件中没有针对分区键 `order_date` 的过滤，数据库通常需要扫描所有分区，分区裁剪无法发挥作用，因此不一定提速（仍可能因并行等略有收益，但不能保证）。\n(3) 改写为直接对列的范围条件：`WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01'`。这样索引和分区键可以直接用于范围定位与裁剪，避免在列上套函数。\n(4) `SELECT *` 会读取并返回所有列，其中可能包含大量本次统计不需要的字段，增加磁盘 I/O、内存占用和数据传输量，也可能妨碍使用覆盖索引。覆盖索引包含查询所需的全部列（例如包含 `city`、`amount` 等），数据库只需读取索引即可完成统计，不必再回表读取整行，可减少随机 I/O；查询时只写需要的列（如 `SELECT city, SUM(amount) ...`）更利于利用覆盖索引。\n(5) 应查看数据库优化器给出的执行计划（如使用 `EXPLAIN` 查看计划），关注是否进行了全表扫描、是否使用了索引、是否发生分区裁剪、预估扫描行数等信息；也可结合实际的执行时间、扫描行数等监控指标，对比优化前后的差异来验证效果。\n评分要点：第(1)问答出索引有序、可定位范围减少扫描得 2 分；第(2)问答出分区裁剪得 1 分、答出无分区键条件时不一定提速得 1 分，共 2 分；第(3)问改写为日期范围条件得 1 分；第(4)问答出减少不必要列读取、覆盖索引免回表各 1 分，共 2 分；第(5)问答出查看执行计划（如 `EXPLAIN`）得 1 分。意思相近即可。"
+    }
+  ]
+}

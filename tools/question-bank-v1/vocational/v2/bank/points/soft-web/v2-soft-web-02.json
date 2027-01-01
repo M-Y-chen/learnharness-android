@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-web",
+  "courseTitle": "Web前端开发",
+  "pointId": "v2-soft-web-02",
+  "topic": "CSS选择器与盒模型",
+  "chapterNo": 2,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-web-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "某页面中多个提示段落都设置了 `class=\"note\"`。要在 CSS 中统一选中这些元素，应使用的选择器是（　）。",
+      "options": [
+        {"id": "A", "text": "`#note`"},
+        {"id": "B", "text": "`note`"},
+        {"id": "C", "text": "`.note`"},
+        {"id": "D", "text": "`*note`"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。类选择器以点号开头，`.note` 会选中所有 `class` 属性包含 `note` 的元素。A 的 `#note` 是 id 选择器，只匹配 id 为 `note` 的一个元素；B 的 `note` 是元素（标签）选择器，匹配名为 `note` 的标签而不是 class；D 的 `*note` 不是合法的类选择器写法。",
+      "tags": ["CSS", "选择器", "类选择器"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某元素样式为 `width: 200px; padding: 10px; border: 2px solid #333; margin: 5px;` 且 `box-sizing: content-box;`。该元素在页面上占据的总宽度（含内容、内边距、边框和外边距）是（　）。",
+      "options": [
+        {"id": "A", "text": "`200px`"},
+        {"id": "B", "text": "`224px`"},
+        {"id": "C", "text": "`220px`"},
+        {"id": "D", "text": "`234px`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。`content-box` 下，`width: 200px` 只表示内容区宽度；元素占据的总宽度 = 内容宽度 + 左右内边距 + 左右边框 + 左右外边距 = 200 + 10×2 + 2×2 + 5×2 = 234px。A 只计算了内容宽度；B 漏加了左右外边距，得到 224px；C 漏加了边框和外边距，只得到 200+20=220px。",
+      "tags": ["CSS", "盒模型", "content-box", "宽度计算"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "页面中有如下 HTML 片段：\n`<div class=\"card\">`\n`  <h2 class=\"title\">课程通知</h2>`\n`  <p>请于周五前完成选课。</p>`\n`  <p class=\"tip\">逾期不予补选。</p>`\n`</div>`\n请回答：\n（1）写出选择 `class` 为 `title` 的标题元素的 CSS 选择器；写出选择 `card` 内部所有 `<p>` 元素的选择器。\n（2）若想让 `card` 内所有 `<p>` 的下方外边距为 `10px`，写出对应的 CSS 规则。\n（3）`card` 设置了 `width: 300px; padding: 20px; border: 1px solid #ccc; box-sizing: border-box;`，其内容区域的实际宽度是多少？请说明 `border-box` 与 `content-box` 的区别。\n（4）若同时有 `p { color: #333; }` 和 `.tip { color: #d00; }` 两条规则，`<p class=\"tip\">` 中文字最终显示为什么颜色？为什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）选择 class 为 `title` 的元素用类选择器 `.title`；选择 `card` 内部所有 `<p>` 元素用后代选择器 `.card p`。\n（2）`.card p { margin-bottom: 10px; }`。\n（3）内容区域实际宽度为 258px。`box-sizing: border-box` 表示设置的 `width` 包含内容区、左右内边距和左右边框，因此内容宽度 = 300 - 20×2 - 1×2 = 258px。`content-box` 是默认值，此时 `width` 只表示内容区宽度，内边距和边框会额外增加元素的总宽度；`border-box` 则把内边距和边框算在 `width` 之内（两者都不包含外边距）。\n（4）最终显示为 `#d00`。因为 `.tip` 是类选择器，`p` 是元素选择器，类选择器的优先级（特指度）高于元素选择器，所以 `color: #d00` 生效；这与两条规则书写的先后顺序无关。\n评分要点：第(1)问答出 `.title` 与 `.card p` 得 2 分；第(2)问写出正确的 `margin-bottom` 规则得 1 分；第(3)问答出 258px 并说明两种盒模型的区别得 2 分；第(4)问答出 `#d00` 并说明类选择器优先级高于元素选择器得 1 分。等价选择器与写法同样给分。",
+      "explanation": "本题考查 CSS 选择器、盒模型与优先级。类选择器以 `.` 开头、id 选择器以 `#` 开头；后代选择器用空格表示“某元素内部的所有匹配元素”。盒模型要分清 `content-box` 与 `border-box` 下 `width` 的含义，计算总宽度时不要漏掉 `padding`、`border`、`margin`。类选择器的特指度高于元素选择器，同特指度时才比较书写顺序。",
+      "tags": ["CSS", "选择器", "盒模型", "border-box", "优先级"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 CSS 选择器与盒模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "块级元素设置固定宽度后，`margin: 0 auto;` 可使其在父容器中水平居中（父容器内容宽度大于该元素总宽度时）。"},
+        {"id": "B", "text": "为元素设置 `padding` 会增加内容区与边框之间的距离，但不会影响该元素在页面中占据的总尺寸。"},
+        {"id": "C", "text": "`box-sizing: border-box;` 时，设置的 `width` 包含内容区、内边距和边框的宽度，但不包含外边距。"},
+        {"id": "D", "text": "选择器 `#header .nav a` 表示选择 id 为 `header` 的元素内部 class 为 `nav` 的元素中的所有 `<a>` 元素。"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：块级元素有固定宽度时，左右 `margin` 设为 `auto` 会把剩余空间平均分到两侧，使元素水平居中。C 正确：`border-box` 下 `width` 包含内容、内边距和边框，外边距始终在 `width` 之外。D 正确：`#header` 是 id 选择器，`.nav` 是类选择器，`a` 是元素选择器，空格表示后代关系。B 错误：`padding` 会把边框向外推开，通常会增大元素占据的尺寸；即使在 `border-box` 下总宽度固定，内容区也会因 `padding` 增大而缩小，因此不能说“不会影响总尺寸”。",
+      "tags": ["CSS", "选择器", "盒模型", "margin", "padding"],
+      "source": "原创"
+    }
+  ]
+}

@@ -258,6 +258,37 @@ class ChatScreenTest {
     }
 
     @Test
+    fun `streaming reasoning is collapsed by default and can be expanded manually`() {
+        val streamingSession = completeSession().copy(
+            messages = listOf(
+                user("u1", "请开始学习"),
+                assistant(
+                    "a1",
+                    "",
+                    reasoning = "先分析学习者的基础，再决定讲解顺序。",
+                    status = MessageStatus.STREAMING,
+                ),
+            ),
+            plan = null,
+            questionIds = emptyList(),
+            answers = emptyMap(),
+        )
+        setChat(streamingSession, isGenerating = true, isThisSessionGenerating = true)
+
+        // 流式思考过程默认收起：保留「思考过程 · 思考中…」标题与手动展开入口，不自动展开。
+        composeRule.onNodeWithText("思考过程").assertExists()
+        composeRule.onNodeWithText(" · 思考中…").assertExists()
+        composeRule.onNodeWithContentDescription("展开思考过程").assertExists()
+        composeRule.onNodeWithContentDescription("收起思考过程").assertDoesNotExist()
+
+        // 手动展开入口仍可用。
+        composeRule.onNodeWithTag("reasoning_toggle").performScrollTo().performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithContentDescription("收起思考过程").assertExists()
+        composeRule.onNodeWithContentDescription("展开思考过程").assertDoesNotExist()
+    }
+
+    @Test
     fun `typing in input sends message and clears the draft`() {
         setChat(completeSession(), notes = notes)
 

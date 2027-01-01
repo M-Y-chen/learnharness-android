@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01",
+  "status": "pilot",
+  "description": "关系图试点：以高等数学为主，并含 1 条到概率论与数理统计的跨课程先修边；用于验证 schema，不代表 949 个考点的全量关系。",
+  "nodeSource": "../taxonomy-plan.json",
+  "relationTypes": "relation-types.json",
+  "edges": [
+    {
+      "from": "math-calculus-01",
+      "to": "math-calculus-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "极限的概念与性质是极限计算的基础。"
+    },
+    {
+      "from": "math-calculus-01",
+      "to": "math-calculus-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "无穷小、无穷大及其阶的比较建立在极限与无穷小定义上。"
+    },
+    {
+      "from": "math-calculus-01",
+      "to": "math-calculus-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "连续性由极限定义；讨论间断点先要理解极限。"
+    },
+    {
+      "from": "math-calculus-02",
+      "to": "math-calculus-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "基本极限计算与等价代换是处理未定式和泰勒展开的基础。"
+    },
+    {
+      "from": "math-calculus-07",
+      "to": "math-calculus-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "闭区间上连续函数的性质以连续性概念和闭区间条件为前提。"
+    },
+    {
+      "from": "math-calculus-07",
+      "to": "math-calculus-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "可导必连续；导数定义又以极限为基础。"
+    },
+    {
+      "from": "math-calculus-09",
+      "to": "math-calculus-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "微分中值定理和函数性态分析依赖导数概念与求导方法。"
+    },
+    {
+      "from": "math-calculus-10",
+      "to": "math-calculus-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "最优化与经济应用依赖单调性、极值等函数性态分析。"
+    },
+    {
+      "from": "math-calculus-12",
+      "to": "math-calculus-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "变限积分与积分型极限需要不定积分、定积分的基本计算。"
+    },
+    {
+      "from": "math-calculus-12",
+      "to": "math-calculus-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "定积分的几何、物理与经济应用以定积分计算为基础。"
+    },
+    {
+      "from": "math-calculus-12",
+      "to": "math-probability-statistics-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "连续型随机变量的概率密度计算需要定积分；这是跨课程先修边。"
+    },
+    {
+      "from": "math-calculus-05",
+      "to": "math-calculus-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数列极限的夹逼、单调有界与递推方法常用于极限存在性证明与综合应用。"
+    },
+    {
+      "from": "math-calculus-15",
+      "to": "math-calculus-16",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "一阶微分方程与二阶常系数线性微分方程同属常微分方程求解体系，适合放在一起复习。"
+    },
+    {
+      "from": "math-calculus-07",
+      "to": "math-calculus-09",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "连续与可导/可微是常见易混点：可导必连续，连续不一定可导。"
+    },
+    {
+      "from": "math-calculus-03",
+      "to": "math-calculus-13",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "洛必达法则、泰勒展开等未定式方法用于计算积分型极限。"
+    }
+  ]
+}

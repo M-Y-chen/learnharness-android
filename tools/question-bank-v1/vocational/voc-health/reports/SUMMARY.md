@@ -1,0 +1,31 @@
+# 职业教育-健康护理（voc-health）题库 v1 交接总结
+
+- **覆盖知识点**：4/4（生命体征测量、七步洗手法、心肺复苏操作、老年人防跌倒）
+- **题目数**：12（single 8 / multi 0 / short 4；basic 4 / standard 8 / challenge 0）
+- **校验**：0 error / 0 warning（`reports/VALIDATION.md`；共享校验器 PASS，最终版在负责人小修后重新生成）
+- **独立验证**：已验证 4/4 点、12/12 题；首轮硬伤 0 项；最终结论均为“通过”（验证者 V5，见证 `reports/verification/*.md`）
+- **修改闭环**：
+  - 负责人采纳验证者建议，对 2 题做最终小修：`voc-health-hand-hygiene-02` 解析 A 项由“颠倒了顺序”改为“省略了先用流动水洗手这一步”；`voc-health-cpr-03` 参考答案第(6)点补充“不会人工呼吸者持续胸外按压并坚持到患者恢复反应或急救人员接手；接受过培训者可交替进行按压与人工呼吸”。
+  - 验证者 V5 复核确认两处修改准确、与答案/评分一致、无硬伤，结论维持“通过”；答案、评分要点与其余题目未变，汇总与 points 已重新生成并核对一致。
+- **文件清单**：
+  - `bank/points/voc-health-vitals.json`
+  - `bank/points/voc-health-hand-hygiene.json`
+  - `bank/points/voc-health-cpr.json`
+  - `bank/points/voc-health-fall-prevention.json`
+  - `bank/voc-health.json`（校验器生成的星系汇总）
+  - `reports/VALIDATION.md`
+  - `reports/verification/voc-health-vitals.md`
+  - `reports/verification/voc-health-hand-hygiene.md`
+  - `reports/verification/voc-health-cpr.md`
+  - `reports/verification/voc-health-fall-prevention.md`
+- **未解决问题**：无（无 `reports/ISSUES.md`）
+- **可选优化（非硬伤、不阻塞、未改动最终题面）**：
+  - 多条 02 正确项篇幅偏长，后续润色可平衡选项长度，减少“最长即正确”的应试线索；
+  - `vitals-02` 正确项 C 可补“并记录左右手臂的差异”，与知识卡逐句对应；
+  - `hand-hygiene-03` 评分“酌情扣分”口径可细化；
+  - `fall-prevention-03` 可补“服药后头晕应就医评估用药、不自行停药”等情境提醒；
+  - `cpr-03` 可进一步写成“接受过培训者应交替进行 30∶2 按压与人工呼吸，并坚持到恢复反应或急救人员接手”（当前表述不错误）。
+- **口径与备注**：
+  - 写手 w-health，独立验证者 v-health；负责人负责样板/规范、结构校验、汇总、小修与抽查。
+  - 按 `_shared` 默认口径每点 3 题：`01` single/basic、`02` single/standard、`03` short/standard；未追加多选/挑战题。
+  - 单选答案分布 A 2 / B 2 / C 2 / D 2；所有题目原创，无外部图片/链接/品牌/个人隐私；医疗护理表述与知识卡一致，危险做法仅出现在被否定的干扰项中。

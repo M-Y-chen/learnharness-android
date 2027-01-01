@@ -5,15 +5,30 @@ import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.vault.ApiKeyNames
 import java.util.Locale
 
-/** 应用内语音输入状态（DeepSeek 云端 ASR；不做本地 SenseVoice）。 */
+/**
+ * 应用内语音输入状态：录音 → 按来源识别（自备 Key 直连 DeepSeek / 理阶 Pro 代理 / 本地 SenseVoice）。
+ * 识别成功只写入当前会话草稿，不自动发送。
+ */
 sealed interface VoiceState {
     data object Idle : VoiceState
 
-    /** 正在录音；elapsedMs 为已录时长（约每 200ms 更新一次）。最长 120 秒，到限自动停止并进入识别。 */
-    data class Recording(val elapsedMs: Long) : VoiceState
+    /**
+     * 正在录音；elapsedMs 为已录时长（约每 200ms 更新一次）。最长 120 秒，到限自动停止并进入识别。
+     * [source] 为开始录音时确定的识别来源，录音期间不变；界面据此提示是否上传以及 Pro 60 秒上限。
+     */
+    data class Recording(
+        val elapsedMs: Long,
+        val source: VoiceInputSource = VoiceInputSource.CLOUD,
+    ) : VoiceState
 
-    /** 录音已结束，正在上传 DeepSeek 云端识别（30 秒超时，不重试）。 */
+    /** 录音已结束，正在上传 DeepSeek 云端识别（自备 Key 直连；30 秒超时，不重试）。录音会上传。 */
     data object Transcribing : VoiceState
+
+    /** 录音已结束，正在上传理阶 Pro 语音服务转写（发布者代理调用 DeepSeek；最长等待 60 秒，不重试）。录音会上传。 */
+    data object ProTranscribing : VoiceState
+
+    /** 录音已结束，正在使用本机 SenseVoiceSmall 模型离线识别；录音不上传、不需要 Key、不联网。 */
+    data object LocalTranscribing : VoiceState
 }
 
 /** 录音器的返回结果。 */

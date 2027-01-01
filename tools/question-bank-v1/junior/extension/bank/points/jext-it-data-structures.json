@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-it",
+  "categoryTitle": "信息科技",
+  "pointId": "jext-it-data-structures",
+  "topic": "列表、字符串与模块化",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-it-data-structures-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 Python 3 中，执行 `scores = [85, 92, 78, 90]` 后，`scores[1]` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "92"
+        },
+        {
+          "id": "B",
+          "text": "85"
+        },
+        {
+          "id": "C",
+          "text": "78"
+        },
+        {
+          "id": "D",
+          "text": "90"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。Python 列表的索引从 0 开始，`scores[0]` 是 85，`scores[1]` 是 92，`scores[2]` 是 78，`scores[3]` 是 90，所以 `scores[1]` 的值是 92。B、C、D 分别错把索引 0、2、3 当成了索引 1，属于从 1 开始计数或看错位置的常见错误。",
+      "tags": [
+        "Python",
+        "列表",
+        "列表索引"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-data-structures-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "阅读以下 Python 3 代码，输出结果是（　）。\n`text = '  Data Science  '`\n`clean = text.strip().lower()`\n`print(clean, len(clean), clean.replace('data', '信息'))`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`data science 12 data science`"
+        },
+        {
+          "id": "B",
+          "text": "`data science 12 信息 science`"
+        },
+        {
+          "id": "C",
+          "text": "`data science 16 信息 science`"
+        },
+        {
+          "id": "D",
+          "text": "`data science 11 信息 science`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`text` 首尾各有空格，`strip()` 去掉首尾空格得到 `'Data Science'`，`lower()` 再把它转成小写 `'data science'`；这个字符串共 12 个字符（含中间的 1 个空格），所以 `len(clean)` 为 12。`clean.replace('data', '信息')` 只把开头的 `data` 替换成“信息”，得到 `'信息 science'`。`print` 用空格分隔三个输出项，结果是 `data science 12 信息 science`。A 没有执行替换；C 忘记用 `strip()` 去掉首尾空格，长度误用了原字符串的 16（实际输出还会在首尾带空格）；D 漏数了 `clean` 中间的 1 个空格，把长度误算成 11。",
+      "tags": [
+        "字符串处理",
+        "strip",
+        "replace",
+        "Python"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-data-structures-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "阅读以下 Python 3 代码：\n`def summarize(words):`\n`    picked = []`\n`    total = 0`\n`    for w in words:`\n`        if len(w) >= 5:`\n`            picked.append(w[0].upper() + w[1:])`\n`            total += len(w)`\n`    return picked, total`\n`print(summarize(['sky', 'cloud', 'sun', 'rainbow']))`\n请回答：\n（1）写出程序输出的结果。\n（2）若把条件 `len(w) >= 5` 改为 `len(w) > 5`，输出结果会怎样变化？说明理由。\n（3）把这段功能写成函数，有什么好处？请写出两点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）输出：`(['Cloud', 'Rainbow'], 12)`。函数返回一个包含列表和整数的二元组，`print` 按元组形式输出；用文字表述为“列表 `['Cloud', 'Rainbow']` 和数值 12”同样正确。\n（2）输出变为 `(['Rainbow'], 7)`。因为条件改为 `len(w) > 5` 后，只有长度大于 5 的单词才会被选中：`sky` 和 `sun` 的长度都是 3，本来就不满足；`cloud` 的长度恰好是 5，不满足“大于 5”而被排除；只有长度为 7 的 `rainbow` 满足条件，所以列表中只剩 `'Rainbow'`，累加长度为 7。\n（3）可答：① 把“筛选并统计”的功能封装成函数，需要时可用不同列表多次调用，避免重复编写相同代码，实现代码复用；② 主程序只需调用函数，结构更清晰，修改筛选条件时只改函数内部一处，便于维护和测试；③ 函数通过返回值把结果交给调用者，便于后续处理。答出任意两点、言之成理即可。\n评分要点：满分 6 分。\n①（2 分）正确写出列表 `['Cloud', 'Rainbow']` 和数值 12；只写对其中一部分给 1 分。\n②（2 分）正确写出变化后的输出 `(['Rainbow'], 7)` 给 1 分；说明“`cloud` 长度为 5，不满足大于 5 被排除，`sky`、`sun` 长度不足，只有 `rainbow` 保留”给 1 分；只写结论未说明理由最多得 1 分。\n③（2 分）答出任意两点合理好处，每点 1 分。可接受的等价表述包括：减少重复代码、便于多次调用和复用、结构清晰、便于分工、便于修改和测试、通过参数适应不同数据等；只笼统写“方便”而未说明理由，酌情给 1 分。\n以上各点接受意思正确的等价表述。",
+      "explanation": "思路：按函数调用顺序阅读代码：先执行 `picked = []` 和 `total = 0`，再遍历列表中的每个单词，用 `len(w) >= 5` 判断是否选中。`sky`、`sun` 长度为 3，不满足；`cloud` 长度为 5，恰好满足 `>= 5`；`rainbow` 长度为 7，满足。被选中的单词用 `w[0].upper() + w[1:]` 把首字母变成大写、其余部分保持不变后加入列表，同时把长度累加到 `total`，所以返回 `(['Cloud', 'Rainbow'], 12)`。把条件改成 `> 5` 后，边界上的 `cloud` 被排除，只剩 `rainbow`，结果为 `(['Rainbow'], 7)`。易错点：把 `>= 5` 与 `> 5` 混为一谈，漏掉长度为 5 的 `cloud`；误以为大写处理会把整个单词变成大写；忽视 `total` 只累加被选中单词的长度。写成函数的好处要落到“复用、结构清晰、便于维护和测试”等具体作用上，而不是只说“方便”。",
+      "tags": [
+        "函数",
+        "列表",
+        "字符串方法",
+        "模块化"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-data-structures-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于 Python 3 函数与模块化的说法，正确的是（多选）",
+      "options": [
+        {
+          "id": "A",
+          "text": "把重复使用的功能写成函数，可以减少重复代码，并在需求变化时只修改一处，便于维护和复用。"
+        },
+        {
+          "id": "B",
+          "text": "在 Python 3 中，函数必须先调用、后定义，调用语句要写在 `def` 语句之前。"
+        },
+        {
+          "id": "C",
+          "text": "用 `import` 导入一个模块时，该模块中每个函数的函数体都会立即执行一遍并输出结果。"
+        },
+        {
+          "id": "D",
+          "text": "把计算、统计等功能放进独立模块，主程序通过 `import` 使用，可以让程序结构更清晰，也便于多人分工协作。"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A、D 都体现了函数与模块化的作用：把重复功能封装起来可以减少重复代码、便于复用和维护，把功能分到独立模块还能让程序结构更清晰、便于分工协作。B 错在函数需要先定义后调用（至少在调用执行前完成定义），把调用写在 `def` 之前会因找不到函数而报错。C 错在用 `import` 导入模块时会执行模块顶层的代码，但函数体只有在函数被调用时才执行，不会因导入就自动全部执行并输出结果。",
+      "tags": [
+        "函数",
+        "模块化",
+        "import",
+        "代码复用"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-it-data-structures-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "阅读以下 Python 3 代码，输出结果是（　）。\n`def update(words, target):`\n`    result = []`\n`    count = 0`\n`    for w in words:`\n`        if w.startswith(target):`\n`            result.append(w.upper())`\n`            count += 1`\n`        else:`\n`            result.append(w)`\n`    return result, count`\n`words = ['apple', 'apricot', 'banana', 'avocado']`\n`new_words, n = update(words, 'ap')`\n`print(n, new_words[0], words[-3])`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`2 APPLE APPLE`"
+        },
+        {
+          "id": "B",
+          "text": "`1 APPLE apricot`"
+        },
+        {
+          "id": "C",
+          "text": "`2 APPLE apricot`"
+        },
+        {
+          "id": "D",
+          "text": "`4 APPLE apricot`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`update` 遍历 `words`：`'apple'` 和 `'apricot'` 以 `'ap'` 开头，被转成大写 `'APPLE'`、`'APRICOT'` 后追加到新列表 `result`，`count` 变为 2；`'banana'` 和 `'avocado'` 不以 `'ap'` 开头，被原样追加。因此函数返回 `(['APPLE', 'APRICOT', 'banana', 'avocado'], 2)`，`n = 2`。原列表 `words` 没有被修改，`words[-3]` 是倒数第 3 个元素 `'apricot'`（从末尾数：`'avocado'` 是 -1、`'banana'` 是 -2、`'apricot'` 是 -3）；`new_words[0]` 是 `'APPLE'`。所以输出为 `2 APPLE apricot`。A 把新列表的第一个元素 `new_words[0]`（`'APPLE'`）误当成了原列表 `words` 的倒数第 3 个元素 `words[-3]`；实际上 `words` 未被修改，`words[-3]` 是 `'apricot'`，第三个输出项应为 `apricot`；B 漏数了同样以 `'ap'` 开头的 `'apricot'`，把 `count` 错算成 1；D 误把 4 个单词都计入 `count`。",
+      "tags": [
+        "函数",
+        "列表",
+        "字符串方法",
+        "程序阅读"
+      ],
+      "source": "原创"
+    }
+  ]
+}

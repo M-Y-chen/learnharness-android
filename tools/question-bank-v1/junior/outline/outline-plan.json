@@ -1,0 +1,1184 @@
+{
+  "schemaVersion": 1,
+  "outlineVersion": "jext-fine-1.0",
+  "stageId": "junior",
+  "generatedAt": "2027-01-01",
+  "title": "初中全科细化考点包（jext-fine-1.0）",
+  "description": "在 15 个分类、134 个扩展锚点之下细化出的约 1000 个中考/课程重点卡；每点只给重点，不配静态题，供大模型按点实时生成讲解与练习。",
+  "source": {
+    "anchors": "../extension/taxonomy.json",
+    "anchorCount": 134,
+    "note": "锚点范围与标题以 extension/taxonomy.json 为准；细考点不得改变锚点范围。"
+  },
+  "targetPointCount": 1000,
+  "allowedTotalMin": 930,
+  "allowedTotalMax": 1030,
+  "rules": {
+    "minPerAnchor": 4,
+    "maxPerAnchor": 10,
+    "minKeyPoints": 2,
+    "maxKeyPoints": 4,
+    "minCommonMistakes": 1,
+    "maxCommonMistakes": 3,
+    "minAliases": 1,
+    "maxAliases": 4,
+    "difficulties": [
+      "basic",
+      "standard",
+      "challenge"
+    ],
+    "grades": [
+      "七年级",
+      "八年级",
+      "九年级"
+    ]
+  },
+  "categories": [
+    {
+      "id": "jext-chinese",
+      "title": "语文",
+      "officialSubject": "语文",
+      "targetPoints": 86,
+      "minPoints": 81,
+      "maxPoints": 88,
+      "domains": [
+        "积累与运用",
+        "名著阅读",
+        "古诗文阅读",
+        "现代文阅读",
+        "写作"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 12,
+      "anchors": [
+        {
+          "id": "jext-chinese-pronunciation",
+          "title": "字音字形与书写规范",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-chinese-vocabulary",
+          "title": "词语、成语与近义辨析",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-chinese-sentence",
+          "title": "病句辨析与修改",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-chinese-punctuation-rhetoric",
+          "title": "标点符号与修辞手法",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-chinese-literary-culture",
+          "title": "文学文化常识与名著阅读",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chinese-classics-recitation",
+          "title": "古诗文默写与名句理解",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-chinese-classical-reading",
+          "title": "文言实词、虚词与翻译",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chinese-poetry-appreciation",
+          "title": "古诗词鉴赏",
+          "level": "advanced",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-chinese-narrative-reading",
+          "title": "记叙文阅读",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chinese-expository-reading",
+          "title": "说明文与非连续性文本阅读",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-chinese-argumentative-reading",
+          "title": "议论文阅读",
+          "level": "advanced",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-chinese-writing",
+          "title": "写作与语言综合运用",
+          "level": "advanced",
+          "targetPoints": 9
+        }
+      ]
+    },
+    {
+      "id": "jext-math",
+      "title": "数学",
+      "officialSubject": "数学",
+      "targetPoints": 101,
+      "minPoints": 96,
+      "maxPoints": 103,
+      "domains": [
+        "数与代数",
+        "图形与几何",
+        "统计与概率",
+        "综合与实践"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 16,
+      "anchors": [
+        {
+          "id": "jext-math-real-numbers",
+          "title": "有理数与实数",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-math-integral-expressions",
+          "title": "整式与因式分解",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-fractions-radicals",
+          "title": "分式与二次根式",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-equations",
+          "title": "方程与方程组",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-inequalities",
+          "title": "不等式与不等式组",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-math-linear-functions",
+          "title": "一次函数",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-math-inverse-proportion",
+          "title": "反比例函数",
+          "level": "advanced",
+          "targetPoints": 5
+        },
+        {
+          "id": "jext-math-quadratic-functions",
+          "title": "二次函数",
+          "level": "advanced",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-triangles-congruence",
+          "title": "三角形与全等",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-pythagorean",
+          "title": "勾股定理与直角三角形",
+          "level": "basic",
+          "targetPoints": 5
+        },
+        {
+          "id": "jext-math-similarity-trigonometry",
+          "title": "相似三角形与锐角三角函数",
+          "level": "advanced",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-quadrilaterals",
+          "title": "四边形",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-circles",
+          "title": "圆",
+          "level": "advanced",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-math-transformations-views",
+          "title": "图形变换与视图投影",
+          "level": "basic",
+          "targetPoints": 5
+        },
+        {
+          "id": "jext-math-statistics-probability",
+          "title": "统计与概率",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-math-modeling",
+          "title": "数学建模与综合应用",
+          "level": "advanced",
+          "targetPoints": 4
+        }
+      ]
+    },
+    {
+      "id": "jext-english",
+      "title": "英语",
+      "officialSubject": "外语（英语）",
+      "targetPoints": 86,
+      "minPoints": 81,
+      "maxPoints": 88,
+      "domains": [
+        "语音与词汇",
+        "语法与句型",
+        "完形填空",
+        "阅读理解",
+        "情景交际",
+        "书面表达"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 12,
+      "anchors": [
+        {
+          "id": "jext-english-phonetics-vocabulary",
+          "title": "语音、词汇与拼读",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-english-nouns-pronouns",
+          "title": "名词、代词与冠词",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-english-adjectives-adverbs",
+          "title": "形容词、副词与介词",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-english-verb-tenses",
+          "title": "动词时态与语态",
+          "level": "basic",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-english-modal-nonfinite",
+          "title": "情态动词与非谓语动词",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-english-sentence-patterns",
+          "title": "句子成分与基本句型",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-english-complex-sentences",
+          "title": "并列句与复合句",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-english-cloze",
+          "title": "完形填空",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-english-reading",
+          "title": "阅读理解",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-english-dialogue",
+          "title": "补全对话与情景交际",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-english-task-reading",
+          "title": "任务型阅读与信息转换",
+          "level": "advanced",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-english-writing",
+          "title": "书面表达",
+          "level": "advanced",
+          "targetPoints": 8
+        }
+      ]
+    },
+    {
+      "id": "jext-morality",
+      "title": "道德与法治",
+      "officialSubject": "道德与法治",
+      "targetPoints": 77,
+      "minPoints": 72,
+      "maxPoints": 79,
+      "domains": [
+        "成长中的我",
+        "我与他人和集体",
+        "我与国家和社会",
+        "法律与秩序",
+        "国情与世界"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 10,
+      "anchors": [
+        {
+          "id": "jext-morality-growth",
+          "title": "青春成长与自我认识",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-morality-relationships",
+          "title": "友谊、师生与家庭交往",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-morality-life-emotions",
+          "title": "生命教育与情绪管理",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-morality-collective-rules",
+          "title": "集体生活、规则与社会秩序",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-morality-law-constitution",
+          "title": "法律基础与宪法",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-morality-rights-obligations",
+          "title": "公民权利与义务",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-morality-state-governance",
+          "title": "国家机构与民主法治",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-morality-culture-ecology",
+          "title": "文化自信与生态文明",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-morality-development-innovation",
+          "title": "富强发展与创新驱动",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-morality-world-future",
+          "title": "世界舞台与中国担当",
+          "level": "advanced",
+          "targetPoints": 8
+        }
+      ]
+    },
+    {
+      "id": "jext-history",
+      "title": "历史",
+      "officialSubject": "历史",
+      "targetPoints": 97,
+      "minPoints": 92,
+      "maxPoints": 99,
+      "domains": [
+        "中国古代史",
+        "中国近代史",
+        "中国现代史",
+        "世界古代史",
+        "世界近代史",
+        "世界现代史"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 12,
+      "anchors": [
+        {
+          "id": "jext-history-ancient-1",
+          "title": "史前时期与夏商周",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-history-ancient-2",
+          "title": "春秋战国与秦汉",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-ancient-3",
+          "title": "三国两晋南北朝与隋唐",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-ancient-4",
+          "title": "宋元明清",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-modern-1",
+          "title": "列强侵略与近代化探索",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-modern-2",
+          "title": "辛亥革命与新民主主义革命",
+          "level": "advanced",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-history-modern-3",
+          "title": "抗日战争与解放战争",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-prc-1",
+          "title": "新中国成立与社会主义建设",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-prc-2",
+          "title": "改革开放与中国特色社会主义",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-world-1",
+          "title": "古代亚非欧文明与中古世界",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-world-2",
+          "title": "走向近代、资本主义制度与工业革命",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-history-world-3",
+          "title": "两次世界大战、冷战与当代世界",
+          "level": "advanced",
+          "targetPoints": 9
+        }
+      ]
+    },
+    {
+      "id": "jext-geography",
+      "title": "地理",
+      "officialSubject": "地理",
+      "targetPoints": 78,
+      "minPoints": 73,
+      "maxPoints": 80,
+      "domains": [
+        "地球与地图",
+        "世界地理",
+        "中国地理",
+        "区域发展",
+        "人地协调与地理实践"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级"
+      ],
+      "anchorCount": 10,
+      "anchors": [
+        {
+          "id": "jext-geography-earth-map",
+          "title": "地球与地图",
+          "level": "basic",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-geography-land-sea",
+          "title": "陆地和海洋",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-geography-weather-climate",
+          "title": "天气与气候",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-geography-world-regions",
+          "title": "世界居民、大洲与地区",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-geography-china-territory",
+          "title": "中国疆域、人口与民族",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-geography-china-terrain",
+          "title": "中国地形、地势与气候",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-geography-china-rivers",
+          "title": "中国河流、湖泊与自然灾害",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-geography-china-resources",
+          "title": "中国自然资源与经济发展",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-geography-china-regions",
+          "title": "中国区域差异与区域发展",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-geography-sustainability",
+          "title": "人地协调与地理实践",
+          "level": "advanced",
+          "targetPoints": 7
+        }
+      ]
+    },
+    {
+      "id": "jext-physics",
+      "title": "物理",
+      "officialSubject": "物理",
+      "targetPoints": 96,
+      "minPoints": 91,
+      "maxPoints": 98,
+      "domains": [
+        "声学",
+        "光学",
+        "热学",
+        "力学",
+        "电学",
+        "电与磁",
+        "信息与能源",
+        "实验探究"
+      ],
+      "allowedGrades": [
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 12,
+      "anchors": [
+        {
+          "id": "jext-physics-motion",
+          "title": "机械运动与参照物",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-physics-sound",
+          "title": "声现象",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-physics-thermal",
+          "title": "物态变化与内能",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-physics-optics",
+          "title": "光现象与透镜",
+          "level": "basic",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-physics-mass-density",
+          "title": "质量与密度",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-physics-force-motion",
+          "title": "力、运动和力",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-physics-pressure-buoyancy",
+          "title": "压强与浮力",
+          "level": "advanced",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-physics-work-energy",
+          "title": "功、机械能与简单机械",
+          "level": "advanced",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-physics-circuits",
+          "title": "电流、电路与电压电阻",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-physics-ohm-power",
+          "title": "欧姆定律与电功率",
+          "level": "advanced",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-physics-electromagnetism",
+          "title": "电与磁、信息与能源",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-physics-experiments",
+          "title": "物理实验与科学探究",
+          "level": "advanced",
+          "targetPoints": 7
+        }
+      ]
+    },
+    {
+      "id": "jext-chemistry",
+      "title": "化学",
+      "officialSubject": "化学",
+      "targetPoints": 77,
+      "minPoints": 72,
+      "maxPoints": 79,
+      "domains": [
+        "物质构成的奥秘",
+        "物质的化学变化",
+        "身边的化学物质",
+        "化学与社会发展",
+        "化学计算与实验探究"
+      ],
+      "allowedGrades": [
+        "九年级"
+      ],
+      "anchorCount": 10,
+      "anchors": [
+        {
+          "id": "jext-chemistry-matter-oxygen",
+          "title": "物质的变化、空气与氧气",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chemistry-particles-elements",
+          "title": "分子、原子与元素",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chemistry-water-solutions",
+          "title": "水与溶液",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chemistry-equations-mass",
+          "title": "化学方程式与质量守恒",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chemistry-carbon",
+          "title": "碳和碳的氧化物",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-chemistry-metals",
+          "title": "金属与金属材料",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chemistry-acids-bases",
+          "title": "常见的酸和碱",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chemistry-salts",
+          "title": "盐、化肥与酸碱盐综合",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-chemistry-life-materials",
+          "title": "化学与生活、材料与能源",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-chemistry-experiments",
+          "title": "化学实验、计算与探究",
+          "level": "advanced",
+          "targetPoints": 7
+        }
+      ]
+    },
+    {
+      "id": "jext-biology",
+      "title": "生物",
+      "officialSubject": "生物学",
+      "targetPoints": 77,
+      "minPoints": 72,
+      "maxPoints": 79,
+      "domains": [
+        "生物体的结构层次",
+        "生物与环境",
+        "植物的生活",
+        "人体生理与健康",
+        "遗传与进化",
+        "生物技术",
+        "生物多样性"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级"
+      ],
+      "anchorCount": 10,
+      "anchors": [
+        {
+          "id": "jext-biology-cells-levels",
+          "title": "细胞与生物体结构层次",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-biology-ecosystems",
+          "title": "生物与环境、生态系统",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-biology-plants",
+          "title": "绿色植物的类群与生活",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-biology-photosynthesis-respiration",
+          "title": "光合作用与呼吸作用",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-biology-human-nutrition-respiration",
+          "title": "人体营养、呼吸与循环",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-biology-human-regulation",
+          "title": "人体排泄、神经与激素调节",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-biology-reproduction-development",
+          "title": "生殖、发育与青春期",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-biology-genetics-evolution",
+          "title": "遗传、变异与生物进化",
+          "level": "advanced",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-biology-microbes-biotech",
+          "title": "微生物、生物技术与健康生活",
+          "level": "advanced",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-biology-biodiversity",
+          "title": "生物多样性、分类与保护",
+          "level": "basic",
+          "targetPoints": 6
+        }
+      ]
+    },
+    {
+      "id": "jext-it",
+      "title": "信息科技",
+      "officialSubject": "信息科技",
+      "targetPoints": 51,
+      "minPoints": 46,
+      "maxPoints": 53,
+      "domains": [
+        "数据与编码",
+        "算法与程序",
+        "网络与安全",
+        "物联网与人工智能",
+        "信息社会责任"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 8,
+      "anchors": [
+        {
+          "id": "jext-it-data-encoding",
+          "title": "数据、编码与数字表示",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-it-algorithm-flowchart",
+          "title": "算法与流程图",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-it-programming-basics",
+          "title": "变量、数据类型与顺序结构",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-it-control-structures",
+          "title": "分支、循环与程序调试",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-it-data-structures",
+          "title": "列表、字符串与模块化",
+          "level": "advanced",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-it-network",
+          "title": "互联网、IP 地址与网络协议",
+          "level": "basic",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-it-security",
+          "title": "密码、加密与网络安全",
+          "level": "advanced",
+          "targetPoints": 6
+        },
+        {
+          "id": "jext-it-intelligent-systems",
+          "title": "物联网、人工智能与信息社会责任",
+          "level": "advanced",
+          "targetPoints": 6
+        }
+      ]
+    },
+    {
+      "id": "jext-science",
+      "title": "科学",
+      "officialSubject": "科学",
+      "targetPoints": 34,
+      "minPoints": 30,
+      "maxPoints": 36,
+      "domains": [
+        "科学探究",
+        "实验设计与安全",
+        "数据处理与证据推理",
+        "跨学科工程实践"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 4,
+      "anchors": [
+        {
+          "id": "jext-science-inquiry",
+          "title": "科学探究与问题提出",
+          "level": "basic",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-science-measurement",
+          "title": "测量、误差与实验规范",
+          "level": "basic",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-science-data",
+          "title": "数据处理、图像与证据推理",
+          "level": "advanced",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-science-engineering",
+          "title": "跨学科实践与工程设计",
+          "level": "advanced",
+          "targetPoints": 8
+        }
+      ]
+    },
+    {
+      "id": "jext-pe",
+      "title": "体育与健康",
+      "officialSubject": "体育与健康",
+      "targetPoints": 32,
+      "minPoints": 28,
+      "maxPoints": 34,
+      "domains": [
+        "体能训练",
+        "运动技能",
+        "运动安全与急救",
+        "健康生活方式"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 4,
+      "anchors": [
+        {
+          "id": "jext-pe-fitness",
+          "title": "体能发展与运动负荷",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-pe-track-ball",
+          "title": "田径与球类运动技能",
+          "level": "basic",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-pe-injury-health",
+          "title": "运动损伤预防与急救",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-pe-healthy-life",
+          "title": "健康生活方式与心理调适",
+          "level": "basic",
+          "targetPoints": 7
+        }
+      ]
+    },
+    {
+      "id": "jext-art",
+      "title": "艺术",
+      "officialSubject": "艺术",
+      "targetPoints": 44,
+      "minPoints": 40,
+      "maxPoints": 46,
+      "domains": [
+        "音乐基础",
+        "音乐欣赏",
+        "美术造型",
+        "美术鉴赏",
+        "创意实践"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 6,
+      "anchors": [
+        {
+          "id": "jext-art-music-theory",
+          "title": "音乐基础与识谱",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-art-music-appreciation",
+          "title": "中外音乐欣赏",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-art-visual-elements",
+          "title": "美术造型、色彩与构图",
+          "level": "basic",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-art-chinese-art",
+          "title": "中国画、书法与传统工艺",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-art-world-art",
+          "title": "世界美术与设计鉴赏",
+          "level": "advanced",
+          "targetPoints": 7
+        },
+        {
+          "id": "jext-art-creativity",
+          "title": "艺术表现与创意实践",
+          "level": "advanced",
+          "targetPoints": 7
+        }
+      ]
+    },
+    {
+      "id": "jext-labor",
+      "title": "劳动",
+      "officialSubject": "劳动",
+      "targetPoints": 32,
+      "minPoints": 28,
+      "maxPoints": 34,
+      "domains": [
+        "日常生活劳动",
+        "生产劳动",
+        "服务性劳动",
+        "劳动安全与职业体验"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 4,
+      "anchors": [
+        {
+          "id": "jext-labor-daily-cooking",
+          "title": "生活劳动与营养烹饪",
+          "level": "basic",
+          "targetPoints": 9
+        },
+        {
+          "id": "jext-labor-home-maintenance",
+          "title": "家居整理与常见工具使用",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-labor-planting-craft",
+          "title": "种植养护与手工制作",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-labor-service-career",
+          "title": "服务性劳动与职业体验",
+          "level": "basic",
+          "targetPoints": 7
+        }
+      ]
+    },
+    {
+      "id": "jext-practice",
+      "title": "综合实践",
+      "officialSubject": "综合实践活动",
+      "targetPoints": 32,
+      "minPoints": 28,
+      "maxPoints": 34,
+      "domains": [
+        "选题与方案",
+        "调研方法",
+        "实施与安全",
+        "成果展示与反思"
+      ],
+      "allowedGrades": [
+        "七年级",
+        "八年级",
+        "九年级"
+      ],
+      "anchorCount": 4,
+      "anchors": [
+        {
+          "id": "jext-practice-topic-design",
+          "title": "选题与方案设计",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-practice-research-methods",
+          "title": "访谈、问卷与信息搜集",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-practice-implementation",
+          "title": "实施、安全与团队协作",
+          "level": "basic",
+          "targetPoints": 8
+        },
+        {
+          "id": "jext-practice-presentation",
+          "title": "成果表达、展示与反思",
+          "level": "basic",
+          "targetPoints": 8
+        }
+      ]
+    }
+  ]
+}

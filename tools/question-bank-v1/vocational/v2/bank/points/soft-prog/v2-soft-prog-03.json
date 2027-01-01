@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-prog",
+  "courseTitle": "程序设计基础（Python）",
+  "pointId": "v2-soft-prog-03",
+  "topic": "顺序、分支与循环结构",
+  "chapterNo": 3,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-prog-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`total = 0`\n`for i in range(1, 5):`\n`    total += i`\n`print(total)`",
+      "options": [
+        {"id": "A", "text": "`6`"},
+        {"id": "B", "text": "`10`"},
+        {"id": "C", "text": "`15`"},
+        {"id": "D", "text": "`4`"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。`range(1, 5)` 生成的整数是 1、2、3、4（不包含上界 5），循环中依次累加：0+1=1、1+2=3、3+3=6、6+4=10，所以 `print(total)` 输出 10。A 误把范围当成 1 到 3，得到 1+2+3=6；C 误以为包含 5，得到 1+2+3+4+5=15；D 把循环次数 4 直接当成了累加结果。",
+      "tags": ["Python", "for循环", "range", "累加"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`x = 10`\n`while x > 0:`\n`    x -= 3`\n`print(x)`",
+      "options": [
+        {"id": "A", "text": "`-2`"},
+        {"id": "B", "text": "`1`"},
+        {"id": "C", "text": "`0`"},
+        {"id": "D", "text": "`-1`"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。`while` 每轮先判断条件再执行循环体：x 依次变为 7、4、1、-2。当 x 为 1 时仍满足 `1 > 0`，会再执行一次 `x -= 3` 得到 -2；此时 `-2 > 0` 不成立，循环结束，所以输出 -2。B 是第三轮结束时的值，此时条件仍为真，不能停止；C、D 对循环结束时机判断错误，每轮减 3 不会恰好停在 0 或 -1。",
+      "tags": ["Python", "while循环", "条件判断"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某程序本意是统计 1 到 18 之间能被 3 整除的整数，并跳过其中能被 5 整除的数，但现有代码对能被 5 整除的情况使用了 `break`。代码片段如下：\n`count = 0`\n`for n in range(1, 19):`\n`    if n % 3 != 0:`\n`        continue`\n`    if n % 5 == 0:`\n`        break`\n`    count += 1`\n`    print(n)`\n`print('count =', count)`\n请回答：\n（1）上述程序主要使用了哪两种程序结构？请分别指出它们在代码中的体现。\n（2）程序依次输出哪些数？最终 `count` 的值是多少？请写出判断过程。\n（3）若把第二个 `if` 中的 `break` 改为 `continue`，输出结果会有什么变化？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）主要使用了分支结构（`if` 条件判断）和循环结构（`for` 循环）；`range(1, 19)` 依次取 1 到 18。此外还有顺序结构，如 `count = 0`、`count += 1` 按书写顺序依次执行。\n（2）程序依次输出 3、6、9、12，最后输出 `count = 4`。判断过程：n 不能被 3 整除时执行 `continue`，跳过本轮；n=3、6、9、12 能被 3 整除且不能被 5 整除，`count` 依次加 1 并输出；n=15 能被 3 整除，同时也能被 5 整除，执行 `break` 立即结束循环，因此 18 不会再被处理，也不会输出。\n（3）把 `break` 改为 `continue` 后，n=15 只会被跳过而不会结束循环，循环继续处理 16、17、18；其中 18 能被 3 整除且不能被 5 整除，因此会额外输出 18，`count` 变为 5，最后输出 `count = 5`；原有的 3、6、9、12 输出不变。\n评分要点：第(1)问答出分支（`if`）与循环（`for`）得 1 分；第(2)问答出依次输出 3、6、9、12 且 `count` 为 4，并说明 15 触发 `break` 得 2 分；第(3)问答出额外输出 18、`count` 变为 5，并说明 `continue` 只跳过本轮得 2 分；能正确说明 `range(1, 19)` 不包含 19 等边界得 1 分。意思相近即可。",
+      "explanation": "本题考查顺序、分支与循环结构的配合，重点区分 `continue` 与 `break`。`continue` 只结束本轮循环，`break` 会结束整个循环；本题中 15 同时能被 3 和 5 整除，第一次遇到 `break` 即停止，后面的 18 被跳过。改成 `continue` 后 15 只被跳过，18 仍会参与统计。常见错误是误以为 `range(1, 19)` 包含 19，或混淆 `break` 与 `continue` 的作用范围。",
+      "tags": ["Python", "for循环", "if分支", "break", "continue"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 Python 的分支与循环结构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`if 0:` 后面的语句块会执行，因为整数 0 在 Python 中表示真。"},
+        {"id": "B", "text": "在 `for` 循环中，`break` 会立即结束当前循环；`continue` 则跳过本轮循环的剩余语句，进入下一轮循环。"},
+        {"id": "C", "text": "`while` 循环先判断条件，条件为真时才执行循环体；如果初始条件为假，循环体一次也不会执行。"},
+        {"id": "D", "text": "`for i in range(2, 9, 2):` 中 `i` 的取值依次为 2、4、6、9。"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：`break` 会立刻跳出当前循环，`continue` 只结束本轮、继续下一轮。C 正确：`while` 先判断后执行，初始条件为假时循环体不会执行。A 错误：Python 中 0、空字符串、空列表、`None` 等都会被当作假，`if 0:` 后面的语句块不会执行。D 错误：`range(2, 9, 2)` 从 2 开始、步长为 2，且不包含上界 9，取值依次为 2、4、6、8。",
+      "tags": ["Python", "分支", "循环", "break", "range"],
+      "source": "原创"
+    }
+  ]
+}

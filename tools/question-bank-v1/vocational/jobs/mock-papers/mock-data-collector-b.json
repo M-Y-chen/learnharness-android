@@ -1,0 +1,2079 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-data-collector-b",
+  "title": "数据采集工程师岗位笔试模拟卷（B卷）",
+  "jobId": "job-data-collector",
+  "jobTitle": "数据采集工程师",
+  "familyId": "fam-data",
+  "familyTitle": "数据与人工智能",
+  "directionId": "data",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "将下列句子组成一段语意连贯的文字，排序最恰当的一项是（　）。\n①一旦发现异常，员工要拍照并上传系统，同时通知班组长。\n②这套流程让隐患从发现到处置都有据可查。\n③巡检前，员工先领取当天的检查清单。\n④随后，他按清单逐项检查设备运行状况。\n⑤检查完成后，他还要在系统中确认本次巡检记录。",
+      "options": [
+        {
+          "id": "A",
+          "text": "③④①⑤②"
+        },
+        {
+          "id": "B",
+          "text": "③①④⑤②"
+        },
+        {
+          "id": "C",
+          "text": "④③①⑤②"
+        },
+        {
+          "id": "D",
+          "text": "③④⑤①②"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。③以“巡检前”领清单开头，④用“随后”承接“按清单逐项检查”，①“一旦发现异常”发生在检查过程中，⑤“检查完成后”承接检查结束并作记录确认，②“这套流程”总括说明意义，放在末尾。B 项把“发现异常”放在“按清单检查”之前，时序不合；C 项开头“按清单检查”缺少领清单的前提；D 项把“检查完成后确认记录”放在“发现异常”之前，逻辑顺序不当。",
+      "tags": [
+        "语句排序",
+        "时间顺序",
+        "指代词"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "某部门要告知全体员工下周五下午进行消防演练，要求各岗位提前安排好工作并按时参加。下列文种中最适合使用的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示"
+        },
+        {
+          "id": "B",
+          "text": "报告"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。通知适用于发布、传达要求下级机关或有关单位、人员执行或周知的事项；告知全体员工演练安排并提出参加要求，应使用通知。A 项“请示”用于向上级请求指示或批准；B 项“报告”用于向上级汇报工作、反映情况；D 项“会议纪要”用于记载会议主要情况和议定事项，均不符合此处“告知并布置事项”的用途。",
+      "tags": [
+        "应用文",
+        "文种",
+        "通知"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "某门店 3 月营业额为 48.6 万元，4 月营业额比 3 月增长 12.5%。4 月营业额约为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "53.5"
+        },
+        {
+          "id": "B",
+          "text": "54.7"
+        },
+        {
+          "id": "C",
+          "text": "55.8"
+        },
+        {
+          "id": "D",
+          "text": "57.2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。12.5% = 1/8，4 月营业额 = 48.6 × (1 + 1/8) = 48.6 + 6.075 = 54.675 ≈ 54.7（万元）。A 项 53.5 接近把 12.5% 误当作 10% 的结果（48.6 × 1.1 = 53.46）；C 项 55.8、D 项 57.2 均高于正确值，相当于把增长率误算为约 14.8% 和 17.7%，不符合题意。",
+      "tags": [
+        "百分数",
+        "估算",
+        "拆分"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "某采集任务需要向目标网站发送 36 000 次请求，单个请求平均耗时 0.5 秒，采用串行方式采集；目标网站允许的最大请求频率为每秒 2 次。按此速度匀速采集，完成该任务至少需要（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "180 分钟"
+        },
+        {
+          "id": "B",
+          "text": "240 分钟"
+        },
+        {
+          "id": "C",
+          "text": "300 分钟"
+        },
+        {
+          "id": "D",
+          "text": "360 分钟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。每个请求耗时 0.5 秒，串行请求频率为每秒 2 次，恰好不超过站点每秒 2 次的限制；总耗时 = 36 000 × 0.5 = 18 000 秒 = 300 分钟，即 5 小时。A 项 180 分钟对应每秒约 3.3 次请求，B 项 240 分钟对应每秒约 2.5 次请求，均超过站点限速；D 项 360 分钟慢于按限速所需时间，不是“至少需要”的时间。",
+      "tags": [
+        "数据采集工程师",
+        "限速计算",
+        "采集耗时"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "采集任务运行一段时间后，接口开始大量返回 403 状态码，并偶尔出现验证码页面，继续请求仍无法获取数据。下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提高并发并频繁更换请求头，强行突破限制"
+        },
+        {
+          "id": "B",
+          "text": "编写程序自动识别并破解验证码，继续采集"
+        },
+        {
+          "id": "C",
+          "text": "伪造已登录用户的身份信息，绕过访问控制"
+        },
+        {
+          "id": "D",
+          "text": "立即降低或暂停请求，核对是否超出站点规则与授权范围，向负责人报告并确认合规的获取方式，如使用站点开放接口或申请授权"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。403 表示访问被拒绝，叠加验证码通常说明请求被站点风控识别或已超出允许范围，应立刻降频或暂停，核对服务条款、robots 协议与授权范围，并向负责人报告，改用开放接口或申请授权等合规方式。A 项提高并发、伪造请求头会加剧对站点的冲击；B 项破解验证码属于绕过站点安全措施；C 项伪造身份绕过访问控制，均不符合合规采集要求。",
+      "tags": [
+        "数据采集工程师",
+        "反爬应对",
+        "合规处置"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "某商品列表共 200 页，采集程序已成功采集并入库前 120 页，在第 121 页时因网络异常退出。重新启动任务时，最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "读取已记录的断点，从第 121 页继续采集，并对已入库数据按唯一键做幂等更新，避免重复"
+        },
+        {
+          "id": "B",
+          "text": "不做记录，直接从第 1 页重新采集，且不去重"
+        },
+        {
+          "id": "C",
+          "text": "丢弃已采集的 120 页数据，全部重新开始"
+        },
+        {
+          "id": "D",
+          "text": "跳过剩余页面，直接结束任务并交付已采数据"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。任务中断后应依据记录的断点从第 121 页继续，已入库数据按唯一键幂等更新，既减少重复请求，又保证数据完整和不重复。B 项从第一页重采且不去重，会浪费请求并产生重复数据；C 项丢弃已完成数据，浪费资源且延长任务时间；D 项跳过剩余页面会导致数据不完整，未完成采集就交付。",
+      "tags": [
+        "数据采集工程师",
+        "断点续采",
+        "异常恢复"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "采集某需要登录才能访问的业务接口时，程序之前运行正常，某天开始持续返回 401，并伴随跳转到登录页的响应。最可能的原因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "目标网站更换了页面样式"
+        },
+        {
+          "id": "B",
+          "text": "登录凭证（如 Cookie 或 Token）已过期或未正确携带，程序未保持有效的授权会话"
+        },
+        {
+          "id": "C",
+          "text": "数据库字符集设置错误"
+        },
+        {
+          "id": "D",
+          "text": "本地磁盘空间不足"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。401 表示未认证或认证失效，结合响应跳转到登录页，说明会话凭证过期、被注销或请求未携带有效凭证，应检查凭证有效期与携带方式，并通过正常登录流程重新获取授权。A 项页面样式变化通常表现为解析失败或字段缺失，不会导致 401；C 项字符集问题影响文本显示；D 项磁盘空间不足影响本地写入，均与认证失败无直接关系。",
+      "tags": [
+        "数据采集工程师",
+        "HTTP认证",
+        "登录态失效"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "某采集任务每天凌晨 02:00 启动，需完成站点 A 的 8 个分类，每个分类 100 页，再完成站点 B 的 400 页；每页平均耗时 1.5 秒，串行采集。不考虑其他耗时，完成采集约需（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 分钟"
+        },
+        {
+          "id": "B",
+          "text": "25 分钟"
+        },
+        {
+          "id": "C",
+          "text": "30 分钟"
+        },
+        {
+          "id": "D",
+          "text": "40 分钟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。总页数 = 8 × 100 + 400 = 1 200 页，总耗时 = 1 200 × 1.5 = 1 800 秒 = 30 分钟。A、B 两项低估了页数或单页耗时；D 项高估了耗时。实际排期时还应预留重试、网络波动和失败补采时间，并确认串行频率是否满足站点限速要求。",
+      "tags": [
+        "数据采集工程师",
+        "采集耗时",
+        "任务估算"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "采集到的商品价格字段格式不统一，有“￥1,299.00”“1299”“1,299 元”等写法，而入库目标字段为数值型。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "保持原始字符串直接写入数值列，由数据库自动处理"
+        },
+        {
+          "id": "B",
+          "text": "把所有价格统一取整为整数，丢弃小数部分"
+        },
+        {
+          "id": "C",
+          "text": "只保留能直接转成数值的记录，其余记录直接删除且不记录"
+        },
+        {
+          "id": "D",
+          "text": "制定统一清洗规则，去除货币符号和千分位后解析为数值，保留两位小数，无法解析的记录进入异常表并告警核查"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。价格是数值型指标，应先按统一规则去除货币符号、千分位和单位，解析为数值并保留与业务相符的小数位，解析失败的记录单独存放并告警核查，保证可追溯。A 项把带符号字符串写入数值列会报错或产生错误结果；B 项取整会丢失小数，影响价格精度；C 项直接删除且不记录，会掩盖解析规则或页面结构问题。",
+      "tags": [
+        "数据采集工程师",
+        "数据清洗",
+        "价格字段"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "某订单表的同一订单号可能记录多条状态流水，现要按订单号去重并保留每个订单号的最后一条记录：\n`df = pd.DataFrame({'order_id': [101, 101, 102, 103], 'status': ['待支付', '已支付', '已支付', '已支付'], 'amount': [50, 50, 80, 60]})`\n`result = df.drop_duplicates(subset=['order_id'], keep='last')`\n执行后 `result` 的行数和 `amount` 列合计分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 行，金额合计 190`"
+        },
+        {
+          "id": "B",
+          "text": "`4 行，金额合计 240`"
+        },
+        {
+          "id": "C",
+          "text": "`2 行，金额合计 140`"
+        },
+        {
+          "id": "D",
+          "text": "`3 行，金额合计 240`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`drop_duplicates(subset=['order_id'], keep='last')` 只按订单号判断重复，并保留每个订单号最后出现的一条记录：两条 101 中保留第二条（已支付，50），102 和 103 各保留一条，所以共 3 行，金额合计为 50 + 80 + 60 = 190。B 没有去重，保留了全部 4 行，合计 50 + 50 + 80 + 60 = 240；C 相当于把重复的两条 101 都删掉，只剩 102、103 两行，合计 140；D 行数虽然正确，但合计时把被去掉的第一条 50 也加了进去。",
+      "tags": [
+        "Pandas",
+        "去重",
+        "drop_duplicates",
+        "数据清洗"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "prompt": "某门店销售表 `sales(dept, amount)` 中有 6 行数据：`('A', 100)`、`('A', 200)`、`('A', NULL)`、`('B', 150)`、`('B', 150)`、`('C', 90)`。执行下列查询后，结果中 A 部门的 `cnt` 与 `avg_amt` 分别是（　）。\n`SELECT dept, COUNT(*) AS cnt, AVG(amount) AS avg_amt FROM sales GROUP BY dept`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 和 150`"
+        },
+        {
+          "id": "B",
+          "text": "`3 和 100`"
+        },
+        {
+          "id": "C",
+          "text": "`2 和 150`"
+        },
+        {
+          "id": "D",
+          "text": "`2 和 100`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。A 部门共有 3 行记录，`COUNT(*)` 统计组内行数，包括 `amount` 为 NULL 的那一行，所以 `cnt` 为 3；`AVG(amount)` 会忽略 NULL，只对 100 和 200 求平均，得 (100 + 200) ÷ 2 = 150，所以 `avg_amt` 为 150。B 把 NULL 当作 0 参与平均，得到 (100 + 200 + 0) ÷ 3 = 100；C 和 D 的 `cnt` 为 2，是把 `COUNT(*)` 与 `COUNT(amount)` 混淆了，`COUNT(amount)` 才只统计非空值。",
+      "tags": [
+        "SQL",
+        "COUNT",
+        "AVG",
+        "NULL",
+        "分组聚合"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "某早期共享式以太网使用集线器连接多台主机，主机采用 CSMA/CD 机制发送数据。下列关于其发送过程的描述中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机发送前先监听信道，信道空闲时开始发送；发送过程中继续检测冲突，检测到冲突后停止发送并等待随机时间后重试"
+        },
+        {
+          "id": "B",
+          "text": "主机随时可以发送，即使信道上已有其他主机在发送，也不会产生冲突"
+        },
+        {
+          "id": "C",
+          "text": "主机检测到冲突后立即停止发送，并在固定时间后重试，不需要随机退避"
+        },
+        {
+          "id": "D",
+          "text": "CSMA/CD 依靠交换机端口隔离冲突域，因此集线器网络中不会发生冲突"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。共享式以太网中所有主机处于同一个冲突域，CSMA/CD 的工作过程可概括为“先听后发、边发边听、冲突停发、随机重发”：发送前监听信道，空闲时发送；发送期间检测冲突，一旦检测到冲突就停止发送、发出阻塞信号，并等待随机长度的退避时间后重试，A 正确。B 错误：共享信道上同时发送会产生冲突；C 错误：冲突后需要随机退避而不是固定时间重试，固定时间容易让多台主机再次同时发送；D 错误：集线器不隔离冲突域，交换机端口才隔离冲突域，且集线器网络中仍会发生冲突。",
+      "tags": [
+        "CSMA/CD",
+        "以太网",
+        "冲突域"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "执行下列 Pandas 代码后，`result.index.tolist()` 与 `result.loc['南京', 'avg']` 的值依次是（　）。\n`df = pd.DataFrame({'city': ['南京', '南京', '苏州', '苏州', '苏州', '无锡'], 'amount': [120, 80, 90, 60, 150, 70]})`\n`result = df.groupby('city')['amount'].agg(total='sum', avg='mean').sort_values('total', ascending=False)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`['苏州', '南京', '无锡']` 和 `70.0`"
+        },
+        {
+          "id": "B",
+          "text": "`['南京', '苏州', '无锡']` 和 `120.0`"
+        },
+        {
+          "id": "C",
+          "text": "`['苏州', '南京', '无锡']` 和 `100.0`"
+        },
+        {
+          "id": "D",
+          "text": "`['无锡', '南京', '苏州']` 和 `100.0`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。分组后各城市合计与均值分别为：苏州 90 + 60 + 150 = 300、均值 100；南京 120 + 80 = 200、均值 100；无锡 70、均值 70。按 `total` 降序排序后索引依次为 `['苏州', '南京', '无锡']`，南京的 `avg` 为 `(120 + 80) ÷ 2 = 100.0`。A 的均值 70 是无锡的均值；B 没有按合计降序排序，且 120 是南京的第一条记录而不是均值；D 的索引顺序相当于按合计升序排列。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "agg",
+        "排序"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-04",
+      "topic": "多表连接与子查询",
+      "prompt": "客户表 `customers` 中有 4 位客户：`C01`、`C02`、`C03`、`C04`；订单表 `orders` 中有 5 条订单，对应的客户编号依次为 `C01`、`C01`、`C02`、`C03`、`C05`，其中 `C05` 不在客户表中。执行下列查询后，返回的行数是（　）。\n`SELECT c.customer_id, o.order_id FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 行`"
+        },
+        {
+          "id": "B",
+          "text": "`4 行`"
+        },
+        {
+          "id": "C",
+          "text": "`5 行`"
+        },
+        {
+          "id": "D",
+          "text": "`6 行`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`LEFT JOIN` 会保留左表 `customers` 的全部 4 位客户，再去匹配订单：`C01` 匹配 2 条订单，产生 2 行；`C02`、`C03` 各匹配 1 条，各产生 1 行；`C04` 没有匹配订单，仍保留 1 行且右表列为 NULL。合计 2 + 1 + 1 + 1 = 5 行。订单 `C05` 在客户表中没有对应记录，左连接不会返回它。A 只算了有订单的 3 位客户；B 只算了客户数；D 是把 `C05` 的订单也保留下来，相当于两表全部保留的连接结果。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "多表连接"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某企业要把 192.168.10.0/24 划分成 4 个大小相等的子网，每个子网可用的主机地址数量相同。划分后每个子网的子网掩码和可用主机地址数分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "255.255.255.128，126"
+        },
+        {
+          "id": "B",
+          "text": "255.255.255.192，64"
+        },
+        {
+          "id": "C",
+          "text": "255.255.255.192，62"
+        },
+        {
+          "id": "D",
+          "text": "255.255.255.240，14"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。把 /24 划分成 4 个等长子网，需要从主机号中借 2 位作为子网号，前缀变为 /26，对应子网掩码 255.255.255.192。每个子网共有 2 的 6 次方即 64 个地址，扣除网络地址和广播地址后，可用主机地址为 62 个。A 的 /25 只能划分出 2 个子网；B 把 64 个地址全部当成可用主机地址，没有扣除网络地址和广播地址；D 的 /28 每个子网只有 14 个可用地址，不符合划分 4 个等长子网的要求。",
+      "tags": [
+        "子网划分",
+        "子网掩码",
+        "IPv4"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-05",
+      "topic": "数据可视化与图表表达",
+      "prompt": "某月各渠道订单量占比分别为：自有商城 45%、合作门店 30%、电话回访 15%、其他 10%。若用饼图展示，则“自有商城”对应的扇形圆心角约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "45°"
+        },
+        {
+          "id": "B",
+          "text": "90°"
+        },
+        {
+          "id": "C",
+          "text": "135°"
+        },
+        {
+          "id": "D",
+          "text": "162°"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。饼图用一个完整圆表示 100%，圆心角共 360°，某部分的圆心角 = 360° × 该部分占比。自有商城占 45%，圆心角为 360° × 45% = 162°。A 把百分比的数值直接当成了角度；B 对应 25% 的占比；C 对应 37.5% 的占比，均与 45% 不符。",
+      "tags": [
+        "Python",
+        "可视化",
+        "饼图",
+        "占比"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-05",
+      "topic": "数据增删改与事务",
+      "prompt": "某门店在一个事务中依次执行两条语句：① 把订单 2026001 的状态改为“已发货”；② 向发货流水表插入该订单的发货记录。语句①执行成功后，语句②因主键冲突失败，此时事务尚未提交。下列处理最符合事务特性的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只保留语句①的订单状态修改，发货流水缺失只是小问题，可以直接提交"
+        },
+        {
+          "id": "B",
+          "text": "语句①已经执行成功就不能撤销，应保持订单“已发货”状态并等待以后补录流水"
+        },
+        {
+          "id": "C",
+          "text": "先提交语句①，再单独重试语句②，把两条语句拆成两个独立事务处理"
+        },
+        {
+          "id": "D",
+          "text": "回滚整个事务，撤销语句①的状态修改，再排查语句②失败的原因后重新执行"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。两条语句属于同一个事务，事务具有原子性：要么全部成功提交，要么全部撤销，不能只生效一部分。语句②失败且事务尚未提交时，应回滚整个事务，撤销语句①已完成的状态修改，再排查失败原因后重新执行，避免出现“订单已发货却没有发货流水”的不一致状态。A 只保留一半结果，会破坏业务数据一致性；B 误解了“语句执行过”与“事务已提交”的区别，未提交的修改可以回滚；C 拆成两个事务后无法保证两条语句同成同败，同样会破坏一致性。",
+      "tags": [
+        "SQL",
+        "事务",
+        "原子性",
+        "ROLLBACK",
+        "一致性"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-05",
+      "topic": "传输层TCP与UDP",
+      "prompt": "TCP 建立连接采用三次握手。某次连接中，客户端选择的初始序号为 1000，服务端选择的初始序号为 5000，客户端发送的第一个 SYN 报文不携带数据。服务端回复的 SYN+ACK 报文中，确认号字段的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "5000"
+        },
+        {
+          "id": "B",
+          "text": "5001"
+        },
+        {
+          "id": "C",
+          "text": "1000"
+        },
+        {
+          "id": "D",
+          "text": "1001"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。SYN 报文虽然不携带数据，但要占用一个序号。客户端初始序号为 1000，服务端收到后应确认序号 1000 加 1，即确认号为 1001，表示已收到客户端的 SYN 并期待下一个字节序号为 1001。A 5000 是服务端自己的初始序号；B 5001 是客户端收到服务端 SYN+ACK 后应回复的确认号，不是服务端此时给出的确认号；C 1000 没有把 SYN 占用的一个序号计算在内。",
+      "tags": [
+        "TCP",
+        "三次握手",
+        "序号"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-06",
+      "topic": "数据分析流程与业务指标",
+      "prompt": "某网店 2026 年 3 月访客数为 25 000 人，其中完成支付的人数为 1 500 人。按“支付转化率 = 支付人数 ÷ 访客数 × 100%”计算，该月支付转化率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.6%"
+        },
+        {
+          "id": "B",
+          "text": "6%"
+        },
+        {
+          "id": "C",
+          "text": "6.7%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。支付转化率 = 1 500 ÷ 25 000 × 100% = 0.06 × 100% = 6%。A 和 D 都是小数点位置出错，A 得到 0.6%，D 得到 60%；C 用 100 ÷ 1 500 约等于 6.7%，把分子、分母的关系弄错了。",
+      "tags": [
+        "数据分析",
+        "业务指标",
+        "转化率"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-06",
+      "topic": "索引、分区与查询优化基础",
+      "prompt": "某订单表在 `order_date` 列上建有普通索引。下列关于 2026 年订单的查询中，最有利于利用该索引的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE EXTRACT(YEAR FROM order_date) = 2026`"
+        },
+        {
+          "id": "B",
+          "text": "`WHERE order_date >= DATE '2026-01-01' AND order_date < DATE '2027-01-01'`"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE order_date IS NOT NULL`"
+        },
+        {
+          "id": "D",
+          "text": "`WHERE order_date <> DATE '2026-06-18'`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 直接对索引列 `order_date` 写范围条件，数据库可以利用有序的索引定位 2026 年的起止范围，只扫描命中的那部分数据。A 对索引列使用了 `EXTRACT` 函数，普通索引通常难以直接按函数的计算结果做范围定位，容易退化为全表扫描（除非有对应的函数索引）；C 条件几乎会命中所有非空行，区分度很低；D 只排除了某一天，仍会返回表中绝大部分记录，索引带来的收益很小，优化器可能直接选择全表扫描。",
+      "tags": [
+        "SQL",
+        "索引",
+        "范围查询",
+        "WHERE"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-06",
+      "topic": "应用层协议与常见网络服务",
+      "prompt": "某新接入办公网的主机设置为自动获取 IP 地址，开机后通过 DHCP 获取配置。下列关于该过程的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机启动后首先以单播方式发送 DHCP Discover 报文，因为此时它已经知道 DHCP 服务器的地址"
+        },
+        {
+          "id": "B",
+          "text": "若主机与 DHCP 服务器不在同一网段，可由 DHCP 中继代理转发 DHCP 报文"
+        },
+        {
+          "id": "C",
+          "text": "DHCP 服务器只分配 IP 地址，不提供子网掩码和默认网关等参数"
+        },
+        {
+          "id": "D",
+          "text": "主机获得 IP 地址后该地址永久归其使用，不再需要续租"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。当主机与 DHCP 服务器位于不同网段时，可在网关或三层设备上配置 DHCP 中继，将 DHCP 报文转发给服务器，B 正确。A 错误：主机刚启动时没有 IP 地址，也不知道 DHCP 服务器地址，DHCP Discover 以广播方式发送；C 错误：DHCP 除 IP 地址外，还可以分配子网掩码、默认网关、DNS 服务器地址等参数；D 错误：DHCP 分配的地址通常有租约期限，客户端需要在租期到期前续租，并非永久占有。",
+      "tags": [
+        "DHCP",
+        "中继",
+        "租约"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "数据采集工程师在采集和使用数据时，下列做法符合合规与安全要求的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要数据在网页上公开，就可以随意采集、长期保存并转卖给第三方"
+        },
+        {
+          "id": "B",
+          "text": "采集个人信息应遵循合法、正当、必要和最小化原则，取得授权或具备其他合法依据，不超范围使用"
+        },
+        {
+          "id": "C",
+          "text": "不得通过破解验证码、伪造身份、绕过访问控制等方式获取非公开数据"
+        },
+        {
+          "id": "D",
+          "text": "对采集到的敏感数据应加密存储、按权限访问并保留操作日志"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 项个人信息采集应遵循合法、正当、必要和最小化原则，并具备授权或其他合法依据；C 项明确不得通过破解验证码、伪造身份、绕过访问控制获取非公开数据；D 项对敏感数据加密存储、按权限访问并保留审计日志，是基本安全措施。A 项错误，公开可访问不等于可以任意采集、长期保存或转卖，仍受服务条款、授权范围和个人信息保护要求约束。",
+      "tags": [
+        "数据采集工程师",
+        "数据合规",
+        "个人信息保护"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "为保障采集任务稳定运行，下列运维做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为采集任务配置成功率、响应时间、数据量异常等监控与告警"
+        },
+        {
+          "id": "B",
+          "text": "采集失败时无需记录日志，直接人工重跑即可"
+        },
+        {
+          "id": "C",
+          "text": "把采集账号和密码硬编码在脚本中，方便团队共享"
+        },
+        {
+          "id": "D",
+          "text": "记录断点与采集进度，支持失败后从断点续采，并对可重试异常做有限次数重试"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项通过成功率、响应时间和数据量异常监控，能及时发现限流、改版或中断；D 项记录断点、支持续采并做有限次重试，可提升任务恢复能力，避免无休止重试。B 项不记录日志便无法定位失败原因，人工重跑也容易重复劳动；C 项把账号密码硬编码在脚本中，存在泄露和越权风险，应使用受控的凭证管理方式。",
+      "tags": [
+        "数据采集工程师",
+        "任务运维",
+        "监控告警"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "某采集团队同时负责网页数据采集和设备运行数据采集。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "设备采集时，采样频率可以随意设置，越高越好，无需考虑设备能力与数据量"
+        },
+        {
+          "id": "B",
+          "text": "设备采集的数据不需要时间戳和校验，直接入库即可"
+        },
+        {
+          "id": "C",
+          "text": "设备数据采集应统一时间戳与单位，并校验数据完整性和合理性，如取值范围、异常跳变"
+        },
+        {
+          "id": "D",
+          "text": "网页解析规则应集中配置并做监控，页面改版导致解析失败时能及时发现和修复"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项设备数据需统一时间戳和单位，并通过取值区间、跳变等规则校验合理性，否则无法支撑后续分析；D 项解析规则集中配置并监控，可在页面改版时快速定位和修复。A 项采样频率过高会超出设备能力和存储、传输承受范围，应根据业务需求与设备条件合理设置；B 项缺少时间戳无法对齐时序，缺少校验则异常值会直接污染数据。",
+      "tags": [
+        "数据采集工程师",
+        "设备数据采集",
+        "解析规则"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-01",
+      "topic": "数据库与数据仓库基础",
+      "prompt": "关于数据库与数据仓库基础，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关系数据库中的表由行和列组成，主键用于唯一标识表中的一行记录"
+        },
+        {
+          "id": "B",
+          "text": "数据仓库通常按主题组织数据，并保留较长时间的历史数据供分析使用"
+        },
+        {
+          "id": "C",
+          "text": "在星型模型中，维度表主要存放可累加的度量值，事实表主要存放描述性属性"
+        },
+        {
+          "id": "D",
+          "text": "外键约束要求外键列的值不能重复，并且每一行都必须填写非空的外键值"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。关系数据库的表由行和列构成，主键唯一标识一行且不能为空，A 正确；数据仓库按主题组织、集成多源数据并保留较长的历史，B 正确。C 错误：星型模型中事实表存放度量值和维度外键，维度表存放描述性属性，选项把两者说反了；D 错误：外键用于维护引用完整性，其值可以重复，也允许为 NULL（除非另外声明非空），只要非空值能在被引用表中找到对应记录即可。",
+      "tags": [
+        "SQL",
+        "数据库",
+        "数据仓库",
+        "星型模型",
+        "外键"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-02",
+      "topic": "NumPy数组与向量化计算",
+      "prompt": "关于 NumPy 数组与向量化计算，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两个形状相同的数组相加时，对应位置的元素逐个相加"
+        },
+        {
+          "id": "B",
+          "text": "`np.mean(arr, axis=0)` 返回每一行的平均值，结果长度等于行数"
+        },
+        {
+          "id": "C",
+          "text": "对数组执行 `arr * 2` 会得到一个新数组，其中每个元素都乘以 2，不需要显式编写逐元素的 Python 循环"
+        },
+        {
+          "id": "D",
+          "text": "二维数组 `arr` 的 `arr.sum(axis=1)` 结果长度等于 `arr` 的行数"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。形状相同的数组做加法时按元素逐一相加，A 正确；`arr * 2` 是向量化的元素级运算，返回每个元素乘以 2 的新数组，C 正确；`arr.sum(axis=1)` 把每一行沿列方向聚合，结果长度等于行数，D 正确。B 错误：`axis=0` 是沿行方向把多行聚合，返回的是每一列的平均值，结果长度等于列数；若要对每一行求平均应使用 `axis=1`。",
+      "tags": [
+        "NumPy",
+        "向量化",
+        "axis",
+        "聚合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-02",
+      "topic": "物理层与传输介质",
+      "prompt": "关于物理层与传输介质，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物理层负责在传输介质上透明地传输比特流，并对接口的机械、电气、功能和规程特性作出规定"
+        },
+        {
+          "id": "B",
+          "text": "提高数据传输速率后，信号在介质中的衰减和外界噪声干扰就会完全消失"
+        },
+        {
+          "id": "C",
+          "text": "光纤不受电磁干扰影响、传输损耗低，适合作为楼宇之间的主干传输介质"
+        },
+        {
+          "id": "D",
+          "text": "无线信号在传播过程中可能受到墙体遮挡和多径效应影响，部署前应进行覆盖测试"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。物理层为数据传输提供物理连接，规定接口的机械、电气、功能和规程特性，并透明地传输比特流，A 正确；光纤以光信号传输，不受电磁干扰且损耗低，适合长距离主干，C 正确；无线信号易受墙体遮挡、反射和多径效应影响，部署无线网络前应做现场覆盖勘测，D 正确。B 错误：提高速率不能消除介质衰减和噪声，速率越高对信道质量的要求往往越高。",
+      "tags": [
+        "物理层",
+        "传输介质",
+        "光纤",
+        "无线信号"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "prompt": "关于 SQL 分组聚合与窗口函数，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`HAVING` 在分组之前对原始行进行筛选，因此可以替代 `WHERE` 过滤明细行"
+        },
+        {
+          "id": "B",
+          "text": "`COUNT(*)` 统计组内行数，包括含 NULL 的行；`COUNT(列名)` 不统计该列为 NULL 的行"
+        },
+        {
+          "id": "C",
+          "text": "`ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC)` 会为每个部门内部按薪资降序生成从 1 开始的连续序号"
+        },
+        {
+          "id": "D",
+          "text": "窗口函数与 `GROUP BY` 聚合一样，会把每个分组的多行合并为一行，结果行数一定等于分组数"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。`COUNT(*)` 统计组内所有行（包括含 NULL 的行），而 `COUNT(列名)` 只统计该列非 NULL 的行，B 正确；`ROW_NUMBER()` 按 `PARTITION BY dept` 在每个部门内部分区、按 `salary DESC` 降序编号，生成 1、2、3……的连续序号，C 正确。A 错误：`HAVING` 在分组之后对分组结果筛选，不能替代分组前对原始行筛选的 `WHERE`；D 错误：窗口函数不会把多行合并为一行，它在保留每一行明细的同时返回窗口计算结果，结果行数通常与原行数相同。",
+      "tags": [
+        "SQL",
+        "HAVING",
+        "COUNT",
+        "ROW_NUMBER",
+        "窗口函数"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "关于 Pandas 的分组聚合与透视，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.groupby('city')['amount'].mean()` 的结果一定还是一个与 `df` 行数相同的 Series"
+        },
+        {
+          "id": "B",
+          "text": "`agg()` 可以一次传入多个聚合函数，同时计算合计、均值、计数等指标"
+        },
+        {
+          "id": "C",
+          "text": "`pivot_table()` 可以通过 `aggfunc` 指定聚合函数，默认对数值列求均值"
+        },
+        {
+          "id": "D",
+          "text": "`df.groupby(['city', 'category'])['amount'].sum()` 会按城市和品类的组合分别汇总"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。`agg()` 支持一次传入多个聚合函数或“名称—函数”映射，可同时得到合计、均值、计数等结果，B 正确；`pivot_table()` 默认用均值对数值列聚合，可通过 `aggfunc` 改为求和、计数等，C 正确；按多个列分组时会按这些列取值的组合分别汇总，D 正确。A 错误：按城市分组求均值后，每个城市只对应一行结果，结果长度等于分组数而不是原表行数，通常会变短。",
+      "tags": [
+        "Pandas",
+        "agg",
+        "pivot_table",
+        "多列分组"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "某采集任务每天采集一次商品数据，原始表为 `raw_product(product_id, title, price, shop_id, crawl_date, crawl_time)`，同一商品每天可能有一条记录。请回答：\n(1) 为保证同一商品同一天不重复入库、且保留历史采集记录，应如何设计唯一键与写入方式？\n(2) 写出 SQL 思路：统计每个店铺在最新采集日期的最新商品数（同一商品只计一次）。\n(3) 若发现同一商品在同一 `crawl_date` 出现两条价格不同的记录，应如何排查和处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 设计：以“商品编号 + 采集日期”（`product_id, crawl_date`）作为唯一键，或建立对应的唯一索引；写入时采用幂等方式，如唯一键冲突时更新、按商品和日期先删后插，或使用 `MERGE` 等更新插入方式；同时按日期分区或保留历史记录，便于追溯价格变化；若同一商品一天多次采集，应明确只保留最新一次或按采集批次区分，并在唯一键中加入批次字段。\n(2) SQL 思路：先取各店铺的最新采集日期，再在最新日期内按商品编号去重，最后按店铺统计商品数。示例：`WITH latest AS (SELECT shop_id, MAX(crawl_date) AS max_date FROM raw_product GROUP BY shop_id), dedup AS (SELECT product_id, shop_id, crawl_date, price, ROW_NUMBER() OVER (PARTITION BY shop_id, product_id, crawl_date ORDER BY crawl_time DESC) AS rn FROM raw_product) SELECT d.shop_id, COUNT(DISTINCT d.product_id) AS product_cnt FROM dedup d JOIN latest l ON d.shop_id = l.shop_id AND d.crawl_date = l.max_date WHERE d.rn = 1 GROUP BY d.shop_id;` 若最新采集日期为全局统一日期，可直接用 `MAX(crawl_date)` 或参数日期过滤后按店铺统计去重商品数。\n(3) 排查与处理：先查两条记录的 `crawl_time`、来源页面、价格字段和采集批次，判断是同一商品当天正常调价后重复采集、页面解析错误、不同规格被误识别为同一商品，还是重复写入；若是重复采集，应按唯一键保留最新一条或按业务约定保留一条；若是解析错误，应修正解析规则并重采核验；处理时保留原始记录与处理日志，修正后重新计算统计结果并说明口径。\n评分要点：第(1)问唯一键设计 2 分、幂等写入与历史保留 2 分，共 4 分；第(2)问取最新日期 1 分、按商品去重 1 分、按店铺统计 1 分，共 3 分；第(3)问排查原因 2 分、处理与修正验证 1 分，共 3 分。合计 10 分，SQL 逻辑等价即可。",
+      "explanation": "命题意图：考查采集工程师的入库去重设计与 SQL 统计能力。要点是用“商品 + 日期”唯一键配合幂等写入，既防重又保留历史；统计最新商品数时要先定位最新日期再按商品去重；常见错误是把唯一键只设为商品编号导致无法保留历史，或直接按行计数造成同商品重复计数。",
+      "tags": [
+        "数据采集工程师",
+        "入库去重",
+        "SQL",
+        "数据质量"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "某业务负责人要求数据采集工程师“把某网站的用户手机号全部采集下来，用于电话营销”，并说明该网站需要登录才能查看用户信息，用户协议中明确禁止批量抓取和用于营销。请回答：\n(1) 这一要求存在哪些合规风险？工程师应如何回应？\n(2) 如果业务确实需要拓展客户，有哪些合规的替代做法（至少三点）？\n(3) 若发现团队此前已采集了部分用户手机号，应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 合规风险：该要求需要登录访问用户信息，且用户协议明确禁止批量抓取和用于营销，属于未经授权采集和使用个人信息，可能违反个人信息保护相关要求及网站协议；采集、存储、拨打营销电话还可能引发投诉、处罚和声誉风险。工程师应明确拒绝直接实现，向业务负责人说明协议限制和合规风险，并报告上级或数据安全、法务合规人员，建议评估合法替代方案；不得通过破解登录、绕过验证码或伪造身份等方式获取数据。\n(2) 合规替代做法（答出三点即可）：①使用企业自有渠道中已取得用户授权同意的客户数据，并明确营销用途和退订机制；②通过合法公开渠道或经授权的合作方获取线索，签订数据处理与保密协议；③与目标网站或数据提供方洽谈正式合作、购买授权数据或使用其开放接口；④通过自建活动、会员注册、内容运营等方式获取用户主动授权的联系方式；⑤先做匿名化或汇总层面的市场分析，不直接采集个人手机号。\n(3) 已采集数据的处理：立即停止继续采集和使用，封存相关数据并限制访问；向负责人和数据安全或合规人员报告，评估来源、数量、用途和泄露风险；按单位制度和法律要求删除或匿名化处理，保留处理记录；如涉及违规对外提供或泄露，应按应急预案处置并配合后续整改，复盘并完善采集审批和合规审查流程。\n评分要点：第(1)问指出未经授权采集和违反协议 1 分、说明法律与业务风险 1 分、明确拒绝并上报 2 分，共 4 分；第(2)问每答出一个合规替代做法得 1 分，最多 3 分；第(3)问停止采集封存 1 分、报告评估并按制度删除或匿名化 1 分、复盘整改 1 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查采集工程师面对明显违规需求时的合规判断、拒绝沟通和替代方案设计能力。要点是认识到“需登录 + 协议禁止 + 用于营销”已构成未经授权采集和使用个人信息，应明确拒绝并上报，同时帮助业务寻找授权数据或自有渠道；常见错误是认为“技术上能做到就可以做”，或只口头劝阻而不报告、不处理已有数据。",
+      "tags": [
+        "数据采集工程师",
+        "数据合规",
+        "拒绝不当需求",
+        "个人信息保护"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-collector-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-collector",
+      "topic": "岗位专项",
+      "prompt": "某采集团队维护的采集任务经常因页面改版、网络波动和站点限流而失败，目前主要依靠人工发现和手工重跑，效率较低。请回答：\n(1) 从技术角度提出至少三项提高采集稳定性的改进措施。\n(2) 从监控与流程角度提出至少三项改进措施。\n(3) 如何验证改进效果？至少给出两个指标及计算方式。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 技术措施（答出三项即可）：①解析规则集中配置并版本化，页面结构变化时便于快速定位和更新；②对网络超时、连接失败等偶发异常设置有限次数重试与退避，并区分可重试与不可重试错误；③实现断点续采与幂等去重，支持失败后从断点恢复；④设置请求限速、并发控制和错峰调度，遵守站点规则，降低触发限流概率；⑤优先使用开放接口或授权数据源，减少对页面结构的依赖；⑥增加请求日志和异常分类统计，便于定位失败原因。\n(2) 监控与流程（答出三项即可）：①建立采集成功率、解析失败率、数据量异常、4xx/5xx 比例、任务耗时等监控与告警；②明确失败分级、值班响应和升级流程，常见故障形成处理手册；③建立页面改版与站点规则变更的巡检和通知机制，及时调整采集规则；④定期复盘失败案例并跟踪改进项闭环；⑤对采集任务变更做测试与灰度发布。\n(3) 验证指标（答出两个即可）：①采集成功率 = 成功采集的页面（或任务）数 ÷ 计划采集数 × 100%，改进后应上升；②解析失败率 = 解析失败页面数 ÷ 采集页面数 × 100%，应下降；③数据完整率 = 实际入库有效记录数 ÷ 应采集记录数 × 100%，应上升；④人工介入次数（次/周）或平均恢复时长，应下降；⑤告警平均响应时间，应缩短。\n评分要点：第(1)问每答出一个合理技术措施得 1 分，最多 3 分；第(2)问每答出一个合理监控或流程措施得 1 分，最多 3 分；第(3)问每个指标名称 1 分、计算方式或判断方向 1 分，答出两个指标得 4 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查采集工程师对任务稳定性的系统改进能力，涵盖技术加固、监控流程和效果度量。要点是把改版、网络、限流三类失败分别对应到解析配置与监控、重试与断点、限速与开放接口，并用成功率和失败率等指标验证改进；常见错误是只提出“多加人工”或“失败就重跑”的被动做法，缺少可量化的验证指标。",
+      "tags": [
+        "数据采集工程师",
+        "稳定性改进",
+        "监控告警",
+        "效果度量"
+      ],
+      "source": "原创",
+      "jobId": "job-data-collector"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-01",
+      "topic": "数据库与数据仓库基础",
+      "prompt": "某零售企业计划建设销售分析数据仓库，数据来自门店收银系统、线上订单系统和会员系统。请回答：\n(1) 与面向日常交易处理的业务数据库相比，数据仓库的用途和数据特点有什么不同？（答出两点）\n(2) 数据仓库建设中的 ETL 分别指什么？各主要解决什么问题？\n(3) 按星型模型设计时，事实表和维度表分别适合存放什么数据？请以“销售”主题各举一例。\n(4) 若分析者需要按月份、门店、商品类别查看销售额，应分别使用哪些维度？\n(5) 数据仓库保留较多历史数据，这对同比、环比分析有什么好处？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 用途不同：业务数据库面向日常交易处理，支持高频的订单录入、修改和查询，强调事务的并发与一致性；数据仓库面向分析与决策，支持多维度、较大时间跨度的查询分析。数据特点不同：数据仓库通常按主题组织、集成多个来源、保存较长时间的历史数据，数据相对稳定、更新频率较低；业务数据库一般保存当前最新的业务数据，结构更偏向规范化。\n(2) ETL 指抽取（Extract）、转换（Transform）、加载（Load）。抽取是从门店收银、线上订单、会员等来源系统获取数据；转换是对数据进行清洗、去重、格式和单位统一、口径换算、汇总等处理；加载是把处理后的数据写入数据仓库。其作用是整合分散、异构、口径不一的数据，形成一致可信的分析数据。\n(3) 事实表主要存放业务过程的度量值和关联维度的外键，例如销售事实表可存订单号、日期、门店、商品以及销售额、销售数量等度量；维度表主要存放描述性属性，用于筛选、分组和钻取，例如门店维度可存门店编号、门店名称、所在区域、面积，日期维度可存年、月、季度等。\n(4) 需要月份维度（可归入日期维度）、门店维度、商品维度（商品类别可在商品维度中）。\n(5) 历史数据按相对统一的口径长期保存，便于将本期与上年同期、上一期进行同口径比较，支持同比、环比等趋势分析；也便于复盘历史经营情况、发现长期变化规律，为预测和决策提供依据。\n评分要点：第(1)问答出用途与数据特点各一点得 2 分；第(2)问写出抽取、转换、加载各得 0.5 分，作用说明 0.5 分，共 2 分；第(3)问事实表与维度表的区别及各自举例共 2 分；第(4)问答出日期、门店、商品三个维度得 1 分；第(5)问答出同口径比较与趋势或复盘得 1 分。意思相近即可。",
+      "explanation": "本题考查业务数据库与数据仓库的区别、ETL、星型模型以及历史数据的分析价值。业务数据库面向 OLTP，数据仓库面向 OLAP；ETL 负责从多源系统抽取数据、清洗转换并加载入库；星型模型中事实表存度量和外键，维度表存描述性属性；按月份、门店、商品类别分析销售额对应日期、门店、商品三类维度；保留历史数据是同比、环比和趋势分析的基础。常见错误是把事实表与维度表的职责记反，或把 ETL 的转换仅理解为格式转换而忽略清洗和口径统一。",
+      "tags": [
+        "SQL",
+        "数据仓库",
+        "ETL",
+        "星型模型",
+        "维度"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "某连锁门店 3 月的销售流水如下（单位：万元）：\n`df = pd.DataFrame({'city': ['南京', '南京', '苏州', '苏州', '苏州', '无锡'], 'category': ['水果', '蔬菜', '水果', '水果', '蔬菜', '水果'], 'amount': [12, 8, 9, 6, 15, 7]})`\n请回答：\n(1) 要按城市汇总销售额，写出 `groupby` 表达式，并给出各城市合计。\n(2) 要同时得到各城市的总销售额和订单笔数，应使用什么聚合方法？分别用什么聚合函数？\n(3) 要得到“城市为行、品类为列、值为销售额合计”的交叉表，应使用哪个函数？请写出南京、苏州、无锡在水果和蔬菜上的合计结果。\n(4) `groupby` 与 `pivot_table` 在结果形态和适用场景上主要有什么区别？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 表达式为 `df.groupby('city')['amount'].sum()`。各城市合计为：南京 12 + 8 = 20 万元，苏州 9 + 6 + 15 = 30 万元，无锡 7 万元。\n(2) 使用 `agg()` 一次指定多个聚合函数，例如 `df.groupby('city')['amount'].agg(total='sum', orders='count')`：`sum` 求总销售额，`count` 统计每组非空金额的笔数（本题金额均非空，等价于订单行数；若要统计包括空值在内的行数，可用 `size`）。结果为南京 2 笔、苏州 3 笔、无锡 1 笔。\n(3) 使用 `pivot_table()`，例如 `df.pivot_table(index='city', columns='category', values='amount', aggfunc='sum', fill_value=0)`。结果为：南京水果 12、蔬菜 8；苏州水果 9 + 6 = 15、蔬菜 15；无锡水果 7，蔬菜没有记录，按 `fill_value=0` 记为 0（若不填充则为缺失）。\n(4) `groupby` 侧重按一个或多个键对明细分组并汇总，结果通常每个分组一行，适合计算各类指标；`pivot_table` 侧重把两个分类维度分别放到行和列，重组成二维交叉表，便于从两个方向对比，内部同样做聚合（默认求均值），并可用 `aggfunc` 指定聚合函数、用 `fill_value` 处理缺失组合、用 `margins` 增加合计行列。`pivot_table` 也可以看作一种更强调行列布局的聚合工具，两者可按展示需求选用。\n评分要点：第(1)问表达式正确得 1 分、三个城市合计正确得 1 分，共 2 分；第(2)问答出 `agg` 与 `sum`、`count` 得 1 分，结果正确得 1 分，共 2 分；第(3)问答出 `pivot_table` 得 1 分，交叉结果正确得 1 分，共 2 分；第(4)问答出分组汇总与二维交叉表的区别、适用场景得 2 分。意思相近即可。",
+      "explanation": "本题考查 Pandas 的 `groupby` 聚合与 `pivot_table` 透视。按城市汇总用 `groupby('city')['amount'].sum()`；同时计算多个指标用 `agg()`；二维交叉汇总用 `pivot_table()` 并指定 `index`、`columns`、`values` 与 `aggfunc`。本题各城市数据为：南京 20（水果 12、蔬菜 8）、苏州 30（水果 15、蔬菜 15）、无锡 7（水果 7、无蔬菜记录）。常见错误是把 `count` 与 `size` 混用、忘记无锡没有蔬菜记录会产生缺失，以及把 `pivot_table` 与只做行列重排、不做聚合的透视操作混为一谈。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "agg",
+        "pivot_table",
+        "透视"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-06",
+      "topic": "应用层协议与常见网络服务",
+      "prompt": "某公司员工反映：在浏览器中输入公司内部网站的域名无法打开，但输入该网站服务器的 IP 地址可以正常访问，其他同事访问同一域名也正常。请结合域名解析和常见网络服务知识回答：\n(1) 该现象说明最可能是哪一项服务或哪个环节出现了问题？\n(2) 简述域名解析的基本过程，并说明递归查询与迭代查询的区别。\n(3) 写出两条合理的排查或解决措施。\n(4) 说明本机 hosts 文件与 DNS 解析的关系。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 输入 IP 地址可以访问说明服务器、网络连通性和 Web 服务基本正常；其他同事访问同一域名也正常，说明域名和权威解析记录没有问题，最可能是该员工本机的 DNS 配置、本机 DNS 缓存或 hosts 文件等环节出现问题。\n(2) 域名解析是把域名转换为 IP 地址的过程。主机先检查本机缓存（包括 hosts 文件和本地 DNS 缓存），若没有结果就向本地域名服务器发起查询；本地域名服务器若不能直接回答，会依次向根域名服务器、顶级域名服务器和权威域名服务器查询，最终获得域名对应的 IP 地址并返回给主机。递归查询是指查询请求方把任务交给被查询服务器，由被查询服务器负责得到最终结果；迭代查询通常指被查询服务器返回下一级服务器的地址，由请求方继续向下一级服务器查询。主机到本地域名服务器一般采用递归查询，本地域名服务器向根、顶级和权威域名服务器查询时一般采用迭代查询。\n(3) 可采取的措施：检查本机网络配置中的 DNS 服务器地址是否正确，必要时改为可用的 DNS 服务器；清除本机 DNS 缓存后重试；检查 hosts 文件中是否有错误或过期的域名记录并修正；确认本机防火墙或安全软件没有拦截 DNS 查询（UDP 53 端口）。写出其中两条即可。\n(4) hosts 文件是本地保存的“域名—IP 地址”静态映射表，解析时通常先于 DNS 查询被检查；如果 hosts 文件中有错误记录，可能导致域名被解析到错误地址，因此排查时应核对 hosts 文件。\n评分要点：第(1)问答出本机 DNS 配置、DNS 缓存或 hosts 等本机环节得 1 分；第(2)问答出域名解析的基本过程得 2 分，答出递归与迭代的区别得 1 分；第(3)问答出两条合理措施得 1 分；第(4)问答出 hosts 文件是本地域名映射、错误记录会影响解析得 1 分。意思相近即可。",
+      "explanation": "本题考查 DNS 域名解析及排障。现象是“IP 可达、域名不可达，且仅本机异常”，应优先检查本机 DNS 配置、缓存和 hosts 文件；域名解析通常先查本机缓存，再向本地域名服务器查询，本地域名服务器通过根、顶级和权威域名服务器获得结果。需要注意递归查询与迭代查询的区别：递归是“你帮我查到最终结果”，迭代是“告诉我下一步去问谁”。回答时应把排查范围限定在本机侧，避免直接判定服务器故障。",
+      "tags": [
+        "DNS",
+        "域名解析",
+        "递归查询",
+        "迭代查询",
+        "hosts"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-lang-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-lang-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-data-collector-07",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-data-collector-08",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-data-collector-09",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-data-collector-10",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-data-collector-11",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-data-collector-12",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-data-python-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-sql-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-net-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-data-python-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-sql-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-net-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-data-python-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-sql-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-net-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-data-python-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-sql-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-net-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-data-collector-16",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-data-collector-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-data-collector-18",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-data-sql-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-data-python-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-net-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-data-sql-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-data-python-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-data-collector-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 设计：以“商品编号 + 采集日期”（`product_id, crawl_date`）作为唯一键，或建立对应的唯一索引；写入时采用幂等方式，如唯一键冲突时更新、按商品和日期先删后插，或使用 `MERGE` 等更新插入方式；同时按日期分区或保留历史记录，便于追溯价格变化；若同一商品一天多次采集，应明确只保留最新一次或按采集批次区分，并在唯一键中加入批次字段。\n(2) SQL 思路：先取各店铺的最新采集日期，再在最新日期内按商品编号去重，最后按店铺统计商品数。示例：`WITH latest AS (SELECT shop_id, MAX(crawl_date) AS max_date FROM raw_product GROUP BY shop_id), dedup AS (SELECT product_id, shop_id, crawl_date, price, ROW_NUMBER() OVER (PARTITION BY shop_id, product_id, crawl_date ORDER BY crawl_time DESC) AS rn FROM raw_product) SELECT d.shop_id, COUNT(DISTINCT d.product_id) AS product_cnt FROM dedup d JOIN latest l ON d.shop_id = l.shop_id AND d.crawl_date = l.max_date WHERE d.rn = 1 GROUP BY d.shop_id;` 若最新采集日期为全局统一日期，可直接用 `MAX(crawl_date)` 或参数日期过滤后按店铺统计去重商品数。\n(3) 排查与处理：先查两条记录的 `crawl_time`、来源页面、价格字段和采集批次，判断是同一商品当天正常调价后重复采集、页面解析错误、不同规格被误识别为同一商品，还是重复写入；若是重复采集，应按唯一键保留最新一条或按业务约定保留一条；若是解析错误，应修正解析规则并重采核验；处理时保留原始记录与处理日志，修正后重新计算统计结果并说明口径。\n评分要点：第(1)问唯一键设计 2 分、幂等写入与历史保留 2 分，共 4 分；第(2)问取最新日期 1 分、按商品去重 1 分、按店铺统计 1 分，共 3 分；第(3)问排查原因 2 分、处理与修正验证 1 分，共 3 分。合计 10 分，SQL 逻辑等价即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-data-collector-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 合规风险：该要求需要登录访问用户信息，且用户协议明确禁止批量抓取和用于营销，属于未经授权采集和使用个人信息，可能违反个人信息保护相关要求及网站协议；采集、存储、拨打营销电话还可能引发投诉、处罚和声誉风险。工程师应明确拒绝直接实现，向业务负责人说明协议限制和合规风险，并报告上级或数据安全、法务合规人员，建议评估合法替代方案；不得通过破解登录、绕过验证码或伪造身份等方式获取数据。\n(2) 合规替代做法（答出三点即可）：①使用企业自有渠道中已取得用户授权同意的客户数据，并明确营销用途和退订机制；②通过合法公开渠道或经授权的合作方获取线索，签订数据处理与保密协议；③与目标网站或数据提供方洽谈正式合作、购买授权数据或使用其开放接口；④通过自建活动、会员注册、内容运营等方式获取用户主动授权的联系方式；⑤先做匿名化或汇总层面的市场分析，不直接采集个人手机号。\n(3) 已采集数据的处理：立即停止继续采集和使用，封存相关数据并限制访问；向负责人和数据安全或合规人员报告，评估来源、数量、用途和泄露风险；按单位制度和法律要求删除或匿名化处理，保留处理记录；如涉及违规对外提供或泄露，应按应急预案处置并配合后续整改，复盘并完善采集审批和合规审查流程。\n评分要点：第(1)问指出未经授权采集和违反协议 1 分、说明法律与业务风险 1 分、明确拒绝并上报 2 分，共 4 分；第(2)问每答出一个合规替代做法得 1 分，最多 3 分；第(3)问停止采集封存 1 分、报告评估并按制度删除或匿名化 1 分、复盘整改 1 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-data-collector-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 技术措施（答出三项即可）：①解析规则集中配置并版本化，页面结构变化时便于快速定位和更新；②对网络超时、连接失败等偶发异常设置有限次数重试与退避，并区分可重试与不可重试错误；③实现断点续采与幂等去重，支持失败后从断点恢复；④设置请求限速、并发控制和错峰调度，遵守站点规则，降低触发限流概率；⑤优先使用开放接口或授权数据源，减少对页面结构的依赖；⑥增加请求日志和异常分类统计，便于定位失败原因。\n(2) 监控与流程（答出三项即可）：①建立采集成功率、解析失败率、数据量异常、4xx/5xx 比例、任务耗时等监控与告警；②明确失败分级、值班响应和升级流程，常见故障形成处理手册；③建立页面改版与站点规则变更的巡检和通知机制，及时调整采集规则；④定期复盘失败案例并跟踪改进项闭环；⑤对采集任务变更做测试与灰度发布。\n(3) 验证指标（答出两个即可）：①采集成功率 = 成功采集的页面（或任务）数 ÷ 计划采集数 × 100%，改进后应上升；②解析失败率 = 解析失败页面数 ÷ 采集页面数 × 100%，应下降；③数据完整率 = 实际入库有效记录数 ÷ 应采集记录数 × 100%，应上升；④人工介入次数（次/周）或平均恢复时长，应下降；⑤告警平均响应时间，应缩短。\n评分要点：第(1)问每答出一个合理技术措施得 1 分，最多 3 分；第(2)问每答出一个合理监控或流程措施得 1 分，最多 3 分；第(3)问每个指标名称 1 分、计算方式或判断方向 1 分，答出两个指标得 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-data-sql-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 用途不同：业务数据库面向日常交易处理，支持高频的订单录入、修改和查询，强调事务的并发与一致性；数据仓库面向分析与决策，支持多维度、较大时间跨度的查询分析。数据特点不同：数据仓库通常按主题组织、集成多个来源、保存较长时间的历史数据，数据相对稳定、更新频率较低；业务数据库一般保存当前最新的业务数据，结构更偏向规范化。\n(2) ETL 指抽取（Extract）、转换（Transform）、加载（Load）。抽取是从门店收银、线上订单、会员等来源系统获取数据；转换是对数据进行清洗、去重、格式和单位统一、口径换算、汇总等处理；加载是把处理后的数据写入数据仓库。其作用是整合分散、异构、口径不一的数据，形成一致可信的分析数据。\n(3) 事实表主要存放业务过程的度量值和关联维度的外键，例如销售事实表可存订单号、日期、门店、商品以及销售额、销售数量等度量；维度表主要存放描述性属性，用于筛选、分组和钻取，例如门店维度可存门店编号、门店名称、所在区域、面积，日期维度可存年、月、季度等。\n(4) 需要月份维度（可归入日期维度）、门店维度、商品维度（商品类别可在商品维度中）。\n(5) 历史数据按相对统一的口径长期保存，便于将本期与上年同期、上一期进行同口径比较，支持同比、环比等趋势分析；也便于复盘历史经营情况、发现长期变化规律，为预测和决策提供依据。\n评分要点：第(1)问答出用途与数据特点各一点得 2 分；第(2)问写出抽取、转换、加载各得 0.5 分，作用说明 0.5 分，共 2 分；第(3)问事实表与维度表的区别及各自举例共 2 分；第(4)问答出日期、门店、商品三个维度得 1 分；第(5)问答出同口径比较与趋势或复盘得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-data-python-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 表达式为 `df.groupby('city')['amount'].sum()`。各城市合计为：南京 12 + 8 = 20 万元，苏州 9 + 6 + 15 = 30 万元，无锡 7 万元。\n(2) 使用 `agg()` 一次指定多个聚合函数，例如 `df.groupby('city')['amount'].agg(total='sum', orders='count')`：`sum` 求总销售额，`count` 统计每组非空金额的笔数（本题金额均非空，等价于订单行数；若要统计包括空值在内的行数，可用 `size`）。结果为南京 2 笔、苏州 3 笔、无锡 1 笔。\n(3) 使用 `pivot_table()`，例如 `df.pivot_table(index='city', columns='category', values='amount', aggfunc='sum', fill_value=0)`。结果为：南京水果 12、蔬菜 8；苏州水果 9 + 6 = 15、蔬菜 15；无锡水果 7，蔬菜没有记录，按 `fill_value=0` 记为 0（若不填充则为缺失）。\n(4) `groupby` 侧重按一个或多个键对明细分组并汇总，结果通常每个分组一行，适合计算各类指标；`pivot_table` 侧重把两个分类维度分别放到行和列，重组成二维交叉表，便于从两个方向对比，内部同样做聚合（默认求均值），并可用 `aggfunc` 指定聚合函数、用 `fill_value` 处理缺失组合、用 `margins` 增加合计行列。`pivot_table` 也可以看作一种更强调行列布局的聚合工具，两者可按展示需求选用。\n评分要点：第(1)问表达式正确得 1 分、三个城市合计正确得 1 分，共 2 分；第(2)问答出 `agg` 与 `sum`、`count` 得 1 分，结果正确得 1 分，共 2 分；第(3)问答出 `pivot_table` 得 1 分，交叉结果正确得 1 分，共 2 分；第(4)问答出分组汇总与二维交叉表的区别、适用场景得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-net-basic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 输入 IP 地址可以访问说明服务器、网络连通性和 Web 服务基本正常；其他同事访问同一域名也正常，说明域名和权威解析记录没有问题，最可能是该员工本机的 DNS 配置、本机 DNS 缓存或 hosts 文件等环节出现问题。\n(2) 域名解析是把域名转换为 IP 地址的过程。主机先检查本机缓存（包括 hosts 文件和本地 DNS 缓存），若没有结果就向本地域名服务器发起查询；本地域名服务器若不能直接回答，会依次向根域名服务器、顶级域名服务器和权威域名服务器查询，最终获得域名对应的 IP 地址并返回给主机。递归查询是指查询请求方把任务交给被查询服务器，由被查询服务器负责得到最终结果；迭代查询通常指被查询服务器返回下一级服务器的地址，由请求方继续向下一级服务器查询。主机到本地域名服务器一般采用递归查询，本地域名服务器向根、顶级和权威域名服务器查询时一般采用迭代查询。\n(3) 可采取的措施：检查本机网络配置中的 DNS 服务器地址是否正确，必要时改为可用的 DNS 服务器；清除本机 DNS 缓存后重试；检查 hosts 文件中是否有错误或过期的域名记录并修正；确认本机防火墙或安全软件没有拦截 DNS 查询（UDP 53 端口）。写出其中两条即可。\n(4) hosts 文件是本地保存的“域名—IP 地址”静态映射表，解析时通常先于 DNS 查询被检查；如果 hosts 文件中有错误记录，可能导致域名被解析到错误地址，因此排查时应核对 hosts 文件。\n评分要点：第(1)问答出本机 DNS 配置、DNS 缓存或 hosts 等本机环节得 1 分；第(2)问答出域名解析的基本过程得 2 分，答出递归与迭代的区别得 1 分；第(3)问答出两条合理措施得 1 分；第(4)问答出 hosts 文件是本地域名映射、错误记录会影响解析得 1 分。意思相近即可。"
+    }
+  ]
+}

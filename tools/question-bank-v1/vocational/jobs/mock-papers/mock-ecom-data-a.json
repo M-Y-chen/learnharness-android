@@ -1,0 +1,2062 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-ecom-data-a",
+  "title": "电商数据分析专员岗位笔试模拟卷（A卷）",
+  "jobId": "job-ecom-data",
+  "jobTitle": "电商数据分析专员",
+  "familyId": "fam-commerce",
+  "familyTitle": "商贸与电商",
+  "directionId": "ecom",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-ecom-data-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "在电商经营分析中，成交客户数÷访客数×100% 通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "复购率"
+        },
+        {
+          "id": "B",
+          "text": "点击率"
+        },
+        {
+          "id": "C",
+          "text": "退款率"
+        },
+        {
+          "id": "D",
+          "text": "成交转化率"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。成交转化率反映访客转化为成交客户的比例，常用“成交客户数÷访客数×100%”计算，是衡量流量质量和页面承接能力的重要指标；A 项复购率反映老客重复购买的比例，其分子分母与复购客户、老客等相关；B 项点击率是点击量÷曝光量；C 项退款率是退款订单或退款金额与对应成交的比值。",
+      "tags": [
+        "电商数据分析专员",
+        "电商指标",
+        "转化率"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-ecom-data-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "电商数据分析专员在搭建经营看板时，为避免不同部门对同一指标理解不一致，首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为每个指标写明口径定义，包括业务含义、计算公式、统计范围、时间口径、数据来源与更新频率"
+        },
+        {
+          "id": "B",
+          "text": "把所有指标都画在同一张图上，便于比较"
+        },
+        {
+          "id": "C",
+          "text": "只保留销售额一个指标，其他全部删除"
+        },
+        {
+          "id": "D",
+          "text": "让各部门按自己的理解使用同一指标"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。指标口径统一是经营分析可比、可信的前提，应明确业务含义、计算公式、统计范围、时间口径、数据来源和更新频率，并形成指标字典；B 项把所有指标堆在一张图上不利于阅读，也不能解决口径分歧；C 项只保留单一指标无法支撑经营判断；D 项各部门各自理解会导致同一指标出现不同结果。",
+      "tags": [
+        "电商数据分析专员",
+        "指标口径",
+        "经营看板"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-ecom-data-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "电商数据分析专员从订单系统导出明细时，发现部分订单状态为“已取消”或“已全额退款”，还存在少量测试订单。在统计当日支付金额时，最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "全部计入，不做任何区分"
+        },
+        {
+          "id": "B",
+          "text": "按指标口径剔除取消、全额退款及测试订单，保留清洗规则和影响记录，并与业务确认口径"
+        },
+        {
+          "id": "C",
+          "text": "随机删除几条记录，使合计数看起来正常"
+        },
+        {
+          "id": "D",
+          "text": "把负数金额全部改为 0 后直接汇总"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。统计支付金额前应按既定口径处理无效订单，如取消、全额退款和测试订单，并记录清洗规则与影响范围，保证结果可复现、可对账；A 项不区分订单状态会高估成交；C 项随机删除破坏数据完整性，无法复核；D 项把负数金额直接改为 0 会掩盖退款或冲销业务，导致口径失真。",
+      "tags": [
+        "电商数据分析专员",
+        "数据清洗",
+        "订单状态"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-ecom-data-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "电商数据分析专员要统计 6 月各渠道的支付金额，只统计状态为“已支付”的订单，并剔除测试订单。在 SQL 中，下列实现思路最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先按渠道分组，再在分组结果中直接删除不想要的渠道行"
+        },
+        {
+          "id": "B",
+          "text": "使用 `ORDER BY channel` 对渠道排序，并对支付金额求和"
+        },
+        {
+          "id": "C",
+          "text": "先用 `WHERE` 筛选已支付且非测试订单，再用 `GROUP BY channel` 分组、`SUM(pay_amount)` 汇总"
+        },
+        {
+          "id": "D",
+          "text": "使用 `LIMIT 10` 限制返回行数，即可得到各渠道的支付金额汇总"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。统计各渠道支付金额需要先筛选、再分组、后聚合：用 `WHERE` 在分组前过滤订单状态和测试订单，用 `GROUP BY channel` 按渠道分组，再用 `SUM(pay_amount)` 汇总支付金额。A 项错误，已支付和测试订单是订单行级条件，应在分组前筛选，分组后删除行不能替代条件过滤；B 项 `ORDER BY` 只对结果排序，不能实现分组汇总；D 项 `LIMIT` 只限制返回行数，与分组聚合无关。",
+      "tags": [
+        "电商数据分析专员",
+        "SQL",
+        "筛选与分组"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-ecom-data-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "电商数据分析专员制作周度经营看板时，关于首页指标卡和整体设计，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "指标越多越好，把几十个指标全部堆在首页"
+        },
+        {
+          "id": "B",
+          "text": "只放数字，不注明单位、统计周期和口径"
+        },
+        {
+          "id": "C",
+          "text": "用装饰图片替代趋势图，以提升美观度"
+        },
+        {
+          "id": "D",
+          "text": "首页突出核心指标（如支付金额、支付订单数、转化率、客单价、退款率），标明口径、统计周期和更新时间，并支持下钻查看"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。经营看板首页应服务于快速判断经营状况，突出核心指标并标明口径、统计周期和更新时间，同时支持按渠道、品类等维度下钻，既能看到结果也能定位原因；A 项指标堆砌会分散注意力，反而不利于决策；B 项缺少单位和口径的数字无法比较和解读；C 项装饰图片不能替代数据表达。",
+      "tags": [
+        "电商数据分析专员",
+        "经营看板",
+        "指标卡"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-ecom-data-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "电商数据分析专员要展示近 12 个月支付金额与退款金额的变化趋势，最合适的图表是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "折线图（两条折线分别表示支付金额和退款金额）"
+        },
+        {
+          "id": "B",
+          "text": "饼图"
+        },
+        {
+          "id": "C",
+          "text": "雷达图"
+        },
+        {
+          "id": "D",
+          "text": "散点图"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。折线图适合展示随时间变化的趋势，用两条折线可对比支付金额与退款金额的走势和差距；B 项饼图适合展示同一时点各组成部分的占比，不适合表达连续 12 个月的趋势；C 项雷达图适合多指标的综合对比，不用于时间序列；D 项散点图主要用于观察两个变量之间的相关关系，不能直观呈现时间趋势。",
+      "tags": [
+        "电商数据分析专员",
+        "折线图",
+        "可视化"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-01",
+      "topic": "选品与商品规划",
+      "prompt": "在网店的商品结构中，价格相对较低、受众较广，主要用于吸引新顾客进店并带动其他商品销售的商品，通常被称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "引流款"
+        },
+        {
+          "id": "B",
+          "text": "利润款"
+        },
+        {
+          "id": "C",
+          "text": "形象款"
+        },
+        {
+          "id": "D",
+          "text": "定制款"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。引流款的核心任务是吸引顾客进店、提升店铺访问和关联销售，通常价格相对亲民、受众较广。B 利润款主要承担贡献利润的任务，通常有较好的毛利空间；C 形象款更多用于展示品牌品质和形象，价格和定位往往较高；D 定制款强调按消费者个性化需求制作，与“吸引客流”的商品角色不是同一分类角度。",
+      "tags": [
+        "网店运营",
+        "选品",
+        "商品结构"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "prompt": "在经营分析指标体系中，下列指标通常属于反映最终经营结果的“结果指标”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "本月销售额"
+        },
+        {
+          "id": "B",
+          "text": "本月网站访问量"
+        },
+        {
+          "id": "C",
+          "text": "本月广告曝光次数"
+        },
+        {
+          "id": "D",
+          "text": "本月新增线索数"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。销售额是客户完成购买后形成的最终经营成果，属于结果指标（滞后指标）。B 的访问量、C 的广告曝光次数、D 的新增线索数都发生在交易之前，更多属于过程指标或先行指标，用来观察获客与转化的前端情况，本身不等于最终经营结果。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "结果指标"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-01",
+      "topic": "电子商务概念与模式",
+      "prompt": "关于电子商务，下列理解正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "电子商务是借助网络与信息技术开展商品交易、服务提供及相关经营活动的总称"
+        },
+        {
+          "id": "B",
+          "text": "电子商务只包括消费者之间的二手物品交换"
+        },
+        {
+          "id": "C",
+          "text": "电子商务必须依托实体门店才能完成交易"
+        },
+        {
+          "id": "D",
+          "text": "电子商务的交易双方只能通过现金完成支付"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。电子商务是借助网络和信息技术开展商品交易、服务提供及相关经营活动的总称，既包括企业之间的交易，也包括面向消费者的零售以及个人之间的交易等。B 把电子商务窄化为消费者之间的二手交换，排除了 B2B、B2C 等主要模式；C 错误，电子商务可以完全在线上完成交易，并非必须依托实体门店；D 错误，电子支付、在线结算等是电子商务常见的支付方式，交易双方并非只能用现金支付。",
+      "tags": [
+        "电子商务",
+        "概念",
+        "交易模式"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-02",
+      "topic": "商品上架与详情页",
+      "prompt": "网店商品标题中准确写入商品名称、规格、核心属性等关键词，主要是为了（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接提高商品售价"
+        },
+        {
+          "id": "B",
+          "text": "替代商品详情页的全部内容"
+        },
+        {
+          "id": "C",
+          "text": "帮助消费者识别商品，并便于消费者通过关键词搜索到该商品"
+        },
+        {
+          "id": "D",
+          "text": "保证商品一定成为热销爆款"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。商品标题是消费者识别商品和搜索商品的重要入口，准确写入商品名称、规格和核心属性，有利于消费者快速判断商品是否符合需求，也有利于商品被关键词检索到。A 错误：标题不能直接决定售价；B 错误：标题只能概括核心信息，容量、材质、使用方法、售后等仍需详情页说明，不能替代详情页；D 错误：成为热销商品受需求、价格、竞争、推广、服务等多种因素影响，标题规范不能保证一定成为爆款。",
+      "tags": [
+        "网店运营",
+        "商品上架",
+        "商品标题"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-02",
+      "topic": "数据清洗与异常值处理",
+      "prompt": "数据清洗时发现表中存在若干完全重复的记录，下列处理方式最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接保留所有重复记录，不做任何处理"
+        },
+        {
+          "id": "B",
+          "text": "不做核实，直接删除所有包含空值的行"
+        },
+        {
+          "id": "C",
+          "text": "核实重复原因后去重，只保留一条有效记录"
+        },
+        {
+          "id": "D",
+          "text": "把重复记录的数值相加后合并成一条记录"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。发现完全重复的记录时，应先核实是否由重复导出、重复录入等原因造成，确认后去重并只保留一条有效记录（必要时按业务保留最新或最完整的一条），同时记录处理规则。A 保留重复记录会让汇总结果被重复计算；B 与重复问题无关，而且缺失值不一定都要删除；D 把重复记录相加等于人为放大数值，会造成严重偏差。",
+      "tags": [
+        "数据分析",
+        "数据清洗",
+        "去重"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-02",
+      "topic": "电子商务平台与交易流程",
+      "prompt": "在采用担保交易的网络零售中，买家确认收货后，交易款项通常会（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即原路退回买家支付账户"
+        },
+        {
+          "id": "B",
+          "text": "转为平台自有资金，不再向卖家结算"
+        },
+        {
+          "id": "C",
+          "text": "在满足约定条件后结算给卖家"
+        },
+        {
+          "id": "D",
+          "text": "被平台无限期冻结，直到买家再次下单"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。在常见的担保交易安排中，买家付款后资金先由支付机构或平台按约定管理，待买家确认收货或满足约定的结算条件后，再结算给卖家。A 错误：确认收货是交易完成的确认环节，不是退款环节；B 错误：平台或支付机构承担的是交易保障和资金结算服务，不能将交易款项据为自有资金；D 错误：平台不会将已确认收货的货款无限期冻结，而是按规则进行结算。",
+      "tags": [
+        "电子商务",
+        "交易流程",
+        "担保交易"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "网店流量中，消费者在平台内输入关键词主动查找商品，商家未为此点击额外付费而获得的访问，通常属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "付费推广流量"
+        },
+        {
+          "id": "B",
+          "text": "自然搜索流量"
+        },
+        {
+          "id": "C",
+          "text": "私域流量"
+        },
+        {
+          "id": "D",
+          "text": "线下门店流量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。消费者通过输入关键词主动搜索并访问商品或店铺，商家没有为这次点击额外支付推广费用，属于自然搜索流量。A 付费推广流量是商家通过付费广告获得的曝光和点击；C 私域流量是企业通过自有社群、会员体系等可自主触达的用户资源；D 线下门店流量来自实体门店的到店顾客，不属于网店线上流量。",
+      "tags": [
+        "网店运营",
+        "店铺流量",
+        "自然搜索流量"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "prompt": "某 5 家门店某日的订单量从小到大依次为：5、7、8、12、20。这组数据的中位数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10.4"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。中位数是把数据从小到大排列后位于中间位置的数。这组数据共有 5 个数，已经从小到大排好，第 3 个数是 8，因此中位数为 8。A 的 6 不是这组数据的中间值；C 的 9 没有对应计算依据；D 的 10.4 是平均数，即 (5 + 7 + 8 + 12 + 20) ÷ 5 = 52 ÷ 5 = 10.4，注意不要把它当成中位数。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "中位数"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-03",
+      "topic": "电子支付与结算",
+      "prompt": "下列支付方式中，属于电子支付的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用现金在实体店收银台付款"
+        },
+        {
+          "id": "B",
+          "text": "通过手机支付应用扫描商户收款码完成付款"
+        },
+        {
+          "id": "C",
+          "text": "通过邮寄方式把现金寄给收款人"
+        },
+        {
+          "id": "D",
+          "text": "把现金交给送货上门的配送员"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。电子支付是以计算机、移动终端和网络等为支撑，通过数字化支付指令完成资金转移的支付方式，手机支付应用扫码付款属于典型的电子支付。A、C、D 分别使用现金在实体店付款、邮寄现金和货到付款时支付现金，都没有通过电子终端和网络传递支付指令，不属于电子支付。",
+      "tags": [
+        "电子商务",
+        "电子支付",
+        "支付方式"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-04",
+      "topic": "客服与售后",
+      "prompt": "下列做法中，符合网店客服基本服务规范的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对消费者的咨询长时间不回复，等有空时再统一处理"
+        },
+        {
+          "id": "B",
+          "text": "为提高成交率，向消费者承诺无法兑现的赠品和发货时间"
+        },
+        {
+          "id": "C",
+          "text": "与消费者发生分歧时使用讽刺、挖苦的语言"
+        },
+        {
+          "id": "D",
+          "text": "及时回应咨询，如实说明商品信息、价格、优惠条件和售后规则"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。网店客服应及时回应消费者咨询，如实说明商品信息、价格、优惠条件和售后规则，帮助消费者准确了解商品和服务，这是基本服务规范。A 错误：长时间不回复会降低消费者体验，可能导致客户流失和投诉；B 错误：承诺无法兑现的赠品和发货时间，会损害消费者信任并引发售后纠纷；C 错误：使用讽刺、挖苦语言违背服务礼仪，容易激化矛盾。",
+      "tags": [
+        "网店运营",
+        "客服",
+        "服务规范"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-04",
+      "topic": "图表选择与可视化规范",
+      "prompt": "要展示某班 40 名学生身高在 150—160、160—170、170—180、180—190 等区间的人数分布，最合适的图表是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "饼图"
+        },
+        {
+          "id": "B",
+          "text": "折线图"
+        },
+        {
+          "id": "C",
+          "text": "散点图"
+        },
+        {
+          "id": "D",
+          "text": "直方图"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。直方图用连续相邻的矩形表示各数值区间内数据的频数，适合展示连续型数据在不同区间上的人数分布。A 的饼图用于展示各类别占整体的比例；B 的折线图主要用于展示指标随时间变化的趋势；C 的散点图用于观察两个变量之间的对应关系，三者都不能直观呈现身高区间的人数分布。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "直方图",
+        "图表选择"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-04",
+      "topic": "电子商务物流",
+      "prompt": "在电子商务物流中，把包裹从配送站点送到消费者指定收货地址的末端环节，通常被称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "干线运输"
+        },
+        {
+          "id": "B",
+          "text": "仓储保管"
+        },
+        {
+          "id": "C",
+          "text": "流通加工"
+        },
+        {
+          "id": "D",
+          "text": "末端配送（最后一公里）"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。末端配送是指包裹到达配送站点后，由配送人员送到消费者收货地址的“最后一公里”环节，直接面向消费者，是影响配送体验的重要环节。A 干线运输指城市之间或区域之间的长途运输；B 仓储保管是对商品进行储存和保管；C 流通加工是在流通过程中对商品进行分装、贴标、组合等加工活动，三者都不是指从站点到消费者的末端配送。",
+      "tags": [
+        "电子商务",
+        "电子商务物流",
+        "末端配送"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-data-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "电商数据分析专员在统一经营指标口径时，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "同一指标只要名称相同，不同部门的计算口径一定相同，无需说明"
+        },
+        {
+          "id": "B",
+          "text": "应明确指标的业务含义、计算公式、统计范围（如是否含取消或退款订单）、时间口径、数据来源和更新频率"
+        },
+        {
+          "id": "C",
+          "text": "当销售、财务、运营对同一指标的口径不一致时，应组织确认统一口径并保留差异说明，不得直接混用"
+        },
+        {
+          "id": "D",
+          "text": "指标口径变更时应记录变更内容、生效时间和影响范围，并在报表或看板中标注"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。指标口径统一需要写清业务含义、公式、统计范围、时间口径、数据来源和更新频率，形成指标字典；跨部门口径不一致时应组织确认，保留差异说明，不能把不同口径的数字混用；口径变更要记录内容、生效时间和影响范围并在看板标注，保证历史数据可比；A 项错误，名称相同并不代表口径相同，例如销售额可能分别按下单、支付或确认收货统计。",
+      "tags": [
+        "电商数据分析专员",
+        "指标口径",
+        "数据治理"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-data-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "某网店开展了一场为期 3 天的满减促销活动，电商数据分析专员进行活动复盘。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "设定活动前基线（如活动前 7 天日均、去年同期），比较活动期与基线的支付金额、订单数、转化率、客单价、退款率等"
+        },
+        {
+          "id": "B",
+          "text": "活动期支付金额增长 30%，即可认定全部增长都来自活动，无需考虑其他因素"
+        },
+        {
+          "id": "C",
+          "text": "只看活动期成交总额，不分析利润、优惠成本和退款"
+        },
+        {
+          "id": "D",
+          "text": "对活动期与对比期的流量来源、促销力度、库存和竞争环境等差异进行说明，必要时做同口径或分渠道对比，并给出可执行的运营建议"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。活动复盘应先设定合理基线，比较活动期与基线在支付金额、订单数、转化率、客单价、退款率等指标上的变化；同时说明流量来源、促销力度、库存和竞争环境等差异，必要时做同口径或分渠道对比，并落到可执行建议；B 项把全部增长归因于活动，忽视自然增长、季节因素和其他营销活动，结论不可靠；C 项只看成交额不看利润、优惠成本和退款，可能把赔本促销误判为成功。",
+      "tags": [
+        "电商数据分析专员",
+        "活动复盘",
+        "基线对比"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-data-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "电商数据分析专员在日常取数、分析与共享中，下列做法符合数据合规要求的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为了方便，把包含用户姓名、手机号、收货地址的明细数据发到个人群或外部合作方"
+        },
+        {
+          "id": "B",
+          "text": "只要去掉用户姓名，手机号和详细地址就可以随意公开"
+        },
+        {
+          "id": "C",
+          "text": "分析用户行为与交易数据时，遵循最小必要原则，优先使用脱敏、聚合数据，不导出与需求无关的个人信息"
+        },
+        {
+          "id": "D",
+          "text": "按权限访问数据，导出和共享需履行审批与登记，对外提供须符合约定和合规审查，并做好留痕"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。用户明细属于敏感数据，分析工作应遵循最小必要原则，优先使用脱敏、聚合数据，按权限访问，导出和共享履行审批登记，对外提供须经合规审查并留痕；A 项把含姓名、手机号、地址的明细发到个人群或外部合作方，极易造成信息泄露；B 项去除姓名后，手机号和详细地址仍可识别特定个人，不能视为安全。",
+      "tags": [
+        "电商数据分析专员",
+        "数据合规",
+        "个人信息保护"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-01",
+      "topic": "选品与商品规划",
+      "prompt": "关于网店选品与商品规划，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "选品不仅要看市场需求，还要评估供应稳定性、利润空间、售后风险和合规要求"
+        },
+        {
+          "id": "B",
+          "text": "合理的商品结构通常包括引流款、利润款和形象款等，不同角色承担不同的经营任务"
+        },
+        {
+          "id": "C",
+          "text": "只要某类商品近期热度高，就应立即大批量采购，不必考虑供应能力和资金状况"
+        },
+        {
+          "id": "D",
+          "text": "商品定价越高，利润一定越高，因此选品应只追求高售价"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。选品是综合判断，既要看市场需求，也要看供应稳定性、利润空间、售后风险和合规要求，A 正确；合理的商品结构通常由引流款、利润款、形象款等共同组成，各自承担吸引客流、贡献利润、塑造形象等不同任务，B 正确。C 错误：热度高不等于一定能卖好，大批量采购不考虑供应、资金和库存风险，容易造成积压和亏损；D 错误：利润等于售价减去成本费用，高售价可能带来销量下降、竞争加剧或退货增加，利润未必更高，选品不能只追求高售价。",
+      "tags": [
+        "网店运营",
+        "选品",
+        "商品规划",
+        "商品结构"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-01",
+      "topic": "电子商务概念与模式",
+      "prompt": "关于电子商务模式，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "B2B 交易的买卖双方通常均为企业或其他组织，单笔交易金额往往较大，决策周期相对较长"
+        },
+        {
+          "id": "B",
+          "text": "O2O 模式强调线上与线下的结合，线上可用于获取信息、下单支付或预约，线下用于消费体验或服务履约"
+        },
+        {
+          "id": "C",
+          "text": "C2C 模式下，平台一定拥有商品所有权，并承担全部库存积压风险"
+        },
+        {
+          "id": "D",
+          "text": "B2C 模式只能销售实物商品，不能销售数字内容或在线服务"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。B2B 面向企业客户，通常批量较大、金额较高、决策链较长，A 正确；O2O 把线上信息、支付或预约与线下体验、履约结合起来，B 正确。C 错误：C2C 平台一般提供信息展示、交易撮合和规则保障，不当然拥有商品所有权，也不必然承担卖家的全部库存风险；D 错误：B2C 不仅可以销售实物商品，也可以销售数字内容、会员服务、在线课程等服务类商品。",
+      "tags": [
+        "电子商务",
+        "模式辨析",
+        "B2B",
+        "O2O"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-02",
+      "topic": "数据清洗与异常值处理",
+      "prompt": "关于数据清洗与异常值处理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "缺失值处理需要结合业务含义：关键字段缺失且无法补齐的记录可考虑剔除，非关键字段缺失可考虑填补或单独标注"
+        },
+        {
+          "id": "B",
+          "text": "只要某个数值与其余数据差异较大，就应当立即删除，不需要核实原因"
+        },
+        {
+          "id": "C",
+          "text": "异常值可能是录入错误，也可能是真实的特殊业务事件（如大额团购），应核实后再决定修正、保留或单独分析"
+        },
+        {
+          "id": "D",
+          "text": "对同一字段统一单位、去除多余文字并转换为合适的数据类型，属于数据清洗的常见内容"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。缺失值是否删除或填补要结合字段重要程度、缺失比例和业务含义判断，A 正确；异常值既可能是错误，也可能是真实的特殊业务，应先核实再决定处理方式，C 正确；统一单位、清理多余文字并转换成数值或日期等类型，是数据清洗的基本工作，D 正确。B 错误：差异大不等于错误，直接删除可能丢掉真实的重要业务信息，正确做法是先核实原因。",
+      "tags": [
+        "数据分析",
+        "数据清洗",
+        "缺失值",
+        "异常值"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "关于店铺流量与推广，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "付费推广投入越多，店铺的自然流量和成交额就一定越高"
+        },
+        {
+          "id": "B",
+          "text": "店铺流量可按来源分为自然搜索、付费推广、内容与社交、直接访问等，不同来源的转化特征可能不同"
+        },
+        {
+          "id": "C",
+          "text": "评估推广效果应结合流量规模、转化率、客单价、投入产出比等指标，而不是只看点击量"
+        },
+        {
+          "id": "D",
+          "text": "为提高点击率，推广图片和标题可以夸大商品功效或隐瞒使用限制"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。店铺流量可以按来源划分为自然搜索、付费推广、内容与社交、直接访问等，不同来源的用户意图和转化特征往往不同，B 正确；评估推广效果应综合流量规模、转化率、客单价和投入产出比等指标，不能只看点击量，C 正确。A 错误：付费推广投入与成交额并非简单的正比关系，若人群不精准、页面承接差或商品竞争力不足，增加投入未必带来成交增长，甚至可能亏损；D 错误：夸大功效、隐瞒使用限制可能误导消费者，构成虚假或引人误解的宣传，属于违规行为。",
+      "tags": [
+        "网店运营",
+        "流量来源",
+        "推广评估",
+        "广告合规"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-03",
+      "topic": "电子支付与结算",
+      "prompt": "关于电子支付与结算，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要消费者使用过某支付服务，支付机构就可以不受限制地查看和使用其全部交易数据"
+        },
+        {
+          "id": "B",
+          "text": "电子支付通常以电子终端和网络为载体，通过数字化指令完成支付信息的传递与确认"
+        },
+        {
+          "id": "C",
+          "text": "选择支付方式时，应综合考虑安全性、便捷性、手续费、到账时间和售后处理等因素"
+        },
+        {
+          "id": "D",
+          "text": "电子支付由系统自动完成，因此结算完成后无需核对订单金额与到账金额"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。电子支付以电子终端和网络为载体，通过数字化指令传递和确认支付信息，B 正确；选择支付方式应综合权衡安全、便捷、费用、到账时间和售后处理等因素，C 正确。A 错误：支付机构处理交易数据应遵循合法、正当、必要等原则，不能因为消费者使用过服务就无限度查看和使用其全部数据；D 错误：系统自动处理仍可能出现订单与支付金额不一致、重复扣款或结算差错，商户和消费者都应核对订单金额与到账金额，发现问题及时处理。",
+      "tags": [
+        "电子商务",
+        "电子支付",
+        "结算",
+        "数据合规"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-data-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "某电商公司准备为新店搭建一套日常经营数据看板，供运营负责人每天查看。作为电商数据分析专员，请回答：\n(1) 搭建看板前需要与业务方确认哪些关键内容？（至少写出 6 点，6 分）\n(2) 看板应包含哪些核心指标，页面如何组织？（至少写出 2 点，4 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 使用对象与决策场景，明确谁来看、要回答哪些经营问题；② 核心指标及其口径定义，包括业务含义、计算公式、统计范围和时间口径；③ 统计周期与刷新频率，如日报 T+1 或实时更新；④ 数据来源与数据质量校验方式，明确取数系统和核对规则；⑤ 查看终端与展示形式，如电脑或手机端、指标卡和图表类型；⑥ 访问权限、异常数据处理方式、责任人和后续维护安排。\n(2) ① 核心指标：支付金额、支付订单数、访客数、支付转化率、客单价、退款率，以及目标达成情况，按结果指标与过程指标组织；② 页面组织：首页上层放核心指标卡和目标达成，中层放趋势图与结构分析（渠道、品类、商品），下层放下钻明细和异常提示，并标注口径、统计周期、更新时间与数据来源。\n评分要点：第(1)问每写出 1 个合理确认内容得 1 分，最多得 6 分，需覆盖对象场景、指标口径、周期刷新、数据来源、展示形式和权限维护；第(2)问写出合理核心指标组合得 2 分，写出合理页面组织方式得 2 分，共 4 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查电商数据分析专员从需求确认到看板设计的能力。看板不是指标堆砌，而是围绕使用者的决策场景组织“结果指标—过程指标—趋势与结构—下钻明细”，并把口径、刷新时间、数据来源和权限说清楚。常见错误是未确认需求就先选图表，或只看支付金额而忽略订单数、转化率、客单价、退款率等过程与质量指标。",
+      "tags": [
+        "电商数据分析专员",
+        "经营看板",
+        "需求确认"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-data-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "某网店在 6 月开展为期 3 天的促销活动，相关数据如下：\n- 活动前 7 天：日均访客 8 000 人，日均支付订单 320 单，日均支付金额 28 800 元；\n- 活动 3 天：累计访客 30 000 人，累计支付订单 1 800 单，累计支付金额 180 000 元，累计退款金额 12 000 元，活动投放费用 15 000 元。\n请回答（结果保留一位小数）：\n(1) 分别计算活动前日均客单价和活动期客单价，并计算活动期客单价的提升幅度。（4 分）\n(2) 计算活动期日均支付金额相对活动前日均支付金额的增幅。（3 分）\n(3) 计算活动期净支付金额以及投放费用对应的 ROI（ROI＝净支付金额÷投放费用）。（3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 活动前日均客单价＝28 800÷320＝90.0（元）；活动期客单价＝180 000÷1 800＝100.0（元）；客单价提升幅度＝（100－90）÷90×100%≈11.1%。\n(2) 活动期日均支付金额＝180 000÷3＝60 000（元）；增幅＝（60 000－28 800）÷28 800×100%≈108.3%。\n(3) 净支付金额＝180 000－12 000＝168 000（元）；ROI＝168 000÷15 000＝11.2。\n评分要点：第(1)问活动前客单价 90.0 元、活动期客单价 100.0 元各 1 分，提升幅度列式正确得 1 分、结果约 11.1% 得 1 分，共 4 分；第(2)问日均支付金额 60 000 元得 1 分，列式正确得 1 分、结果约 108.3% 得 1 分，共 3 分；第(3)问净支付金额 168 000 元得 1 分，ROI 列式正确得 1 分、结果 11.2 得 1 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查电商数据分析专员对活动数据的核算与效果比较能力。客单价用支付金额除以支付订单数，活动期与活动前要统一到“日均”再比较，净支付金额需扣除退款，ROI 以净支付金额为分子。常见错误是把活动 3 天累计金额直接与活动前日均比较，导致增幅被放大；或用含退款的支付金额计算 ROI，高估投放效果。",
+      "tags": [
+        "电商数据分析专员",
+        "活动复盘",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-data-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-data",
+      "topic": "岗位专项",
+      "prompt": "某网店运营负责人反映：上周支付金额环比下降 22%，但访客数基本持平。作为电商数据分析专员，请回答：\n(1) 你会如何拆解和排查原因？（至少写出 6 点，6 分）\n(2) 若发现主要是某主推商品差评增多导致转化率下降，你会向运营提出哪些建议？（至少写出 2 点，4 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 先核对数据口径与完整性，排除统计周期、数据延迟、埋点或订单状态变化；② 按“支付金额＝访客数×转化率×客单价”拆解，判断主要下降环节；③ 按渠道或流量来源、终端、新老客、商品、时间等维度细分；④ 检查转化率相关因素，如商品价格、库存、详情页、评价与差评、客服、活动节奏和竞品情况；⑤ 检查客单价相关因素，如件单价、连带购买、优惠力度和商品结构；⑥ 检查退款、取消订单和履约异常，定位到具体商品与时间点，形成结论并与运营核实。\n(2) ① 处理差评与售后：核实差评内容，及时联系顾客解决合理诉求，做好退换货和补偿，回复评价并记录问题；② 推动商品与页面改进：针对差评反映的质量、描述不符、物流等问题，协同商品、品控、物流改进，优化详情页说明，管理顾客预期；③ 调整运营策略：对受影响商品调整推广投放和活动资源，补充真实体验内容，设置评价与转化率监控预警，持续跟踪改进效果。\n评分要点：第(1)问每写出 1 个合理排查要点得 1 分，最多得 6 分，需体现先查数据可信度、再做指标拆解和维度细分、最后定位具体原因；第(2)问每写出 1 个合理建议得 2 分，最多得 4 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查电商数据分析专员对经营异常的结构化归因能力，以及从数据结论转化为运营建议的能力。访客持平而支付金额下降，通常要重点看转化率和客单价；在发现差评影响转化后，建议应覆盖售后处理、商品与页面改进、运营策略调整三个层面。常见错误是未排除数据问题就直接下结论，或建议只停留在“加强推广”“多做活动”，没有针对差评和转化率下降的原因。",
+      "tags": [
+        "电商数据分析专员",
+        "异常归因",
+        "运营建议"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-data"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-01",
+      "topic": "选品与商品规划",
+      "prompt": "某网店主营办公文具，计划新增一款便携折叠台灯。运营人员收集到以下信息：目标顾客以学生和居家办公人群为主；同类商品竞争较激烈，主流价格集中在 40～80 元；该款台灯进货价为 35 元，预计售价为 69 元；供应商起订量为 500 件，补货周期约 15 天；商品需电池供电，运输中破损率约 2%。请回答：（1）从选品角度分析该商品的主要机会与风险；（2）提出两条控制风险的建议；（3）若要判断是否引入，还应补充收集哪些信息（至少两项）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）机会：目标顾客较明确，学生和居家办公人群存在桌面照明需求；预计售价 69 元处于同类主流价格带 40～80 元附近，有一定市场接受基础；进价 35 元、售价 69 元，表面毛利空间约 34 元（尚未扣除平台佣金、物流、推广等费用），具备一定盈利可能。风险：同类竞争激烈，若产品卖点不突出，容易陷入价格战；起订量 500 件、补货周期约 15 天，若销量不及预期，可能造成库存积压和资金占用；需电池供电且运输破损率约 2%，可能增加包装、补发和售后成本；售价相对进价较高，需要足够卖点支撑，否则消费者可能转向更低价替代品。（2）控制风险建议：先小批量试销或与供应商协商降低首批起订量，根据试销数据再决定补货；优化包装和运输方式，明确破损包赔和售后处理流程；突出产品差异化卖点（如折叠便携、续航、照明效果等，以实际商品为准），避免单纯价格竞争；把平台费、快递费、推广费和退货成本计入后核算利润，再确定定价和目标销量；关注竞品评价与价格变化，设置库存预警。答出两条即可。（3）补充信息：同类竞品的销量、评价痛点、卖点和促销方式；目标顾客对价格、功能、外观的偏好及可接受价格区间；平台佣金、支付手续费、物流和包装成本；预计退货率及破损后的补发、退款成本；供应商质量、交期和售后保障；自身资金和仓储能力。答出两项即可。评分要点：第（1）问机会和风险各答出两点得 4 分（每点 1 分）；第（2）问答出两条建议得 2 分；第（3）问答出两项信息得 2 分；分析具体、条理清晰得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查选品中的机会与风险分析。选品不能只看售价与进价的表面差额，还要把平台费、物流费、包装费、推广费和退货破损成本纳入测算；同时要评估竞争程度、供应起订量、补货周期和库存风险。该台灯目标人群明确、售价处于主流价格带，但竞争激烈、起订量较大且存在运输破损风险，因此适合先试销验证、再逐步放量。常见错误是把毛利当作利润、只看需求不看供应和售后风险，或忽略补充收集竞品和成本信息。",
+      "tags": [
+        "网店运营",
+        "选品",
+        "风险控制",
+        "利润测算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-03",
+      "topic": "电子支付与结算",
+      "prompt": "某网上书店为顾客提供银行卡在线支付、第三方支付账户余额支付和货到付款三种方式。请回答：（1）与现金支付相比，电子支付具有哪些主要特点（至少三点）；（2）对商家而言，货到付款与在线支付各有哪些优点和局限；（3）消费者使用电子支付时应注意哪些安全事项（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）电子支付的主要特点：以计算机、移动终端和网络技术为支撑，支付指令以数字化方式传递；不受或较少受时间和地域限制，支付效率较高；交易记录可查询、可追溯，便于对账；需要依托银行、支付机构等金融基础设施；对网络稳定性和信息安全有较高要求。答出三点即可。（2）货到付款：优点是消费者可在收货时验货后再付款，有助于增强部分消费者的信任；局限是商家回款较慢，可能面临拒收、退件和现金管理成本，配送环节较复杂，也较难防范恶意下单。在线支付：优点是付款在发货前或交易时完成，回款较快，便于自动化对账和订单处理，可减少现金保管风险；局限是消费者可能对支付安全有所顾虑，商家需承担支付服务费和退款处理成本，也需防范支付环节的欺诈风险。（3）安全事项：从正规渠道下载支付应用和访问购物网站；不向他人透露支付密码、短信验证码等关键信息；核实收款方和交易金额，谨慎扫描来历不明的二维码；妥善保管银行卡和支付账户，开启必要的安全验证；发现异常及时联系支付机构或银行并保留凭证。答出三点即可。评分要点：第（1）问答出三点得 2 分；第（2）问货到付款和在线支付各答出一点优点和一点局限得 4 分（每点 1 分）；第（3）问答出三点得 3 分；条理清晰、表述完整得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查电子支付的特点、结算方式比较和支付安全。电子支付依靠电子终端和网络传递支付指令，具有高效、可追溯等特点，但也依赖网络与信息安全；货到付款和在线支付各有优劣，前者便于消费者验货但回款慢、拒收风险高，后者回款快、便于对账但存在支付服务费和消费者安全顾虑；消费者应保护密码、验证码和支付账户，核实收款方，避免扫描来历不明的二维码。常见错误是忽视货到付款的回款和拒收风险，或认为只要使用电子支付就不会发生资金安全问题。",
+      "tags": [
+        "电子商务",
+        "电子支付",
+        "结算方式",
+        "支付安全"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-06",
+      "topic": "数据故事与常见图表误导",
+      "prompt": "某门店希望用一张图向管理层说明“本月业绩大幅提升”。原始数据为：上月销售额 200 万元，本月销售额 220 万元；上月客单价 100 元，本月客单价 105 元；上月订单量 20 000 单，本月订单量约 20 952 单（四舍五入）。门店制作的柱形图纵轴从 190 万元开始，两根柱子的高度差看起来很大，并在标题中写“业绩翻倍”。请回答：\n(1) 计算本月销售额、客单价、订单量各自的环比增长率，并判断“业绩翻倍”的说法是否成立。\n(2) 该柱形图在纵轴设置上存在什么问题？会如何影响读者的判断？\n(3) 若要客观展示销售额变化，应如何修改图表？\n(4) 除销售额外，还应结合哪些指标说明业绩变化的原因？请结合题目数据分析。\n(5) 制作数据故事时，应遵循哪些原则以避免误导？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 销售额环比增长率 = (220 − 200) ÷ 200 × 100% = 10%；客单价环比增长率 = (105 − 100) ÷ 100 × 100% = 5%；订单量环比增长率 = (20 952 − 20 000) ÷ 20 000 × 100% = 952 ÷ 20 000 × 100% = 4.76%。本月销售额仅增长 10%，增长额 20 万元，远未达到翻倍（增长 100%），因此“业绩翻倍”的说法不成立，属于夸大。\n(2) 纵轴从 190 万元开始截断，200 与 220 万元两根柱相对于基线的视觉高度分别为 10 和 30，后者高度约为前者的 3 倍（前者约为后者的 1/3），而实际只相差约 10%；这会显著夸大增长幅度，误导管理层认为业绩出现大幅跃升。柱形图用于比较数量时纵轴一般应从 0 开始；如确因特殊原因截断，应明确标注并谨慎说明，但不宜用于这种对比。\n(3) 纵轴从 0 开始；在柱上或图旁标注实际数值（200、220）和增长率 10%；标题改为客观表述，如“本月销售额 220 万元，环比增长 10%”；注明单位与统计口径；也可以配合多月折线图展示连续趋势，但同样应从 0 开始或清楚标注刻度。\n(4) 应结合客单价（环比 +5%）和订单量（环比 +4.76%）分析：销售额增长约 10% 主要来自订单量增加和客单价提升的共同作用，1.0476 × 1.05 ≈ 1.10，与销售额 10% 的增长基本吻合。还可进一步按品类、渠道、新老客户拆分，判断增长来源与质量；仅看销售额无法说明增长原因。\n(5) 数据故事应遵循：以真实数据为基础，不夸大、不编造；图表坐标轴设置规范，柱形图一般从 0 开始，避免截断误导；交代清楚基期、时间范围、统计口径和单位；区分相关与因果，不把同步变化直接说成因果；不选择性展示有利数据、不隐藏不利信息；选择合适的图表类型；结论有数据支撑并说明局限性。答出任意三点即可。\n评分要点：第(1)问销售额环比 10% 得 1 分，客单价 5% 与订单量 4.76% 各 0.5 分，判断“翻倍”不成立并说明约增长 10% 得 1 分，共 3 分；第(2)问答出截断纵轴、视觉高度 10 与 30 夸大差异得 1 分；第(3)问答出纵轴从 0 开始、标注真实数值与客观标题等合理修改得 1 分；第(4)问答出结合客单价与订单量分析得 1 分，给出两者共同作用或进一步拆分的分析得 1 分，共 2 分；第(5)问答出任意三点得 1 分。意思相近即可。",
+      "explanation": "本题考查数据故事与图表误导。销售额环比增长 10%，客单价增长 5%，订单量增长约 4.76%，三者关系为 1.0476 × 1.05 ≈ 1.10，业绩并未翻倍；纵轴从 190 开始使柱高变成 10 与 30，夸大了差异，属于典型误导。客观展示应从 0 开始、标注实际数值与增长率、使用客观标题，并结合客单价和订单量解释增长来源。讲故事要以真实数据为基础、完整交代口径、选择合适的图表并避免因果误读。常见错误是把不同基数的百分数直接比较、用截断纵轴制造视觉冲击，以及只讲销售额而忽略驱动因素。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "数据故事",
+        "图表误导",
+        "环比",
+        "截断纵轴"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-ecom-data-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-ecom-data-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-ecom-data-03",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-ecom-data-04",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-ecom-data-05",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-ecom-data-06",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-ecom-ops-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-viz-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-ecom-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-ecom-ops-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-viz-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-ecom-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-ecom-ops-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-viz-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-ecom-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-ecom-ops-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-viz-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-ecom-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-ecom-data-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-ecom-data-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-ecom-data-15",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-ecom-ops-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-ecom-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-data-viz-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-ecom-ops-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-ecom-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-ecom-data-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 使用对象与决策场景，明确谁来看、要回答哪些经营问题；② 核心指标及其口径定义，包括业务含义、计算公式、统计范围和时间口径；③ 统计周期与刷新频率，如日报 T+1 或实时更新；④ 数据来源与数据质量校验方式，明确取数系统和核对规则；⑤ 查看终端与展示形式，如电脑或手机端、指标卡和图表类型；⑥ 访问权限、异常数据处理方式、责任人和后续维护安排。\n(2) ① 核心指标：支付金额、支付订单数、访客数、支付转化率、客单价、退款率，以及目标达成情况，按结果指标与过程指标组织；② 页面组织：首页上层放核心指标卡和目标达成，中层放趋势图与结构分析（渠道、品类、商品），下层放下钻明细和异常提示，并标注口径、统计周期、更新时间与数据来源。\n评分要点：第(1)问每写出 1 个合理确认内容得 1 分，最多得 6 分，需覆盖对象场景、指标口径、周期刷新、数据来源、展示形式和权限维护；第(2)问写出合理核心指标组合得 2 分，写出合理页面组织方式得 2 分，共 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-ecom-data-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 活动前日均客单价＝28 800÷320＝90.0（元）；活动期客单价＝180 000÷1 800＝100.0（元）；客单价提升幅度＝（100－90）÷90×100%≈11.1%。\n(2) 活动期日均支付金额＝180 000÷3＝60 000（元）；增幅＝（60 000－28 800）÷28 800×100%≈108.3%。\n(3) 净支付金额＝180 000－12 000＝168 000（元）；ROI＝168 000÷15 000＝11.2。\n评分要点：第(1)问活动前客单价 90.0 元、活动期客单价 100.0 元各 1 分，提升幅度列式正确得 1 分、结果约 11.1% 得 1 分，共 4 分；第(2)问日均支付金额 60 000 元得 1 分，列式正确得 1 分、结果约 108.3% 得 1 分，共 3 分；第(3)问净支付金额 168 000 元得 1 分，ROI 列式正确得 1 分、结果 11.2 得 1 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-ecom-data-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 先核对数据口径与完整性，排除统计周期、数据延迟、埋点或订单状态变化；② 按“支付金额＝访客数×转化率×客单价”拆解，判断主要下降环节；③ 按渠道或流量来源、终端、新老客、商品、时间等维度细分；④ 检查转化率相关因素，如商品价格、库存、详情页、评价与差评、客服、活动节奏和竞品情况；⑤ 检查客单价相关因素，如件单价、连带购买、优惠力度和商品结构；⑥ 检查退款、取消订单和履约异常，定位到具体商品与时间点，形成结论并与运营核实。\n(2) ① 处理差评与售后：核实差评内容，及时联系顾客解决合理诉求，做好退换货和补偿，回复评价并记录问题；② 推动商品与页面改进：针对差评反映的质量、描述不符、物流等问题，协同商品、品控、物流改进，优化详情页说明，管理顾客预期；③ 调整运营策略：对受影响商品调整推广投放和活动资源，补充真实体验内容，设置评价与转化率监控预警，持续跟踪改进效果。\n评分要点：第(1)问每写出 1 个合理排查要点得 1 分，最多得 6 分，需体现先查数据可信度、再做指标拆解和维度细分、最后定位具体原因；第(2)问每写出 1 个合理建议得 2 分，最多得 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-ecom-ops-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）机会：目标顾客较明确，学生和居家办公人群存在桌面照明需求；预计售价 69 元处于同类主流价格带 40～80 元附近，有一定市场接受基础；进价 35 元、售价 69 元，表面毛利空间约 34 元（尚未扣除平台佣金、物流、推广等费用），具备一定盈利可能。风险：同类竞争激烈，若产品卖点不突出，容易陷入价格战；起订量 500 件、补货周期约 15 天，若销量不及预期，可能造成库存积压和资金占用；需电池供电且运输破损率约 2%，可能增加包装、补发和售后成本；售价相对进价较高，需要足够卖点支撑，否则消费者可能转向更低价替代品。（2）控制风险建议：先小批量试销或与供应商协商降低首批起订量，根据试销数据再决定补货；优化包装和运输方式，明确破损包赔和售后处理流程；突出产品差异化卖点（如折叠便携、续航、照明效果等，以实际商品为准），避免单纯价格竞争；把平台费、快递费、推广费和退货成本计入后核算利润，再确定定价和目标销量；关注竞品评价与价格变化，设置库存预警。答出两条即可。（3）补充信息：同类竞品的销量、评价痛点、卖点和促销方式；目标顾客对价格、功能、外观的偏好及可接受价格区间；平台佣金、支付手续费、物流和包装成本；预计退货率及破损后的补发、退款成本；供应商质量、交期和售后保障；自身资金和仓储能力。答出两项即可。评分要点：第（1）问机会和风险各答出两点得 4 分（每点 1 分）；第（2）问答出两条建议得 2 分；第（3）问答出两项信息得 2 分；分析具体、条理清晰得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-ecom-basic-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）电子支付的主要特点：以计算机、移动终端和网络技术为支撑，支付指令以数字化方式传递；不受或较少受时间和地域限制，支付效率较高；交易记录可查询、可追溯，便于对账；需要依托银行、支付机构等金融基础设施；对网络稳定性和信息安全有较高要求。答出三点即可。（2）货到付款：优点是消费者可在收货时验货后再付款，有助于增强部分消费者的信任；局限是商家回款较慢，可能面临拒收、退件和现金管理成本，配送环节较复杂，也较难防范恶意下单。在线支付：优点是付款在发货前或交易时完成，回款较快，便于自动化对账和订单处理，可减少现金保管风险；局限是消费者可能对支付安全有所顾虑，商家需承担支付服务费和退款处理成本，也需防范支付环节的欺诈风险。（3）安全事项：从正规渠道下载支付应用和访问购物网站；不向他人透露支付密码、短信验证码等关键信息；核实收款方和交易金额，谨慎扫描来历不明的二维码；妥善保管银行卡和支付账户，开启必要的安全验证；发现异常及时联系支付机构或银行并保留凭证。答出三点即可。评分要点：第（1）问答出三点得 2 分；第（2）问货到付款和在线支付各答出一点优点和一点局限得 4 分（每点 1 分）；第（3）问答出三点得 3 分；条理清晰、表述完整得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-data-viz-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 销售额环比增长率 = (220 − 200) ÷ 200 × 100% = 10%；客单价环比增长率 = (105 − 100) ÷ 100 × 100% = 5%；订单量环比增长率 = (20 952 − 20 000) ÷ 20 000 × 100% = 952 ÷ 20 000 × 100% = 4.76%。本月销售额仅增长 10%，增长额 20 万元，远未达到翻倍（增长 100%），因此“业绩翻倍”的说法不成立，属于夸大。\n(2) 纵轴从 190 万元开始截断，200 与 220 万元两根柱相对于基线的视觉高度分别为 10 和 30，后者高度约为前者的 3 倍（前者约为后者的 1/3），而实际只相差约 10%；这会显著夸大增长幅度，误导管理层认为业绩出现大幅跃升。柱形图用于比较数量时纵轴一般应从 0 开始；如确因特殊原因截断，应明确标注并谨慎说明，但不宜用于这种对比。\n(3) 纵轴从 0 开始；在柱上或图旁标注实际数值（200、220）和增长率 10%；标题改为客观表述，如“本月销售额 220 万元，环比增长 10%”；注明单位与统计口径；也可以配合多月折线图展示连续趋势，但同样应从 0 开始或清楚标注刻度。\n(4) 应结合客单价（环比 +5%）和订单量（环比 +4.76%）分析：销售额增长约 10% 主要来自订单量增加和客单价提升的共同作用，1.0476 × 1.05 ≈ 1.10，与销售额 10% 的增长基本吻合。还可进一步按品类、渠道、新老客户拆分，判断增长来源与质量；仅看销售额无法说明增长原因。\n(5) 数据故事应遵循：以真实数据为基础，不夸大、不编造；图表坐标轴设置规范，柱形图一般从 0 开始，避免截断误导；交代清楚基期、时间范围、统计口径和单位；区分相关与因果，不把同步变化直接说成因果；不选择性展示有利数据、不隐藏不利信息；选择合适的图表类型；结论有数据支撑并说明局限性。答出任意三点即可。\n评分要点：第(1)问销售额环比 10% 得 1 分，客单价 5% 与订单量 4.76% 各 0.5 分，判断“翻倍”不成立并说明约增长 10% 得 1 分，共 3 分；第(2)问答出截断纵轴、视觉高度 10 与 30 夸大差异得 1 分；第(3)问答出纵轴从 0 开始、标注真实数值与客观标题等合理修改得 1 分；第(4)问答出结合客单价与订单量分析得 1 分，给出两者共同作用或进一步拆分的分析得 1 分，共 2 分；第(5)问答出任意三点得 1 分。意思相近即可。"
+    }
+  ]
+}

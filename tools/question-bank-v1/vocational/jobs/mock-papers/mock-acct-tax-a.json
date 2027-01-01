@@ -1,0 +1,2060 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-acct-tax-a",
+  "title": "税务申报专员岗位笔试模拟卷（A卷）",
+  "jobId": "job-acct-tax",
+  "jobTitle": "税务申报专员",
+  "familyId": "fam-finance",
+  "familyTitle": "财经与税务",
+  "directionId": "acct",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-tax-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "某企业为增值税一般纳税人。关于扣税凭证的用途确认与进项税额抵扣，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要取得增值税专用发票，无论用途如何，其注明的税额均可全额抵扣"
+        },
+        {
+          "id": "B",
+          "text": "取得符合规定的增值税扣税凭证，应按规定的用途和流程完成用途确认（如勾选确认），对符合抵扣条件的进项税额方可申报抵扣"
+        },
+        {
+          "id": "C",
+          "text": "用途确认只是企业内部的登记手续，与进项税额能否抵扣无关"
+        },
+        {
+          "id": "D",
+          "text": "已将扣税凭证用于申报抵扣后，发现用于不得抵扣项目的，也无需作任何调整"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。取得符合规定的扣税凭证后，应按规定的用途和流程完成用途确认，对符合抵扣条件的进项税额方可申报抵扣。A 项用于集体福利、个人消费等用途的进项税额不得抵扣；C 项用途确认是判断和落实抵扣条件的重要环节，不是可有可无的登记；D 项已抵扣后用于不得抵扣项目的，应按规定作进项税额转出或相应调整，不能不处理。",
+      "tags": [
+        "税务申报专员",
+        "扣税凭证",
+        "进项税额抵扣"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-tax-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "税务申报专员在填报增值税申报表时，需确认某笔业务的销项税额。该企业为增值税一般纳税人，本月销售货物取得含税价款 113 000 元，按本题给定增值税税率 13%。该笔业务的销项税额为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 690"
+        },
+        {
+          "id": "B",
+          "text": "100 000"
+        },
+        {
+          "id": "C",
+          "text": "13 000"
+        },
+        {
+          "id": "D",
+          "text": "9 000"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。不含税销售额 = `113 000 ÷ (1 + 13%) = 100 000` 元，销项税额 = `100 000 × 13% = 13 000` 元。A 项直接用含税价款乘以税率，重复计算了税额；B 项是换算后的不含税销售额，不是销项税额；D 项计算无依据，均不正确。",
+      "tags": [
+        "税务申报专员",
+        "销项税额",
+        "含税销售额换算",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-tax-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "关于企业作为扣缴义务人办理个人所得税扣缴申报，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "员工工资薪金的个人所得税由员工自行申报，企业无需扣缴"
+        },
+        {
+          "id": "B",
+          "text": "企业可代员工决定是否申报个人所得税"
+        },
+        {
+          "id": "C",
+          "text": "企业只需对月收入较高的员工办理扣缴申报，其他员工无需申报"
+        },
+        {
+          "id": "D",
+          "text": "支付所得的单位为扣缴义务人，应按规定办理全员全额扣缴申报，在支付所得时预扣预缴税款"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。支付所得的单位或个人为扣缴义务人，应按全员全额扣缴申报的要求，在支付所得时预扣预缴个人所得税。A 项企业支付工资薪金应依法履行扣缴义务，不能推给员工自行申报；B 项是否申报纳税由税法规定，企业不能代为决定；C 项扣缴申报覆盖全部应申报人员，不能只针对高收入员工。",
+      "tags": [
+        "税务申报专员",
+        "个人所得税",
+        "扣缴义务人"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-tax-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "关于企业所得税的申报缴纳，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "企业应按规定分月或分季预缴，年度终了后按规定期限办理汇算清缴，结清应缴应退税款"
+        },
+        {
+          "id": "B",
+          "text": "企业只需在年度终了后一次性申报缴纳，平时无需预缴"
+        },
+        {
+          "id": "C",
+          "text": "企业当年亏损的，无需办理企业所得税汇算清缴"
+        },
+        {
+          "id": "D",
+          "text": "企业预缴税款后，年度汇算清缴时不能申请退税"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。企业所得税实行分期预缴、年度汇算清缴，年度终了后按规定期限结清应缴应退税款。B 项企业应按规定预缴，不能全部推迟到年度终了；C 项亏损年度也应按规定办理汇算清缴，并按规定弥补亏损；D 项汇算清缴后多缴税款可按规定申请退还或抵缴。",
+      "tags": [
+        "税务申报专员",
+        "企业所得税",
+        "预缴与汇算清缴"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-tax-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "税务申报专员在办理发票作废和红字发票业务时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "跨月开具的发票如发现错误，可直接在开票系统中作废"
+        },
+        {
+          "id": "B",
+          "text": "不符合作废条件的发票，应按规定开具红字发票冲销原发票，不得擅自涂改、撕毁原发票"
+        },
+        {
+          "id": "C",
+          "text": "原发票已交付客户的，可由销售方直接收回并自行作废，无需履行其他手续"
+        },
+        {
+          "id": "D",
+          "text": "作废的发票可直接丢弃，不必留存"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。不符合当月作废条件的发票，应按规定流程开具红字发票冲减原销售额和税额，原发票不得涂改或撕毁。A 项跨月发票一般不能直接作废，应按红字发票规定处理；C 项已交付客户的发票需按规定流程办理，不能自行收回作废；D 项作废发票应按规定留存备查。",
+      "tags": [
+        "税务申报专员",
+        "发票作废",
+        "红字发票"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-acct-tax-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "关于税务申报资料的整理归档，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "纳税申报表提交成功后即可删除，无需留存"
+        },
+        {
+          "id": "B",
+          "text": "电子申报数据无需备份，以系统记录为准"
+        },
+        {
+          "id": "C",
+          "text": "将申报表、财务报表、完税凭证、发票存根等涉税资料按类别和期间整理归档，电子数据也备份留存，做到完整、可追溯"
+        },
+        {
+          "id": "D",
+          "text": "涉税资料由经办人个人保管即可，不需移交档案管理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。涉税资料应按规定分类、分期整理归档，纸质和电子资料均应妥善保存，保证完整、可查。A 项申报表是重要涉税资料，不能提交后即删除；B 项电子申报数据也应备份，防止系统故障或数据丢失；D 项涉税资料应纳入单位档案管理，不能由个人长期保管。",
+      "tags": [
+        "税务申报专员",
+        "涉税资料",
+        "归档管理"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-01",
+      "topic": "税收基础与发票管理",
+      "prompt": "税收的三个基本特征通常是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "强制性、无偿性、固定性"
+        },
+        {
+          "id": "B",
+          "text": "自愿性、有偿性、灵活性"
+        },
+        {
+          "id": "C",
+          "text": "强制性、有偿性、临时性"
+        },
+        {
+          "id": "D",
+          "text": "自愿性、无偿性、固定性"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。税收是国家凭借政治权力，按照法律规定强制、无偿地取得财政收入的形式，具有强制性、无偿性和固定性三个基本特征。B、D 中的“自愿性”“有偿性”“灵活性”均不符合税收的基本特征；C 中的“有偿性”“临时性”也不正确，税收不是等价交换，也不是临时性征收。",
+      "tags": [
+        "税收基础",
+        "税收特征"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-01",
+      "topic": "会计概念、职能与基本假设",
+      "prompt": "会计的基本职能是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核算（反映）和监督（控制）"
+        },
+        {
+          "id": "B",
+          "text": "预测经济前景和参与经济决策"
+        },
+        {
+          "id": "C",
+          "text": "编制预算和组织资金调度"
+        },
+        {
+          "id": "D",
+          "text": "开展内部审计和外部审计"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。会计的基本职能包括核算（反映）和监督（控制）：核算是对经济业务进行确认、计量、记录和报告，监督是对经济活动及其会计核算的合法性、合理性进行审查。B 的预测经济前景、参与经济决策属于会计拓展职能；C 的预算编制、资金调度属于财务管理等管理活动的职能，不是会计的基本职能；D 审计与会计紧密相关，但审计是独立的经济监督活动，不属于会计的基本职能。",
+      "tags": [
+        "会计职能",
+        "核算",
+        "监督"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "企业现金清查中发现现金短缺，经查明属于无法查明原因的部分，报经批准后应计入（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "管理费用"
+        },
+        {
+          "id": "B",
+          "text": "营业外支出"
+        },
+        {
+          "id": "C",
+          "text": "财务费用"
+        },
+        {
+          "id": "D",
+          "text": "其他应收款"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。现金清查中发现现金短缺，属于应由责任人赔偿或保险公司赔偿的部分，记入“其他应收款”；属于无法查明原因的现金短缺，报经批准后计入“管理费用”。现金溢余中无法查明原因的，计入“营业外收入”。B 营业外支出一般用于核算与日常活动无直接关系的损失，如自然灾害造成的损失等；C 财务费用核算利息、手续费等筹资费用；D 其他应收款用于应收的赔偿、罚款等，均不符合本题无法查明原因现金短缺的处理。",
+      "tags": [
+        "货币资金",
+        "现金清查",
+        "库存现金"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-02",
+      "topic": "增值税基础与计算",
+      "prompt": "下列各项中，属于增值税征税范围的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "单位聘用的员工为本单位提供取得工资的服务"
+        },
+        {
+          "id": "B",
+          "text": "企业取得的财政拨款"
+        },
+        {
+          "id": "C",
+          "text": "企业销售自产货物"
+        },
+        {
+          "id": "D",
+          "text": "个人取得的银行存款利息"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。增值税是对在境内销售货物、服务、无形资产、不动产以及进口货物的单位和个人征收的流转税。企业销售自产货物属于销售货物，应征收增值税，C 正确。A 错误：单位或个体工商户聘用的员工为本单位或雇主提供取得工资的服务，不属于增值税征税范围；B 错误：企业取得的财政拨款一般不属于增值税征税范围；D 错误：个人取得的银行存款利息不征收增值税。",
+      "tags": [
+        "增值税",
+        "征税范围"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-02",
+      "topic": "会计要素与会计等式",
+      "prompt": "下列项目中，属于企业资产的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "应付职工薪酬"
+        },
+        {
+          "id": "B",
+          "text": "实收资本"
+        },
+        {
+          "id": "C",
+          "text": "应收账款"
+        },
+        {
+          "id": "D",
+          "text": "主营业务收入"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。资产是企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。应收账款是企业因销售商品或提供劳务等应收取的款项，属于资产。A 应付职工薪酬是企业应支付给职工的薪酬，属于负债；B 实收资本是投资者投入企业的资本，属于所有者权益；D 主营业务收入是企业日常经营活动实现的收入，属于损益类项目，不是资产。",
+      "tags": [
+        "会计要素",
+        "资产"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-02",
+      "topic": "存货核算",
+      "prompt": "下列各项中，一般不应计入外购存货采购成本的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "买价"
+        },
+        {
+          "id": "B",
+          "text": "运输途中的合理损耗"
+        },
+        {
+          "id": "C",
+          "text": "存货入库后的仓储费用"
+        },
+        {
+          "id": "D",
+          "text": "入库前的挑选整理费"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。外购存货的采购成本一般包括购买价款、相关税费、运输费、装卸费、保险费以及其他可归属于存货采购成本的费用，运输途中的合理损耗和入库前的挑选整理费通常可以计入采购成本。存货入库后的仓储费用，一般应在发生时计入当期损益（管理费用），不计入存货采购成本。因此 C 符合题意；A、B、D 一般应计入外购存货采购成本。",
+      "tags": [
+        "存货",
+        "采购成本"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "下列各项中，属于消费税应税消费品的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "食用植物油"
+        },
+        {
+          "id": "B",
+          "text": "白酒"
+        },
+        {
+          "id": "C",
+          "text": "图书"
+        },
+        {
+          "id": "D",
+          "text": "自来水"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。消费税是对特定消费品和消费行为征收的一种流转税，白酒属于消费税应税消费品，应按规定缴纳消费税。A 食用植物油、C 图书、D 自来水均不属于消费税应税消费品，不征收消费税。",
+      "tags": [
+        "消费税",
+        "应税消费品"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-03",
+      "topic": "会计科目与借贷记账法",
+      "prompt": "按照借贷记账法的记账规则，下列各项中，应记入账户借方的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "资产的减少"
+        },
+        {
+          "id": "B",
+          "text": "资产的增加"
+        },
+        {
+          "id": "C",
+          "text": "负债的增加"
+        },
+        {
+          "id": "D",
+          "text": "所有者权益的增加"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。借贷记账法下，资产类账户借方登记增加额、贷方登记减少额；负债类、所有者权益类账户一般贷方登记增加额、借方登记减少额。因此资产的增加应记入借方，B 正确；A 资产的减少应记入贷方，C 负债的增加、D 所有者权益的增加均应记入贷方，均不正确。费用类账户借方登记增加额、收入类账户贷方登记增加额，也可以帮助理解借贷方向取决于账户的经济性质。",
+      "tags": [
+        "借贷记账法",
+        "账户结构"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "企业购入的下列资产中，通常应作为固定资产核算的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "库存商品"
+        },
+        {
+          "id": "B",
+          "text": "生产车间使用的机器设备"
+        },
+        {
+          "id": "C",
+          "text": "专利权"
+        },
+        {
+          "id": "D",
+          "text": "原材料"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。固定资产是指为生产商品、提供劳务、出租或经营管理而持有的、使用寿命超过一个会计年度的有形资产。生产车间使用的机器设备在使用过程中保持原有实物形态，供企业生产经营长期使用，通常作为固定资产核算。A 库存商品、D 原材料属于存货；C 专利权没有实物形态，属于无形资产。",
+      "tags": [
+        "固定资产",
+        "资产分类"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-tax-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-04",
+      "topic": "企业所得税基础",
+      "prompt": "下列各项中，属于企业所得税纳税人的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "个人独资企业"
+        },
+        {
+          "id": "B",
+          "text": "合伙企业"
+        },
+        {
+          "id": "C",
+          "text": "个体工商户"
+        },
+        {
+          "id": "D",
+          "text": "有限责任公司"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。企业所得税的纳税人是在中华人民共和国境内，企业和其他取得收入的组织，包括各类有限责任公司、股份有限公司、国有企业、外商投资企业等。个人独资企业、合伙企业以及个体工商户不缴纳企业所得税，其投资者的生产经营所得和其他所得，按规定缴纳个人所得税。因此 A、B、C 不属于企业所得税纳税人，D 正确。",
+      "tags": [
+        "企业所得税",
+        "纳税人"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-04",
+      "topic": "原始凭证与记账凭证",
+      "prompt": "下列各项中，属于原始凭证的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "收款凭证"
+        },
+        {
+          "id": "B",
+          "text": "付款凭证"
+        },
+        {
+          "id": "C",
+          "text": "转账凭证"
+        },
+        {
+          "id": "D",
+          "text": "购货发票"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。原始凭证是在经济业务发生时取得或填制的，用以记录和证明经济业务发生或完成情况的原始凭据，购货发票属于外来原始凭证。A 收款凭证、B 付款凭证、C 转账凭证都是根据审核无误的原始凭证编制的记账凭证，属于记账凭证而非原始凭证。",
+      "tags": [
+        "原始凭证",
+        "记账凭证",
+        "发票"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-acct-finance-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-04",
+      "topic": "负债核算",
+      "prompt": "下列各项中，属于流动负债的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "长期借款"
+        },
+        {
+          "id": "B",
+          "text": "应付债券"
+        },
+        {
+          "id": "C",
+          "text": "长期应付款"
+        },
+        {
+          "id": "D",
+          "text": "应付职工薪酬"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。流动负债是指预计在一个正常营业周期中清偿、或者主要为交易目的而持有、或者自资产负债表日起一年内（含一年）到期应予以清偿、或者企业无权自主地将清偿推迟至资产负债表日后一年以上的负债。应付职工薪酬是企业应付给职工的薪酬，通常应在一年内支付，属于流动负债。A 长期借款、B 应付债券、C 长期应付款均属于非流动负债。",
+      "tags": [
+        "负债",
+        "流动负债",
+        "应付职工薪酬"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-tax-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "税务申报专员办理发票开具与保管业务时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发生跨月销售退回且不符合作废条件的，可直接将原发票撕毁后重新开具"
+        },
+        {
+          "id": "B",
+          "text": "开具发票应当按照规定的时限、顺序、栏目，全部联次一次性如实开具，购买方信息、项目名称、金额、税额等填写完整准确"
+        },
+        {
+          "id": "C",
+          "text": "不得虚开发票，不得为他人、为自己开具与实际经营业务情况不符的发票"
+        },
+        {
+          "id": "D",
+          "text": "作废发票应按规定标注“作废”并妥善保管，不得擅自销毁"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 项按规定的时限、顺序、栏目如实、完整开具发票，是发票开具的基本要求；C 项禁止虚开发票；D 项作废发票应留存备查。A 项跨月且不符合作废条件的，应按规定开具红字发票冲销，不能撕毁原发票，故错误。",
+      "tags": [
+        "税务申报专员",
+        "发票开具",
+        "发票保管",
+        "虚开"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-tax-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "下列各项中，其进项税额不得从销项税额中抵扣的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "购进货物用于集体福利或个人消费"
+        },
+        {
+          "id": "B",
+          "text": "购进原材料用于生产应税产品"
+        },
+        {
+          "id": "C",
+          "text": "支付生产车间水电费，取得合规的增值税扣税凭证"
+        },
+        {
+          "id": "D",
+          "text": "因管理不善造成货物被盗、霉烂变质所对应的进项税额"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项购进货物用于集体福利或个人消费，进项税额不得抵扣；D 项因管理不善造成货物被盗、霉烂变质，属于非正常损失，对应进项税额不得抵扣。B 项购进原材料用于生产应税产品，取得合规扣税凭证的进项税额可以抵扣；C 项生产车间水电费与应税生产相关，取得合规扣税凭证可以抵扣，故 B、C 不选。",
+      "tags": [
+        "税务申报专员",
+        "进项税额",
+        "不得抵扣项目"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-tax-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "关于涉税资料管理和配合税务检查，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "纳税申报表提交成功后即可销毁，无需保存"
+        },
+        {
+          "id": "B",
+          "text": "税务机关依法开展检查时，企业可以以商业秘密为由拒绝提供与纳税有关的资料"
+        },
+        {
+          "id": "C",
+          "text": "企业应按规定保管账簿、记账凭证、完税凭证及其他涉税资料，做到真实、完整"
+        },
+        {
+          "id": "D",
+          "text": "企业应配合税务机关依法开展的检查，如实反映情况，提供有关资料，不得拒绝、隐瞒"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项按规定保管涉税资料，是申报和检查的基础；D 项配合税务检查、如实提供资料是纳税人义务。A 项申报表等涉税资料应留存备查，不能提交后销毁；B 项对税务机关依法进行的检查，企业应配合并提供与纳税有关的资料，不能以商业秘密为由拒绝，故错误。",
+      "tags": [
+        "税务申报专员",
+        "涉税资料",
+        "税务检查"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-01",
+      "topic": "税收基础与发票管理",
+      "prompt": "关于税收特征、税率与发票管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "税收是国家为实现其职能，凭借政治权力，按照法律规定，强制、无偿地取得财政收入的一种形式"
+        },
+        {
+          "id": "B",
+          "text": "发票是购销商品、提供或者接受服务以及从事其他经营活动中，开具、收取的收付款凭证"
+        },
+        {
+          "id": "C",
+          "text": "税率是税收制度的中心环节，我国现行税率只有比例税率一种"
+        },
+        {
+          "id": "D",
+          "text": "企业发生经营业务，只要交易双方协商一致，就可以开具与实际交易内容不符的发票"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。税收具有强制性、无偿性和固定性，是国家凭借政治权力依法取得财政收入的形式，A 正确；发票是购销商品、提供或者接受服务以及从事其他经营活动中，开具、收取的收付款凭证，B 正确。C 错误：税率是税收制度的中心环节，但税率形式包括比例税率、定额税率和累进税率等，并非只有比例税率一种；D 错误：发票必须如实反映实际交易内容，即使双方协商一致，开具与实际经营业务不符的发票也属于不实开票、虚开发票行为，不得为之。",
+      "tags": [
+        "税收基础",
+        "税率",
+        "发票管理"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "关于货币资金与应收款项的核算，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "企业现金清查中发现现金溢余，属于应支付给有关人员或单位的，应记入“其他应付款”"
+        },
+        {
+          "id": "B",
+          "text": "企业持有的不带息应收票据到期收回款项时，应借记“银行存款”，贷记“应收票据”"
+        },
+        {
+          "id": "C",
+          "text": "企业实际发生坏账损失时，应借记“信用减值损失”，贷记“应收账款”"
+        },
+        {
+          "id": "D",
+          "text": "银行存款余额调节表调节后的余额，可以直接作为调整企业银行存款日记账账面记录的依据"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。现金清查中发现现金溢余，属于应支付给有关人员或单位的，应记入“其他应付款”；属于无法查明原因的，计入“营业外收入”，A 正确；不带息应收票据到期收回款项时，按实际收到的金额借记“银行存款”，贷记“应收票据”，B 正确。C 错误：实际发生坏账损失时，应借记“坏账准备”、贷记“应收账款”；计提坏账准备时才是借记“信用减值损失”、贷记“坏账准备”。D 错误：银行存款余额调节表只用于核对账目，不能作为记账依据，不能直接据此调整银行存款日记账。",
+      "tags": [
+        "货币资金",
+        "应收票据",
+        "坏账准备",
+        "银行存款余额调节表"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-02",
+      "topic": "会计要素与会计等式",
+      "prompt": "关于会计要素与会计等式，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "资产 = 负债 + 所有者权益，是编制资产负债表的依据"
+        },
+        {
+          "id": "B",
+          "text": "企业发生的任何经济业务，都会引起资产总额和负债总额同时增加"
+        },
+        {
+          "id": "C",
+          "text": "企业实现收入一般会导致所有者权益增加，且与所有者投入资本无关"
+        },
+        {
+          "id": "D",
+          "text": "一项资产增加、另一项资产减少的业务，不会改变资产总额，也不会影响负债和所有者权益总额"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。资产 = 负债 + 所有者权益是会计基本等式，也是编制资产负债表的依据，A 正确；收入的定义强调其会导致所有者权益增加且与所有者投入资本无关，C 正确；资产内部一增一减的业务（如以银行存款购入原材料）只改变资产结构，资产总额、负债总额和所有者权益总额均不变，D 正确。B 错误：经济业务对会计等式的影响有多种类型，既有资产和负债同增，也有资产和所有者权益同增、资产和负债同减、资产内部一增一减、负债内部一增一减等，并非任何业务都会使资产和负债同时增加。",
+      "tags": [
+        "会计等式",
+        "会计要素",
+        "收入"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "关于消费税的计征与征收环节，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "消费税属于价外税，其计税依据中不包含消费税本身"
+        },
+        {
+          "id": "B",
+          "text": "纳税人将自产应税消费品用于馈赠、赞助、职工福利等，应按规定视同销售缴纳消费税"
+        },
+        {
+          "id": "C",
+          "text": "消费税一般在应税消费品的生产、委托加工和进口环节征收，部分应税消费品在零售或批发环节征收"
+        },
+        {
+          "id": "D",
+          "text": "所有应税消费品均实行从价定率计征消费税，不实行从量定额或复合计征"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。纳税人将自产应税消费品用于馈赠、赞助、职工福利等方面，属于用于非连续生产应税消费品的其他方面，应于移送使用时视同销售缴纳消费税，B 正确；消费税一般在生产、委托加工和进口环节征收，部分应税消费品（如金银首饰、钻石及钻石饰品在零售环节，卷烟在批发环节，超豪华小汽车在零售环节）还需在相应环节征收，C 正确。A 错误：消费税是价内税，从价定率计征时计税依据中包含消费税本身；D 错误：消费税计税方法包括从价定率、从量定额和复合计征，并非所有应税消费品都实行从价定率计征。",
+      "tags": [
+        "消费税",
+        "征收环节",
+        "视同销售",
+        "复合计征"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "关于固定资产与无形资产的后续计量，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "企业当月增加的固定资产，当月开始计提折旧；当月减少的固定资产，当月不再计提折旧"
+        },
+        {
+          "id": "B",
+          "text": "固定资产使用寿命、预计净残值和折旧方法一经确定，不得随意变更；确需变更的，应当作为会计估计变更处理"
+        },
+        {
+          "id": "C",
+          "text": "使用寿命有限的无形资产，其应摊销金额应当在使用寿命内系统合理摊销；使用寿命不确定的无形资产不应摊销，但应至少每年进行减值测试"
+        },
+        {
+          "id": "D",
+          "text": "企业自行研究开发无形资产发生的开发阶段支出，应当全部费用化计入当期损益"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。固定资产使用寿命、预计净残值和折旧方法一经确定，不得随意变更；确需变更的，应当作为会计估计变更处理，B 正确；使用寿命有限的无形资产应在使用寿命内系统合理摊销，使用寿命不确定的无形资产不应摊销，但应至少每年进行减值测试，C 正确。A 错误：固定资产当月增加的，当月不计提折旧、从下月起计提；当月减少的，当月仍计提折旧、从下月起不计提。D 错误：自行研究开发无形资产的支出应区分研究阶段与开发阶段，研究阶段支出一般费用化，开发阶段支出满足资本化条件的应予资本化，不满足资本化条件的才计入当期损益，不能一律费用化。",
+      "tags": [
+        "固定资产",
+        "无形资产",
+        "折旧",
+        "摊销",
+        "研发支出"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-tax-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "税务申报专员负责企业增值税纳税申报。请简述办理增值税纳税申报的主要流程和工作要点（至少写出五点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 申报前准备：确认纳税人身份、适用计税方法和税率（按现行规定及题目给定条件），收集销项、进项、留抵、进项转出等资料。\n(2) 发票与数据核对：核对开票系统销售额、税额与账簿收入、销项税额；核对扣税凭证用途确认情况和进项税额，检查不得抵扣或需转出的项目。\n(3) 计算税款：正确区分含税与不含税销售额，计算销项税额、可抵扣进项税额和应纳增值税额，有留抵的按规定结转。\n(4) 填写申报表及附列资料：按申报表项目和逻辑关系填列，检查表内、表间勾稽关系，确保与账簿、发票数据一致。\n(5) 复核、提交、缴款与归档：由制表人自查、复核人复核后在申报期限内通过办税系统提交申报表，按规定期限缴纳税款并取得完税凭证；将申报表、附列资料、完税凭证等整理归档，发现申报错误及时按规定更正。\n评分要点：申报前准备得 2 分；发票与数据核对得 2 分；税款计算得 2 分；填写申报表及检查勾稽关系得 2 分；复核提交、缴款与归档得 2 分。答出上述五点得 10 分，若表述合理、覆盖对应环节可相应给分；意思相近即可，合计 10 分。",
+      "explanation": "本题考查增值税纳税申报的完整流程。主线是“准备资料—核对发票与账簿—计算税款—填表并检查—复核提交、缴款归档”。其中发票数据、账簿数据与申报表数据的核对是防止申报差错的关键。常见错误是含税销售额未换算、漏减留抵或进项转出、未经复核即提交，以及申报后不留存资料。",
+      "tags": [
+        "税务申报专员",
+        "增值税",
+        "纳税申报流程",
+        "数据核对"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-tax-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "某工业企业为增值税一般纳税人，本月申报期内，税务申报专员整理本月涉税数据如下（除增值税外不考虑其他税费；按本题给定：销售货物适用增值税税率 13%，安装服务适用增值税税率 9%）：\n① 销售自产设备一批，开具增值税专用发票，不含税销售额 640 000 元，款项尚未收到；\n② 单独对外提供设备安装服务（与设备销售分别签订合同、分别核算），取得含税收入 21 800 元；\n③ 采购原材料取得的增值税专用发票，票面注明税额 52 000 元，已按规定完成用途确认且符合抵扣条件；\n④ 上月购进的一批原材料本月因管理不善发生霉烂变质，账面成本 30 000 元，该批材料的进项税额已抵扣，按本题给定其适用增值税税率为 13%；\n⑤ 上月尚有留抵税额 6 000 元。\n要求：\n(1) 分别计算销售设备、安装服务的销项税额及本月销项税额合计；\n(2) 计算本月应转出的进项税额、扣除转出后的本月可抵扣进项税额，以及本月应纳增值税额（上期留抵税额单独扣除）；\n(3) 说明税务申报专员在申报前进行数据核对的主要要点（至少写出三点），并说明发现申报表销项税额小于开票系统数据时应如何处理。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 销售设备销项税额 = 640 000 × 13% = 83 200（元）；安装服务不含税销售额 = 21 800 ÷ (1 + 9%) = 20 000（元），销项税额 = 20 000 × 9% = 1 800（元）；本月销项税额合计 = 83 200 + 1 800 = 85 000（元）。\n(2) 因管理不善造成原材料霉烂变质，属于非正常损失，其进项税额不得抵扣，应转出：30 000 × 13% = 3 900（元）；扣除转出后的本月可抵扣进项税额 = 52 000 - 3 900 = 48 100（元）；本月应纳增值税额 = 85 000 - 48 100 - 6 000 = 30 900（元）。\n(3) 核对要点：① 核对开票系统销售额、税额与申报表销项税额、账簿主营业务收入是否一致，并检查未开票收入、视同销售、红字发票等是否完整申报；② 核对扣税凭证用途确认结果、进项税额与账簿记录，检查不得抵扣项目、进项税额转出是否已正确反映；③ 核对上期留抵税额与上期申报表结转数据；④ 检查申报表主表与附列资料的表内、表间勾稽关系，并与财务报表相关数据衔接。发现申报表销项税额小于开票系统数据时，应查明原因（如漏填发票、未开票收入或视同销售未申报、含税换算错误、红字发票处理错误等），更正申报数据，确保申报表、开票系统和账簿一致后再提交，并留存复核记录；如已提交，应按规定办理更正申报，涉及补缴税款的按规定补缴。\n评分要点：第(1)问销售设备销项税额 83 200 元得 1 分，安装服务销项税额 1 800 元得 1 分，销项税额合计 85 000 元得 1 分，共 3 分；第(2)问应转出进项税额 3 900 元得 1 分，扣除转出后的可抵扣进项税额 48 100 元得 1 分，应纳增值税额 30 900 元得 1 分，共 3 分；第(3)问每答出一点合理核对要点得 1 分，至少三点得 3 分，正确处理申报表与开票数据差异得 1 分，共 4 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查税务申报专员在增值税申报中处理含税收入换算、进项转出、上期留抵和申报数据核对的能力。销售设备按不含税销售额乘 13%；安装服务含税收入需按 9% 换算后计算销项；管理不善导致原材料霉烂变质属于非正常损失，已抵扣的进项税额应转出；应纳税额为销项税额减扣除转出后的可抵扣进项税额，再减上期留抵。常见错误是未对安装服务含税收入换算、漏做进项转出、把上期留抵混入本月进项，或在发现申报表与开票数据不一致时直接按错误数据提交。",
+      "tags": [
+        "税务申报专员",
+        "增值税",
+        "进项税额转出",
+        "留抵税额",
+        "申报核对",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-tax-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-tax",
+      "topic": "岗位专项",
+      "prompt": "某居民企业进行年度企业所得税汇算清缴，税务申报专员复核纳税调整台账，取得以下资料（单位：万元）：年度会计利润总额 700；全年实际发放工资薪金总额 600，已计入成本费用的职工福利费 90；发生业务招待费 30，当年销售（营业）收入 2 000；营业外支出中列支通过符合条件的公益性社会组织的公益性捐赠 100、税收滞纳金 5；取得符合规定的财政性资金 40，已计入其他收益。该企业已预缴企业所得税 150 万元。按本题给定：职工福利费在工资薪金总额 14% 以内可扣除，超过部分不得扣除；业务招待费按发生额 60% 与当年销售（营业）收入 5‰ 两者孰低确定扣除额；公益性捐赠在年度利润总额 12% 以内可扣除，超过部分不得扣除；税收滞纳金不得扣除；符合条件的财政性资金为不征税收入；企业所得税税率为 25%。\n要求：\n(1) 逐项判断上述事项的税务处理，计算纳税调整金额（注明调增或调减）；\n(2) 计算该企业全年应纳税所得额；\n(3) 计算该企业全年应纳企业所得税额，并计算汇算清缴应补（退）税额。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 职工福利费：扣除限额 = 600 × 14% = 84（万元），实际发生 90 万元，超过限额 6 万元，调增 6 万元；② 业务招待费：按发生额 60% 计算为 30 × 60% = 18（万元），按销售收入 5‰ 计算为 2 000 × 5‰ = 10（万元），两者取较低者 10 万元准予扣除，调增 30 - 10 = 20（万元）；③ 公益性捐赠：扣除限额 = 700 × 12% = 84（万元），实际发生 100 万元，超过限额 16 万元，调增 16 万元；④ 税收滞纳金 5 万元不得在税前扣除，调增 5 万元；⑤ 财政性资金 40 万元为不征税收入，调减 40 万元。\n(2) 全年应纳税所得额 = 700 + 6 + 20 + 16 + 5 - 40 = 707（万元）。\n(3) 全年应纳企业所得税额 = 707 × 25% = 176.75（万元）；汇算清缴应补税额 = 176.75 - 150 = 26.75（万元）。\n评分要点：第(1)问职工福利费调增 6 万元得 1 分，业务招待费调增 20 万元得 1 分，公益性捐赠调增 16 万元得 1 分，税收滞纳金调增 5 万元得 1 分，不征税收入调减 40 万元得 1 分，共 5 分；第(2)问全年应纳税所得额 707 万元得 2 分；第(3)问全年应纳企业所得税额 176.75 万元得 2 分，汇算清缴应补税额 26.75 万元得 1 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查税务申报专员在企业所得税汇算清缴中逐项计算扣除限额、判断纳税调整并计算应补税额的能力。职工福利费、公益性捐赠均先算限额再与实际数比较；业务招待费需按发生额 60% 与销售收入 5‰ 孰低确定扣除额；税收滞纳金不得扣除；不征税收入应从会计利润中调减。汇总调整后全年应纳税所得额 707 万元，按 25% 计算应纳 176.75 万元，再减已预缴 150 万元，应补 26.75 万元。常见错误是业务招待费只按 60% 或只按 5‰ 计算、公益性捐赠未先算限额、漏掉不征税收入调减，或把已预缴税额直接从应纳税所得额中扣除。",
+      "tags": [
+        "税务申报专员",
+        "企业所得税",
+        "汇算清缴",
+        "纳税调整",
+        "应补税额",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-tax"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-01",
+      "topic": "税收基础与发票管理",
+      "prompt": "某新设商贸企业的财务人员就税收基础知识向税务顾问咨询，并提出以下问题：(1) 税收制度的基本要素主要包括哪些？(2) 按征税对象分类，税收通常可以分为哪几类？(3) 企业销售商品时，个别客户提出“不开发票可以便宜一些”，企业应如何处理？请说明发票管理的基本要求。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 税收制度的基本要素包括纳税人、征税对象和税率，其中纳税人是纳税义务的承担者，征税对象是征税的客体，税率是应纳税额与征税对象之间的比例，是税收制度的中心环节。此外，还包括纳税环节、纳税期限、纳税地点、税收优惠、法律责任等要素。(2) 按征税对象分类，税收通常可以分为流转税（货物和劳务税，如增值税、消费税）、所得税（如企业所得税、个人所得税）、财产税（如房产税、契税等）、资源税（如资源税、城镇土地使用税等）和行为税（如印花税、城市维护建设税等）。答出其中四类即可，并各举一例。(3) 企业应当拒绝“不开发票可以便宜”的要求，依法如实开具发票、确认收入并申报纳税。发票是购销商品、提供或者接受服务等经营活动中收付款的凭证，也是企业进行会计核算和税务机关进行税收征管的重要依据。发票管理的基本要求包括：按规定领用发票，不得转借、转让、代开发票；按照规定的时限、顺序、栏目，全部联次一次性如实开具，并加盖发票专用章；不得虚开发票，不得开具与实际经营业务不符的发票；妥善保管发票及发票存根联、发票登记簿，按规定期限保存；接受税务机关的监督检查等。答出其中三项即可。评分要点：第(1)问答出纳税人、征税对象、税率三个基本要素得 2 分；第(2)问答出四类税种并适当举例得 3 分（答出四类得 2 分，分类与举例基本正确得 1 分）；第(3)问答出应拒绝该要求、依法如实开票并申报纳税得 2 分，答出发票管理基本要求三项得 3 分（每项 1 分），共 5 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查税收基础与发票管理。税收制度的基本要素是纳税人、征税对象和税率；按征税对象可分为流转税、所得税、财产税、资源税和行为税等。发票管理方面，企业应依法领用、开具和保管发票，如实反映经营业务；以“不开发票可以便宜”为由不开票、不申报收入，既违反发票管理规定，也会造成少计收入、少缴税款，企业应拒绝并按规定处理。常见错误是认为“不开发票就可以不确认收入、不申报纳税”，或把发票仅当作收付款便条而忽视其作为会计核算和税收征管依据的作用。",
+      "tags": [
+        "税收基础",
+        "税收要素",
+        "税种分类",
+        "发票管理"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "某企业发生以下业务（不考虑增值税及其他税费）：(1) 购入一台需要安装的生产设备，价款 200 000 元，以银行存款支付；安装过程中领用本企业原材料 10 000 元，以银行存款支付安装费 5 000 元；设备安装完毕，达到预定可使用状态。该设备预计使用年限为 5 年，预计净残值为 3 000 元，采用年限平均法计提折旧。(2) 购入一项专利权，价款 120 000 元，以银行存款支付，预计使用年限为 10 年，采用直线法摊销，无残值；该专利权用于企业行政管理，摊销计入管理费用。要求：(1) 计算该设备的入账价值，并编制购入设备、领用原材料、支付安装费和设备达到预定可使用状态转入固定资产的会计分录；(2) 计算设备的年折旧额和专利权每月摊销额；假设设备于 2026 年 12 月达到预定可使用状态，专利权于 2026 年 12 月购入，分别说明 2026 年 12 月是否应计提折旧或摊销，并编制专利权当月摊销的会计分录；(3) 简要说明固定资产折旧与无形资产摊销的异同（至少两点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 设备入账价值 = 200 000 + 10 000 + 5 000 = 215 000（元）。购入设备：借：在建工程 200 000 元；贷：银行存款 200 000 元。领用原材料：借：在建工程 10 000 元；贷：原材料 10 000 元。支付安装费：借：在建工程 5 000 元；贷：银行存款 5 000 元。达到预定可使用状态：借：固定资产 215 000 元；贷：在建工程 215 000 元。(2) 设备年折旧额 =（215 000 − 3 000）÷ 5 = 42 400（元）；专利权每月摊销额 = 120 000 ÷ 10 ÷ 12 = 1 000（元）。固定资产当月增加的，当月不计提折旧，从下月起计提，因此设备 2026 年 12 月不计提折旧，自 2027 年 1 月起计提；无形资产当月增加的，当月开始摊销，因此专利权 2026 年 12 月应摊销 1 000 元。专利权当月摊销分录：借：管理费用 1 000 元；贷：累计摊销 1 000 元。(3) 相同点：固定资产折旧和无形资产摊销都是将资产的应计折旧额或应摊销金额在预计使用寿命内系统分摊，计入相关成本或费用，以反映资产价值的消耗；二者都应考虑使用寿命、预计净残值（无形资产一般为零）和减值等因素。不同点：固定资产折旧方法包括年限平均法、工作量法、双倍余额递减法、年数总和法等，无形资产摊销一般采用直线法；固定资产通过“累计折旧”科目核算，无形资产通过“累计摊销”科目核算；固定资产当月增加当月不计提折旧、下月起计提，无形资产当月增加当月开始摊销；固定资产是有形资产，无形资产没有实物形态。答出两点异同即可。评分要点：第(1)问入账价值 215 000 元得 1 分；购入设备、领用原材料、支付安装费、转入固定资产四笔分录共得 3 分（分录科目、借贷方向和金额均正确得 3 分，错一笔扣 1 分，扣完为止），共 4 分；第(2)问年折旧额 42 400 元得 1 分，每月摊销额 1 000 元得 1 分，正确说明 2026 年 12 月设备不计提折旧、专利权当月应摊销得 1 分，摊销分录正确得 1 分，共 4 分；第(3)问答出两点异同得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查固定资产入账价值、折旧与无形资产摊销的核算。需要安装的设备，其成本包括买价、安装过程中领用的原材料和支付的安装费，先通过“在建工程”归集，达到预定可使用状态时转入“固定资产”。年限平均法下年折旧额为（原值 − 预计净残值）÷ 预计使用年限；无形资产直线法下月摊销额为原值 ÷ 预计使用年限 ÷ 12。固定资产当月增加下月计提折旧，无形资产当月增加当月开始摊销。常见错误是把安装领用的原材料直接计入当期费用、折旧时未扣除预计净残值，或混淆固定资产与无形资产的摊销时点。",
+      "tags": [
+        "固定资产",
+        "无形资产",
+        "折旧",
+        "摊销",
+        "在建工程"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-06",
+      "topic": "期末结账与财务报表编制基础",
+      "prompt": "某企业月末结账前有关损益类账户的本月发生额如下（单位：元）：主营业务收入 500 000，主营业务成本 320 000，税金及附加 8 000，销售费用 25 000，管理费用 42 000，财务费用 5 000，所得税费用 25 000。假定不考虑营业外收支、投资收益等其他因素，也不考虑纳税调整。要求：(1) 计算该企业本月营业利润、利润总额和净利润；(2) 编制月末将收入类和费用类账户结转至“本年利润”账户的会计分录（可合并编制）；(3) 列出企业在编制财务报表前应完成的期末结账与准备工作（至少三项）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 营业利润 = 500 000 − 320 000 − 8 000 − 25 000 − 42 000 − 5 000 = 100 000（元）；由于不考虑营业外收支等其他因素，利润总额 = 100 000 元；净利润 = 100 000 − 25 000 = 75 000（元）。(2) 结转收入：借：主营业务收入 500 000 元；贷：本年利润 500 000 元。结转成本、费用和所得税费用：借：本年利润 425 000 元；贷：主营业务成本 320 000 元，贷：税金及附加 8 000 元，贷：销售费用 25 000 元，贷：管理费用 42 000 元，贷：财务费用 5 000 元，贷：所得税费用 25 000 元。结转后“本年利润”账户贷方发生额 500 000 元、借方发生额 425 000 元，贷方余额 75 000 元，即本月净利润。(3) 编制财务报表前的准备与结账工作包括：进行账证核对、账账核对、账实核对，必要时进行财产清查；进行期末账项调整，如计提固定资产折旧、摊销无形资产和长期待摊费用、计提职工薪酬、结转已销产品成本、计提相关税费等；结转收入、费用类账户至“本年利润”，计算并结转所得税费用；结出各账户本期发生额和期末余额，按规定办理月结、年结；检查账簿记录是否完整、正确，为编制财务报表提供真实可靠的账簿资料。答出其中三类工作即可。评分要点：第(1)问营业利润 100 000 元得 2 分，利润总额 100 000 元得 1 分，净利润 75 000 元得 2 分，共 5 分（须列出算式或计算过程，结果正确但未写过程的酌情扣 1 分）；第(2)问结转收入分录正确得 1 分，结转成本费用及所得税费用分录正确得 2 分（科目和金额均正确），共 3 分；第(3)问答出三项期末结账与准备工作得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查期末结转损益和利润的计算。营业利润以营业收入为基础，减去营业成本、税金及附加、销售费用、管理费用、财务费用等期间费用；利润总额在营业利润基础上考虑营业外收支；净利润再扣除所得税费用。期末应将收入类账户余额转入“本年利润”贷方，将费用类账户余额转入“本年利润”借方，结转后损益类账户通常无余额。编制财务报表前还应完成对账、账项调整和结账等准备工作。常见错误是把营业外收支计入营业利润，或结转时把借贷方向记反。",
+      "tags": [
+        "期末结账",
+        "本年利润",
+        "利润计算",
+        "财务报表"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-acct-tax-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-acct-tax-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-acct-tax-03",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-acct-tax-04",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-acct-tax-05",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-acct-tax-06",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-acct-tax-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-acct-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-acct-finance-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-acct-tax-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-acct-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-acct-finance-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-acct-tax-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-acct-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-acct-finance-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-acct-tax-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-acct-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-acct-finance-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-acct-tax-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-acct-tax-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-acct-tax-15",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-acct-tax-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-acct-finance-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-acct-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-acct-tax-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-acct-finance-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-acct-tax-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 申报前准备：确认纳税人身份、适用计税方法和税率（按现行规定及题目给定条件），收集销项、进项、留抵、进项转出等资料。\n(2) 发票与数据核对：核对开票系统销售额、税额与账簿收入、销项税额；核对扣税凭证用途确认情况和进项税额，检查不得抵扣或需转出的项目。\n(3) 计算税款：正确区分含税与不含税销售额，计算销项税额、可抵扣进项税额和应纳增值税额，有留抵的按规定结转。\n(4) 填写申报表及附列资料：按申报表项目和逻辑关系填列，检查表内、表间勾稽关系，确保与账簿、发票数据一致。\n(5) 复核、提交、缴款与归档：由制表人自查、复核人复核后在申报期限内通过办税系统提交申报表，按规定期限缴纳税款并取得完税凭证；将申报表、附列资料、完税凭证等整理归档，发现申报错误及时按规定更正。\n评分要点：申报前准备得 2 分；发票与数据核对得 2 分；税款计算得 2 分；填写申报表及检查勾稽关系得 2 分；复核提交、缴款与归档得 2 分。答出上述五点得 10 分，若表述合理、覆盖对应环节可相应给分；意思相近即可，合计 10 分。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-acct-tax-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 销售设备销项税额 = 640 000 × 13% = 83 200（元）；安装服务不含税销售额 = 21 800 ÷ (1 + 9%) = 20 000（元），销项税额 = 20 000 × 9% = 1 800（元）；本月销项税额合计 = 83 200 + 1 800 = 85 000（元）。\n(2) 因管理不善造成原材料霉烂变质，属于非正常损失，其进项税额不得抵扣，应转出：30 000 × 13% = 3 900（元）；扣除转出后的本月可抵扣进项税额 = 52 000 - 3 900 = 48 100（元）；本月应纳增值税额 = 85 000 - 48 100 - 6 000 = 30 900（元）。\n(3) 核对要点：① 核对开票系统销售额、税额与申报表销项税额、账簿主营业务收入是否一致，并检查未开票收入、视同销售、红字发票等是否完整申报；② 核对扣税凭证用途确认结果、进项税额与账簿记录，检查不得抵扣项目、进项税额转出是否已正确反映；③ 核对上期留抵税额与上期申报表结转数据；④ 检查申报表主表与附列资料的表内、表间勾稽关系，并与财务报表相关数据衔接。发现申报表销项税额小于开票系统数据时，应查明原因（如漏填发票、未开票收入或视同销售未申报、含税换算错误、红字发票处理错误等），更正申报数据，确保申报表、开票系统和账簿一致后再提交，并留存复核记录；如已提交，应按规定办理更正申报，涉及补缴税款的按规定补缴。\n评分要点：第(1)问销售设备销项税额 83 200 元得 1 分，安装服务销项税额 1 800 元得 1 分，销项税额合计 85 000 元得 1 分，共 3 分；第(2)问应转出进项税额 3 900 元得 1 分，扣除转出后的可抵扣进项税额 48 100 元得 1 分，应纳增值税额 30 900 元得 1 分，共 3 分；第(3)问每答出一点合理核对要点得 1 分，至少三点得 3 分，正确处理申报表与开票数据差异得 1 分，共 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-acct-tax-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 职工福利费：扣除限额 = 600 × 14% = 84（万元），实际发生 90 万元，超过限额 6 万元，调增 6 万元；② 业务招待费：按发生额 60% 计算为 30 × 60% = 18（万元），按销售收入 5‰ 计算为 2 000 × 5‰ = 10（万元），两者取较低者 10 万元准予扣除，调增 30 - 10 = 20（万元）；③ 公益性捐赠：扣除限额 = 700 × 12% = 84（万元），实际发生 100 万元，超过限额 16 万元，调增 16 万元；④ 税收滞纳金 5 万元不得在税前扣除，调增 5 万元；⑤ 财政性资金 40 万元为不征税收入，调减 40 万元。\n(2) 全年应纳税所得额 = 700 + 6 + 20 + 16 + 5 - 40 = 707（万元）。\n(3) 全年应纳企业所得税额 = 707 × 25% = 176.75（万元）；汇算清缴应补税额 = 176.75 - 150 = 26.75（万元）。\n评分要点：第(1)问职工福利费调增 6 万元得 1 分，业务招待费调增 20 万元得 1 分，公益性捐赠调增 16 万元得 1 分，税收滞纳金调增 5 万元得 1 分，不征税收入调减 40 万元得 1 分，共 5 分；第(2)问全年应纳税所得额 707 万元得 2 分；第(3)问全年应纳企业所得税额 176.75 万元得 2 分，汇算清缴应补税额 26.75 万元得 1 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-acct-tax-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 税收制度的基本要素包括纳税人、征税对象和税率，其中纳税人是纳税义务的承担者，征税对象是征税的客体，税率是应纳税额与征税对象之间的比例，是税收制度的中心环节。此外，还包括纳税环节、纳税期限、纳税地点、税收优惠、法律责任等要素。(2) 按征税对象分类，税收通常可以分为流转税（货物和劳务税，如增值税、消费税）、所得税（如企业所得税、个人所得税）、财产税（如房产税、契税等）、资源税（如资源税、城镇土地使用税等）和行为税（如印花税、城市维护建设税等）。答出其中四类即可，并各举一例。(3) 企业应当拒绝“不开发票可以便宜”的要求，依法如实开具发票、确认收入并申报纳税。发票是购销商品、提供或者接受服务等经营活动中收付款的凭证，也是企业进行会计核算和税务机关进行税收征管的重要依据。发票管理的基本要求包括：按规定领用发票，不得转借、转让、代开发票；按照规定的时限、顺序、栏目，全部联次一次性如实开具，并加盖发票专用章；不得虚开发票，不得开具与实际经营业务不符的发票；妥善保管发票及发票存根联、发票登记簿，按规定期限保存；接受税务机关的监督检查等。答出其中三项即可。评分要点：第(1)问答出纳税人、征税对象、税率三个基本要素得 2 分；第(2)问答出四类税种并适当举例得 3 分（答出四类得 2 分，分类与举例基本正确得 1 分）；第(3)问答出应拒绝该要求、依法如实开票并申报纳税得 2 分，答出发票管理基本要求三项得 3 分（每项 1 分），共 5 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-acct-finance-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 设备入账价值 = 200 000 + 10 000 + 5 000 = 215 000（元）。购入设备：借：在建工程 200 000 元；贷：银行存款 200 000 元。领用原材料：借：在建工程 10 000 元；贷：原材料 10 000 元。支付安装费：借：在建工程 5 000 元；贷：银行存款 5 000 元。达到预定可使用状态：借：固定资产 215 000 元；贷：在建工程 215 000 元。(2) 设备年折旧额 =（215 000 − 3 000）÷ 5 = 42 400（元）；专利权每月摊销额 = 120 000 ÷ 10 ÷ 12 = 1 000（元）。固定资产当月增加的，当月不计提折旧，从下月起计提，因此设备 2026 年 12 月不计提折旧，自 2027 年 1 月起计提；无形资产当月增加的，当月开始摊销，因此专利权 2026 年 12 月应摊销 1 000 元。专利权当月摊销分录：借：管理费用 1 000 元；贷：累计摊销 1 000 元。(3) 相同点：固定资产折旧和无形资产摊销都是将资产的应计折旧额或应摊销金额在预计使用寿命内系统分摊，计入相关成本或费用，以反映资产价值的消耗；二者都应考虑使用寿命、预计净残值（无形资产一般为零）和减值等因素。不同点：固定资产折旧方法包括年限平均法、工作量法、双倍余额递减法、年数总和法等，无形资产摊销一般采用直线法；固定资产通过“累计折旧”科目核算，无形资产通过“累计摊销”科目核算；固定资产当月增加当月不计提折旧、下月起计提，无形资产当月增加当月开始摊销；固定资产是有形资产，无形资产没有实物形态。答出两点异同即可。评分要点：第(1)问入账价值 215 000 元得 1 分；购入设备、领用原材料、支付安装费、转入固定资产四笔分录共得 3 分（分录科目、借贷方向和金额均正确得 3 分，错一笔扣 1 分，扣完为止），共 4 分；第(2)问年折旧额 42 400 元得 1 分，每月摊销额 1 000 元得 1 分，正确说明 2026 年 12 月设备不计提折旧、专利权当月应摊销得 1 分，摊销分录正确得 1 分，共 4 分；第(3)问答出两点异同得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-acct-basic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 营业利润 = 500 000 − 320 000 − 8 000 − 25 000 − 42 000 − 5 000 = 100 000（元）；由于不考虑营业外收支等其他因素，利润总额 = 100 000 元；净利润 = 100 000 − 25 000 = 75 000（元）。(2) 结转收入：借：主营业务收入 500 000 元；贷：本年利润 500 000 元。结转成本、费用和所得税费用：借：本年利润 425 000 元；贷：主营业务成本 320 000 元，贷：税金及附加 8 000 元，贷：销售费用 25 000 元，贷：管理费用 42 000 元，贷：财务费用 5 000 元，贷：所得税费用 25 000 元。结转后“本年利润”账户贷方发生额 500 000 元、借方发生额 425 000 元，贷方余额 75 000 元，即本月净利润。(3) 编制财务报表前的准备与结账工作包括：进行账证核对、账账核对、账实核对，必要时进行财产清查；进行期末账项调整，如计提固定资产折旧、摊销无形资产和长期待摊费用、计提职工薪酬、结转已销产品成本、计提相关税费等；结转收入、费用类账户至“本年利润”，计算并结转所得税费用；结出各账户本期发生额和期末余额，按规定办理月结、年结；检查账簿记录是否完整、正确，为编制财务报表提供真实可靠的账簿资料。答出其中三类工作即可。评分要点：第(1)问营业利润 100 000 元得 2 分，利润总额 100 000 元得 1 分，净利润 75 000 元得 2 分，共 5 分（须列出算式或计算过程，结果正确但未写过程的酌情扣 1 分）；第(2)问结转收入分录正确得 1 分，结转成本费用及所得税费用分录正确得 2 分（科目和金额均正确），共 3 分；第(3)问答出三项期末结账与准备工作得 2 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

@@ -210,8 +210,8 @@ data class ModelSettings(
     val model: String = ProviderPreset.DEEPSEEK.defaultModel,
     val apiKey: String = "",
     /**
-     * 可选的独立 DeepSeek 云端语音识别 Key。当前模型服务为 DeepSeek 时优先复用 [apiKey]；
-     * 其他服务商下用于应用内语音输入（同步时映射到端到端加密 vault 的 DEEPSEEK_API_KEY）。
+     * 可选的独立 DeepSeek 云端语音识别 Key（自备 Key，优先级最高）。当前模型服务为 DeepSeek 时优先复用 [apiKey]；
+     * 其他服务商/Pro 设置下也可填写，用于自备 Key 直连云端识别（同步时映射到端到端加密 vault 的 DEEPSEEK_API_KEY）。
      */
     val deepseekAsrKey: String = "",
     /** 用户最后一次显式保存设置的时间（epoch ms）；0 表示从未保存过。云端同步据此决定是否上传 android.settings。 */

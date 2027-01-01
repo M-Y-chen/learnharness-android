@@ -1,0 +1,2071 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-log-procurement-b",
+  "title": "采购助理岗位笔试模拟卷（B卷）",
+  "jobId": "job-log-procurement",
+  "jobTitle": "采购助理",
+  "familyId": "fam-logistics",
+  "familyTitle": "物流与供应链",
+  "directionId": "log",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "采购助理为一批 500 件的物料进行比价。三家供应商均满足质量和交期要求，报价如下：甲单价 19.5 元/件，含运费；乙单价 18.8 元/件，另需支付运费 600 元；丙单价 20 元/件，含运费。仅从采购总成本比较，下列判断正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "选择乙，采购总成本 9 400 元"
+        },
+        {
+          "id": "B",
+          "text": "选择甲，采购总成本 9 750 元"
+        },
+        {
+          "id": "C",
+          "text": "选择乙，采购总成本 10 000 元"
+        },
+        {
+          "id": "D",
+          "text": "选择丙，采购总成本 10 000 元"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。甲总成本=19.5×500=9 750 元；乙总成本=18.8×500+600=9 400+600=10 000 元；丙总成本=20×500=10 000 元。三家相比，甲的总成本最低，应选甲。A 项只算了乙的货款 9 400 元，漏加运费 600 元；C、D 两项总成本虽算对，但均高于甲的 9 750 元。",
+      "tags": [
+        "采购助理",
+        "询价比价",
+        "采购成本",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "供应商通知采购助理：某批生产急需物料因产能紧张，交期需推迟 5 天。生产部门原计划 3 天后开始领用。采购助理下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等供应商确定新交期后再通知生产部门，避免引起不必要的紧张"
+        },
+        {
+          "id": "B",
+          "text": "自行决定取消订单，改从零售市场高价采购，不再报告"
+        },
+        {
+          "id": "C",
+          "text": "核实延误原因和最快可交期，评估对生产的影响，立即报告采购主管；同时联系供应商加急、分批交货或寻找替代供应，协调生产、仓库调整领用计划，并及时反馈需求部门"
+        },
+        {
+          "id": "D",
+          "text": "要求供应商按原交期交货，至于其如何生产由供应商自行解决"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。交期延误影响生产领用时，采购助理应核实原因和最快交期，评估影响并立即报告主管，同时协调加急、分批、替代供应和生产领用调整，及时反馈需求部门。A 项隐瞒延误会让生产措手不及，扩大停线风险；B 项擅自取消订单并高价采购且不报告，不符合制度和权限；D 项只提要求不协助解决问题，可能延误生产。",
+      "tags": [
+        "采购助理",
+        "交期延误",
+        "供应协调"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "某采购订单约定采购 200 件，单价 25 元/件。到货验收数量 200 件、质量合格，仓库已按合同单价办理入库；供应商开具的发票却按 26 元/件、数量 200 件开具，金额 5 200 元。采购助理下列处理正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按发票金额 5 200 元提交付款，单价差异以后再说"
+        },
+        {
+          "id": "B",
+          "text": "自行将发票单价改为 25 元、金额改为 5 000 元，不通知供应商和财务"
+        },
+        {
+          "id": "C",
+          "text": "请仓库按 26 元/件重新办理入库，使入库单价与发票一致"
+        },
+        {
+          "id": "D",
+          "text": "暂不提交付款，核对采购订单、入库验收单和发票；与供应商确认，按合同单价 25 元/件计算应结算 200×25=5 000 元，由供应商按规定更正发票或冲减 200 元，并记录差异、按审批处理"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。到货验收数量 200 件、质量合格，按合同单价 25 元/件计算，应结算 200×25=5 000 元；发票按 26 元/件开具 5 200 元，差异 200 元。采购助理应暂缓付款，核对三单并与供应商确认，由供应商按规定更正发票或冲减，记录差异并按审批处理。A 项按错误单价全额付款会使企业多付 200 元且差异被掩盖；B 项自行改票不合规，发票应由供应商按规定更正；C 项让仓库按错误单价入库，会造成账实、账证不符并掩盖发票差错。",
+      "tags": [
+        "采购助理",
+        "到货对账",
+        "发票差异",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "采购助理在整理供应商资料时发现，参与本次询价的某供应商负责人是自己的近亲属，该供应商报价较低，采购主管尚未知情。采购助理下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主动向采购主管申报关联关系并回避本次询价、比价和评审工作，由其他人员按规定办理，并做好记录"
+        },
+        {
+          "id": "B",
+          "text": "不必申报，只要在评审时按报价客观打分即可"
+        },
+        {
+          "id": "C",
+          "text": "向该供应商透露其他供应商的报价，帮助其确保中选，再按正常流程评审"
+        },
+        {
+          "id": "D",
+          "text": "直接把该供应商的报价作废，不必说明理由，也不必向任何人报告"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。与供应商存在近亲属等关联关系时，应主动申报并回避本次询价、比价和评审，由其他人员按制度办理并做好记录，保证采购公正、可追溯。B 项未申报关联关系，即使自认为客观，也可能影响评审公正性和公司信任；C 项泄露其他供应商报价并帮助其中选，属于严重违规和利益输送；D 项擅自作废报价且不报告，处理方式不当，应申报回避并由主管按制度处理，而不是私下作废。",
+      "tags": [
+        "采购助理",
+        "利益冲突",
+        "关联关系",
+        "廉洁合规"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "采购助理需采购 400 件物料。甲供应商报价：单价 60 元/件，含运费；乙供应商报价：单价 58 元/件，另需支付运费 500 元，且一次订购不少于 400 件时可享受 5% 的批量折扣。仅从采购总成本比较，下列判断正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "选择甲，采购总成本 24 000 元"
+        },
+        {
+          "id": "B",
+          "text": "选择乙，采购总成本 22 540 元"
+        },
+        {
+          "id": "C",
+          "text": "选择乙，采购总成本 23 200 元"
+        },
+        {
+          "id": "D",
+          "text": "选择乙，采购总成本 22 040 元"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。甲总成本=60×400=24 000 元；乙采购 400 件达到优惠门槛，优惠后单价=58×(1-5%)=55.1 元，货款=55.1×400=22 040 元，加运费 500 元后总成本=22 540 元，低于甲的 24 000 元，应选乙。A 项甲的金额算对但总成本高于乙；C 项 23 200 元未享受批量折扣（58×400=23 200）；D 项 22 040 元只算了折后货款，漏加运费 500 元。",
+      "tags": [
+        "采购助理",
+        "数量折扣",
+        "采购成本",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "某采购订单总价 80 000 元，合同约定：货到验收合格后 30 天内付款；若在 10 天内付款，可享受 2% 的现金折扣。该批货物验收合格后第 8 天，公司决定付款。采购助理申请支付的金额应为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "80 000 元"
+        },
+        {
+          "id": "B",
+          "text": "79 200 元"
+        },
+        {
+          "id": "C",
+          "text": "78 400 元"
+        },
+        {
+          "id": "D",
+          "text": "76 000 元"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。第 8 天付款在 10 天折扣期内，可享受 2% 现金折扣：折扣额=80 000×2%=1 600 元，实付=80 000-1 600=78 400 元。A 项未考虑现金折扣；B 项 79 200 元对应 1% 的折扣，比例用错；D 项 76 000 元对应 5% 的折扣，计算错误。",
+      "tags": [
+        "采购助理",
+        "付款条件",
+        "现金折扣",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-03",
+      "topic": "需求预测与计划",
+      "prompt": "某商品最近 4 个月的实际销量按时间先后依次为 120 件、130 件、150 件、160 件。采用加权移动平均法预测第 5 个月销量，由远及近的权重分别为 0.1、0.2、0.3、0.4，则预测值为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "147"
+        },
+        {
+          "id": "B",
+          "text": "140"
+        },
+        {
+          "id": "C",
+          "text": "133"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。加权移动平均预测值 = 120 × 0.1 + 130 × 0.2 + 150 × 0.3 + 160 × 0.4 = 12 + 26 + 45 + 64 = 147（件）。B 140 件是简单算术平均值（(120 + 130 + 150 + 160) ÷ 4 = 140），没有按权重计算；C 133 件把权重顺序用反（120 × 0.4 + 130 × 0.3 + 150 × 0.2 + 160 × 0.1 = 133），相当于给较早的数据更高权重；D 160 件是直接把最近一期实际值当作预测值，属于朴素预测，未使用加权平均。",
+      "tags": [
+        "需求预测",
+        "加权移动平均法",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-03",
+      "topic": "物流设施与设备",
+      "prompt": "某仓库需要把托盘货物从卸货月台搬运到 4 米高的横梁货架，作业地点不固定，且要求搬运设备具有一定灵活性。下列设备中最适宜的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "叉车"
+        },
+        {
+          "id": "B",
+          "text": "手动液压托盘搬运车"
+        },
+        {
+          "id": "C",
+          "text": "带式输送机"
+        },
+        {
+          "id": "D",
+          "text": "集装箱正面吊"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。叉车可以配装货叉，将托盘货物从月台搬运到货架并提升到 4 米高度，作业地点灵活，适合此类托盘化、中短距离、需垂直提升的作业。B 手动液压托盘搬运车只能在低高度水平搬运托盘，不能把货物送上 4 米高的货架；C 带式输送机适合固定线路上的连续输送，难以灵活完成月台到不同货位、不同高度的托盘搬运；D 集装箱正面吊主要用于集装箱堆场的装卸和短距离搬运，不适用于仓库横梁货架存取。",
+      "tags": [
+        "物流设备",
+        "叉车",
+        "托盘",
+        "装卸搬运"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-03",
+      "topic": "会计科目与借贷记账法",
+      "prompt": "某企业收到客户预付的货款 20 000 元，已存入银行，但尚未向客户交付商品。不考虑增值税等其他因素，下列会计分录中正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "借：银行存款 20 000 元；贷：预收账款 20 000 元"
+        },
+        {
+          "id": "B",
+          "text": "借：银行存款 20 000 元；贷：主营业务收入 20 000 元"
+        },
+        {
+          "id": "C",
+          "text": "借：预收账款 20 000 元；贷：银行存款 20 000 元"
+        },
+        {
+          "id": "D",
+          "text": "借：应收账款 20 000 元；贷：主营业务收入 20 000 元"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。企业收到客户预付货款时，银行存款增加 20 000 元，应借记“银行存款”；但尚未交付商品，不符合收入确认条件，不能确认主营业务收入，而是形成一项负债，应贷记“预收账款”20 000 元。B 提前确认了主营业务收入，不符合收入确认条件；C 把借贷方向记反，且预收账款应因收到款项而增加（贷记），而不是减少（借记）；D 虚增了应收账款和主营业务收入，企业实际已收到款项，且商品尚未交付。",
+      "tags": [
+        "借贷记账法",
+        "会计分录",
+        "预收账款"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-04",
+      "topic": "生产物流与库存协同",
+      "prompt": "某企业计划推行准时制生产，以降低工序间在制品库存。下列做法中，与该思路最相符的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为了应对任何波动，把各工序之间的在制品库存尽可能堆高，库存越多越安全"
+        },
+        {
+          "id": "B",
+          "text": "只追求设备不停机，前道工序不顾后道需要，连续大批量生产"
+        },
+        {
+          "id": "C",
+          "text": "由后道工序按需向前道工序发出需求信号，前道工序小批量、多频次补充，并缩短换型和生产准备时间"
+        },
+        {
+          "id": "D",
+          "text": "取消所有质量检验，以加快物料流转"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。准时制生产强调按需生产、消除浪费，后道工序在需要时向前道工序发出需求信号（如看板），前道工序据此小批量、多频次补充，并尽量缩短换型和准备时间，以减少在制品库存，C 正确。A 错误：大量在制品会掩盖生产问题、增加库存和资金占用，与准时制理念相反；B 错误：不顾后道需求的大批量生产会造成过量生产和工序间积压；D 错误：准时制要求质量在工序内保证，不能取消质量检验，否则不合格品流入后道会造成更大浪费。",
+      "tags": [
+        "准时制生产",
+        "拉动式生产",
+        "在制品",
+        "库存协同"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-04",
+      "topic": "物流成本与绩效",
+      "prompt": "某企业当月发生运输费 20 万元、仓储费 12 万元、包装费 8 万元、物流管理费 8 万元，当月销售额为 400 万元。若下月销售额预计为 500 万元，物流成本率保持不变，则下月物流成本预计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "57.6"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。当月物流成本合计 = 20 + 12 + 8 + 8 = 48（万元），物流成本率 = 48 ÷ 400 × 100% = 12%；下月物流成本 = 500 × 12% = 60（万元）。A 认为物流成本总额保持 48 万元不变，未随销售额变化；B 用 48 × 1.2 = 57.6，把销售额增长幅度误按 100 ÷ 500 = 20% 计算；D 在 60 万元基础上又按 1.2 重复放大，重复计算了增长因素。",
+      "tags": [
+        "物流成本",
+        "物流成本率",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-04",
+      "topic": "原始凭证与记账凭证",
+      "prompt": "会计人员在审核原始凭证时，发现一张购货发票的金额有错误。下列处理方式中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "由会计人员直接在发票上更正，并在更正处签字"
+        },
+        {
+          "id": "B",
+          "text": "退回原单位，由原单位经办人在发票上更正并加盖印章"
+        },
+        {
+          "id": "C",
+          "text": "退回原单位，由出具单位重开，不得在原始凭证上更正"
+        },
+        {
+          "id": "D",
+          "text": "由本单位负责人签字批准后，按会计人员核实的金额入账"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。原始凭证有错误的，应当由出具单位重开或者更正，更正处应当加盖出具单位印章；但原始凭证金额有错误的，应当由出具单位重开，不得在原始凭证上更正。因此金额有错误的购货发票应退回原单位重开，C 正确。A 由会计人员自行更正、B 在金额错误的发票上更正、D 未经重开即按核实金额入账，均不符合原始凭证金额错误的处理要求。",
+      "tags": [
+        "原始凭证",
+        "凭证审核"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-05",
+      "topic": "运输与配送管理",
+      "prompt": "某企业需将 30 吨货物从甲地运往乙地，要求 2 天内送达。公路运输每吨 180 元，装卸费合计 600 元，2 天可送达；铁路运输每吨 120 元，两端接驳及装卸费合计 2 400 元，需 4 天。下列判断正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "公路总费用 6 000 元，比铁路总费用 8 400 元低 2 400 元，应选公路"
+        },
+        {
+          "id": "B",
+          "text": "铁路总费用 3 600 元，比公路总费用 6 000 元低 2 400 元，应选铁路"
+        },
+        {
+          "id": "C",
+          "text": "两者总费用相同，且都能满足 2 天送达要求，可任选其一"
+        },
+        {
+          "id": "D",
+          "text": "两者总费用均为 6 000 元，但铁路需 4 天、无法满足 2 天要求，因此若时效为必须满足的条件，应选公路"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。公路总费用 = 30 × 180 + 600 = 5 400 + 600 = 6 000（元）；铁路总费用 = 30 × 120 + 2 400 = 3 600 + 2 400 = 6 000（元），两者总费用相同。但铁路需要 4 天，无法满足 2 天送达要求，因此在时效为硬约束时应选择公路，D 正确。A 把铁路总费用误算为 8 400 元并误判公路更便宜；B 只算了铁路运费 3 600 元，漏掉两端接驳及装卸费 2 400 元；C 错在认为铁路也能满足 2 天送达要求。",
+      "tags": [
+        "运输成本",
+        "运输方式选择",
+        "运输时效",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-05",
+      "topic": "物流标准化与绿色物流",
+      "prompt": "某配送企业计划从多个方面减少物流活动对环境的影响。下列做法中，最符合绿色物流理念的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为赶时效，把大批货物拆成多个小批量高频率运输，车辆空驶也照常发车"
+        },
+        {
+          "id": "B",
+          "text": "为降低包装成本，使用一次性不可降解塑料袋多层缠绕，破损后直接丢弃"
+        },
+        {
+          "id": "C",
+          "text": "把废旧包装和退回商品直接混入生活垃圾，不再分类处理"
+        },
+        {
+          "id": "D",
+          "text": "推广可循环周转箱，优化配送路线、提高车辆装载率，并开展包装回收和退货再利用"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。使用可循环周转箱可以减少一次性包装消耗；优化路线和提高装载率能减少空驶、油耗和尾气排放；包装回收和退货再利用属于逆向物流和资源循环利用，符合绿色物流理念。A 小批量高频次运输并允许空驶，会增加车辆出行和排放；B 使用不可降解包装并随意丢弃，会增加固体废弃物和环境污染；C 将废旧包装和退回商品混入生活垃圾，既浪费可回收资源，也可能造成污染。",
+      "tags": [
+        "绿色物流",
+        "可循环包装",
+        "共同配送",
+        "逆向物流"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-05",
+      "topic": "账簿登记与错账更正",
+      "prompt": "某企业以银行存款支付短期借款利息 1 800 元，记账凭证中借记“财务费用”、贷记“银行存款”，但金额误写为 180 元，并已登记入账。发现该错误后，正确的更正方法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "划线更正法，在账簿上将 180 元划去改为 1 800 元并盖章"
+        },
+        {
+          "id": "B",
+          "text": "红字更正法，用红字冲销 180 元后重新登记 1 800 元"
+        },
+        {
+          "id": "C",
+          "text": "红字更正法，用红字补记 1 620 元"
+        },
+        {
+          "id": "D",
+          "text": "补充登记法，按少记金额 1 620 元补记"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。该笔业务记账凭证的会计科目正确，只是金额少记了 1 800 − 180 = 1 620（元），且已登记入账，应采用补充登记法：按少记金额 1 620 元填制一张与原记账凭证会计科目相同的记账凭证，并据以登记入账。A 划线更正法适用于记账凭证无误、账簿记录有笔误的情况，本题错误源于记账凭证金额写错，不能直接改账簿；B 红字更正法适用于金额多记或会计科目错误，本题是金额少记；C 用红字补记不符合更正规则，红字一般用于冲销多记金额或错误记录。",
+      "tags": [
+        "错账更正",
+        "补充登记法"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-06",
+      "topic": "供应链风险与数字化",
+      "prompt": "某零售企业与主要供应商共享门店销售、库存和预测数据，供应商据此安排补货，缺货和库存积压同时下降。这一做法最能体现供应链数字化的哪项作用？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "用信息系统完全替代人工，不再需要任何人工决策"
+        },
+        {
+          "id": "B",
+          "text": "通过信息共享和业务协同提高供应链可见性与响应速度，减少信息失真和库存失衡"
+        },
+        {
+          "id": "C",
+          "text": "主要作用是减少办公纸张消耗，降低行政管理费用"
+        },
+        {
+          "id": "D",
+          "text": "通过提高安全库存消除所有供应风险"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。零售企业和供应商共享销售、库存和预测数据，使供应商能够及时掌握真实需求并安排补货，提高了供应链的可见性和响应速度，减少需求信息逐级放大造成的牛鞭效应、缺货和库存失衡，B 最符合材料。A 错误：数字化系统是辅助决策和执行的工具，不能完全替代人工判断、沟通和异常处理；C 错误：减少纸张消耗只是附带效果，材料体现的核心作用是信息共享和协同补货；D 错误：提高安全库存与共享数据、协同补货的作用机理不同，也不能消除所有供应风险。",
+      "tags": [
+        "供应链数字化",
+        "信息共享",
+        "可见性",
+        "牛鞭效应"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-06",
+      "topic": "物流信息技术与智慧物流",
+      "prompt": "某服装仓库在入库时为每件商品贴上电子标签，货物整箱通过读写器通道时，系统即可批量读取箱内各件商品的标签信息并完成入库登记，无需逐件扫描条码。这主要利用了（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "全球定位系统（GPS）"
+        },
+        {
+          "id": "B",
+          "text": "射频识别（RFID）技术"
+        },
+        {
+          "id": "C",
+          "text": "地理信息系统（GIS）"
+        },
+        {
+          "id": "D",
+          "text": "电子数据交换（EDI）"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。射频识别（RFID）利用射频信号通过空间耦合或读写器读取电子标签中的信息，可非接触、批量识别一定范围内的标签，适合整箱货物快速入库登记。A GPS 通过卫星定位获取车辆或货物的位置，不用于识别商品身份信息；C GIS 用于空间数据管理和分析，不读取电子标签；D EDI 用于企业之间按标准报文交换单证数据，不解决仓库现场批量识别商品的读取问题。",
+      "tags": [
+        "物流信息技术",
+        "RFID",
+        "自动识别",
+        "入库"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-06",
+      "topic": "期末结账与财务报表编制基础",
+      "prompt": "某企业年末有关账户余额如下（单位：万元）：库存现金 5，银行存款 95，应收账款 60，存货 80，固定资产 200，累计折旧 40，应付账款 70，短期借款 50，实收资本 200，未分配利润 80。不考虑其他因素，该企业年末资产负债表中“固定资产”项目的列报金额为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "200"
+        },
+        {
+          "id": "B",
+          "text": "160"
+        },
+        {
+          "id": "C",
+          "text": "240"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。资产负债表中的“固定资产”项目，应根据“固定资产”科目期末余额减去“累计折旧”和“固定资产减值准备”等科目期末余额后的金额填列。本题中固定资产原值 200 万元、累计折旧 40 万元，因此列报金额 = 200 − 40 = 160（万元）。A 未扣除累计折旧；C 错误地把累计折旧加到固定资产原值上；D 的 120 万元没有依据。其余账户资料可用于核对：资产总计 5 + 95 + 60 + 80 + 160 = 400（万元），负债合计 70 + 50 = 120（万元），所有者权益合计 200 + 80 = 280（万元），120 + 280 = 400（万元），会计等式成立。",
+      "tags": [
+        "财务报表",
+        "资产负债表",
+        "固定资产"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "关于采购助理办理到货对账与付款申请，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "办理付款前应核对采购订单、送货或入库验收单、发票，三者品名规格、数量、单价和金额应一致"
+        },
+        {
+          "id": "B",
+          "text": "只要供应商开具了发票，即使数量和单价不符也可先付款，事后再调整"
+        },
+        {
+          "id": "C",
+          "text": "到货数量短少时，应按订单数量全额确认并付款，短缺部分由仓库自行承担"
+        },
+        {
+          "id": "D",
+          "text": "发现数量、质量或价格差异时，应暂缓相关款项支付，与供应商、仓库核对确认，按合同和审批流程处理并留存记录"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项三单核对一致是付款申请的前提，可防止无依据付款；D 项发现差异暂缓支付、核对确认并按合同和审批处理并留痕，能避免损失和纠纷。B 项票货不符先付款会使企业多付或重复付款，事后追回困难；C 项应按实际验收合格数量结算，短缺部分由供应商补货或冲减，不应当由仓库承担。",
+      "tags": [
+        "采购助理",
+        "到货对账",
+        "付款申请"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "关于采购助理的廉洁与合规要求，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "供应商赠送的购物卡金额不大，可以收下并优先照顾其订单"
+        },
+        {
+          "id": "B",
+          "text": "可将公司采购底价、其他供应商报价透露给关系较好的供应商"
+        },
+        {
+          "id": "C",
+          "text": "应遵守公司采购制度和廉洁从业要求，不接受供应商的礼品、回扣、宴请等不当利益"
+        },
+        {
+          "id": "D",
+          "text": "与供应商存在关联关系或利益冲突时应主动申报并回避，发现违规行为应按渠道报告"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项不接受供应商礼品、回扣、宴请等不当利益，是采购廉洁从业的基本要求；D 项主动申报关联关系或利益冲突并回避，发现违规按渠道报告，可防范利益输送。A 项收受购物卡属于不当利益，金额大小不影响违规性质，更不能因此优先照顾订单；B 项泄露采购底价和报价破坏公平竞争，可能构成串标或利益输送。",
+      "tags": [
+        "采购助理",
+        "廉洁从业",
+        "利益冲突"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "关于采购助理的采购资料与供应商档案管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "采购申请单、比价记录、合同或订单、验收单、对账单、发票等资料应完整归档、分类编号，便于查询和审计"
+        },
+        {
+          "id": "B",
+          "text": "供应商资质证照、产品资料、报价记录和履约评价等应建立档案并定期更新，确保信息有效"
+        },
+        {
+          "id": "C",
+          "text": "采购资料属于内部资料，可以随意带出或拍照发给无关人员"
+        },
+        {
+          "id": "D",
+          "text": "电子台账与纸质单据无需对应，电子记录可以随意删除或修改"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项采购全流程资料完整归档、分类编号，便于对账、查询和审计；B 项建立供应商档案并定期更新资质、报价和履约评价，可保证供应商信息有效、可追溯。C 项采购资料涉及价格、供应商等敏感信息，应按规定保密，不得随意带出或外传；D 项电子台账应与纸质单据对应一致，修改应留痕，不能随意删除。",
+      "tags": [
+        "采购助理",
+        "采购资料",
+        "供应商档案"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-01",
+      "topic": "物流概念与物流系统",
+      "prompt": "关于物流与物流系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物流活动既包括运输、储存等实体作业，也包括信息处理等支撑活动"
+        },
+        {
+          "id": "B",
+          "text": "物流系统追求整体最优，需要在服务水平与物流成本之间进行权衡"
+        },
+        {
+          "id": "C",
+          "text": "商流实现商品所有权转移，物流实现物品的实体流动，二者完全无关"
+        },
+        {
+          "id": "D",
+          "text": "物流只发生在流通领域，生产企业的原材料供应和车间物料搬运不属于物流"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。物流既包含运输、储存、装卸搬运、包装、流通加工、配送等实体作业，也包含贯穿其中的信息处理，A 正确；物流系统由相互制约的功能要素构成，应在满足一定服务水平的前提下追求总成本较低，B 正确。C 错误：商流与物流相互依存、相互配合，并非完全无关；D 错误：物流不仅存在于流通领域，也存在于生产领域，原材料供应物流、生产物流和销售物流都属于物流活动。",
+      "tags": [
+        "物流系统",
+        "物流范围",
+        "商流"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-02",
+      "topic": "采购与供应商管理",
+      "prompt": "关于采购与供应商管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "采购成本不仅包括采购价格，还包括运输、检验、库存、质量不良和供应中断等相关的总成本"
+        },
+        {
+          "id": "B",
+          "text": "选择供应商时价格是唯一标准，只要报价最低就可以忽略质量与交期"
+        },
+        {
+          "id": "C",
+          "text": "对关键物料宜保持适当的备选供应商或供应渠道，以降低单一来源带来的供应中断风险"
+        },
+        {
+          "id": "D",
+          "text": "与供应商建立长期合作时，应明确质量、交期、价格、服务和违约责任，并定期开展绩效评估与沟通"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。采购总成本除了采购价格，还包括运输、检验、库存持有、质量不良、返工和供应中断等成本，A 正确；关键物料保持适当备选供应商或供应渠道，可以降低单一来源中断风险，C 正确；与供应商长期合作应明确质量、交期、价格、服务和违约责任，并定期评估沟通，D 正确。B 错误：价格只是评价供应商的一个方面，忽略质量和交期可能带来质量事故、停线、返工和隐性成本，最终未必降低总成本。",
+      "tags": [
+        "采购成本",
+        "供应商管理",
+        "供应风险"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-02",
+      "topic": "会计要素与会计等式",
+      "prompt": "关于会计要素与会计等式，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "资产 = 负债 + 所有者权益，是编制资产负债表的依据"
+        },
+        {
+          "id": "B",
+          "text": "企业发生的任何经济业务，都会引起资产总额和负债总额同时增加"
+        },
+        {
+          "id": "C",
+          "text": "企业实现收入一般会导致所有者权益增加，且与所有者投入资本无关"
+        },
+        {
+          "id": "D",
+          "text": "一项资产增加、另一项资产减少的业务，不会改变资产总额，也不会影响负债和所有者权益总额"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。资产 = 负债 + 所有者权益是会计基本等式，也是编制资产负债表的依据，A 正确；收入的定义强调其会导致所有者权益增加且与所有者投入资本无关，C 正确；资产内部一增一减的业务（如以银行存款购入原材料）只改变资产结构，资产总额、负债总额和所有者权益总额均不变，D 正确。B 错误：经济业务对会计等式的影响有多种类型，既有资产和负债同增，也有资产和所有者权益同增、资产和负债同减、资产内部一增一减、负债内部一增一减等，并非任何业务都会使资产和负债同时增加。",
+      "tags": [
+        "会计等式",
+        "会计要素",
+        "收入"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-03",
+      "topic": "物流设施与设备",
+      "prompt": "关于物流设施与设备，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "仓库按保管条件只能分为普通仓库和危险品仓库两类"
+        },
+        {
+          "id": "B",
+          "text": "货架可以提高仓库的空间利用率，便于商品分类存放和先进先出管理"
+        },
+        {
+          "id": "C",
+          "text": "托盘是实现货物集装化、单元化搬运和储存的重要器具"
+        },
+        {
+          "id": "D",
+          "text": "带式输送机适合远距离、大批量的干线运输，不能用于仓库内部搬运"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。货架向空中发展，可提高空间利用率，并配合层数、货位划分和标识实现分类存放与先进先出，B 正确；托盘把零散货物集装成单元，便于叉车搬运、货架存放和全程机械化作业，C 正确。A 错误：仓库按保管条件还可分为保温仓库、冷藏仓库、恒温恒湿仓库等，并非只有两类；D 错误：带式输送机主要用于仓库、配送中心等场所内部的连续、短距离输送，干线运输一般由货车、铁路车辆、船舶等承担。",
+      "tags": [
+        "物流设施",
+        "货架",
+        "托盘",
+        "输送机"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-04",
+      "topic": "生产物流与库存协同",
+      "prompt": "关于生产物流与库存协同，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在制品库存越多，生产系统越稳定，因此企业应尽可能保留大量在制品"
+        },
+        {
+          "id": "B",
+          "text": "推动式生产按计划把前道工序的产出推向后道工序，容易造成工序间在制品积压"
+        },
+        {
+          "id": "C",
+          "text": "拉动式生产由后道工序的需求触发前道工序的补货或生产，有助于减少过量生产和在制品库存"
+        },
+        {
+          "id": "D",
+          "text": "生产计划、采购供应与库存管理应协同联动，按生产节拍和物料齐套情况安排配送与补货"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。推动式生产按计划把前道工序产出推向后道，前后工序节奏不一致时容易形成在制品积压，B 正确；拉动式生产由后道需求触发前道补货或生产，有助于减少过量生产和库存，C 正确；生产计划、采购供应和库存管理需协同联动，按生产节拍和物料齐套情况安排配送与补货，D 正确。A 错误：在制品过多会占用资金、场地并掩盖质量问题，不能简单认为越多越稳定，应控制在合理水平。",
+      "tags": [
+        "生产物流",
+        "推动式生产",
+        "拉动式生产",
+        "库存协同"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "某采购订单采购 500 件物料，单价 36 元/件。供应商分两批到货：第一批 300 件，验收合格 296 件，4 件因外包装破损退回；第二批 200 件，验收合格 200 件。供应商按 500 件全额开具发票，金额 18 000 元。合同约定按验收合格数量结算，破损件由供应商补发或冲减。请回答：\n(1) 计算截至对账日验收合格的数量和按合同应结算的金额；\n(2) 计算发票金额与应结算金额的差异，并说明采购助理应如何处理；\n(3) 说明完成本次对账需要核对哪些单据和内容（至少写出三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 验收合格数量=296+200=496（件）；按合同应结算金额=496×36=17 856（元）。\n(2) 发票金额 18 000 元与应结算金额 17 856 元的差异=18 000-17 856=144（元），即 4 件×36=144 元。处理：暂缓相关款项支付，与供应商、仓库核对破损和退回记录；按合同请供应商就 4 件冲减开票金额（重开或按规定开具红字发票冲减 144 元），或由供应商补发 4 件并验收合格后按实结算；差异处理完毕、单据一致后按审批流程提交付款申请，并留存核对记录。\n(3) 核对单据和内容：采购订单中的品名规格、数量、单价、交期、验收标准、付款条件；送货单和入库验收单中的到货批次、数量、合格数量、破损退回记录；发票中的购买方信息、品名规格、数量、单价、金额、税额等是否与订单和验收一致；合同中的结算和退换货条款；供应商对账函或对账记录；付款申请审批单。\n评分要点：第(1)问合格数量 496 件得 1 分，应结算金额 17 856 元得 2 分，本问共 3 分；第(2)问差异 144 元得 2 分，处理方式合理得 2 分，本问共 4 分；第(3)问每答出一点合理单据或核对内容得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查采购助理按验收合格数量对账、识别发票差异并规范处理的能力。关键在于以“验收合格数量”作为结算基础：第一批实际合格 296 件，第二批 200 件，合计 496 件，对应 17 856 元；发票按 500 件开具 18 000 元，多出 4 件 144 元。发现差异应暂缓付款、核对三单，并按合同由供应商补货或冲减开票。常见错误是按订单数量或发票金额直接付款、用发票金额倒推数量，或自行改票而不走供应商重开、红冲流程。",
+      "tags": [
+        "采购助理",
+        "到货对账",
+        "发票差异",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "采购助理在比价过程中遇到以下情形：某供应商私下表示，只要采购助理在比价表中“适当调整”另一家供应商的报价，使其成为最低价，就可在成交后给采购助理一笔好处费；同时，某内部同事也暗示可“照顾”其推荐的供应商。请回答：\n(1) 指出上述情形可能带来的风险（至少写出三点）。\n(2) 说明采购助理的正确做法（至少写出三点）。\n(3) 为防范类似风险，企业可采取哪些制度和监督措施？（至少写出四点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险：调整报价使比价失真，可能导致企业以更高价格或不合适条件采购，损害企业利益；收受好处费、照顾特定供应商属于商业贿赂和利益输送，采购助理可能面临纪律处分甚至法律责任；破坏公平竞争，损害其他供应商利益和公司信誉；审计、检查时无法解释，给企业带来合规和声誉风险；内部同事干预可能形成小圈子，影响采购公正。\n(2) 正确做法：① 坚守廉洁底线，明确拒绝供应商的好处费和内部同事的不当请托；② 如实记录各供应商报价和比价过程，不修改、不伪造报价资料；③ 及时向采购主管或公司合规、审计渠道报告，保留相关沟通证据；④ 按规定履行比价、审批和回避程序，如与供应商存在关联关系主动申报；⑤ 对供应商的违规行为按制度处理，必要时取消其参与资格。\n(3) 制度与监督：① 建立采购审批、询价比价和供应商准入制度，明确职责分工和权限；② 实行采购、验收、付款等不相容岗位分离，定期轮岗；③ 比价过程留痕，保存报价单、比价表、审批记录，开展定期抽查和审计；④ 设立廉洁承诺、举报渠道和奖惩机制，加强廉洁培训；⑤ 与供应商签订廉洁合作约定，建立违规黑名单；⑥ 关键采购实行集体决策或多人参与，减少个人自由裁量。\n评分要点：第(1)问每答出一点合理风险得 1 分，至少三点得 3 分；第(2)问每答出一点合理做法得 1 分，至少三点得 3 分；第(3)问每答出一点合理制度或监督措施得 1 分，至少四点得 4 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查采购助理面对商业贿赂和内部不当请托时的廉洁底线、报告意识和制度防范能力。比价数据必须真实，不能为特定供应商修改报价，也不能收受好处或接受“照顾”请托；正确做法是拒绝、如实记录、报告并配合制度调查，企业则应通过职责分离、留痕审计、举报渠道和廉洁培训降低风险。常见错误是认为“金额不大”“只是帮同事”没关系，或私下拒绝但不报告、不保留证据。",
+      "tags": [
+        "采购助理",
+        "廉洁合规",
+        "比价公正",
+        "风险防范"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-procurement-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-procurement",
+      "topic": "岗位专项",
+      "prompt": "某公司采购助理的采购跟进工作比较混乱：订单、交期、到货、发票和付款信息分散在多个表格和个人记录中；同一信息重复录入，常出现漏跟单、交期提醒不及时；到货对账需要临时翻找单据，耗时较长；供应商报价和资质资料也散落在各处。请回答：\n(1) 分析上述做法可能带来的风险或问题（至少写出三点）。\n(2) 说明如何用 Excel 建立规范的采购跟进台账（至少写出四点）。\n(3) 助理应如何与仓库、财务和供应商协作，保证台账和对账准确？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险或问题：信息分散、重复录入，效率低且容易出错；漏跟单、交期提醒不及时，可能造成缺料停线或紧急采购；到货、发票和付款信息不一致，导致重复付款、多付或对账困难；责任不清、过程无法追溯，审计时资料不全；供应商资质和报价资料散失，影响合规和比价。\n(2) Excel 台账：① 设计统一字段，如订单编号、请购部门、物料编码、品名规格、数量、单价、金额、供应商、下单日期、承诺交期、实际到货、验收数量、发票号、付款状态、备注等；② 每笔订单使用唯一编号、一单一行，数据录入规范，可用数据验证限制日期、数量等格式；③ 设置交期提醒，如用条件格式标记“临近交期”和“已逾期”订单，或按交期排序、筛选；④ 使用筛选、排序、冻结窗格和数据透视表，按供应商、物料、交期或付款状态汇总分析；⑤ 建立供应商、报价、合同等分表，与订单台账通过编号关联；⑥ 定期备份、设置修改权限和版本记录，电子台账与纸质单据保持一致。\n(3) 协作：① 与仓库：及时获取到货和验收数量、破损退货信息，定期核对入库记录；② 与财务：核对发票、付款状态和结算金额，按三单核对结果提交付款申请；③ 与供应商：确认交期、发货和对账函，要求及时提供合规发票和更新资质资料；④ 建立定期对账和异常反馈机制，差异及时查明、留痕并上报。\n评分要点：第(1)问每答出一点合理风险或问题得 1 分，至少三点得 3 分；第(2)问每答出一点合理台账设计或管理措施得 1 分，至少四点得 4 分；第(3)问每答出一点合理协作方式得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查采购助理运用 Excel 台账规范采购跟进、加强跨部门对账协作的能力。台账设计要抓住“唯一订单编号、字段完整、交期可视化提醒、筛选汇总、分表关联、定期备份”几个要点，并与仓库验收、财务付款和供应商对账形成数据闭环。常见错误是只把纸质表照搬到 Excel、字段和编号不统一、缺少交期提醒，或台账与仓库、财务数据长期不核对。",
+      "tags": [
+        "采购助理",
+        "Excel台账",
+        "对账协作",
+        "工作改进"
+      ],
+      "source": "原创",
+      "jobId": "job-log-procurement"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-01",
+      "topic": "物流概念与物流系统",
+      "prompt": "请说明物流与商流的主要区别和联系，并列举物流系统的至少五个基本功能要素。再结合“企业为缩短交货期而增加区域仓库，导致库存持有成本上升”的例子，说明物流系统的效益背反关系以及企业应如何作出决策。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 区别：商流是商品所有权在买卖双方之间的转移过程，主要解决“谁拥有商品”的问题；物流是物品从供应地向接收地的实体流动过程，主要解决商品在空间和时间上的移动与存放问题。联系：二者都是商品流通过程的组成部分，商流是物流的前提，物流是商流的物质保证，二者相互依存、相互配合，并在一定程度上可以分离。\n(2) 物流系统的基本功能要素包括运输、储存、装卸搬运、包装、流通加工、配送、信息处理（答出其中五项即可）。\n(3) 效益背反：物流系统各功能要素之间相互制约，某一环节的改善可能带来另一环节成本的上升。增加区域仓库可以缩短交货期、减少长途运输和缺货损失，但会增加仓储租金、库存持有成本和库存风险，体现了服务时效与库存成本之间的权衡。\n(4) 决策思路：先明确客户对交货期和服务的真实要求，再测算增设仓库带来的仓储、库存、运输等增量成本与时效提升、缺货减少、运费下降等收益，比较不同布局方案下的物流总成本和服务水平，选择在满足服务目标前提下总成本较低、整体效益较好的方案，并在实施后持续评估和调整。\n评分要点：第(1)问答出商流与物流的区别得 2 分，答出二者联系得 1 分；第(2)问答出五个基本功能要素得 2 分（每少一个扣 0.5 分，扣完为止）；第(3)问答出效益背反的含义并结合例子说明得 2 分；第(4)问答出明确服务要求、测算总成本与收益比较、选择整体较优方案等要点得 2 分；条理清晰得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查物流与商流的关系、物流系统的基本功能以及效益背反。商流解决商品所有权转移，物流解决实物在空间和时间上的移动与存放；物流系统由运输、储存、装卸搬运、包装、流通加工、配送和信息处理等功能要素构成。增加区域仓库体现了服务水平与库存成本之间的权衡，回答时应先界定效益背反，再落到“明确服务目标—测算总成本与收益—比较选择整体较优方案”的决策过程。常见错误是把物流与商流混为一谈，或只看到增设仓库带来的时效好处而忽略库存持有成本和总成本。",
+      "tags": [
+        "物流概念",
+        "物流系统",
+        "效益背反",
+        "商流"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-scm-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-scm-04",
+      "topic": "生产物流与库存协同",
+      "prompt": "某企业生产线上经常出现“有人忙、有人等”和工序间在制品积压的现象。请回答：\n(1) 生产物流有哪些主要特点？至少写出三点。\n(2) 推动式生产与拉动式生产的主要区别是什么？看板在拉动式生产中起什么作用？\n(3) 企业可采取哪些措施实现生产物流与库存的协同？至少写出三点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 生产物流主要特点：物料流动方向相对固定，通常按工艺顺序连续进行；与生产工艺、工序和设备布局紧密关联；物料品种规格多，涉及原材料、在制品、半成品和成品等多种形态；流动的连续性和节奏性受生产节拍影响；对物料配送的及时性、准确性和齐套性要求高；与生产计划、采购供应和库存管理相互影响；存在在制品占用和工序间等待等问题（答出三点即可）。\n(2) 区别：推动式生产是根据生产计划，由前道工序按计划生产并把产出推向后道工序，容易造成工序间在制品积压；拉动式生产是以最终需求为起点，由后道工序根据实际消耗向前道工序发出需求信号，前道工序按需补充，追求准时化和低库存。看板是拉动式生产的信息传递工具，用于传递生产、取货的品种、数量、时间和地点等信息，防止过量生产和盲目搬运，实现工序间的同步和可视化管理。\n(3) 协同措施：加强销售、生产、采购和仓储的计划协同（如产销协同），按订单和预测合理安排生产；按生产节拍实行小批量、多频次、准时化物料配送；设置线边仓、超市物料区并规范物料齐套与配送路径；推行看板、拉动式生产和工序间超市，控制合理在制品；缩短设备换型和准备时间，提高生产柔性；与供应商协同，实行准时供货或供应商管理库存等方式；共享计划、库存和消耗信息，设置合理安全库存，持续改善瓶颈工序（答出三点即可）。\n评分要点：第(1)问答出三点特点得 2 分；第(2)问答出推动式与拉动式区别得 2 分、看板作用得 2 分；第(3)问答出三点协同措施得 3 分；条理清晰得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查生产物流特点、推动式与拉动式生产的区别、看板作用以及生产物流与库存协同。生产物流按工艺顺序在企业内部流动，受生产节拍和计划影响；推动式按计划生产，容易造成积压，拉动式由后道需求触发前道补充，看板承担信息传递和防过量生产的作用。实现协同要靠计划协同、准时化配送、看板拉动、缩短换型和供应商协同。常见错误是把看板仅仅理解为“生产指示牌”，忽视其控制过量生产和传递取货信息的功能；或把拉动式理解为完全不要计划。",
+      "tags": [
+        "生产物流",
+        "推动式生产",
+        "拉动式生产",
+        "看板",
+        "库存协同"
+      ],
+      "source": "原创",
+      "courseId": "log-scm",
+      "courseTitle": "供应链管理",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-06",
+      "topic": "期末结账与财务报表编制基础",
+      "prompt": "某企业月末结账前有关损益类账户的本月发生额如下（单位：元）：主营业务收入 500 000，主营业务成本 320 000，税金及附加 8 000，销售费用 25 000，管理费用 42 000，财务费用 5 000，所得税费用 25 000。假定不考虑营业外收支、投资收益等其他因素，也不考虑纳税调整。要求：(1) 计算该企业本月营业利润、利润总额和净利润；(2) 编制月末将收入类和费用类账户结转至“本年利润”账户的会计分录（可合并编制）；(3) 列出企业在编制财务报表前应完成的期末结账与准备工作（至少三项）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 营业利润 = 500 000 − 320 000 − 8 000 − 25 000 − 42 000 − 5 000 = 100 000（元）；由于不考虑营业外收支等其他因素，利润总额 = 100 000 元；净利润 = 100 000 − 25 000 = 75 000（元）。(2) 结转收入：借：主营业务收入 500 000 元；贷：本年利润 500 000 元。结转成本、费用和所得税费用：借：本年利润 425 000 元；贷：主营业务成本 320 000 元，贷：税金及附加 8 000 元，贷：销售费用 25 000 元，贷：管理费用 42 000 元，贷：财务费用 5 000 元，贷：所得税费用 25 000 元。结转后“本年利润”账户贷方发生额 500 000 元、借方发生额 425 000 元，贷方余额 75 000 元，即本月净利润。(3) 编制财务报表前的准备与结账工作包括：进行账证核对、账账核对、账实核对，必要时进行财产清查；进行期末账项调整，如计提固定资产折旧、摊销无形资产和长期待摊费用、计提职工薪酬、结转已销产品成本、计提相关税费等；结转收入、费用类账户至“本年利润”，计算并结转所得税费用；结出各账户本期发生额和期末余额，按规定办理月结、年结；检查账簿记录是否完整、正确，为编制财务报表提供真实可靠的账簿资料。答出其中三类工作即可。评分要点：第(1)问营业利润 100 000 元得 2 分，利润总额 100 000 元得 1 分，净利润 75 000 元得 2 分，共 5 分（须列出算式或计算过程，结果正确但未写过程的酌情扣 1 分）；第(2)问结转收入分录正确得 1 分，结转成本费用及所得税费用分录正确得 2 分（科目和金额均正确），共 3 分；第(3)问答出三项期末结账与准备工作得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查期末结转损益和利润的计算。营业利润以营业收入为基础，减去营业成本、税金及附加、销售费用、管理费用、财务费用等期间费用；利润总额在营业利润基础上考虑营业外收支；净利润再扣除所得税费用。期末应将收入类账户余额转入“本年利润”贷方，将费用类账户余额转入“本年利润”借方，结转后损益类账户通常无余额。编制财务报表前还应完成对账、账项调整和结账等准备工作。常见错误是把营业外收支计入营业利润，或结转时把借贷方向记反。",
+      "tags": [
+        "期末结账",
+        "本年利润",
+        "利润计算",
+        "财务报表"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-log-procurement-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-log-procurement-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-log-procurement-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-log-procurement-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-log-procurement-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-log-procurement-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-log-scm-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-log-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-acct-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-log-scm-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-log-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-acct-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-log-scm-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-log-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-acct-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-log-scm-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-log-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-acct-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-log-procurement-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-log-procurement-17",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-log-procurement-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-log-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-log-scm-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-acct-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-log-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-log-scm-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-log-procurement-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 验收合格数量=296+200=496（件）；按合同应结算金额=496×36=17 856（元）。\n(2) 发票金额 18 000 元与应结算金额 17 856 元的差异=18 000-17 856=144（元），即 4 件×36=144 元。处理：暂缓相关款项支付，与供应商、仓库核对破损和退回记录；按合同请供应商就 4 件冲减开票金额（重开或按规定开具红字发票冲减 144 元），或由供应商补发 4 件并验收合格后按实结算；差异处理完毕、单据一致后按审批流程提交付款申请，并留存核对记录。\n(3) 核对单据和内容：采购订单中的品名规格、数量、单价、交期、验收标准、付款条件；送货单和入库验收单中的到货批次、数量、合格数量、破损退回记录；发票中的购买方信息、品名规格、数量、单价、金额、税额等是否与订单和验收一致；合同中的结算和退换货条款；供应商对账函或对账记录；付款申请审批单。\n评分要点：第(1)问合格数量 496 件得 1 分，应结算金额 17 856 元得 2 分，本问共 3 分；第(2)问差异 144 元得 2 分，处理方式合理得 2 分，本问共 4 分；第(3)问每答出一点合理单据或核对内容得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-log-procurement-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险：调整报价使比价失真，可能导致企业以更高价格或不合适条件采购，损害企业利益；收受好处费、照顾特定供应商属于商业贿赂和利益输送，采购助理可能面临纪律处分甚至法律责任；破坏公平竞争，损害其他供应商利益和公司信誉；审计、检查时无法解释，给企业带来合规和声誉风险；内部同事干预可能形成小圈子，影响采购公正。\n(2) 正确做法：① 坚守廉洁底线，明确拒绝供应商的好处费和内部同事的不当请托；② 如实记录各供应商报价和比价过程，不修改、不伪造报价资料；③ 及时向采购主管或公司合规、审计渠道报告，保留相关沟通证据；④ 按规定履行比价、审批和回避程序，如与供应商存在关联关系主动申报；⑤ 对供应商的违规行为按制度处理，必要时取消其参与资格。\n(3) 制度与监督：① 建立采购审批、询价比价和供应商准入制度，明确职责分工和权限；② 实行采购、验收、付款等不相容岗位分离，定期轮岗；③ 比价过程留痕，保存报价单、比价表、审批记录，开展定期抽查和审计；④ 设立廉洁承诺、举报渠道和奖惩机制，加强廉洁培训；⑤ 与供应商签订廉洁合作约定，建立违规黑名单；⑥ 关键采购实行集体决策或多人参与，减少个人自由裁量。\n评分要点：第(1)问每答出一点合理风险得 1 分，至少三点得 3 分；第(2)问每答出一点合理做法得 1 分，至少三点得 3 分；第(3)问每答出一点合理制度或监督措施得 1 分，至少四点得 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-log-procurement-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险或问题：信息分散、重复录入，效率低且容易出错；漏跟单、交期提醒不及时，可能造成缺料停线或紧急采购；到货、发票和付款信息不一致，导致重复付款、多付或对账困难；责任不清、过程无法追溯，审计时资料不全；供应商资质和报价资料散失，影响合规和比价。\n(2) Excel 台账：① 设计统一字段，如订单编号、请购部门、物料编码、品名规格、数量、单价、金额、供应商、下单日期、承诺交期、实际到货、验收数量、发票号、付款状态、备注等；② 每笔订单使用唯一编号、一单一行，数据录入规范，可用数据验证限制日期、数量等格式；③ 设置交期提醒，如用条件格式标记“临近交期”和“已逾期”订单，或按交期排序、筛选；④ 使用筛选、排序、冻结窗格和数据透视表，按供应商、物料、交期或付款状态汇总分析；⑤ 建立供应商、报价、合同等分表，与订单台账通过编号关联；⑥ 定期备份、设置修改权限和版本记录，电子台账与纸质单据保持一致。\n(3) 协作：① 与仓库：及时获取到货和验收数量、破损退货信息，定期核对入库记录；② 与财务：核对发票、付款状态和结算金额，按三单核对结果提交付款申请；③ 与供应商：确认交期、发货和对账函，要求及时提供合规发票和更新资质资料；④ 建立定期对账和异常反馈机制，差异及时查明、留痕并上报。\n评分要点：第(1)问每答出一点合理风险或问题得 1 分，至少三点得 3 分；第(2)问每答出一点合理台账设计或管理措施得 1 分，至少四点得 4 分；第(3)问每答出一点合理协作方式得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-log-basic-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 区别：商流是商品所有权在买卖双方之间的转移过程，主要解决“谁拥有商品”的问题；物流是物品从供应地向接收地的实体流动过程，主要解决商品在空间和时间上的移动与存放问题。联系：二者都是商品流通过程的组成部分，商流是物流的前提，物流是商流的物质保证，二者相互依存、相互配合，并在一定程度上可以分离。\n(2) 物流系统的基本功能要素包括运输、储存、装卸搬运、包装、流通加工、配送、信息处理（答出其中五项即可）。\n(3) 效益背反：物流系统各功能要素之间相互制约，某一环节的改善可能带来另一环节成本的上升。增加区域仓库可以缩短交货期、减少长途运输和缺货损失，但会增加仓储租金、库存持有成本和库存风险，体现了服务时效与库存成本之间的权衡。\n(4) 决策思路：先明确客户对交货期和服务的真实要求，再测算增设仓库带来的仓储、库存、运输等增量成本与时效提升、缺货减少、运费下降等收益，比较不同布局方案下的物流总成本和服务水平，选择在满足服务目标前提下总成本较低、整体效益较好的方案，并在实施后持续评估和调整。\n评分要点：第(1)问答出商流与物流的区别得 2 分，答出二者联系得 1 分；第(2)问答出五个基本功能要素得 2 分（每少一个扣 0.5 分，扣完为止）；第(3)问答出效益背反的含义并结合例子说明得 2 分；第(4)问答出明确服务要求、测算总成本与收益比较、选择整体较优方案等要点得 2 分；条理清晰得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-log-scm-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 生产物流主要特点：物料流动方向相对固定，通常按工艺顺序连续进行；与生产工艺、工序和设备布局紧密关联；物料品种规格多，涉及原材料、在制品、半成品和成品等多种形态；流动的连续性和节奏性受生产节拍影响；对物料配送的及时性、准确性和齐套性要求高；与生产计划、采购供应和库存管理相互影响；存在在制品占用和工序间等待等问题（答出三点即可）。\n(2) 区别：推动式生产是根据生产计划，由前道工序按计划生产并把产出推向后道工序，容易造成工序间在制品积压；拉动式生产是以最终需求为起点，由后道工序根据实际消耗向前道工序发出需求信号，前道工序按需补充，追求准时化和低库存。看板是拉动式生产的信息传递工具，用于传递生产、取货的品种、数量、时间和地点等信息，防止过量生产和盲目搬运，实现工序间的同步和可视化管理。\n(3) 协同措施：加强销售、生产、采购和仓储的计划协同（如产销协同），按订单和预测合理安排生产；按生产节拍实行小批量、多频次、准时化物料配送；设置线边仓、超市物料区并规范物料齐套与配送路径；推行看板、拉动式生产和工序间超市，控制合理在制品；缩短设备换型和准备时间，提高生产柔性；与供应商协同，实行准时供货或供应商管理库存等方式；共享计划、库存和消耗信息，设置合理安全库存，持续改善瓶颈工序（答出三点即可）。\n评分要点：第(1)问答出三点特点得 2 分；第(2)问答出推动式与拉动式区别得 2 分、看板作用得 2 分；第(3)问答出三点协同措施得 3 分；条理清晰得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-acct-basic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 营业利润 = 500 000 − 320 000 − 8 000 − 25 000 − 42 000 − 5 000 = 100 000（元）；由于不考虑营业外收支等其他因素，利润总额 = 100 000 元；净利润 = 100 000 − 25 000 = 75 000（元）。(2) 结转收入：借：主营业务收入 500 000 元；贷：本年利润 500 000 元。结转成本、费用和所得税费用：借：本年利润 425 000 元；贷：主营业务成本 320 000 元，贷：税金及附加 8 000 元，贷：销售费用 25 000 元，贷：管理费用 42 000 元，贷：财务费用 5 000 元，贷：所得税费用 25 000 元。结转后“本年利润”账户贷方发生额 500 000 元、借方发生额 425 000 元，贷方余额 75 000 元，即本月净利润。(3) 编制财务报表前的准备与结账工作包括：进行账证核对、账账核对、账实核对，必要时进行财产清查；进行期末账项调整，如计提固定资产折旧、摊销无形资产和长期待摊费用、计提职工薪酬、结转已销产品成本、计提相关税费等；结转收入、费用类账户至“本年利润”，计算并结转所得税费用；结出各账户本期发生额和期末余额，按规定办理月结、年结；检查账簿记录是否完整、正确，为编制财务报表提供真实可靠的账簿资料。答出其中三类工作即可。评分要点：第(1)问营业利润 100 000 元得 2 分，利润总额 100 000 元得 1 分，净利润 75 000 元得 2 分，共 5 分（须列出算式或计算过程，结果正确但未写过程的酌情扣 1 分）；第(2)问结转收入分录正确得 1 分，结转成本费用及所得税费用分录正确得 2 分（科目和金额均正确），共 3 分；第(3)问答出三项期末结账与准备工作得 2 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

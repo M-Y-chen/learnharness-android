@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "junior",
+  "clusterId": "junior-tech",
+  "pointId": "junior-tech-variable-assignment",
+  "topic": "变量与赋值",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-junior-tech-variable-assignment-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 Python 程序中，语句 `score = 0` 里的等号表示（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "把数值 0 存入变量 score"
+        },
+        {
+          "id": "B",
+          "text": "判断变量 score 的值是否等于 0"
+        },
+        {
+          "id": "C",
+          "text": "把变量 score 的旧值清除，使变量中不再存放任何数据"
+        },
+        {
+          "id": "D",
+          "text": "表示 score 与数字 0 永远相等，运行中不能改变"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。赋值语句把等号右边的值存入左边的变量，`score = 0` 表示把 0 存给 score；赋值不是判断两边是否相等，所以 B 错。C 错在变量中存入的是实际数值 0，并非被清空。D 错在变量里的值可以在运行中改变，赋值也不表示永远相等的关系。",
+      "tags": [
+        "赋值语句",
+        "变量"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-junior-tech-variable-assignment-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "按从上到下的顺序执行以下 Python 赋值语句后，变量 `a` 和 `b` 的值分别是（　）。\n`a = 4`\n`b = a + 2`\n`a = b * 2`\n`b = a - b`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`a = 12`，`b = 0`"
+        },
+        {
+          "id": "B",
+          "text": "`a = 12`，`b = 12`"
+        },
+        {
+          "id": "C",
+          "text": "`a = 12`，`b = 6`"
+        },
+        {
+          "id": "D",
+          "text": "`a = 6`，`b = 0`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。按顺序执行：`a = 4` 后 a 为 4；`b = a + 2` 算出 4 + 2 = 6，存入 b；`a = b * 2` 用当前的 b = 6 算出 12，存入 a；`b = a - b` 用当前的 a = 12、b = 6 算出 12 - 6 = 6，存入 b。所以最终 a = 12、b = 6。A 项误以为第三句会让 b 也变成 12，于是把第四句算成 12 - 12 = 0；B 项误以为第四句把 a 的值直接赋给 b；D 项在第三句漏掉乘 2，得到 a = 6，随后把第四句算成 6 - 6 = 0。",
+      "tags": [
+        "赋值语句",
+        "执行顺序"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-junior-tech-variable-assignment-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "下面是一段按顺序执行的 Python 赋值语句：\n`score = 10`\n`score = score + 5`\n`bonus = score * 2`\n`score = bonus - score`\n请写出执行结束后变量 `score` 和 `bonus` 的值，并说明程序中“取出—计算—存回”的过程。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：执行结束后 `score = 15`，`bonus = 30`。过程如下：① 执行 `score = 10`，把 10 存入 score；② 执行 `score = score + 5`，先取出 score 的当前值 10，算出 10 + 5 = 15，再存回 score，score 变为 15；③ 执行 `bonus = score * 2`，取出 score 的当前值 15，算出 15 × 2 = 30，存入 bonus，此时 score 仍为 15；④ 执行 `score = bonus - score`，取出 bonus 的当前值 30 和 score 的当前值 15，算出 30 - 15 = 15，再存回 score，bonus 仍为 30。\n评分要点：满分 4 分。①（1 分）正确写出最终值 score = 15、bonus = 30；②（1 分）说明第 2 句先取出 score 的旧值 10，计算 10 + 5 = 15 后存回；③（1 分）说明第 3 句只把结果存入 bonus，score 的值没有改变；④（1 分）说明第 4 句使用更新后的 bonus = 30 和当前 score = 15 进行计算，并且只把结果存回 score。能正确说明“先算右边、再存左边”的过程并使用等价表述（如“右边算完再赋给左边”）的，同样给分；若只写出最终结果而没有过程，只给第①点的 1 分。",
+      "explanation": "本题考查赋值语句的执行顺序和“取出—计算—存回”。每一步都要先读取变量当前的值计算右侧，再把结果存入左侧变量；第 3 句只给 bonus 赋值，score 仍为 15，第 4 句要使用更新后的 bonus = 30 与 score = 15。常见错误是以为 `bonus = score * 2` 会把 score 也改成 30，从而把最后一句算成 30 - 30 = 0；或把赋值语句当成数学等式去解。",
+      "tags": [
+        "赋值语句",
+        "执行顺序",
+        "变量"
+      ],
+      "source": "原创"
+    }
+  ]
+}

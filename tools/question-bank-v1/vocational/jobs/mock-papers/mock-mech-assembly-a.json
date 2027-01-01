@@ -1,0 +1,2047 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-mech-assembly-a",
+  "title": "装配调试员岗位笔试模拟卷（A卷）",
+  "jobId": "job-mech-assembly",
+  "jobTitle": "装配调试员",
+  "familyId": "fam-manufacturing",
+  "familyTitle": "机械与汽车制造",
+  "directionId": "mech",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-assembly-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "装配调试员在装配前阅读装配图时，首先应重点了解（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "各零件的市场价格和供货周期"
+        },
+        {
+          "id": "B",
+          "text": "设备的外观颜色和包装要求"
+        },
+        {
+          "id": "C",
+          "text": "零件的装配关系、配合性质、技术要求以及装配顺序和调整部位"
+        },
+        {
+          "id": "D",
+          "text": "产品说明书的宣传用语"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。装配图表达了部件的工作原理、零件间的装配关系、配合尺寸和技术要求，是确定装配顺序、装配方法和检验要求的依据；A、B、D 项属于采购、包装和宣传信息，与装配作业无直接关系，不应作为读图重点。",
+      "tags": [
+        "装配图",
+        "装配准备"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-assembly-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "装配有规定预紧力矩的螺栓时，装配调试员应使用（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "管钳，以便借力拧紧"
+        },
+        {
+          "id": "B",
+          "text": "活动扳手，拧到拧不动为止"
+        },
+        {
+          "id": "C",
+          "text": "手钳夹住螺栓头部拧紧"
+        },
+        {
+          "id": "D",
+          "text": "经校准的扭矩扳手，按工艺规定的力矩值拧紧"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。有预紧力矩要求的螺栓必须使用扭矩扳手按工艺规定值拧紧，才能保证连接可靠且不过载；A 项管钳会损伤螺栓和零件，且无法控制力矩；B 项“拧不动”不等于达到规定力矩，容易欠拧或过拧；C 项手钳夹持不可靠，也易损伤紧固件。",
+      "tags": [
+        "扭矩扳手",
+        "螺纹连接"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-assembly-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "装配后需要检查两配合面之间的微小间隙，最合适的量具是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "塞尺"
+        },
+        {
+          "id": "B",
+          "text": "钢直尺"
+        },
+        {
+          "id": "C",
+          "text": "外径千分尺"
+        },
+        {
+          "id": "D",
+          "text": "游标万能角度尺"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。塞尺由一组不同厚度的薄钢片组成，可直接插入间隙测出宽度，适合检查配合面、轴承间隙等微小间隙；B 项钢直尺分辨力低，不能测微小间隙；C 项外径千分尺用于测量外径尺寸，无法插入配合面之间；D 项角度尺用于测量角度，不适用于间隙测量。",
+      "tags": [
+        "塞尺",
+        "间隙检查"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-assembly-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "装配轴、键、齿轮和轴承等部件时，一般应遵循的装配顺序原则是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先外后内、先上后下，最后装基准件"
+        },
+        {
+          "id": "B",
+          "text": "先内后外、先下后上，先装基准件，再装其他零件"
+        },
+        {
+          "id": "C",
+          "text": "先装最重的零件，再随意装配其余零件"
+        },
+        {
+          "id": "D",
+          "text": "先装最易损坏的零件，再装基础件"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。装配一般先从内部和下部的基础件、基准件开始，再逐步向外、向上安装其他零件，便于定位、调整和避免返工；A 项先外后内会把内部零件封在里面，基准件最后装也无法保证精度；C 项以重量决定顺序不符合装配工艺；D 项先装易损件容易在后续装配中碰伤，也不符合先基准、先基础的原则。",
+      "tags": [
+        "装配顺序",
+        "装配工艺"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-assembly-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "一台设备装配完成后准备试车，正式启动前首先应检查确认的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "把负载加到最大，观察电机能否带动"
+        },
+        {
+          "id": "B",
+          "text": "把防护罩拆下，以便观察运动部件"
+        },
+        {
+          "id": "C",
+          "text": "紧固件是否齐全紧固、润滑是否到位、防护装置是否复位，并确认运动件无卡阻"
+        },
+        {
+          "id": "D",
+          "text": "提高电压，使设备快速达到额定转速"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。试车前必须检查紧固、润滑、防护和运动件状态，确认无卡阻、无遗留物，再点动试车，这是防止设备损坏和人身伤害的基本要求；A 项直接满载启动容易过载损坏；B 项拆除防护罩试车违反安全要求；D 项擅自提高电压可能烧毁电机或电气元件。",
+      "tags": [
+        "试车准备",
+        "安全确认"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-assembly-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "设备现场安装就位后，需要调整底座水平，通常的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在底座下垫入木块或砖块，调平后即可"
+        },
+        {
+          "id": "B",
+          "text": "只用纸片塞紧低的一侧"
+        },
+        {
+          "id": "C",
+          "text": "不做调整，靠地脚螺栓强行拉平"
+        },
+        {
+          "id": "D",
+          "text": "在底座下放置成组垫铁，用水平仪找平后分次拧紧地脚螺栓并复查"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。成组垫铁可提供稳定支承并便于调整高度，配合水平仪找平、分次拧紧和复查，能保证设备安装精度和受力均匀；A 项木块、砖块易压溃变形，不能承受设备载荷和振动；B 项纸片无法承受载荷；C 项强行拧紧地脚螺栓会把底座拉变形，甚至使螺栓受力过大，无法保证水平精度。",
+      "tags": [
+        "垫铁",
+        "找平"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-01",
+      "topic": "制图基本知识与投影",
+      "prompt": "在机械图样中，用来表示机件可见轮廓线的线型是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "粗实线"
+        },
+        {
+          "id": "B",
+          "text": "细实线"
+        },
+        {
+          "id": "C",
+          "text": "虚线"
+        },
+        {
+          "id": "D",
+          "text": "细点画线"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。粗实线用于表示机件的可见轮廓线和可见过渡线。B 的细实线用于尺寸线、尺寸界线、剖面线、指引线等；C 的虚线用于表示不可见轮廓线；D 的细点画线用于表示轴线、对称中心线和分度圆等。B、C、D 的用途均与“可见轮廓线”不符。",
+      "tags": [
+        "机械制图",
+        "线型",
+        "基本知识"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "prompt": "在铰链四杆机构中，若两连架杆中一个能整周转动、另一个只能在小于 180° 的范围内摆动，则该机构称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "曲柄摇杆机构"
+        },
+        {
+          "id": "B",
+          "text": "双曲柄机构"
+        },
+        {
+          "id": "C",
+          "text": "双摇杆机构"
+        },
+        {
+          "id": "D",
+          "text": "导杆机构"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。铰链四杆机构中，能整周转动的连架杆称为曲柄，只能在一定角度范围内摆动的连架杆称为摇杆。一个连架杆为曲柄、另一个为摇杆时，即为曲柄摇杆机构。B 的双曲柄机构两个连架杆都能整周转动；C 的双摇杆机构两个连架杆都只能摆动；D 的导杆机构含有移动副，不属于铰链四杆机构。",
+      "tags": [
+        "机械基础",
+        "铰链四杆机构",
+        "曲柄摇杆机构"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "prompt": "在传感器的组成中，敏感元件的作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接感受被测量，并输出与被测量有确定关系的物理量"
+        },
+        {
+          "id": "B",
+          "text": "将敏感元件输出的物理量转换为电参量"
+        },
+        {
+          "id": "C",
+          "text": "对电信号进行放大和滤波处理"
+        },
+        {
+          "id": "D",
+          "text": "直接显示测量结果"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。敏感元件直接感受被测量，并输出与被测量有确定关系的物理量；B 是转换元件的作用，即把敏感元件的输出转换为电参量或电信号；C 是转换电路（信号调理电路）的作用；D 是显示仪表或显示单元的作用。",
+      "tags": [
+        "传感器",
+        "敏感元件",
+        "转换元件",
+        "组成"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-02",
+      "topic": "三视图与组合体",
+      "prompt": "在机械图样中，主视图、俯视图和左视图的投射方向依次是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "由前向后、由左向右、由上向下"
+        },
+        {
+          "id": "B",
+          "text": "由上向下、由前向后、由左向右"
+        },
+        {
+          "id": "C",
+          "text": "由前向后、由上向下、由左向右"
+        },
+        {
+          "id": "D",
+          "text": "由左向右、由上向下、由前向后"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。主视图是由前向后投射所得到的视图，俯视图是由上向下投射所得到的视图，左视图是由左向右投射所得到的视图。A 把俯视图和左视图的投射方向对调；B 把主视图和俯视图的投射方向对调；D 把主视图和左视图的投射方向对调。",
+      "tags": [
+        "机械制图",
+        "三视图",
+        "投射方向"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "prompt": "普通 V 带传动中，带与带轮之间的传动依靠（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轮齿啮合"
+        },
+        {
+          "id": "B",
+          "text": "液压力"
+        },
+        {
+          "id": "C",
+          "text": "摩擦力"
+        },
+        {
+          "id": "D",
+          "text": "磁力"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。普通 V 带传动属于摩擦传动，依靠带与带轮轮槽两侧面之间产生的摩擦力传递运动和动力。A 的轮齿啮合是同步带传动和链传动的传动方式；B 的液压力用于液压传动；D 的磁力用于磁力传动，均不符合普通 V 带传动的原理。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "V带",
+        "摩擦力"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-02",
+      "topic": "位置、位移与接近检测",
+      "prompt": "在自动化设备中，能非接触检测金属物体是否接近、常用于机床限位和计数的传感器是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电偶"
+        },
+        {
+          "id": "B",
+          "text": "光栅尺"
+        },
+        {
+          "id": "C",
+          "text": "电感式接近开关"
+        },
+        {
+          "id": "D",
+          "text": "压电式传感器"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。电感式接近开关利用金属物体接近时引起线圈电感量或涡流变化来输出开关信号，可非接触检测金属物体，常用于机床限位、定位和计数。A 的热电偶用于测量温度；B 的光栅尺用于测量直线位移；D 的压电式传感器多用于测量力、压力、加速度等，均不符合“检测金属物体接近”的要求。",
+      "tags": [
+        "传感器",
+        "接近开关",
+        "电感式",
+        "限位检测"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-03",
+      "topic": "剖视图与断面图",
+      "prompt": "用剖切平面剖开机件后，仅画出剖切平面与机件接触部分的断面形状，而不画剖切平面后方可见轮廓的图，称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "剖视图"
+        },
+        {
+          "id": "B",
+          "text": "断面图"
+        },
+        {
+          "id": "C",
+          "text": "局部放大图"
+        },
+        {
+          "id": "D",
+          "text": "斜视图"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。断面图只画出剖切平面与机件接触部分的断面形状，不画剖切平面后方的可见轮廓。剖视图则既要画出剖切平面与机件接触部分的断面形状，还要画出剖切平面后方机件的可见轮廓，因此 A 不符合题意；C 的局部放大图用于把细小结构放大表达，D 的斜视图用于表达倾斜结构的实形，均与题意无关。",
+      "tags": [
+        "机械制图",
+        "断面图",
+        "剖视图"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "prompt": "一对渐开线直齿圆柱齿轮正确啮合的条件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两轮的齿数相等"
+        },
+        {
+          "id": "B",
+          "text": "两轮的模数和压力角分别相等"
+        },
+        {
+          "id": "C",
+          "text": "两轮的分度圆直径相等"
+        },
+        {
+          "id": "D",
+          "text": "两轮的齿宽相等"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。一对渐开线直齿圆柱齿轮正确啮合的条件是两轮的模数相等、压力角相等，即 m1 = m2、α1 = α2，这样两轮的基圆齿距相等，才能保证相邻齿廓连续啮合。A、C、D 都不是正确啮合条件：齿数、分度圆直径和齿宽可以根据传动比、中心距和承载要求分别选取，不必相等。",
+      "tags": [
+        "机械基础",
+        "齿轮传动",
+        "正确啮合条件",
+        "模数"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "prompt": "下列传感器中，利用热电效应测量温度的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电阻"
+        },
+        {
+          "id": "B",
+          "text": "热电偶"
+        },
+        {
+          "id": "C",
+          "text": "热敏电阻"
+        },
+        {
+          "id": "D",
+          "text": "双金属温度计"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。热电偶由两种不同的金属导体组成闭合回路，当两端温度不同时产生热电势，利用热电效应测量温度。A 的热电阻和 C 的热敏电阻都是利用电阻值随温度变化的特性测温；D 的双金属温度计利用两种金属热膨胀系数不同而产生弯曲变形来指示温度，均不属于热电效应。",
+      "tags": [
+        "传感器",
+        "温度检测",
+        "热电偶",
+        "热电效应"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "prompt": "一张完整的零件图通常不包含（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一组表达零件形状和结构的视图"
+        },
+        {
+          "id": "B",
+          "text": "完整、合理标注的尺寸"
+        },
+        {
+          "id": "C",
+          "text": "表面粗糙度、尺寸公差等技术要求"
+        },
+        {
+          "id": "D",
+          "text": "机器或部件的装配关系、零件序号和明细栏"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。一张完整的零件图通常包括一组视图、完整的尺寸、技术要求和标题栏，其中技术要求包括表面粗糙度、尺寸公差、形位公差、热处理和表面处理等。机器或部件的装配关系、零件序号和明细栏是装配图的内容，不属于零件图，因此 D 符合题意；A、B、C 都是零件图的组成部分。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "视图",
+        "技术要求"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "prompt": "在机械传动中，主要承受弯矩而不传递转矩的轴称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转轴"
+        },
+        {
+          "id": "B",
+          "text": "传动轴"
+        },
+        {
+          "id": "C",
+          "text": "曲轴"
+        },
+        {
+          "id": "D",
+          "text": "心轴"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。按承载情况，轴可分为心轴、传动轴和转轴：A 的转轴既承受弯矩又传递转矩；B 的传动轴主要传递转矩，不承受或只承受很小的弯矩；C 的曲轴是将回转运动与往复直线运动相互转换的专用轴；D 的心轴只承受弯矩而不传递转矩。因此只承受弯矩的轴为心轴，D 正确。",
+      "tags": [
+        "机械基础",
+        "轴",
+        "心轴",
+        "承载分类"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-04",
+      "topic": "光电检测与视觉检测",
+      "prompt": "下列光电器件中，利用光生伏特效应将光能直接转换为电能的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "光敏电阻"
+        },
+        {
+          "id": "B",
+          "text": "光电倍增管"
+        },
+        {
+          "id": "C",
+          "text": "发光二极管"
+        },
+        {
+          "id": "D",
+          "text": "硅光电池"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。硅光电池利用光生伏特效应，在光照下直接在 PN 结两端产生电势差，把光能转换为电能，D 正确。A 的光敏电阻利用光电导效应，光照使电阻值减小；B 的光电倍增管利用光电发射和二次电子倍增，需要外接高压电源；C 的发光二极管是电致发光器件，把电能转换为光能，方向相反。",
+      "tags": [
+        "传感器",
+        "光电检测",
+        "光生伏特效应",
+        "光电池"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-assembly-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "关于装配现场的吊装作业，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起吊前应检查吊具、吊索和吊点，确认起重量在额定范围内，严禁超载和斜吊"
+        },
+        {
+          "id": "B",
+          "text": "可以使用设备上的工艺孔、管口或阀门作为吊点，方便起吊"
+        },
+        {
+          "id": "C",
+          "text": "起吊时人员可以站在吊物下方扶正或随吊物一起升降"
+        },
+        {
+          "id": "D",
+          "text": "吊装区域应设警戒，由专人指挥，起吊、下落和就位应平稳"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项检查吊具、吊索、吊点和载荷是防止断索、坠落的前提；D 项警戒和专人指挥可避免无关人员进入危险区，平稳操作能防止吊物摆动碰撞。B 项错误，工艺孔、管口和阀门不是设计吊点，随意使用可能造成设备损坏或吊物坠落；C 项错误，吊物下方及运行路径严禁站人，更不允许随吊物升降。",
+      "tags": [
+        "吊装安全",
+        "起重作业"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-assembly-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "关于装配图识读与装配工艺，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "装配图上的配合尺寸、零件序号和明细栏与装配作业关系不大，可以略过"
+        },
+        {
+          "id": "B",
+          "text": "装配时发现零件超差，可以自行修配后不必记录"
+        },
+        {
+          "id": "C",
+          "text": "装配前应核对零件的图号、规格和数量，并按装配图和技术要求确定装配顺序"
+        },
+        {
+          "id": "D",
+          "text": "装配图上标注的配合代号、装配间隙、拧紧力矩等技术要求是装配和检验的依据"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项装配前核对零件并明确顺序，可防止错装、漏装和返工；D 项配合、间隙、力矩等技术要求直接决定装配质量，必须遵照执行。A 项错误，装配图上的配合尺寸、序号和明细栏正是确定装配关系、备料和检验的重要信息；B 项错误，零件超差不应擅自修配，应按不合格品程序处理并记录，擅自修配可能改变配合性质。",
+      "tags": [
+        "装配图",
+        "装配工艺",
+        "技术要求"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-assembly-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "关于设备的试车与调试，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "试车前应先手动盘车或点动，确认运动件无卡阻、转向正确"
+        },
+        {
+          "id": "B",
+          "text": "试车应遵循先空载后负载、先低速后高速、先单机后联动的原则，并观察温升、振动、噪声、压力等"
+        },
+        {
+          "id": "C",
+          "text": "试车时出现异常响声可以先不处理，等负载运行一段时间后再看"
+        },
+        {
+          "id": "D",
+          "text": "调试结束后参数无需记录，凭经验即可"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项盘车和点动能及时发现卡阻、反转、干涉等问题；B 项分级试车和多项状态观察能安全、全面地暴露问题。C 项错误，异常响声可能是干摩擦、撞击或松动，继续运行会扩大故障甚至造成事故；D 项错误，调试参数和结果应记录，作为交付、追溯和后续维护的依据。",
+      "tags": [
+        "试车调试",
+        "分级试车"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-01",
+      "topic": "制图基本知识与投影",
+      "prompt": "关于机械制图的基本规定与正投影法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "A0 幅面的图纸面积为 1 m²"
+        },
+        {
+          "id": "B",
+          "text": "正投影法的投射线相互平行，且垂直于投影面"
+        },
+        {
+          "id": "C",
+          "text": "图样中表示机件不可见轮廓线的线型是细点画线"
+        },
+        {
+          "id": "D",
+          "text": "图样上标注比例 1:2，表示图形线性尺寸是实物对应尺寸的 2 倍"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A0 幅面的图纸面积为 1 m²，A1、A2 等幅面的面积依次为前一号幅面的一半，A 正确；正投影法属于平行投影法，投射线相互平行且垂直于投影面，B 正确。C 错误：不可见轮廓线用虚线表示，细点画线用于轴线、对称中心线等；D 错误：比例 1:2 是缩小比例，图形线性尺寸是实物对应尺寸的 1/2，而不是 2 倍。",
+      "tags": [
+        "机械制图",
+        "图幅",
+        "正投影",
+        "比例"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "prompt": "关于传感器基础与信号转换，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传感器通常需要把温度、压力、位移等非电量转换为电量，以便放大、传输和处理"
+        },
+        {
+          "id": "B",
+          "text": "灵敏度越高，传感器对输入变化的响应越灵敏，但选型时还需综合考虑量程和稳定性"
+        },
+        {
+          "id": "C",
+          "text": "迟滞是指传感器正、反行程输出特性曲线重合的程度，迟滞越大说明重合越好"
+        },
+        {
+          "id": "D",
+          "text": "线性度用最大非线性误差与满量程输出之比表示，线性度数值越大说明线性越好"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。传感器的基本任务是把温度、压力、位移等非电量转换为便于测量、放大、传输和处理的电信号，A 正确；灵敏度越高，传感器对输入变化越敏感，但选型时不能只看灵敏度，还要综合考虑量程、线性度、稳定性和环境适应性，B 正确。C 错误：迟滞是传感器正、反行程输出特性曲线不重合的最大差值，迟滞越小说明正反行程输出越接近，而不是越大越好。D 错误：线性度数值越大，说明最大非线性误差占满量程输出的比例越大，线性越差。",
+      "tags": [
+        "传感器",
+        "信号转换",
+        "灵敏度",
+        "迟滞",
+        "线性度"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "prompt": "某输送线需要在带传动和链传动之间选型。关于这两种传动的特点，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "带传动具有过载打滑的特性，可对电动机和其他零件起到过载保护作用"
+        },
+        {
+          "id": "B",
+          "text": "链传动属于摩擦传动，其平均传动比不准确"
+        },
+        {
+          "id": "C",
+          "text": "V 带两侧面与轮槽侧面接触，靠楔形槽面产生的摩擦力传递动力"
+        },
+        {
+          "id": "D",
+          "text": "带传动通常需要张紧装置，张紧力过小会打滑，过大则降低带和轴承寿命"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。带传动过载时带与带轮打滑，可起到过载保护作用，A 正确；普通 V 带的工作面是两侧面，与轮槽两侧面接触，靠楔形槽面产生的摩擦力传递动力，C 正确；带传动需要张紧，张紧力过小会引起打滑，过大则使带和轴承受力增大、寿命降低，D 正确。B 错误：链传动属于啮合传动，平均传动比准确，只是瞬时链速和瞬时传动比存在波动。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "链传动",
+        "张紧"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-03",
+      "topic": "剖视图与断面图",
+      "prompt": "关于剖视图与断面图的画法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "金属材料的剖面线应画成与水平方向成 45° 的粗实线"
+        },
+        {
+          "id": "B",
+          "text": "同一机件在各剖视图上的剖面线方向、间隔应保持一致"
+        },
+        {
+          "id": "C",
+          "text": "半剖视图以对称中心线为界，一半画成剖视图，一半画成视图，适用于内外形状都对称的机件"
+        },
+        {
+          "id": "D",
+          "text": "剖切平面后方的可见轮廓线不必画出"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。同一机件在各剖视图上的剖面线方向、间隔应一致，B 正确；半剖视图适用于内、外形状都对称或基本对称的机件，以对称中心线为界，一半画剖视、一半画视图，C 正确。A 错误：剖面线用细实线绘制，不是粗实线；D 错误：剖视图必须画出剖切平面后方的可见轮廓线，只有不可见轮廓线才一般省略不画。",
+      "tags": [
+        "机械制图",
+        "剖视图",
+        "剖面线",
+        "半剖视图"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "prompt": "关于温度、压力与流量检测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电偶测温时不需要冷端温度补偿，直接读取热电势即可得到被测温度"
+        },
+        {
+          "id": "B",
+          "text": "热电阻测温通常采用三线制接法，以减小连接导线电阻对测量结果的影响"
+        },
+        {
+          "id": "C",
+          "text": "弹簧管压力表指示的是表压，若表压为 0.4 MPa、当地大气压约为 0.1 MPa，则绝对压力约为 0.5 MPa"
+        },
+        {
+          "id": "D",
+          "text": "电磁流量计可以测量气体流量"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。热电阻测温通常采用三线制接法，使连接导线电阻分别接入电桥的两个臂，从而减小导线电阻及其温度变化对测量结果的影响，B 正确；弹簧管压力表指示的是表压，绝对压力 = 表压 + 当地大气压 = 0.4 MPa + 0.1 MPa = 0.5 MPa，C 正确。A 错误：热电偶的热电势取决于热端与冷端的温度差，必须进行冷端温度补偿（或保持冷端恒温、使用补偿导线和补偿电路）才能得到被测温度。D 错误：电磁流量计要求被测介质导电，气体通常不导电，不能用于测量气体流量。",
+      "tags": [
+        "传感器",
+        "热电偶",
+        "热电阻",
+        "表压",
+        "电磁流量计"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-assembly-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "装配调试员接到一台小型齿轮减速器的总装任务。请回答：\n(1) 从装配前准备到试车合格，主要装配调试流程有哪些？请写出至少 6 步。（6 分）\n(2) 装配前需要核对和检查哪些内容？请写出至少 3 项。（4 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要流程：①阅读装配图、零件图和技术要求，明确装配关系、配合、间隙、拧紧力矩和试车要求；②清点零件、标准件和外购件，检查外观、尺寸、配合面及有无毛刺、磕碰；③清洗零件和箱体，按要求准备工具、量具、润滑脂和密封件；④装配基准件（如箱体、轴系），先装内部零件，按顺序装轴承、齿轮、键、端盖和密封；⑤调整轴承间隙、齿轮啮合侧隙和接触斑点，按规定力矩和顺序拧紧螺栓；⑥检查手动盘车是否灵活、有无卡阻和异响；⑦加注规定牌号润滑脂或润滑油，安装防护罩，进行空载试车；⑧空载正常后逐步加载，检查温升、振动、噪声和密封，填写记录并交付。\n(2) 装配前核对检查：①图样、工艺文件和技术要求是否齐全、为有效版本；②零件图号、规格、数量和材质是否正确，有无错件、缺件；③零件加工质量：配合尺寸、键槽、螺纹、密封面、有无毛刺和磕碰；④外购件（轴承、油封等）的合格证明、规格和外观；⑤工具、量具、扭矩扳手和起重设备是否完好，量具在校准有效期内；⑥场地、安全和防护措施是否落实。\n评分要点：第(1)问写出至少 6 个合理流程步骤得 6 分，写出 4～5 步得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(2)问写出至少 3 项核对检查内容得 4 分，写出 2 项得 3 分，写出 1 项得 1 分。合计 10 分，意思相近、顺序合理即可。",
+      "explanation": "命题意图：考查装配调试员从准备到试车交付的完整流程和装配前检查要点。合理顺序是先读懂图样和技术要求，再清点检查零件、清洗，按“先内后外、先基准后其他”装配，调整间隙并试车；装配前检查应覆盖图样、零件数量与质量、外购件、工具量具和安全条件。常见错误：只写“装起来、试车”而漏掉读图、清点、清洗、间隙调整和记录；把装配前检查只理解为数零件个数。",
+      "tags": [
+        "装配流程",
+        "装配前检查",
+        "试车"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-assembly-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "某带式输送机由三相异步电动机经减速器驱动滚筒，电机额定转速 960 r/min，减速器传动比 `i = 12`，滚筒直径 500 mm。取 `π = 3.14`，不计传动损失。请回答：\n(1) 计算滚筒转速。（2 分）\n(2) 计算输送带的线速度，结果保留两位小数。（3 分）\n(3) 若工艺要求带速为 1.4 m/s，滚筒转速应为多少？结果保留两位小数。（2 分）\n(4) 电机转速不变，应选用传动比约为多少的减速器？结果保留一位小数。（3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 滚筒转速 `n = 960 ÷ 12 = 80 r/min`。\n(2) 带速 `v = π D n / 60 = 3.14 × 0.5 × 80 ÷ 60 = 2.0933 m/s ≈ 2.09 m/s`。\n(3) 要求带速 1.4 m/s 时，滚筒转速 `n′ = 60v / (π D) = 60 × 1.4 ÷ (3.14 × 0.5) = 84 ÷ 1.57 ≈ 53.50 r/min`。\n(4) 传动比 `i′ = 960 ÷ 53.50 ≈ 17.94`，应选用传动比约为 17.9 的减速器。实际选型还应结合标准传动比系列、转矩和安装尺寸，并校核电机功率与滚筒承载能力。\n评分要点：第(1)问算出 80 r/min 得 2 分；第(2)问列出 `v = πDn/60` 并算出约 2.09 m/s 得 3 分（公式和单位正确、结果在 2.08～2.09 m/s 可给分）；第(3)问算出约 53.50 r/min 得 2 分；第(4)问算出约 17.9 得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查装配调试员在调试输送设备时进行转速、带速和传动比的换算。关键是掌握 `n = 电机转速 ÷ i`、`v = πDn/60`，并注意单位换算（直径用 m、转速用 r/min）。常见错误：计算带速时忘记除以 60；把 πD 与半径混淆；求传动比时用减速器输出转速除以电机转速；选型时只凑出传动比而忽略标准系列和转矩校核。",
+      "tags": [
+        "带速计算",
+        "传动比",
+        "调试"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-assembly-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-assembly",
+      "topic": "岗位专项",
+      "prompt": "一台新装配的齿轮箱总装完成后，装配调试员按工艺进行手动盘车，发现输出轴转到某一角度时明显卡滞，并伴有金属摩擦声。拆开端盖检查发现：轴承端盖与轴肩之间有轻微擦碰痕迹，箱体内壁有少量铁屑，端盖内的调整垫片比图纸要求少装了一片。请回答：\n(1) 分析造成上述异常的可能原因。（至少 3 条，3 分）\n(2) 写出处理步骤。（至少 4 步，4 分）\n(3) 为防止同类问题再次发生，可采取哪些措施？（至少 3 点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：①调整垫片漏装，使轴承游隙过小或轴向位置偏移，端盖与轴肩、滚动体与滚道发生擦碰，运转卡滞；②装配前未清洗干净或未检查，箱体内残留铁屑、毛刺；③轴向尺寸链累计误差，端盖、箱体或轴肩加工尺寸超差；④轴承安装不到位、歪斜或型号装错；⑤齿轮啮合侧隙过小或齿轮轴向窜动，造成局部干涉；⑥装配前未核对，垫片数量、厚度不符合图纸要求。\n(2) 处理步骤：①立即停止盘车，避免继续强行转动造成轴承、轴颈和端盖进一步损伤；②按图纸核对端盖、垫片和轴承的规格、数量，检查端盖、轴肩、轴承滚动体和滚道有无损伤；③清洗箱体、轴系和端盖，清除铁屑、毛刺，检查齿轮啮合和轴承安装情况；④按图纸补装规定数量和厚度的垫片，调整轴承轴向位置和游隙，必要时更换已损伤的轴承或端盖；⑤重新装配后手动盘车，确认转动灵活、无异响、无卡滞，检查啮合侧隙；⑥加注规定润滑剂，空载试车并检查温升、振动和噪声，填写装配与检验记录。\n(3) 预防措施：①装配前认真核对图纸、工艺卡和明细，清点零件、标准件和垫片规格数量；②加强零件清洗、去毛刺和外观检查，装配前清理箱体内部；③对调整垫片、轴承等关键小件实行配套发放或清单化核对，防止漏装；④装配过程中按工序自检、互检，盘车检查后再装端盖和封闭；⑤完善装配记录和追溯，分析漏装、擦碰原因并开展培训；⑥保持装配场地整洁，工具、零件分类放置，装配结束清点。\n评分要点：第(1)问写出至少 3 条合理原因得 3 分，写出 2 条得 2 分，写出 1 条得 1 分；第(2)问写出至少 4 个合理处理步骤得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(3)问写出至少 3 点预防措施得 3 分，写出 2 点得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查装配调试员对装配卡滞、擦碰等异常的判断、处理与预防。案例中垫片少装是直接诱因，还可能有异物、尺寸链和装配歪斜等原因；处理应先停止盘车、核对检查、清洗补装、复测间隙，再试车记录；预防重在装配前核对、清洗、自检互检和清单化管理。常见错误：强行盘车或直接通电试车；只补装垫片而不检查轴承和端盖是否已损伤；不分析漏装的流程原因。",
+      "tags": [
+        "装配异常",
+        "垫片漏装",
+        "预防"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-assembly"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-01",
+      "topic": "制图基本知识与投影",
+      "prompt": "正投影法有哪些基本性质？请分别说明其含义，并指出机械图样中粗实线、虚线和细点画线各用于表示什么。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 真实性：当线段或平面平行于投影面时，其正投影反映线段的实长或平面的实形。\n(2) 积聚性：当线段或平面垂直于投影面时，其正投影积聚为一个点或一条直线。\n(3) 类似性：当线段或平面倾斜于投影面时，其正投影为缩短的线段或缩小的类似形。\n(4) 粗实线用于表示机件的可见轮廓线和可见过渡线；虚线用于表示不可见轮廓线和不可见过渡线；细点画线用于表示轴线、对称中心线和分度圆等。\n评分要点：答出真实性、积聚性、类似性三种性质各得 1 分，共 3 分；三种性质的含义基本正确各得 1 分，共 3 分；三种线型用途答对得 3 分（每种 1 分），答出粗实线为可见轮廓线、虚线为不可见轮廓线、细点画线为轴线或对称中心线即可；语言表述完整、条理清楚得 1 分。意思相近即可。",
+      "explanation": "本题考查正投影的基本性质和常用线型。正投影的三种性质对应线段或平面与投影面的三种位置关系：平行、垂直和倾斜。常见错误是把倾斜平面的投影误认为实形，或把虚线与细点画线的用途混淆。粗实线、虚线和细点画线是图样中最常用的线型，应根据所表达要素的可见性和用途正确选用。",
+      "tags": [
+        "机械制图",
+        "正投影",
+        "线型",
+        "基本知识"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "prompt": "某车间需要监测：(a) 储罐内液体温度（0～120 ℃）；(b) 压缩空气管路压力；(c) 冷却水管道流量。请回答：\n(1) 常用温度传感器有哪些？热电偶与热电阻相比各有什么特点？\n(2) 弹簧管压力表的工作原理是什么？选择压力表量程时，被测压力一般不应超过满量程的多少？\n(3) 电磁流量计适用于测量什么介质？为什么不宜用于测量气体或含大量气泡的液体？\n(4) 安装流量计时，对管道直管段有什么要求？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 常用温度传感器有热电偶、热电阻、热敏电阻、双金属温度计、红外温度传感器等。热电偶基于热电效应，结构简单、测温范围宽、响应较快，输出热电势较小，需要冷端补偿和信号放大，适合中高温及较远距离测量；热电阻基于电阻随温度变化的特性，测量精度高、线性较好、稳定性好，但需要激励电源、响应相对较慢，适合中低温高精度测量。\n(2) 弹簧管压力表利用弹簧管（波登管）在压力作用下产生弹性变形，其自由端位移经传动放大机构带动指针偏转，从而指示压力。选择量程时，测量稳定压力，最大工作压力一般不应超过满量程的 2/3；测量脉动压力，不应超过满量程的 1/2；测量高压时，不应超过满量程的 3/5；同时被测压力不宜低于满量程的 1/3，以保证测量精度。\n(3) 电磁流量计适用于测量导电液体的流量。气体通常不导电，无法在磁场中产生足够的感应电动势；液体中若含有大量气泡，会改变导电通路、使感应信号波动或减弱，造成测量误差甚至无法正常工作，因此不宜用于气体或含大量气泡的液体。\n(4) 安装流量计时，应按仪表要求保证足够长的上游和下游直管段，避开弯头、三通、阀门、泵出口等扰动源；流量计应安装在便于观察和维护的位置，并保证测量管内充满液体。具体直管段长度按流量计类型和安装要求确定。\n评分要点：第(1)问答出常用温度传感器两类得 1 分，热电偶和热电阻特点各 1 分，共 3 分；第(2)问答出弹簧管受力变形带动指针得 1 分，量程选择（如稳定压力不超过满量程的 2/3）得 2 分，共 3 分；第(3)问答出导电液体得 1 分，气体或气泡不适用的理由得 1 分，共 2 分；第(4)问答出前后直管段要求得 1 分、避开扰动源或保证满管得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查温度、压力和流量检测的基本原理与选用。热电偶利用热电效应，适合中高温；热电阻利用电阻温度特性，适合中低温高精度测量。弹簧管压力表将压力引起的弹性变形放大为指针位移，量程选择要兼顾测量精度和仪表安全。电磁流量计基于法拉第电磁感应原理，只能测量导电液体，气体和大量气泡会破坏测量条件。安装流量计时保证足够直管段和满管流动，是减少测量误差的常见要求。常见错误是认为热电偶不需要冷端补偿，或把压力表量程选得过大、过小；实际工作中应按工艺参数和仪表要求合理选型、安装。",
+      "tags": [
+        "传感器",
+        "温度检测",
+        "压力检测",
+        "流量检测",
+        "电磁流量计"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-06",
+      "topic": "液压与气压传动基础",
+      "prompt": "某自动化生产线采用液压与气压传动。请回答：\n(1) 除工作介质外，液压系统由哪四类元件组成？各举一例。\n(2) 与气压传动相比，液压传动有哪些主要优点和缺点？各写出两点。\n(3) 液压系统中，溢流阀和换向阀分别起什么作用？\n(4) 液压系统运行时，为什么要保持液压油清洁、油温适当？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 动力元件，如液压泵；执行元件，如液压缸或液压马达；控制元件，如溢流阀、换向阀、节流阀；辅助元件，如油箱、过滤器、管路、压力表。\n(2) 液压传动的优点：单位体积输出力大、功率密度高；传动平稳，易实现无级调速和自动化控制；易实现过载保护；液压元件标准化、系列化程度高。液压传动的缺点：油液容易泄漏，压力损失较大，效率相对较低；对油温和污染敏感；不宜用于远距离传动；制造和维护要求较高。\n(3) 溢流阀在系统中起定压（调压）和溢流作用，或在系统过载时开启起安全保护作用；换向阀用于控制油液的流动方向，从而控制执行元件的启动、停止和运动方向。\n(4) 保持油液清洁可防止污染物进入系统，避免阀芯卡滞、节流孔堵塞以及泵、马达和密封件磨损，保证系统正常工作；保持油温适当，是因为油温过高会使油液黏度下降、泄漏增大、效率降低，并加速油液氧化和密封老化；油温过低则会使油液黏度增大、吸油困难、压力损失增加。\n评分要点：第(1)问四类元件各 1 分，共 4 分；第(2)问优点两点得 1 分、缺点两点得 1 分，共 2 分；第(3)问溢流阀作用得 1 分、换向阀作用得 1 分，共 2 分；第(4)问保持油液清洁的原因得 1 分、保持油温适当的原因得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查液压系统的组成、液压传动与气压传动的特点，以及液压元件的功用和油液维护。液压系统由动力元件、执行元件、控制元件和辅助元件组成，工作介质为液压油。液压传动输出力大、运动平稳，但对温度、污染和泄漏敏感；气压传动介质为空气，来源方便、动作迅速，但工作压力较低、速度控制精度较差。溢流阀用于调压、溢流和安全保护，换向阀用于改变油液流动方向。保持油液清洁和油温适当是保证系统可靠运行、延长元件寿命的基本要求。",
+      "tags": [
+        "机械基础",
+        "液压传动",
+        "气压传动",
+        "溢流阀",
+        "换向阀"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-mech-assembly-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-mech-assembly-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-mech-assembly-03",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-mech-assembly-04",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-mech-assembly-05",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-mech-assembly-06",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mech-drawing-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-mech-base-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-mech-sensor-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mech-drawing-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-mech-base-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-mech-sensor-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mech-drawing-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-mech-base-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-mech-sensor-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mech-drawing-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-mech-base-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-mech-sensor-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-mech-assembly-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-mech-assembly-14",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-mech-assembly-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-mech-drawing-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-mech-sensor-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-mech-base-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-mech-drawing-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-mech-sensor-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-mech-assembly-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要流程：①阅读装配图、零件图和技术要求，明确装配关系、配合、间隙、拧紧力矩和试车要求；②清点零件、标准件和外购件，检查外观、尺寸、配合面及有无毛刺、磕碰；③清洗零件和箱体，按要求准备工具、量具、润滑脂和密封件；④装配基准件（如箱体、轴系），先装内部零件，按顺序装轴承、齿轮、键、端盖和密封；⑤调整轴承间隙、齿轮啮合侧隙和接触斑点，按规定力矩和顺序拧紧螺栓；⑥检查手动盘车是否灵活、有无卡阻和异响；⑦加注规定牌号润滑脂或润滑油，安装防护罩，进行空载试车；⑧空载正常后逐步加载，检查温升、振动、噪声和密封，填写记录并交付。\n(2) 装配前核对检查：①图样、工艺文件和技术要求是否齐全、为有效版本；②零件图号、规格、数量和材质是否正确，有无错件、缺件；③零件加工质量：配合尺寸、键槽、螺纹、密封面、有无毛刺和磕碰；④外购件（轴承、油封等）的合格证明、规格和外观；⑤工具、量具、扭矩扳手和起重设备是否完好，量具在校准有效期内；⑥场地、安全和防护措施是否落实。\n评分要点：第(1)问写出至少 6 个合理流程步骤得 6 分，写出 4～5 步得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(2)问写出至少 3 项核对检查内容得 4 分，写出 2 项得 3 分，写出 1 项得 1 分。合计 10 分，意思相近、顺序合理即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-mech-assembly-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 滚筒转速 `n = 960 ÷ 12 = 80 r/min`。\n(2) 带速 `v = π D n / 60 = 3.14 × 0.5 × 80 ÷ 60 = 2.0933 m/s ≈ 2.09 m/s`。\n(3) 要求带速 1.4 m/s 时，滚筒转速 `n′ = 60v / (π D) = 60 × 1.4 ÷ (3.14 × 0.5) = 84 ÷ 1.57 ≈ 53.50 r/min`。\n(4) 传动比 `i′ = 960 ÷ 53.50 ≈ 17.94`，应选用传动比约为 17.9 的减速器。实际选型还应结合标准传动比系列、转矩和安装尺寸，并校核电机功率与滚筒承载能力。\n评分要点：第(1)问算出 80 r/min 得 2 分；第(2)问列出 `v = πDn/60` 并算出约 2.09 m/s 得 3 分（公式和单位正确、结果在 2.08～2.09 m/s 可给分）；第(3)问算出约 53.50 r/min 得 2 分；第(4)问算出约 17.9 得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-mech-assembly-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：①调整垫片漏装，使轴承游隙过小或轴向位置偏移，端盖与轴肩、滚动体与滚道发生擦碰，运转卡滞；②装配前未清洗干净或未检查，箱体内残留铁屑、毛刺；③轴向尺寸链累计误差，端盖、箱体或轴肩加工尺寸超差；④轴承安装不到位、歪斜或型号装错；⑤齿轮啮合侧隙过小或齿轮轴向窜动，造成局部干涉；⑥装配前未核对，垫片数量、厚度不符合图纸要求。\n(2) 处理步骤：①立即停止盘车，避免继续强行转动造成轴承、轴颈和端盖进一步损伤；②按图纸核对端盖、垫片和轴承的规格、数量，检查端盖、轴肩、轴承滚动体和滚道有无损伤；③清洗箱体、轴系和端盖，清除铁屑、毛刺，检查齿轮啮合和轴承安装情况；④按图纸补装规定数量和厚度的垫片，调整轴承轴向位置和游隙，必要时更换已损伤的轴承或端盖；⑤重新装配后手动盘车，确认转动灵活、无异响、无卡滞，检查啮合侧隙；⑥加注规定润滑剂，空载试车并检查温升、振动和噪声，填写装配与检验记录。\n(3) 预防措施：①装配前认真核对图纸、工艺卡和明细，清点零件、标准件和垫片规格数量；②加强零件清洗、去毛刺和外观检查，装配前清理箱体内部；③对调整垫片、轴承等关键小件实行配套发放或清单化核对，防止漏装；④装配过程中按工序自检、互检，盘车检查后再装端盖和封闭；⑤完善装配记录和追溯，分析漏装、擦碰原因并开展培训；⑥保持装配场地整洁，工具、零件分类放置，装配结束清点。\n评分要点：第(1)问写出至少 3 条合理原因得 3 分，写出 2 条得 2 分，写出 1 条得 1 分；第(2)问写出至少 4 个合理处理步骤得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(3)问写出至少 3 点预防措施得 3 分，写出 2 点得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-mech-drawing-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 真实性：当线段或平面平行于投影面时，其正投影反映线段的实长或平面的实形。\n(2) 积聚性：当线段或平面垂直于投影面时，其正投影积聚为一个点或一条直线。\n(3) 类似性：当线段或平面倾斜于投影面时，其正投影为缩短的线段或缩小的类似形。\n(4) 粗实线用于表示机件的可见轮廓线和可见过渡线；虚线用于表示不可见轮廓线和不可见过渡线；细点画线用于表示轴线、对称中心线和分度圆等。\n评分要点：答出真实性、积聚性、类似性三种性质各得 1 分，共 3 分；三种性质的含义基本正确各得 1 分，共 3 分；三种线型用途答对得 3 分（每种 1 分），答出粗实线为可见轮廓线、虚线为不可见轮廓线、细点画线为轴线或对称中心线即可；语言表述完整、条理清楚得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-mech-sensor-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 常用温度传感器有热电偶、热电阻、热敏电阻、双金属温度计、红外温度传感器等。热电偶基于热电效应，结构简单、测温范围宽、响应较快，输出热电势较小，需要冷端补偿和信号放大，适合中高温及较远距离测量；热电阻基于电阻随温度变化的特性，测量精度高、线性较好、稳定性好，但需要激励电源、响应相对较慢，适合中低温高精度测量。\n(2) 弹簧管压力表利用弹簧管（波登管）在压力作用下产生弹性变形，其自由端位移经传动放大机构带动指针偏转，从而指示压力。选择量程时，测量稳定压力，最大工作压力一般不应超过满量程的 2/3；测量脉动压力，不应超过满量程的 1/2；测量高压时，不应超过满量程的 3/5；同时被测压力不宜低于满量程的 1/3，以保证测量精度。\n(3) 电磁流量计适用于测量导电液体的流量。气体通常不导电，无法在磁场中产生足够的感应电动势；液体中若含有大量气泡，会改变导电通路、使感应信号波动或减弱，造成测量误差甚至无法正常工作，因此不宜用于气体或含大量气泡的液体。\n(4) 安装流量计时，应按仪表要求保证足够长的上游和下游直管段，避开弯头、三通、阀门、泵出口等扰动源；流量计应安装在便于观察和维护的位置，并保证测量管内充满液体。具体直管段长度按流量计类型和安装要求确定。\n评分要点：第(1)问答出常用温度传感器两类得 1 分，热电偶和热电阻特点各 1 分，共 3 分；第(2)问答出弹簧管受力变形带动指针得 1 分，量程选择（如稳定压力不超过满量程的 2/3）得 2 分，共 3 分；第(3)问答出导电液体得 1 分，气体或气泡不适用的理由得 1 分，共 2 分；第(4)问答出前后直管段要求得 1 分、避开扰动源或保证满管得 1 分，共 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-mech-base-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 动力元件，如液压泵；执行元件，如液压缸或液压马达；控制元件，如溢流阀、换向阀、节流阀；辅助元件，如油箱、过滤器、管路、压力表。\n(2) 液压传动的优点：单位体积输出力大、功率密度高；传动平稳，易实现无级调速和自动化控制；易实现过载保护；液压元件标准化、系列化程度高。液压传动的缺点：油液容易泄漏，压力损失较大，效率相对较低；对油温和污染敏感；不宜用于远距离传动；制造和维护要求较高。\n(3) 溢流阀在系统中起定压（调压）和溢流作用，或在系统过载时开启起安全保护作用；换向阀用于控制油液的流动方向，从而控制执行元件的启动、停止和运动方向。\n(4) 保持油液清洁可防止污染物进入系统，避免阀芯卡滞、节流孔堵塞以及泵、马达和密封件磨损，保证系统正常工作；保持油温适当，是因为油温过高会使油液黏度下降、泄漏增大、效率降低，并加速油液氧化和密封老化；油温过低则会使油液黏度增大、吸油困难、压力损失增加。\n评分要点：第(1)问四类元件各 1 分，共 4 分；第(2)问优点两点得 1 分、缺点两点得 1 分，共 2 分；第(3)问溢流阀作用得 1 分、换向阀作用得 1 分，共 2 分；第(4)问保持油液清洁的原因得 1 分、保持油温适当的原因得 1 分，共 2 分。意思相近即可。"
+    }
+  ]
+}

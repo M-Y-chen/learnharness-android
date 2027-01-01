@@ -1,0 +1,2033 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "v2-mock-1.0",
+  "paperId": "mock-soft-b",
+  "title": "软件技术专业企业笔试模拟卷（B卷）",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "category": "信息技术",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选，第二、三、四部分为专业能力题。请在答题前先浏览全卷，合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-02",
+      "topic": "病句与歧义辨析",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "下列句子中，没有语病的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "通过这次岗位培训，使我掌握了设备巡检的基本流程。"
+        },
+        {
+          "id": "B",
+          "text": "为了防止类似事故不再发生，公司进一步完善了交接班制度。"
+        },
+        {
+          "id": "C",
+          "text": "这份方案既考虑了成本控制，也兼顾了交付周期，得到了评审组的一致认可。"
+        },
+        {
+          "id": "D",
+          "text": "能否严格执行操作规程，是保证生产安全的重要前提。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项结构完整、搭配得当。A 项“通过……使……”连用，导致句子缺少主语，应删去“通过”或“使”；B 项“防止……不再发生”否定不当，应删去“不再”或改为“防止……再次发生”；D 项“能否”包含肯定和否定两方面，与后面“保证生产安全”这一面性表述搭配不当，应删去“能否”或改为“能否严格执行操作规程，是能否保证生产安全的重要前提”。",
+      "tags": [
+        "病句",
+        "成分残缺",
+        "否定不当"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-ethics-01",
+      "sourceBank": "extension",
+      "pointId": "ext-career-ethics",
+      "topic": "职业道德与劳动安全",
+      "prompt": "在职业道德基本规范中，要求从业人员热爱本职工作、勤恳敬业、忠于职守的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "爱岗敬业"
+        },
+        {
+          "id": "B",
+          "text": "诚实守信"
+        },
+        {
+          "id": "C",
+          "text": "办事公道"
+        },
+        {
+          "id": "D",
+          "text": "服务群众"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。爱岗敬业要求从业人员热爱本职工作，勤恳敬业、忠于职守，A 正确。诚实守信强调诚实劳动、信守承诺；办事公道强调公平公正、不徇私情；服务群众强调热情周到、方便群众，B、C、D 分别对应其他职业道德规范，不符合题干描述。",
+      "tags": [
+        "职业道德",
+        "爱岗敬业"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-ethics-02",
+      "sourceBank": "extension",
+      "pointId": "ext-career-ethics",
+      "topic": "职业道德与劳动安全",
+      "prompt": "小赵在车间作业时发现设备防护罩松动，班组长为赶进度，要求他先拆下防护罩继续操作。小赵的下列做法中，最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "服从班组长安排，拆下防护罩继续操作，以免影响进度"
+        },
+        {
+          "id": "B",
+          "text": "暂停相关操作，说明风险并及时向车间负责人报告，配合消除隐患"
+        },
+        {
+          "id": "C",
+          "text": "自行用绳索临时固定防护罩后继续操作，不必再报告"
+        },
+        {
+          "id": "D",
+          "text": "先照常操作，等本班工作结束后再向负责人反映"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。防护罩松动属于事故隐患，继续操作可能造成机械伤害。小赵应暂停相关危险操作、说明情况并及时报告，配合消除隐患，也有权拒绝违章指挥，B 正确。A 服从的是违章指挥；D 拖延报告，可能使风险扩大；C 擅自用绳索临时固定不能替代可靠的安全防护，而且不报告隐患，做法不当。",
+      "tags": [
+        "劳动安全",
+        "事故隐患",
+        "拒绝违章指挥"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-job-search-01",
+      "sourceBank": "extension",
+      "pointId": "ext-career-job-search",
+      "topic": "求职面试与职业适应",
+      "prompt": "在简历和面试中使用 STAR 结构描述实践经历时，字母“A”代表的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "情境（Situation）"
+        },
+        {
+          "id": "B",
+          "text": "任务（Task）"
+        },
+        {
+          "id": "C",
+          "text": "行动（Action）"
+        },
+        {
+          "id": "D",
+          "text": "结果（Result）"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。STAR 分别代表情境（Situation）、任务（Task）、行动（Action）和结果（Result），其中 A 指行动，C 正确。A 项对应 S，B 项对应 T，D 项对应 R，均不符合题意。",
+      "tags": [
+        "STAR",
+        "简历",
+        "行为面试"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`a = 5`\n`b = 2`\n`print(a // b, a % b, a / b)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`2 1 2`"
+        },
+        {
+          "id": "B",
+          "text": "`2 1 2.5`"
+        },
+        {
+          "id": "C",
+          "text": "`2.5 1 2`"
+        },
+        {
+          "id": "D",
+          "text": "`2 1 2.0`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`//` 是整除，`5 // 2` 得 2；`%` 是取余，`5 % 2` 得 1；`/` 是浮点除法，`5 / 2` 得 2.5。`print()` 用空格分隔多个输出值，所以输出 `2 1 2.5`。A 把浮点除法结果误当成整数；C 把整除和浮点除法的结果顺序写反；D 误把 `/` 的结果写成 2.0（实际应为 2.5）。",
+      "tags": [
+        "Python",
+        "运算符",
+        "输出"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "某学生选课数据库中有选课表 SC(学号, 课程号, 成绩)，规定同一名学生同一门课程只能选一次，且（学号, 课程号）能唯一确定一条选课记录。下列叙述正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "学号可以单独作为 SC 表的主键，因为每名学生只选一门课。"
+        },
+        {
+          "id": "B",
+          "text": "（学号, 课程号）可以作为 SC 表的主键；单独的学号或课程号都不能唯一确定一条选课记录。"
+        },
+        {
+          "id": "C",
+          "text": "成绩可以作为 SC 表的主键，因为同一门课程的成绩不会重复。"
+        },
+        {
+          "id": "D",
+          "text": "主键中的字段允许取 NULL，只要其他字段的值不重复即可。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。同一名学生可以选多门课，同一门课也可以被多名学生选，因此单独的学号或课程号都不能唯一标识一条选课记录；而（学号, 课程号）能唯一确定一条记录，可以作为主键（复合主键）。A 错误：学号只能确定学生，不能确定具体选课记录；C 错误：成绩可能重复，且不能唯一标识选课记录；D 错误：主键用于唯一标识元组，主键中的属性不能取 NULL。",
+      "tags": [
+        "数据库",
+        "主键",
+        "复合主键",
+        "关系模型"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "关于 HTML 文档的 `<head>`、`<body>` 及常用元信息标签，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<title>` 元素应写在 `<body>` 内部，因为它会显示在页面内容的最上方。"
+        },
+        {
+          "id": "B",
+          "text": "`<meta charset=\"UTF-8\">` 通常放在 `<head>` 中，用于声明文档的字符编码。"
+        },
+        {
+          "id": "C",
+          "text": "一个 HTML 文档中可以有多个 `<body>` 元素，用于分块展示页面内容。"
+        },
+        {
+          "id": "D",
+          "text": "`<h1>` 到 `<h6>` 用于定义超链接，`<a>` 用于定义标题。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`<meta charset=\"UTF-8\">` 放在 `<head>` 中声明字符编码，浏览器据此正确解析中文等字符，减少乱码。A 错误：`<title>` 应放在 `<head>` 中，显示在浏览器标签页或标题栏，而不是作为页面正文出现在 `<body>` 顶部。C 错误：一个 HTML 文档通常只有一个 `<body>`，用于包含页面可见内容。D 错误：`<h1>` 到 `<h6>` 是标题标签，`<a>` 才是超链接标签，两者作用正好说反了。",
+      "tags": [
+        "HTML",
+        "head",
+        "meta",
+        "title",
+        "body"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`print(2 + 3 * 4 ** 2)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`400`"
+        },
+        {
+          "id": "B",
+          "text": "`80`"
+        },
+        {
+          "id": "C",
+          "text": "`196`"
+        },
+        {
+          "id": "D",
+          "text": "`50`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。Python 中 `**` 的优先级高于 `*`，`*` 又高于 `+`，所以先算 `4 ** 2` 得 16，再算 `3 * 16` 得 48，最后算 `2 + 48` 得 50。A 是按从左到右依次计算得到的结果：2+3=5，5×4=20，20 的平方为 400；B 是误先算 `2 + 3` 得 5，再算 `5 * 16` 得 80；C 是误先算 `2 + 3 * 4` 得 14，再算 `14 ** 2` 得 196。",
+      "tags": [
+        "Python",
+        "运算符优先级",
+        "表达式"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-02",
+      "topic": "SQL查询与条件筛选",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "客户表 customers(id, name, phone, city) 中 phone 允许为 NULL。要查询“城市为上海或杭州、且手机号不为空”的客户，下列 `WHERE` 条件正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE city IN ('上海', '杭州') AND phone != NULL`"
+        },
+        {
+          "id": "B",
+          "text": "`WHERE city = '上海' OR city = '杭州' AND phone IS NOT NULL`"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE city IN ('上海', '杭州') OR phone IS NOT NULL`"
+        },
+        {
+          "id": "D",
+          "text": "`WHERE city IN ('上海', '杭州') AND phone IS NOT NULL`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`city IN ('上海', '杭州')` 等价于 `city = '上海' OR city = '杭州'`，再用 `AND` 与 `phone IS NOT NULL` 连接，正好表示“城市满足其一且手机号不为空”。A 错误：`phone != NULL` 的结果是 UNKNOWN，`WHERE` 只保留结果为真的行，因此筛选不出任何记录，判断空值必须用 `IS NOT NULL`。B 错误：`AND` 优先级高于 `OR`，该条件等价于 `city = '上海' OR (city = '杭州' AND phone IS NOT NULL)`，会把手机号为空的上海客户也查出来。C 错误：用 `OR` 连接两个条件，会查出手机号非空但城市不是上海、杭州的客户。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "NULL",
+        "IN",
+        "逻辑运算符"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "某元素样式为 `width: 200px; padding: 10px; border: 2px solid #333; margin: 5px;` 且 `box-sizing: content-box;`。该元素在页面上占据的总宽度（含内容、内边距、边框和外边距）是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`200px`"
+        },
+        {
+          "id": "B",
+          "text": "`224px`"
+        },
+        {
+          "id": "C",
+          "text": "`220px`"
+        },
+        {
+          "id": "D",
+          "text": "`234px`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`content-box` 下，`width: 200px` 只表示内容区宽度；元素占据的总宽度 = 内容宽度 + 左右内边距 + 左右边框 + 左右外边距 = 200 + 10×2 + 2×2 + 5×2 = 234px。A 只计算了内容宽度；B 漏加了左右外边距，得到 224px；C 漏加了边框和外边距，只得到 200+20=220px。",
+      "tags": [
+        "CSS",
+        "盒模型",
+        "content-box",
+        "宽度计算"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`x = 10`\n`while x > 0:`\n`    x -= 3`\n`print(x)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`-2`"
+        },
+        {
+          "id": "B",
+          "text": "`1`"
+        },
+        {
+          "id": "C",
+          "text": "`0`"
+        },
+        {
+          "id": "D",
+          "text": "`-1`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`while` 每轮先判断条件再执行循环体：x 依次变为 7、4、1、-2。当 x 为 1 时仍满足 `1 > 0`，会再执行一次 `x -= 3` 得到 -2；此时 `-2 > 0` 不成立，循环结束，所以输出 -2。B 是第三轮结束时的值，此时条件仍为真，不能停止；C、D 对循环结束时机判断错误，每轮减 3 不会恰好停在 0 或 -1。",
+      "tags": [
+        "Python",
+        "while循环",
+        "条件判断"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "销售表 sales 中有如下 5 条记录（部门, 金额）：（技术部, 100）、（技术部, 200）、（市场部, 150）、（市场部, 50）、（市场部, 300）。执行 `SELECT dept, SUM(amount) FROM sales GROUP BY dept;` 后，查询结果中（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有 2 行，分别为技术部 300、市场部 500。"
+        },
+        {
+          "id": "B",
+          "text": "有 5 行，每行显示一条原始记录的金额。"
+        },
+        {
+          "id": "C",
+          "text": "有 2 行，分别为技术部 300、市场部 300。"
+        },
+        {
+          "id": "D",
+          "text": "有 1 行，技术部与市场部合计为 800。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`GROUP BY dept` 把部门相同的记录分成一组，`SUM(amount)` 对每组的金额求和，因此结果每个部门一行：技术部 100+200=300，市场部 150+50+300=500，共 2 行。B 错误：使用聚合函数并按部门分组后，每组只返回一行汇总结果，不会逐条显示原始记录。C 错误：市场部应把三笔金额全部相加，漏加导致结果错误。D 错误：`GROUP BY dept` 会按部门分别汇总，不会把所有部门合并成一行。",
+      "tags": [
+        "SQL",
+        "GROUP BY",
+        "SUM",
+        "聚合"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "某容器设置 `display: flex; justify-content: space-between;`，内部有 3 个宽度合计小于容器宽度的子项。关于排列效果，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 个子项排在主轴上，第一项靠容器起始端、最后一项靠结束端，相邻子项之间平均分配剩余空间。"
+        },
+        {
+          "id": "B",
+          "text": "3 个子项均匀分布，每个子项左右两侧的间隔都相等。"
+        },
+        {
+          "id": "C",
+          "text": "3 个子项靠容器起始端依次排列，剩余空间留在末尾。"
+        },
+        {
+          "id": "D",
+          "text": "3 个子项作为一个整体在主轴方向居中，彼此紧挨。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`justify-content: space-between` 会让第一个子项贴近主轴起始端、最后一个子项贴近结束端，剩余空间平均分配给相邻子项之间的间隙。B 描述的是 `space-around`（每个子项两侧间隔相等，两端间隔为中间的一半）；C 描述的是 `flex-start`；D 描述的是 `center`。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "justify-content",
+        "主轴对齐"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`t = (1, 2, 3)`\n`t2 = t + (4,)`\n`print(len(t2), t2[-1])`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 3`"
+        },
+        {
+          "id": "B",
+          "text": "`3 4`"
+        },
+        {
+          "id": "C",
+          "text": "`4 4`"
+        },
+        {
+          "id": "D",
+          "text": "`4 3`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`t + (4,)` 把元组 `t` 与只含一个元素 4 的元组拼接，得到新元组 `(1, 2, 3, 4)`，原元组 `t` 不变；`len(t2)` 为 4，`t2[-1]` 取最后一个元素得 4。A 误以为拼接结果仍为原元组的长度且末元素不变；B 只算出末元素为 4，却把长度仍当作 3；D 误把末元素取成了 3。",
+      "tags": [
+        "Python",
+        "元组",
+        "拼接",
+        "len"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-04",
+      "topic": "多表连接与子查询",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "部门表 dept(dept_id, dept_name) 有 3 条记录：技术部（dept_id=1）、市场部（dept_id=2）、行政部（dept_id=3），部门名称互不相同。员工表 emp(emp_id, emp_name, dept_id) 有 3 条记录：小张（dept_id=1）、小李（dept_id=1）、小王（dept_id=2）。执行 `SELECT d.dept_name, COUNT(e.emp_id) AS cnt FROM dept d LEFT JOIN emp e ON d.dept_id = e.dept_id GROUP BY d.dept_name;` 后，查询结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "技术部 2、市场部 1（共 2 行）"
+        },
+        {
+          "id": "B",
+          "text": "技术部 2、市场部 1、行政部 NULL（共 3 行）"
+        },
+        {
+          "id": "C",
+          "text": "技术部 2、市场部 1、行政部 0（共 3 行）"
+        },
+        {
+          "id": "D",
+          "text": "技术部 2、市场部 1、行政部 1（共 3 行）"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`dept` 是左表，`LEFT JOIN` 会保留左表全部 3 个部门；技术部匹配到小张、小李 2 名员工，`COUNT(e.emp_id)` 得 2；市场部匹配到小王，得 1；行政部没有匹配员工，连接后 `e.emp_id` 为 NULL，`COUNT(e.emp_id)` 忽略 NULL，结果为 0。因此结果共 3 行。A 错误：漏掉了没有匹配员工的行政部，相当于内连接的结果；B 错误：`COUNT` 对没有非空值的组返回 0，而不是 NULL；D 错误：行政部没有匹配员工，只有 `COUNT(*)` 才会把左连接产生的那一行计为 1。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "COUNT",
+        "GROUP BY"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "页面中有 `<p id=\"out\"></p>`，执行下列 JavaScript 代码后，页面上该段落显示的内容是（　）。\n`const nums = [1, 2, 3, 4];`\n`let sum = 0;`\n`for (const n of nums) {`\n`  if (n % 2 === 0) {`\n`    sum += n;`\n`  }`\n`}`\n`document.getElementById('out').textContent = sum;`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`4`"
+        },
+        {
+          "id": "B",
+          "text": "`10`"
+        },
+        {
+          "id": "C",
+          "text": "`6`"
+        },
+        {
+          "id": "D",
+          "text": "`2`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。循环遍历 `nums` 中的 1、2、3、4，`n % 2 === 0` 只对偶数成立，因此 `sum` 依次加上 2 和 4：0+2=2、2+4=6，循环结束后 `sum` 为 6；`textContent = sum` 把段落内容设为 6。A 只统计了最后一个偶数 4；B 把全部数字相加得到 10；D 只统计了第一个偶数 2。",
+      "tags": [
+        "JavaScript",
+        "循环",
+        "DOM",
+        "textContent"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-05",
+      "topic": "函数与模块",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`def calc(a, b=2):`\n`    return a * b + 1`\n`print(calc(3), calc(3, 4))`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`9 13`"
+        },
+        {
+          "id": "B",
+          "text": "`7 12`"
+        },
+        {
+          "id": "C",
+          "text": "`6 12`"
+        },
+        {
+          "id": "D",
+          "text": "`7 13`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`b=2` 是默认参数，调用 `calc(3)` 时没有传入 `b`，使用默认值 2，返回 3×2+1=7；调用 `calc(3, 4)` 时把 4 传给 `b`，返回 3×4+1=13，所以输出 `7 13`。A 误把第一次计算当成 `a * (b + 1)`，得到 9；B 漏掉了第二次计算中的“+1”，得到 12；C 两次都漏掉了“+1”，得到 `6 12`。",
+      "tags": [
+        "Python",
+        "函数",
+        "默认参数",
+        "return"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-05",
+      "topic": "数据增删改与事务",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "账户表中 A 账户余额为 500 元、B 账户余额为 300 元。某事务执行转账：先从 A 账户转出 100 元到 B 账户，即先执行 `UPDATE accounts SET balance = balance - 100 WHERE id = 'A';`，再执行 `UPDATE accounts SET balance = balance + 100 WHERE id = 'B';`。在第一条语句执行成功、第二条语句执行前，数据库发生故障导致该事务回滚。此时（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "A 账户余额为 400 元，B 账户余额为 300 元，因为第一条语句已经执行成功。"
+        },
+        {
+          "id": "B",
+          "text": "A 账户余额为 500 元，B 账户余额为 400 元。"
+        },
+        {
+          "id": "C",
+          "text": "A 账户余额为 400 元，B 账户余额为 400 元。"
+        },
+        {
+          "id": "D",
+          "text": "A 账户余额为 500 元，B 账户余额为 300 元，整个事务的修改都被撤销。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。事务具有原子性，事务中尚未提交的修改在回滚时会被全部撤销。故障发生在事务提交前，第一条语句对 A 账户的扣减也被回滚，A、B 两个账户都恢复到事务开始前的 500 元和 300 元。A 错误：只看第一条语句已执行，忽略了回滚会撤销未提交的修改；B 错误：第二条语句尚未执行，B 不会被加款；C 错误：两条修改都不会保留。",
+      "tags": [
+        "SQL",
+        "事务",
+        "回滚",
+        "原子性"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-05-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-05",
+      "topic": "事件、表单与交互",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "页面中有如下表单和脚本：\n`<form id=\"signup\">`\n`  <input id=\"email\" type=\"text\">`\n`  <button type=\"submit\">提交</button>`\n`</form>`\n`document.getElementById('signup').addEventListener('submit', function (e) {`\n`  const email = document.getElementById('email').value;`\n`  if (email.indexOf('@') === -1) {`\n`    e.preventDefault();`\n`    alert('邮箱格式不正确');`\n`  }`\n`});`\n用户在输入框中输入 `test` 后点击“提交”按钮。下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "表单会正常提交，不会弹出提示。"
+        },
+        {
+          "id": "B",
+          "text": "表单会正常提交，同时弹出“邮箱格式不正确”的提示。"
+        },
+        {
+          "id": "C",
+          "text": "不会弹出提示，表单也不会提交。"
+        },
+        {
+          "id": "D",
+          "text": "弹出“邮箱格式不正确”的提示，且表单提交被阻止。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。点击 `type=\"submit\"` 的按钮会触发表单的 `submit` 事件；脚本读取到输入值为 `test`，其中不含 `@`，`email.indexOf('@') === -1` 成立，于是执行 `e.preventDefault()` 阻止默认提交行为，并弹出“邮箱格式不正确”提示，因此 D 正确。A、C 错误：提示会弹出；B 错误：`preventDefault()` 已经阻止了表单提交。",
+      "tags": [
+        "JavaScript",
+        "表单",
+        "submit",
+        "preventDefault"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-06-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-06",
+      "topic": "面向对象基础与异常处理",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`class Counter:`\n`    total = 0`\n`    def __init__(self):`\n`        self.count = 0`\n`    def add(self, n=1):`\n`        self.count += n`\n`        Counter.total += n`\n`c = Counter()`\n`c.add()`\n`c.add(3)`\n`print(c.count, Counter.total)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`1 4`"
+        },
+        {
+          "id": "B",
+          "text": "`4 4`"
+        },
+        {
+          "id": "C",
+          "text": "`4 0`"
+        },
+        {
+          "id": "D",
+          "text": "`4 3`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`c = Counter()` 时 `__init__` 把实例属性 `count` 初始化为 0；`c.add()` 使用默认参数 `n=1`，实例属性 `count` 变为 1，类属性 `Counter.total` 也变为 1；`c.add(3)` 使 `count` 变为 4，`total` 变为 4，所以输出 `4 4`。A 误把 `self.count += n` 当成每次都重新赋值为 1；C 误以为类属性 `total` 不会被修改；D 漏算了 `c.add()` 对 `Counter.total` 的贡献。",
+      "tags": [
+        "Python",
+        "类",
+        "实例属性",
+        "类属性",
+        "方法"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-06-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-06",
+      "topic": "索引、视图与数据库设计基础",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "某公司有一张员工表 employees(emp_id, name, dept_id, dept_name, dept_manager)，其中同一部门的 dept_name、dept_manager 在每条员工记录中重复保存。该表存在的主要问题是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "没有主键，因此无法向表中插入数据。"
+        },
+        {
+          "id": "B",
+          "text": "存在数据冗余，修改部门信息时可能需要更新多行，容易产生数据不一致。"
+        },
+        {
+          "id": "C",
+          "text": "一张表不能同时保存员工信息和部门信息，否则无法执行查询。"
+        },
+        {
+          "id": "D",
+          "text": "dept_manager 字段必须删除，否则表无法存储数据。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。同一部门的名称和负责人被重复保存了多份，属于数据冗余；当部门负责人变更时，需要修改该部门的所有员工记录，漏改就会造成同一部门信息不一致，这类问题称为更新异常。A 错误：是否缺少主键与能否插入数据无必然关系，本题主要问题是冗余；C 错误：一张表可以保存多类信息，只是把部门信息重复保存不符合良好的设计原则；D 错误：负责人信息并非必须删除，合理做法是把部门信息拆到单独的部门表中，通过 dept_id 关联。",
+      "tags": [
+        "数据库",
+        "数据冗余",
+        "表结构设计",
+        "规范化"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-06-02",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-06",
+      "topic": "浏览器调试与前端工程基础",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "某项目把多个 JavaScript 模块拆分到不同文件中开发，上线前使用打包工具合并、压缩代码，并为静态资源文件名加上内容哈希。下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将代码拆分为多个模块只会减少代码总量，对可维护性没有帮助。"
+        },
+        {
+          "id": "B",
+          "text": "打包压缩可以减少请求次数和传输体积；为静态资源文件名加内容哈希，内容变化后文件名随之变化，可避免浏览器继续使用旧缓存。"
+        },
+        {
+          "id": "C",
+          "text": "给文件名加哈希是为了对源码加密，使浏览器无法读取。"
+        },
+        {
+          "id": "D",
+          "text": "前端项目只要在开发人员电脑上能双击打开 HTML 文件即可，不需要考虑资源路径和部署目录。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。合并压缩可以把多个文件减少为少量请求、缩小传输体积；文件名中的内容哈希由文件内容计算得出，内容更新后哈希变化，浏览器会把它当作新资源重新请求，从而避免旧缓存造成页面异常。A 错误：模块拆分便于分工、复用和维护，其价值不仅是代码量。C 错误：内容哈希用于缓存控制（也可作为完整性校验的一部分），不是加密，浏览器仍可直接读取。D 错误：上线后的页面要部署到服务器，资源路径、目录结构和缓存策略都会影响资源能否正确加载，不能只在本地双击测试。",
+      "tags": [
+        "前端工程",
+        "打包",
+        "压缩",
+        "内容哈希",
+        "缓存"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "关于关系模型的基本概念与完整性约束，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关系模型要求每个属性都是不可再分的原子值，表中不允许出现嵌套表。"
+        },
+        {
+          "id": "B",
+          "text": "在未设置非空约束的情况下，外键的值可以为空，也可以取被参照表中已存在的主键值。"
+        },
+        {
+          "id": "C",
+          "text": "在关系模型中，同一个关系允许出现两行所有属性值都完全相同的元组，因为关系可以包含重复记录。"
+        },
+        {
+          "id": "D",
+          "text": "一张表的主键只能由单个字段组成，不能由多个字段组合而成。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：关系模型要求属性具有原子性，每个分量不可再分，表中不能出现嵌套表，这是规范化的基本要求。B 正确：参照完整性允许外键为空（在未设置非空约束时），或取被参照表中已存在的主键值，不能引用不存在的主键。C 错误：关系是元组的集合，元组不能重复，同一关系中不允许出现两行所有属性值完全相同的记录。D 错误：主键可以由多个字段组合而成，即复合主键；例如选课表的（学号, 课程号）就是复合主键。",
+      "tags": [
+        "数据库",
+        "关系模型",
+        "完整性约束",
+        "主键",
+        "外键"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-02-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "关于 Python 运算符的运算规则与优先级，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`15 // 4` 的结果是 `3`，`15 % 4` 的结果是 `3`。"
+        },
+        {
+          "id": "B",
+          "text": "表达式 `2 ** 3 ** 2` 的结果是 `64`。"
+        },
+        {
+          "id": "C",
+          "text": "表达式 `3 == 3.0` 的结果是 `True`，表达式 `'3' == 3` 的结果是 `False`。"
+        },
+        {
+          "id": "D",
+          "text": "逻辑运算符 `and` 的优先级高于 `or`，因此 `True or False and False` 的结果是 `True`。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：15 除以 4 商为 3、余数为 3，`//` 得 3，`%` 得 3。B 错误：幂运算 `**` 是右结合的，`2 ** 3 ** 2` 等价于 `2 ** (3 ** 2)`，即 `2 ** 9`，结果为 512，而不是按 `(2 ** 3) ** 2` 算出的 64。C 正确：`==` 比较数值是否相等，整数 3 与浮点数 3.0 的值相等，结果为 `True`；整数与字符串类型不同，`'3' == 3` 为 `False`。D 正确：`and` 的优先级高于 `or`，先算 `False and False` 得 `False`，再算 `True or False` 得 `True`。",
+      "tags": [
+        "Python",
+        "运算符",
+        "优先级",
+        "比较运算"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-02-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "关于 CSS 选择器与盒模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "块级元素设置固定宽度后，`margin: 0 auto;` 可使其在父容器中水平居中（父容器内容宽度大于该元素总宽度时）。"
+        },
+        {
+          "id": "B",
+          "text": "为元素设置 `padding` 会增加内容区与边框之间的距离，但不会影响该元素在页面中占据的总尺寸。"
+        },
+        {
+          "id": "C",
+          "text": "`box-sizing: border-box;` 时，设置的 `width` 包含内容区、内边距和边框的宽度，但不包含外边距。"
+        },
+        {
+          "id": "D",
+          "text": "选择器 `#header .nav a` 表示选择 id 为 `header` 的元素内部 class 为 `nav` 的元素中的所有 `<a>` 元素。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：块级元素有固定宽度时，左右 `margin` 设为 `auto` 会把剩余空间平均分到两侧，使元素水平居中。C 正确：`border-box` 下 `width` 包含内容、内边距和边框，外边距始终在 `width` 之外。D 正确：`#header` 是 id 选择器，`.nav` 是类选择器，`a` 是元素选择器，空格表示后代关系。B 错误：`padding` 会把边框向外推开，通常会增大元素占据的尺寸；即使在 `border-box` 下总宽度固定，内容区也会因 `padding` 增大而缩小，因此不能说“不会影响总尺寸”。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "盒模型",
+        "margin",
+        "padding"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "关于 SQL 聚合函数、`GROUP BY` 与 `ORDER BY`，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE` 子句可以直接对聚合函数的结果进行筛选，例如 `WHERE COUNT(*) > 3`。"
+        },
+        {
+          "id": "B",
+          "text": "使用 `GROUP BY` 后，`SELECT` 列表中非聚合的列通常必须出现在 `GROUP BY` 子句中。"
+        },
+        {
+          "id": "C",
+          "text": "`ORDER BY` 默认按升序排序，若要降序需使用 `DESC`；`ORDER BY` 通常写在 `GROUP BY` 和 `HAVING` 之后。"
+        },
+        {
+          "id": "D",
+          "text": "`COUNT(*)` 会忽略值为 NULL 的行，而 `COUNT(列名)` 会统计所有行。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：按标准 SQL，使用 `GROUP BY` 后，`SELECT` 中出现的非聚合列应包含在 `GROUP BY` 子句中，否则分组后的取值不确定。C 正确：`ORDER BY` 默认升序，降序需加 `DESC`，其书写顺序通常在 `GROUP BY`、`HAVING` 之后。A 错误：`WHERE` 在分组前筛选原始行，不能使用聚合函数；对聚合结果筛选应使用 `HAVING`。D 错误：说法正好相反，`COUNT(*)` 统计行数、不忽略 NULL，`COUNT(列名)` 才会忽略该列为 NULL 的行。",
+      "tags": [
+        "SQL",
+        "聚合",
+        "GROUP BY",
+        "ORDER BY",
+        "HAVING"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "关于 Python 列表、元组和字符串的操作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表和字符串都可以直接通过下标修改其中的元素，例如 `[1, 2][0] = 9` 和 `'ab'[0] = 'c'` 都能成功执行。"
+        },
+        {
+          "id": "B",
+          "text": "`len('Python')` 的结果是 6，`'Py' + 'thon'` 的结果是 `'Python'`。"
+        },
+        {
+          "id": "C",
+          "text": "使用列表的 `append` 方法可以向列表末尾追加一个元素，而 `extend` 方法可以一次追加多个元素。"
+        },
+        {
+          "id": "D",
+          "text": "执行 `nums = [3, 1, 2]` 和 `nums.sort()` 后，`nums` 变为 `[1, 2, 3]`，且 `sort()` 会直接修改原列表。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。B 正确：字符串 `'Python'` 共有 6 个字符，字符串相加表示拼接。C 正确：`append` 追加单个对象，`extend` 会把可迭代对象中的元素依次追加到末尾。D 正确：`sort()` 是列表的原地排序方法，调用后原列表顺序变为 `[1, 2, 3]`。A 错误：列表支持下标赋值，但字符串是不可变对象，执行 `'ab'[0] = 'c'` 会抛出 TypeError，不会修改成功。",
+      "tags": [
+        "Python",
+        "列表",
+        "字符串",
+        "append",
+        "sort"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-04-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "prompt": "关于 JavaScript 基础语法与 DOM 操作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`const` 声明的变量可以在后续代码中重新赋值，例如 `const x = 1; x = 2;` 是合法的。"
+        },
+        {
+          "id": "B",
+          "text": "`===` 是严格相等比较，不会自动进行类型转换；`'1' === 1` 的结果是 `false`，而 `'1' == 1` 的结果是 `true`。"
+        },
+        {
+          "id": "C",
+          "text": "`document.querySelector('.item')` 返回文档中第一个匹配 class 为 `item` 的元素；`document.querySelectorAll('.item')` 返回匹配到的全部元素集合。"
+        },
+        {
+          "id": "D",
+          "text": "通过 `element.textContent` 读取元素文本时，得到的是该元素及其后代元素的文本内容（不包含 HTML 标签本身）；设置它会用新的文本替换元素原有的全部内容（包括其中的子元素）。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。B 正确：`===` 同时比较值和类型，`'1'` 是字符串、`1` 是数字，所以严格相等为 `false`；`==` 会先做类型转换，所以 `'1' == 1` 为 `true`。C 正确：`querySelector` 返回第一个匹配元素，`querySelectorAll` 返回全部匹配元素组成的集合（NodeList）。D 正确：`textContent` 返回元素及其后代的文本拼接，不含标签；给 `textContent` 赋值会用纯文本替换原有内容。A 错误：`const` 声明的绑定不能重新赋值，执行 `x = 2` 会抛出 TypeError；需要重新赋值时应使用 `let`。",
+      "tags": [
+        "JavaScript",
+        "const",
+        "相等比较",
+        "DOM",
+        "querySelector"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-05-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-05",
+      "topic": "数据增删改与事务",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "某开发人员在一次数据维护操作后，对 `UPDATE`、`INSERT` 以及事务的提交与回滚提出了如下理解。其中正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "事务具有原子性：一个事务中的多条修改要么一起生效，要么在回滚时一起撤销，不会只保留其中一部分。"
+        },
+        {
+          "id": "B",
+          "text": "只要事务中的某条语句执行成功，它的修改就已经永久生效，即使之后执行 `ROLLBACK` 也无法撤销。"
+        },
+        {
+          "id": "C",
+          "text": "使用 `INSERT INTO 表名 VALUES (值1, 值2, ...)` 插入数据时，必须为表中的所有列都提供值，且不能通过指定列名的方式只插入部分列。"
+        },
+        {
+          "id": "D",
+          "text": "使用 `DELETE` 或 `UPDATE` 时，先用 `SELECT` 按相同条件查询将要影响的行，确认无误后再执行，可以降低误操作风险。"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。A 正确：原子性是事务的基本特性，多条修改在回滚时整体撤销。D 正确：先用相同条件查询确认影响范围，是避免误删、误改的常用做法。B 错误：事务提交之前，修改并未永久生效；执行 `ROLLBACK` 会撤销该事务中尚未提交的修改。C 错误：`INSERT` 可以指定列名，只给部分列赋值，例如 `INSERT INTO 表名 (列1, 列2) VALUES (值1, 值2);`，未列出的列取默认值、自增值或 NULL（若允许）。",
+      "tags": [
+        "SQL",
+        "事务",
+        "INSERT",
+        "ROLLBACK",
+        "数据操作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-06-04",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-06",
+      "topic": "面向对象基础与异常处理",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "关于 Python 面向对象与异常处理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在 Python 中，一个类只能创建一个实例对象；再次用类名创建对象会覆盖原来的对象。"
+        },
+        {
+          "id": "B",
+          "text": "`try` 代码块中一旦抛出异常，程序一定会立即终止并退出，`except` 代码块无法捕获。"
+        },
+        {
+          "id": "C",
+          "text": "子类继承父类后，可以复用父类中定义的方法，也可以根据需要在子类中重写这些方法。"
+        },
+        {
+          "id": "D",
+          "text": "`except ZeroDivisionError:` 只处理除零错误；若要处理多种异常，可以写多个 `except` 分支，或在一个 `except` 中列出多个异常类型。"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。C 正确：子类继承父类后可以直接使用父类的方法，也可以重写父类方法实现不同的行为。D 正确：`except` 可以指定具体异常类型，多个 `except` 分支分别处理不同异常，也可以写成 `except (ZeroDivisionError, ValueError):` 一次捕获多种异常。A 错误：一个类可以创建任意多个实例，每次用类名创建都会得到新对象，不会覆盖已有对象。B 错误：`try` 中抛出异常后，如果匹配到 `except` 分支，异常会被捕获并处理，程序不会立即终止。",
+      "tags": [
+        "Python",
+        "继承",
+        "异常处理",
+        "try-except"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-03",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "某公司数据库中有部门表 departments(dept_id, dept_name) 和员工表 employees(emp_id, name, dept_id)。其中每个部门有唯一的 dept_id，每名员工有唯一的 emp_id；每名员工只属于一个部门，一个部门可以有多名员工。请回答：\n（1）上述两张表在关系模型中分别称为什么？表中的一行和一列分别称为什么？\n（2）departments 表和 employees 表的主键分别应选哪个字段？\n（3）employees 表中的 dept_id 称为什么？它参照了哪张表的哪个字段？它的取值应遵循什么规则？\n（4）若删除某个仍有多名员工的部门记录，在启用参照完整性约束时，数据库通常会怎样处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）两张表分别对应关系模型中的两个关系；表中的一行称为元组（记录），一列称为属性（字段）。\n（2）departments 表的主键应选 `dept_id`；employees 表的主键应选 `emp_id`。\n（3）employees 表中的 `dept_id` 是外键，参照 departments 表的 `dept_id`（主键）。根据参照完整性，外键的取值只能为空（若业务允许），或等于被参照表中某个已存在的主键值；本题中每名员工都属于一个部门，因此该字段应取 departments 表中已存在的 dept_id，不能引用不存在的部门。\n（4）数据库通常会拒绝删除该部门记录（即限制删除），以保护参照完整性；也可以按事先定义的外键策略选择级联删除相关员工记录，或把相关员工记录的外键置空，具体取决于约束定义和业务规则，直接删除而不处理关联记录通常不被允许。\n评分要点：第(1)问答出关系、元组、属性得 2 分；第(2)问答对两个主键得 1 分；第(3)问答出外键、参照对象，并指出本题中 `dept_id` 不能为空、应取 departments 表中已存在的 `dept_id` 得 2 分；第(4)问答出默认拒绝删除或说明级联、置空等策略得 1 分。意思相近即可。",
+      "explanation": "本题考查关系模型的基本术语和完整性约束。关系对应表，元组对应行，属性对应列；主键唯一标识元组，不能为空；外键实现表间联系，并遵循参照完整性。常见错误是把主键与外键混淆，或认为可以随意删除被其他表引用的记录。",
+      "tags": [
+        "数据库",
+        "主键",
+        "外键",
+        "参照完整性",
+        "关系模型"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-02-03",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "请阅读下列 Python 代码并回答问题：\n`a = 17`\n`print(a // 5, a % 5, a / 5)`\n`x = 3`\n`x **= 2`\n`x += 1`\n（1）说明 `//`、`%`、`**` 三个运算符的含义。\n（2）第一行 `print` 的输出结果是什么？\n（3）执行完 `x **= 2` 和 `x += 1` 后，`x` 的值是多少？请写出中间过程。\n（4）若另有 `m = 10`、`n = 0`，表达式 `n != 0 and m / n > 2` 的结果是什么？为什么不会产生除零错误？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`//` 是整除运算符，结果为商的整数部分（向下取整）；`%` 是取余运算符，结果为除法运算的余数；`**` 是幂运算符，`a ** b` 表示 a 的 b 次方。\n（2）输出 `3 2 3.4`。因为 17 除以 5 的商为 3、余数为 2，所以 `17 // 5` 得 3，`17 % 5` 得 2；`/` 是浮点除法，`17 / 5` 得 3.4；`print` 用空格分隔多个输出值。\n（3）`x` 的值为 10。`x **= 2` 等价于 `x = x ** 2`，3 的平方得 9；`x += 1` 等价于 `x = x + 1`，9 加 1 得 10。\n（4）结果为 `False`，不会产生除零错误。因为 `and` 从左到右求值，左侧 `n != 0` 为 `False` 时已经能确定整个表达式的结果，右侧 `m / n > 2` 会被短路而不再计算，所以不会执行除以 0 的运算。\n评分要点：第(1)问答对三个运算符的含义得 2 分；第(2)问答出 `3 2 3.4` 得 2 分；第(3)问答出 10 并写出 3→9→10 的过程得 1 分；第(4)问答出 `False` 并说明逻辑与短路求值得 1 分。意思相近即可。",
+      "explanation": "本题考查算术运算符、复合赋值与逻辑运算的短路求值。`//` 与 `%` 要区分商和余数，`/` 的结果为浮点数；`**=`、`+=` 会先计算右侧再赋回原变量；`and` 在左侧为假时不会计算右侧表达式，因此可以利用短路避免除零。常见错误是把 `//` 与 `/` 混淆、把 `x **= 2` 当作自增，以及忽略 `and` 的短路特性。",
+      "tags": [
+        "Python",
+        "算术运算符",
+        "复合赋值",
+        "短路求值"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-03",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "学生成绩表 scores(student_id, course, score)，每名学生每门课至多有一条成绩记录，缺考时 score 为 NULL。请回答：\n（1）写出查询每门课程平均分（显示课程名和平均分），并按平均分从高到低排序的 SQL 语句。\n（2）写出查询选课人数不少于 3 人的课程名及人数的 SQL 语句。\n（3）`COUNT(score)` 与 `COUNT(*)` 有什么区别？\n（4）若要对分组后的结果按“平均分不低于 80 分”筛选，应使用 `WHERE` 还是 `HAVING`？为什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`SELECT course, AVG(score) AS avg_score FROM scores GROUP BY course ORDER BY avg_score DESC;`（也可写成 `ORDER BY AVG(score) DESC`）。`GROUP BY course` 按课程分组，`AVG(score)` 计算每门课程的平均分，`ORDER BY ... DESC` 实现降序。\n（2）`SELECT course, COUNT(*) AS cnt FROM scores GROUP BY course HAVING COUNT(*) >= 3;`。先按课程分组，再用 `HAVING` 筛选出记录数不少于 3 的分组；由于每名学生每门课至多一条记录，记录数即选课人数。\n（3）`COUNT(*)` 统计结果集中的行数，不忽略 NULL；`COUNT(score)` 只统计 `score` 列不为 NULL 的行数，会忽略缺考（NULL）记录。因此同一门课程中，两者结果可能不同。\n（4）应使用 `HAVING`。`WHERE` 在分组之前对原始行进行筛选，不能直接使用 `AVG()`、`COUNT()` 等聚合函数的结果；`HAVING` 在分组之后对分组结果进行筛选，可以写 `HAVING AVG(score) >= 80`。\n评分要点：第(1)问正确使用 `GROUP BY`、`AVG` 和 `ORDER BY ... DESC` 得 2 分；第(2)问正确使用 `GROUP BY` 与 `HAVING COUNT(*) >= 3` 得 2 分；第(3)问答出 `COUNT(*)` 统计行数、`COUNT(score)` 忽略 NULL 得 1 分；第(4)问答出 `HAVING` 并说明分组前后筛选的区别得 1 分。字段别名、关键字大小写和末尾分号不影响评分，等价写法同样给分。",
+      "explanation": "本题考查聚合函数、分组与排序的配合。`GROUP BY` 按列值分组，聚合函数对每组计算一个结果；`WHERE` 在分组前过滤行，`HAVING` 在分组后过滤组；`ORDER BY` 对最终结果排序，默认升序，降序需加 `DESC`。注意 `COUNT(*)` 与 `COUNT(列名)` 对 NULL 的处理不同，`AVG` 也会忽略 NULL。",
+      "tags": [
+        "SQL",
+        "GROUP BY",
+        "HAVING",
+        "ORDER BY",
+        "AVG",
+        "COUNT"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-03",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "某待办程序用列表保存待办事项，用元组保存固定的星期名称。请回答：\n（1）列表和元组的主要区别是什么？\n（2）执行 `days = ('周一', '周二', '周三')` 后，若再执行 `days[0] = '星期日'`，会发生什么？为什么？\n（3）执行 `tasks = ['整理报表', '发送通知']` 后，依次执行 `tasks.append('归档')`、`tasks.remove('发送通知')`、`tasks.insert(0, '核对数据')`，最终 `tasks` 的内容是什么？\n（4）字符串 `s = 'hello'` 是不可变的，`s.upper()` 返回 `'HELLO'`。执行 `s.upper()` 后，`s` 本身是否改变？若要把转换结果保存下来应怎样写？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）列表是可变序列，创建后可以增删改元素；元组是不可变序列，创建后不能修改其中的元素，通常使用圆括号书写。\n（2）会抛出 TypeError，提示元组对象不支持元素赋值。因为元组不可变，不能通过下标修改元素；如需保存新内容，应创建一个新元组，例如 `days = ('星期日', '周二', '周三')`。\n（3）最终 `tasks` 的内容为 `['核对数据', '整理报表', '归档']`。过程：`append('归档')` 在末尾追加，得到 `['整理报表', '发送通知', '归档']`；`remove('发送通知')` 删除指定元素，得到 `['整理报表', '归档']`；`insert(0, '核对数据')` 在下标 0 处插入，得到最终结果。\n（4）`s` 本身不改变，仍然是 `'hello'`。因为字符串不可变，`upper()` 返回一个新的字符串而不修改原字符串；若要保存结果，可写 `s = s.upper()`，或赋给新变量 `s2 = s.upper()`。\n评分要点：第(1)问答出可变与不可变得 1 分；第(2)问答出报错（TypeError）及元组不可变得 2 分；第(3)问结果正确并说明三步操作得 2 分；第(4)问答出 `s` 不变、需用返回值重新赋值或另存得 1 分。意思相近即可。",
+      "explanation": "本题考查列表、元组与字符串的可变性和常用操作。列表支持 `append`、`remove`、`insert` 等原地修改操作；元组不可变，元素赋值会抛出 TypeError；字符串同样不可变，`upper()`、`replace()` 等方法返回新字符串，不会改变原变量。常见错误是把 `insert(0, x)` 的效果与追加混淆，或误以为 `s.upper()` 会直接修改 `s`。",
+      "tags": [
+        "Python",
+        "列表",
+        "元组",
+        "字符串",
+        "不可变"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-05-03",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-db-05",
+      "topic": "数据增删改与事务",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "prompt": "库存表 inventory(product_id, product_name, stock, status)，其中 product_id 为主键，status 取值为“在售”或“已下架”。请回答：\n（1）把 product_id 为 `'P01'` 的商品库存增加 10，写出 SQL 语句。\n（2）删除库存为 0 且状态为“已下架”的商品记录，写出 SQL 语句；执行前应先做什么来降低误删风险？\n（3）某事务需要把商品 A 的库存减 5，同时把商品 B 的库存加 5，要求两步要么都成功、要么都不生效。请写出应使用的关键事务语句（开启事务、提交、回滚）。\n（4）如果执行 `UPDATE` 时漏写 `WHERE` 子句，会发生什么？应如何避免？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`UPDATE inventory SET stock = stock + 10 WHERE product_id = 'P01';`。\n（2）`DELETE FROM inventory WHERE stock = 0 AND status = '已下架';`。执行前应先用相同的 `WHERE` 条件执行 `SELECT`，确认将要删除的记录确实是目标数据（必要时先备份），再执行删除。\n（3）应使用事务控制语句。示例：`START TRANSACTION;`（或 `BEGIN;`）→ `UPDATE inventory SET stock = stock - 5 WHERE product_id = 'A';` → `UPDATE inventory SET stock = stock + 5 WHERE product_id = 'B';` → 两步都成功则执行 `COMMIT;`；若其中一步出错则执行 `ROLLBACK;`，撤销本事务中已做的修改。\n（4）漏写 `WHERE` 会修改表中所有行的库存，造成全表数据被误改。应确认更新条件、先在 `WHERE` 中写好并核对影响范围；可先用相同条件的 `SELECT` 查看将影响的行，执行时关注返回的影响行数，并在事务中操作，发现异常及时回滚。\n评分要点：第(1)问写出正确的 `UPDATE ... SET stock = stock + 10 WHERE ...` 得 1 分；第(2)问写出正确的 `DELETE` 条件并答出先 `SELECT` 核对得 2 分；第(3)问答出开启事务、`COMMIT` 与 `ROLLBACK` 的作用并写出两步更新得 2 分；第(4)问答出会更新全表及避免措施得 1 分。语句大小写、末尾分号不影响评分，等价写法同样给分。",
+      "explanation": "本题考查数据增删改的基本写法与事务控制。`UPDATE`、`DELETE` 的 `WHERE` 条件决定影响范围，漏写会作用于全表，因此执行前要先核对；事务通过 `COMMIT` 与 `ROLLBACK` 保证多条修改的原子性，发生错误时回滚到事务开始前的状态。",
+      "tags": [
+        "SQL",
+        "UPDATE",
+        "DELETE",
+        "事务",
+        "COMMIT",
+        "ROLLBACK"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-06-03",
+      "sourceBank": "v2",
+      "pointId": "v2-soft-prog-06",
+      "topic": "面向对象基础与异常处理",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "prompt": "某程序用类描述账户，代码片段如下：\n`class Account:`\n`    def __init__(self, owner, balance=0):`\n`        self.owner = owner`\n`        self.balance = balance`\n`    def withdraw(self, amount):`\n`        if amount > self.balance:`\n`            raise ValueError('余额不足')`\n`        self.balance -= amount`\n`        return self.balance`\n`acc = Account('小陈', 200)`\n`print(acc.withdraw(50))`\n`try:`\n`    acc.withdraw(300)`\n`except ValueError as e:`\n`    print('取款失败：', e)`\n`print(acc.balance)`\n请回答：\n（1）`__init__` 方法在什么时候被调用？它在这里起什么作用？\n（2）方法中的 `self` 代表什么？\n（3）程序依次输出什么？请说明第二次调用 `withdraw(300)` 时发生了什么。\n（4）`try...except` 在这里起到什么作用？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`__init__` 在创建实例时自动调用（本题执行 `acc = Account('小陈', 200)` 时调用）；它用于初始化实例属性，这里把 `owner` 设为 `'小陈'`、把 `balance` 设为 200。\n（2）`self` 代表当前正在调用该方法的实例对象，通过 `self.owner`、`self.balance` 访问和修改该实例自己的属性；本题中即 `acc` 所引用的对象。\n（3）程序依次输出：`150`、`取款失败： 余额不足`、`150`。第一次 `withdraw(50)` 时 50 不大于 200，余额变为 150 并返回 150，所以第一行输出 150；第二次 `withdraw(300)` 时 300 大于 150，方法抛出 `ValueError('余额不足')`，余额没有减少；该异常被 `except ValueError as e` 捕获，`e` 为异常对象，`print('取款失败：', e)` 以空格分隔两个参数输出，最后 `acc.balance` 仍为 150。\n（4）`try...except` 把可能出错的取款操作放在 `try` 中，一旦抛出 `ValueError`，程序不会终止，而是转到 `except` 分支处理并给出提示，使后续代码继续执行，从而增强程序的容错能力。\n评分要点：第(1)问答出创建实例时自动调用、用于初始化属性得 1 分；第(2)问答出 `self` 指当前实例得 1 分；第(3)问答出三行输出并说明抛出异常后余额不变得 2 分；第(4)问答出捕获指定异常、避免程序中断得 2 分。意思相近即可，输出中 `取款失败： 余额不足` 的空格与 `print` 多参数输出一致即可。",
+      "explanation": "本题考查类的定义、`__init__`、实例属性、方法调用以及异常处理。`__init__` 在实例化时自动执行；`self` 指向调用方法的实例；`withdraw` 在余额不足时用 `raise` 抛出 `ValueError`，调用方用 `try...except ValueError` 捕获，异常中断了该方法的执行，因此余额不会被扣减。常见错误是忽略 `print` 多参数之间的空格，或认为抛出异常后 `self.balance -= amount` 仍会执行。",
+      "tags": [
+        "Python",
+        "面向对象",
+        "__init__",
+        "异常处理",
+        "ValueError"
+      ],
+      "source": "原创"
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-lang-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v1-ext-career-ethics-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-ethics-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-job-search-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-v2-soft-prog-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-v2-soft-db-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-v2-soft-web-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-v2-soft-prog-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-v2-soft-db-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-v2-soft-web-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-soft-prog-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-soft-db-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-soft-web-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-soft-prog-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-soft-db-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-soft-web-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-soft-prog-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-soft-db-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-soft-web-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-soft-prog-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-soft-db-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-soft-web-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-v2-soft-db-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-v2-soft-prog-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-v2-soft-web-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-soft-db-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-soft-prog-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-soft-web-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-soft-db-05-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-soft-prog-06-04",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-v2-soft-db-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）两张表分别对应关系模型中的两个关系；表中的一行称为元组（记录），一列称为属性（字段）。\n（2）departments 表的主键应选 `dept_id`；employees 表的主键应选 `emp_id`。\n（3）employees 表中的 `dept_id` 是外键，参照 departments 表的 `dept_id`（主键）。根据参照完整性，外键的取值只能为空（若业务允许），或等于被参照表中某个已存在的主键值；本题中每名员工都属于一个部门，因此该字段应取 departments 表中已存在的 dept_id，不能引用不存在的部门。\n（4）数据库通常会拒绝删除该部门记录（即限制删除），以保护参照完整性；也可以按事先定义的外键策略选择级联删除相关员工记录，或把相关员工记录的外键置空，具体取决于约束定义和业务规则，直接删除而不处理关联记录通常不被允许。\n评分要点：第(1)问答出关系、元组、属性得 2 分；第(2)问答对两个主键得 1 分；第(3)问答出外键、参照对象，并指出本题中 `dept_id` 不能为空、应取 departments 表中已存在的 `dept_id` 得 2 分；第(4)问答出默认拒绝删除或说明级联、置空等策略得 1 分。意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-v2-soft-prog-02-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`//` 是整除运算符，结果为商的整数部分（向下取整）；`%` 是取余运算符，结果为除法运算的余数；`**` 是幂运算符，`a ** b` 表示 a 的 b 次方。\n（2）输出 `3 2 3.4`。因为 17 除以 5 的商为 3、余数为 2，所以 `17 // 5` 得 3，`17 % 5` 得 2；`/` 是浮点除法，`17 / 5` 得 3.4；`print` 用空格分隔多个输出值。\n（3）`x` 的值为 10。`x **= 2` 等价于 `x = x ** 2`，3 的平方得 9；`x += 1` 等价于 `x = x + 1`，9 加 1 得 10。\n（4）结果为 `False`，不会产生除零错误。因为 `and` 从左到右求值，左侧 `n != 0` 为 `False` 时已经能确定整个表达式的结果，右侧 `m / n > 2` 会被短路而不再计算，所以不会执行除以 0 的运算。\n评分要点：第(1)问答对三个运算符的含义得 2 分；第(2)问答出 `3 2 3.4` 得 2 分；第(3)问答出 10 并写出 3→9→10 的过程得 1 分；第(4)问答出 `False` 并说明逻辑与短路求值得 1 分。意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-v2-soft-db-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`SELECT course, AVG(score) AS avg_score FROM scores GROUP BY course ORDER BY avg_score DESC;`（也可写成 `ORDER BY AVG(score) DESC`）。`GROUP BY course` 按课程分组，`AVG(score)` 计算每门课程的平均分，`ORDER BY ... DESC` 实现降序。\n（2）`SELECT course, COUNT(*) AS cnt FROM scores GROUP BY course HAVING COUNT(*) >= 3;`。先按课程分组，再用 `HAVING` 筛选出记录数不少于 3 的分组；由于每名学生每门课至多一条记录，记录数即选课人数。\n（3）`COUNT(*)` 统计结果集中的行数，不忽略 NULL；`COUNT(score)` 只统计 `score` 列不为 NULL 的行数，会忽略缺考（NULL）记录。因此同一门课程中，两者结果可能不同。\n（4）应使用 `HAVING`。`WHERE` 在分组之前对原始行进行筛选，不能直接使用 `AVG()`、`COUNT()` 等聚合函数的结果；`HAVING` 在分组之后对分组结果进行筛选，可以写 `HAVING AVG(score) >= 80`。\n评分要点：第(1)问正确使用 `GROUP BY`、`AVG` 和 `ORDER BY ... DESC` 得 2 分；第(2)问正确使用 `GROUP BY` 与 `HAVING COUNT(*) >= 3` 得 2 分；第(3)问答出 `COUNT(*)` 统计行数、`COUNT(score)` 忽略 NULL 得 1 分；第(4)问答出 `HAVING` 并说明分组前后筛选的区别得 1 分。字段别名、关键字大小写和末尾分号不影响评分，等价写法同样给分。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-soft-prog-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）列表是可变序列，创建后可以增删改元素；元组是不可变序列，创建后不能修改其中的元素，通常使用圆括号书写。\n（2）会抛出 TypeError，提示元组对象不支持元素赋值。因为元组不可变，不能通过下标修改元素；如需保存新内容，应创建一个新元组，例如 `days = ('星期日', '周二', '周三')`。\n（3）最终 `tasks` 的内容为 `['核对数据', '整理报表', '归档']`。过程：`append('归档')` 在末尾追加，得到 `['整理报表', '发送通知', '归档']`；`remove('发送通知')` 删除指定元素，得到 `['整理报表', '归档']`；`insert(0, '核对数据')` 在下标 0 处插入，得到最终结果。\n（4）`s` 本身不改变，仍然是 `'hello'`。因为字符串不可变，`upper()` 返回一个新的字符串而不修改原字符串；若要保存结果，可写 `s = s.upper()`，或赋给新变量 `s2 = s.upper()`。\n评分要点：第(1)问答出可变与不可变得 1 分；第(2)问答出报错（TypeError）及元组不可变得 2 分；第(3)问结果正确并说明三步操作得 2 分；第(4)问答出 `s` 不变、需用返回值重新赋值或另存得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-soft-db-05-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`UPDATE inventory SET stock = stock + 10 WHERE product_id = 'P01';`。\n（2）`DELETE FROM inventory WHERE stock = 0 AND status = '已下架';`。执行前应先用相同的 `WHERE` 条件执行 `SELECT`，确认将要删除的记录确实是目标数据（必要时先备份），再执行删除。\n（3）应使用事务控制语句。示例：`START TRANSACTION;`（或 `BEGIN;`）→ `UPDATE inventory SET stock = stock - 5 WHERE product_id = 'A';` → `UPDATE inventory SET stock = stock + 5 WHERE product_id = 'B';` → 两步都成功则执行 `COMMIT;`；若其中一步出错则执行 `ROLLBACK;`，撤销本事务中已做的修改。\n（4）漏写 `WHERE` 会修改表中所有行的库存，造成全表数据被误改。应确认更新条件、先在 `WHERE` 中写好并核对影响范围；可先用相同条件的 `SELECT` 查看将影响的行，执行时关注返回的影响行数，并在事务中操作，发现异常及时回滚。\n评分要点：第(1)问写出正确的 `UPDATE ... SET stock = stock + 10 WHERE ...` 得 1 分；第(2)问写出正确的 `DELETE` 条件并答出先 `SELECT` 核对得 2 分；第(3)问答出开启事务、`COMMIT` 与 `ROLLBACK` 的作用并写出两步更新得 2 分；第(4)问答出会更新全表及避免措施得 1 分。语句大小写、末尾分号不影响评分，等价写法同样给分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-soft-prog-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）`__init__` 在创建实例时自动调用（本题执行 `acc = Account('小陈', 200)` 时调用）；它用于初始化实例属性，这里把 `owner` 设为 `'小陈'`、把 `balance` 设为 200。\n（2）`self` 代表当前正在调用该方法的实例对象，通过 `self.owner`、`self.balance` 访问和修改该实例自己的属性；本题中即 `acc` 所引用的对象。\n（3）程序依次输出：`150`、`取款失败： 余额不足`、`150`。第一次 `withdraw(50)` 时 50 不大于 200，余额变为 150 并返回 150，所以第一行输出 150；第二次 `withdraw(300)` 时 300 大于 150，方法抛出 `ValueError('余额不足')`，余额没有减少；该异常被 `except ValueError as e` 捕获，`e` 为异常对象，`print('取款失败：', e)` 以空格分隔两个参数输出，最后 `acc.balance` 仍为 150。\n（4）`try...except` 把可能出错的取款操作放在 `try` 中，一旦抛出 `ValueError`，程序不会终止，而是转到 `except` 分支处理并给出提示，使后续代码继续执行，从而增强程序的容错能力。\n评分要点：第(1)问答出创建实例时自动调用、用于初始化属性得 1 分；第(2)问答出 `self` 指当前实例得 1 分；第(3)问答出三行输出并说明抛出异常后余额不变得 2 分；第(4)问答出捕获指定异常、避免程序中断得 2 分。意思相近即可，输出中 `取款失败： 余额不足` 的空格与 `print` 多参数输出一致即可。"
+    }
+  ]
+}

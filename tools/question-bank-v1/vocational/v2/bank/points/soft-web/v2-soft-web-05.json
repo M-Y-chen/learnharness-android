@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-web",
+  "courseTitle": "Web前端开发",
+  "pointId": "v2-soft-web-05",
+  "topic": "事件、表单与交互",
+  "chapterNo": 5,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-web-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "页面中有一个按钮，用户单击该按钮时，浏览器会触发的事件类型是（　）。",
+      "options": [
+        {"id": "A", "text": "`click`"},
+        {"id": "B", "text": "`mouseover`"},
+        {"id": "C", "text": "`change`"},
+        {"id": "D", "text": "`submit`"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。用户单击元素时触发 `click` 事件，是最常用的鼠标点击事件。B 的 `mouseover` 在鼠标指针移入元素时触发；C 的 `change` 通常在表单控件的值发生改变并确认后触发；D 的 `submit` 在表单提交时触发，不是按钮单击本身的事件类型。",
+      "tags": ["JavaScript", "事件", "click"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "页面中有如下表单和脚本：\n`<form id=\"signup\">`\n`  <input id=\"email\" type=\"text\">`\n`  <button type=\"submit\">提交</button>`\n`</form>`\n`document.getElementById('signup').addEventListener('submit', function (e) {`\n`  const email = document.getElementById('email').value;`\n`  if (email.indexOf('@') === -1) {`\n`    e.preventDefault();`\n`    alert('邮箱格式不正确');`\n`  }`\n`});`\n用户在输入框中输入 `test` 后点击“提交”按钮。下列说法正确的是（　）。",
+      "options": [
+        {"id": "A", "text": "表单会正常提交，不会弹出提示。"},
+        {"id": "B", "text": "表单会正常提交，同时弹出“邮箱格式不正确”的提示。"},
+        {"id": "C", "text": "不会弹出提示，表单也不会提交。"},
+        {"id": "D", "text": "弹出“邮箱格式不正确”的提示，且表单提交被阻止。"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。点击 `type=\"submit\"` 的按钮会触发表单的 `submit` 事件；脚本读取到输入值为 `test`，其中不含 `@`，`email.indexOf('@') === -1` 成立，于是执行 `e.preventDefault()` 阻止默认提交行为，并弹出“邮箱格式不正确”提示，因此 D 正确。A、C 错误：提示会弹出；B 错误：`preventDefault()` 已经阻止了表单提交。",
+      "tags": ["JavaScript", "表单", "submit", "preventDefault"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某登录页面有如下表单：\n`<form id=\"loginForm\">`\n`  <input id=\"username\" type=\"text\">`\n`  <input id=\"password\" type=\"password\">`\n`  <button type=\"submit\">登录</button>`\n`</form>`\n要求：点击“登录”时，如果用户名或密码为空，则阻止表单提交并提示“请填写完整”；否则允许提交。请回答：\n（1）应监听表单的什么事件？为什么通常监听表单的 `submit` 事件，而不是只监听按钮的 `click` 事件？\n（2）写出获取用户名输入框中用户输入内容的代码。\n（3）写出取消表单默认提交行为的方法。\n（4）写出实现上述校验逻辑的 JavaScript 代码（可使用 `addEventListener`）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）应监听表单的 `submit` 事件。因为用户既可能点击“登录”按钮提交，也可能在输入框中按回车提交；监听表单的 `submit` 事件能同时覆盖这两种情况，而只监听按钮的 `click` 事件无法覆盖按回车提交的情形。\n（2）`const username = document.getElementById('username').value;`（同理可获取密码：`document.getElementById('password').value`）。`value` 属性返回输入框当前内容的字符串。\n（3）在事件处理函数中调用事件对象的 `preventDefault()`，例如 `e.preventDefault();`。\n（4）示例代码：\n`const form = document.getElementById('loginForm');`\n`form.addEventListener('submit', function (e) {`\n`  const username = document.getElementById('username').value.trim();`\n`  const password = document.getElementById('password').value.trim();`\n`  if (username === '' || password === '') {`\n`    e.preventDefault();`\n`    alert('请填写完整');`\n`  }`\n`});`\n用户名或密码为空时阻止提交并提示；都不为空时不调用 `preventDefault()`，表单按默认方式提交。\n评分要点：第(1)问答出 `submit` 事件并说明可覆盖回车提交得 2 分；第(2)问答出用 `getElementById` 获取输入框并读取 `value` 得 1 分；第(3)问答出 `e.preventDefault()` 得 1 分；第(4)问逻辑完整、能正确读取两个输入值、判空、阻止提交并提示得 2 分。使用 `=== ''`、`!username`、`trim()` 等合理写法均可。",
+      "explanation": "本题考查事件监听与表单校验。表单的 `submit` 事件在点击提交按钮或在输入框中按回车时都会触发，因此校验逻辑通常绑定在表单的 `submit` 事件上；校验不通过时调用 `preventDefault()` 阻止默认提交，校验通过则放行。常见错误是只监听按钮的 `click` 而忽略回车提交、忘记读取输入框的 `value`，或阻止提交后又未给出提示。",
+      "tags": ["JavaScript", "事件", "表单校验", "submit", "preventDefault"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 JavaScript 事件与表单交互，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "表单中的 `<button type=\"submit\">` 在点击后会触发表单的 `submit` 事件；`<input type=\"password\">` 中输入的内容在页面上以掩码显示。"},
+        {"id": "B", "text": "`event.preventDefault()` 可以阻止事件冒泡到父元素，但不能取消链接跳转或表单提交等默认行为。"},
+        {"id": "C", "text": "事件冒泡是指事件从最外层元素开始，逐层向内传播到目标元素。"},
+        {"id": "D", "text": "使用 `addEventListener` 可以为同一个元素的同一事件类型绑定多个处理函数，它们通常会按绑定的先后顺序执行。"}
+      ],
+      "answer": ["A", "D"],
+      "reference": "",
+      "explanation": "正确答案：A、D。A 正确：`type=\"submit\"` 的按钮点击后会触发所在表单的 `submit` 事件；密码框中的内容以圆点或星号等掩码形式显示。D 正确：`addEventListener` 允许同一元素同一事件类型注册多个监听器，触发时通常按注册顺序执行。B 错误：`preventDefault()` 用于取消默认行为（如阻止表单提交、链接跳转），阻止冒泡应使用 `stopPropagation()`。C 错误：事件冒泡是从目标元素开始逐层向外传播到祖先元素；从最外层向内传播是捕获阶段。",
+      "tags": ["JavaScript", "事件", "事件冒泡", "preventDefault", "表单"],
+      "source": "原创"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "data",
+  "directionTitle": "大数据技术",
+  "courseId": "data-sql",
+  "courseTitle": "SQL与数据仓库",
+  "pointId": "v2-data-sql-03",
+  "topic": "分组聚合与窗口函数",
+  "chapterNo": 3,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-data-sql-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在标准 SQL 的 `SELECT` 查询中，要对“分组后的结果”按聚合值进行筛选，应使用的子句是（　）。",
+      "options": [
+        {"id": "A", "text": "`WHERE`"},
+        {"id": "B", "text": "`HAVING`"},
+        {"id": "C", "text": "`ORDER BY`"},
+        {"id": "D", "text": "`GROUP BY`"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。`HAVING` 用于对 `GROUP BY` 分组后的各组进行筛选，条件中可以使用 `SUM()`、`COUNT()` 等聚合函数。A 的 `WHERE` 在分组之前对原始行进行筛选，不能直接筛选聚合结果；C 的 `ORDER BY` 用于对最终结果排序；D 的 `GROUP BY` 用于指定分组列，本身不负责按聚合值筛选。",
+      "tags": ["SQL", "HAVING", "GROUP BY", "聚合"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某门店销售表 `sales(dept, amount)` 中有 6 行数据：`('A', 100)`、`('A', 200)`、`('A', NULL)`、`('B', 150)`、`('B', 150)`、`('C', 90)`。执行下列查询后，结果中 A 部门的 `cnt` 与 `avg_amt` 分别是（　）。\n`SELECT dept, COUNT(*) AS cnt, AVG(amount) AS avg_amt FROM sales GROUP BY dept`",
+      "options": [
+        {"id": "A", "text": "`3 和 150`"},
+        {"id": "B", "text": "`3 和 100`"},
+        {"id": "C", "text": "`2 和 150`"},
+        {"id": "D", "text": "`2 和 100`"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。A 部门共有 3 行记录，`COUNT(*)` 统计组内行数，包括 `amount` 为 NULL 的那一行，所以 `cnt` 为 3；`AVG(amount)` 会忽略 NULL，只对 100 和 200 求平均，得 (100 + 200) ÷ 2 = 150，所以 `avg_amt` 为 150。B 把 NULL 当作 0 参与平均，得到 (100 + 200 + 0) ÷ 3 = 100；C 和 D 的 `cnt` 为 2，是把 `COUNT(*)` 与 `COUNT(amount)` 混淆了，`COUNT(amount)` 才只统计非空值。",
+      "tags": ["SQL", "COUNT", "AVG", "NULL", "分组聚合"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "订单明细表 `order_items` 的字段为 `order_id`（订单号）、`category`（品类）、`amount`（金额）。请回答：\n(1) 要统计每个品类的订单数和销售总额，应使用什么子句分组、使用哪些聚合函数？\n(2) 若要只保留销售总额超过 10 000 元的品类，应使用 `WHERE` 还是 `HAVING`？为什么？\n(3) 要查询每个品类中金额最高的前 2 笔明细，可使用什么窗口函数、如何定义窗口？窗口函数能否直接写在同一层查询的 `WHERE` 中？\n(4) 某品类金额为 300、200、200、100 的 4 行数据，按金额从高到低排列时，`ROW_NUMBER()` 与 `RANK()` 得到的序号分别是什么？若要按品类分区、按金额从高到低计算累计销售额，累计表达式应怎么写？\n(5) 窗口函数与 `GROUP BY` 聚合在结果行数上有什么不同？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 使用 `GROUP BY category` 分组；用 `COUNT(*)` 统计每个品类的订单数（行数），用 `SUM(amount)` 统计销售总额。例如 `SELECT category, COUNT(*) AS order_cnt, SUM(amount) AS total_amount FROM order_items GROUP BY category`。\n(2) 应使用 `HAVING`。`WHERE` 在分组之前对原始行筛选，且不能直接对 `SUM(amount)` 这类聚合结果进行筛选；`HAVING` 在分组之后对每个组筛选，可写 `HAVING SUM(amount) > 10000`。也可以先用 `WHERE` 过滤无关明细，减少参与分组的数据量，再用 `HAVING` 筛选组。\n(3) 可使用 `ROW_NUMBER()` 窗口函数：在子查询或公用表表达式中写 `ROW_NUMBER() OVER (PARTITION BY category ORDER BY amount DESC) AS rn`，再在外层查询中筛选 `rn <= 2`。窗口函数不能直接写在同一层查询的 `WHERE` 中，因为窗口计算发生在 `WHERE` 之后，通常需要通过子查询或公用表表达式包一层再筛选。若并列第 2 名也都要保留，可改用 `RANK()` 或 `DENSE_RANK()`，具体看业务要求。\n(4) 按金额从高到低 300、200、200、100：`ROW_NUMBER()` 的序号为 1、2、3、4，即使金额相同也依次编号；`RANK()` 的序号为 1、2、2、4，并列时序号相同，后续序号跳号。累计销售额可写 `SUM(amount) OVER (PARTITION BY category ORDER BY amount DESC ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)`。\n(5) `GROUP BY` 聚合把每个组的多行合并为一行，结果行数等于分组数；窗口函数不会减少行数，它在保留每一行明细的同时，为该行返回基于窗口或分区计算的值。\n评分要点：第(1)问答出 `GROUP BY category` 与 `COUNT`、`SUM` 得 1 分；第(2)问答出 `HAVING` 及原因得 2 分；第(3)问答出窗口定义与子查询筛选得 2 分；第(4)问两种序号都正确得 1 分，累计窗口表达式正确得 1 分，共 2 分；第(5)问答出聚合减少行数、窗口函数保留明细行得 1 分。意思相近即可。",
+      "explanation": "本题考查分组聚合、HAVING、窗口函数与累计计算。`WHERE` 筛选行、`HAVING` 筛选组；`COUNT(*)` 与 `SUM()` 用于品类汇总；`ROW_NUMBER()` 为分区内每行生成连续序号，`RANK()` 在并列时给相同序号并跳号，因此 300、200、200、100 的两种序号分别为 1、2、3、4 与 1、2、2、4；按品类累计可用带 `ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW` 窗口的 `SUM()`；窗口函数不改变结果行数。常见错误是把聚合条件写在 `WHERE` 中，以及误以为窗口函数可以直接在 `WHERE` 中过滤序号。",
+      "tags": ["SQL", "GROUP BY", "HAVING", "窗口函数", "ROW_NUMBER", "RANK"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-sql-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 SQL 分组聚合与窗口函数，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`HAVING` 在分组之前对原始行进行筛选，因此可以替代 `WHERE` 过滤明细行"},
+        {"id": "B", "text": "`COUNT(*)` 统计组内行数，包括含 NULL 的行；`COUNT(列名)` 不统计该列为 NULL 的行"},
+        {"id": "C", "text": "`ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC)` 会为每个部门内部按薪资降序生成从 1 开始的连续序号"},
+        {"id": "D", "text": "窗口函数与 `GROUP BY` 聚合一样，会把每个分组的多行合并为一行，结果行数一定等于分组数"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：B、C。`COUNT(*)` 统计组内所有行（包括含 NULL 的行），而 `COUNT(列名)` 只统计该列非 NULL 的行，B 正确；`ROW_NUMBER()` 按 `PARTITION BY dept` 在每个部门内部分区、按 `salary DESC` 降序编号，生成 1、2、3……的连续序号，C 正确。A 错误：`HAVING` 在分组之后对分组结果筛选，不能替代分组前对原始行筛选的 `WHERE`；D 错误：窗口函数不会把多行合并为一行，它在保留每一行明细的同时返回窗口计算结果，结果行数通常与原行数相同。",
+      "tags": ["SQL", "HAVING", "COUNT", "ROW_NUMBER", "窗口函数"],
+      "source": "原创"
+    }
+  ]
+}

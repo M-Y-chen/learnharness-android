@@ -1,0 +1,2064 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-hotel-guest-a",
+  "title": "礼宾与宾客关系专员岗位笔试模拟卷（A卷）",
+  "jobId": "job-hotel-guest",
+  "jobTitle": "礼宾与宾客关系专员",
+  "familyId": "fam-tourism",
+  "familyTitle": "旅游与酒店服务",
+  "directionId": "hotel",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-hotel-guest-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "某酒店在前厅部设置礼宾与宾客关系专员岗位，下列属于其核心职责的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "负责办理入住登记、房态控制和收银结账"
+        },
+        {
+          "id": "B",
+          "text": "负责宾客迎送、行李与问询服务、宾客关系维护和重要宾客接待，并协助处理宾客投诉"
+        },
+        {
+          "id": "C",
+          "text": "负责客房清扫、布草更换和客房设施报修"
+        },
+        {
+          "id": "D",
+          "text": "负责餐厅点菜、上菜和餐后结账"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。礼宾与宾客关系专员的核心职责是迎送宾客、提供行李与问询服务、维护宾客关系、做好重要宾客接待，并协助处理投诉。A 项属于前台接待与收银岗位，C 项属于客房服务岗位，D 项属于餐饮服务岗位，均不是礼宾与宾客关系专员的主要职责。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "岗位职责",
+        "礼宾服务"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-hotel-guest-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "礼宾与宾客关系专员在记录和更新客史档案时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将宾客的身份证号、联系方式和消费记录发到员工群，方便全员熟悉"
+        },
+        {
+          "id": "B",
+          "text": "只记录宾客的投诉，不记录房型、枕头、忌口等偏好"
+        },
+        {
+          "id": "C",
+          "text": "只记录服务所需的偏好与特殊需求，按权限查询和使用，不向无关人员透露，按规定保存"
+        },
+        {
+          "id": "D",
+          "text": "为方便记忆，把常客的生日、家庭情况写在个人笔记本上带回家"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客史档案应围绕服务需要记录偏好、忌口、特殊需求等信息，按岗位权限查询使用，不向无关人员透露，并按规定保存。A 项把身份信息、联系方式和消费记录发到员工群，超出必要范围；B 项记录内容不完整，无法支撑个性化服务；D 项把宾客信息带回家并记在个人笔记本上，脱离管理，存在泄露风险。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "客史档案",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-hotel-guest-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "宾客请礼宾部代为办理订票、叫车等委托代办事项，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先口头答应“肯定能办到”，等宾客离店后再想办法"
+        },
+        {
+          "id": "B",
+          "text": "由礼宾员个人垫付全部费用，不必向宾客说明价格"
+        },
+        {
+          "id": "C",
+          "text": "办成后口头告诉宾客即可，不必保留预约凭证和费用记录"
+        },
+        {
+          "id": "D",
+          "text": "确认宾客需求、时间、人数和费用承担方式，说明可能无法满足的情况，按约定办理并及时反馈，保留凭证"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。委托代办应先确认需求、时间、人数和费用承担方式，对无法满足的情况如实说明，办理后及时反馈并保留凭证，便于交接和核对。A 项轻率承诺“肯定能办到”，容易失信；B 项个人垫付且不说明费用，容易引发费用纠纷；C 项不留凭证，出现差错时难以查证。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "委托代办",
+        "服务流程"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-hotel-guest-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "酒店次日将接待一位重要宾客，礼宾与宾客关系专员在到店前的准备中，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核对接待标准、到店时间、房型与特殊需求，提前通知前厅、客房、餐饮等相关部门，并安排专人迎候"
+        },
+        {
+          "id": "B",
+          "text": "为体现重视，擅自升级到最高房型并安排高档礼品，费用事后再说"
+        },
+        {
+          "id": "C",
+          "text": "将重要宾客的姓名、职务和行程发到公开社交平台预热"
+        },
+        {
+          "id": "D",
+          "text": "等宾客到店后再了解其偏好和需求，提前准备没有必要"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。重要宾客接待应提前核对接待标准、到店时间、房型与特殊需求，通知相关部门并安排迎候，做到信息清楚、分工明确。B 项擅自超标准升级和赠送，超出授权并可能产生费用争议；C 项公开宾客身份和行程，侵犯隐私并有安全风险；D 项不提前准备，难以保证接待质量。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "重要宾客接待",
+        "到店准备"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-hotel-guest-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "宾客向礼宾员询问附近银行、药店的位置和营业时间。礼宾员下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "凭印象随手一指，让宾客自己去找"
+        },
+        {
+          "id": "B",
+          "text": "准确告知位置、方向和大致步行时间，对营业时间等不确定的信息先核实再回复，必要时提供地图或协助叫车"
+        },
+        {
+          "id": "C",
+          "text": "为避免麻烦，直接回答“不清楚”"
+        },
+        {
+          "id": "D",
+          "text": "只推荐与自己有私人关系的店铺，并强调“别处都不好”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。问询服务应尽量提供准确、实用的信息，对不确定的营业时间等先核实再答复，必要时提供地图或协助叫车。A 项凭印象指路容易误导宾客；C 项简单回答“不清楚”，没有体现协助意识；D 项借问询之机为私人关系导流并贬低其他商家，既不客观也不规范。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "问询服务",
+        "信息核实"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-hotel-guest-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "访客到礼宾台，希望把一封信件或礼品转交给住店宾客。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接告诉访客住客的房号和电话，方便访客自行联系"
+        },
+        {
+          "id": "B",
+          "text": "把物品放在前台台面，等住客路过自行认领"
+        },
+        {
+          "id": "C",
+          "text": "核对访客身份和收件人信息，做好登记，联系住客确认后按约定转交；未经住客同意不透露房号，不拆看物品"
+        },
+        {
+          "id": "D",
+          "text": "先拆开物品检查内容，确认无害后再转交"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。转交访客信件或礼品时应核对访客身份和收件人信息，做好登记，并联系住客确认后按约定转交；未经住客同意不得透露房号，也不应拆看物品。A 项直接泄露住客房号和电话；B 项物品无人登记保管，容易丢失或被误领；D 项擅自拆看物品，侵犯宾客隐私。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "物品转交",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-front-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-01",
+      "topic": "前厅部组织与岗位职责",
+      "prompt": "在通用酒店前厅部的岗位设置中，主要负责迎送宾客、行李搬运与寄存、代客叫车等服务的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "礼宾部（行李员、门童等）"
+        },
+        {
+          "id": "B",
+          "text": "预订处"
+        },
+        {
+          "id": "C",
+          "text": "前台接待处"
+        },
+        {
+          "id": "D",
+          "text": "收银处"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。礼宾部承担门厅迎送、行李搬运与寄存、代客叫车等礼宾服务，是宾客抵离酒店时的重要服务窗口。B 的预订处负责受理和记录客房预订、维护预订资料；C 的前台接待处负责入住登记、排房、制作与发放房卡等；D 的收银处负责押金、费用结算与退房结账。",
+      "tags": [
+        "前厅部",
+        "礼宾部",
+        "岗位职责"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-food-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-01",
+      "topic": "餐饮部组织与岗位职责",
+      "prompt": "酒店餐饮部中，主要负责餐厅值台、点菜、上菜和餐中服务的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "餐厅服务员（值台员）"
+        },
+        {
+          "id": "B",
+          "text": "厨师"
+        },
+        {
+          "id": "C",
+          "text": "管事部人员"
+        },
+        {
+          "id": "D",
+          "text": "采购人员"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。餐厅服务员（值台员）处在餐饮服务一线，负责点菜记录、上菜、餐中服务和餐后收台等工作，迎宾员、传菜员则分别侧重迎宾引座和传菜。B 厨师负责菜品加工与出品；C 管事部人员主要负责餐具清洗消毒、厨房与餐厅清洁卫生及餐具管理；D 采购人员负责食品原料与物资采购。",
+      "tags": [
+        "餐饮部",
+        "餐厅服务员",
+        "岗位职责"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-house-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-01",
+      "topic": "客房部组织与岗位职责",
+      "prompt": "酒店客房部的主要职责是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "负责客房及公共区域的清洁保养、布草与客用品管理，为宾客提供整洁、安全、舒适的住宿环境"
+        },
+        {
+          "id": "B",
+          "text": "负责客房预订受理、排房与收益管理"
+        },
+        {
+          "id": "C",
+          "text": "负责餐厅出品、宴会服务与酒水销售"
+        },
+        {
+          "id": "D",
+          "text": "负责酒店财务核算、采购付款与税务申报"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。客房部是酒店提供住宿产品的核心部门之一，承担客房和公共区域的清洁保养、布草与客用品管理、客房服务与安全卫生等工作。B 属于前厅部（预订与收益管理）的职责；C 属于餐饮部的职责；D 属于财务部门的职责。",
+      "tags": [
+        "客房部",
+        "部门职责",
+        "岗位职责"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-front-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-02",
+      "topic": "客房预订与房态管理",
+      "prompt": "在通用酒店房态管理中，因设施设备故障等原因暂停对外出售、需维修后才能使用的客房，通常标记为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "VC（空净房）"
+        },
+        {
+          "id": "B",
+          "text": "OC（住净房）"
+        },
+        {
+          "id": "C",
+          "text": "OOO（维修房）"
+        },
+        {
+          "id": "D",
+          "text": "VD（空脏房）"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。OOO（Out of Order）表示维修房，即因设施设备故障等原因暂停出售的客房，不应计入可售房。A 的 VC 表示空房且已清洁；B 的 OC 表示已入住且已清洁；D 的 VD 表示空房但尚未清洁，待清扫合格后仍可出售。",
+      "tags": [
+        "房态管理",
+        "维修房",
+        "OOO"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-food-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-02",
+      "topic": "中餐服务与摆台",
+      "prompt": "中餐正餐上菜的一般顺序是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先上热菜，再上冷菜，最后上主食和汤"
+        },
+        {
+          "id": "B",
+          "text": "先上甜点，再上热菜，最后上冷菜"
+        },
+        {
+          "id": "C",
+          "text": "先上冷菜，后上热菜，先上菜肴，后上主食和点心，一般先咸后甜"
+        },
+        {
+          "id": "D",
+          "text": "先上主食，再上冷菜，最后上热菜和水果"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。中餐上菜一般遵循“先冷后热、先菜后点、先咸后甜”的次序，先让宾客品尝冷菜开胃，再上热菜主菜，最后上主食、点心和水果。A 把热菜放在冷菜前且汤的位置不当；B 先上甜点不符合口味顺序；D 先上主食会喧宾夺主，也不符合常规上菜顺序。",
+      "tags": [
+        "中餐服务",
+        "上菜顺序"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-house-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-02",
+      "topic": "客房清扫流程与标准",
+      "prompt": "客房服务员擦拭家具、设备并进行清洁时，一般应遵循的操作顺序是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "从下到上、从外到里，先地面后桌面"
+        },
+        {
+          "id": "B",
+          "text": "先卫生间后卧室，先地面后家具"
+        },
+        {
+          "id": "C",
+          "text": "从上到下、从里到外，先卧室后卫生间，先家具设备后地面"
+        },
+        {
+          "id": "D",
+          "text": "从门口向里擦，先地面再擦桌面和床头"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客房清洁应遵循“从上到下、从里到外”的原则，先整理卧室家具设备、擦拭灰尘，再清洁卫生间，最后清洁地面，避免已清洁区域被二次污染。A 从下到上、先地面后桌面会扬起或落下灰尘，顺序颠倒；B 先卫生间后卧室、先地面后家具同样不符合由上到下、由洁到脏的原则；D 先地面再擦桌面会把已清洁地面再次踩脏或污染家具。",
+      "tags": [
+        "客房清扫",
+        "清洁顺序",
+        "操作标准"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-front-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-03",
+      "topic": "入住登记与退房结账",
+      "prompt": "按通用酒店入住登记规范，前台在办理入住时应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要客人报出预订姓名即可直接发放房卡，无需核验身份证件"
+        },
+        {
+          "id": "B",
+          "text": "请客人出示有效身份证件，做到人证核对一致，并按规定登记住宿信息"
+        },
+        {
+          "id": "C",
+          "text": "可由同行人员随意代办登记，无需核对实际入住人身份"
+        },
+        {
+          "id": "D",
+          "text": "客人忘记带证件时，可先用他人证件代为登记"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。按住宿登记管理要求，前台应核验客人有效身份证件，做到人证一致并如实登记住宿信息，这是保障宾客与酒店安全的基础环节。A 未核验证件即发卡，存在安全隐患；C 未核对实际入住人身份，容易造成登记信息不实；D 使用他人证件代为登记属于不实登记，不符合住宿登记规范。",
+      "tags": [
+        "入住登记",
+        "证件核验",
+        "住宿登记"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-food-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-03",
+      "topic": "西餐服务与酒水",
+      "prompt": "西餐正餐的上菜顺序一般是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主菜—汤—开胃菜—甜点"
+        },
+        {
+          "id": "B",
+          "text": "开胃菜（或冷盘）—汤—主菜—甜点，最后上咖啡或茶"
+        },
+        {
+          "id": "C",
+          "text": "甜点—开胃菜—汤—主菜"
+        },
+        {
+          "id": "D",
+          "text": "汤—甜点—主菜—开胃菜"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。西餐正餐一般按“开胃菜（冷盘）—汤—主菜—甜点—咖啡或茶”的顺序上菜，口味由清淡到浓郁再到甜味收尾。A 将主菜放在最前，且甜点与开胃菜颠倒；C 先上甜点不符合西餐上菜顺序；D 把甜点放在主菜之前、开胃菜放在最后，顺序混乱。",
+      "tags": [
+        "西餐服务",
+        "上菜顺序"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-house-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-03",
+      "topic": "铺床与布草管理",
+      "prompt": "客房铺床时，床单的铺设要求是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "床单随意铺上即可，四角不必塞紧"
+        },
+        {
+          "id": "B",
+          "text": "床单中线居中，四角包紧塞实，床面平整、无褶皱"
+        },
+        {
+          "id": "C",
+          "text": "床单只塞入床头两角，床尾自然垂下"
+        },
+        {
+          "id": "D",
+          "text": "床单可留出明显褶皱，以显得蓬松柔软"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。铺床的基本标准是床单中线与床中线对齐，四角包紧塞实，床面平整挺括、无褶皱和污渍。A 不塞角、C 只塞床头两角、D 留明显褶皱都不符合铺床规范，也会影响床铺的整洁与舒适度。",
+      "tags": [
+        "铺床",
+        "床单",
+        "操作标准"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-front-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-04",
+      "topic": "礼宾与宾客关系",
+      "prompt": "客人到礼宾部办理行李寄存时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请客人自行把行李放入行李房，无需清点登记"
+        },
+        {
+          "id": "B",
+          "text": "只接收大件行李，小件物品一律拒绝寄存"
+        },
+        {
+          "id": "C",
+          "text": "寄存牌由服务员随意放置，客人取件时只要口头说明即可"
+        },
+        {
+          "id": "D",
+          "text": "当面与客人核对行李件数、外观并登记，交付取物凭证；取件时核对凭证和件数后再归还"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。行李寄存应做到当面清点、外观确认、登记和凭证管理，取件时核对无误后归还，以明确责任、避免错领和纠纷。A 未清点登记，责任不清；B 小件行李在符合酒店规定和安全管理要求的前提下也可寄存，一律拒绝并非规范做法；C 凭证管理混乱，容易发生错领或冒领。",
+      "tags": [
+        "礼宾服务",
+        "行李寄存",
+        "服务规范"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-food-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-04",
+      "topic": "宴会与会议服务",
+      "prompt": "宴会开始前，服务员应重点核对的内容是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只需核对当日菜品价格"
+        },
+        {
+          "id": "B",
+          "text": "只需核对场地桌号，不必核对人数与菜单"
+        },
+        {
+          "id": "C",
+          "text": "等宴会开始后再询问主办方具体安排"
+        },
+        {
+          "id": "D",
+          "text": "核对宴会名称、时间、场地、桌数、人数、菜单、酒水、台型及特殊要求等"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。宴会前应按预订单或宴会通知单逐项核对活动名称、时间、场地、桌数、人数、菜单、酒水、台型、设备及特殊需求，并与主办方确认，确保准备准确。A、B 只核对个别项目，容易遗漏关键信息；C 等到开始后再确认，往往来不及调整，属于准备不足。",
+      "tags": [
+        "宴会服务",
+        "会前准备",
+        "核对事项"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-hotel-house-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-04",
+      "topic": "公共区域清洁与保养",
+      "prompt": "酒店大堂大理石地面的日常清洁保养，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "每天用强酸性清洁剂刷洗，以保持地面光亮"
+        },
+        {
+          "id": "B",
+          "text": "用大量清水冲洗后任其自然风干"
+        },
+        {
+          "id": "C",
+          "text": "用钢丝球反复打磨，去除表面污渍"
+        },
+        {
+          "id": "D",
+          "text": "按石材特性选用合适的中性清洁剂，及时清除污渍并保持干燥防滑，定期进行专业保养"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。大理石等石材地面应选用与材质相适应的清洁剂和工具，日常及时除尘除渍、保持干燥防滑，并定期做晶面、打蜡等专业保养，才能既清洁又保护地面。A 强酸性清洁剂会腐蚀石材表面；B 大量积水不仅容易造成宾客滑倒，还可能渗入石材缝隙；C 钢丝球会划伤石材表面，破坏光泽。",
+      "tags": [
+        "公共区域",
+        "大理石地面",
+        "清洁保养",
+        "防滑"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-guest-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "宾客乘车抵达酒店时，礼宾员的下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，未与宾客核对件数，直接把行李送到房门口后离开，不告知宾客"
+        },
+        {
+          "id": "B",
+          "text": "主动问候并协助开启车门、卸取行李，与宾客共同清点件数并检查有无破损"
+        },
+        {
+          "id": "C",
+          "text": "为行李系挂填写有宾客姓名和房号的行李牌，轻拿轻放，易碎品单独提示和放置"
+        },
+        {
+          "id": "D",
+          "text": "将行李送达房间后，确认摆放位置，简要介绍房内设施并询问宾客是否需要其他帮助"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。宾客抵达时应主动问候、协助卸取行李，与宾客共同清点件数并检查破损；行李挂签、轻拿轻放，易碎品单独处理；送达房间后确认摆放位置、介绍设施并询问需求。A 项不核对件数、不告知宾客就把行李放在门口离开，容易造成行李遗失或损坏争议。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "行李服务",
+        "迎送"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-guest-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "关于宾客关系维护与客史管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "宾客到店前核对客史中的房型、枕头、忌口等偏好，在房源和权限允许时提前准备"
+        },
+        {
+          "id": "B",
+          "text": "为便于员工“认识客人”，将常客的职务、联系方式、消费金额和投诉记录发到全员群"
+        },
+        {
+          "id": "C",
+          "text": "宾客投诉后，在其客史中标注“难缠、少接待”，提醒同事减少服务"
+        },
+        {
+          "id": "D",
+          "text": "离店时主动征求宾客意见，对反映的问题及时跟进；回访或发送问候时应尊重宾客意愿，不打扰其生活"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。客史应用于提前准备和个性化服务，离店时应征求意见、跟进问题，回访和问候要尊重宾客意愿。B 项把常客职务、联系方式、消费和投诉记录发到全员群，超出必要范围并泄露隐私；C 项给投诉宾客贴“难缠”标签并减少服务，属于歧视性做法，也不利于改进服务。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "宾客关系",
+        "客史管理",
+        "隐私"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-guest-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "宾客向宾客关系专员反映在酒店内消费遇到的问题，情绪较为激动。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为尽快平息事态，当场向宾客承诺全额退款或赔偿，不必请示"
+        },
+        {
+          "id": "B",
+          "text": "先向宾客解释酒店制度并说明责任不在酒店，请其不要继续纠缠"
+        },
+        {
+          "id": "C",
+          "text": "先请宾客到安静区域，耐心倾听、不随意打断，表示理解并记录时间、地点、经过和诉求"
+        },
+        {
+          "id": "D",
+          "text": "属于本岗位权限的及时处理；超出权限或涉及赔偿、安全等事项时，及时上报并告知宾客处理进度，持续跟进反馈"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。处理投诉应先把宾客引导到安静区域，耐心倾听、表示理解并记录关键事实和诉求；属于权限的及时处理，超出权限或涉及赔偿、安全的及时上报并跟进反馈。A 项越权当场承诺全额退款或赔偿，可能造成损失；B 项先强调制度、急于撇清责任并指责宾客“纠缠”，容易激化矛盾。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "投诉处理",
+        "情绪安抚"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-01",
+      "topic": "前厅部组织与岗位职责",
+      "prompt": "关于前厅部的组织与岗位职责，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "前厅部是酒店与宾客接触最频繁的部门之一，承担客房产品销售、接待服务和信息传递等职能"
+        },
+        {
+          "id": "B",
+          "text": "礼宾员负责迎送宾客、行李搬运与寄存等礼宾服务；总机话务员负责电话接转、留言和叫醒等服务"
+        },
+        {
+          "id": "C",
+          "text": "预订员的主要职责是办理退房结账，并负责保管宾客押金和发票"
+        },
+        {
+          "id": "D",
+          "text": "前台接待员在办理入住时不必核对预订信息，只要客人报出姓名即可直接发放房卡"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。前厅部处于酒店接待宾客和传递信息的前沿，兼具销售客房、提供服务与信息枢纽等职能，A 正确；礼宾与总机各有明确分工，B 正确。C 错误：预订员负责受理和管理客房预订，退房结账与押金、发票管理属于收银或前台结账岗位的职责；D 错误：办理入住应核对预订信息与有效身份证件，不能仅凭客人自报姓名发卡。",
+      "tags": [
+        "前厅部",
+        "岗位职责",
+        "预订",
+        "礼宾",
+        "总机"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-01",
+      "topic": "客房部组织与岗位职责",
+      "prompt": "关于客房部组织与岗位职责，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客房部通常设有楼层服务、布草房、公共区域清洁和洗衣等岗位或班组，具体设置会随酒店规模有所差异"
+        },
+        {
+          "id": "B",
+          "text": "客房服务员进入客房清扫前应敲门并报明身份，确认无人或经客人同意后再进入，尊重宾客隐私"
+        },
+        {
+          "id": "C",
+          "text": "客房部只负责客房内部清洁，公共区域卫生和布草管理全部由前厅部负责"
+        },
+        {
+          "id": "D",
+          "text": "客房服务员发现客人遗留的现金、首饰等物品，可以自行保管，等客人来问再归还"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。客房部岗位设置因酒店规模而异，常见有楼层服务、布草、公共区域和洗衣等，A 正确；进入客房应先敲门报明身份并确认，尊重客人隐私，B 正确。C 错误：公共区域清洁与布草管理属于客房部的重要职责；D 错误：客人遗留物品应按规定及时上报、清点登记并上交，不得私自保管或自行处理。",
+      "tags": [
+        "客房部",
+        "岗位设置",
+        "服务规范",
+        "遗留物品"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-02",
+      "topic": "中餐服务与摆台",
+      "prompt": "关于中餐服务与摆台，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "摆台前应检查餐具是否清洁、完好，有缺口、裂纹或污渍的餐具不得摆上餐桌"
+        },
+        {
+          "id": "B",
+          "text": "中餐上菜时为求速度，可以把菜盘随意叠放在一起，压住已有菜品"
+        },
+        {
+          "id": "C",
+          "text": "点菜时应准确记录菜品、数量、做法与忌口要求，复述确认后及时通知厨房，必要时注明上菜顺序"
+        },
+        {
+          "id": "D",
+          "text": "上菜时应先向宾客示意并报菜名，轻拿轻放、避免汤汁溅出，菜盘摆放不重叠、不遮挡宾客视线"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。摆台前检查餐具的清洁与完好，是对外服务的基本要求，A 正确；点菜信息准确、复述确认并及时传达到厨房，能减少上错菜和忌口遗漏，C 正确；上菜应示意报菜名、轻拿轻放、摆放合理，D 正确。B 错误：菜盘随意叠放会压坏菜品、造成洒漏和交叉污染，也不美观，不符合上菜规范。",
+      "tags": [
+        "中餐服务",
+        "摆台",
+        "点菜",
+        "上菜"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-03",
+      "topic": "入住登记与退房结账",
+      "prompt": "关于入住登记与退房结账，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，入住时只要客人报出姓名，就可以不核对证件直接发放房卡"
+        },
+        {
+          "id": "B",
+          "text": "办理入住时，应核对预订信息、房型、房价和抵离日期，并向客人说明押金、退房时间等事项，请客人确认"
+        },
+        {
+          "id": "C",
+          "text": "退房时应核对客房消费、迷你吧及餐饮等签单，确认账单无误后再办理收款、退款或开具票据，并及时更新房态"
+        },
+        {
+          "id": "D",
+          "text": "客人退房离开后，房卡和登记资料可以直接丢弃，无需在系统中更新房态或按规定保存"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。入住时核对预订与房价信息、说明押金与退房等事项，可减少后续纠纷，B 正确；退房时核对各项消费、确认账单并更新房态，是结账岗位的基本要求，C 正确。A 错误：入住必须核验有效身份证件，做到人证一致；D 错误：退房后应及时更新房态，并妥善处理房卡与登记资料，不得随意丢弃。",
+      "tags": [
+        "入住登记",
+        "退房结账",
+        "房态",
+        "账单"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-03",
+      "topic": "铺床与布草管理",
+      "prompt": "关于铺床与布草管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "撤换下来的脏布草可以和干净布草一起堆放在工作车上，只要不落地即可"
+        },
+        {
+          "id": "B",
+          "text": "撤换脏布草时应轻拿轻放，不在地面拖拽、不抖动抖散，避免扬尘和二次污染"
+        },
+        {
+          "id": "C",
+          "text": "干净布草应存放在清洁、干燥、防尘的布草房或干净布草车上，与脏布草分开存放和运送"
+        },
+        {
+          "id": "D",
+          "text": "布草出现无法洗净的污渍或破损时，为节约成本可继续提供给客人使用"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。撤换脏布草时轻拿轻放、不抖动、不拖地，可减少扬尘和污染，B 正确；干净布草须与脏布草分开存放和运送，并做好防尘、防潮，C 正确。A 错误：脏布草与干净布草混放会造成交叉污染，即使不落地也不符合要求；D 错误：无法洗净或破损严重的布草应按规定报损，不能继续提供给客人使用。",
+      "tags": [
+        "铺床",
+        "布草管理",
+        "布草存放",
+        "报损"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-guest-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "某酒店次日将接待一位重要商务宾客，宾客关系专员负责牵头接待。请回答：\n(1) 宾客到店前应做好哪些准备（至少四点）；\n(2) 宾客到店及住店期间应做好哪些服务（至少三点）；\n(3) 宾客离店及后续应做好哪些工作（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①与预订方或接待单位确认到店时间、人数、房型、接待标准、费用承担与特殊需求（忌口、过敏、无障碍等）；②查阅客史，记录偏好与禁忌，按权限使用并注意保密；③检查预留房间，协调客房、餐饮、前厅、安保做好布置和准备；④安排专人迎候、行李与车辆，准备欢迎资料和房卡等；⑤制定突发情况预案和联络清单，明确各环节责任人。\n(2) ①提前在门口迎候，主动问候、介绍自己，协助行李和入住手续；②将宾客送至房间，介绍房内设施、网络、餐饮与安全通道，询问需求；③住店期间保持适度关注，协调餐饮、会议、叫车等需求，及时响应；④遇问题快速处理并反馈，避免打扰宾客休息。\n(3) ①提前确认离店时间，协助办理手续、叫车和行李运送；②征求宾客意见与建议，对不满及时处理；③记录本次接待情况与偏好，更新客史；④发送感谢或回访信息，注意宾客意愿与隐私；⑤内部复盘交接，改进接待流程。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查礼宾与宾客关系专员牵头重要宾客接待的全流程能力，覆盖到店前准备、到店及住店服务和离店跟进。接待要突出信息核对、跨部门协同、隐私保护和适度服务。常见错误是只关注迎送形式，忽略客史核对、餐饮忌口、部门交接和离店后的记录更新。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "重要宾客接待",
+        "服务流程"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-guest-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "一位住店宾客在大堂向宾客关系专员投诉：前一日通过礼宾部预约的送机车辆未按时到达，导致其家人差点误机，宾客情绪激动，要求酒店赔偿，并称已在社交平台发布经历。请回答：\n(1) 应先如何接待和安抚宾客（至少三点）；\n(2) 应如何核实情况并协同处理（至少四点）；\n(3) 事后应如何跟进与改进（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①立即请宾客到安静区域，耐心倾听、不打断、不争辩，表达歉意和对宾客及家人遭遇的理解；②稳定宾客情绪，关注同行老人、儿童等是否需要协助，避免事态扩大；③如实记录关键信息，包括预约时间、车辆信息、经过和诉求，不擅自承诺赔偿；④对宾客已在社交平台发布经历不指责、不要求删除，说明会认真核实处理。\n(2) ①核对礼宾部预约记录、车辆调度记录、司机联系情况和相关凭证；②与车辆服务方核实未按时到达的原因，明确责任；③立即向部门主管或值班经理报告，涉及赔偿按酒店授权和流程处理，不越权承诺；④为宾客提供补救措施，如协助安排后续行程、出具情况说明等；⑤向宾客客观说明核实结果、拟处理方案和反馈时间，听取意见。\n(3) ①持续跟进至宾客离店或行程结束，反馈处理结果；②完整记录投诉和处置过程，按酒店规定回复宾客及平台反馈，注意保护宾客隐私；③复盘预约、确认、复核和应急改派流程，建立发车提醒和备用车辆方案；④加强礼宾员培训，明确委托代办的时限与确认要求；⑤定期统计同类问题并纳入服务考核。\n评分要点：第(1)问每答出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查宾客关系专员处理服务失误投诉时的情绪安抚、事实核实、越权边界和闭环改进能力。投诉处置要先倾听安抚、再核实报告、在授权内处理，并持续跟进；对宾客在社交平台发声应理性对待，不能以删帖代替解决问题。常见错误是当场承诺全额赔偿、与宾客争辩，或只把问题转给礼宾部便不再跟进。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "投诉处理",
+        "服务失误",
+        "跨部门协调"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-guest-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-guest",
+      "topic": "岗位专项",
+      "prompt": "酒店大堂举行小型活动期间，礼宾员在休息区发现一个无人看管的背包，旁边一名宾客称是朋友让他“先帮忙看着”，但说不清物品内容和物主去向。请回答：\n(1) 现场应如何处置（至少四点）；\n(2) 如何组织宾客疏散与沟通（至少三点）；\n(3) 事后应做好哪些记录与改进（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①保持冷静，不触摸、不移动、不打开、不摇晃可疑物品；②礼貌询问周围宾客，确认是否有人认领，避免惊动和围观；③立即报告值班经理和安保部门，必要时按预案报警；④在安全距离外设置警戒、劝离附近宾客，保持通道畅通；⑤按酒店应急预案决定是否疏散，配合专业部门处置，不擅自处理或自行判断物品性质。\n(2) ①通过广播或工作人员引导宾客有序撤离，说明是安全原因，避免恐慌和拥挤；②优先照顾老人、儿童等，安排集合点并清点人数；③配合安保维持秩序、保护现场，不擅自发布未经核实的信息，不围观拍摄；④根据专业部门指令决定是否恢复营业，并做好解释和致歉。\n(3) ①记录发现时间、地点、物品特征、处置过程、报告对象、到场人员和最终结果；②复盘监控与巡查盲区，完善大堂及活动区域的巡查安排；③对员工开展可疑物品识别与应急培训，明确报告流程；④与活动主办方沟通安全责任和物品管理要求，必要时调整活动安排。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查礼宾员面对无人看管物品时的安全意识和应急处置能力。核心原则是不接触、不移动、不自行判断，及时报告安保并配合疏散，避免惊慌和二次风险。常见错误是为“确认物品是否安全”而自行打开查看，或让旁边宾客代为看管，或在未获指令时擅自宣布恢复营业。",
+      "tags": [
+        "礼宾与宾客关系专员",
+        "可疑物品",
+        "应急疏散",
+        "安全"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-guest"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-01",
+      "topic": "前厅部组织与岗位职责",
+      "prompt": "某酒店前厅部新员工入职培训，请回答：\n(1) 前厅部通常设置哪些主要岗位？请写出至少四个岗位及其核心职责。\n(2) 前厅部与客房部、工程部、安保部在日常工作中应如何协作？\n(3) 前台交接班时应重点交接哪些内容？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 前厅部常见岗位及职责：①预订员（预订处）：受理客房预订，核对抵离日期、房型、房价与特殊要求，维护预订记录，处理更改、取消与担保预订；②前台接待员：办理入住登记、排房、制作与发放房卡，提供问询及入住期间的相关服务；③礼宾员（行李员、门童）：迎送宾客、搬运行李、行李寄存、代客叫车等；④收银员：建立与核对宾客账单，办理押金、结账与发票等；⑤总机话务员：接转电话，提供留言、叫醒和信息传递服务；⑥大堂副理或宾客关系人员：接待重要宾客、处理投诉与突发事件、协调跨部门服务。\n(2) 与客房部及时核对房态，确保排房、清扫和维修信息一致；客人报修时按流程通知工程部并跟进反馈；遇可疑人员、财物遗失、火警等情况及时通知安保部并按预案处置；涉及餐饮、商务等需求时准确转交相关部门并跟踪落实。\n(3) 交接班应重点交接：当班房态、可售房及待清扫、维修房情况；待入住、在住重要客人与特殊要求；未完成的预订、退房、结账和投诉事项；押金、票据、备用金与房卡等物品；突发事件及跟进进度；重要留言、叫醒和其他待办事项。\n评分要点：第(1)问写出至少四个岗位且职责基本准确得4分；第(2)问答出房态核对、报修跟进、安全事件联动、需求转交中的至少三个方面得3分；第(3)问答出房态、特殊客人与待办、未结事项、物品与突发事件中的至少三个方面得3分。意思相近即可。",
+      "explanation": "本题考查前厅部的组织架构、岗位职责与协作交接。前厅是酒店与宾客接触最频繁的部门，岗位围绕预订、接待、礼宾、收银、总机和宾客关系展开；同时前厅处于信息枢纽位置，须与客房、工程、安保、餐饮等部门及时互通信息。常见错误是把预订、接待、收银和礼宾的职责混为一谈，或认为交接班只需交接房卡和现金，忽略特殊客人、投诉与待办事项。",
+      "tags": [
+        "前厅部",
+        "岗位职责",
+        "交接班",
+        "跨部门协作"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-03",
+      "topic": "铺床与布草管理",
+      "prompt": "某酒店客房部对铺床质量和布草管理进行检查。请回答：\n(1) 铺床前应做好哪些准备？\n(2) 按通用铺床操作，铺床的主要步骤和标准有哪些？请至少写出四点。\n(3) 撤换下来的脏布草与干净布草在收集、运送和存放中应如何管理？\n(4) 布草房应如何做好布草的盘点、报损和洗涤交接？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 铺床前准备：检查床垫、床架是否完好并拉平床垫；备齐干净床单、被套、枕套等布草，检查是否清洁、干燥、无破损和污渍；准备床尾巾、枕头等；清理床面杂物，必要时将床拉离床头板以便操作；双手清洁，撤下的脏布草放入布草车或脏布草袋，不落地。\n(2) 主要步骤与标准：①撤下脏床单、被套、枕套，不抖动、不在地面拖拽；②铺床单，床单中线居中，四角包紧塞实，床面平整；③套被套，被芯分布均匀、四角到位，被套中线与床中线对齐，被头翻折平整；④套枕套，枕芯四角饱满，枕套开口方向统一（按酒店标准），枕头摆放在床头居中、整齐；⑤铺床尾巾或床旗并整理床铺，床面平整、无褶皱、无残留毛发和污渍；⑥检查床铺整体效果，床单、被套不接触地面。\n(3) 布草管理：脏布草与干净布草严格分开，使用不同颜色的布草车或布袋、分区存放，不得混装；撤换时轻拿轻放、不抖动，不在地面拖拽；脏布草分类（如床品、毛巾、浴衣）收集，清点数量后送洗衣房交接；干净布草存放在干燥、通风、清洁的布草房或干净布草车上，有防尘、防潮、防虫措施，避免二次污染；布草不得直接放在地面。\n(4) 盘点、报损与交接：布草房按品种、规格建立台账，定期清点在用、在库、送洗和待报损数量，做到账物相符；送洗与收回时双方核对数量、检查洗涤质量，发现缺失、串色、破损、污渍及时记录并追溯；无法洗净或破损严重的布草按报损流程审批后报废，不得继续给客人使用；对可修复的按规定处理；盘点差异及时上报主管并查明原因。\n评分要点：第(1)问答出检查床铺与布草、备齐布草与物品、将床拉离床头板中的 2 项得 2 分；第(2)问答出铺床单、套被套、套枕套、整理检查中的标准，答出 3 个主要步骤且要求基本准确得 3 分；第(3)问答出脏净分开、不落地不抖动、分类清点交接、干净布草防尘防潮存放中的 3 项得 3 分；第(4)问答出台账与定期盘点、洗涤交接验收、报损审批中的 2 项得 2 分。意思相近即可。",
+      "explanation": "本题考查铺床操作与布草管理。铺床要求中线对齐、四角包紧、被芯均匀、枕头饱满整齐、床面平整，同时注意撤换布草时不抖动、不落地。布草管理要抓住“脏净分开、分类交接、账物相符、破损报损”几个关键点，避免布草二次污染和流失。常见错误是床单不包角、被套中线偏移、枕头开口杂乱、脏净布草混放、布草直接落地，以及送洗和收回不核对数量或破损布草继续使用。",
+      "tags": [
+        "铺床",
+        "布草管理",
+        "布草盘点",
+        "洗涤交接",
+        "报损"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-06",
+      "topic": "餐饮安全、卫生与投诉处理",
+      "prompt": "某酒店中餐厅晚餐时段，一桌客人反映所点菜品中有异物，情绪较激动；同一时段还有客人反映上菜太慢。请回答：\n(1) 服务员应如何处置“菜品中有异物”的投诉？\n(2) 若随后有多名客人出现呕吐、腹泻等不适，酒店应如何处置？\n(3) 针对客人对上菜慢的投诉，应如何解释和处理？\n(4) 餐饮部日常应从哪些方面做好食品安全与卫生管理？请写出至少四点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 异物投诉处置：立即致歉、表达关切并安抚客人情绪，避免争辩；保留剩余菜品、异物、餐具和点菜单等相关物品与记录，必要时拍照留存（注意保护客人隐私）；及时报告主管或值班经理，按酒店流程核实情况，提出更换、退菜或补偿等处理方案并跟进；如客人出现身体不适，立即协助就医；不擅自销毁、丢弃证据或私下处理，事后配合调查并整改。\n(2) 多名客人出现呕吐、腹泻等不适：立即启动食品安全事件应急处置，优先协助客人就医并视情况拨打急救电话；报告酒店管理层和食品安全管理人员，停止供应可疑食品，封存可疑食品、原料、半成品、留样、餐具和相关记录；及时按规定向有关部门报告，配合调查，不隐瞒、不擅自销毁；安抚客人并保留联系方式，关注其他就餐者情况；对相关区域和设备进行清洁消毒，排查原因并落实整改，未经许可不擅自发布未经核实的信息。\n(3) 上菜慢投诉：先倾听致歉、安抚客人，说明会立即核实；与传菜、厨房确认菜品制作进度，优先催菜并告知预计上菜时间；如等候过久，可提供茶水、小食或按权限调整菜品顺序；若菜品已估清或无法及时出品，应说明并协助换菜或退菜；处理结果及时反馈并回访，记录问题原因（如高峰超负荷、点单传递延误等），推动改进出菜流程。\n(4) 日常食品安全与卫生：①从业人员持有效健康证明上岗，做好个人卫生和晨检，身体不适及时报告；②采购索证索票、验收把关，不采购来源不明或不合格原料；③储存做到生熟分开、荤素分开、先进先出，控制温湿度；④加工烹饪做到生熟工具分开、烧熟煮透，避免交叉污染；⑤冷菜、裱花等高风险食品按要求在专间或专用区域操作；⑥餐具清洗消毒后放入保洁设施，避免二次污染；⑦按规定留样并记录；⑧保持餐厅、厨房、备餐间环境卫生，做好防蝇防鼠防虫；⑨加强虫害控制和垃圾管理；⑩做好每日检查与记录，及时整改隐患。\n评分要点：第(1)问答出致歉安抚、保留菜品异物与记录、报告主管按流程处理、协助就医中的 3 项得 3 分；第(2)问答出协助就医、停止供应并封存可疑食品与留样、及时报告配合调查中的 3 项得 3 分；第(3)问答出倾听致歉、核实催菜并告知预计时间、按权限补偿或换退菜、记录改进中的 2 项得 2 分；第(4)问答出采购验收、储存、生熟分开与烧熟煮透、餐具消毒保洁、留样、人员健康卫生中的 3 项得 2 分。意思相近即可。",
+      "explanation": "本题考查餐饮食品安全投诉、疑似食源性疾病事件处置和上菜慢投诉处理。食品安全投诉的关键是安抚、留证、报告、核查；疑似食源性疾病事件必须坚持客人健康优先、立即报告、封存留样、配合调查；上菜慢则要先安抚、再核实催菜、告知预计时间并做好后续改进。常见错误是销毁异物、隐瞒不报、不保留留样，或对多名客人不适简单解释为个人体质问题而不就医、不上报；日常管理上要重点落实人员健康、采购验收、生熟分开、烧熟煮透、餐具消毒和留样。",
+      "tags": [
+        "餐饮安全",
+        "食品卫生",
+        "异物投诉",
+        "食源性疾病",
+        "投诉处理"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-hotel-guest-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-hotel-guest-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-hotel-guest-03",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-hotel-guest-04",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-hotel-guest-05",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-hotel-guest-06",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-hotel-front-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-hotel-food-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-hotel-house-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-hotel-front-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-hotel-food-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-hotel-house-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-hotel-front-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-hotel-food-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-hotel-house-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-hotel-front-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-hotel-food-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-hotel-house-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-hotel-guest-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-hotel-guest-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-hotel-guest-15",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-hotel-front-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-hotel-house-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-hotel-food-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-hotel-front-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-hotel-house-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-hotel-guest-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①与预订方或接待单位确认到店时间、人数、房型、接待标准、费用承担与特殊需求（忌口、过敏、无障碍等）；②查阅客史，记录偏好与禁忌，按权限使用并注意保密；③检查预留房间，协调客房、餐饮、前厅、安保做好布置和准备；④安排专人迎候、行李与车辆，准备欢迎资料和房卡等；⑤制定突发情况预案和联络清单，明确各环节责任人。\n(2) ①提前在门口迎候，主动问候、介绍自己，协助行李和入住手续；②将宾客送至房间，介绍房内设施、网络、餐饮与安全通道，询问需求；③住店期间保持适度关注，协调餐饮、会议、叫车等需求，及时响应；④遇问题快速处理并反馈，避免打扰宾客休息。\n(3) ①提前确认离店时间，协助办理手续、叫车和行李运送；②征求宾客意见与建议，对不满及时处理；③记录本次接待情况与偏好，更新客史；④发送感谢或回访信息，注意宾客意愿与隐私；⑤内部复盘交接，改进接待流程。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-hotel-guest-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①立即请宾客到安静区域，耐心倾听、不打断、不争辩，表达歉意和对宾客及家人遭遇的理解；②稳定宾客情绪，关注同行老人、儿童等是否需要协助，避免事态扩大；③如实记录关键信息，包括预约时间、车辆信息、经过和诉求，不擅自承诺赔偿；④对宾客已在社交平台发布经历不指责、不要求删除，说明会认真核实处理。\n(2) ①核对礼宾部预约记录、车辆调度记录、司机联系情况和相关凭证；②与车辆服务方核实未按时到达的原因，明确责任；③立即向部门主管或值班经理报告，涉及赔偿按酒店授权和流程处理，不越权承诺；④为宾客提供补救措施，如协助安排后续行程、出具情况说明等；⑤向宾客客观说明核实结果、拟处理方案和反馈时间，听取意见。\n(3) ①持续跟进至宾客离店或行程结束，反馈处理结果；②完整记录投诉和处置过程，按酒店规定回复宾客及平台反馈，注意保护宾客隐私；③复盘预约、确认、复核和应急改派流程，建立发车提醒和备用车辆方案；④加强礼宾员培训，明确委托代办的时限与确认要求；⑤定期统计同类问题并纳入服务考核。\n评分要点：第(1)问每答出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-hotel-guest-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①保持冷静，不触摸、不移动、不打开、不摇晃可疑物品；②礼貌询问周围宾客，确认是否有人认领，避免惊动和围观；③立即报告值班经理和安保部门，必要时按预案报警；④在安全距离外设置警戒、劝离附近宾客，保持通道畅通；⑤按酒店应急预案决定是否疏散，配合专业部门处置，不擅自处理或自行判断物品性质。\n(2) ①通过广播或工作人员引导宾客有序撤离，说明是安全原因，避免恐慌和拥挤；②优先照顾老人、儿童等，安排集合点并清点人数；③配合安保维持秩序、保护现场，不擅自发布未经核实的信息，不围观拍摄；④根据专业部门指令决定是否恢复营业，并做好解释和致歉。\n(3) ①记录发现时间、地点、物品特征、处置过程、报告对象、到场人员和最终结果；②复盘监控与巡查盲区，完善大堂及活动区域的巡查安排；③对员工开展可疑物品识别与应急培训，明确报告流程；④与活动主办方沟通安全责任和物品管理要求，必要时调整活动安排。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-hotel-front-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 前厅部常见岗位及职责：①预订员（预订处）：受理客房预订，核对抵离日期、房型、房价与特殊要求，维护预订记录，处理更改、取消与担保预订；②前台接待员：办理入住登记、排房、制作与发放房卡，提供问询及入住期间的相关服务；③礼宾员（行李员、门童）：迎送宾客、搬运行李、行李寄存、代客叫车等；④收银员：建立与核对宾客账单，办理押金、结账与发票等；⑤总机话务员：接转电话，提供留言、叫醒和信息传递服务；⑥大堂副理或宾客关系人员：接待重要宾客、处理投诉与突发事件、协调跨部门服务。\n(2) 与客房部及时核对房态，确保排房、清扫和维修信息一致；客人报修时按流程通知工程部并跟进反馈；遇可疑人员、财物遗失、火警等情况及时通知安保部并按预案处置；涉及餐饮、商务等需求时准确转交相关部门并跟踪落实。\n(3) 交接班应重点交接：当班房态、可售房及待清扫、维修房情况；待入住、在住重要客人与特殊要求；未完成的预订、退房、结账和投诉事项；押金、票据、备用金与房卡等物品；突发事件及跟进进度；重要留言、叫醒和其他待办事项。\n评分要点：第(1)问写出至少四个岗位且职责基本准确得4分；第(2)问答出房态核对、报修跟进、安全事件联动、需求转交中的至少三个方面得3分；第(3)问答出房态、特殊客人与待办、未结事项、物品与突发事件中的至少三个方面得3分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-hotel-house-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 铺床前准备：检查床垫、床架是否完好并拉平床垫；备齐干净床单、被套、枕套等布草，检查是否清洁、干燥、无破损和污渍；准备床尾巾、枕头等；清理床面杂物，必要时将床拉离床头板以便操作；双手清洁，撤下的脏布草放入布草车或脏布草袋，不落地。\n(2) 主要步骤与标准：①撤下脏床单、被套、枕套，不抖动、不在地面拖拽；②铺床单，床单中线居中，四角包紧塞实，床面平整；③套被套，被芯分布均匀、四角到位，被套中线与床中线对齐，被头翻折平整；④套枕套，枕芯四角饱满，枕套开口方向统一（按酒店标准），枕头摆放在床头居中、整齐；⑤铺床尾巾或床旗并整理床铺，床面平整、无褶皱、无残留毛发和污渍；⑥检查床铺整体效果，床单、被套不接触地面。\n(3) 布草管理：脏布草与干净布草严格分开，使用不同颜色的布草车或布袋、分区存放，不得混装；撤换时轻拿轻放、不抖动，不在地面拖拽；脏布草分类（如床品、毛巾、浴衣）收集，清点数量后送洗衣房交接；干净布草存放在干燥、通风、清洁的布草房或干净布草车上，有防尘、防潮、防虫措施，避免二次污染；布草不得直接放在地面。\n(4) 盘点、报损与交接：布草房按品种、规格建立台账，定期清点在用、在库、送洗和待报损数量，做到账物相符；送洗与收回时双方核对数量、检查洗涤质量，发现缺失、串色、破损、污渍及时记录并追溯；无法洗净或破损严重的布草按报损流程审批后报废，不得继续给客人使用；对可修复的按规定处理；盘点差异及时上报主管并查明原因。\n评分要点：第(1)问答出检查床铺与布草、备齐布草与物品、将床拉离床头板中的 2 项得 2 分；第(2)问答出铺床单、套被套、套枕套、整理检查中的标准，答出 3 个主要步骤且要求基本准确得 3 分；第(3)问答出脏净分开、不落地不抖动、分类清点交接、干净布草防尘防潮存放中的 3 项得 3 分；第(4)问答出台账与定期盘点、洗涤交接验收、报损审批中的 2 项得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-hotel-food-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 异物投诉处置：立即致歉、表达关切并安抚客人情绪，避免争辩；保留剩余菜品、异物、餐具和点菜单等相关物品与记录，必要时拍照留存（注意保护客人隐私）；及时报告主管或值班经理，按酒店流程核实情况，提出更换、退菜或补偿等处理方案并跟进；如客人出现身体不适，立即协助就医；不擅自销毁、丢弃证据或私下处理，事后配合调查并整改。\n(2) 多名客人出现呕吐、腹泻等不适：立即启动食品安全事件应急处置，优先协助客人就医并视情况拨打急救电话；报告酒店管理层和食品安全管理人员，停止供应可疑食品，封存可疑食品、原料、半成品、留样、餐具和相关记录；及时按规定向有关部门报告，配合调查，不隐瞒、不擅自销毁；安抚客人并保留联系方式，关注其他就餐者情况；对相关区域和设备进行清洁消毒，排查原因并落实整改，未经许可不擅自发布未经核实的信息。\n(3) 上菜慢投诉：先倾听致歉、安抚客人，说明会立即核实；与传菜、厨房确认菜品制作进度，优先催菜并告知预计上菜时间；如等候过久，可提供茶水、小食或按权限调整菜品顺序；若菜品已估清或无法及时出品，应说明并协助换菜或退菜；处理结果及时反馈并回访，记录问题原因（如高峰超负荷、点单传递延误等），推动改进出菜流程。\n(4) 日常食品安全与卫生：①从业人员持有效健康证明上岗，做好个人卫生和晨检，身体不适及时报告；②采购索证索票、验收把关，不采购来源不明或不合格原料；③储存做到生熟分开、荤素分开、先进先出，控制温湿度；④加工烹饪做到生熟工具分开、烧熟煮透，避免交叉污染；⑤冷菜、裱花等高风险食品按要求在专间或专用区域操作；⑥餐具清洗消毒后放入保洁设施，避免二次污染；⑦按规定留样并记录；⑧保持餐厅、厨房、备餐间环境卫生，做好防蝇防鼠防虫；⑨加强虫害控制和垃圾管理；⑩做好每日检查与记录，及时整改隐患。\n评分要点：第(1)问答出致歉安抚、保留菜品异物与记录、报告主管按流程处理、协助就医中的 3 项得 3 分；第(2)问答出协助就医、停止供应并封存可疑食品与留样、及时报告配合调查中的 3 项得 3 分；第(3)问答出倾听致歉、核实催菜并告知预计时间、按权限补偿或换退菜、记录改进中的 2 项得 2 分；第(4)问答出采购验收、储存、生熟分开与烧熟煮透、餐具消毒保洁、留样、人员健康卫生中的 3 项得 2 分。意思相近即可。"
+    }
+  ]
+}

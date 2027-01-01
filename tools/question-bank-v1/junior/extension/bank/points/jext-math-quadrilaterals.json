@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-math",
+  "categoryTitle": "数学",
+  "pointId": "jext-math-quadrilaterals",
+  "topic": "四边形",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-math-quadrilaterals-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "一个正多边形的每个外角都是 $36^\\circ$，则这个正多边形的边数是（ ）",
+      "options": [
+        {"id": "A", "text": "$6$"},
+        {"id": "B", "text": "$8$"},
+        {"id": "C", "text": "$9$"},
+        {"id": "D", "text": "$10$"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。任意多边形的外角和都等于 $360^\\circ$，正多边形的每个外角相等，所以边数为 $360^\\circ\\div 36^\\circ=10$。选项 A 的 $6$ 对应每个外角 $60^\\circ$；选项 B 的 $8$ 对应每个外角 $45^\\circ$；选项 C 的 $9$ 对应每个外角 $40^\\circ$，都不符合题意。",
+      "tags": ["多边形外角和", "正多边形", "边数计算"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-quadrilaterals-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在平行四边形 $ABCD$ 中，对角线 $AC$、$BD$ 相交于点 $O$，若 $AC=8$，$BD=10$，$AB=6$，则 $\\triangle OCD$ 的周长为（ ）",
+      "options": [
+        {"id": "A", "text": "$12$"},
+        {"id": "B", "text": "$14$"},
+        {"id": "C", "text": "$15$"},
+        {"id": "D", "text": "$19$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。平行四边形的对角线互相平分，所以 $OC=\\frac{1}{2}AC=4$，$OD=\\frac{1}{2}BD=5$；平行四边形的对边相等，所以 $CD=AB=6$。因此 $\\triangle OCD$ 的周长为 $OC+OD+CD=4+5+6=15$。选项 D 的 $19$ 没有把 $AC$ 平分，直接用 $8+5+6$ 计算；选项 A 的 $12$ 把 $CD$ 误取成 $AB$ 的一半，算成 $4+5+3$；选项 B 的 $14$ 把 $CD$ 误当成与 $OD$ 相等，算成 $4+5+5$。",
+      "tags": ["平行四边形", "对角线互相平分", "三角形周长"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-quadrilaterals-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知：在平行四边形 $ABCD$ 中，对角线 $AC$ 与 $BD$ 相交于点 $O$，点 $E$、$F$ 在对角线 $BD$ 上，且 $B$、$E$、$F$、$D$ 依次排列，$BE=DF$。求证：四边形 $AECF$ 是平行四边形。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n证明：因为四边形 $ABCD$ 是平行四边形，对角线 $AC$ 与 $BD$ 相交于点 $O$，所以 $OA=OC$，$OB=OD$（平行四边形的对角线互相平分）。\n因为 $B$、$E$、$F$、$D$ 依次排列，$BE=DF$，所以 $OE=OB-BE$，$OF=OD-DF$，从而 $OE=OF$。\n在四边形 $AECF$ 中，对角线 $AC$ 与 $EF$ 相交于点 $O$，且 $OA=OC$，$OE=OF$，即对角线 $AC$ 与 $EF$ 互相平分，所以四边形 $AECF$ 是平行四边形（对角线互相平分的四边形是平行四边形）。\n\n评分要点：①正确写出平行四边形 $ABCD$ 的对角线互相平分，得到 $OA=OC$、$OB=OD$，得 2 分；②由 $BE=DF$ 及 $B$、$E$、$F$、$D$ 依次排列推出 $OE=OF$，得 3 分；③指出四边形 $AECF$ 的两条对角线 $AC$、$EF$ 相交于点 $O$ 且互相平分，得 2 分；④依据“对角线互相平分的四边形是平行四边形”得出结论，得 1 分。若用三角形全等证明 $AE=CF$、$AE \\parallel CF$ 或 $AF=CE$、$AF \\parallel CE$ 来判定平行四边形，只要对应关系正确、推理完整，同等给分。",
+      "explanation": "思路：要证四边形 $AECF$ 是平行四边形，可以证它的对角线互相平分。设 $AC$ 与 $BD$ 交于点 $O$，由平行四边形 $ABCD$ 的对角线互相平分得 $OA=OC$、$OB=OD$；再由 $BE=DF$ 得 $OE=OF$，于是 $AC$ 与 $EF$ 互相平分。易错点：一是把 $BE=DF$ 直接当成 $OE=OF$，没有利用 $OB=OD$ 作差；二是忽略“$B$、$E$、$F$、$D$ 依次排列”这一条件，导致 $OE$ 与 $OF$ 的表示不清；三是只证出一组对边相等就下结论，判定依据不完整。",
+      "tags": ["平行四边形", "对角线互相平分", "平行四边形判定", "几何证明"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-quadrilaterals-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于平行四边形、矩形、菱形和正方形，下列说法正确的是（多选）（ ）",
+      "options": [
+        {"id": "A", "text": "对角线互相垂直的矩形是正方形"},
+        {"id": "B", "text": "对角线相等的四边形是矩形"},
+        {"id": "C", "text": "一组对边平行且相等的四边形是平行四边形"},
+        {"id": "D", "text": "菱形的四条边相等，对角线互相垂直平分"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 中矩形已经是平行四边形，若对角线互相垂直，则它是菱形，既是矩形又是菱形的四边形是正方形，正确。C 是平行四边形的判定定理之一，正确。D 中菱形的四条边相等，对角线互相垂直且平分，正确。B 错误：对角线相等的四边形不一定是矩形。例如，把两条长度相等但不互相平分的线段作为对角线，顺次连接四个端点所得四边形，其对角线相等，但它不是平行四边形，更不是矩形；矩形需要先满足是平行四边形，再加上对角线相等。",
+      "tags": ["矩形", "菱形", "正方形", "平行四边形判定"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-math-quadrilaterals-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "在菱形 $ABCD$ 中，对角线 $AC=6$，$BD=8$，则菱形 $BC$ 边上的高为（ ）",
+      "options": [
+        {"id": "A", "text": "$5$"},
+        {"id": "B", "text": "$\\frac{24}{5}$"},
+        {"id": "C", "text": "$\\frac{12}{5}$"},
+        {"id": "D", "text": "$\\frac{48}{5}$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。菱形的对角线互相垂直平分，设 $AC$ 与 $BD$ 交于点 $O$，则 $AO=CO=3$，$BO=DO=4$，$\\angle AOB=90^\\circ$，所以菱形的边长为 $AB=\\sqrt{3^2+4^2}=5$。菱形的面积等于两条对角线乘积的一半，即 $S=\\frac{1}{2}\\times 6\\times 8=24$。设 $BC$ 边上的高为 $h$，由 $S=BC\\cdot h$ 得 $5h=24$，所以 $h=\\frac{24}{5}$。选项 A 的 $5$ 是菱形的边长；选项 C 的 $\\frac{12}{5}$ 是面积的一半除以边长；选项 D 的 $\\frac{48}{5}$ 是误把两条对角线的乘积 $6\\times 8$ 当成菱形的面积再除以边长。",
+      "tags": ["菱形", "对角线", "面积法", "勾股定理"],
+      "source": "原创"
+    }
+  ]
+}

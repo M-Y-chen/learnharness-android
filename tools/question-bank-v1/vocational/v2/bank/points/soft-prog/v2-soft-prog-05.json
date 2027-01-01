@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-prog",
+  "courseTitle": "程序设计基础（Python）",
+  "pointId": "v2-soft-prog-05",
+  "topic": "函数与模块",
+  "chapterNo": 5,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-prog-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 Python 程序中，要定义一个名为 `calc` 的函数，应使用的关键字是（　）。",
+      "options": [
+        {"id": "A", "text": "`def`"},
+        {"id": "B", "text": "`function`"},
+        {"id": "C", "text": "`define`"},
+        {"id": "D", "text": "`fun`"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。Python 使用 `def` 关键字定义函数，基本形式为 `def calc(参数):` 后接函数体。B 的 `function`、C 的 `define`、D 的 `fun` 都不是 Python 定义函数的关键字；定义函数时必须使用 `def`。",
+      "tags": ["Python", "函数", "def"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`def calc(a, b=2):`\n`    return a * b + 1`\n`print(calc(3), calc(3, 4))`",
+      "options": [
+        {"id": "A", "text": "`9 13`"},
+        {"id": "B", "text": "`7 12`"},
+        {"id": "C", "text": "`6 12`"},
+        {"id": "D", "text": "`7 13`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。`b=2` 是默认参数，调用 `calc(3)` 时没有传入 `b`，使用默认值 2，返回 3×2+1=7；调用 `calc(3, 4)` 时把 4 传给 `b`，返回 3×4+1=13，所以输出 `7 13`。A 误把第一次计算当成 `a * (b + 1)`，得到 9；B 漏掉了第二次计算中的“+1”，得到 12；C 两次都漏掉了“+1”，得到 `6 12`。",
+      "tags": ["Python", "函数", "默认参数", "return"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某价格计算程序包含如下代码：\n`def total_price(price, count=1, discount=0):`\n`    return price * count - discount`\n`print(total_price(20, 3))`\n`print(total_price(20, 3, discount=5))`\n请回答：\n（1）函数 `total_price` 有几个形式参数？其中哪些参数带有默认值？\n（2）两行 `print` 的输出结果分别是什么？请写出计算过程。\n（3）若把函数定义改为 `def total_price(price, count=1, discount):`，程序是否能正常运行？为什么？\n（4）若把该函数保存在 `price_utils.py` 文件中，在另一个程序里只导入 `total_price` 函数应怎样写？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）函数 `total_price` 有 3 个形式参数：`price`、`count`、`discount`；其中 `count=1`、`discount=0` 带有默认值，`price` 没有默认值。\n（2）第一行输出 60，第二行输出 55。第一次调用 `total_price(20, 3)`：`price=20`、`count=3`、`discount` 使用默认值 0，返回 20×3-0=60；第二次调用 `total_price(20, 3, discount=5)`：以关键字参数把 `discount` 设为 5，`count` 仍为 3，返回 20×3-5=55。\n（3）不能正常运行，会在定义函数时抛出 SyntaxError。因为 Python 规定没有默认值的参数不能排在带默认值的参数之后，`discount` 缺少默认值却写在 `count=1` 后面，语法不合法；应为 `discount` 补上默认值，或把带默认值的参数统一放在参数列表末尾，并相应调整调用方式。\n（4）写成 `from price_utils import total_price`，之后即可直接调用 `total_price(...)`。\n评分要点：第(1)问答出 3 个参数及默认值得 1 分；第(2)问答出 60 和 55 并写出计算过程得 2 分；第(3)问答出定义时报错（SyntaxError）并说明“默认参数不能位于无默认值参数之前”得 2 分；第(4)问写出 `from price_utils import total_price` 得 1 分。意思相近即可。",
+      "explanation": "本题考查函数的定义、默认参数、关键字参数、返回值与模块导入。默认参数让调用时可以省略相应实参；带默认值的参数必须放在参数列表末尾；`price_utils.py` 作为模块被导入时，`from 模块名 import 函数名` 只导入指定函数。常见错误是把无默认值的参数写在默认参数之后，或误以为默认参数在每次调用时都必须显式传入。",
+      "tags": ["Python", "函数", "默认参数", "关键字参数", "模块导入"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 Python 函数与模块的使用，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "函数中没有 `return` 语句时，调用该函数得到的返回值是 `None`。"},
+        {"id": "B", "text": "在函数内部用赋值语句给变量赋值，会直接修改同名的全局变量。"},
+        {"id": "C", "text": "调用函数时，实参的个数必须与定义函数时的形参个数完全相同，默认参数也不能省略。"},
+        {"id": "D", "text": "使用 `import math` 后可以通过 `math.sqrt(16)` 调用开平方函数；使用 `from math import sqrt` 后可以直接调用 `sqrt(16)`。"}
+      ],
+      "answer": ["A", "D"],
+      "reference": "",
+      "explanation": "正确答案：A、D。A 正确：函数没有 `return` 语句，或执行到函数末尾仍未遇到 `return` 时，默认返回 `None`。D 正确：`import math` 导入模块后要用“模块名.函数名”访问；`from math import sqrt` 把指定函数导入当前命名空间，可直接调用。B 错误：函数内部直接给变量赋值会创建局部变量，不会修改同名的全局变量；如需修改全局变量，应使用 `global` 声明。C 错误：有默认值的参数在调用时可以省略，实参个数可以少于形参个数，还可以使用关键字参数调整传参顺序。",
+      "tags": ["Python", "函数", "模块", "return", "作用域"],
+      "source": "原创"
+    }
+  ]
+}

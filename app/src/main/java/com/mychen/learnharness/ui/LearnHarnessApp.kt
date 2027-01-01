@@ -79,7 +79,6 @@ import com.mychen.learnharness.ui.screens.PracticeSetupScreen
 import com.mychen.learnharness.ui.screens.ReviewScreen
 import com.mychen.learnharness.ui.screens.SettingsScreen
 import com.mychen.learnharness.ui.theme.LearnIcons
-import com.mychen.learnharness.voice.AsrKeys
 import com.mychen.learnharness.voice.VoiceState
 import kotlinx.coroutines.launch
 
@@ -118,12 +117,16 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     val connectionTest by viewModel.connectionTest.collectAsStateWithLifecycle()
     val selectedNoteIds by viewModel.selectedNoteIds.collectAsStateWithLifecycle()
     val voiceState by viewModel.voiceState.collectAsStateWithLifecycle()
+    val localAsrState by viewModel.localAsrState.collectAsStateWithLifecycle()
+    val voiceInputEnabled by viewModel.voiceInputEnabled.collectAsStateWithLifecycle()
+    val voiceInputSource by viewModel.voiceInputSource.collectAsStateWithLifecycle()
     val account by viewModel.accountState.collectAsStateWithLifecycle()
     val pro by viewModel.proState.collectAsStateWithLifecycle()
     val syncState by viewModel.syncState.collectAsStateWithLifecycle()
     val vaultState by viewModel.vaultState.collectAsStateWithLifecycle()
     val cloudConversations by viewModel.cloudConversations.collectAsStateWithLifecycle()
     val review by viewModel.review.collectAsStateWithLifecycle()
+    val reviewTestMode by viewModel.reviewTestMode.collectAsStateWithLifecycle()
     val openReview by viewModel.openReview.collectAsStateWithLifecycle()
     val discover by viewModel.discover.collectAsStateWithLifecycle()
     val seedCatalog by viewModel.seedCatalog.collectAsStateWithLifecycle()
@@ -425,7 +428,8 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                     },
                     onDraftChange = { viewModel.updateDraft(openSession.id, it) },
                     voiceState = voiceState,
-                    asrKeyAvailable = AsrKeys.resolve(settings) != null,
+                    voiceInputEnabled = voiceInputEnabled,
+                    voiceInputSource = voiceInputSource,
                     onStartVoice = { viewModel.startVoiceRecording(openSession.id) },
                     onStopVoice = { viewModel.stopVoiceRecording() },
                     onCancelVoice = { viewModel.cancelVoiceRecording() },
@@ -559,6 +563,9 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                     onEnrollSource = { sourceId -> viewModel.addReviewItem(sourceId) },
                                     onRemoveItem = { itemId -> viewModel.removeReviewItem(itemId) },
                                     onSetSuspended = { itemId, suspended -> viewModel.setReviewSuspended(itemId, suspended) },
+                                    testMode = reviewTestMode,
+                                    onForceAllDue = { viewModel.forceAllReviewsDue() },
+                                    onForceDue = { itemId -> viewModel.forceReviewDue(itemId) },
                                     onSnooze = { itemId, minutes -> viewModel.snoozeReviewItem(itemId, minutes) },
                                     onRemindTomorrow = { itemId -> viewModel.remindReviewTomorrow(itemId) },
                                     onSaveOverride = { itemId, override -> viewModel.setReviewOverride(itemId, override) },
@@ -602,6 +609,15 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                         viewModel.notifyUser("学习阶段与方向已更新")
                                     },
                                     onOpenMenu = { scope.launch { drawerState.open() } },
+                                    localAsrState = localAsrState,
+                                    voiceInputEnabled = voiceInputEnabled,
+                                    voiceInputSource = voiceInputSource,
+                                    onSetVoiceInputEnabled = { enabled -> viewModel.setVoiceInputEnabled(enabled) },
+                                    onDownloadLocalModel = { viewModel.downloadLocalAsrModel() },
+                                    onCancelLocalModelDownload = { viewModel.cancelLocalAsrModelDownload() },
+                                    onDeleteLocalModel = { viewModel.deleteLocalAsrModel() },
+                                    reviewTestMode = reviewTestMode,
+                                    onReviewTestModeChange = { enabled -> viewModel.setReviewTestMode(enabled) },
                                 )
                             }
                         }

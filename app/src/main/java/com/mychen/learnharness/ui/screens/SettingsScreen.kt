@@ -79,11 +79,16 @@ import com.mychen.learnharness.ui.components.LearnDropdownMenu
 import com.mychen.learnharness.ui.components.LearnIconButton
 import com.mychen.learnharness.ui.components.LearnOutlinedButton
 import com.mychen.learnharness.ui.components.LearnRadioButton
+import com.mychen.learnharness.ui.components.LearnSwitch
+import com.mychen.learnharness.ui.components.LocalAsrSection
 import com.mychen.learnharness.ui.components.ProSection
 import com.mychen.learnharness.ui.components.ReviewPermissionsSection
 import com.mychen.learnharness.ui.components.ReviewSettingsEditor
+import com.mychen.learnharness.ui.components.VoiceInputSection
 import com.mychen.learnharness.ui.theme.LearnIcons
 import com.mychen.learnharness.ui.theme.LocalLearnColors
+import com.mychen.learnharness.voice.LocalAsrState
+import com.mychen.learnharness.voice.VoiceInputSource
 
 private const val UPSTREAM_URL = "https://github.com/amosblomqvist/learnharness"
 
@@ -126,6 +131,18 @@ fun SettingsScreen(
     onSaveLearningProfile: (LearningProfile) -> Unit = {},
     /** 打开隐藏菜单（根组件传入）；为 null 时不显示菜单按钮，兼容既有调用/测试。 */
     onOpenMenu: (() -> Unit)? = null,
+    /** 本地语音识别（SenseVoiceSmall）模型状态与操作；默认未安装，保持既有调用/测试兼容。 */
+    localAsrState: LocalAsrState = LocalAsrState.NotInstalled,
+    onDownloadLocalModel: () -> Unit = {},
+    onCancelLocalModelDownload: () -> Unit = {},
+    onDeleteLocalModel: () -> Unit = {},
+    /** 「语音输入」总开关与当前来源（设置主页；默认关闭/无来源以兼容既有调用）。 */
+    voiceInputEnabled: Boolean = false,
+    voiceInputSource: VoiceInputSource = VoiceInputSource.NONE,
+    onSetVoiceInputEnabled: (Boolean) -> Unit = {},
+    /** 复习测试模式（本机开关，默认关；仅用于测试加速入口）。 */
+    reviewTestMode: Boolean = false,
+    onReviewTestModeChange: (Boolean) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
@@ -525,7 +542,7 @@ fun SettingsScreen(
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                text = "应用内语音输入使用 DeepSeek 云端识别（非本地识别）：录音会上传到 DeepSeek 云端转写并按量计费；当前模型服务为 DeepSeek 时直接复用上方 API Key，其他服务商请在此单独填写。不配置时仍可使用系统输入法自带的语音输入。",
+                text = "自备 DeepSeek 语音识别 Key（可选付费）：在「设置」打开「语音输入」后，来源按 自备 Key → 理阶 Pro 语音 → 本地语音模型 的顺序选择；这里填写后优先级最高，录音会直接上传到 DeepSeek 云端转写并按量计费（本地模型不会被使用）。当前模型服务为 DeepSeek 时直接复用上方 API Key，其他服务商请在此单独填写；Pro 用户也可填写自己的 Key。不填写时 Pro 用户使用 Pro 语音，否则可用本地模型。不配置时可使用系统输入法自带的语音输入。",
                 style = MaterialTheme.typography.bodySmall,
                 color = colors.onSurfaceVariant,
             )
@@ -601,6 +618,15 @@ fun SettingsScreen(
 
             Spacer(Modifier.height(12.dp))
             ConnectionTestResultCard(state = connectionTest)
+
+            Spacer(Modifier.height(20.dp))
+            // ---------------- 本地语音识别（免费 · 离线；SenseVoiceSmall / sherpa-onnx） ----------------
+            LocalAsrSection(
+                state = localAsrState,
+                onDownload = onDownloadLocalModel,
+                onCancelDownload = onCancelLocalModelDownload,
+                onDelete = onDeleteLocalModel,
+            )
             } else {
                 TeacherPicker(
                     usingFreeTier = FreeTier.isFree(settings),
@@ -609,6 +635,17 @@ fun SettingsScreen(
                     onUseFree = onUseFree,
                     onUsePro = onUsePro,
                     onOpenAdvanced = { showAdvanced = true },
+                )
+            }
+
+            if (!showAdvanced) {
+                Spacer(Modifier.height(20.dp))
+                HorizontalDivider(color = colors.outlineVariant)
+                Spacer(Modifier.height(18.dp))
+                VoiceInputSection(
+                    enabled = voiceInputEnabled,
+                    source = voiceInputSource,
+                    onEnabledChange = onSetVoiceInputEnabled,
                 )
             }
 
@@ -721,6 +758,50 @@ fun SettingsScreen(
                 settings = reviewSettings,
                 onSave = { draft -> onSaveReviewSettings?.invoke(draft) ?: true },
             )
+            Spacer(Modifier.height(16.dp))
+            HorizontalDivider(color = colors.outlineVariant)
+            Spacer(Modifier.height(14.dp))
+            // ---------------- 复习测试模式（仅本机、仅用于测试） ----------------
+            Surface(
+                modifier = Modifier.fillMaxWidth().testTag("settings_review_test_section"),
+                shape = RoundedCornerShape(12.dp),
+                color = colors.surfaceContainerLow,
+                border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
+            ) {
+                Column(modifier = Modifier.padding(16.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "复习测试模式",
+                                style = MaterialTheme.typography.titleSmall,
+                                color = colors.onSurface,
+                            )
+                            Spacer(Modifier.height(2.dp))
+                            Text(
+                                text = "打开后复习页出现「测试：全部立即到期」和条目菜单「立即到期」。仅用于测试。",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        Spacer(Modifier.width(8.dp))
+                        LearnSwitch(
+                            checked = reviewTestMode,
+                            onCheckedChange = onReviewTestModeChange,
+                            modifier = Modifier.testTag("settings_review_test_mode"),
+                        )
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        text = "仅把到期日改为今天并清除 snooze，不改变稳定度/记忆历史；评分后仍按真实 FSRS 排期。仅本机生效、不参与云同步；关闭后测试入口隐藏。",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.onSurfaceVariant,
+                        modifier = Modifier.testTag("settings_review_test_note"),
+                    )
+                }
+            }
             Spacer(Modifier.height(20.dp))
             HorizontalDivider(color = colors.outlineVariant)
             Spacer(Modifier.height(16.dp))
@@ -830,16 +911,16 @@ fun SettingsScreen(
                     )
                     Spacer(Modifier.height(8.dp))
                     PrivacyBullet("API Key 保存在本机应用私有存储（SharedPreferences，未额外加密），不参与系统备份，不会发送给除你配置的模型服务之外的任何一方——除非你主动在「账号与同步」设置同步口令并解锁保险库后保存设置，此时 API Key 仅以 AES-256-GCM 密文上传到你的 Supabase 账号；同步口令与明文 Key 不会上传。")
-                    PrivacyBullet("应用只与你配置的模型服务地址（或默认「免费体验」的发布者代理转发服务）、你主动使用的 DeepSeek 云端语音、以及可选的 Supabase 账号服务通信。没有遥测、广告或自动更新；免费体验代理只保存加盐哈希后的限额计数，不保存对话内容。")
+                    PrivacyBullet("应用只与你配置的模型服务地址（或默认「免费体验」的发布者代理转发服务）、你主动使用的 DeepSeek 云端语音、你主动使用的理阶 Pro 模型/语音代理、你主动下载本地语音模型时的模型文件地址（hf-mirror / Hugging Face）、以及可选的 Supabase 账号服务通信。没有遥测、广告或自动更新；免费体验代理只保存加盐哈希后的限额计数，不保存对话内容。")
                     PrivacyBullet("会话、知识要点、出题/复习设置、复习队列与复习历史默认只保存在本机应用私有目录（其中通知权限、精确闹钟状态与“今天是否已提醒”标记仅存本机、不参与同步）；若你登录并同步，会话、知识要点、设置与复习数据会以明文保存到你的 Supabase 项目中（RLS 仅本人可读写；项目所有者可在控制台查看）。云端不保存登录密码、同步口令、派生密钥或明文 API Key。")
                     PrivacyBullet("不登录时全部功能仍在本机使用，不会创建账号绑定或触碰云同步元数据。退出登录保留本机数据；「清空本地数据」会解除本机账号绑定并清除登录状态、保险库本地信封与缓存，但不会删除云端数据（重新登录可恢复）。切换账号需确认并清理本机旧账号数据。")
                     PrivacyBullet("卸载应用或在下方「清空本地数据」会删除全部本机会话、要点、设置与 API Key。")
                     PrivacyBullet("为支持本地/局域网模型服务，自定义 Base URL 允许 http://。使用 http 时 API Key 与对话内容会以明文经过网络，请仅在可信网络中使用，并优先选择 https。")
                     PrivacyBullet("应用申请网络权限（INTERNET）、录音权限（RECORD_AUDIO，仅在你主动点击麦克风开始应用内语音时请求），以及仅用于复习提醒的通知权限（POST_NOTIFICATIONS）、开机/时间变更后重排提醒所需的 RECEIVE_BOOT_COMPLETED 与精确闹钟特殊权限（SCHEDULE_EXACT_ALARM，Android 12+）。通知与精确闹钟权限可拒绝，拒绝后只是不发送系统提醒，应用内复习不受影响；不含存储、相册、位置等其他权限，也不做文件/图片上传（导出的 .ics 仅写入应用缓存并经系统分享面板交给你选择的应用）。")
-                    PrivacyBullet("应用内语音使用 DeepSeek 云端识别：录音会先上传到 DeepSeek 云端转写（按量计费，受 DeepSeek 服务条款与隐私政策约束）；应用不把录音写入磁盘或日志、不保留音频，识别结果只写入输入框草稿、不会自动发送。不配置 DeepSeek 语音 Key 时不会录音，可继续使用系统输入法的语音输入（由输入法处理）。")
-                    PrivacyBullet("安卓版不提供应用内本地语音识别（无 SenseVoice 等本地模型）；系统输入法语音与 DeepSeek 云端语音均为可选方式，不会自动替代系统输入法。")
+                    PrivacyBullet("应用内语音识别仅在「设置 → 语音输入」总开关开启且存在可用来源时启用，来源按以下顺序选择：① 自备 DeepSeek 语音识别 Key：录音直连 DeepSeek 云端转写（按量计费，受 DeepSeek 服务条款与隐私政策约束）；② 理阶 Pro 语音：录音经发布者托管的 Pro 代理调用 DeepSeek 识别（单次最长 60 秒，计入 Pro 请求额度，发布者不保存音频）；③ 本地语音模型：在本机离线识别（免费、不需要 Key、录音不出设备、不上传）。开关关闭或没有可用来源时，输入栏不显示麦克风；也可继续使用系统输入法语音（由输入法处理，不会自动替代）。录音只在内存中暂存，应用不把录音写入磁盘或日志、不保留音频；识别结果只写入输入框草稿、不会自动发送。")
+                    PrivacyBullet("本地语音模型（SenseVoiceSmall，基于 sherpa-onnx）为可选下载：仅在你于「设置 → 高级设置」确认后下载，并保存在本机应用私有目录（约 229 MB）；下载时只访问模型文件地址（hf-mirror / Hugging Face），识别过程不联网。下载模型不会自动打开「语音输入」开关；删除本地模型即清理这些文件，删除后按上面的来源顺序回退云端或隐藏麦克风。")
                     PrivacyBullet("对话内容会发送给你配置的模型服务商，其数据处理方式受该服务商的隐私政策约束。使用免费体验时，内容会经发布者代理转发给智谱 GLM，适用智谱的条款与隐私政策；代理本身不保存对话内容。")
-                    PrivacyBullet("使用理阶 Pro 时，对话内容会经发布者托管的 Pro 代理转发给 DeepSeek（模型 deepseek-v4-pro），适用 DeepSeek 的条款与隐私政策；Pro 代理会记录每次请求的 token 用量（含输入、缓存命中、输出与推理 token）用于额度统计与计费核对，不保存对话正文。Pro 凭证只保存在本机应用私有存储，不进入设置云同步与 API Key 保险库。")
+                    PrivacyBullet("使用理阶 Pro 时，对话内容会经发布者托管的 Pro 代理转发给 DeepSeek（模型 deepseek-v4-pro），适用 DeepSeek 的条款与隐私政策；Pro 代理会记录每次请求的 token 用量（含输入、缓存命中、输出与推理 token）用于额度统计与计费核对，不保存对话正文。Pro 语音由同一 Pro 代理调用 DeepSeek 识别，音频不保存，单次最长 60 秒，计入 Pro 请求额度（以服务端规则为准）。Pro 凭证只保存在本机应用私有存储，不进入设置云同步与 API Key 保险库。")
                 }
             }
 
@@ -1217,6 +1298,16 @@ private fun LicensesDialog(onDismiss: () -> Unit) {
                     name = "CommonMark 0.13.0 及 GFM 扩展（表格、删除线）",
                     license = "BSD 2-Clause",
                     note = "Markwon 的 Markdown 解析依赖。",
+                )
+                LicenseItem(
+                    name = "sherpa-onnx 2.0.4（本地语音运行时，含 ONNX Runtime）",
+                    license = "Apache License 2.0（sherpa-onnx）；ONNX Runtime 为 MIT",
+                    note = "本地离线语音识别的原生库（仅随 AAR 打包，不内置语音模型）；ONNX Runtime 随 sherpa-onnx 的 AAR 分发。",
+                )
+                LicenseItem(
+                    name = "SenseVoiceSmall 模型（可选下载，不随 APK 分发）",
+                    license = "FunASR Model Open Source License Agreement v1.1",
+                    note = "来自 FunAudioLLM / SenseVoice 的语音识别模型（sherpa-onnx 转换版）；保留模型名称与来源，仅保存在本机应用私有目录，按需下载。",
                 )
                 LicenseItem(
                     name = "OkHttp 4.12.0 / Okio",

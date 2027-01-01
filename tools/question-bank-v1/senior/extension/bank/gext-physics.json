@@ -1,0 +1,3149 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "generatedAt": "2027-01-01",
+  "source": "理阶高中高考全科扩展题库（gext-1.0）",
+  "points": [
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-kinematics",
+      "topic": "运动的描述与匀变速直线运动",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-kinematics-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于质点和参考系，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "研究跳水运动员在空中完成翻转动作时，不能把运动员看成质点"
+            },
+            {
+              "id": "B",
+              "text": "研究地球绕太阳公转的周期时，不能把地球看成质点"
+            },
+            {
+              "id": "C",
+              "text": "参考系只能选择地面或相对于地面静止的物体"
+            },
+            {
+              "id": "D",
+              "text": "同一物体在不同参考系中的运动情况完全相同"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。质点是一种理想化模型，只有当物体的大小和形状对所研究问题的影响可以忽略时，才能把物体看成质点。研究跳水运动员的翻转动作时，身体各部分的动作差异不能忽略，不能把运动员看成质点，A 正确。研究地球绕太阳公转的周期时，地球直径远小于公转轨道半径，地球的大小和形状可以忽略，能看成质点，B 错误。参考系的选取是任意的，通常选地面是为了研究方便，C 错误。运动具有相对性，同一物体相对不同参考系的轨迹、位移和速度一般不同，D 错误。",
+          "tags": [
+            "质点",
+            "参考系",
+            "运动的描述"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-kinematics-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "一物体沿直线做匀加速运动，初速度大小为 $2.0\\ \\mathrm{m/s}$，加速度大小为 $2.0\\ \\mathrm{m/s^2}$，初速度方向与加速度方向相同。当物体通过的位移大小为 $15\\ \\mathrm{m}$ 时，所经历的时间为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$2.0\\ \\mathrm{s}$"
+            },
+            {
+              "id": "B",
+              "text": "$3.0\\ \\mathrm{s}$"
+            },
+            {
+              "id": "C",
+              "text": "$3.9\\ \\mathrm{s}$"
+            },
+            {
+              "id": "D",
+              "text": "$5.0\\ \\mathrm{s}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。物体做匀加速直线运动，初速度方向与加速度方向相同，取初速度方向为正方向，由位移公式 $x=v_0t+\\frac{1}{2}at^2$ 得 $15=2.0t+\\frac{1}{2}\\times2.0\\times t^2$，整理得 $t^2+2t-15=0$，解得 $t=3.0\\ \\mathrm{s}$ 或 $t=-5.0\\ \\mathrm{s}$（舍去），故 B 正确。C 项 $3.9\\ \\mathrm{s}$ 是忽略初速度、由 $\\frac{1}{2}at^2=15\\ \\mathrm{m}$ 得到 $t=\\sqrt{15}\\ \\mathrm{s}\\approx3.9\\ \\mathrm{s}$ 的错误结果；A 项 $2.0\\ \\mathrm{s}$ 代入后位移只有 $8.0\\ \\mathrm{m}$；D 项 $5.0\\ \\mathrm{s}$ 代入后位移为 $35\\ \\mathrm{m}$，均不符合题意。",
+          "tags": [
+            "匀变速直线运动",
+            "位移公式",
+            "一元二次方程"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-kinematics-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "汽车在平直公路上以 $v_0=20\\ \\mathrm{m/s}$ 的速度匀速行驶，将汽车视为质点。当汽车车头距前方静止障碍物 $x_0=30\\ \\mathrm{m}$ 时，司机发现障碍物，经过 $t_0=0.5\\ \\mathrm{s}$ 的反应时间后开始刹车，反应时间内汽车保持原速度匀速行驶。刹车过程可视为匀减速直线运动，加速度大小为 $a=5.0\\ \\mathrm{m/s^2}$。求：\n（1）反应时间内汽车行驶的距离；\n（2）从开始刹车到停止，汽车行驶的距离；\n（3）通过计算判断汽车能否在障碍物前停下。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）反应时间内汽车做匀速直线运动，行驶距离 $x_1=v_0t_0=20\\times0.5\\ \\mathrm{m}=10\\ \\mathrm{m}$。\n（2）刹车过程末速度为零，由速度—位移关系 $v_0^2=2ax_2$ 得刹车距离 $x_2=\\frac{v_0^2}{2a}=\\frac{20^2}{2\\times5.0}\\ \\mathrm{m}=40\\ \\mathrm{m}$。\n（3）从发现障碍物到汽车停下，总位移 $x=x_1+x_2=10\\ \\mathrm{m}+40\\ \\mathrm{m}=50\\ \\mathrm{m}$。因为 $50\\ \\mathrm{m}>x_0=30\\ \\mathrm{m}$，所以汽车不能在障碍物前停下，会与障碍物相撞。也可从刹车阶段判断：开始刹车时汽车车头距障碍物 $x_0-x_1=30\\ \\mathrm{m}-10\\ \\mathrm{m}=20\\ \\mathrm{m}$，而刹车距离为 $40\\ \\mathrm{m}>20\\ \\mathrm{m}$，故不能停下。\n评分要点：①正确写出反应时间内匀速运动并求出 $x_1=10\\ \\mathrm{m}$（2 分）；②正确选用 $v_0^2=2ax_2$（或先求刹车时间再算 $x_2=\\frac{1}{2}v_0t$ 等等价方法）求出 $x_2=40\\ \\mathrm{m}$（2 分）；③求出总位移 $50\\ \\mathrm{m}$ 并与 $30\\ \\mathrm{m}$ 比较（2 分）；④得出“不能停下”的结论并说明理由（2 分）。本题满分 8 分；只有结论而无计算过程的不得分；用“刹车距离 $40\\ \\mathrm{m}$ 与开始刹车时剩余距离 $20\\ \\mathrm{m}$ 比较”的等价表述同样给分。",
+          "explanation": "思路：汽车的运动分为反应时间内的匀速直线运动和刹车过程中的匀减速直线运动，两段位移之和为从发现障碍物到停下的总距离，再与障碍物距离比较。易错点：把反应时间内的位移漏掉，直接比较刹车距离与 $30\\ \\mathrm{m}$；把反应时间当成刹车时间的一部分；刹车距离公式中误用 $x=\\frac{v_0^2}{a}$ 而漏掉系数 2。本题中即使只比较刹车阶段，开始刹车时车头距障碍物也只剩 $20\\ \\mathrm{m}$，而刹车需要 $40\\ \\mathrm{m}$，因此不能停下。",
+          "tags": [
+            "匀变速直线运动",
+            "刹车问题",
+            "反应时间",
+            "安全行车"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-kinematics-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于速度、速度变化量和加速度，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "物体的速度变化越快，加速度越大"
+            },
+            {
+              "id": "B",
+              "text": "物体做匀减速直线运动时，加速度方向与速度方向相反"
+            },
+            {
+              "id": "C",
+              "text": "物体的加速度为零时，速度一定为零"
+            },
+            {
+              "id": "D",
+              "text": "物体的加速度逐渐减小，速度一定逐渐减小"
+            }
+          ],
+          "answer": [
+            "A",
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：AB。加速度是描述速度变化快慢的物理量，速度变化越快，加速度越大，A 正确；匀减速直线运动中速度减小，加速度方向与速度方向相反，B 正确。加速度为零时物体可能静止，也可能做匀速直线运动，速度不一定为零，C 错误。当加速度方向与速度方向相同时，物体做加速运动；加速度逐渐减小只表示速度增加得越来越慢，速度仍在增大，D 错误。",
+          "tags": [
+            "加速度",
+            "速度变化",
+            "匀减速运动",
+            "易错概念"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-kinematics-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "在平直公路上，甲车以 $v_1=10\\ \\mathrm{m/s}$ 的速度做匀速直线运动，乙车在甲车正前方 $x_0=16\\ \\mathrm{m}$ 处，从静止开始以 $a=2.0\\ \\mathrm{m/s^2}$ 的加速度与甲车同向做匀加速直线运动，两车均可视为质点。以乙车开始加速的时刻为计时起点，则甲车第一次追上乙车所用的时间及此时乙车的速度大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$8.0\\ \\mathrm{s}$，$16\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "B",
+              "text": "$5.0\\ \\mathrm{s}$，$10\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "C",
+              "text": "$2.0\\ \\mathrm{s}$，$4.0\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "D",
+              "text": "$2.0\\ \\mathrm{s}$，$8.0\\ \\mathrm{m/s}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。设经过时间 $t$ 甲车第一次追上乙车，此时两车位移满足 $v_1t=x_0+\\frac{1}{2}at^2$，即 $10t=16+t^2$，整理得 $t^2-10t+16=0$，解得 $t=2.0\\ \\mathrm{s}$ 或 $t=8.0\\ \\mathrm{s}$。$t=2.0\\ \\mathrm{s}$ 是甲车第一次追上乙车的时刻，此时乙车速度 $v=at=2.0\\times2.0\\ \\mathrm{m/s}=4.0\\ \\mathrm{m/s}$，C 正确。$t=8.0\\ \\mathrm{s}$ 时两车再次相遇，此时是甲车超越乙车后乙车追上甲车，不是甲车第一次追上乙车，A 错误。$t=5.0\\ \\mathrm{s}$ 时两车速度相等，均为 $10\\ \\mathrm{m/s}$，此时甲车已在乙车前方且两车间距离达到第一次相遇后的最大值，并非追上，B 错误。D 项时间正确，但此时乙车速度应为 $4.0\\ \\mathrm{m/s}$，不是 $8.0\\ \\mathrm{m/s}$，D 错误。",
+          "tags": [
+            "追及相遇",
+            "匀变速直线运动",
+            "临界条件",
+            "多解取舍"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-interactions",
+      "topic": "相互作用与共点力平衡",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-interactions-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "一轻质弹簧原长为 $10.0\\ \\mathrm{cm}$，上端固定，在弹性限度内，其下端悬挂重力大小为 $2.0\\ \\mathrm{N}$ 的钩码并保持静止时，弹簧长度变为 $12.0\\ \\mathrm{cm}$。则弹簧的劲度系数为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$50\\ \\mathrm{N/m}$"
+            },
+            {
+              "id": "B",
+              "text": "$20\\ \\mathrm{N/m}$"
+            },
+            {
+              "id": "C",
+              "text": "$100\\ \\mathrm{N/m}$"
+            },
+            {
+              "id": "D",
+              "text": "$200\\ \\mathrm{N/m}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。弹簧的形变量 $x=12.0\\ \\mathrm{cm}-10.0\\ \\mathrm{cm}=2.0\\ \\mathrm{cm}=0.020\\ \\mathrm{m}$。钩码静止时弹簧的拉力大小等于钩码重力 $F=2.0\\ \\mathrm{N}$，由胡克定律 $F=kx$ 得 $k=\\frac{F}{x}=\\frac{2.0}{0.020}\\ \\mathrm{N/m}=100\\ \\mathrm{N/m}$，C 正确。A 项把形变量误取为 $4.0\\ \\mathrm{cm}$，得 $50\\ \\mathrm{N/m}$；B 项把弹簧原长 $10.0\\ \\mathrm{cm}$ 当成形变量，得 $20\\ \\mathrm{N/m}$；D 项把形变量误取为 $1.0\\ \\mathrm{cm}$，得 $200\\ \\mathrm{N/m}$。",
+          "tags": [
+            "胡克定律",
+            "弹力",
+            "劲度系数"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-interactions-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "质量 $m=3.0\\ \\mathrm{kg}$ 的物块放在水平地面上，受到一个与水平方向成 $37^\\circ$ 角斜向上的拉力 $F=10\\ \\mathrm{N}$ 作用，沿水平地面做匀速直线运动。取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。则物块与地面间的动摩擦因数为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.25$"
+            },
+            {
+              "id": "B",
+              "text": "$0.27$"
+            },
+            {
+              "id": "C",
+              "text": "$0.42$"
+            },
+            {
+              "id": "D",
+              "text": "$0.33$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。物块做匀速直线运动，所受合力为零。对物块进行受力分析：竖直方向受重力 $mg=30\\ \\mathrm{N}$、支持力 $N$ 和拉力的竖直分力 $F\\sin37^\\circ=10\\times0.6\\ \\mathrm{N}=6.0\\ \\mathrm{N}$，有 $N+F\\sin37^\\circ=mg$，得 $N=30\\ \\mathrm{N}-6.0\\ \\mathrm{N}=24\\ \\mathrm{N}$；水平方向受拉力的水平分力 $F\\cos37^\\circ=8.0\\ \\mathrm{N}$ 和滑动摩擦力 $f$，有 $f=F\\cos37^\\circ=8.0\\ \\mathrm{N}$。由 $f=\\mu N$ 得 $\\mu=\\frac{f}{N}=\\frac{8.0}{24}=\\frac{1}{3}\\approx0.33$，D 正确。A 项把摩擦力误算为 $f=F\\sin37^\\circ=6.0\\ \\mathrm{N}$，得 $\\mu=0.25$；B 项漏掉拉力的竖直分力、误取 $N=mg=30\\ \\mathrm{N}$，得 $\\mu\\approx0.27$；C 项误取 $f=F=10\\ \\mathrm{N}$，得 $\\mu\\approx0.42$。",
+          "tags": [
+            "共点力平衡",
+            "滑动摩擦力",
+            "正交分解",
+            "动摩擦因数"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-interactions-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "用三段不可伸长的轻绳在同一竖直平面内将一重物悬挂起来，结点为 O，轻绳质量及结点 O 的质量均不计。轻绳 OA 水平，连接结点 O 与左侧竖直墙壁；轻绳 OB 连接结点 O 与右上方天花板，OB 与竖直方向的夹角为 $37^\\circ$；轻绳 OC 竖直悬挂质量 $m=2.0\\ \\mathrm{kg}$ 的重物。系统处于静止状态，取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：\n（1）轻绳 OC 的拉力大小；\n（2）轻绳 OB 的拉力大小；\n（3）轻绳 OA 的拉力大小。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）对重物受力分析，重物受重力 $mg$ 和轻绳 OC 竖直向上的拉力 $T_{OC}$，由平衡条件得 $T_{OC}=mg=2.0\\times10\\ \\mathrm{N}=20\\ \\mathrm{N}$。\n（2）以结点 O 为研究对象，O 点受轻绳 OA 水平向左的拉力 $T_{OA}$、轻绳 OB 沿右上方（与竖直方向成 $37^\\circ$）的拉力 $T_{OB}$、轻绳 OC 竖直向下的拉力 $T_{OC}=20\\ \\mathrm{N}$。建立水平—竖直坐标系，竖直方向：$T_{OB}\\cos37^\\circ=T_{OC}$，得 $T_{OB}=\\frac{20}{0.8}\\ \\mathrm{N}=25\\ \\mathrm{N}$。\n（3）水平方向：$T_{OA}=T_{OB}\\sin37^\\circ=25\\times0.6\\ \\mathrm{N}=15\\ \\mathrm{N}$。\n评分要点：①对重物或结点正确判断 OC 绳拉力 $T_{OC}=mg=20\\ \\mathrm{N}$（2 分）；②选结点 O 为研究对象并正确分析三力方向，竖直方向列 $T_{OB}\\cos37^\\circ=T_{OC}$（2 分）；③求出 $T_{OB}=25\\ \\mathrm{N}$（2 分）；④水平方向列 $T_{OA}=T_{OB}\\sin37^\\circ$ 并求出 $T_{OA}=15\\ \\mathrm{N}$（2 分）。本题满分 8 分；若用力的合成（如 $T_{OA}=mg\\tan37^\\circ$、$T_{OB}=\\frac{mg}{\\cos37^\\circ}$）或其他等价方法得出正确结果，同样给分；只写数值不写依据的酌情扣分。",
+          "explanation": "思路：先对重物求 OC 绳拉力，再以结点 O 为研究对象，把 OB 绳拉力沿水平和竖直方向分解，利用两个方向的平衡方程求解。易错点：把 OB 与竖直方向的夹角误当成与水平方向的夹角，导致正弦、余弦用反；忘记 OC 绳对结点的拉力等于重物重力；只分解 OB 绳拉力却漏掉 OA 绳的水平拉力。",
+          "tags": [
+            "共点力平衡",
+            "轻绳模型",
+            "正交分解",
+            "隔离法"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-interactions-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于摩擦力，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "滑动摩擦力的方向一定与物体相对运动的方向相反"
+            },
+            {
+              "id": "B",
+              "text": "静止的物体一定不受滑动摩擦力"
+            },
+            {
+              "id": "C",
+              "text": "静摩擦力的大小可以在一定范围内变化，最大静摩擦力是它的最大值"
+            },
+            {
+              "id": "D",
+              "text": "动摩擦因数一定时，滑动摩擦力的大小与接触面间的正压力成正比"
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：ACD。滑动摩擦力的方向总是与物体相对运动的方向相反，A 正确；静止的物体也可能受到滑动摩擦力，例如物块在静止的长木板上滑动时，木板静止但受到物块施加的滑动摩擦力，B 错误；静摩擦力的大小由物体的运动状态和所受其他力决定，在零与最大静摩擦力之间变化，C 正确；由 $f=\\mu N$ 可知，动摩擦因数一定时，滑动摩擦力与正压力成正比，D 正确。",
+          "tags": [
+            "摩擦力",
+            "静摩擦力",
+            "滑动摩擦力",
+            "易错概念"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-interactions-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "将质量 $m=2.0\\ \\mathrm{kg}$ 的物块放在倾角 $\\theta=37^\\circ$ 的固定斜面上，物块与斜面间的动摩擦因数 $\\mu=0.50$，最大静摩擦力等于滑动摩擦力。现对物块施加一个沿斜面向上的推力 $F$，使物块保持静止。取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。则推力 $F$ 的大小应满足（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$4.0\\ \\mathrm{N}\\le F\\le 20\\ \\mathrm{N}$"
+            },
+            {
+              "id": "B",
+              "text": "$4.0\\ \\mathrm{N}\\le F\\le 12\\ \\mathrm{N}$"
+            },
+            {
+              "id": "C",
+              "text": "$12\\ \\mathrm{N}\\le F\\le 20\\ \\mathrm{N}$"
+            },
+            {
+              "id": "D",
+              "text": "$F\\ge4.0\\ \\mathrm{N}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。物块在斜面上受重力、支持力、推力和静摩擦力作用。重力沿斜面向下的分力 $mg\\sin37^\\circ=2.0\\times10\\times0.6\\ \\mathrm{N}=12\\ \\mathrm{N}$，垂直斜面的分力 $mg\\cos37^\\circ=16\\ \\mathrm{N}$，最大静摩擦力 $f_{\\max}=\\mu mg\\cos37^\\circ=0.50\\times16\\ \\mathrm{N}=8.0\\ \\mathrm{N}$。当 $F$ 较小、物块有沿斜面下滑趋势时，静摩擦力沿斜面向上，由平衡条件 $F+f_{\\max}=mg\\sin37^\\circ$ 得 $F_{\\min}=12\\ \\mathrm{N}-8.0\\ \\mathrm{N}=4.0\\ \\mathrm{N}$；当 $F$ 较大、物块有沿斜面上滑趋势时，静摩擦力沿斜面向下，由 $F_{\\max}=mg\\sin37^\\circ+f_{\\max}$ 得 $F_{\\max}=20\\ \\mathrm{N}$。因此 $4.0\\ \\mathrm{N}\\le F\\le20\\ \\mathrm{N}$，A 正确。B 项只考虑了静摩擦力沿斜面向上的一种临界情况，漏掉了推力过大时静摩擦力反向的情形；C 项认为推力至少要等于重力沿斜面的分力 $12\\ \\mathrm{N}$，忽略了静摩擦力可以沿斜面向上帮助支持物块；D 项只给出下界，没有考虑推力过大时物块会上滑。",
+          "tags": [
+            "共点力平衡",
+            "静摩擦力",
+            "临界状态",
+            "斜面模型"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-newton-laws",
+      "topic": "牛顿运动定律及其应用",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-newton-laws-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于惯性，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "物体运动得越快，惯性越大"
+            },
+            {
+              "id": "B",
+              "text": "物体的质量越大，惯性越大"
+            },
+            {
+              "id": "C",
+              "text": "物体只有不受力时才有惯性"
+            },
+            {
+              "id": "D",
+              "text": "物体由静止变为运动后，惯性增大"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。惯性是物体保持原来运动状态的性质，是物体的固有属性，一切物体在任何情况下都有惯性，其大小只由质量决定，与物体是否受力、是否运动以及速度大小均无关。质量越大，惯性越大，B 正确；A、D 把惯性与速度或运动状态的变化联系起来，错误；C 否认了惯性的普遍性，错误。",
+          "tags": [
+            "惯性",
+            "牛顿第一定律",
+            "质量"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-newton-laws-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "质量 $m=2.0\\ \\mathrm{kg}$ 的物块放在水平地面上，物块与地面间的动摩擦因数 $\\mu=0.20$。现用一水平向右的恒力 $F$ 拉物块，使物块由静止开始做匀加速直线运动，测得 $2.0\\ \\mathrm{s}$ 内通过的位移为 $4.0\\ \\mathrm{m}$。取 $g=10\\ \\mathrm{m/s^2}$，最大静摩擦力等于滑动摩擦力。则 $F$ 的大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$8.0\\ \\mathrm{N}$"
+            },
+            {
+              "id": "B",
+              "text": "$4.0\\ \\mathrm{N}$"
+            },
+            {
+              "id": "C",
+              "text": "$6.0\\ \\mathrm{N}$"
+            },
+            {
+              "id": "D",
+              "text": "$12.0\\ \\mathrm{N}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。由匀变速直线运动位移公式 $x=\\frac{1}{2}at^2$ 得物块的加速度 $a=\\frac{2x}{t^2}=\\frac{2\\times4.0}{2.0^2}\\ \\mathrm{m/s^2}=2.0\\ \\mathrm{m/s^2}$。物块受到的滑动摩擦力 $f=\\mu mg=0.20\\times2.0\\times10\\ \\mathrm{N}=4.0\\ \\mathrm{N}$。由牛顿第二定律 $F-f=ma$ 得 $F=f+ma=4.0\\ \\mathrm{N}+2.0\\times2.0\\ \\mathrm{N}=8.0\\ \\mathrm{N}$，A 正确。B 项只算出滑动摩擦力 $4.0\\ \\mathrm{N}$，漏掉了提供加速度所需的合力；C 项把加速度误算为 $1.0\\ \\mathrm{m/s^2}$（位移公式漏掉系数 $\\frac{1}{2}$），得到 $F=2.0\\ \\mathrm{N}+4.0\\ \\mathrm{N}=6.0\\ \\mathrm{N}$；D 项把位移 $4.0\\ \\mathrm{m}$ 的数值直接当成加速度，得到 $F=8.0\\ \\mathrm{N}+4.0\\ \\mathrm{N}=12.0\\ \\mathrm{N}$。",
+          "tags": [
+            "牛顿第二定律",
+            "滑动摩擦力",
+            "匀变速直线运动",
+            "动力学两类问题"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-newton-laws-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "质量 $m=2.0\\ \\mathrm{kg}$ 的物块从倾角 $\\theta=37^\\circ$ 的固定斜面顶端由静止开始下滑，斜面足够长，物块可视为质点。物块与斜面间的动摩擦因数 $\\mu=0.25$。取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：\n（1）物块下滑时的加速度大小；\n（2）物块下滑 $2.0\\ \\mathrm{s}$ 时的速度大小和 $2.0\\ \\mathrm{s}$ 内下滑的距离；\n（3）若 $2.0\\ \\mathrm{s}$ 末后斜面变为光滑，求此后物块下滑的加速度大小。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）物块沿斜面下滑时受重力、支持力和沿斜面向上的滑动摩擦力。沿斜面方向，由牛顿第二定律 $mg\\sin37^\\circ-\\mu mg\\cos37^\\circ=ma$，得 $a=g(\\sin37^\\circ-\\mu\\cos37^\\circ)=10\\times(0.6-0.25\\times0.8)\\ \\mathrm{m/s^2}=4.0\\ \\mathrm{m/s^2}$，方向沿斜面向下。\n（2）由匀加速直线运动公式，$v=at=4.0\\times2.0\\ \\mathrm{m/s}=8.0\\ \\mathrm{m/s}$，方向沿斜面向下；$x=\\frac{1}{2}at^2=\\frac{1}{2}\\times4.0\\times2.0^2\\ \\mathrm{m}=8.0\\ \\mathrm{m}$。\n（3）$2.0\\ \\mathrm{s}$ 末后斜面光滑，摩擦力消失，物块只受重力和支持力，沿斜面方向的合力为 $mg\\sin37^\\circ$。由牛顿第二定律 $mg\\sin37^\\circ=ma'$，得 $a'=g\\sin37^\\circ=10\\times0.6\\ \\mathrm{m/s^2}=6.0\\ \\mathrm{m/s^2}$，方向沿斜面向下。\n评分要点：①正确受力分析并沿斜面方向列 $mg\\sin37^\\circ-\\mu mg\\cos37^\\circ=ma$（或先求合力再求加速度）（2 分）；②求出 $a=4.0\\ \\mathrm{m/s^2}$（2 分）；③求出 $v=8.0\\ \\mathrm{m/s}$、$x=8.0\\ \\mathrm{m}$（各 1 分，共 2 分）；④斜面光滑后正确判断摩擦力消失，求出 $a'=6.0\\ \\mathrm{m/s^2}$（2 分）。本题满分 8 分；加速度均沿斜面向下，漏写方向的酌情扣分；第（3）问若仍沿用动摩擦因数计算不得分。",
+          "explanation": "思路：先对物块进行受力分析，把重力沿斜面和垂直斜面方向分解，由牛顿第二定律求加速度，再结合运动学公式求速度和位移；末态斜面变光滑后要重新进行受力分析，不能用原来的加速度。易错点：把支持力写成 $mg$；漏掉摩擦力或把摩擦力方向画成沿斜面向下；误用 $a=g\\sin37^\\circ$ 而忽略摩擦；斜面变光滑后仍减去 $\\mu mg\\cos37^\\circ$。",
+          "tags": [
+            "牛顿第二定律",
+            "斜面模型",
+            "滑动摩擦力",
+            "匀变速直线运动"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-newton-laws-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于牛顿运动定律，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "作用力与反作用力大小相等、方向相反，作用在同一个物体上"
+            },
+            {
+              "id": "B",
+              "text": "物体处于超重状态时，其对支持物的压力（或对悬挂物的拉力）大于其自身重力"
+            },
+            {
+              "id": "C",
+              "text": "物体所受合外力的方向与加速度的方向始终相同"
+            },
+            {
+              "id": "D",
+              "text": "物体的速度为零时，所受合外力一定为零"
+            }
+          ],
+          "answer": [
+            "B",
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：BC。作用力与反作用力大小相等、方向相反，作用在两个相互作用的物体上，而不是同一个物体上，A 错误；物体处于超重状态时，其对支持物的压力（或对悬挂物的拉力）大于其自身重力，B 正确；由牛顿第二定律 $F=ma$ 可知，加速度方向与合外力方向始终相同，C 正确；速度为零时合外力不一定为零，例如竖直上抛的物体到达最高点时速度为零，但仍受重力作用，合外力不为零，D 错误。",
+          "tags": [
+            "牛顿第三定律",
+            "超重与失重",
+            "牛顿第二定律",
+            "易错概念"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-newton-laws-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "水平传送带沿水平向右方向以 $v=4.0\\ \\mathrm{m/s}$ 的速度匀速运行，传送带左右两端间的距离 $L=12\\ \\mathrm{m}$。将质量 $m=1.0\\ \\mathrm{kg}$ 的物块（可视为质点）无初速度地轻放在传送带左端，物块与传送带间的动摩擦因数 $\\mu=0.20$，最大静摩擦力等于滑动摩擦力。取 $g=10\\ \\mathrm{m/s^2}$。物块从放上传送带到离开传送带所用的时间为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$2.0\\ \\mathrm{s}$"
+            },
+            {
+              "id": "B",
+              "text": "$3.0\\ \\mathrm{s}$"
+            },
+            {
+              "id": "C",
+              "text": "$3.5\\ \\mathrm{s}$"
+            },
+            {
+              "id": "D",
+              "text": "$4.0\\ \\mathrm{s}$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。物块轻放在传送带上后，相对传送带向左滑动，受到向右的滑动摩擦力，加速度 $a=\\frac{\\mu mg}{m}=\\mu g=0.20\\times10\\ \\mathrm{m/s^2}=2.0\\ \\mathrm{m/s^2}$。物块加速到与传送带速度相同所需时间 $t_1=\\frac{v}{a}=\\frac{4.0}{2.0}\\ \\mathrm{s}=2.0\\ \\mathrm{s}$，此过程位移 $x_1=\\frac{1}{2}at_1^2=\\frac{1}{2}\\times2.0\\times2.0^2\\ \\mathrm{m}=4.0\\ \\mathrm{m}$。因为 $x_1=4.0\\ \\mathrm{m}<L=12\\ \\mathrm{m}$，物块在到达右端前已与传送带共速，之后随传送带做匀速直线运动。剩余位移 $x_2=L-x_1=8.0\\ \\mathrm{m}$，所用时间 $t_2=\\frac{x_2}{v}=\\frac{8.0}{4.0}\\ \\mathrm{s}=2.0\\ \\mathrm{s}$，总时间 $t=t_1+t_2=4.0\\ \\mathrm{s}$，D 正确。A 项只计算了加速阶段的时间；B 项误认为物块全程以 $4.0\\ \\mathrm{m/s}$ 匀速运动；C 项误认为物块全程以 $2.0\\ \\mathrm{m/s^2}$ 匀加速，由 $L=\\frac{1}{2}at^2$ 得 $t=\\sqrt{12}\\ \\mathrm{s}\\approx3.5\\ \\mathrm{s}$，没有考虑速度不能超过传送带速度。",
+          "tags": [
+            "牛顿第二定律",
+            "传送带模型",
+            "摩擦力",
+            "多阶段运动"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-projectile",
+      "topic": "曲线运动与抛体运动",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-projectile-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于曲线运动，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "物体做曲线运动时，所受合外力一定为零"
+            },
+            {
+              "id": "B",
+              "text": "物体做曲线运动时，速度的大小一定发生变化"
+            },
+            {
+              "id": "C",
+              "text": "两个直线运动的合运动一定是直线运动"
+            },
+            {
+              "id": "D",
+              "text": "物体做曲线运动时，速度方向一定沿轨迹在该点的切线方向"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。做曲线运动的物体，速度方向沿轨迹在该点的切线方向，且速度方向时刻改变，因此曲线运动一定是变速运动，D 正确。物体做曲线运动的条件是所受合外力不为零，且合外力（或加速度）方向与速度方向不在同一直线上，A 错误；曲线运动中速度方向一定改变，但速度大小不一定改变，例如匀速圆周运动的速度大小保持不变，B 错误；两个直线运动的合运动可能是直线运动，也可能是曲线运动，例如水平方向的匀速直线运动与竖直方向的自由落体运动合成后是平抛运动，C 错误。",
+          "tags": [
+            "曲线运动",
+            "运动的合成与分解",
+            "速度方向"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-projectile-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "将一小球从某点水平抛出，初速度大小为 $v_0=10\\ \\mathrm{m/s}$，不计空气阻力，取 $g=10\\ \\mathrm{m/s^2}$。当小球速度方向与水平方向成 $45^\\circ$ 角时，小球距抛出点的水平位移大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$5.0\\ \\mathrm{m}$"
+            },
+            {
+              "id": "B",
+              "text": "$11.2\\ \\mathrm{m}$"
+            },
+            {
+              "id": "C",
+              "text": "$10\\ \\mathrm{m}$"
+            },
+            {
+              "id": "D",
+              "text": "$15\\ \\mathrm{m}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。平抛运动可分解为水平方向的匀速直线运动和竖直方向的自由落体运动。设速度方向与水平方向成 $45^\\circ$ 角时运动时间为 $t$，则水平分速度 $v_x=v_0=10\\ \\mathrm{m/s}$，竖直分速度 $v_y=gt$。由 $\\tan45^\\circ=\\frac{v_y}{v_x}$ 得 $gt=v_0$，所以 $t=\\frac{v_0}{g}=\\frac{10}{10}\\ \\mathrm{s}=1.0\\ \\mathrm{s}$。水平位移 $x=v_0t=10\\times1.0\\ \\mathrm{m}=10\\ \\mathrm{m}$，C 正确。A 项 $5.0\\ \\mathrm{m}$ 是此时小球的竖直下落高度（$\\frac{1}{2}gt^2=5.0\\ \\mathrm{m}$），不是水平位移；B 项 $11.2\\ \\mathrm{m}$ 是此时小球到抛出点的位移大小 $\\sqrt{x^2+y^2}=\\sqrt{10^2+5^2}\\ \\mathrm{m}\\approx11.2\\ \\mathrm{m}$，不是水平位移；D 项把水平位移与竖直高度直接相加得到 $15\\ \\mathrm{m}$。",
+          "tags": [
+            "平抛运动",
+            "速度分解",
+            "运动独立性",
+            "三角函数"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-projectile-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "一条河两岸平行，河宽 $d=60\\ \\mathrm{m}$，河水流速大小 $v_1=3.0\\ \\mathrm{m/s}$，方向沿河岸向下游；小船在静水中的速度大小 $v_2=5.0\\ \\mathrm{m/s}$，小船可视为质点，忽略水的阻力。求：\n（1）小船渡河的最短时间，以及此时到达对岸的位置相对出发点沿水流方向偏移的距离；\n（2）小船渡河的最短位移，以及此时的渡河时间。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）当船头始终垂直于河岸时，小船渡河时间最短。最短时间 $t_{\\min}=\\frac{d}{v_2}=\\frac{60}{5.0}\\ \\mathrm{s}=12\\ \\mathrm{s}$。此过程中小船沿水流方向随水漂移，偏移距离 $x=v_1t_{\\min}=3.0\\times12\\ \\mathrm{m}=36\\ \\mathrm{m}$，即到达对岸时位于出发点下游 $36\\ \\mathrm{m}$ 处。\n（2）因为 $v_2>v_1$，小船可以调整船头方向，使合速度方向垂直于河岸，此时渡河位移最短，等于河宽 $d=60\\ \\mathrm{m}$。设船头斜向上游与河岸的夹角为 $\\theta$，则 $v_2\\cos\\theta=v_1$，即 $\\cos\\theta=\\frac{3.0}{5.0}=0.6$，$\\theta=53^\\circ$。合速度大小 $v=\\sqrt{v_2^2-v_1^2}=\\sqrt{5.0^2-3.0^2}\\ \\mathrm{m/s}=4.0\\ \\mathrm{m/s}$，渡河时间 $t=\\frac{d}{v}=\\frac{60}{4.0}\\ \\mathrm{s}=15\\ \\mathrm{s}$。\n评分要点：①指出最短时间对应船头垂直河岸，求出 $t_{\\min}=12\\ \\mathrm{s}$（2 分）；②求出沿水流方向偏移 $36\\ \\mathrm{m}$ 并说明偏移方向（2 分）；③判断 $v_2>v_1$ 时最短位移等于河宽 $60\\ \\mathrm{m}$，并求出合速度 $4.0\\ \\mathrm{m/s}$（2 分）；④求出最短位移对应的时间 $15\\ \\mathrm{s}$（2 分）。本题满分 8 分；第（2）问若误用 $t=d/v_2$ 不得分；正确说明船头斜向上游与河岸成 $53^\\circ$ 角的等价表述同样给分。",
+          "explanation": "思路：小船的实际运动是船在静水中的运动与随水漂移的合运动。渡河时间由垂直河岸方向的分速度决定，船头垂直河岸时该分速度最大、时间最短；最短位移问题要比较船速与水速，当船速大于水速时可以合速度垂直河岸渡河。易错点：误认为最短时间对应到达正对岸；求最短时间时把水流速度叠加到渡河时间上；在 $v_2>v_1$ 时仍套用最短位移公式；把船头与河岸的夹角和合速度与河岸的夹角混淆。",
+          "tags": [
+            "运动的合成与分解",
+            "小船渡河",
+            "最短时间",
+            "最短位移"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-projectile-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）在忽略空气阻力的条件下，关于平抛运动和斜抛运动，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "平抛运动的速度大小随时间均匀增大"
+            },
+            {
+              "id": "B",
+              "text": "平抛运动可以分解为水平方向的匀速直线运动和竖直方向的自由落体运动"
+            },
+            {
+              "id": "C",
+              "text": "平抛运动在空中运动的时间只由抛出点的高度决定"
+            },
+            {
+              "id": "D",
+              "text": "斜抛运动（初速度方向斜向上）的加速度恒为重力加速度 $g$，方向竖直向下"
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：BCD。平抛运动只受重力，水平方向不受力，做匀速直线运动；竖直方向初速度为零、只受重力，做自由落体运动，B 正确。由 $h=\\frac{1}{2}gt^2$ 得 $t=\\sqrt{\\frac{2h}{g}}$，平抛运动的时间只由抛出点高度决定，与初速度大小无关，C 正确。斜抛运动只受重力作用，加速度恒为重力加速度 $g$，方向竖直向下，D 正确。平抛运动的速度大小 $v=\\sqrt{v_0^2+g^2t^2}$ 随时间不是均匀增大的，均匀增大的是竖直分速度 $gt$，A 错误。",
+          "tags": [
+            "平抛运动",
+            "斜抛运动",
+            "运动的独立性",
+            "匀变速曲线运动"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-projectile-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "倾角 $\\theta=30^\\circ$ 的固定斜面足够长，斜面自左向右向下倾斜，顶端为 A 点。将一小球（可视为质点）从 A 点沿水平方向向右抛出，初速度大小 $v_0=10\\ \\mathrm{m/s}$，小球落在斜面上的 B 点。不计空气阻力，取 $g=10\\ \\mathrm{m/s^2}$，$\\sqrt{3}\\approx1.732$，结果保留三位有效数字。小球在空中运动的时间及 A、B 两点间的距离分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.577\\ \\mathrm{s}$，$6.67\\ \\mathrm{m}$"
+            },
+            {
+              "id": "B",
+              "text": "$1.15\\ \\mathrm{s}$，$13.3\\ \\mathrm{m}$"
+            },
+            {
+              "id": "C",
+              "text": "$1.15\\ \\mathrm{s}$，$6.67\\ \\mathrm{m}$"
+            },
+            {
+              "id": "D",
+              "text": "$1.15\\ \\mathrm{s}$，$11.5\\ \\mathrm{m}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。设小球在空中运动的时间为 $t$，水平位移 $x=v_0t$，竖直位移 $y=\\frac{1}{2}gt^2$。小球落在斜面上，其位移方向与水平方向的夹角等于斜面倾角 $30^\\circ$，故 $\\tan30^\\circ=\\frac{y}{x}=\\frac{\\frac{1}{2}gt^2}{v_0t}=\\frac{gt}{2v_0}$，解得 $t=\\frac{2v_0\\tan30^\\circ}{g}=\\frac{2\\times10\\times\\frac{\\sqrt{3}}{3}}{10}\\ \\mathrm{s}\\approx1.15\\ \\mathrm{s}$。此时 $x=v_0t\\approx11.5\\ \\mathrm{m}$，$y=\\frac{1}{2}gt^2\\approx6.67\\ \\mathrm{m}$，A、B 两点间的距离 $s=\\sqrt{x^2+y^2}=\\frac{x}{\\cos30^\\circ}\\approx13.3\\ \\mathrm{m}$，B 正确。A 项把竖直位移公式误写为 $y=gt^2$（漏掉 $\\frac{1}{2}$），由 $\\tan30^\\circ=\\frac{gt}{v_0}$ 得到 $t\\approx0.577\\ \\mathrm{s}$，再用 $s=\\frac{v_0t}{\\cos30^\\circ}$ 得到 $6.67\\ \\mathrm{m}$，时间和距离都错误；C 项时间正确，但把竖直高度 $6.67\\ \\mathrm{m}$ 当成 A、B 间距离；D 项时间正确，但把水平位移 $11.5\\ \\mathrm{m}$ 当成 A、B 间距离。",
+          "tags": [
+            "平抛运动",
+            "斜面模型",
+            "位移方向",
+            "运动的分解"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-circular-gravity",
+      "topic": "圆周运动与万有引力",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-circular-gravity-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "一质点做半径为 $r=0.50\\ \\mathrm{m}$ 的匀速圆周运动，线速度大小为 $v=2.0\\ \\mathrm{m/s}$。则其角速度大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$4.0\\ \\mathrm{rad/s}$"
+            },
+            {
+              "id": "B",
+              "text": "$1.0\\ \\mathrm{rad/s}$"
+            },
+            {
+              "id": "C",
+              "text": "$2.0\\ \\mathrm{rad/s}$"
+            },
+            {
+              "id": "D",
+              "text": "$0.25\\ \\mathrm{rad/s}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。由线速度与角速度的关系 $v=\\omega r$ 得 $\\omega=\\frac{v}{r}=\\frac{2.0}{0.50}\\ \\mathrm{rad/s}=4.0\\ \\mathrm{rad/s}$，A 正确。B 项把半径与线速度相乘，误得 $1.0\\ \\mathrm{rad/s}$；C 项直接取线速度的数值 $2.0$ 作为角速度；D 项把公式写反，用 $\\frac{r}{v}=0.25\\ \\mathrm{s}$ 当作角速度。",
+          "tags": [
+            "匀速圆周运动",
+            "线速度",
+            "角速度"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circular-gravity-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "长 $L=0.40\\ \\mathrm{m}$ 的轻绳一端固定，另一端系一质量 $m=1.0\\ \\mathrm{kg}$ 的小球，小球在竖直平面内做圆周运动，恰好能通过最高点。不计空气阻力，取 $g=10\\ \\mathrm{m/s^2}$，小球可视为质点。小球通过最高点时的速度大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$1.4\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "B",
+              "text": "$2.0\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "C",
+              "text": "$2.8\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "D",
+              "text": "$4.0\\ \\mathrm{m/s}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。小球恰好能通过最高点时，轻绳的拉力恰好为零，小球只受重力，重力提供向心力，有 $mg=m\\frac{v^2}{L}$，得 $v=\\sqrt{gL}=\\sqrt{10\\times0.40}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$，B 正确。A 项误取 $v=\\sqrt{\\frac{gL}{2}}$，得 $1.4\\ \\mathrm{m/s}$；C 项误用 $v=\\sqrt{2gL}$，得 $2.8\\ \\mathrm{m/s}$；D 项把结果误算为 $2\\sqrt{gL}$，得 $4.0\\ \\mathrm{m/s}$。",
+          "tags": [
+            "竖直面圆周运动",
+            "轻绳模型",
+            "临界条件",
+            "向心力"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circular-gravity-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "某卫星绕地球做匀速圆周运动，轨道半径为 $r$，周期为 $T$。已知引力常量为 $G$，地球可视为质量分布均匀的球体，卫星可视为质点。求：\n（1）地球的质量 $M$；\n（2）该卫星的线速度大小 $v$；\n（3）若另一颗卫星绕同一地球做匀速圆周运动，轨道半径为 $4r$，求它的运行周期。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）地球对卫星的万有引力提供卫星做匀速圆周运动的向心力，设卫星质量为 $m$，有 $G\\frac{Mm}{r^2}=m\\frac{4\\pi^2}{T^2}r$，解得地球质量 $M=\\frac{4\\pi^2r^3}{GT^2}$。\n（2）卫星的线速度大小 $v=\\frac{2\\pi r}{T}$。\n（3）设轨道半径为 $4r$ 的卫星周期为 $T'$，由 $G\\frac{Mm'}{(4r)^2}=m'\\frac{4\\pi^2}{T'^2}\\cdot4r$ 得 $T'=\\sqrt{\\frac{(4r)^3}{r^3}}T=8T$（也可由开普勒第三定律 $\\frac{r^3}{T^2}=\\frac{(4r)^3}{T'^2}$ 得到同样结果）。\n评分要点：①正确列出万有引力提供向心力的方程 $G\\frac{Mm}{r^2}=m\\frac{4\\pi^2}{T^2}r$（2 分）；②求出 $M=\\frac{4\\pi^2r^3}{GT^2}$（2 分）；③求出 $v=\\frac{2\\pi r}{T}$（1 分）；④对轨道半径为 $4r$ 的卫星正确列式或使用开普勒第三定律（2 分）；⑤求出 $T'=8T$（1 分）。本题满分 8 分；卫星质量 $m$ 在方程中消去，若结果中残留 $m$ 不得分。",
+          "explanation": "思路：把卫星作为研究对象，万有引力提供向心力；由 $G\\frac{Mm}{r^2}=m\\frac{4\\pi^2}{T^2}r$ 可求中心天体质量，由圆周运动线速度定义可求 $v$，再由开普勒第三定律或同一方程求周期比。易错点：把轨道半径与中心天体半径混淆；求中心天体质量时把卫星质量 $m$ 当成已知量保留在结果中；由 $T=2\\pi\\sqrt{\\frac{r^3}{GM}}$ 计算时把半径比 $4$ 误当成周期比。",
+          "tags": [
+            "万有引力定律",
+            "向心力",
+            "天体质量",
+            "开普勒第三定律"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circular-gravity-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于匀速圆周运动和人造地球卫星，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "做匀速圆周运动的物体，所受合外力一定指向圆心，且大小不变"
+            },
+            {
+              "id": "B",
+              "text": "做匀速圆周运动的物体，其线速度保持不变"
+            },
+            {
+              "id": "C",
+              "text": "地球同步卫星可以定点在地球表面任意一点的正上方"
+            },
+            {
+              "id": "D",
+              "text": "在圆轨道上运行的人造地球卫星，轨道半径越大，其线速度越小"
+            }
+          ],
+          "answer": [
+            "A",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：AD。做匀速圆周运动的物体，合外力提供向心力，方向始终指向圆心，大小 $F=m\\frac{v^2}{r}$ 保持不变，A 正确。线速度是矢量，匀速圆周运动中线速度大小不变，但方向时刻改变，所以线速度是变化的，B 错误。地球同步卫星的轨道平面必须与赤道平面重合，只能定点在赤道上空，不能定点在地球表面任意一点的正上方，C 错误。由 $G\\frac{Mm}{r^2}=m\\frac{v^2}{r}$ 得 $v=\\sqrt{\\frac{GM}{r}}$，轨道半径越大，线速度越小，D 正确。",
+          "tags": [
+            "匀速圆周运动",
+            "向心力",
+            "人造卫星",
+            "同步卫星"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circular-gravity-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "地球可视为质量分布均匀的球体，半径为 $R$，地球表面重力加速度大小为 $g$，引力常量为 $G$，忽略地球自转。某卫星在距地面高度为 $R$ 的圆轨道上绕地球做匀速圆周运动。下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "该卫星的线速度大小为 $\\sqrt{gR}$"
+            },
+            {
+              "id": "B",
+              "text": "该卫星的向心加速度大小为 $\\frac{g}{2}$"
+            },
+            {
+              "id": "C",
+              "text": "该卫星的运行周期为 $4\\pi\\sqrt{\\frac{2R}{g}}$"
+            },
+            {
+              "id": "D",
+              "text": "该卫星的角速度大小为 $\\sqrt{\\frac{g}{2R}}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。卫星在距地面高度为 $R$ 的圆轨道上运行，轨道半径 $r=R+R=2R$。由地球表面重力与万有引力的关系 $G\\frac{Mm_0}{R^2}=m_0g$ 得 $GM=gR^2$。卫星做匀速圆周运动，万有引力提供向心力：$G\\frac{Mm}{r^2}=m\\frac{v^2}{r}=ma=m\\omega^2r=m\\frac{4\\pi^2}{T^2}r$。线速度 $v=\\sqrt{\\frac{GM}{r}}=\\sqrt{\\frac{gR^2}{2R}}=\\sqrt{\\frac{gR}{2}}$，A 错误；向心加速度 $a=\\frac{GM}{r^2}=\\frac{gR^2}{4R^2}=\\frac{g}{4}$，B 错误；周期 $T=2\\pi\\sqrt{\\frac{r^3}{GM}}=2\\pi\\sqrt{\\frac{8R^3}{gR^2}}=4\\pi\\sqrt{\\frac{2R}{g}}$，C 正确；角速度 $\\omega=\\sqrt{\\frac{GM}{r^3}}=\\sqrt{\\frac{gR^2}{8R^3}}=\\sqrt{\\frac{g}{8R}}$，D 错误。",
+          "tags": [
+            "万有引力定律",
+            "卫星运行",
+            "重力加速度",
+            "周期与角速度"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-energy",
+      "topic": "功、动能定理与机械能守恒",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-energy-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "一物体在水平面上移动了 $x=2.0\\ \\mathrm{m}$，在此过程中受到一个大小 $F=10\\ \\mathrm{N}$ 的恒力作用，该力与位移方向成 $60^\\circ$ 角。则该力在这段位移上做的功为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$20\\ \\mathrm{J}$"
+            },
+            {
+              "id": "B",
+              "text": "$17.3\\ \\mathrm{J}$"
+            },
+            {
+              "id": "C",
+              "text": "$10\\ \\mathrm{J}$"
+            },
+            {
+              "id": "D",
+              "text": "$0\\ \\mathrm{J}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。恒力做功 $W=Fx\\cos\\alpha$，其中 $\\alpha$ 为力与位移方向的夹角。代入得 $W=10\\times2.0\\times\\cos60^\\circ\\ \\mathrm{J}=10\\times2.0\\times0.5\\ \\mathrm{J}=10\\ \\mathrm{J}$，C 正确。A 项漏掉 $\\cos60^\\circ$，直接用 $Fx=20\\ \\mathrm{J}$；B 项误用 $\\sin60^\\circ$，得到 $Fx\\sin60^\\circ\\approx17.3\\ \\mathrm{J}$；D 项把 $60^\\circ$ 误当成 $90^\\circ$，认为该力不做功。",
+          "tags": [
+            "功",
+            "恒力做功",
+            "力的夹角"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-energy-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "质量 $m=2.0\\ \\mathrm{kg}$ 的物块（可视为质点）从高 $h=5.0\\ \\mathrm{m}$ 的光滑斜面顶端由静止开始下滑，斜面底端与水平面平滑连接，不计空气阻力。物块滑上水平面后继续前进，在水平面上滑行 $x=10\\ \\mathrm{m}$ 后停下。取 $g=10\\ \\mathrm{m/s^2}$。则物块与水平面间的动摩擦因数为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.25$"
+            },
+            {
+              "id": "B",
+              "text": "$1.00$"
+            },
+            {
+              "id": "C",
+              "text": "$2.00$"
+            },
+            {
+              "id": "D",
+              "text": "$0.50$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。物块从斜面顶端滑下到在水平面上停下，斜面光滑，重力做功 $W_G=mgh$；水平面上滑动摩擦力做功 $W_f=-\\mu mgx$。由动能定理 $mgh-\\mu mgx=0$，得 $\\mu=\\frac{h}{x}=\\frac{5.0}{10}=0.50$，D 正确。A 项把重力势能少算一半，误列 $\\frac{1}{2}mgh=\\mu mgx$，得 $\\mu=0.25$；B 项误列 $mgh=\\frac{1}{2}\\mu mgx$（或计算时多乘 2），得 $\\mu=1.00$；C 项把 $h$ 与 $x$ 的关系写反，得 $\\mu=\\frac{x}{h}=2.00$。",
+          "tags": [
+            "动能定理",
+            "重力势能",
+            "摩擦力做功",
+            "多过程问题"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-energy-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "质量 $m=1.0\\ \\mathrm{kg}$ 的小物块（可视为质点）从高 $h=0.80\\ \\mathrm{m}$ 的光滑弧形轨道顶端由静止滑下，弧形轨道底端切线水平并与粗糙水平面平滑连接，不计空气阻力。物块滑上水平面后继续前进，在水平面上滑行 $x=2.0\\ \\mathrm{m}$ 后停下。取 $g=10\\ \\mathrm{m/s^2}$。求：\n（1）物块滑到弧形轨道底端时的速度大小；\n（2）物块在水平面上滑行时受到的滑动摩擦力大小；\n（3）物块在水平面上滑行 $1.0\\ \\mathrm{m}$ 时的速度大小（结果保留三位有效数字）。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）弧形轨道光滑，物块下滑过程中只有重力做功，机械能守恒（或由动能定理 $mgh=\\frac{1}{2}mv_1^2$），得 $v_1=\\sqrt{2gh}=\\sqrt{2\\times10\\times0.80}\\ \\mathrm{m/s}=4.0\\ \\mathrm{m/s}$。\n（2）物块在水平面上从速度 $v_1$ 滑行 $x=2.0\\ \\mathrm{m}$ 后停下，设滑动摩擦力大小为 $f$，由动能定理 $-fx=0-\\frac{1}{2}mv_1^2$，得 $f=\\frac{mv_1^2}{2x}=\\frac{1.0\\times4.0^2}{2\\times2.0}\\ \\mathrm{N}=4.0\\ \\mathrm{N}$。\n（3）物块在水平面上滑行 $x_1=1.0\\ \\mathrm{m}$ 的过程中，由动能定理 $-fx_1=\\frac{1}{2}mv_2^2-\\frac{1}{2}mv_1^2$，得 $\\frac{1}{2}mv_2^2=\\frac{1}{2}mv_1^2-fx_1=\\frac{1}{2}\\times1.0\\times4.0^2\\ \\mathrm{J}-4.0\\times1.0\\ \\mathrm{J}=8.0\\ \\mathrm{J}-4.0\\ \\mathrm{J}=4.0\\ \\mathrm{J}$，所以 $v_2=\\sqrt{\\frac{2\\times4.0}{1.0}}\\ \\mathrm{m/s}=2\\sqrt{2}\\ \\mathrm{m/s}\\approx2.83\\ \\mathrm{m/s}$。\n评分要点：①正确判断弧形轨道光滑、重力做功与路径无关，求出 $v_1=4.0\\ \\mathrm{m/s}$（2 分）；②对水平面滑行过程正确列动能定理并求出 $f=4.0\\ \\mathrm{N}$（3 分）；③对滑行 $1.0\\ \\mathrm{m}$ 的过程正确列动能定理（2 分）；④求出 $v_2\\approx2.83\\ \\mathrm{m/s}$（1 分）。本题满分 8 分；第（2）问若先求加速度 $a=4.0\\ \\mathrm{m/s^2}$ 再由 $f=ma$ 求摩擦力，方法正确同样给分；第（3）问若用运动学公式 $v_2^2=v_1^2-2ax_1$ 求得同样结果，同样给分。",
+          "explanation": "思路：弧形轨道光滑，物块下滑过程机械能守恒，可求底端速度；水平面上摩擦力做负功，用动能定理可求摩擦力大小和滑行一段距离后的速度。易错点：误认为物块在弧形轨道上也受摩擦力；把 $mgh$ 写成 $\\frac{1}{2}mgh$；在水平面上求摩擦力时漏掉动能定理中的负号或把初、末动能写反；第（3）问忘记摩擦力在 $1.0\\ \\mathrm{m}$ 内做的功。",
+          "tags": [
+            "动能定理",
+            "机械能守恒",
+            "摩擦力做功",
+            "多过程问题"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-energy-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于功、动能和机械能，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "滑动摩擦力对物体一定做负功"
+            },
+            {
+              "id": "B",
+              "text": "物体所受合外力为零时，其机械能一定守恒"
+            },
+            {
+              "id": "C",
+              "text": "重力做正功时，物体的重力势能一定减少"
+            },
+            {
+              "id": "D",
+              "text": "物体做匀速圆周运动时，合外力对物体做功为零，物体的动能保持不变"
+            }
+          ],
+          "answer": [
+            "C",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：CD。重力做功与路径无关，重力做正功时重力势能减少，C 正确。做匀速圆周运动的物体，合外力提供向心力，方向始终与速度方向垂直，合外力不做功，由动能定理可知动能保持不变，D 正确。滑动摩擦力阻碍的是物体间的相对运动，对单个物体可以做正功，例如物块轻放在匀速运动的传送带上时，滑动摩擦力对物块做正功，A 错误。合外力为零时物体做匀速直线运动或保持静止，但机械能不一定守恒，例如物体在粗糙斜面上匀速下滑时，合外力为零，动能不变而重力势能减少，机械能减少，B 错误。",
+          "tags": [
+            "功的正负",
+            "动能定理",
+            "机械能守恒",
+            "摩擦力做功"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-energy-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "质量 $m=0.50\\ \\mathrm{kg}$ 的小球（可视为质点）从光滑弧形轨道上某处由静止滑下，弧形轨道底端与竖直平面内半径为 $R=0.40\\ \\mathrm{m}$ 的光滑圆形轨道平滑连接，小球沿轨道内侧运动。不计空气阻力，取 $g=10\\ \\mathrm{m/s^2}$。要使小球能通过圆形轨道的最高点，小球释放点距圆形轨道最低点的高度 $h$ 至少为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$1.0\\ \\mathrm{m}$"
+            },
+            {
+              "id": "B",
+              "text": "$0.80\\ \\mathrm{m}$"
+            },
+            {
+              "id": "C",
+              "text": "$1.2\\ \\mathrm{m}$"
+            },
+            {
+              "id": "D",
+              "text": "$0.40\\ \\mathrm{m}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。小球沿圆轨道内侧运动，通过最高点时受重力 $mg$ 和轨道指向圆心的弹力 $N$，由牛顿第二定律 $mg+N=m\\frac{v^2}{R}$。能通过最高点的临界条件是 $N=0$，此时 $mg=m\\frac{v^2}{R}$，得最高点最小速度 $v=\\sqrt{gR}=\\sqrt{10\\times0.40}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$。小球从释放点到最高点的过程中，轨道光滑，只有重力做功，机械能守恒：$mgh=mg\\cdot2R+\\frac{1}{2}mv^2$。代入临界速度得 $h=2R+\\frac{v^2}{2g}=2\\times0.40\\ \\mathrm{m}+\\frac{4.0}{2\\times10}\\ \\mathrm{m}=0.80\\ \\mathrm{m}+0.20\\ \\mathrm{m}=1.0\\ \\mathrm{m}$，A 正确。B 项只算到最高点的高度 $2R=0.80\\ \\mathrm{m}$，误认为最高点速度可以为零；C 项误取最高点速度 $v=\\sqrt{2gR}$，得 $h=3R=1.2\\ \\mathrm{m}$；D 项只取了半径 $R$ 对应的势能高度。",
+          "tags": [
+            "机械能守恒",
+            "竖直面圆周运动",
+            "临界条件",
+            "动能定理"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-momentum",
+      "topic": "动量、冲量与动量守恒",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-momentum-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于动量和冲量，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "物体的动量越大，其惯性一定越大"
+            },
+            {
+              "id": "B",
+              "text": "物体速度发生变化时，其动量一定发生变化"
+            },
+            {
+              "id": "C",
+              "text": "物体所受合外力的冲量为零，其动量一定为零"
+            },
+            {
+              "id": "D",
+              "text": "物体所受合外力的冲量越大，其动量变化得越快"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。动量 $p=mv$ 是矢量，速度是矢量，速度发生变化（大小或方向改变）时，动量一定变化，B 正确。惯性大小只由质量决定，与动量大小无关，A 错误；合外力冲量为零时动量变化量为零，物体可保持静止或做匀速直线运动，动量不一定为零，C 错误；冲量是动量变化的原因，冲量越大表示动量变化量越大，而动量变化的快慢取决于合外力，不是冲量大小，D 错误。",
+          "tags": [
+            "动量",
+            "冲量",
+            "动量定理",
+            "矢量性"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-momentum-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "质量 $m=0.50\\ \\mathrm{kg}$ 的滑块沿光滑水平面向右运动，速度大小 $v_0=2.0\\ \\mathrm{m/s}$。某时刻起对滑块施加水平向左的恒力 $F=2.0\\ \\mathrm{N}$，作用时间 $t=2.0\\ \\mathrm{s}$ 后撤去。取向右为正方向，则撤去恒力时滑块的动量（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$3.0\\ \\mathrm{kg\\cdot m/s}$，方向向左"
+            },
+            {
+              "id": "B",
+              "text": "$3.0\\ \\mathrm{kg\\cdot m/s}$，方向向右"
+            },
+            {
+              "id": "C",
+              "text": "$5.0\\ \\mathrm{kg\\cdot m/s}$，方向向左"
+            },
+            {
+              "id": "D",
+              "text": "$1.0\\ \\mathrm{kg\\cdot m/s}$，方向向左"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。取向右为正方向，初动量 $p_0=mv_0=0.50\\times2.0\\ \\mathrm{kg\\cdot m/s}=1.0\\ \\mathrm{kg\\cdot m/s}$；恒力向左，其冲量 $I=-Ft=-2.0\\times2.0\\ \\mathrm{N\\cdot s}=-4.0\\ \\mathrm{N\\cdot s}$。由动量定理 $p-p_0=I$，得 $p=1.0+(-4.0)=-3.0\\ \\mathrm{kg\\cdot m/s}$，负号表示方向向左，大小为 $3.0\\ \\mathrm{kg\\cdot m/s}$，A 正确。B 项把冲量方向取成正方向（或把动量变化方向判断错），得到向右；C 项把初动量大小与冲量大小直接相加，得到 $5.0\\ \\mathrm{kg\\cdot m/s}$；D 项漏掉冲量，误认为动量不变。",
+          "tags": [
+            "动量定理",
+            "冲量",
+            "矢量运算",
+            "正方向"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-momentum-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "质量 $m=1.0\\ \\mathrm{kg}$ 的滑块（可视为质点）以 $v_0=4.0\\ \\mathrm{m/s}$ 的水平速度滑上静止在光滑水平面上的长木板。长木板质量 $M=3.0\\ \\mathrm{kg}$、足够长，滑块与木板间的滑动摩擦力大小恒为 $f=2.0\\ \\mathrm{N}$，最终滑块与木板相对静止。取滑块初速度方向为正方向，$g=10\\ \\mathrm{m/s^2}$。求：\n（1）滑块与木板相对静止时的共同速度大小 $v$；\n（2）从滑块滑上木板到相对静止的过程中，系统损失的机械能 $\\Delta E$；\n（3）该过程中滑块相对木板滑行的距离 $d$。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）滑块滑上木板后，系统在水平方向不受外力（竖直方向重力与支持力平衡），水平方向动量守恒。由 $mv_0=(m+M)v$，得 $v=\\frac{m}{m+M}v_0=\\frac{1.0}{1.0+3.0}\\times4.0\\ \\mathrm{m/s}=1.0\\ \\mathrm{m/s}$。\n（2）由能量关系，系统损失的机械能等于初、末动能之差：$\\Delta E=\\frac{1}{2}mv_0^2-\\frac{1}{2}(m+M)v^2=\\frac{1}{2}\\times1.0\\times4.0^2\\ \\mathrm{J}-\\frac{1}{2}\\times(1.0+3.0)\\times1.0^2\\ \\mathrm{J}=8.0\\ \\mathrm{J}-2.0\\ \\mathrm{J}=6.0\\ \\mathrm{J}$。\n（3）滑块相对木板滑动时，一对滑动摩擦力做功使系统机械能减少，产生的内能 $Q=fd$ 等于系统损失的机械能，即 $fd=\\Delta E$，得 $d=\\frac{\\Delta E}{f}=\\frac{6.0}{2.0}\\ \\mathrm{m}=3.0\\ \\mathrm{m}$。由于木板足够长，滑块未滑离木板，结果成立。\n评分要点：①正确判断水平方向动量守恒并求出共同速度 $v=1.0\\ \\mathrm{m/s}$（2 分）；②正确列能量关系并求出 $\\Delta E=6.0\\ \\mathrm{J}$（3 分）；③由 $Q=fd$ 与 $Q=\\Delta E$ 求出 $d=3.0\\ \\mathrm{m}$（3 分）。本题满分 8 分。若用牛顿第二定律和运动学公式分别求滑块、木板的加速度与位移后再求相对位移，方法正确、结果相同同样给分；只写公式未求出数值的，按对应步骤酌情给分。",
+          "explanation": "思路：滑块与木板组成的系统在水平方向动量守恒，可先求共同速度；系统损失的机械能由初、末动能之差求出；滑动摩擦力与相对位移的乘积等于系统产生的内能，也等于损失的机械能，由此求相对位移。易错点：误认为滑块和木板各自的动量守恒；求损失机械能时漏掉木板的末动能；把滑块相对地面的位移当作相对位移；忘记滑动摩擦力做功与相对位移对应。",
+          "tags": [
+            "动量守恒定律",
+            "滑块—木板模型",
+            "能量守恒",
+            "相对位移"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-momentum-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于动量守恒定律及其应用，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "系统所受合外力为零时，系统的总动量守恒"
+            },
+            {
+              "id": "B",
+              "text": "在碰撞、爆炸等过程中，若系统内力远大于外力且作用时间极短，可近似认为系统动量守恒"
+            },
+            {
+              "id": "C",
+              "text": "两物体发生弹性碰撞时，系统动量守恒，系统的动能也守恒"
+            },
+            {
+              "id": "D",
+              "text": "系统所受合外力不为零时，系统在任意方向上的动量都不守恒"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：ABC。系统所受合外力为零时，总动量守恒，A 正确；碰撞、爆炸中内力远大于外力、作用时间极短，外力的冲量可忽略，可近似认为动量守恒，B 正确；弹性碰撞过程中动量守恒，动能也没有损失，C 正确。系统所受合外力不为零时，若在某个方向上合外力的分量为零，该方向上的动量仍可能守恒，例如只受竖直方向外力的系统，其水平方向动量可守恒，因此 D 错误。",
+          "tags": [
+            "动量守恒定律",
+            "守恒条件",
+            "弹性碰撞",
+            "碰撞与爆炸"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-momentum-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "质量 $m=0.20\\ \\mathrm{kg}$ 的小球从距水平地面高 $h_1=1.25\\ \\mathrm{m}$ 处由静止释放，下落过程中空气阻力不计。小球与地面碰撞后竖直弹起，上升的最大高度 $h_2=0.80\\ \\mathrm{m}$。已知小球与地面的碰撞时间 $\\Delta t=0.050\\ \\mathrm{s}$，取竖直向上为正方向，$g=10\\ \\mathrm{m/s^2}$。则碰撞过程中地面对小球的平均作用力大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$34\\ \\mathrm{N}$"
+            },
+            {
+              "id": "B",
+              "text": "$36\\ \\mathrm{N}$"
+            },
+            {
+              "id": "C",
+              "text": "$42\\ \\mathrm{N}$"
+            },
+            {
+              "id": "D",
+              "text": "$38\\ \\mathrm{N}$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。小球下落过程做自由落体运动，碰前速度 $v_1=\\sqrt{2gh_1}=\\sqrt{2\\times10\\times1.25}\\ \\mathrm{m/s}=5.0\\ \\mathrm{m/s}$，方向竖直向下，取向上为正方向时 $v_1=-5.0\\ \\mathrm{m/s}$；碰后上升 $h_2$，碰后初速度 $v_2=\\sqrt{2gh_2}=\\sqrt{2\\times10\\times0.80}\\ \\mathrm{m/s}=4.0\\ \\mathrm{m/s}$，方向竖直向上。碰撞过程中动量变化 $\\Delta p=mv_2-mv_1=0.20\\times[4.0-(-5.0)]\\ \\mathrm{kg\\cdot m/s}=1.8\\ \\mathrm{kg\\cdot m/s}$。设地面对小球的平均作用力大小为 $F$，碰撞过程中重力也产生冲量，由动量定理 $(F-mg)\\Delta t=\\Delta p$，得 $F=mg+\\frac{\\Delta p}{\\Delta t}=0.20\\times10\\ \\mathrm{N}+\\frac{1.8}{0.050}\\ \\mathrm{N}=2.0\\ \\mathrm{N}+36\\ \\mathrm{N}=38\\ \\mathrm{N}$，D 正确。A 项把重力冲量的方向弄反，算成 $36\\ \\mathrm{N}-2.0\\ \\mathrm{N}=34\\ \\mathrm{N}$；B 项漏掉碰撞过程中重力的冲量，只得到 $36\\ \\mathrm{N}$；C 项误认为小球与地面碰撞后以 $5.0\\ \\mathrm{m/s}$ 的速率反弹，得到 $\\Delta p'=2.0\\ \\mathrm{kg\\cdot m/s}$、$F'=40\\ \\mathrm{N}+2.0\\ \\mathrm{N}=42\\ \\mathrm{N}$。",
+          "tags": [
+            "动量定理",
+            "重力冲量",
+            "碰撞",
+            "平均作用力"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-vibration-wave",
+      "topic": "机械振动与机械波",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-vibration-wave-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于简谐运动，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "简谐运动的回复力是恒力"
+            },
+            {
+              "id": "B",
+              "text": "简谐运动的速度方向总与加速度方向相同"
+            },
+            {
+              "id": "C",
+              "text": "单摆的周期随摆球质量的增大而增大"
+            },
+            {
+              "id": "D",
+              "text": "弹簧振子通过平衡位置时，速度最大，加速度为零"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。弹簧振子做简谐运动时，回复力 $F=-kx$，通过平衡位置时位移 $x=0$，回复力与加速度均为零，速度达到最大，D 正确。回复力大小与位移成正比、方向与位移相反，不是恒力，A 错误；简谐运动的加速度总指向平衡位置，与速度方向不一定相同（例如向平衡位置运动时相同，远离平衡位置时相反），B 错误；单摆的周期 $T=2\\pi\\sqrt{L/g}$ 与摆球质量无关，C 错误。",
+          "tags": [
+            "简谐运动",
+            "回复力",
+            "平衡位置",
+            "单摆周期"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-vibration-wave-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "一列简谐横波沿 $x$ 轴正方向传播。在 $t=0$ 时刻，位于 $x_A=0$ 处的质点 A 位于波峰，位于 $x_B=1.5\\ \\mathrm{m}$ 处的质点 B 位于平衡位置且沿 $y$ 轴负方向运动，A、B 之间（不含 A、B）只有一个波谷。已知该波的周期 $T=0.40\\ \\mathrm{s}$，则该波的波速为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$15\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "B",
+              "text": "$7.5\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "C",
+              "text": "$5.0\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "D",
+              "text": "$3.75\\ \\mathrm{m/s}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。波沿 $x$ 轴正方向传播，A 在波峰，从 A 向右经过 $\\lambda/4$ 处的质点位于平衡位置且向上运动，经过 $3\\lambda/4$ 处的质点位于平衡位置且向下运动；结合“A、B 之间只有一个波谷”，可知 $x_B-x_A=\\frac{3}{4}\\lambda=1.5\\ \\mathrm{m}$，得 $\\lambda=2.0\\ \\mathrm{m}$。由 $v=\\lambda/T$ 得 $v=2.0/0.40\\ \\mathrm{m/s}=5.0\\ \\mathrm{m/s}$，C 正确。A 项误取 $\\lambda/4=1.5\\ \\mathrm{m}$，得 $\\lambda=6.0\\ \\mathrm{m}$、$v=15\\ \\mathrm{m/s}$；B 项误取 $\\lambda/2=1.5\\ \\mathrm{m}$，得 $\\lambda=3.0\\ \\mathrm{m}$、$v=7.5\\ \\mathrm{m/s}$；D 项误把 $x_B-x_A$ 直接当作波长，得 $v=1.5/0.40\\ \\mathrm{m/s}=3.75\\ \\mathrm{m/s}$。",
+          "tags": [
+            "机械波",
+            "波长与波速",
+            "质点振动方向",
+            "波的传播"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-vibration-wave-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "在“用单摆测量重力加速度”的实验中，某次测量得到：摆线长 $l=0.980\\ \\mathrm{m}$，摆球直径 $d=2.0\\ \\mathrm{cm}$；将摆球拉开一个很小的角度后由静止释放，摆球在竖直平面内做小角度摆动，测得 $40$ 次全振动所用时间 $t=80.0\\ \\mathrm{s}$。取 $\\pi^2=9.86$。求：\n（1）单摆的摆长 $L$；\n（2）单摆的周期 $T$；\n（3）当地重力加速度 $g$（结果保留三位有效数字）；\n（4）若该同学在计算摆长时漏加了摆球半径，直接用摆线长 $l$ 作为摆长，则测得的重力加速度比真实值偏大还是偏小？",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）单摆的摆长等于摆线长加上摆球半径：$L=l+\\frac{d}{2}=0.980\\ \\mathrm{m}+\\frac{0.020}{2}\\ \\mathrm{m}=0.990\\ \\mathrm{m}$。\n（2）单摆做 $40$ 次全振动用时 $80.0\\ \\mathrm{s}$，周期 $T=\\frac{t}{n}=\\frac{80.0}{40}\\ \\mathrm{s}=2.00\\ \\mathrm{s}$。\n（3）由单摆周期公式 $T=2\\pi\\sqrt{\\frac{L}{g}}$，得 $g=\\frac{4\\pi^2L}{T^2}=\\frac{4\\times9.86\\times0.990}{2.00^2}\\ \\mathrm{m/s^2}=9.76\\ \\mathrm{m/s^2}$。\n（4）若漏加摆球半径，则代入公式的摆长偏小，而周期测量值不变，由 $g=\\frac{4\\pi^2L}{T^2}$ 可知测得的 $g$ 偏小。\n评分要点：①正确求出摆长 $L=0.990\\ \\mathrm{m}$（2 分）；②正确求出周期 $T=2.00\\ \\mathrm{s}$（2 分）；③正确使用单摆周期公式并求出 $g=9.76\\ \\mathrm{m/s^2}$（3 分）；④判断测得 $g$ 偏小并说明理由（1 分）。本题满分 8 分。第（3）问结果在 $9.75\\sim9.77\\ \\mathrm{m/s^2}$ 范围内均可；若第（1）问摆长错误但后面方法正确，按后续步骤酌情给分。",
+          "explanation": "思路：单摆摆长等于摆线长加摆球半径；由 $n$ 次全振动的总时间求出周期；再用单摆周期公式变形求重力加速度。易错点：漏加摆球半径；把 $40$ 次全振动的总时间当成一个周期；计算 $g$ 时忘记将周期平方；误差分析时把摆长偏小对 $g$ 的影响方向判断反。",
+          "tags": [
+            "单摆",
+            "周期公式",
+            "重力加速度测量",
+            "误差分析"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-vibration-wave-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于机械波，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "机械波在介质中的传播速度由波源的频率决定"
+            },
+            {
+              "id": "B",
+              "text": "机械波传播过程中，介质中的质点不随波迁移，只在各自的平衡位置附近振动"
+            },
+            {
+              "id": "C",
+              "text": "在同一种均匀介质中，波长越长，波的频率一定越高"
+            },
+            {
+              "id": "D",
+              "text": "障碍物或孔的尺寸跟波长差不多，或者比波长更小时，能发生明显的衍射现象"
+            }
+          ],
+          "answer": [
+            "B",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：BD。机械波传播的是振动形式和能量，介质中的质点只在平衡位置附近振动，并不随波迁移，B 正确；发生明显衍射的条件是障碍物或孔的尺寸比波长小或跟波长差不多，D 正确。机械波在介质中的传播速度由介质本身的性质决定，频率由波源决定，A 错误；在同一种均匀介质中波速一定，由 $v=\\lambda f$ 可知波长越长，频率越低，C 错误。",
+          "tags": [
+            "机械波",
+            "波速",
+            "明显衍射",
+            "质点振动"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-vibration-wave-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "一列简谐横波沿 $x$ 轴正方向传播，波速 $v=20\\ \\mathrm{m/s}$，振幅 $A=4.0\\ \\mathrm{cm}$，周期 $T=0.20\\ \\mathrm{s}$。在 $t=0$ 时刻，位于 $x=0$ 处的波源从平衡位置开始沿 $y$ 轴正方向振动。则 $t=0.45\\ \\mathrm{s}$ 时，平衡位置在 $x=6.0\\ \\mathrm{m}$ 处的质点（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "位移为 $4.0\\ \\mathrm{cm}$，路程为 $12\\ \\mathrm{cm}$"
+            },
+            {
+              "id": "B",
+              "text": "位移为 $-4.0\\ \\mathrm{cm}$，路程为 $12\\ \\mathrm{cm}$"
+            },
+            {
+              "id": "C",
+              "text": "位移为 $-4.0\\ \\mathrm{cm}$，路程为 $4.0\\ \\mathrm{cm}$"
+            },
+            {
+              "id": "D",
+              "text": "位移为 $0$，路程为 $12\\ \\mathrm{cm}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。波传到 $x=6.0\\ \\mathrm{m}$ 处所需时间 $t_1=\\frac{x}{v}=\\frac{6.0}{20}\\ \\mathrm{s}=0.30\\ \\mathrm{s}$，故该质点在 $t=0.45\\ \\mathrm{s}$ 时已振动的时间为 $\\Delta t=t-t_1=0.15\\ \\mathrm{s}=\\frac{3}{4}T$。波源从平衡位置沿 $y$ 轴正方向起振，介质中各质点的起振方向均沿 $y$ 轴正方向；经过 $\\frac{3}{4}T$，质点从平衡位置向上到达波峰（用 $\\frac{1}{4}T$），再回到平衡位置（用 $\\frac{1}{4}T$），最后向下到达波谷（用 $\\frac{1}{4}T$），因此位移为 $-A=-4.0\\ \\mathrm{cm}$，路程为 $3A=12\\ \\mathrm{cm}$，B 正确。A 项把波谷误判为波峰，位移符号错误；C 项只计算了 $\\frac{1}{4}T$ 的路程；D 项误认为经过 $\\frac{3}{4}T$ 回到了平衡位置。",
+          "tags": [
+            "波的传播",
+            "振动与波",
+            "质点路程",
+            "起振方向"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-thermal",
+      "topic": "分子动理论、气体定律与热力学定律",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-thermal-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于分子动理论，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "悬浮在液体中的固体微粒做布朗运动，间接反映了液体分子的无规则运动"
+            },
+            {
+              "id": "B",
+              "text": "布朗运动就是液体分子的无规则运动"
+            },
+            {
+              "id": "C",
+              "text": "分子间距离增大时，分子间的引力和斥力都增大"
+            },
+            {
+              "id": "D",
+              "text": "物体的温度升高时，物体内每个分子的动能都增大"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。布朗运动是悬浮在液体（或气体）中的固体微粒的无规则运动，它是由液体（或气体）分子对微粒的不平衡碰撞引起的，间接反映了液体（或气体）分子的无规则运动，A 正确。布朗运动是固体微粒的运动，不是液体分子的运动，B 错误。分子间距离增大时，引力和斥力都减小（斥力减小得更快），C 错误。温度是分子平均动能的标志，温度升高时分子平均动能增大，但并非每个分子的动能都增大，D 错误。",
+          "tags": [
+            "分子动理论",
+            "布朗运动",
+            "分子间作用力",
+            "温度"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-thermal-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "一定质量的理想气体，初始状态压强 $p_1=1.0\\times10^5\\ \\mathrm{Pa}$、体积 $V_1=3.0\\ \\mathrm{L}$、温度 $T_1=300\\ \\mathrm{K}$。气体先经历等温过程，体积压缩到 $V_2=1.0\\ \\mathrm{L}$；再经历等容过程，温度升高到 $T_3=400\\ \\mathrm{K}$。则最终状态气体的压强 $p_3$ 为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$3.0\\times10^5\\ \\mathrm{Pa}$"
+            },
+            {
+              "id": "B",
+              "text": "$4.0\\times10^5\\ \\mathrm{Pa}$"
+            },
+            {
+              "id": "C",
+              "text": "$2.25\\times10^5\\ \\mathrm{Pa}$"
+            },
+            {
+              "id": "D",
+              "text": "$1.33\\times10^5\\ \\mathrm{Pa}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。等温压缩过程：$T_2=T_1=300\\ \\mathrm{K}$，由玻意耳定律 $p_1V_1=p_2V_2$，得 $p_2=\\frac{p_1V_1}{V_2}=\\frac{1.0\\times10^5\\times3.0}{1.0}\\ \\mathrm{Pa}=3.0\\times10^5\\ \\mathrm{Pa}$。等容升温过程：$V_3=V_2=1.0\\ \\mathrm{L}$，由查理定律 $\\frac{p_2}{T_2}=\\frac{p_3}{T_3}$，得 $p_3=p_2\\frac{T_3}{T_2}=3.0\\times10^5\\times\\frac{400}{300}\\ \\mathrm{Pa}=4.0\\times10^5\\ \\mathrm{Pa}$，B 正确。A 项只完成了等温压缩，漏掉等容升温；C 项把温度比倒置，得到 $3.0\\times10^5\\times\\frac{300}{400}\\ \\mathrm{Pa}=2.25\\times10^5\\ \\mathrm{Pa}$；D 项直接由 $\\frac{p_1}{T_1}=\\frac{p_3}{T_3}$ 计算（漏掉体积变化），得到约 $1.33\\times10^5\\ \\mathrm{Pa}$。",
+          "tags": [
+            "理想气体",
+            "玻意耳定律",
+            "查理定律",
+            "多过程问题"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-thermal-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "竖直放置的汽缸开口向上，缸内封闭一定质量的理想气体。活塞质量 $m=2.0\\ \\mathrm{kg}$、横截面积 $S=20\\ \\mathrm{cm^2}$，活塞与汽缸壁间无摩擦且不漏气，大气压强 $p_0=1.0\\times10^5\\ \\mathrm{Pa}$。开始时活塞静止，气体体积 $V_1=2.0\\times10^{-3}\\ \\mathrm{m^3}$，温度 $T_1=300\\ \\mathrm{K}$。现对气体缓慢加热，活塞缓慢上升 $h=0.10\\ \\mathrm{m}$。已知该气体的内能 $U$ 与热力学温度 $T$ 成正比，温度每升高 $1\\ \\mathrm{K}$ 内能增加 $2.0\\ \\mathrm{J}$。取 $g=10\\ \\mathrm{m/s^2}$。求：\n（1）加热后气体的温度 $T_2$；\n（2）加热过程中气体对外做的功 $W$；\n（3）加热过程中气体吸收的热量 $Q$。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）活塞缓慢上升过程中，气体压强保持不变。对活塞受力分析，$pS=p_0S+mg$，得 $p=p_0+\\frac{mg}{S}=1.0\\times10^5\\ \\mathrm{Pa}+\\frac{2.0\\times10}{20\\times10^{-4}}\\ \\mathrm{Pa}=1.1\\times10^5\\ \\mathrm{Pa}$。活塞上升 $h$ 后，气体体积 $V_2=V_1+Sh=2.0\\times10^{-3}\\ \\mathrm{m^3}+20\\times10^{-4}\\times0.10\\ \\mathrm{m^3}=2.2\\times10^{-3}\\ \\mathrm{m^3}$。由盖—吕萨克定律 $\\frac{V_1}{T_1}=\\frac{V_2}{T_2}$，得 $T_2=T_1\\frac{V_2}{V_1}=300\\times\\frac{2.2\\times10^{-3}}{2.0\\times10^{-3}}\\ \\mathrm{K}=330\\ \\mathrm{K}$。\n（2）气体对外做功 $W=p\\Delta V=pSh=1.1\\times10^5\\times20\\times10^{-4}\\times0.10\\ \\mathrm{J}=22\\ \\mathrm{J}$。\n（3）气体内能变化 $\\Delta U=2.0\\times(T_2-T_1)\\ \\mathrm{J}=2.0\\times(330-300)\\ \\mathrm{J}=60\\ \\mathrm{J}$。由热力学第一定律 $\\Delta U=Q-W$（$W$ 为气体对外做的功），得 $Q=\\Delta U+W=60\\ \\mathrm{J}+22\\ \\mathrm{J}=82\\ \\mathrm{J}$。\n评分要点：①由活塞受力平衡求出气体压强 $p=1.1\\times10^5\\ \\mathrm{Pa}$，并由体积关系求出 $V_2=2.2\\times10^{-3}\\ \\mathrm{m^3}$（2 分）；②由等压过程求出 $T_2=330\\ \\mathrm{K}$（2 分）；③求出气体对外做的功 $W=22\\ \\mathrm{J}$（2 分）；④求出 $\\Delta U=60\\ \\mathrm{J}$ 并由热力学第一定律求出 $Q=82\\ \\mathrm{J}$（2 分）。本题满分 8 分。若将热力学第一定律写成 $\\Delta U=Q+W_{外}$，其中 $W_{外}=-22\\ \\mathrm{J}$，算出 $Q=82\\ \\mathrm{J}$ 同样给分。",
+          "explanation": "思路：活塞缓慢上升，气体做等压变化；先由活塞受力平衡求气体压强，再由盖—吕萨克定律求温度；气体对外做功 $W=p\\Delta V$；由内能与温度的关系求 $\\Delta U$，最后用热力学第一定律求吸热。易错点：漏掉大气压；把活塞重力产生的压强算错（横截面积未由 $\\mathrm{cm^2}$ 换算为 $\\mathrm{m^2}$）；把气体对外做功的符号弄反；把 $Q=\\Delta U+W$ 写成 $Q=\\Delta U-W$。",
+          "tags": [
+            "理想气体",
+            "等压过程",
+            "热力学第一定律",
+            "汽缸活塞模型"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-thermal-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于热力学定律和理想气体，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "一定质量的理想气体等压膨胀时，温度一定升高"
+            },
+            {
+              "id": "B",
+              "text": "一定质量的理想气体在等温压缩过程中，外界对气体做的功等于气体放出的热量"
+            },
+            {
+              "id": "C",
+              "text": "热量不能从低温物体传到高温物体"
+            },
+            {
+              "id": "D",
+              "text": "物体内能增加时，温度不一定升高"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：ABD。一定质量的理想气体等压膨胀，由盖—吕萨克定律 $\\frac{V}{T}=$ 常量可知温度升高，A 正确。理想气体等温压缩时内能不变，即 $\\Delta U=0$；外界对气体做正功，由热力学第一定律可知气体对外放热，且放出的热量等于外界做的功，B 正确。热量不能自发地从低温物体传到高温物体，但在外界做功的情况下可以从低温物体传到高温物体（如制冷机），C 错误。物体内能增加时温度不一定升高，例如晶体熔化时吸收热量、内能增加，但温度保持不变，D 正确。",
+          "tags": [
+            "热力学第一定律",
+            "热力学第二定律",
+            "理想气体",
+            "内能"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-thermal-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "一定质量的理想气体从状态 A 经状态 B 到状态 C，其中 A→B 为等容过程，B→C 为等压过程。已知状态 A 的压强 $p_A=1.0\\times10^5\\ \\mathrm{Pa}$、体积 $V_A=2.0\\times10^{-3}\\ \\mathrm{m^3}$、温度 $T_A=300\\ \\mathrm{K}$、内能 $U_A=300\\ \\mathrm{J}$；状态 B 的压强 $p_B=2.0\\times10^5\\ \\mathrm{Pa}$；状态 C 的体积 $V_C=3.0\\times10^{-3}\\ \\mathrm{m^3}$。该气体内能 $U$ 与热力学温度 $T$ 成正比。则从状态 A 经状态 B 到状态 C 的过程中，气体吸收的热量为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$200\\ \\mathrm{J}$"
+            },
+            {
+              "id": "B",
+              "text": "$500\\ \\mathrm{J}$"
+            },
+            {
+              "id": "C",
+              "text": "$800\\ \\mathrm{J}$"
+            },
+            {
+              "id": "D",
+              "text": "$600\\ \\mathrm{J}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。A→B 为等容过程，$V_B=V_A$，由 $\\frac{p_A}{T_A}=\\frac{p_B}{T_B}$ 得 $T_B=T_A\\frac{p_B}{p_A}=300\\times2=600\\ \\mathrm{K}$。B→C 为等压过程，$p_C=p_B$，由 $\\frac{V_B}{T_B}=\\frac{V_C}{T_C}$ 得 $T_C=T_B\\frac{V_C}{V_B}=600\\times\\frac{3.0}{2.0}\\ \\mathrm{K}=900\\ \\mathrm{K}$。由内能与热力学温度成正比，且 $U_A=300\\ \\mathrm{J}$ 对应 $T_A=300\\ \\mathrm{K}$，得 $U_B=600\\ \\mathrm{J}$、$U_C=900\\ \\mathrm{J}$。A→B 过程体积不变，气体不做功，$W_{AB}=0$，$\\Delta U_{AB}=600\\ \\mathrm{J}-300\\ \\mathrm{J}=300\\ \\mathrm{J}$，故 $Q_{AB}=\\Delta U_{AB}+W_{AB}=300\\ \\mathrm{J}$。B→C 过程气体对外做功 $W_{BC}=p_B(V_C-V_B)=2.0\\times10^5\\times(3.0-2.0)\\times10^{-3}\\ \\mathrm{J}=200\\ \\mathrm{J}$，内能增加 $\\Delta U_{BC}=900\\ \\mathrm{J}-600\\ \\mathrm{J}=300\\ \\mathrm{J}$，故 $Q_{BC}=\\Delta U_{BC}+W_{BC}=300\\ \\mathrm{J}+200\\ \\mathrm{J}=500\\ \\mathrm{J}$。整个过程中 $Q=Q_{AB}+Q_{BC}=300\\ \\mathrm{J}+500\\ \\mathrm{J}=800\\ \\mathrm{J}$，C 正确。A 项算的是整个过程中气体对外做的总功 $200\\ \\mathrm{J}$；B 项只算了 B→C 过程吸收的热量 $500\\ \\mathrm{J}$；D 项算的是整个过程中气体内能的增加量 $600\\ \\mathrm{J}$。",
+          "tags": [
+            "理想气体状态方程",
+            "热力学第一定律",
+            "多过程问题",
+            "内能"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-electrostatics",
+      "topic": "静电场与带电粒子在电场中的运动",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-electrostatics-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于静电场，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "电场强度为零的地方，电势一定为零"
+            },
+            {
+              "id": "B",
+              "text": "电势为零的地方，电场强度一定为零"
+            },
+            {
+              "id": "C",
+              "text": "沿电场线方向，电势逐渐降低"
+            },
+            {
+              "id": "D",
+              "text": "电场强度越大的地方，电势一定越高"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。电场线方向是电势降低最快的方向，沿电场线方向电势逐渐降低，C 正确。电场强度与电势没有直接的大小对应关系：电场强度为零的地方电势不一定为零（如等量同种正电荷连线中点），电势为零的地方电场强度不一定为零（如等量异种电荷连线的中垂线），A、B 错误；电场强度大的地方电势不一定高，D 错误。",
+          "tags": [
+            "电场强度",
+            "电势",
+            "电场线",
+            "静电场"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-electrostatics-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "在真空中，两个点电荷 A、B 固定在 $x$ 轴上，A 位于 $x=0$ 处，电荷量 $Q_A=+4.0\\times10^{-9}\\ \\mathrm{C}$；B 位于 $x=6.0\\ \\mathrm{m}$ 处，电荷量 $Q_B=-9.0\\times10^{-9}\\ \\mathrm{C}$。静电力常量 $k=9.0\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$。则 $x$ 轴上合电场强度为零的点的位置为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$x=2.4\\ \\mathrm{m}$"
+            },
+            {
+              "id": "B",
+              "text": "$x=3.6\\ \\mathrm{m}$"
+            },
+            {
+              "id": "C",
+              "text": "$x=12\\ \\mathrm{m}$"
+            },
+            {
+              "id": "D",
+              "text": "$x=-12\\ \\mathrm{m}$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。点电荷产生的电场强度大小 $E=k\\frac{|Q|}{r^2}$，方向沿两点电荷连线。在 A、B 之间，正电荷 A 和负电荷 B 产生的电场方向都沿 $x$ 轴正方向，不能相互抵消；合场强为零的点只能在 A 的左侧或 B 的右侧。设该点在 A 左侧，到 A 的距离为 $d$，则到 B 的距离为 $6.0+d$，由 $k\\frac{Q_A}{d^2}=k\\frac{|Q_B|}{(6.0+d)^2}$，得 $\\frac{2.0}{d}=\\frac{3.0}{6.0+d}$，解得 $d=12\\ \\mathrm{m}$，即 $x=-12\\ \\mathrm{m}$。若该点在 B 右侧，设其坐标为 $x>6.0\\ \\mathrm{m}$，同理有 $\\frac{2.0}{x}=\\frac{3.0}{x-6.0}$，解得 $x=-12\\ \\mathrm{m}$，与 $x>6.0\\ \\mathrm{m}$ 矛盾，舍去。故合场强为零的点为 $x=-12\\ \\mathrm{m}$，D 正确。A 项误在两点电荷之间列式，得到 $x=2.4\\ \\mathrm{m}$；B 项把电荷量大小代入位置颠倒，得到 $x=3.6\\ \\mathrm{m}$；C 项把位置取在 B 的右侧 $x=12\\ \\mathrm{m}$ 处，该处 A、B 产生的电场方向相反，但大小分别为 $k\\frac{4.0\\times10^{-9}}{12^2}$ 和 $k\\frac{9.0\\times10^{-9}}{6.0^2}$，并不相等，不能抵消。",
+          "tags": [
+            "库仑定律",
+            "电场叠加",
+            "点电荷电场",
+            "合场强"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-electrostatics-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "一束带正电的粒子（比荷 $\\frac{q}{m}=1.0\\times10^8\\ \\mathrm{C/kg}$，不计重力）由静止经电压 $U_1=5000\\ \\mathrm{V}$ 的电场加速后，沿两平行金属板的中线垂直于板间电场方向射入偏转电场。偏转极板长 $L=0.20\\ \\mathrm{m}$，板间距 $d=0.040\\ \\mathrm{m}$，两板间电压 $U_2=200\\ \\mathrm{V}$，上极板电势较高。求：\n（1）粒子射入偏转电场时的速度大小 $v_0$；\n（2）粒子在偏转电场中运动的加速度大小 $a$；\n（3）粒子射出偏转电场时的偏转距离 $y$；\n（4）粒子射出偏转电场时速度方向与入射方向夹角的正切值 $\\tan\\theta$。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）加速过程由动能定理 $qU_1=\\frac{1}{2}mv_0^2$，得 $v_0=\\sqrt{\\frac{2qU_1}{m}}=\\sqrt{2\\times1.0\\times10^8\\times5000}\\ \\mathrm{m/s}=1.0\\times10^6\\ \\mathrm{m/s}$。\n（2）偏转电场强度 $E=\\frac{U_2}{d}=\\frac{200}{0.040}\\ \\mathrm{V/m}=5.0\\times10^3\\ \\mathrm{V/m}$，粒子所受电场力为 $qE$，加速度 $a=\\frac{qE}{m}=\\frac{q}{m}\\cdot\\frac{U_2}{d}=1.0\\times10^8\\times5.0\\times10^3\\ \\mathrm{m/s^2}=5.0\\times10^{11}\\ \\mathrm{m/s^2}$。\n（3）粒子在偏转电场中做类平抛运动，运动时间 $t=\\frac{L}{v_0}=\\frac{0.20}{1.0\\times10^6}\\ \\mathrm{s}=2.0\\times10^{-7}\\ \\mathrm{s}$，偏转距离 $y=\\frac{1}{2}at^2=\\frac{1}{2}\\times5.0\\times10^{11}\\times(2.0\\times10^{-7})^2\\ \\mathrm{m}=1.0\\times10^{-2}\\ \\mathrm{m}=0.010\\ \\mathrm{m}$。因 $y=0.010\\ \\mathrm{m}<\\frac{d}{2}=0.020\\ \\mathrm{m}$，粒子能从偏转电场射出。\n（4）粒子射出时沿电场方向的分速度 $v_y=at=5.0\\times10^{11}\\times2.0\\times10^{-7}\\ \\mathrm{m/s}=1.0\\times10^5\\ \\mathrm{m/s}$，故 $\\tan\\theta=\\frac{v_y}{v_0}=\\frac{1.0\\times10^5}{1.0\\times10^6}=0.10$。\n评分要点：①由动能定理求出 $v_0=1.0\\times10^6\\ \\mathrm{m/s}$（2 分）；②求出板间电场强度 $E=5.0\\times10^3\\ \\mathrm{V/m}$ 和加速度 $a=5.0\\times10^{11}\\ \\mathrm{m/s^2}$（2 分）；③求出运动时间 $t=2.0\\times10^{-7}\\ \\mathrm{s}$ 及偏转距离 $y=0.010\\ \\mathrm{m}$（2 分）；④求出 $v_y=1.0\\times10^5\\ \\mathrm{m/s}$ 及 $\\tan\\theta=0.10$（2 分）。本题满分 8 分。第（3）（4）问也可由 $y=\\frac{qU_2L^2}{2mdv_0^2}$、$v_y=\\frac{qU_2L}{mdv_0}$ 直接代入求解，方法正确同样给分；若未写出 $y<d/2$ 的检验但结果正确，不扣分。",
+          "explanation": "思路：粒子先在加速电场中由动能定理求速度，再垂直进入匀强偏转电场做类平抛运动；沿初速度方向匀速，沿电场方向匀加速，用运动时间联系两方向，求偏转距离和速度偏角。易错点：把加速电压与偏转电压混用；把板间距 $d$ 当作偏转距离；类平抛运动时间误用 $t=\\frac{L}{v_y}$；求 $\\tan\\theta$ 时把分速度与初速度位置写反。",
+          "tags": [
+            "带电粒子",
+            "匀强电场",
+            "加速",
+            "偏转",
+            "类平抛运动"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-electrostatics-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于静电场和电容器，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "电场力对电荷做正功时，电荷的电势能一定减少"
+            },
+            {
+              "id": "B",
+              "text": "电场强度越大的地方，电势一定越高"
+            },
+            {
+              "id": "C",
+              "text": "平行板电容器与电源断开后，若只增大两极板间的距离，极板间的电势差将增大"
+            },
+            {
+              "id": "D",
+              "text": "沿电场线方向移动负电荷时，电场力一定做正功"
+            }
+          ],
+          "answer": [
+            "A",
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：AC。电场力做功等于电势能的减少量，即 $W_{AB}=E_{pA}-E_{pB}$，电场力做正功时电势能一定减少，A 正确。平行板电容器与电源断开后电荷量 $Q$ 不变，由 $C=\\frac{\\varepsilon S}{4\\pi kd}$ 可知只增大板间距 $d$ 时电容 $C$ 减小，再由 $U=\\frac{Q}{C}$ 可知极板间电势差 $U$ 增大，C 正确。电场强度与电势大小没有必然联系，电场强度大的地方电势不一定高，B 错误。负电荷所受电场力方向与电场线方向相反，沿电场线方向移动负电荷时电场力做负功，D 错误。",
+          "tags": [
+            "电场力做功",
+            "电势能",
+            "电容器动态分析",
+            "电势差"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-electrostatics-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "水平放置的平行金属板 A、B 与电源相连，A 板在上、B 板在下，两板间距 $d=0.020\\ \\mathrm{m}$，板间电压 $U=400\\ \\mathrm{V}$，B 板带正电、A 板带负电。两板间有一质量 $m=2.0\\times10^{-6}\\ \\mathrm{kg}$、电荷量 $q=+1.0\\times10^{-9}\\ \\mathrm{C}$ 的带电油滴恰好静止。取 $g=10\\ \\mathrm{m/s^2}$，不计空气阻力。若保持开关闭合，将 A 板向下平移 $\\Delta d=0.005\\ \\mathrm{m}$，B 板不动，移动后油滴仍在两板之间，则油滴刚开始运动时的加速度大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$3.3\\ \\mathrm{m/s^2}$，方向竖直向上"
+            },
+            {
+              "id": "B",
+              "text": "$0$"
+            },
+            {
+              "id": "C",
+              "text": "$3.3\\ \\mathrm{m/s^2}$，方向竖直向下"
+            },
+            {
+              "id": "D",
+              "text": "$13.3\\ \\mathrm{m/s^2}$，方向竖直向上"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。初始时油滴静止，电场力与重力平衡；B 板带正电、A 板带负电，板间电场方向由 B 板指向 A 板，即竖直向上，有 $q\\frac{U}{d}=mg$。代入数据：$qE=1.0\\times10^{-9}\\times\\frac{400}{0.020}\\ \\mathrm{N}=2.0\\times10^{-5}\\ \\mathrm{N}$，$mg=2.0\\times10^{-6}\\times10\\ \\mathrm{N}=2.0\\times10^{-5}\\ \\mathrm{N}$，恰好平衡。保持开关闭合，极板间电压 $U=400\\ \\mathrm{V}$ 不变；A 板下移后板间距 $d'=d-\\Delta d=0.015\\ \\mathrm{m}$，电场强度 $E'=\\frac{U}{d'}=\\frac{400}{0.015}\\ \\mathrm{V/m}\\approx2.67\\times10^4\\ \\mathrm{V/m}$，方向仍竖直向上，电场力 $qE'=1.0\\times10^{-9}\\times2.67\\times10^4\\ \\mathrm{N}\\approx2.67\\times10^{-5}\\ \\mathrm{N}$。由牛顿第二定律 $qE'-mg=ma$，得 $a=\\frac{qE'-mg}{m}=\\frac{2.67\\times10^{-5}-2.0\\times10^{-5}}{2.0\\times10^{-6}}\\ \\mathrm{m/s^2}\\approx3.3\\ \\mathrm{m/s^2}$，方向竖直向上，A 正确。B 项误认为板间电场强度不变，油滴仍平衡；C 项把合力方向判断反了；D 项只由电场力产生加速度（漏掉重力），得到 $a=\\frac{qE'}{m}\\approx13.3\\ \\mathrm{m/s^2}$。",
+          "tags": [
+            "电容器",
+            "电场力",
+            "受力平衡",
+            "牛顿第二定律",
+            "带电微粒"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-circuits",
+      "topic": "恒定电流与电路分析",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-circuits-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于电流、电阻和电阻率，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "由 $R=\\frac{U}{I}$ 可知，导体的电阻与导体两端电压成正比，与通过的电流成反比"
+            },
+            {
+              "id": "B",
+              "text": "导体的电阻由导体本身的性质（材料、长度、横截面积及温度等）决定，与两端电压和电流无关"
+            },
+            {
+              "id": "C",
+              "text": "电流是矢量，其方向就是自由电荷定向移动的方向"
+            },
+            {
+              "id": "D",
+              "text": "导体的电阻率与导体的长度和横截面积有关"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。导体的电阻由导体本身的材料、长度、横截面积以及温度等决定，$R=\\frac{U}{I}$ 只是电阻的定义式（测量式），电阻与电压、电流无关，B 正确、A 错误。电流是标量，规定正电荷定向移动的方向为电流方向，C 错误。电阻率是导体材料本身的属性，与导体的长度和横截面积无关，D 错误。",
+          "tags": [
+            "电流",
+            "电阻",
+            "电阻率",
+            "欧姆定律"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circuits-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "电源电动势 $E=12\\ \\mathrm{V}$、内阻 $r=1.0\\ \\Omega$。外电路由阻值分别为 $R_1=6.0\\ \\Omega$ 和 $R_2=3.0\\ \\Omega$ 的两个电阻并联组成。则路端电压为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$8.0\\ \\mathrm{V}$"
+            },
+            {
+              "id": "B",
+              "text": "$9.0\\ \\mathrm{V}$"
+            },
+            {
+              "id": "C",
+              "text": "$12\\ \\mathrm{V}$"
+            },
+            {
+              "id": "D",
+              "text": "$4.0\\ \\mathrm{V}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。两电阻并联后的等效电阻 $R=\\frac{R_1R_2}{R_1+R_2}=\\frac{6.0\\times3.0}{6.0+3.0}\\ \\Omega=2.0\\ \\Omega$。由闭合电路欧姆定律，干路电流 $I=\\frac{E}{R+r}=\\frac{12}{2.0+1.0}\\ \\mathrm{A}=4.0\\ \\mathrm{A}$，路端电压 $U=IR=4.0\\times2.0\\ \\mathrm{V}=8.0\\ \\mathrm{V}$，A 正确。B 项只把 $R_2=3.0\\ \\Omega$ 当作外电阻（或并联电阻算错），得 $I=3.0\\ \\mathrm{A}$、$U=9.0\\ \\mathrm{V}$；C 项忽略电源内阻，误认为路端电压等于电动势；D 项求的是电源内电压 $Ir=4.0\\ \\mathrm{V}$，不是路端电压。",
+          "tags": [
+            "闭合电路欧姆定律",
+            "并联电路",
+            "路端电压",
+            "内阻"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circuits-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "电源电动势 $E=12\\ \\mathrm{V}$、内阻 $r=0.50\\ \\Omega$。定值电阻 $R_1=6.0\\ \\Omega$ 和 $R_2=3.0\\ \\Omega$ 并联后，再与 $R_3=1.5\\ \\Omega$ 串联，接入电源。导线电阻不计。求：\n（1）电路中的总电流 $I$；\n（2）路端电压 $U$；\n（3）通过 $R_2$ 的电流 $I_2$ 及 $R_2$ 消耗的电功率 $P_2$；\n（4）电源的输出功率 $P_{出}$ 和电源的效率 $\\eta$。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）$R_1$、$R_2$ 并联的等效电阻 $R_{12}=\\frac{R_1R_2}{R_1+R_2}=\\frac{6.0\\times3.0}{6.0+3.0}\\ \\Omega=2.0\\ \\Omega$，外电路总电阻 $R=R_{12}+R_3=2.0\\ \\Omega+1.5\\ \\Omega=3.5\\ \\Omega$。由闭合电路欧姆定律 $I=\\frac{E}{R+r}=\\frac{12}{3.5+0.50}\\ \\mathrm{A}=3.0\\ \\mathrm{A}$。\n（2）路端电压 $U=E-Ir=12\\ \\mathrm{V}-3.0\\times0.50\\ \\mathrm{V}=10.5\\ \\mathrm{V}$（或 $U=IR=3.0\\times3.5\\ \\mathrm{V}=10.5\\ \\mathrm{V}$）。\n（3）并联部分电压 $U_{12}=IR_{12}=3.0\\times2.0\\ \\mathrm{V}=6.0\\ \\mathrm{V}$，通过 $R_2$ 的电流 $I_2=\\frac{U_{12}}{R_2}=\\frac{6.0}{3.0}\\ \\mathrm{A}=2.0\\ \\mathrm{A}$，$R_2$ 消耗的电功率 $P_2=U_{12}I_2=6.0\\times2.0\\ \\mathrm{W}=12\\ \\mathrm{W}$。\n（4）电源输出功率 $P_{出}=UI=10.5\\times3.0\\ \\mathrm{W}=31.5\\ \\mathrm{W}$，电源总功率 $P_{总}=EI=12\\times3.0\\ \\mathrm{W}=36\\ \\mathrm{W}$，效率 $\\eta=\\frac{P_{出}}{P_{总}}\\times100\\%=\\frac{31.5}{36}\\times100\\%=87.5\\%$。\n评分要点：①正确求出并联电阻 $R_{12}=2.0\\ \\Omega$、外电阻 $R=3.5\\ \\Omega$ 和总电流 $I=3.0\\ \\mathrm{A}$（2 分）；②求出路端电压 $U=10.5\\ \\mathrm{V}$（2 分）；③求出 $I_2=2.0\\ \\mathrm{A}$、$P_2=12\\ \\mathrm{W}$（2 分）；④求出 $P_{出}=31.5\\ \\mathrm{W}$、$\\eta=87.5\\%$（2 分）。本题满分 8 分。第（3）问也可先由并联分流关系求 $I_2$；第（4）问若用 $P_{出}=I^2R$ 求输出功率同样给分。",
+          "explanation": "思路：先把并联部分等效为一个电阻，再与串联电阻合并求出外电路总电阻；由闭合电路欧姆定律求总电流和路端电压；并联部分电压相等，据此求支路电流和功率；最后由 $P_{出}=UI$、$\\eta=\\frac{P_{出}}{EI}$ 求输出功率和效率。易错点：把并联电阻算成两电阻之和；路端电压误用 $E-Ir$ 时把内阻漏掉；求 $R_2$ 的电流时误用总电流；电源效率误用 $\\frac{P_{出}}{P_{总}}$ 之外的错误比值。",
+          "tags": [
+            "闭合电路欧姆定律",
+            "串并联电路",
+            "电功率",
+            "电源效率"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circuits-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于恒定电流和闭合电路，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "对给定的电源，其他条件不变，外电路电阻增大时，路端电压一定增大"
+            },
+            {
+              "id": "B",
+              "text": "电源的电动势在数值上等于外电路断开时电源两极间的电压"
+            },
+            {
+              "id": "C",
+              "text": "电源的输出功率越大，电源的效率一定越高"
+            },
+            {
+              "id": "D",
+              "text": "在纯电阻电路中，电阻两端的电压越大，电阻消耗的电功率一定越小"
+            }
+          ],
+          "answer": [
+            "A",
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：AB。对给定的电源，电动势 $E$ 和内阻 $r$ 一定，外电路电阻 $R$ 增大时，由 $I=\\frac{E}{R+r}$ 可知干路电流减小，由 $U=E-Ir$ 可知路端电压增大，A 正确。外电路断开时电流为零，内电压为零，电源两极间的电压等于电动势，B 正确。电源效率 $\\eta=\\frac{R}{R+r}\\times100\\%$，输出功率 $P_{出}=I^2R$ 在 $R=r$ 时最大，此时 $\\eta=50\\%$；当 $R>r$ 时，$R$ 增大，输出功率减小而效率增大，因此输出功率大时效率不一定高，C 错误。在纯电阻电路中 $P=\\frac{U^2}{R}$，对同一电阻，电压越大，电功率越大，D 错误。",
+          "tags": [
+            "闭合电路欧姆定律",
+            "路端电压",
+            "电源效率",
+            "电功率"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-circuits-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "电源电动势 $E=12\\ \\mathrm{V}$、内阻 $r=0.50\\ \\Omega$，通过理想电流表与一台电动机串联。电动机线圈电阻 $R_M=0.50\\ \\Omega$，电动机正常运转时电流表示数为 $I=2.0\\ \\mathrm{A}$。该电动机用轻绳竖直匀速提升质量 $m=1.0\\ \\mathrm{kg}$ 的重物，不计绳重、摩擦和空气阻力，取 $g=10\\ \\mathrm{m/s^2}$。则重物匀速上升的速度大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$2.2\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "B",
+              "text": "$2.4\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "C",
+              "text": "$0.20\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "D",
+              "text": "$2.0\\ \\mathrm{m/s}$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。电动机正常运转，属于非纯电阻元件，不能用 $U=IR_M$ 求其两端电压。电源总功率 $P_{总}=EI=12\\times2.0\\ \\mathrm{W}=24\\ \\mathrm{W}$，电源内阻消耗功率 $P_r=I^2r=2.0^2\\times0.50\\ \\mathrm{W}=2.0\\ \\mathrm{W}$，电动机输入功率 $P_M=P_{总}-P_r=22\\ \\mathrm{W}$（或电动机两端电压 $U_M=E-Ir=11\\ \\mathrm{V}$，$P_M=U_MI=22\\ \\mathrm{W}$）。电动机线圈发热功率 $P_{热}=I^2R_M=2.0^2\\times0.50\\ \\mathrm{W}=2.0\\ \\mathrm{W}$，电动机输出机械功率 $P_{出}=P_M-P_{热}=22\\ \\mathrm{W}-2.0\\ \\mathrm{W}=20\\ \\mathrm{W}$。重物匀速上升时，$P_{出}=mgv$，得 $v=\\frac{P_{出}}{mg}=\\frac{20}{1.0\\times10}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$，D 正确。A 项把电动机输入功率 $22\\ \\mathrm{W}$ 当作机械功率，得 $2.2\\ \\mathrm{m/s}$；B 项把电源总功率 $24\\ \\mathrm{W}$ 当作机械功率，得 $2.4\\ \\mathrm{m/s}$；C 项把线圈发热功率 $2.0\\ \\mathrm{W}$ 当作机械功率，得 $0.20\\ \\mathrm{m/s}$。",
+          "tags": [
+            "非纯电阻电路",
+            "电动机",
+            "电功率",
+            "能量守恒"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-magnetic-field",
+      "topic": "磁场与带电粒子在磁场中的运动",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-magnetic-field-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于磁感应强度和磁感线，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "磁感应强度是标量，只有大小没有方向"
+            },
+            {
+              "id": "B",
+              "text": "磁感线是磁场中真实存在的曲线"
+            },
+            {
+              "id": "C",
+              "text": "某点磁感应强度的方向与放在该点的小磁针 N 极受力方向相反"
+            },
+            {
+              "id": "D",
+              "text": "磁感应强度是描述磁场强弱和方向的物理量，其大小由磁场本身决定，与放入其中的试探电流元无关"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。磁感应强度是矢量，其大小和方向由磁场本身决定，与是否放入试探电流元无关，D 正确、A 错误。磁感线是为了形象描述磁场而假想的曲线，不是真实存在的，B 错误。某点磁感应强度的方向规定为放在该点的小磁针 N 极所受磁场力的方向（静止时 N 极所指的方向），C 错误。",
+          "tags": [
+            "磁感应强度",
+            "磁感线",
+            "磁场方向"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-magnetic-field-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "一带电粒子（比荷 $\\frac{q}{m}=1.0\\times10^8\\ \\mathrm{C/kg}$，不计重力）以速度 $v=2.0\\times10^6\\ \\mathrm{m/s}$ 垂直射入磁感应强度 $B=0.20\\ \\mathrm{T}$ 的匀强磁场，在磁场中做匀速圆周运动。则其轨道半径和周期分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.10\\ \\mathrm{m}$，$2\\pi\\times10^{-7}\\ \\mathrm{s}$"
+            },
+            {
+              "id": "B",
+              "text": "$0.20\\ \\mathrm{m}$，$2\\pi\\times10^{-7}\\ \\mathrm{s}$"
+            },
+            {
+              "id": "C",
+              "text": "$0.10\\ \\mathrm{m}$，$\\pi\\times10^{-7}\\ \\mathrm{s}$"
+            },
+            {
+              "id": "D",
+              "text": "$0.20\\ \\mathrm{m}$，$\\pi\\times10^{-7}\\ \\mathrm{s}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。带电粒子在匀强磁场中做匀速圆周运动，洛伦兹力提供向心力：$qvB=m\\frac{v^2}{r}$，得 $r=\\frac{mv}{qB}=\\frac{v}{(q/m)B}=\\frac{2.0\\times10^6}{1.0\\times10^8\\times0.20}\\ \\mathrm{m}=0.10\\ \\mathrm{m}$。周期 $T=\\frac{2\\pi m}{qB}=\\frac{2\\pi}{(q/m)B}=\\frac{2\\pi}{1.0\\times10^8\\times0.20}\\ \\mathrm{s}=\\pi\\times10^{-7}\\ \\mathrm{s}$，C 正确。A 项把周期多乘了 2；B 项把比荷误取为 $5.0\\times10^7\\ \\mathrm{C/kg}$，半径和周期均变为原来的 2 倍；D 项只把半径算成 $0.20\\ \\mathrm{m}$（如只在半径公式中把比荷取半）。",
+          "tags": [
+            "洛伦兹力",
+            "匀速圆周运动",
+            "轨道半径",
+            "周期"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-magnetic-field-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "在倾角 $\\theta=30^\\circ$ 的光滑绝缘斜面上，固定两根相距 $L=0.50\\ \\mathrm{m}$ 的平行金属导轨。质量 $m=0.10\\ \\mathrm{kg}$ 的导体棒 $ab$ 垂直放在导轨上，棒中通有大小 $I=2.0\\ \\mathrm{A}$ 的恒定电流（由外接电源提供），整个装置处于方向垂直斜面向上的匀强磁场中，导体棒保持静止。取 $g=10\\ \\mathrm{m/s^2}$。求：\n（1）导体棒受到的安培力大小 $F_A$；\n（2）磁感应强度 $B$ 的大小；\n（3）若仅将棒中电流反向（大小不变），导体棒开始运动时加速度的大小和方向。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）导体棒在光滑斜面上静止，受重力、支持力和安培力作用。磁场方向垂直斜面向上，安培力沿斜面方向；要使导体棒静止，安培力必须沿斜面向上，且与重力沿斜面向下的分力平衡：$F_A=mg\\sin\\theta=0.10\\times10\\times\\sin30^\\circ\\ \\mathrm{N}=0.50\\ \\mathrm{N}$。\n（2）安培力 $F_A=BIL$，得 $B=\\frac{F_A}{IL}=\\frac{0.50}{2.0\\times0.50}\\ \\mathrm{T}=0.50\\ \\mathrm{T}$。\n（3）仅将电流反向，安培力反向，变为沿斜面向下，大小仍为 $0.50\\ \\mathrm{N}$。导体棒所受合力沿斜面向下，由牛顿第二定律 $F_A+mg\\sin\\theta=ma$，得 $a=\\frac{0.50+0.50}{0.10}\\ \\mathrm{m/s^2}=10\\ \\mathrm{m/s^2}$，方向沿斜面向下。\n评分要点：①正确判断安培力沿斜面向上并求出 $F_A=0.50\\ \\mathrm{N}$（2 分）；②由 $F_A=BIL$ 求出 $B=0.50\\ \\mathrm{T}$（2 分）；③判断电流反向后安培力沿斜面向下，求出合力 $1.0\\ \\mathrm{N}$（2 分）；④求出 $a=10\\ \\mathrm{m/s^2}$、方向沿斜面向下（2 分）。本题满分 8 分。若第（3）问用 $a=g\\sin\\theta+\\frac{F_A}{m}$ 求解，同样给分。",
+          "explanation": "思路：磁场垂直斜面，安培力沿斜面方向；由导体棒静止可知安培力沿斜面向上并与重力沿斜面向下的分力平衡；由 $F=BIL$ 求磁感应强度；电流反向后安培力反向，由牛顿第二定律求加速度。易错点：误把安培力当作垂直斜面；漏掉重力沿斜面的分力；认为电流反向后加速度方向仍沿斜面向上；把 $BIL$ 中的 $L$ 误取为斜面长度。",
+          "tags": [
+            "安培力",
+            "左手定则",
+            "受力平衡",
+            "牛顿第二定律"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-magnetic-field-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于磁场、安培力和洛伦兹力，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "安培力的方向一定同时垂直于电流方向和磁场方向"
+            },
+            {
+              "id": "B",
+              "text": "运动电荷在磁场中一定受到洛伦兹力的作用"
+            },
+            {
+              "id": "C",
+              "text": "洛伦兹力对运动电荷不做功，因为它始终与电荷的运动方向垂直"
+            },
+            {
+              "id": "D",
+              "text": "带电粒子以垂直于磁场方向的速度射入匀强磁场，若只受洛伦兹力作用，则其动能不变、动量方向不断改变"
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：ACD。安培力方向由左手定则确定，始终垂直于电流方向和磁场方向所决定的平面，A 正确。洛伦兹力方向始终与电荷的速度方向垂直，因此洛伦兹力不做功，只改变速度方向、不改变速度大小，C 正确。带电粒子垂直于磁场方向射入匀强磁场且只受洛伦兹力时，做匀速圆周运动，动能不变，动量大小不变而方向时刻改变，D 正确。运动电荷在磁场中不一定受洛伦兹力，当电荷的运动方向与磁场方向平行时，洛伦兹力为零，B 错误。",
+          "tags": [
+            "安培力",
+            "洛伦兹力",
+            "左手定则",
+            "匀速圆周运动"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-magnetic-field-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "在真空中，有一方向垂直纸面向里的匀强磁场，磁感应强度 $B=0.20\\ \\mathrm{T}$，磁场区域位于水平直线边界 $MN$ 的上方。一带正电粒子（不计重力，比荷 $\\frac{q}{m}=1.0\\times10^8\\ \\mathrm{C/kg}$）从 $MN$ 上的 $O$ 点以速度 $v=2.0\\times10^6\\ \\mathrm{m/s}$ 射入磁场，速度方向在纸面内且与 $MN$ 成 $30^\\circ$ 角、斜向右上方。粒子经磁场偏转后再次从 $MN$ 射出。则粒子在磁场中运动的时间和射出点与 $O$ 点间的距离分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$\\frac{\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$，$0.10\\ \\mathrm{m}$"
+            },
+            {
+              "id": "B",
+              "text": "$\\frac{5\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$，$0.10\\ \\mathrm{m}$"
+            },
+            {
+              "id": "C",
+              "text": "$\\frac{5\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$，$0.20\\ \\mathrm{m}$"
+            },
+            {
+              "id": "D",
+              "text": "$\\frac{\\pi}{3}\\times10^{-7}\\ \\mathrm{s}$，$0.10\\ \\mathrm{m}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。由洛伦兹力提供向心力 $qvB=m\\frac{v^2}{r}$，得轨道半径 $r=\\frac{mv}{qB}=\\frac{v}{(q/m)B}=\\frac{2.0\\times10^6}{1.0\\times10^8\\times0.20}\\ \\mathrm{m}=0.10\\ \\mathrm{m}$。粒子做匀速圆周运动的周期 $T=\\frac{2\\pi m}{qB}=\\frac{2\\pi}{(q/m)B}=\\pi\\times10^{-7}\\ \\mathrm{s}$。粒子从边界上的 $O$ 点斜向右上方射入，磁场垂直纸面向里，由左手定则可知粒子所受洛伦兹力指向左上方，圆心在 $O$ 点左上方，轨迹为位于边界上方的一段大圆弧。由几何关系，入射速度方向与边界 $MN$ 的夹角为 $30^\\circ$，由弦切角关系，弦 $OP$ 所对的圆心角（小角）为 $60^\\circ$，粒子实际转过的圆心角为 $360^\\circ-60^\\circ=300^\\circ$，运动时间 $t=\\frac{300^\\circ}{360^\\circ}T=\\frac{5}{6}T=\\frac{5\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$。弦长 $OP=2r\\sin\\frac{60^\\circ}{2}=2r\\sin30^\\circ=r=0.10\\ \\mathrm{m}$，B 正确。A 项误按小圆弧 $60^\\circ$ 计算时间，得 $\\frac{\\pi}{6}\\times10^{-7}\\ \\mathrm{s}$；C 项把射出点与 $O$ 点间的距离当作直径 $2r=0.20\\ \\mathrm{m}$；D 项把圆心角误取为 $120^\\circ$，得到 $\\frac{\\pi}{3}\\times10^{-7}\\ \\mathrm{s}$。",
+          "tags": [
+            "洛伦兹力",
+            "有界磁场",
+            "圆周运动",
+            "几何关系"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-induction",
+      "topic": "电磁感应",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-induction-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "一闭合圆形线圈水平放在桌面上，匀强磁场竖直向下穿过线圈。若磁感应强度均匀增大，则从上往下看，线圈中感应电流的方向为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "逆时针方向"
+            },
+            {
+              "id": "B",
+              "text": "顺时针方向"
+            },
+            {
+              "id": "C",
+              "text": "没有感应电流"
+            },
+            {
+              "id": "D",
+              "text": "先顺时针方向，后逆时针方向"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。原磁场竖直向下且磁感应强度均匀增大，穿过线圈的磁通量增大；由楞次定律，感应电流的磁场要阻碍磁通量增大，方向竖直向上；再由安培定则（右手螺旋定则），从上往下看感应电流沿逆时针方向，A 正确。B 项把“阻碍增大”误判为感应磁场竖直向下，方向判反；C 项误认为磁场均匀变化不产生感应电流，实际上磁通量变化率恒定且不为零，会产生恒定感应电动势；D 项误认为感应电流方向会随时间周期性改变，与磁感应强度均匀变化不符。",
+          "tags": [
+            "楞次定律",
+            "感应电流方向",
+            "磁通量",
+            "安培定则"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-induction-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "在磁感应强度 $B=0.30\\ \\mathrm{T}$ 的匀强磁场中，一根长 $L=0.50\\ \\mathrm{m}$ 的金属棒垂直于磁场方向，以速度 $v=4.0\\ \\mathrm{m/s}$ 做切割磁感线运动，棒、速度方向与磁场方向两两垂直。金属棒两端通过导线与阻值 $R=2.0\\ \\Omega$ 的定值电阻相连构成闭合回路，金属棒电阻 $r=1.0\\ \\Omega$，导线电阻不计。则回路中的感应电流大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.30\\ \\mathrm{A}$"
+            },
+            {
+              "id": "B",
+              "text": "$0.20\\ \\mathrm{A}$"
+            },
+            {
+              "id": "C",
+              "text": "$0.60\\ \\mathrm{A}$"
+            },
+            {
+              "id": "D",
+              "text": "$0.15\\ \\mathrm{A}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。金属棒垂直切割磁感线，产生的感应电动势 $E=BLv=0.30\\times0.50\\times4.0\\ \\mathrm{V}=0.60\\ \\mathrm{V}$；由闭合电路欧姆定律，回路电流 $I=\\frac{E}{R+r}=\\frac{0.60}{2.0+1.0}\\ \\mathrm{A}=0.20\\ \\mathrm{A}$，B 正确。A 项忽略金属棒内阻，误用 $I=\\frac{E}{R}$ 得 0.30 A；C 项把感应电动势的数值直接当作电流，或误用 $I=\\frac{E}{r}$ 计算；D 项把内阻重复计算，误用总电阻 $R+2r=4.0\\ \\Omega$，得 0.15 A。",
+          "tags": [
+            "法拉第电磁感应定律",
+            "导体棒切割磁感线",
+            "闭合电路欧姆定律"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-induction-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "两根足够长、间距 $L=0.40\\ \\mathrm{m}$ 的光滑平行金属导轨固定在水平面内，处于竖直向下的匀强磁场中，磁感应强度 $B=0.50\\ \\mathrm{T}$，磁场区域足够大。质量 $m=0.20\\ \\mathrm{kg}$、电阻 $r=0.50\\ \\Omega$ 的金属棒垂直放在导轨上，棒始终与导轨接触良好且保持垂直；导轨左端接有阻值 $R=1.5\\ \\Omega$ 的定值电阻，导轨电阻不计。$t=0$ 时刻对金属棒施加沿导轨方向水平向右的恒力 $F=0.40\\ \\mathrm{N}$，棒由静止开始运动。当棒的速度大小达到 $v=2.0\\ \\mathrm{m/s}$ 时，求：\n（1）金属棒中产生的感应电动势大小；\n（2）通过金属棒的电流大小及金属棒所受安培力的大小和方向；\n（3）此时金属棒的加速度大小；\n（4）此时电阻 $R$ 消耗的电功率。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）金属棒垂直切割磁感线，感应电动势 $E=BLv=0.50\\times0.40\\times2.0\\ \\mathrm{V}=0.40\\ \\mathrm{V}$。\n（2）由闭合电路欧姆定律，回路电流 $I=\\frac{E}{R+r}=\\frac{0.40}{1.5+0.50}\\ \\mathrm{A}=0.20\\ \\mathrm{A}$；金属棒所受安培力 $F_A=BIL=0.50\\times0.20\\times0.40\\ \\mathrm{N}=0.040\\ \\mathrm{N}$。由楞次定律（或左手定则）可知，安培力方向与棒的运动方向相反，即水平向左。\n（3）取水平向右为正方向，由牛顿第二定律 $F-F_A=ma$，得 $a=\\frac{F-F_A}{m}=\\frac{0.40-0.040}{0.20}\\ \\mathrm{m/s^2}=1.8\\ \\mathrm{m/s^2}$，方向水平向右。\n（4）电阻 $R$ 消耗的电功率 $P=I^2R=(0.20)^2\\times1.5\\ \\mathrm{W}=0.060\\ \\mathrm{W}$。\n评分要点：①正确写出 $E=BLv$ 并求得 $E=0.40\\ \\mathrm{V}$（2 分）；②正确求出电流 $I=0.20\\ \\mathrm{A}$（2 分）；③正确求出安培力大小 $0.040\\ \\mathrm{N}$ 并判断方向水平向左（2 分，大小 1 分、方向 1 分）；④正确列牛顿第二定律并求得 $a=1.8\\ \\mathrm{m/s^2}$（2 分，漏减安培力得到 2.0 m/s² 不给分）；⑤正确求出 $P=0.060\\ \\mathrm{W}$（2 分）。本题满分 10 分。第（4）问用 $P=\\frac{R}{R+r}F_Av$ 或 $P=I^2R$ 等不同方法求得同样结果，均同样给分；题目只要求加速度大小，未答电流方向、加速度方向不扣分，但安培力方向必须正确。",
+          "explanation": "思路：棒切割磁感线产生感应电动势，回路电流由闭合电路欧姆定律求出；安培力阻碍棒相对磁场的运动，方向与棒的运动方向相反；再对棒应用牛顿第二定律求加速度，由 $P=I^2R$ 求电阻功率。易错点：漏掉金属棒内阻 $r$；把安培力方向误判为水平向右；列 $F=ma$ 时漏减安培力；求电阻 $R$ 的功率时误用总功率 $P=EI$ 或 $P=I^2(R+r)$；计算安培力时把电流或长度代错。",
+          "tags": [
+            "法拉第电磁感应定律",
+            "导体棒切割磁感线",
+            "闭合电路欧姆定律",
+            "安培力",
+            "牛顿第二定律"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-induction-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于电磁感应现象、楞次定律和自感现象，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "穿过闭合回路的磁通量越大，回路中产生的感应电动势就越大"
+            },
+            {
+              "id": "B",
+              "text": "楞次定律中的“阻碍”既可以表现为阻碍磁通量的变化，也可以表现为阻碍导体间的相对运动"
+            },
+            {
+              "id": "C",
+              "text": "在回路总电阻不变的条件下，导体棒垂直切割磁感线产生的感应电流大小与棒的速度大小成正比"
+            },
+            {
+              "id": "D",
+              "text": "线圈的自感电动势大小由线圈的自感系数决定，与线圈中电流变化的快慢无关"
+            }
+          ],
+          "answer": [
+            "B",
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：BC。楞次定律的“阻碍”不是阻止，而是延缓磁通量变化或阻碍导体间的相对运动，B 正确。导体棒垂直切割磁感线时 $E=BLv$，回路总电阻一定时 $I=\\frac{E}{R}\\propto v$，C 正确。感应电动势由磁通量的变化率决定，而不是由磁通量的大小决定：磁通量很大但保持不变的回路中感应电动势为零，A 错误。自感电动势 $E=L\\frac{\\Delta I}{\\Delta t}$，既与自感系数 $L$ 有关，也与电流变化的快慢有关，D 错误。",
+          "tags": [
+            "楞次定律",
+            "法拉第电磁感应定律",
+            "自感现象",
+            "感应电流"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-induction-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "两根足够长、间距 $L=0.40\\ \\mathrm{m}$ 的光滑平行金属导轨水平放置，处于竖直向下的匀强磁场中，磁感应强度 $B=0.50\\ \\mathrm{T}$。导轨左端接有阻值 $R=0.30\\ \\Omega$ 的定值电阻，导轨电阻不计。质量 $m=0.10\\ \\mathrm{kg}$、电阻 $r=0.10\\ \\Omega$ 的金属棒垂直放在导轨上，棒与导轨接触良好且始终垂直。某时刻给棒一个沿导轨方向水平向右的初速度 $v_0=4.0\\ \\mathrm{m/s}$，此后棒在水平方向上只受安培力作用，磁场范围和导轨长度均足够大。则棒从开始运动到最终停止的过程中，电阻 $R$ 上产生的热量和棒通过的位移分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.20\\ \\mathrm{J}$，$4.0\\ \\mathrm{m}$"
+            },
+            {
+              "id": "B",
+              "text": "$0.80\\ \\mathrm{J}$，$4.0\\ \\mathrm{m}$"
+            },
+            {
+              "id": "C",
+              "text": "$0.60\\ \\mathrm{J}$，$4.0\\ \\mathrm{m}$"
+            },
+            {
+              "id": "D",
+              "text": "$0.60\\ \\mathrm{J}$，$3.0\\ \\mathrm{m}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。棒向右运动时受到向左的安培力而减速，最终停止。设棒从开始运动到停止通过的位移为 $x$，回路中通过的电荷量为 $q$，平均感应电动势 $\\bar{E}=\\frac{\\Delta\\Phi}{\\Delta t}=\\frac{BLx}{\\Delta t}$，平均电流 $\\bar{I}=\\frac{\\bar{E}}{R+r}$，电荷量 $q=\\bar{I}\\Delta t=\\frac{BLx}{R+r}$。对棒应用动量定理，取向右为正方向：$-BL\\bar{I}\\Delta t=-BLq=0-mv_0$，即 $BLq=mv_0$，得 $x=\\frac{mv_0(R+r)}{B^2L^2}=\\frac{0.10\\times4.0\\times(0.30+0.10)}{0.50^2\\times0.40^2}\\ \\mathrm{m}=4.0\\ \\mathrm{m}$。再由能量守恒，回路产生的总热量 $Q=\\frac12mv_0^2=\\frac12\\times0.10\\times4.0^2\\ \\mathrm{J}=0.80\\ \\mathrm{J}$；串联电路中 $Q_R=\\frac{R}{R+r}Q=\\frac{0.30}{0.40}\\times0.80\\ \\mathrm{J}=0.60\\ \\mathrm{J}$，故 C 正确。A 项把金属棒电阻 $r$ 上产生的热量 $0.20\\ \\mathrm{J}$ 当作 $R$ 上的热量；B 项把回路总热量 $0.80\\ \\mathrm{J}$ 当作 $R$ 上的热量；D 项求位移时漏掉金属棒电阻 $r$，误用 $R=0.30\\ \\Omega$ 得 $x=3.0\\ \\mathrm{m}$。",
+          "tags": [
+            "电磁感应",
+            "动量定理",
+            "感应电荷量",
+            "焦耳热",
+            "能量守恒"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-ac-em",
+      "topic": "交变电流与电磁波",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-ac-em-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "某正弦式交变电流的电压瞬时值表达式为 $u=220\\sqrt{2}\\sin(100\\pi t)\\ \\mathrm{V}$（$t$ 的单位为 s）。则该交变电压的有效值和频率分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$220\\sqrt{2}\\ \\mathrm{V}$，$50\\ \\mathrm{Hz}$"
+            },
+            {
+              "id": "B",
+              "text": "$220\\sqrt{2}\\ \\mathrm{V}$，$100\\ \\mathrm{Hz}$"
+            },
+            {
+              "id": "C",
+              "text": "$220\\ \\mathrm{V}$，$50\\ \\mathrm{Hz}$"
+            },
+            {
+              "id": "D",
+              "text": "$220\\ \\mathrm{V}$，$100\\ \\mathrm{Hz}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。由 $u=U_m\\sin\\omega t$ 知电压最大值 $U_m=220\\sqrt{2}\\ \\mathrm{V}$，有效值 $U=\\frac{U_m}{\\sqrt{2}}=220\\ \\mathrm{V}$；角频率 $\\omega=100\\pi\\ \\mathrm{rad/s}$，频率 $f=\\frac{\\omega}{2\\pi}=50\\ \\mathrm{Hz}$，C 正确。A、B 项把最大值 $220\\sqrt{2}\\ \\mathrm{V}$ 当作有效值；D 项误认为角频率 $\\omega=100\\pi\\ \\mathrm{rad/s}$ 就对应频率 100 Hz，忽略了 $\\omega=2\\pi f$ 中的 $2\\pi$。",
+          "tags": [
+            "正弦交流电",
+            "有效值",
+            "频率",
+            "瞬时值表达式"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-ac-em-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "一理想变压器原线圈匝数 $n_1=1100$ 匝，副线圈匝数 $n_2=220$ 匝，原线圈两端加有效值 $U_1=220\\ \\mathrm{V}$ 的正弦交流电压，副线圈仅接一个阻值 $R=11\\ \\Omega$ 的定值电阻，其他电阻不计。则原线圈中的电流有效值为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.16\\ \\mathrm{A}$"
+            },
+            {
+              "id": "B",
+              "text": "$4.0\\ \\mathrm{A}$"
+            },
+            {
+              "id": "C",
+              "text": "$20\\ \\mathrm{A}$"
+            },
+            {
+              "id": "D",
+              "text": "$0.80\\ \\mathrm{A}$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。由理想变压器电压比 $\\frac{U_1}{U_2}=\\frac{n_1}{n_2}$ 得 $U_2=U_1\\frac{n_2}{n_1}=220\\times\\frac{220}{1100}\\ \\mathrm{V}=44\\ \\mathrm{V}$；副线圈电流 $I_2=\\frac{U_2}{R}=\\frac{44}{11}\\ \\mathrm{A}=4.0\\ \\mathrm{A}$，输出功率 $P_2=U_2I_2=176\\ \\mathrm{W}$。理想变压器输入功率等于输出功率，$P_1=U_1I_1=P_2$，得 $I_1=\\frac{176}{220}\\ \\mathrm{A}=0.80\\ \\mathrm{A}$，也可由 $\\frac{I_1}{I_2}=\\frac{n_2}{n_1}$ 直接求得，D 正确。A 项误用匝数比的平方，把电流比当作 $\\frac{n_2^2}{n_1^2}$，得到 0.16 A；B 项把副线圈电流 4.0 A 当作原线圈电流；C 项把电流与匝数的关系用反，误用 $I_1=I_2\\frac{n_1}{n_2}=4.0\\times5\\ \\mathrm{A}=20\\ \\mathrm{A}$。",
+          "tags": [
+            "理想变压器",
+            "匝数比",
+            "电流有效值",
+            "电功率"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-ac-em-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "某小型水电站发电机输出功率 $P=45\\ \\mathrm{kW}$，输出电压 $U_1=450\\ \\mathrm{V}$，通过升压变压器升压后向远处输电。升压变压器原、副线圈匝数比 $n_1:n_2=1:50$，输电线总电阻 $R_0=250\\ \\Omega$，用户端通过降压变压器获得 $U_4=220\\ \\mathrm{V}$ 的电压。变压器均为理想变压器，求：\n（1）升压变压器副线圈电压 $U_2$ 和输电线中的电流 $I_2$；\n（2）输电线上损失的功率和用户得到的功率；\n（3）降压变压器原、副线圈匝数比 $n_3:n_4$。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）由 $\\frac{U_1}{U_2}=\\frac{n_1}{n_2}$ 得 $U_2=U_1\\frac{n_2}{n_1}=450\\times50\\ \\mathrm{V}=2.25\\times10^4\\ \\mathrm{V}$；输电线中的电流 $I_2=\\frac{P}{U_2}=\\frac{45\\times10^3}{2.25\\times10^4}\\ \\mathrm{A}=2.0\\ \\mathrm{A}$。\n（2）输电线上损失的功率 $P_{\\text{loss}}=I_2^2R_0=(2.0)^2\\times250\\ \\mathrm{W}=1.0\\times10^3\\ \\mathrm{W}=1.0\\ \\mathrm{kW}$；用户得到的功率 $P_{\\text{user}}=P-P_{\\text{loss}}=45\\ \\mathrm{kW}-1.0\\ \\mathrm{kW}=44\\ \\mathrm{kW}$。\n（3）输电线上的电压损失 $\\Delta U=I_2R_0=2.0\\times250\\ \\mathrm{V}=500\\ \\mathrm{V}$，降压变压器输入电压 $U_3=U_2-\\Delta U=2.25\\times10^4\\ \\mathrm{V}-500\\ \\mathrm{V}=2.20\\times10^4\\ \\mathrm{V}$；故 $\\frac{n_3}{n_4}=\\frac{U_3}{U_4}=\\frac{22000}{220}=\\frac{100}{1}$，即 $n_3:n_4=100:1$。\n评分要点：①求得 $U_2=2.25\\times10^4\\ \\mathrm{V}$（2 分）和 $I_2=2.0\\ \\mathrm{A}$（2 分）；②求得输电线损失功率 $1.0\\ \\mathrm{kW}$（2 分）和用户得到功率 $44\\ \\mathrm{kW}$（2 分）；③求得 $U_3=2.20\\times10^4\\ \\mathrm{V}$（1 分）和 $n_3:n_4=100:1$（1 分）。本题满分 10 分。若先由 $U_3=U_2-I_2R_0$ 求降压变压器输入电压再求匝数比，或先求用户电流 $I_4=\\frac{P_{\\text{user}}}{U_4}=200\\ \\mathrm{A}$ 再用 $\\frac{I_3}{I_4}=\\frac{n_4}{n_3}$ 求匝数比，方法正确同样给分；把损失功率写成 $P_{\\text{loss}}=\\frac{U_2^2}{R_0}$ 属于错误方法，不给分。",
+          "explanation": "思路：升压变压器副线圈电压由匝数比和输入电压决定，输电线电流由输送功率和输送电压决定；线损功率用 $P_{\\text{loss}}=I_2^2R_0$，输电线上电压损失用 $\\Delta U=I_2R_0$；降压变压器输入电压等于升压变压器输出电压减去输电线上的电压损失。易错点：误用 $P_{\\text{loss}}=\\frac{U_2^2}{R_0}$；把输电线电流与用户电流混淆；求降压比时漏减输电线上的电压损失；把匝数比写反。",
+          "tags": [
+            "理想变压器",
+            "远距离输电",
+            "输电线损耗",
+            "匝数比"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-ac-em-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于交变电流、理想变压器和电磁波，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "正弦式交变电流的有效值等于其最大值的 $\\sqrt{2}$ 倍"
+            },
+            {
+              "id": "B",
+              "text": "理想变压器只能改变交变电压，不能改变恒定直流电压"
+            },
+            {
+              "id": "C",
+              "text": "远距离输电时，在输送功率一定的条件下，提高输电电压可以减小输电线上的电流，从而减少输电线上的功率损失"
+            },
+            {
+              "id": "D",
+              "text": "电磁波可以在真空中传播，真空中所有电磁波的传播速度都相同"
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：BCD。正弦式交变电流的有效值等于最大值的 $\\frac{1}{\\sqrt{2}}$（即 $\\frac{\\sqrt{2}}{2}$）倍，A 把关系写反，错误。理想变压器利用电磁感应原理工作，原线圈中必须是变化的电流才能在副线圈中产生感应电动势，因此不能改变恒定直流电压，B 正确。输送功率一定时，输电电压 $U$ 越高，输电线电流 $I=\\frac{P}{U}$ 越小，线损功率 $P_{\\text{loss}}=I^2R_0$ 越小，C 正确。电磁波的传播不需要介质，可以在真空中传播，真空中所有电磁波的传播速度都等于 $c$（约 $3.0\\times10^8\\ \\mathrm{m/s}$），与频率无关，D 正确。",
+          "tags": [
+            "有效值",
+            "理想变压器",
+            "远距离输电",
+            "电磁波"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-ac-em-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "匝数 $N=100$ 匝、面积 $S=0.020\\ \\mathrm{m^2}$ 的矩形线圈，在磁感应强度 $B=0.50\\ \\mathrm{T}$ 的匀强磁场中绕垂直于磁场方向的固定轴匀速转动，角速度 $\\omega=100\\ \\mathrm{rad/s}$。线圈两端与阻值 $R=10\\ \\Omega$ 的定值电阻构成闭合回路，线圈电阻和导线电阻均不计。从线圈平面与磁场垂直的位置开始计时，则在线圈转过 $\\frac14$ 周期的过程中通过电阻的电荷量，以及线圈转动一个周期内电阻产生的热量分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.10\\ \\mathrm{C}$，$10\\pi\\ \\mathrm{J}$"
+            },
+            {
+              "id": "B",
+              "text": "$0.10\\ \\mathrm{C}$，$20\\pi\\ \\mathrm{J}$"
+            },
+            {
+              "id": "C",
+              "text": "$0.20\\ \\mathrm{C}$，$10\\pi\\ \\mathrm{J}$"
+            },
+            {
+              "id": "D",
+              "text": "$0.10\\ \\mathrm{C}$，$5\\pi\\ \\mathrm{J}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。线圈中感应电动势最大值 $E_m=NBS\\omega=100\\times0.50\\times0.020\\times100\\ \\mathrm{V}=100\\ \\mathrm{V}$。从线圈平面与磁场垂直的位置开始计时，转过 $\\frac14$ 周期时磁通量由 $\\Phi_1=BS$ 变为 $\\Phi_2=0$，故 $\\Delta\\Phi=BS$，通过电阻的电荷量 $q=\\bar{I}\\Delta t=\\frac{N\\Delta\\Phi}{R}=\\frac{100\\times0.50\\times0.020}{10}\\ \\mathrm{C}=0.10\\ \\mathrm{C}$。计算热量必须用有效值，$E=\\frac{E_m}{\\sqrt{2}}=50\\sqrt{2}\\ \\mathrm{V}$，周期 $T=\\frac{2\\pi}{\\omega}=\\frac{\\pi}{50}\\ \\mathrm{s}$，一个周期内产生的热量 $Q=\\frac{E^2}{R}T=\\frac{(50\\sqrt{2})^2}{10}\\times\\frac{\\pi}{50}\\ \\mathrm{J}=10\\pi\\ \\mathrm{J}\\approx31.4\\ \\mathrm{J}$，A 正确。B 项用最大值代替有效值计算热量，误得 $Q'=\\frac{E_m^2}{R}T=20\\pi\\ \\mathrm{J}$；C 项把 $\\frac14$ 周期内磁通量的变化量错算为 $2BS$，电荷量误得 0.20 C；D 项把热量按半个周期计算，误得 $5\\pi\\ \\mathrm{J}$。",
+          "tags": [
+            "交变电流",
+            "有效值",
+            "感应电荷量",
+            "焦耳热",
+            "法拉第电磁感应定律"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-optics",
+      "topic": "几何光学与光的波动性",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-optics-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "下列光学现象中，由光的干涉形成的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "雨后天空中出现彩虹"
+            },
+            {
+              "id": "B",
+              "text": "阳光下肥皂膜表面出现的彩色条纹"
+            },
+            {
+              "id": "C",
+              "text": "激光照射不透明小圆板时，在其阴影中心出现的亮斑（泊松亮斑）"
+            },
+            {
+              "id": "D",
+              "text": "通过偏振片观看立体电影时看到的立体效果"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。肥皂膜上、下表面反射的两列光波频率相同、相位差恒定，在薄膜表面相遇发生薄膜干涉，形成彩色条纹，B 正确。雨后彩虹是太阳光经小水滴折射、色散形成的，A 错误。泊松亮斑是光绕过不透明圆板边缘发生衍射形成的，C 错误。立体电影利用两片偏振片的透振方向不同，使左右眼看到不同画面，属于光的偏振现象，D 错误。",
+          "tags": [
+            "光的干涉",
+            "薄膜干涉",
+            "光的衍射",
+            "光的偏振"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-optics-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "一束单色光从空气以 $45^\\circ$ 的入射角射入某种均匀透明介质，折射角为 $30^\\circ$。已知真空中光速 $c=3.0\\times10^8\\ \\mathrm{m/s}$，则该光在该介质中的传播速度大小为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$1.5\\sqrt{2}\\times10^8\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "B",
+              "text": "$2.0\\times10^8\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "C",
+              "text": "$3\\sqrt{2}\\times10^8\\ \\mathrm{m/s}$"
+            },
+            {
+              "id": "D",
+              "text": "$1.5\\times10^8\\ \\mathrm{m/s}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。由折射定律 $n=\\frac{\\sin i}{\\sin r}=\\frac{\\sin45^\\circ}{\\sin30^\\circ}=\\frac{\\sqrt{2}/2}{1/2}=\\sqrt{2}$；光在介质中的传播速度 $v=\\frac{c}{n}=\\frac{3.0\\times10^8}{\\sqrt{2}}\\ \\mathrm{m/s}=1.5\\sqrt{2}\\times10^8\\ \\mathrm{m/s}\\approx2.1\\times10^8\\ \\mathrm{m/s}$，A 正确。B 项误取折射率 $n=1.5$；C 项误用 $v=cn$；D 项误取折射率 $n=2$，即把 $\\frac{\\sin45^\\circ}{\\sin30^\\circ}$ 错算为 2。",
+          "tags": [
+            "折射定律",
+            "折射率",
+            "光速",
+            "光的传播速度"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-optics-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "在平静水池底部有一点光源，水深 $h=2.0\\ \\mathrm{m}$，水的折射率 $n=\\sqrt{2}$，水面足够大，空气的折射率视为 1。点光源向各个方向发出单色光，只考虑光线第一次到达水面时的折射或全反射。求：\n（1）水对空气的临界角 $C$；\n（2）能从水面射出的光在水面上形成的透光区域的半径 $r$；\n（3）该透光区域的面积 $S$（结果保留三位有效数字）；\n（4）若某光线到达水面时的入射角为 $60^\\circ$，判断它能否从水面射出，并说明理由。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）由全反射临界角公式 $\\sin C=\\frac{1}{n}=\\frac{1}{\\sqrt{2}}$，得临界角 $C=45^\\circ$。\n（2）点光源发出的光射到水面时，入射角小于或等于临界角的光能折射出水面，透光区域边缘光线的入射角等于临界角 $C$。由几何关系 $r=h\\tan C=2.0\\times\\tan45^\\circ\\ \\mathrm{m}=2.0\\ \\mathrm{m}$。\n（3）透光区域为圆形，面积 $S=\\pi r^2=\\pi\\times(2.0)^2\\ \\mathrm{m^2}=4\\pi\\ \\mathrm{m^2}\\approx12.6\\ \\mathrm{m^2}$。\n（4）因为光从水射向空气，且入射角 $60^\\circ>C=45^\\circ$，所以该光线在水面发生全反射，不能从水面射出。\n评分要点：①正确写出 $\\sin C=\\frac{1}{n}$ 并求得 $C=45^\\circ$（2 分）；②正确说明透光区域边缘光线的入射角等于临界角，求得 $r=2.0\\ \\mathrm{m}$（3 分，关系式 2 分、结果 1 分）；③求得 $S=4\\pi\\ \\mathrm{m^2}\\approx12.6\\ \\mathrm{m^2}$（2 分）；④正确判断不能射出并说明全反射条件（3 分，判断 1 分、理由 2 分）。本题满分 10 分。第（2）问用 $r=\\frac{h\\sin C}{\\sqrt{1-\\sin^2C}}$ 求解正确同样给分；第（3）问写成 $4\\pi\\ \\mathrm{m^2}$ 或 $12.6\\ \\mathrm{m^2}$ 均给分，只写数值不带单位扣 1 分；第（4）问只答“不能”而不说明理由扣 2 分。",
+          "explanation": "思路：点光源发出的光射到水面时，入射角不大于临界角的光才能折射出水面，其边界光线的入射角等于临界角；由几何关系 $r=h\\tan C$ 求半径，再由圆面积公式求面积。易错点：把临界角公式写成 $\\sin C=n$；把半径误写成 $h\\sin C$ 或 $\\frac{h}{\\cos C}$；忽略光是从水射向空气这一条件而直接套用临界角；计算面积时忘记平方或漏写单位。",
+          "tags": [
+            "全反射",
+            "临界角",
+            "折射率",
+            "几何光学"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-optics-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于光的干涉、衍射、偏振和光导纤维，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "用同一双缝干涉装置做实验，红光的相邻亮条纹间距大于紫光的相邻亮条纹间距"
+            },
+            {
+              "id": "B",
+              "text": "光的偏振现象说明光是一种纵波"
+            },
+            {
+              "id": "C",
+              "text": "光导纤维能传输光信号，利用了光的全反射，其内芯的折射率应小于外套的折射率"
+            },
+            {
+              "id": "D",
+              "text": "光的衍射现象说明光具有波动性；在相同条件下，波长越长的光衍射现象越明显"
+            }
+          ],
+          "answer": [
+            "A",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：AD。双缝干涉相邻亮条纹间距 $\\Delta x=\\frac{L}{d}\\lambda$，红光波长大于紫光波长，故红光的条纹间距较大，A 正确。偏振现象说明光是横波，B 错误。光导纤维利用全反射传输光信号，全反射要求光从光密介质射向光疏介质，因此内芯的折射率应大于外套的折射率，C 错误。衍射是波特有的现象，能说明光具有波动性；波长越长，衍射现象越明显，D 正确。",
+          "tags": [
+            "双缝干涉",
+            "光的偏振",
+            "全反射",
+            "光的衍射"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-optics-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "一束单色光从空气以 $60^\\circ$ 的入射角射到一块上、下表面平行的玻璃砖上表面，玻璃砖的折射率 $n=\\sqrt{3}$、厚度 $d=3.0\\ \\mathrm{cm}$，光从下表面射出。已知真空中光速 $c=3.0\\times10^8\\ \\mathrm{m/s}$。则光在玻璃砖中传播的时间，以及出射光线相对入射光线的侧移量（两平行光线间的垂直距离）分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$1.0\\times10^{-10}\\ \\mathrm{s}$，$1.73\\ \\mathrm{cm}$"
+            },
+            {
+              "id": "B",
+              "text": "$2.0\\times10^{-10}\\ \\mathrm{s}$，$1.50\\ \\mathrm{cm}$"
+            },
+            {
+              "id": "C",
+              "text": "$2.0\\times10^{-10}\\ \\mathrm{s}$，$3.00\\ \\mathrm{cm}$"
+            },
+            {
+              "id": "D",
+              "text": "$2.0\\times10^{-10}\\ \\mathrm{s}$，$1.73\\ \\mathrm{cm}$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。由折射定律 $n=\\frac{\\sin i}{\\sin r}$ 得 $\\sin r=\\frac{\\sin60^\\circ}{\\sqrt{3}}=\\frac{\\sqrt{3}/2}{\\sqrt{3}}=\\frac12$，故折射角 $r=30^\\circ$。光在玻璃砖中沿折射光线传播，路程 $s=\\frac{d}{\\cos r}=\\frac{3.0\\times10^{-2}}{\\cos30^\\circ}\\ \\mathrm{m}=0.020\\sqrt{3}\\ \\mathrm{m}$；光在玻璃中的速度 $v=\\frac{c}{n}=\\frac{3.0\\times10^8}{\\sqrt{3}}\\ \\mathrm{m/s}=\\sqrt{3}\\times10^8\\ \\mathrm{m/s}$；传播时间 $t=\\frac{s}{v}=\\frac{0.020\\sqrt{3}}{\\sqrt{3}\\times10^8}\\ \\mathrm{s}=2.0\\times10^{-10}\\ \\mathrm{s}$。由于上、下表面平行，出射光线与入射光线平行，侧移量 $\\Delta x=\\frac{d\\sin(i-r)}{\\cos r}=\\frac{3.0\\times\\sin(60^\\circ-30^\\circ)}{\\cos30^\\circ}\\ \\mathrm{cm}=\\sqrt{3}\\ \\mathrm{cm}\\approx1.73\\ \\mathrm{cm}$，D 正确。A 项把时间误算为 $t=\\frac{d}{c}=1.0\\times10^{-10}\\ \\mathrm{s}$；B 项求侧移量时漏除 $\\cos r$，误得 $d\\sin(i-r)=1.50\\ \\mathrm{cm}$；C 项求侧移量时把分母 $\\cos r$ 误写成 $\\cos i$，误得 $3.00\\ \\mathrm{cm}$。此外，若漏掉光在玻璃中斜射的路程，误用 $t=\\frac{d}{v}$ 会得到约 $1.7\\times10^{-10}\\ \\mathrm{s}$；若误用真空光速计算斜射路程，会得到约 $1.2\\times10^{-10}\\ \\mathrm{s}$，这些也是常见错误。",
+          "tags": [
+            "折射定律",
+            "光在介质中的传播速度",
+            "平行玻璃砖",
+            "光路分析"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-modern",
+      "topic": "波粒二象性、原子结构与原子核",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-modern-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于光电效应，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "入射光越强，光电子的最大初动能越大"
+            },
+            {
+              "id": "B",
+              "text": "只要入射光照射时间足够长，任何金属都能发生光电效应"
+            },
+            {
+              "id": "C",
+              "text": "光电效应中逸出的光电子就是入射光的光子"
+            },
+            {
+              "id": "D",
+              "text": "能否发生光电效应取决于入射光的频率是否达到或超过金属的极限频率"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。是否发生光电效应取决于入射光频率是否达到或超过该金属的极限频率，与光照强度和照射时间无关，D 正确。在频率一定时，增大入射光强度只能增加单位时间内逸出的光电子数，光电子的最大初动能不变；最大初动能由入射光频率和金属逸出功决定，A 错误。若入射光频率低于极限频率，无论照射时间多长都不能发生光电效应，B 错误。光电子是金属中的电子吸收光子能量后逸出的，不是光子本身，C 错误。",
+          "tags": [
+            "光电效应",
+            "极限频率",
+            "光电子",
+            "最大初动能"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-modern-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "某金属的逸出功为 $W_0=2.00\\ \\mathrm{eV}$。用波长 $\\lambda=400\\ \\mathrm{nm}$ 的单色光照射该金属，已知普朗克常量 $h=6.63\\times10^{-34}\\ \\mathrm{J\\cdot s}$，真空中光速 $c=3.0\\times10^8\\ \\mathrm{m/s}$，元电荷 $e=1.60\\times10^{-19}\\ \\mathrm{C}$。则该金属表面逸出的光电子的最大初动能为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$3.11\\ \\mathrm{eV}$"
+            },
+            {
+              "id": "B",
+              "text": "$2.00\\ \\mathrm{eV}$"
+            },
+            {
+              "id": "C",
+              "text": "$1.11\\ \\mathrm{eV}$"
+            },
+            {
+              "id": "D",
+              "text": "$5.11\\ \\mathrm{eV}$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。入射光子的能量 $E=h\\nu=\\frac{hc}{\\lambda}=\\frac{6.63\\times10^{-34}\\times3.0\\times10^8}{400\\times10^{-9}}\\ \\mathrm{J}\\approx4.97\\times10^{-19}\\ \\mathrm{J}\\approx3.11\\ \\mathrm{eV}$。由爱因斯坦光电效应方程 $E_k=E-W_0\\approx3.11\\ \\mathrm{eV}-2.00\\ \\mathrm{eV}=1.11\\ \\mathrm{eV}$，C 正确。A 项把入射光子的能量当作光电子的最大初动能；B 项把逸出功当作光电子的最大初动能；D 项误将光子能量与逸出功相加。",
+          "tags": [
+            "光电效应方程",
+            "光子能量",
+            "逸出功",
+            "最大初动能"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-modern-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "静止的铀核 $^{238}_{92}\\mathrm{U}$ 发生一次 $\\alpha$ 衰变，生成钍核 $^{234}_{90}\\mathrm{Th}$ 和 $\\alpha$ 粒子。已知 $^{238}_{92}\\mathrm{U}$、$^{234}_{90}\\mathrm{Th}$、$^{4}_{2}\\mathrm{He}$ 的质量分别为 $238.05079\\ \\mathrm{u}$、$234.04360\\ \\mathrm{u}$、$4.00260\\ \\mathrm{u}$，$1\\ \\mathrm{u}$ 相当于 $931.5\\ \\mathrm{MeV}$，衰变释放的核能全部转化为钍核和 $\\alpha$ 粒子的动能。求：\n（1）写出该 $\\alpha$ 衰变的核反应方程；\n（2）该衰变释放的核能（结果保留三位有效数字，用 MeV 表示）；\n（3）衰变后 $\\alpha$ 粒子与钍核的动能之比，以及 $\\alpha$ 粒子的动能（结果保留三位有效数字，用 MeV 表示）。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）核反应方程为 $^{238}_{92}\\mathrm{U}\\to^{234}_{90}\\mathrm{Th}+^{4}_{2}\\mathrm{He}$。\n（2）质量亏损 $\\Delta m=238.05079\\ \\mathrm{u}-234.04360\\ \\mathrm{u}-4.00260\\ \\mathrm{u}=0.00459\\ \\mathrm{u}$；释放的核能 $\\Delta E=\\Delta m\\times931.5\\ \\mathrm{MeV}=0.00459\\times931.5\\ \\mathrm{MeV}\\approx4.28\\ \\mathrm{MeV}$。\n（3）衰变前铀核静止，由动量守恒定律，衰变后钍核与 $\\alpha$ 粒子的动量大小相等、方向相反，即 $m_{\\mathrm{Th}}v_{\\mathrm{Th}}=m_{\\alpha}v_{\\alpha}$。两粒子的动能之比 $\\frac{E_{\\alpha}}{E_{\\mathrm{Th}}}=\\frac{m_{\\mathrm{Th}}}{m_{\\alpha}}=\\frac{234}{4}=\\frac{117}{2}$（即 $58.5:1$）。又 $E_{\\alpha}+E_{\\mathrm{Th}}=\\Delta E$，所以 $E_{\\alpha}=\\frac{m_{\\mathrm{Th}}}{m_{\\mathrm{Th}}+m_{\\alpha}}\\Delta E=\\frac{234}{238}\\times4.28\\ \\mathrm{MeV}\\approx4.21\\ \\mathrm{MeV}$；若用未取整的 $\\Delta E\\approx4.2756\\ \\mathrm{MeV}$ 计算，得 $E_{\\alpha}\\approx4.20\\ \\mathrm{MeV}$，两种结果均正确。\n评分要点：①正确写出核反应方程，质量数守恒、电荷数守恒（2 分，质量数、电荷数各 1 分）；②正确求出质量亏损 $0.00459\\ \\mathrm{u}$（2 分）并求出释放的核能约 $4.28\\ \\mathrm{MeV}$（2 分）；③由动量守恒得出两粒子动量大小相等（1 分），求得动能比 $117:2$（1 分），求得 $E_{\\alpha}\\approx4.20\\ \\mathrm{MeV}$（2 分，4.20～4.21 MeV 均可）。本题满分 10 分。第（3）问用 $E=\\frac{p^2}{2m}$ 推出动能与质量成反比同样给分；只写动能比而未求 $E_{\\alpha}$ 扣 2 分。",
+          "explanation": "思路：α衰变满足质量数守恒和电荷数守恒；释放的核能由质量亏损和质能方程求出；静止原子核衰变前后动量守恒，两粒子动能与质量成反比。易错点：核反应方程漏写质量数或电荷数；质量亏损计算时漏减某一粒子的质量；误认为α粒子与钍核动能相等，或把动能之比写成质量比 $4:234$；忽略“静止”条件而无法使用动量守恒。",
+          "tags": [
+            "α衰变",
+            "核反应方程",
+            "质量亏损",
+            "质能方程",
+            "动量守恒"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-modern-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于光电效应、原子跃迁和原子核，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "在光电效应中，保持入射光频率不变，增大入射光强度，光电子的最大初动能增大"
+            },
+            {
+              "id": "B",
+              "text": "β衰变中放出的β射线是原子核外电子脱离原子后形成的电子流"
+            },
+            {
+              "id": "C",
+              "text": "氢原子从高能级向低能级跃迁时，辐射光子的能量等于两个能级的能量之差"
+            },
+            {
+              "id": "D",
+              "text": "放射性元素的半衰期由原子核内部因素决定，与原子所处的化学状态及外部温度、压强无关"
+            }
+          ],
+          "answer": [
+            "C",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：CD。光电效应中，入射光频率不变时，光电子的最大初动能不变；增大光强只增加单位时间内逸出的光电子数，A 错误。β衰变是原子核内的中子转化为质子时放出一个电子，β射线来自原子核内部，不是核外电子，B 错误。由玻尔理论，原子从高能级向低能级跃迁时辐射的光子能量 $h\\nu=E_m-E_n$，等于两能级能量之差，C 正确。半衰期是大量原子核中有半数发生衰变所需的时间，由原子核内部结构决定，与化学状态、温度、压强等外部条件无关，D 正确。",
+          "tags": [
+            "光电效应",
+            "β衰变",
+            "能级跃迁",
+            "半衰期"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-modern-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "一群处于 $n=4$ 能级的氢原子向低能级跃迁。已知氢原子第 $n$ 能级的能量为 $E_n=-\\frac{13.6}{n^2}\\ \\mathrm{eV}$。用这群氢原子跃迁所辐射的光照射逸出功为 $W_0=2.25\\ \\mathrm{eV}$ 的某金属，则能使该金属发生光电效应的光子种类数，以及逸出光电子的最大初动能分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "4 种，$12.75\\ \\mathrm{eV}$"
+            },
+            {
+              "id": "B",
+              "text": "4 种，$10.50\\ \\mathrm{eV}$"
+            },
+            {
+              "id": "C",
+              "text": "3 种，$10.50\\ \\mathrm{eV}$"
+            },
+            {
+              "id": "D",
+              "text": "6 种，$10.50\\ \\mathrm{eV}$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。一群处于 $n=4$ 能级的氢原子向低能级跃迁，可能辐射的光子能量（记 $E_{mn}=E_m-E_n$）为：$E_{41}=12.75\\ \\mathrm{eV}$，$E_{42}=2.55\\ \\mathrm{eV}$，$E_{43}=0.66\\ \\mathrm{eV}$，$E_{31}=12.09\\ \\mathrm{eV}$，$E_{32}=1.89\\ \\mathrm{eV}$，$E_{21}=10.20\\ \\mathrm{eV}$，共 6 种不同频率的光子。发生光电效应需满足 $h\\nu>W_0=2.25\\ \\mathrm{eV}$，符合条件的为 $12.75\\ \\mathrm{eV}$、$2.55\\ \\mathrm{eV}$、$12.09\\ \\mathrm{eV}$、$10.20\\ \\mathrm{eV}$，共 4 种，故 C、D 项错误。其中能量最大的光子为 $12.75\\ \\mathrm{eV}$，由光电效应方程，光电子的最大初动能 $E_k=12.75\\ \\mathrm{eV}-2.25\\ \\mathrm{eV}=10.50\\ \\mathrm{eV}$，B 正确。A 项漏减逸出功，错把最大光子能量 $12.75\\ \\mathrm{eV}$ 当作最大初动能。",
+          "tags": [
+            "氢原子能级",
+            "跃迁",
+            "光电效应",
+            "光子能量"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-experiments",
+      "topic": "物理实验与探究",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-experiments-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "关于高中物理实验中打点计时器的使用，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "电火花计时器使用 220 V 交流电源，当电源频率为 50 Hz 时，每隔 0.02 s 打一个点"
+            },
+            {
+              "id": "B",
+              "text": "电磁打点计时器使用 220 V 交流电源"
+            },
+            {
+              "id": "C",
+              "text": "打点计时器打出的纸带可以直接读出物体在某一时刻的瞬时速度"
+            },
+            {
+              "id": "D",
+              "text": "纸带上相邻两点间的距离越大，说明物体运动得越慢"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。电火花计时器使用 220 V 交流电源，电源频率为 50 Hz 时打点周期 $T=\\frac1f=0.02\\ \\mathrm{s}$，A 正确。电磁打点计时器使用低压交流电源（工作电压约 8 V，不同型号略有差异），不能接 220 V 交流电源，B 错误。打点计时器测量的是时间间隔和位移，纸带上不能直接读出瞬时速度，需用平均速度或逐差法间接求出，C 错误。在时间间隔一定时，相邻两点间的距离越大说明物体运动越快，D 错误。",
+          "tags": [
+            "打点计时器",
+            "打点周期",
+            "纸带处理",
+            "实验仪器"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-experiments-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "某同学用电压表、电流表和滑动变阻器测量一节干电池的电动势和内阻，将电压表视为理想电压表。改变滑动变阻器接入电路的阻值，测得两组数据：电流 $I_1=0.20\\ \\mathrm{A}$ 时路端电压 $U_1=1.40\\ \\mathrm{V}$；电流 $I_2=0.50\\ \\mathrm{A}$ 时路端电压 $U_2=1.25\\ \\mathrm{V}$。则该干电池的电动势和内阻分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$1.40\\ \\mathrm{V}$，$0.50\\ \\Omega$"
+            },
+            {
+              "id": "B",
+              "text": "$1.50\\ \\mathrm{V}$，$0.50\\ \\Omega$"
+            },
+            {
+              "id": "C",
+              "text": "$1.50\\ \\mathrm{V}$，$0.30\\ \\Omega$"
+            },
+            {
+              "id": "D",
+              "text": "$1.30\\ \\mathrm{V}$，$0.50\\ \\Omega$"
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "reference": "",
+          "explanation": "正确答案：B。由闭合电路欧姆定律 $U=E-Ir$，代入两组数据得 $1.40=E-0.20r$，$1.25=E-0.50r$。两式相减得 $0.15=0.30r$，解得 $r=0.50\\ \\Omega$；代回得 $E=1.40+0.20\\times0.50\\ \\mathrm{V}=1.50\\ \\mathrm{V}$，B 正确。A 项把第一组的路端电压 1.40 V 直接当作电动势；C 项在求内阻时用错数据，误用 $\\Delta U$ 除以 $I_2$ 得 0.30 Ω；D 项把 $U=E-Ir$ 误写成 $U=E+Ir$，得到 $E=1.30\\ \\mathrm{V}$。",
+          "tags": [
+            "测电源电动势和内阻",
+            "闭合电路欧姆定律",
+            "数据处理"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-experiments-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "某同学用打点计时器做“验证机械能守恒定律”实验：将质量为 $m=0.20\\ \\mathrm{kg}$ 的重物由静止释放，重物拖着纸带竖直下落。取当地重力加速度 $g=9.80\\ \\mathrm{m/s^2}$。在纸带上选取 A、B 两点，测得 A、B 两点间的距离 $h=0.200\\ \\mathrm{m}$，并已算出打下 A、B 两点时重物的速度分别为 $v_A=1.00\\ \\mathrm{m/s}$、$v_B=2.20\\ \\mathrm{m/s}$。求：\n（1）从打下 A 点到打下 B 点的过程中，重物动能的增加量 $\\Delta E_k$；\n（2）该过程中重物重力势能的减少量 $\\Delta E_p$；\n（3）比较 $\\Delta E_k$ 与 $\\Delta E_p$，判断在误差允许范围内重物的机械能是否守恒，并说明 $\\Delta E_k$ 略小于 $\\Delta E_p$ 的主要原因。\n（计算结果保留三位有效数字。）",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）重物动能的增加量 $\\Delta E_k=\\frac12m(v_B^2-v_A^2)=\\frac12\\times0.20\\times(2.20^2-1.00^2)\\ \\mathrm{J}=0.384\\ \\mathrm{J}$。\n（2）重物重力势能的减少量 $\\Delta E_p=mgh=0.20\\times9.80\\times0.200\\ \\mathrm{J}=0.392\\ \\mathrm{J}$。\n（3）比较可知 $\\Delta E_k$ 与 $\\Delta E_p$ 近似相等，相对偏差约为 $\\frac{0.392-0.384}{0.392}\\times100\\%\\approx2.0\\%$，在实验误差允许范围内重物的机械能守恒。$\\Delta E_k$ 略小于 $\\Delta E_p$ 的主要原因是重物和纸带在下落过程中受到空气阻力，纸带与打点计时器的限位孔之间存在摩擦阻力，这些阻力做负功，使一部分机械能转化为内能。\n评分要点：①正确写出 $\\Delta E_k=\\frac12m(v_B^2-v_A^2)$ 并求得 $0.384\\ \\mathrm{J}$（2 分）；②正确写出 $\\Delta E_p=mgh$ 并求得 $0.392\\ \\mathrm{J}$（2 分）；③比较两者近似相等，得出在误差允许范围内机械能守恒的结论（2 分）；④正确说明阻力做负功使部分机械能转化为内能（2 分）。本题满分 8 分。若先分别求 A、B 两点的动能再相减，正确同样给分；若把动能增加量错算为 $\\frac12mv_B^2$ 或漏减 $\\frac12mv_A^2$，第（1）问不给分；结论写成“机械能一定守恒”或“机械能减少 0.008 J 因此不守恒”均不给结论分。",
+          "explanation": "思路：由两点速度求动能增加量，由高度差求重力势能减少量，再比较两者是否在误差允许范围内相等。易错点：忘记用两点速度的平方差；把 $g$ 取为 $10\\ \\mathrm{m/s^2}$；求重力势能减少量时漏乘质量或误用高度；把“略小”的原因说成重力势能消失了，应指出阻力做负功使部分机械能转化为内能。",
+          "tags": [
+            "验证机械能守恒定律",
+            "打点计时器",
+            "动能",
+            "重力势能",
+            "误差分析"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-experiments-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于高中物理实验的操作、读数与误差分析，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "用螺旋测微器测量金属丝直径时，读数应估读到 0.001 mm"
+            },
+            {
+              "id": "B",
+              "text": "在“探究加速度与力、质量的关系”实验中，平衡摩擦力时不应挂上沙桶（或槽码），且应让小车拖着纸带在木板上能匀速下滑"
+            },
+            {
+              "id": "C",
+              "text": "用多用电表的欧姆挡测电阻前应进行欧姆调零；更换倍率后需要重新进行欧姆调零"
+            },
+            {
+              "id": "D",
+              "text": "在“用单摆测定重力加速度”实验中，为了减小误差，应从摆球经过最低点时开始计时，并直接测量一次全振动的时间作为周期"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：ABC。螺旋测微器精确到 0.01 mm，需要估读到 0.001 mm，A 正确。平衡摩擦力时不能挂沙桶（或槽码），并应让小车拖着纸带在木板上能匀速下滑，B 正确。多用电表欧姆挡测电阻前要短接两表笔进行欧姆调零；更换倍率后欧姆挡内阻改变，必须重新调零，C 正确。用单摆测重力加速度时，应从摆球经过最低点开始计时以减小计时误差，但应测量 30～50 次全振动的时间再求周期，直接测量一次全振动的时间误差太大，D 错误。",
+          "tags": [
+            "螺旋测微器",
+            "探究加速度与力、质量的关系",
+            "多用电表",
+            "单摆",
+            "实验操作"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-experiments-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "某同学在“用双缝干涉测量光的波长”实验中，所用双缝间距 $d=0.250\\ \\mathrm{mm}$，双缝到光屏的距离 $l=0.750\\ \\mathrm{m}$，测量头读数已消除零点误差。某次测量时，使分划板中心刻线与第 1 条亮纹中心对齐，读数 $x_1=1.620\\ \\mathrm{mm}$；再使分划板中心刻线与第 6 条亮纹中心对齐，读数 $x_6=9.120\\ \\mathrm{mm}$。则用正确方法求得该单色光的波长，以及误将第 1 条到第 6 条亮纹中心间的距离当作 4 个条纹间距计算时波长测量值的偏差情况分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$417\\ \\mathrm{nm}$，偏小"
+            },
+            {
+              "id": "B",
+              "text": "$625\\ \\mathrm{nm}$，偏大"
+            },
+            {
+              "id": "C",
+              "text": "$500\\ \\mathrm{nm}$，偏大"
+            },
+            {
+              "id": "D",
+              "text": "$500\\ \\mathrm{nm}$，偏小"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。第 1 条亮纹中心到第 6 条亮纹中心之间包含 5 个条纹间距，所以 $\\Delta x=\\frac{x_6-x_1}{5}=\\frac{9.120-1.620}{5}\\ \\mathrm{mm}=1.500\\ \\mathrm{mm}$。由 $\\Delta x=\\frac{l}{d}\\lambda$ 得 $\\lambda=\\frac{d\\Delta x}{l}=\\frac{0.250\\times10^{-3}\\times1.500\\times10^{-3}}{0.750}\\ \\mathrm{m}=5.00\\times10^{-7}\\ \\mathrm{m}=500\\ \\mathrm{nm}$。若误按 4 个条纹间距计算，则 $\\Delta x'=\\frac{7.500}{4}\\ \\mathrm{mm}=1.875\\ \\mathrm{mm}$，算出的波长为 $\\frac{0.250\\times10^{-3}\\times1.875\\times10^{-3}}{0.750}\\ \\mathrm{m}=6.25\\times10^{-7}\\ \\mathrm{m}=625\\ \\mathrm{nm}$，比真实值偏大。故 C 正确。A 项是误按 6 个条纹间距计算得到的约 417 nm，且偏差方向也不符合题意；B 项的 625 nm 是误按 4 个间距算出的错误波长；D 项波长正确，但误按 4 个间距会使算出的波长偏大而不是偏小。",
+          "tags": [
+            "双缝干涉测波长",
+            "条纹间距",
+            "数据处理",
+            "误差分析"
+          ],
+          "source": "原创"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "bankVersion": "v1-ext",
+      "stageId": "senior",
+      "categoryId": "gext-physics",
+      "categoryTitle": "物理",
+      "pointId": "gext-physics-comprehensive",
+      "topic": "物理综合建模与多过程问题",
+      "generatedAt": "2027-01-01",
+      "questions": [
+        {
+          "id": "qb-v1-gext-physics-comprehensive-01",
+          "kind": "single",
+          "difficulty": "basic",
+          "prompt": "质量 $m=0.50\\ \\mathrm{kg}$ 的小物块（可视为质点）从高 $h=0.20\\ \\mathrm{m}$ 的光滑弧形轨道顶端由静止滑下，弧形轨道底端切线水平并与粗糙水平面平滑连接。物块滑上水平面后滑行 $x=0.50\\ \\mathrm{m}$ 停下。取 $g=10\\ \\mathrm{m/s^2}$，不计空气阻力。则物块与水平面间的动摩擦因数为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$0.20$"
+            },
+            {
+              "id": "B",
+              "text": "$0.30$"
+            },
+            {
+              "id": "C",
+              "text": "$0.40$"
+            },
+            {
+              "id": "D",
+              "text": "$0.80$"
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "reference": "",
+          "explanation": "正确答案：C。物块在光滑弧形轨道上下滑，只有重力做功，机械能守恒：$mgh=\\frac12mv^2$，得 $v=\\sqrt{2gh}=\\sqrt{2\\times10\\times0.20}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$。在粗糙水平面上，滑动摩擦力做负功，由动能定理 $-\\mu mgx=0-\\frac12mv^2$，得 $\\mu=\\frac{v^2}{2gx}=\\frac{2.0^2}{2\\times10\\times0.50}=0.40$，C 正确。A 项在求速度时漏掉系数 2，误用 $v^2=gh$，得到 $\\mu=0.20$；D 项在水平面滑行过程漏掉动能定理中的 $\\frac12$，误用 $\\mu=\\frac{v^2}{gx}$，得到 $0.80$；B 项为运算错误。",
+          "tags": [
+            "多过程问题",
+            "机械能守恒",
+            "动能定理",
+            "摩擦力做功"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-comprehensive-02",
+          "kind": "single",
+          "difficulty": "standard",
+          "prompt": "质量 $M=2.0\\ \\mathrm{kg}$ 的长木板静止在光滑水平面上，质量 $m=1.0\\ \\mathrm{kg}$ 的滑块（可视为质点）以 $v_0=6.0\\ \\mathrm{m/s}$ 的水平初速度从木板左端滑上木板。滑块与木板间的动摩擦因数 $\\mu=0.20$，取 $g=10\\ \\mathrm{m/s^2}$，木板足够长，滑块始终未滑离木板。当滑块与木板达到共同速度时，滑块相对木板滑动的距离为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$2.25\\ \\mathrm{m}$"
+            },
+            {
+              "id": "B",
+              "text": "$4.0\\ \\mathrm{m}$"
+            },
+            {
+              "id": "C",
+              "text": "$9.0\\ \\mathrm{m}$"
+            },
+            {
+              "id": "D",
+              "text": "$6.0\\ \\mathrm{m}$"
+            }
+          ],
+          "answer": [
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：D。木板与滑块组成的系统在水平方向不受外力，动量守恒：$mv_0=(M+m)v$，得共同速度 $v=\\frac{1.0\\times6.0}{2.0+1.0}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$。由能量守恒，系统损失的机械能转化为摩擦生热：$Q=\\frac12mv_0^2-\\frac12(M+m)v^2=18\\ \\mathrm{J}-6.0\\ \\mathrm{J}=12\\ \\mathrm{J}$。又 $Q=\\mu mg\\Delta x$，得滑块相对木板滑动的距离 $\\Delta x=\\frac{Q}{\\mu mg}=\\frac{12}{0.20\\times1.0\\times10}\\ \\mathrm{m}=6.0\\ \\mathrm{m}$，D 正确。A 项误取共同速度 3.0 m/s（把滑块初速度的一半当作共同速度）计算能量损失，得到 2.25 m；B 项误用 $\\frac12m(v_0-v)^2=8.0\\ \\mathrm{J}$ 计算能量损失，得到 4.0 m；C 项忽略木板也会运动，误用 $Q=\\frac12mv_0^2=18\\ \\mathrm{J}$ 得 9.0 m。",
+          "tags": [
+            "板块模型",
+            "动量守恒",
+            "能量守恒",
+            "摩擦生热"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-comprehensive-03",
+          "kind": "short",
+          "difficulty": "standard",
+          "prompt": "质量 $m=0.50\\ \\mathrm{kg}$ 的小球（可视为质点）从光滑弧形轨道上距竖直圆轨道最低点高度为 $h$ 处由静止滑下，弧形轨道底端与竖直圆轨道最低点平滑连接，小球沿圆轨道内侧运动，圆轨道在最高点处结束。圆轨道半径 $R=0.40\\ \\mathrm{m}$，小球恰好能通过圆轨道最高点，随后从最高点水平飞出，落在与圆轨道最低点等高的水平地面上。取 $g=10\\ \\mathrm{m/s^2}$，不计空气阻力。求：\n（1）小球通过圆轨道最高点时的速度大小；\n（2）释放点的高度 $h$；\n（3）小球落地点与圆轨道最低点间的水平距离。",
+          "options": [],
+          "answer": [],
+          "reference": "参考答案：\n（1）小球恰好能通过圆轨道最高点，此时轨道对小球的弹力为零，重力提供向心力：$mg=m\\frac{v^2}{R}$，得 $v=\\sqrt{gR}=\\sqrt{10\\times0.40}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$。\n（2）小球从释放点到圆轨道最高点的过程中，只有重力做功，机械能守恒：$mgh=mg\\cdot2R+\\frac12mv^2$，得 $h=2R+\\frac{v^2}{2g}=2\\times0.40\\ \\mathrm{m}+\\frac{2.0^2}{2\\times10}\\ \\mathrm{m}=1.0\\ \\mathrm{m}$。\n（3）小球从最高点水平飞出后做平抛运动，竖直方向下落高度为 $2R=0.80\\ \\mathrm{m}$，由 $2R=\\frac12gt^2$ 得 $t=\\sqrt{\\frac{2\\times0.80}{10}}\\ \\mathrm{s}=0.40\\ \\mathrm{s}$；水平距离 $x=vt=2.0\\times0.40\\ \\mathrm{m}=0.80\\ \\mathrm{m}$。\n评分要点：①正确判断“恰好通过最高点”时重力提供向心力，求得 $v=2.0\\ \\mathrm{m/s}$（3 分）；②正确应用机械能守恒（或动能定理）并计入最高点的重力势能 $2mgR$，求得 $h=1.0\\ \\mathrm{m}$（3 分）；③正确求出平抛时间 $t=0.40\\ \\mathrm{s}$（2 分）和水平距离 $x=0.80\\ \\mathrm{m}$（2 分）。本题满分 10 分。第（2）问用动能定理 $mgh-mg\\cdot2R=\\frac12mv^2$ 求解正确同样给分；第（3）问下落高度误用 $R$ 或 $h$ 的，后续结果不给分。",
+          "explanation": "思路：小球恰好通过最高点时轨道弹力为零，重力提供向心力；从释放点到最高点机械能守恒；离开最高点后做平抛运动，竖直位移等于圆轨道直径 $2R$。易错点：把“恰好通过最高点”误当作速度为零；列机械能守恒时漏掉最高点的重力势能 $2mgR$；平抛下落高度误用 $R$ 或释放高度 $h$；求平抛水平距离时误用最低点的速度。",
+          "tags": [
+            "圆周运动临界",
+            "机械能守恒",
+            "平抛运动",
+            "多过程问题"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-comprehensive-04",
+          "kind": "multi",
+          "difficulty": "standard",
+          "prompt": "（多选）关于多过程问题中的动量、能量和守恒条件，下列说法正确的是（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "只要系统动量守恒，系统的机械能就一定守恒"
+            },
+            {
+              "id": "B",
+              "text": "滑块在粗糙水平面上滑行直至停止的过程中，其动能全部转化为内能，系统总能量守恒"
+            },
+            {
+              "id": "C",
+              "text": "人站在静止于平静水面上的船上，忽略水的阻力，沿水平方向跳上岸的过程中，人和船组成的系统机械能守恒"
+            },
+            {
+              "id": "D",
+              "text": "在只有重力和弹簧弹力做功的系统内，动能、重力势能和弹性势能相互转化，系统的机械能守恒"
+            }
+          ],
+          "answer": [
+            "B",
+            "D"
+          ],
+          "reference": "",
+          "explanation": "正确答案：BD。动量守恒只说明系统总动量不变，机械能不一定守恒，例如完全非弹性碰撞中动量守恒而机械能减少，A 错误。滑块在粗糙水平面上滑行至停止，克服摩擦力做功，动能转化为内能，但总能量守恒，B 正确。人从静止的船上跳到岸上的过程中，人消耗化学能做功，系统初始动能为零，最后人和船都有动能，系统机械能增加，不守恒，C 错误。只有重力和弹簧弹力做功时，动能、重力势能和弹性势能相互转化，系统机械能守恒，D 正确。",
+          "tags": [
+            "动量守恒",
+            "机械能守恒",
+            "能量守恒",
+            "多过程问题"
+          ],
+          "source": "原创"
+        },
+        {
+          "id": "qb-v1-gext-physics-comprehensive-05",
+          "kind": "single",
+          "difficulty": "challenge",
+          "prompt": "两根足够长、间距 $L=0.40\\ \\mathrm{m}$ 的光滑平行金属导轨竖直放置，处在垂直于导轨平面向里的匀强磁场中，磁感应强度 $B=0.50\\ \\mathrm{T}$。质量 $m=0.10\\ \\mathrm{kg}$、电阻 $r=0.05\\ \\Omega$ 的金属棒垂直跨在导轨上，可沿导轨无摩擦下滑，导轨上端接有阻值 $R=0.15\\ \\Omega$ 的定值电阻，导轨电阻不计。棒从静止开始下滑，棒与导轨始终接触良好且保持垂直，磁场区域足够大，取 $g=10\\ \\mathrm{m/s^2}$。则棒下滑的最大速度及达到最大速度时电阻 $R$ 消耗的电功率分别为（　　）",
+          "options": [
+            {
+              "id": "A",
+              "text": "$5.0\\ \\mathrm{m/s}$，$3.75\\ \\mathrm{W}$"
+            },
+            {
+              "id": "B",
+              "text": "$5.0\\ \\mathrm{m/s}$，$5.0\\ \\mathrm{W}$"
+            },
+            {
+              "id": "C",
+              "text": "$3.75\\ \\mathrm{m/s}$，$3.75\\ \\mathrm{W}$"
+            },
+            {
+              "id": "D",
+              "text": "$5.0\\ \\mathrm{m/s}$，$1.25\\ \\mathrm{W}$"
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "reference": "",
+          "explanation": "正确答案：A。棒下滑时切割磁感线产生感应电流，受到向上的安培力；当重力与安培力平衡时速度达到最大。设最大速度为 $v_m$，则感应电动势 $E=BLv_m$，电流 $I=\\frac{BLv_m}{R+r}$，安培力 $F_A=BIL=\\frac{B^2L^2v_m}{R+r}$。由 $mg=\\frac{B^2L^2v_m}{R+r}$ 得 $v_m=\\frac{mg(R+r)}{B^2L^2}=\\frac{0.10\\times10\\times(0.15+0.05)}{0.50^2\\times0.40^2}\\ \\mathrm{m/s}=5.0\\ \\mathrm{m/s}$。此时 $I=\\frac{0.50\\times0.40\\times5.0}{0.15+0.05}\\ \\mathrm{A}=5.0\\ \\mathrm{A}$，电阻 $R$ 消耗的电功率 $P_R=I^2R=5.0^2\\times0.15\\ \\mathrm{W}=3.75\\ \\mathrm{W}$，A 正确。B 项把回路总电功率 $I^2(R+r)=5.0\\ \\mathrm{W}$ 当作 $R$ 的功率；C 项忽略金属棒电阻 $r$，由 $mg=\\frac{B^2L^2v}{R}$ 误得 $v=3.75\\ \\mathrm{m/s}$；D 项把金属棒电阻 $r$ 上消耗的功率 $I^2r=1.25\\ \\mathrm{W}$ 当作 $R$ 的功率。",
+          "tags": [
+            "力电综合",
+            "电磁感应",
+            "安培力",
+            "最大速度",
+            "电功率"
+          ],
+          "source": "原创"
+        }
+      ]
+    }
+  ]
+}

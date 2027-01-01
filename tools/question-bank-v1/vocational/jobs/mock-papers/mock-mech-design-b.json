@@ -1,0 +1,2074 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-mech-design-b",
+  "title": "机械设计助理岗位笔试模拟卷（B卷）",
+  "jobId": "job-mech-design",
+  "jobTitle": "机械设计助理",
+  "familyId": "fam-manufacturing",
+  "familyTitle": "机械与汽车制造",
+  "directionId": "mech",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "某夹具定位销与衬套的基本尺寸为 30 mm，孔为 `φ30H7`（上偏差 +0.021 mm，下偏差 0），轴为 `φ30g6`（上偏差 −0.007 mm，下偏差 −0.020 mm）。该配合的最大间隙和最小间隙分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.041 mm、0.013 mm"
+        },
+        {
+          "id": "B",
+          "text": "0.034 mm、0.007 mm"
+        },
+        {
+          "id": "C",
+          "text": "0.041 mm、0.007 mm"
+        },
+        {
+          "id": "D",
+          "text": "0.028 mm、0.013 mm"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。孔的最大、最小极限尺寸分别为 30.021 mm、30.000 mm，轴的最大、最小极限尺寸分别为 29.993 mm、29.980 mm。最大间隙 = 孔最大极限尺寸 − 轴最小极限尺寸 = 30.021 − 29.980 = 0.041 mm；最小间隙 = 孔最小极限尺寸 − 轴最大极限尺寸 = 30.000 − 29.993 = 0.007 mm。B 项虽然最小间隙正确，但最大间隙数值错误；A、D 项的最小间隙或最大间隙均不符合极限尺寸计算结果。",
+      "tags": [
+        "间隙配合",
+        "极限尺寸",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "设计助理在核对一张比例为 2:1 的零件图时，用比例尺在图纸上量得某段轮廓长 36 mm。该段轮廓的实际长度应为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "72 mm"
+        },
+        {
+          "id": "B",
+          "text": "36 mm"
+        },
+        {
+          "id": "C",
+          "text": "24 mm"
+        },
+        {
+          "id": "D",
+          "text": "18 mm"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。比例 2:1 表示图上尺寸是实际尺寸的 2 倍，实际长度 = 图上长度 ÷ 2 = 36 ÷ 2 = 18 mm；A 项把比例方向用反，误乘 2；B 项忽略了比例；C 项数值无依据。同时应注意，图样上标注的尺寸数字应直接写实际尺寸 18 mm，而不是图上量得的 36 mm。",
+      "tags": [
+        "比例换算",
+        "图样核对"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "设计助理标注某阶梯轴的轴向尺寸时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按装配基准和加工顺序标注主要尺寸，各段尺寸不构成封闭尺寸链"
+        },
+        {
+          "id": "B",
+          "text": "把每一小段都标上尺寸，使轴向尺寸首尾相接形成封闭尺寸链"
+        },
+        {
+          "id": "C",
+          "text": "所有轴向尺寸都从任意一个非基准端面开始标注"
+        },
+        {
+          "id": "D",
+          "text": "只标总长，各轴段长度由加工者自行分配"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。轴向尺寸应以装配基准或设计基准为起点，按加工和测量需要标注，并留出一个不注尺寸的开口环，避免封闭尺寸链造成各尺寸精度相互矛盾；B 项封闭尺寸链会把加工误差逐段累积到最后一个尺寸上；C 项基准不统一会造成基准不重合误差和标注混乱；D 项只标总长，各轴段长度无法确定，零件无法加工和检验。",
+      "tags": [
+        "尺寸标注",
+        "尺寸链"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "装配现场反映某批支架的安装孔位与底板螺孔对不上，车间主任把情况反馈给设计助理。下列处理方式最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即口头通知车间把支架孔扩大的尺寸记下来，先装配再说"
+        },
+        {
+          "id": "B",
+          "text": "记录反馈信息，核对图样、三维模型与实物测量数据，向设计负责人报告，按设计更改流程处理"
+        },
+        {
+          "id": "C",
+          "text": "直接在车间电脑上改动零件图并重新发图，不必留下更改记录"
+        },
+        {
+          "id": "D",
+          "text": "把安装孔的尺寸标注删掉，避免以后再对不上"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。安装孔位问题可能来自设计尺寸、加工偏差或装配基准，设计助理应先收集图样、模型和实物测量证据，报设计负责人确认原因后走设计更改流程，既保证正确性也便于追溯；A 项擅自扩孔会改变配合和强度并破坏互换性；C 项绕过审批和记录，属于失控更改；D 项删除尺寸只是掩盖问题，会使后续加工和检验失去依据。",
+      "tags": [
+        "现场反馈",
+        "设计更改",
+        "异常处理"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "设计助理在整理一张铸铁支架零件图时，发现某非配合、非密封的铸造外表面被标注了 `Ra 0.4`，而相邻的配合孔才标注 `Ra 1.6`。下列处理最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "照原样保留标注，粗糙度数值越多、越严格越好"
+        },
+        {
+          "id": "B",
+          "text": "把全图所有表面统一改成 `Ra 0.4`，保持标注一致"
+        },
+        {
+          "id": "C",
+          "text": "与设计负责人确认该表面的实际功能，若确无高精度要求，按规范改为较粗的粗糙度要求"
+        },
+        {
+          "id": "D",
+          "text": "直接删除所有表面粗糙度标注，由加工者自行决定"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。表面粗糙度应与表面功能相匹配，过严的标注会大幅增加加工和检测成本；发现明显不合理标注时，先与设计负责人确认功能需求，再按规范合理调整。A 项盲目从严会造成不必要的成本；B 项把高要求扩散到全图更不合理；D 项全部删除会使表面质量要求失去依据，无法检验。",
+      "tags": [
+        "表面粗糙度",
+        "可制造性",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "设计助理在整理某夹具装配图的明细栏时，发现序号 7 的标准件与序号 12 的零件名称相同、数量与三维装配模型也不一致。正确的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "任选其中一个序号保留，数量按旧的纸质图纸填写"
+        },
+        {
+          "id": "B",
+          "text": "先照旧版发出，等生产发现后再修改"
+        },
+        {
+          "id": "C",
+          "text": "只在明细栏备注“以实物为准”，不改序号和数量"
+        },
+        {
+          "id": "D",
+          "text": "暂缓该图输出，逐项核对装配模型、零件图和明细栏，统一序号、图号与数量后再提交校对审核"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。明细栏是备料、装配和采购的依据，序号重复或数量不符会导致错备、漏装，必须对照模型和零件图逐项核实并履行校对审核后才能发出；A 项凭旧图纸填数无法消除错误；B 项把错误流入生产，损失更大；C 项备注不能替代准确的明细信息，也不符合图样文件要求。",
+      "tags": [
+        "装配图",
+        "明细栏",
+        "自检"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-03",
+      "topic": "剖视图与断面图",
+      "prompt": "关于剖视图与断面图的画法，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "剖视图上剖切平面后方的可见轮廓线应全部画出，不可见轮廓线一般省略不画"
+        },
+        {
+          "id": "B",
+          "text": "剖面线应使用粗实线绘制，以便与轮廓线区分"
+        },
+        {
+          "id": "C",
+          "text": "断面图只能配置在剖切线的延长线上"
+        },
+        {
+          "id": "D",
+          "text": "半剖视图适用于外形简单、内部结构不对称的机件"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。剖视图把剖切平面后方的可见轮廓线全部画出，使内部结构表达清楚；已经表达清楚的不可见轮廓线一般省略不画，A 正确。B 错误：剖面线用细实线绘制，常用与主要轮廓线或剖面区域对称线成 45° 的平行线。C 错误：断面图可以移出配置在剖切线的延长线上，也可按需配置在其他位置，或直接画在视图上成为重合断面图。D 错误：半剖视图适用于内、外形状都对称（或基本对称）的机件；外形简单、内部结构复杂且不对称的机件通常采用全剖视图。",
+      "tags": [
+        "机械制图",
+        "剖视图",
+        "断面图",
+        "半剖视图"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "prompt": "某定轴轮系中，齿轮 1 为主动轮，z1 = 20；齿轮 1 与齿轮 2 外啮合，z2 = 60；齿轮 2 与齿轮 3 同轴固连，z3 = 25；齿轮 3 与齿轮 4 外啮合，z4 = 75。若不计传动损失，则该轮系的总传动比 i14 为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "4.5"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。定轴轮系的总传动比等于各对齿轮传动比的连乘积，i14 = n1/n4 = (z2/z1) × (z4/z3) = (60/20) × (75/25) = 3 × 3 = 9。由于经过两次外啮合，齿轮 4 的转向与齿轮 1 相同。B 的 4.5 和 D 的 18 均为计算错误；C 的 3 只计算了一级传动的传动比，遗漏了另一级。",
+      "tags": [
+        "机械基础",
+        "轮系",
+        "定轴轮系",
+        "传动比"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "prompt": "某热电阻传感器在 0 ℃ 时阻值为 100 Ω，在 0～200 ℃ 范围内其阻值与温度呈线性关系，温度系数为 0.40 Ω/℃。当被测温度为 150 ℃ 时，其阻值为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "160 Ω"
+        },
+        {
+          "id": "B",
+          "text": "140 Ω"
+        },
+        {
+          "id": "C",
+          "text": "170 Ω"
+        },
+        {
+          "id": "D",
+          "text": "150 Ω"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。线性关系下 R = R0 + αt = 100 Ω + 0.40 Ω/℃ × 150 ℃ = 100 Ω + 60 Ω = 160 Ω。B 的 140 Ω 是按温度变化 100 ℃ 计算的；C 的 170 Ω 和 D 的 150 Ω 计算无依据，属于干扰项。",
+      "tags": [
+        "传感器",
+        "温度检测",
+        "热电阻",
+        "阻值计算"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "prompt": "关于零件图的尺寸标注，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "零件上所有尺寸都必须从同一个基准出发标注，不得采用其他基准"
+        },
+        {
+          "id": "B",
+          "text": "为了便于加工，同一尺寸可以在不同视图中重复标注多次"
+        },
+        {
+          "id": "C",
+          "text": "零件上的重要尺寸应直接标注，并尽可能符合加工和测量要求"
+        },
+        {
+          "id": "D",
+          "text": "尺寸数字可以随意沿尺寸线方向书写，只要不与图线相交即可"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。零件上的重要尺寸应直接标注出来，并尽量符合加工顺序和测量要求，以保证装配精度和使用性能，C 正确。A 错误：尺寸基准可以有主要基准和辅助基准，应根据设计、加工和测量需要合理选择，并非只能使用一个基准。B 错误：同一尺寸一般只标注一次，重复标注会造成尺寸矛盾并增加识读困难。D 错误：尺寸数字应按国家标准规定的方向书写，一般水平尺寸数字字头朝上，竖直尺寸数字字头朝左，不能随意书写。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "尺寸标注",
+        "尺寸基准"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "prompt": "某齿轮通过 A 型普通平键与轴连接，轴径 45 mm，轮毂长 60 mm。按轴径查表，键的截面尺寸取 14 mm×9 mm。下列键长规格中最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 mm"
+        },
+        {
+          "id": "B",
+          "text": "60 mm"
+        },
+        {
+          "id": "C",
+          "text": "50 mm"
+        },
+        {
+          "id": "D",
+          "text": "20 mm"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。普通平键的键长应根据轮毂长度选取，一般使键长略小于轮毂长度并符合标准长度系列，以保证键能可靠装入且端部不顶住轮毂。轮毂长 60 mm 时，选 50 mm 较合理。A 的 70 mm 超过轮毂长度，无法装入；B 的 60 mm 与轮毂等长，端部容易与轮毂端面干涉、不便装配；D 的 20 mm 过短，挤压面积不足，承载能力低。",
+      "tags": [
+        "机械基础",
+        "平键",
+        "键长",
+        "轴毂连接"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-04",
+      "topic": "光电检测与视觉检测",
+      "prompt": "某光电开关将发射器和接收器分别安装在传送带两侧并相对布置，当工件通过并遮断光束时，接收器输出信号。这种光电开关属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "漫反射式"
+        },
+        {
+          "id": "B",
+          "text": "镜面反射式"
+        },
+        {
+          "id": "C",
+          "text": "对射式"
+        },
+        {
+          "id": "D",
+          "text": "光纤式"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。对射式光电开关的发射器和接收器分离，分别安装在检测区域两侧并相对布置，工件遮挡光路时触发输出信号，检测距离较远、抗环境光干扰能力较强。A 的漫反射式发射器和接收器装在同一侧，靠物体表面漫反射回的光工作；B 的镜面反射式也装在同一侧，靠对面反射镜返回光束；D 的光纤式是按光传输方式划分的类型，不是本题描述的检测方式。",
+      "tags": [
+        "传感器",
+        "光电开关",
+        "对射式",
+        "检测方式"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-05",
+      "topic": "公差配合与表面粗糙度",
+      "prompt": "某孔、轴配合的基本尺寸为 40 mm，孔的尺寸为 φ40、上偏差 +0.025 mm、下偏差 0；轴的尺寸为 φ40、上偏差 −0.009 mm、下偏差 −0.025 mm。下列关于该配合的说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "过盈配合，最大过盈为 0.009 mm"
+        },
+        {
+          "id": "B",
+          "text": "过渡配合，最大间隙为 0.034 mm"
+        },
+        {
+          "id": "C",
+          "text": "间隙配合，最小间隙为 0.025 mm"
+        },
+        {
+          "id": "D",
+          "text": "间隙配合，最大间隙为 0.050 mm，最小间隙为 0.009 mm"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。孔的最大极限尺寸为 40 + 0.025 = 40.025 mm，最小极限尺寸为 40.000 mm；轴的最大极限尺寸为 40 − 0.009 = 39.991 mm，最小极限尺寸为 40 − 0.025 = 39.975 mm。孔的公差带完全位于轴的公差带之上，属于间隙配合；最大间隙 = 40.025 − 39.975 = 0.050 mm，最小间隙 = 40.000 − 39.991 = 0.009 mm。A 把最小间隙误当成过盈；B 把最大间隙算成最大孔减最大轴的 0.034 mm，且误判为过渡配合；C 把孔的公差 0.025 mm 误当成最小间隙。",
+      "tags": [
+        "机械制图",
+        "公差配合",
+        "间隙配合",
+        "极限尺寸"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-05",
+      "topic": "螺纹连接与联轴器",
+      "prompt": "关于联轴器与离合器的区别及特点，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "联轴器在机器运转过程中可随时使两轴分离或接合"
+        },
+        {
+          "id": "B",
+          "text": "离合器用于把两轴牢固地连接在一起，只有在停车后才能分离"
+        },
+        {
+          "id": "C",
+          "text": "刚性联轴器具有良好的缓冲减振性能，适用于高速有冲击的场合"
+        },
+        {
+          "id": "D",
+          "text": "弹性联轴器可缓冲吸振，并能补偿两轴之间较小的安装偏移"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。弹性联轴器内含弹性元件，能缓冲吸振，并可补偿两轴之间较小的径向、角向或轴向偏移，D 正确。A 错误：联轴器用于把两轴牢固地连接在一起，通常只有在停车并拆卸后才能分离；能在运转中随时分离或接合的是离合器。B 错误：说法正好把联轴器和离合器的功能颠倒了。C 错误：刚性联轴器没有弹性元件，不能缓冲吸振，对两轴对中要求高，不适用于有冲击的场合。",
+      "tags": [
+        "机械基础",
+        "联轴器",
+        "离合器",
+        "弹性联轴器"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-05",
+      "topic": "信号调理与接口电路",
+      "prompt": "某压力变送器输出 4～20 mA 电流信号，对应测量范围 0～1.6 MPa，二者呈线性关系。当测得输出电流为 12 mA 时，对应的压力为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.4 MPa"
+        },
+        {
+          "id": "B",
+          "text": "0.64 MPa"
+        },
+        {
+          "id": "C",
+          "text": "1.0 MPa"
+        },
+        {
+          "id": "D",
+          "text": "0.8 MPa"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。4～20 mA 对应 0～1.6 MPa，12 mA 对应的压力为 (12 − 4) ÷ (20 − 4) × 1.6 MPa = 8 ÷ 16 × 1.6 MPa = 0.8 MPa。A 的 0.4 MPa 对应 8 mA；B 的 0.64 MPa 是误用 8/20 比例算出的结果；C 的 1.0 MPa 计算无依据。解题关键是先减去起点电流 4 mA，再按 16 mA 的满量程电流范围换算。",
+      "tags": [
+        "传感器",
+        "信号调理",
+        "4～20mA",
+        "线性换算"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-06",
+      "topic": "装配图与CAD绘图基础",
+      "prompt": "关于装配图中的零件序号和明细栏，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "零件序号可以随意标注，不必与明细栏中的序号一致"
+        },
+        {
+          "id": "B",
+          "text": "明细栏一般配置在标题栏上方，并自下而上按零件序号顺序填写"
+        },
+        {
+          "id": "C",
+          "text": "明细栏中的零件序号应自上而下依次填写"
+        },
+        {
+          "id": "D",
+          "text": "装配图中只需填写明细栏，不必在图上标注零件序号"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。明细栏一般紧靠在标题栏上方，并自下而上按零件序号顺序填写，以便与图上标注的序号对应，B 正确。A 错误：图上零件序号必须与明细栏中的序号一一对应，且应按一定顺序整齐排列、指引线不能相交。C 错误：明细栏自下而上填写，不是自上而下。D 错误：装配图中必须对每个零件标注序号，再配以明细栏说明零件名称、数量、材料等信息，二者缺一不可。",
+      "tags": [
+        "机械制图",
+        "装配图",
+        "零件序号",
+        "明细栏"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-06",
+      "topic": "液压与气压传动基础",
+      "prompt": "某液压泵的输出流量为 20 L/min，系统工作压力为 10 MPa，不计管路损失，则该泵的输出功率约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.33 kW"
+        },
+        {
+          "id": "B",
+          "text": "3.33 kW"
+        },
+        {
+          "id": "C",
+          "text": "4.17 kW"
+        },
+        {
+          "id": "D",
+          "text": "33.3 kW"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。液压功率 P = p × q，其中 q = 20 L/min = 20 × 10⁻³/60 m³/s ≈ 3.33 × 10⁻⁴ m³/s，所以 P = 10 × 10⁶ Pa × 3.33 × 10⁻⁴ m³/s ≈ 3333 W ≈ 3.33 kW。C 的 4.17 kW 是假设泵的总效率为 0.8 时所需的输入功率（3.33 ÷ 0.8 ≈ 4.17 kW），不是输出功率；A、D 是单位换算时小数点出错造成的干扰项。",
+      "tags": [
+        "机械基础",
+        "液压传动",
+        "功率",
+        "流量",
+        "压力"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-06",
+      "topic": "自动化检测系统与抗干扰",
+      "prompt": "某检测系统在 0～100 ℃ 量程内的最大引用误差为 0.5%，则该系统在该量程内的最大绝对误差为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.05 ℃"
+        },
+        {
+          "id": "B",
+          "text": "0.5 ℃"
+        },
+        {
+          "id": "C",
+          "text": "5 ℃"
+        },
+        {
+          "id": "D",
+          "text": "50 ℃"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。引用误差等于最大绝对误差与仪表满量程值之比，因此最大绝对误差 = 满量程 × 最大引用误差 = 100 ℃ × 0.5% = 0.5 ℃。A 的 0.05 ℃ 是小数点位置错误；C 的 5 ℃ 是把 0.5% 误当成 5% 计算；D 的 50 ℃ 是把 0.5 误当成 50% 计算。",
+      "tags": [
+        "传感器",
+        "检测系统",
+        "引用误差",
+        "绝对误差"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "关于设计文件的更改与版本管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "图纸修改后可以直接覆盖电子文件，旧版本不必保留"
+        },
+        {
+          "id": "B",
+          "text": "电子图档由设计助理个人按习惯随意命名，便于自己查找即可"
+        },
+        {
+          "id": "C",
+          "text": "设计更改应填写更改通知单，说明更改内容、原因、影响范围，并履行审批手续"
+        },
+        {
+          "id": "D",
+          "text": "发放到生产的图纸应是受控版本，作废图纸应及时标识、回收或按规定处理"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项，更改单和审批保证更改经过评估、有据可查；D 项，受控发放和作废图回收能防止现场误用旧图。A 项错误，直接覆盖会使更改过程不可追溯，也不利于版本对比；B 项错误，命名随意会造成版本混乱、查找困难和误用风险，应按统一规则编号命名。",
+      "tags": [
+        "设计更改",
+        "版本管理",
+        "受控文件"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "关于机械设计助理的职责边界与协作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "涉及关键配合、材料或强度的设计变更，应提请设计负责人或相关专业人员确认，不擅自决定"
+        },
+        {
+          "id": "B",
+          "text": "对外提供图纸或技术文件时，应遵守企业保密和文件发放规定"
+        },
+        {
+          "id": "C",
+          "text": "为赶交期，可以把未经校对审核的图纸直接发到生产现场使用"
+        },
+        {
+          "id": "D",
+          "text": "客户或使用部门提出的所有更改要求，都可以不经评审直接改图执行"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项，设计助理主要负责绘图与文档整理，关键设计参数应由具备相应职责的人员确认；B 项，图纸属于企业技术资料，对外提供须按规定审批。C 项错误，未经校对审核的图纸直接投产可能带来批量报废和安全风险；D 项错误，更改要求应先经评审，确认必要性、可行性和影响范围后再实施。",
+      "tags": [
+        "职责边界",
+        "保密",
+        "协作"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "设计助理在把二维工程图交付校对前进行自检，下列属于应重点核对内容的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "视图表达是否完整，剖视、断面及标注是否符合制图标准"
+        },
+        {
+          "id": "B",
+          "text": "图面线条是否美观、字体是否统一，尺寸和公差不必再核对"
+        },
+        {
+          "id": "C",
+          "text": "尺寸、公差、表面粗糙度与三维模型、技术要求是否一致"
+        },
+        {
+          "id": "D",
+          "text": "标题栏、明细栏、图号、版本、材料等信息是否完整正确"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 项视图表达正确是图样可读的前提；C 项图物一致、尺寸与技术要求一致是避免错加工的关键；D 项标题栏和明细栏信息影响备料、追溯和文件管理。B 项错误，图面整洁虽应做到，但不能以美观代替尺寸、公差等实质性核对。",
+      "tags": [
+        "出图自检",
+        "校对"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "prompt": "关于平面连杆机构与凸轮机构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在满足杆长条件的前提下，铰链四杆机构以最短杆为机架时可得到双曲柄机构"
+        },
+        {
+          "id": "B",
+          "text": "凸轮机构依靠凸轮轮廓与从动件直接接触传递运动，从动件可实现较复杂的运动规律"
+        },
+        {
+          "id": "C",
+          "text": "机构的死点位置传动角最大，因此常用于高速传动"
+        },
+        {
+          "id": "D",
+          "text": "尖顶从动件摩擦阻力小，适用于高速、重载的凸轮机构"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。在满足杆长条件时，以最短杆为机架可得到双曲柄机构，A 正确；凸轮机构属于高副机构，依靠凸轮轮廓与从动件直接接触传递运动，只要合理设计凸轮轮廓，从动件就能实现预期的复杂运动规律，B 正确。C 错误：当摇杆为主动件、曲柄为从动件时，死点出现在曲柄与连杆共线的位置，此时传动角为 0°，机构不能正常传递运动，可能出现卡死或转向不定，通常应避免或设法利用惯性通过，而不是用于高速传动。D 错误：尖顶从动件结构简单，但尖顶处易磨损、摩擦阻力较大，只适用于低速、轻载场合；高速场合宜采用平底从动件或滚子从动件。",
+      "tags": [
+        "机械基础",
+        "双曲柄机构",
+        "凸轮机构",
+        "死点"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-02",
+      "topic": "三视图与组合体",
+      "prompt": "关于组合体三视图的读图与画法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "读组合体视图常用的方法有形体分析法和线面分析法"
+        },
+        {
+          "id": "B",
+          "text": "组合体相邻表面的连接关系有平齐、相切和相交，其中相切处应画出交线"
+        },
+        {
+          "id": "C",
+          "text": "选择主视图时应尽量反映组合体的形状特征，并使主要平面平行于投影面"
+        },
+        {
+          "id": "D",
+          "text": "组合体表面上的截交线、相贯线等交线在视图中应正确画出"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。读组合体视图常用形体分析法分析各组成部分，用线面分析法分析复杂线框和表面，A 正确；选择主视图时应尽量反映形状特征、自然放置并减少虚线，使主要平面平行于投影面，C 正确；截交线、相贯线是组合体表面的交线，在视图中应正确画出，D 正确。B 错误：两表面相切属于光滑过渡，相切处不画分界线或交线；只有相交处才应画出交线。",
+      "tags": [
+        "机械制图",
+        "组合体",
+        "形体分析法",
+        "线面分析法"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-02",
+      "topic": "位置、位移与接近检测",
+      "prompt": "关于位置、位移与接近检测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "增量式光电编码器输出 A、B 两相脉冲，通过比较两相脉冲的相位关系可判断旋转方向"
+        },
+        {
+          "id": "B",
+          "text": "光栅尺属于接触式测量，测量时必须与工件直接接触"
+        },
+        {
+          "id": "C",
+          "text": "电感式接近开关只能检测金属物体，电容式接近开关还可检测塑料、液体等非金属介质"
+        },
+        {
+          "id": "D",
+          "text": "绝对式编码器断电后位置信息不会丢失，重新上电无需回零即可获得绝对位置"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。增量式光电编码器通常输出 A、B 两相脉冲，两相相位差约为 90°，根据哪一相超前可判断旋转方向，A 正确；电感式接近开关主要检测金属，电容式接近开关还可检测塑料、液体等非金属介质，C 正确；绝对式编码器每个位置对应唯一编码，断电后位置信息不丢失，重新上电无需回零即可获得绝对位置，D 正确。B 错误：光栅尺利用光电原理进行非接触测量，读数头与光栅尺之间保持一定间隙，不需要与工件直接接触。",
+      "tags": [
+        "传感器",
+        "编码器",
+        "光栅尺",
+        "接近开关"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "prompt": "在减速器齿轮传动与轮系分析中，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一对齿轮啮合时，模数越大，分度圆直径一定越大"
+        },
+        {
+          "id": "B",
+          "text": "渐开线直齿圆柱齿轮外啮合时，传动比的大小等于两轮齿数的反比"
+        },
+        {
+          "id": "C",
+          "text": "周转轮系中，行星轮既绕自身轴线自转，又随行星架绕中心轮轴线公转"
+        },
+        {
+          "id": "D",
+          "text": "齿轮传动中，齿面点蚀通常发生在齿根部分，是因为齿根弯曲应力最大"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。渐开线直齿圆柱齿轮外啮合时，传动比 i12 = n1/n2 = z2/z1，其大小等于两轮齿数的反比，B 正确；周转轮系中的行星轮安装在行星架上，既绕自身轴线自转，又随行星架绕中心轮轴线公转，C 正确。A 错误：分度圆直径 d = mz，模数增大时分度圆直径还取决于齿数，不能一概说“一定越大”。D 错误：齿面点蚀属于齿面接触疲劳失效，多发生在节线附近靠近齿根处，并非因为齿根弯曲应力最大；齿根弯曲应力过大主要导致轮齿折断。",
+      "tags": [
+        "机械基础",
+        "齿轮传动",
+        "周转轮系",
+        "点蚀"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "prompt": "某绘图员在整理阶梯轴零件图时，对零件图的内容与尺寸标注有如下认识。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "零件图的视图数量越多越好，视图越多表达越清楚"
+        },
+        {
+          "id": "B",
+          "text": "零件图上应标注表面粗糙度、尺寸公差、形位公差等技术要求"
+        },
+        {
+          "id": "C",
+          "text": "标注尺寸时应避免出现封闭尺寸链，通常把加工误差集中到次要尺寸上"
+        },
+        {
+          "id": "D",
+          "text": "零件上的主要尺寸应从设计基准直接标注，以保证装配精度和使用性能"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。零件图应标注表面粗糙度、尺寸公差、形位公差等技术要求，B 正确；标注尺寸时应避免封闭尺寸链，留出一个次要尺寸不注，使加工误差集中到该尺寸上，C 正确；主要尺寸应从设计基准直接标注，以保证装配精度和使用性能，D 正确。A 错误：视图数量应以能完整、清晰表达零件形状结构为原则，视图过多会增加绘图和识读工作量，并非越多越好。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "技术要求",
+        "尺寸链"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "某夹具的设计需要变更：用户要求把安装孔由 φ10 mm 改为 φ12 mm，并将孔位偏移 5 mm。设计助理负责具体改图。请回答：\n(1) 变更实施前应履行哪些程序？（至少 3 点，4 分）\n(2) 本次变更可能涉及哪些图样或技术文件的同步更新？（至少 3 项，4 分）\n(3) 新版图样发放时，如何防止车间误用旧图？（至少 2 点，2 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①接收用户或相关部门提出的变更需求，明确变更内容和原因；②由设计负责人组织评审，确认变更的必要性、可行性及对强度、装配、加工和成本的影响；③填写设计更改通知单，按规定履行校对、审核、批准手续，明确更改标记、生效日期和版本；④必要时先做样件或小批验证，再批量实施。\n(2) 可能涉及：①该夹具的零件图（安装孔直径和位置尺寸）；②装配图（相关零件配合、安装关系和明细栏）；③三维模型及与模型关联的工程图；④明细栏或材料清单中的规格和数量（若涉及螺钉等标准件）；⑤工艺文件、检验文件或作业指导书；⑥设计任务书、技术协议或用户确认记录中的相关参数。\n(3) ①新版图纸按规定编号和版本发放，旧图及时回收并加盖作废标识；②发放和回收办理签收登记，明确旧图停止使用；③对在制品和库存件进行标识、隔离和评审处置；④向车间、检验等相关人员做好变更交底并保留记录。\n评分要点：第(1)问写出至少 3 个程序要点得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问列出至少 3 项需同步更新的文件得 4 分，写出 2 项得 3 分，写出 1 项得 1 分；第(3)问写出至少 2 项防误用措施得 2 分，写出 1 项得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查设计更改的审批程序、文件同步和版本控制。设计助理虽承担改图工作，但变更不能只改一个尺寸，而要经过评审审批并同步更新关联图样、模型、明细和工艺检验文件，发放时做好旧图回收。常见错误：认为“只是改一个孔，不必审批”；只改零件图，漏改装配图、模型和检验文件；新版发出却不回收旧图。",
+      "tags": [
+        "设计更改",
+        "文件同步",
+        "受控发放"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "工艺部门反馈：设计助理绘制的某连接板零件图上，两处非配合孔的位置公差标注过严，现有加工设备难以稳定达到，导致废品率偏高、加工成本上升，希望放宽要求。请回答：\n(1) 设计助理应如何核实和处理这一反馈？（至少 3 点，4 分）\n(2) 在与工艺、加工和检验部门沟通时，应把握哪些原则？（至少 3 点，3 分）\n(3) 若经确认确需调整公差，应履行什么程序并注意什么？（至少 3 点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①了解具体孔位、公差数值及超差情况，查看检验记录和加工过程数据；②核对该孔在装配中的功能，确认是否属于需要保证的定位或配合要求，必要时查阅装配图和设计计算；③与设计负责人、工艺人员共同评估放宽公差对装配精度、互换性和使用性能的影响；④在保证功能的前提下提出调整建议，并跟踪验证效果。\n(2) ①以数据和图样依据说话，避免简单否定工艺或设计；②明确共同目标是保证产品功能和可制造性，兼顾质量与成本；③尊重职责分工，涉及设计参数变更由设计负责人确认，工艺问题由工艺人员处理；④认真倾听加工和检验人员的意见，及时反馈处理进展，形成书面结论。\n(3) ①按设计更改流程填写更改单，说明更改内容、理由及影响范围；②经校对、审核、批准后更新图样、模型及相关工艺检验文件；③标注更改标记和版本，回收作废图样；④跟踪新图加工和检验结果，验证调整有效；⑤必要时通知用户或相关部门，保留评审和验证记录。\n评分要点：第(1)问写出至少 3 点合理处理措施得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问写出至少 3 点沟通原则得 3 分，写出 2 点得 2 分，写出 1 点得 1 分；第(3)问写出至少 3 点程序或注意事项得 3 分，写出 2 点得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查设计助理面对“公差过严、成本偏高”反馈时的分析、沟通和规范处理能力。关键是以装配功能为依据判断公差是否必要，用数据和评审说话，并通过设计更改流程调整，而不是私下改图或简单回绝。常见错误：不经核实就同意放宽，可能影响装配；认为公差只能严不能松；只口头答复、不履行更改和文件更新。",
+      "tags": [
+        "公差优化",
+        "跨部门沟通",
+        "设计更改"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-design-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-design",
+      "topic": "岗位专项",
+      "prompt": "某部门对设计助理近三个月的出图质量进行统计：因尺寸漏标或重复标注导致的返工 9 次，因图样与三维模型不一致导致的返工 5 次，因标题栏、明细栏信息错误导致的返工 4 次，因视图表达或剖视标注不当导致的返工 3 次。请回答：\n(1) 根据数据指出应优先改进的问题，并说明理由。（3 分）\n(2) 提出至少 4 条减少出图差错的具体措施。（4 分）\n(3) 如何检查这些措施是否有效？请写出至少 2 项可衡量的指标或做法。（3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 优先改进尺寸标注问题（9 次，占 21 次返工的约 43%），其次是图样与三维模型不一致（5 次）和标题栏、明细栏信息错误（4 次）。因为尺寸和图物不一致直接影响加工和装配，返工频次最高、风险最大，应优先治理。\n(2) 措施：①建立出图前自检清单，逐项核对视图表达、尺寸、公差、粗糙度、模型一致性及标题栏明细栏；②推行三维模型与工程图关联更新，模型修改后必须重新核对并更新工程图；③统一图框、标题栏和明细栏模板，对图号、版本、材料、数量等采用复核或双人互检；④对重复出现的尺寸漏标、剖视错误整理典型案例，开展培训和经验分享；⑤规范校对审核流程，明确校对人和责任，重大问题追溯原因；⑥完善图档命名和版本管理，旧版及时作废回收。\n(3) ①统计措施实施后每月各类出图返工次数及总返工率是否下降，重点看尺寸类和图物不一致类；②统计校对审核一次通过率、图纸差错发现环节（自检、校对、生产现场）；③检查自检清单和校对记录的执行率；④收集车间和工艺部门对图纸质量的反馈。\n评分要点：第(1)问正确识别尺寸标注问题为优先项得 1 分，说明占比或影响理由得 2 分；第(2)问写出至少 4 条具体可行措施得 4 分，写出 2～3 条得 2 分，写出 1 条得 1 分；第(3)问写出至少 2 项可衡量指标或做法得 3 分，写出 1 项得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查设计助理用质量数据发现问题、提出改进并验证效果的能力。统计中尺寸类返工最多，是优先改进点；措施应针对原因（自检、模型同步、模板、培训、校对流程），验证要有可比较的指标。常见错误：只写“认真细心”等口号；不分析数据主次；提出的措施无法落地或没有效果衡量。",
+      "tags": [
+        "质量改进",
+        "数据分析",
+        "出图质量"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-design"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "prompt": "某自动送料装置采用曲柄摇杆机构带动棘轮实现间歇送料，另用盘形凸轮机构控制压紧动作。请回答：\n(1) 铰链四杆机构存在曲柄的条件是什么？\n(2) 什么是急回特性？写出行程速比系数 K 与极位夹角 θ 的关系式。\n(3) 凸轮机构由哪三个基本部分组成？\n(4) 凸轮从动件采用等速运动规律时会产生什么冲击？如何改善？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 铰链四杆机构存在曲柄须同时满足两个条件：① 最短杆与最长杆的长度之和小于或等于其余两杆长度之和，即满足杆长条件；② 最短杆为连架杆或机架。满足杆长条件时，以最短杆为机架可得到双曲柄机构，以最短杆的相邻杆为机架可得到曲柄摇杆机构，以最短杆的对边杆为机架则得到双摇杆机构。\n(2) 急回特性：曲柄等速回转一周，摇杆往复摆动的两个行程平均速度不相等，空回行程速度大于工作行程速度，这种特性称为急回特性，可用于缩短空回时间、提高生产率。行程速比系数 K = 工作行程时间 ÷ 空回行程时间 = (180° + θ) ÷ (180° − θ)，式中 θ 为极位夹角；K > 1 表示机构具有急回特性。\n(3) 凸轮机构由凸轮、从动件和机架三个基本部分组成。\n(4) 等速运动规律在行程开始和终止位置速度发生突变，产生刚性冲击，一般只适用于低速、轻载场合。改善措施：在行程两端加过渡圆弧或采用修正等速运动规律；改用等加速等减速运动规律或简谐运动规律，使冲击减小为柔性冲击；高速场合可采用摆线运动规律或五次多项式运动规律，使加速度连续变化，避免冲击。\n评分要点：第(1)问答出杆长条件得 2 分，答出最短杆为连架杆或机架得 1 分，共 3 分；第(2)问答出急回特性含义得 1 分，写出关系式 K = (180° + θ)/(180° − θ) 得 1 分，共 2 分；第(3)问答出凸轮、从动件、机架得 2 分；第(4)问答出刚性冲击得 1 分，答出两种改善措施得 2 分，共 3 分。意思相近即可。",
+      "explanation": "本题考查平面四杆机构的基本概念和凸轮机构运动规律。曲柄存在条件由杆长条件和最短杆的位置共同决定；急回特性用行程速比系数衡量，K 等于工作行程时间与空回行程时间之比，也等于 (180° + θ)/(180° − θ)。凸轮机构由凸轮、从动件和机架组成。等速运动规律在行程端点产生速度突变，导致刚性冲击；工程上常通过修正运动规律或采用等加速等减速、简谐、摆线等运动规律来减小或避免冲击。常见错误是把 K 写成空回行程时间与工作行程时间之比，或把刚性冲击与柔性冲击混淆：等加速等减速运动规律、简谐运动规律产生柔性冲击，摆线运动规律无冲击。",
+      "tags": [
+        "机械基础",
+        "曲柄存在条件",
+        "急回特性",
+        "凸轮机构"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "prompt": "某阶梯轴零件图的轴向尺寸如下：总长 120 mm，左端轴段长 40 mm，右端轴段长 35 mm，中间为轴肩；轴上加工一平键槽（封闭槽），槽长 32 mm，槽的中心距左端面 65 mm。请回答：\n(1) 中间轴肩的长度是多少毫米？\n(2) 分别指出该轴轴向尺寸中的一个总体尺寸、一个定形尺寸和一个定位尺寸。\n(3) 零件图的尺寸标注应满足哪四项基本要求？\n(4) 说明直接标注总长 120 mm 的作用，以及为什么不宜把尺寸链中的每个尺寸都封闭标注。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 中间轴肩长度 = 120 − 40 − 35 = 45 mm。\n(2) 总体尺寸：总长 120 mm；定形尺寸：槽长 32 mm（或左端轴段长 40 mm、右端轴段长 35 mm、轴肩长 45 mm 等）；定位尺寸：键槽中心距左端面 65 mm。\n(3) 尺寸标注应满足正确、完整、清晰、合理四项基本要求：正确指符合国家标准、标注方法无误；完整指不遗漏、不重复；清晰指布局整齐、便于识读；合理指满足设计、加工和测量要求。\n(4) 总长 120 mm 属于总体尺寸，直接标注可以控制零件的总长度，便于毛坯下料、检验和装配，避免由各段尺寸累加产生误差。若尺寸链中每个尺寸都封闭标注，加工误差会累积到某一尺寸上，容易导致重要尺寸超差；通常应留出一个不重要的尺寸不注，使误差集中到该尺寸上，并保证重要尺寸直接标注。\n评分要点：第(1)问计算正确得 2 分；第(2)问三种尺寸各举对一例得 3 分（各 1 分）；第(3)问答出正确、完整、清晰、合理并作简要解释得 3 分；第(4)问答出总长便于下料检验、封闭尺寸链会造成误差累积各得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查零件图尺寸标注的合理性与尺寸分类。阶梯轴各段长度之和应等于总长，题中中间轴肩长度为 120 − 40 − 35 = 45 mm。总长 120 mm 是总体尺寸；槽长 32 mm 和轴段长度等确定各部分大小，是定形尺寸；槽中心距左端面 65 mm 确定键槽位置，是定位尺寸。标注尺寸时应避免封闭尺寸链，以免误差累积、重要尺寸难以保证。常见错误是把中间轴肩长度算成 40 mm 或 35 mm，或把键槽的定位尺寸与定形尺寸混淆。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "尺寸标注",
+        "尺寸链"
+      ],
+      "source": "原创",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-06",
+      "topic": "自动化检测系统与抗干扰",
+      "prompt": "某车间自动化检测系统由传感器、信号调理、数据采集、PLC 和上位机组成，现场有变频器、接触器等电气设备。请回答：\n(1) 自动化检测系统一般由哪几个部分组成？\n(2) 现场常见的干扰来源有哪些？写出三类。\n(3) 针对电磁干扰，可采取哪些抗干扰措施？写出三点。\n(4) 系统投入运行前为什么要进行联调与校准？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 自动化检测系统一般由传感器（检测元件）、信号调理电路、数据采集与 A/D 转换单元、控制器（如 PLC 或计算机）、显示与记录单元、通信接口和执行机构等组成。\n(2) 常见干扰来源：电源干扰，如电网电压波动、浪涌和谐波；电磁干扰，如变频器、接触器、电机和高频设备产生的电磁场及传导干扰；静电与雷击；地电位差和地环路干扰；环境干扰，如温度、湿度、振动、腐蚀性气体和粉尘等；射频干扰。写出三类即可。\n(3) 抗干扰措施：采用屏蔽电缆、金属屏蔽罩或金属管；合理接地，采用一点接地、等电位连接，信号地与保护地分开；信号线与动力线分开敷设，避免平行长距离走线，交叉时尽量垂直交叉；在电源和信号线上加装滤波器、磁环；采用光电隔离或隔离放大器；选用稳压电源或隔离变压器；软件上采用多次采样求平均、限幅滤波、数字滤波等；缩短信号线长度，采用电流信号或差分传输；使设备远离强干扰源。写出三点即可。\n(4) 联调可检查各环节连接、信号极性、量程、通信和软件逻辑是否正常，验证系统能否按工艺要求协调工作；校准可确定传感器和测量通道的误差，修正零点和增益，使测量结果准确、可追溯，满足工艺和质量要求。同时，通过联调校准可及时发现安装、接线和参数设置问题，保证系统安全可靠运行。\n评分要点：第(1)问答出四个组成部分得 2 分；第(2)问每类干扰得 1 分，最多 3 分；第(3)问每点 1 分，最多 3 分；第(4)问答出联调检查系统功能与接线得 1 分、校准消除误差保证准确得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查自动化检测系统的组成、干扰来源、抗干扰措施以及联调校准。检测系统是传感器、调理、采集、控制和显示的有机整体，任一环节出现问题都会影响最终测量结果。工业现场的变频器、接触器等是常见电磁干扰源，可通过屏蔽、接地、分离布线、滤波、隔离和软件滤波等措施抑制。联调检查系统各环节能否协调工作，校准则消除系统误差、保证量值准确。常见错误是只重视传感器精度而忽视传输、采集和抗干扰环节，或把信号线与动力线捆在一起敷设；实际运维中还应定期检查接地、屏蔽和校准状态。",
+      "tags": [
+        "传感器",
+        "自动化检测",
+        "抗干扰",
+        "屏蔽接地",
+        "校准"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-mech-design-07",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-mech-design-08",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-mech-design-09",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-mech-design-10",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-mech-design-11",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-mech-design-12",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mech-drawing-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-mech-base-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-mech-sensor-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mech-drawing-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-mech-base-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-mech-sensor-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mech-drawing-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-mech-base-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-mech-sensor-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mech-drawing-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-mech-base-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-mech-sensor-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-mech-design-16",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-mech-design-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-mech-design-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-mech-base-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-mech-drawing-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-mech-sensor-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-mech-base-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-mech-drawing-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-mech-design-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①接收用户或相关部门提出的变更需求，明确变更内容和原因；②由设计负责人组织评审，确认变更的必要性、可行性及对强度、装配、加工和成本的影响；③填写设计更改通知单，按规定履行校对、审核、批准手续，明确更改标记、生效日期和版本；④必要时先做样件或小批验证，再批量实施。\n(2) 可能涉及：①该夹具的零件图（安装孔直径和位置尺寸）；②装配图（相关零件配合、安装关系和明细栏）；③三维模型及与模型关联的工程图；④明细栏或材料清单中的规格和数量（若涉及螺钉等标准件）；⑤工艺文件、检验文件或作业指导书；⑥设计任务书、技术协议或用户确认记录中的相关参数。\n(3) ①新版图纸按规定编号和版本发放，旧图及时回收并加盖作废标识；②发放和回收办理签收登记，明确旧图停止使用；③对在制品和库存件进行标识、隔离和评审处置；④向车间、检验等相关人员做好变更交底并保留记录。\n评分要点：第(1)问写出至少 3 个程序要点得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问列出至少 3 项需同步更新的文件得 4 分，写出 2 项得 3 分，写出 1 项得 1 分；第(3)问写出至少 2 项防误用措施得 2 分，写出 1 项得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-mech-design-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①了解具体孔位、公差数值及超差情况，查看检验记录和加工过程数据；②核对该孔在装配中的功能，确认是否属于需要保证的定位或配合要求，必要时查阅装配图和设计计算；③与设计负责人、工艺人员共同评估放宽公差对装配精度、互换性和使用性能的影响；④在保证功能的前提下提出调整建议，并跟踪验证效果。\n(2) ①以数据和图样依据说话，避免简单否定工艺或设计；②明确共同目标是保证产品功能和可制造性，兼顾质量与成本；③尊重职责分工，涉及设计参数变更由设计负责人确认，工艺问题由工艺人员处理；④认真倾听加工和检验人员的意见，及时反馈处理进展，形成书面结论。\n(3) ①按设计更改流程填写更改单，说明更改内容、理由及影响范围；②经校对、审核、批准后更新图样、模型及相关工艺检验文件；③标注更改标记和版本，回收作废图样；④跟踪新图加工和检验结果，验证调整有效；⑤必要时通知用户或相关部门，保留评审和验证记录。\n评分要点：第(1)问写出至少 3 点合理处理措施得 4 分，写出 2 点得 3 分，写出 1 点得 1 分；第(2)问写出至少 3 点沟通原则得 3 分，写出 2 点得 2 分，写出 1 点得 1 分；第(3)问写出至少 3 点程序或注意事项得 3 分，写出 2 点得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-mech-design-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 优先改进尺寸标注问题（9 次，占 21 次返工的约 43%），其次是图样与三维模型不一致（5 次）和标题栏、明细栏信息错误（4 次）。因为尺寸和图物不一致直接影响加工和装配，返工频次最高、风险最大，应优先治理。\n(2) 措施：①建立出图前自检清单，逐项核对视图表达、尺寸、公差、粗糙度、模型一致性及标题栏明细栏；②推行三维模型与工程图关联更新，模型修改后必须重新核对并更新工程图；③统一图框、标题栏和明细栏模板，对图号、版本、材料、数量等采用复核或双人互检；④对重复出现的尺寸漏标、剖视错误整理典型案例，开展培训和经验分享；⑤规范校对审核流程，明确校对人和责任，重大问题追溯原因；⑥完善图档命名和版本管理，旧版及时作废回收。\n(3) ①统计措施实施后每月各类出图返工次数及总返工率是否下降，重点看尺寸类和图物不一致类；②统计校对审核一次通过率、图纸差错发现环节（自检、校对、生产现场）；③检查自检清单和校对记录的执行率；④收集车间和工艺部门对图纸质量的反馈。\n评分要点：第(1)问正确识别尺寸标注问题为优先项得 1 分，说明占比或影响理由得 2 分；第(2)问写出至少 4 条具体可行措施得 4 分，写出 2～3 条得 2 分，写出 1 条得 1 分；第(3)问写出至少 2 项可衡量指标或做法得 3 分，写出 1 项得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-mech-base-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 铰链四杆机构存在曲柄须同时满足两个条件：① 最短杆与最长杆的长度之和小于或等于其余两杆长度之和，即满足杆长条件；② 最短杆为连架杆或机架。满足杆长条件时，以最短杆为机架可得到双曲柄机构，以最短杆的相邻杆为机架可得到曲柄摇杆机构，以最短杆的对边杆为机架则得到双摇杆机构。\n(2) 急回特性：曲柄等速回转一周，摇杆往复摆动的两个行程平均速度不相等，空回行程速度大于工作行程速度，这种特性称为急回特性，可用于缩短空回时间、提高生产率。行程速比系数 K = 工作行程时间 ÷ 空回行程时间 = (180° + θ) ÷ (180° − θ)，式中 θ 为极位夹角；K > 1 表示机构具有急回特性。\n(3) 凸轮机构由凸轮、从动件和机架三个基本部分组成。\n(4) 等速运动规律在行程开始和终止位置速度发生突变，产生刚性冲击，一般只适用于低速、轻载场合。改善措施：在行程两端加过渡圆弧或采用修正等速运动规律；改用等加速等减速运动规律或简谐运动规律，使冲击减小为柔性冲击；高速场合可采用摆线运动规律或五次多项式运动规律，使加速度连续变化，避免冲击。\n评分要点：第(1)问答出杆长条件得 2 分，答出最短杆为连架杆或机架得 1 分，共 3 分；第(2)问答出急回特性含义得 1 分，写出关系式 K = (180° + θ)/(180° − θ) 得 1 分，共 2 分；第(3)问答出凸轮、从动件、机架得 2 分；第(4)问答出刚性冲击得 1 分，答出两种改善措施得 2 分，共 3 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-mech-drawing-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 中间轴肩长度 = 120 − 40 − 35 = 45 mm。\n(2) 总体尺寸：总长 120 mm；定形尺寸：槽长 32 mm（或左端轴段长 40 mm、右端轴段长 35 mm、轴肩长 45 mm 等）；定位尺寸：键槽中心距左端面 65 mm。\n(3) 尺寸标注应满足正确、完整、清晰、合理四项基本要求：正确指符合国家标准、标注方法无误；完整指不遗漏、不重复；清晰指布局整齐、便于识读；合理指满足设计、加工和测量要求。\n(4) 总长 120 mm 属于总体尺寸，直接标注可以控制零件的总长度，便于毛坯下料、检验和装配，避免由各段尺寸累加产生误差。若尺寸链中每个尺寸都封闭标注，加工误差会累积到某一尺寸上，容易导致重要尺寸超差；通常应留出一个不重要的尺寸不注，使误差集中到该尺寸上，并保证重要尺寸直接标注。\n评分要点：第(1)问计算正确得 2 分；第(2)问三种尺寸各举对一例得 3 分（各 1 分）；第(3)问答出正确、完整、清晰、合理并作简要解释得 3 分；第(4)问答出总长便于下料检验、封闭尺寸链会造成误差累积各得 1 分，共 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-mech-sensor-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 自动化检测系统一般由传感器（检测元件）、信号调理电路、数据采集与 A/D 转换单元、控制器（如 PLC 或计算机）、显示与记录单元、通信接口和执行机构等组成。\n(2) 常见干扰来源：电源干扰，如电网电压波动、浪涌和谐波；电磁干扰，如变频器、接触器、电机和高频设备产生的电磁场及传导干扰；静电与雷击；地电位差和地环路干扰；环境干扰，如温度、湿度、振动、腐蚀性气体和粉尘等；射频干扰。写出三类即可。\n(3) 抗干扰措施：采用屏蔽电缆、金属屏蔽罩或金属管；合理接地，采用一点接地、等电位连接，信号地与保护地分开；信号线与动力线分开敷设，避免平行长距离走线，交叉时尽量垂直交叉；在电源和信号线上加装滤波器、磁环；采用光电隔离或隔离放大器；选用稳压电源或隔离变压器；软件上采用多次采样求平均、限幅滤波、数字滤波等；缩短信号线长度，采用电流信号或差分传输；使设备远离强干扰源。写出三点即可。\n(4) 联调可检查各环节连接、信号极性、量程、通信和软件逻辑是否正常，验证系统能否按工艺要求协调工作；校准可确定传感器和测量通道的误差，修正零点和增益，使测量结果准确、可追溯，满足工艺和质量要求。同时，通过联调校准可及时发现安装、接线和参数设置问题，保证系统安全可靠运行。\n评分要点：第(1)问答出四个组成部分得 2 分；第(2)问每类干扰得 1 分，最多 3 分；第(3)问每点 1 分，最多 3 分；第(4)问答出联调检查系统功能与接线得 1 分、校准消除误差保证准确得 1 分，共 2 分。意思相近即可。"
+    }
+  ]
+}

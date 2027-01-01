@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-optics",
+  "topic": "几何光学与光的波动性",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-optics-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列光学现象中，由光的干涉形成的是（　　）",
+      "options": [
+        { "id": "A", "text": "雨后天空中出现彩虹" },
+        { "id": "B", "text": "阳光下肥皂膜表面出现的彩色条纹" },
+        { "id": "C", "text": "激光照射不透明小圆板时，在其阴影中心出现的亮斑（泊松亮斑）" },
+        { "id": "D", "text": "通过偏振片观看立体电影时看到的立体效果" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。肥皂膜上、下表面反射的两列光波频率相同、相位差恒定，在薄膜表面相遇发生薄膜干涉，形成彩色条纹，B 正确。雨后彩虹是太阳光经小水滴折射、色散形成的，A 错误。泊松亮斑是光绕过不透明圆板边缘发生衍射形成的，C 错误。立体电影利用两片偏振片的透振方向不同，使左右眼看到不同画面，属于光的偏振现象，D 错误。",
+      "tags": ["光的干涉", "薄膜干涉", "光的衍射", "光的偏振"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-optics-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "一束单色光从空气以 $45^\\circ$ 的入射角射入某种均匀透明介质，折射角为 $30^\\circ$。已知真空中光速 $c=3.0\\times10^8\\ \\mathrm{m/s}$，则该光在该介质中的传播速度大小为（　　）",
+      "options": [
+        { "id": "A", "text": "$1.5\\sqrt{2}\\times10^8\\ \\mathrm{m/s}$" },
+        { "id": "B", "text": "$2.0\\times10^8\\ \\mathrm{m/s}$" },
+        { "id": "C", "text": "$3\\sqrt{2}\\times10^8\\ \\mathrm{m/s}$" },
+        { "id": "D", "text": "$1.5\\times10^8\\ \\mathrm{m/s}$" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。由折射定律 $n=\\frac{\\sin i}{\\sin r}=\\frac{\\sin45^\\circ}{\\sin30^\\circ}=\\frac{\\sqrt{2}/2}{1/2}=\\sqrt{2}$；光在介质中的传播速度 $v=\\frac{c}{n}=\\frac{3.0\\times10^8}{\\sqrt{2}}\\ \\mathrm{m/s}=1.5\\sqrt{2}\\times10^8\\ \\mathrm{m/s}\\approx2.1\\times10^8\\ \\mathrm{m/s}$，A 正确。B 项误取折射率 $n=1.5$；C 项误用 $v=cn$；D 项误取折射率 $n=2$，即把 $\\frac{\\sin45^\\circ}{\\sin30^\\circ}$ 错算为 2。",
+      "tags": ["折射定律", "折射率", "光速", "光的传播速度"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-optics-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在平静水池底部有一点光源，水深 $h=2.0\\ \\mathrm{m}$，水的折射率 $n=\\sqrt{2}$，水面足够大，空气的折射率视为 1。点光源向各个方向发出单色光，只考虑光线第一次到达水面时的折射或全反射。求：\n（1）水对空气的临界角 $C$；\n（2）能从水面射出的光在水面上形成的透光区域的半径 $r$；\n（3）该透光区域的面积 $S$（结果保留三位有效数字）；\n（4）若某光线到达水面时的入射角为 $60^\\circ$，判断它能否从水面射出，并说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）由全反射临界角公式 $\\sin C=\\frac{1}{n}=\\frac{1}{\\sqrt{2}}$，得临界角 $C=45^\\circ$。\n（2）点光源发出的光射到水面时，入射角小于或等于临界角的光能折射出水面，透光区域边缘光线的入射角等于临界角 $C$。由几何关系 $r=h\\tan C=2.0\\times\\tan45^\\circ\\ \\mathrm{m}=2.0\\ \\mathrm{m}$。\n（3）透光区域为圆形，面积 $S=\\pi r^2=\\pi\\times(2.0)^2\\ \\mathrm{m^2}=4\\pi\\ \\mathrm{m^2}\\approx12.6\\ \\mathrm{m^2}$。\n（4）因为光从水射向空气，且入射角 $60^\\circ>C=45^\\circ$，所以该光线在水面发生全反射，不能从水面射出。\n评分要点：①正确写出 $\\sin C=\\frac{1}{n}$ 并求得 $C=45^\\circ$（2 分）；②正确说明透光区域边缘光线的入射角等于临界角，求得 $r=2.0\\ \\mathrm{m}$（3 分，关系式 2 分、结果 1 分）；③求得 $S=4\\pi\\ \\mathrm{m^2}\\approx12.6\\ \\mathrm{m^2}$（2 分）；④正确判断不能射出并说明全反射条件（3 分，判断 1 分、理由 2 分）。本题满分 10 分。第（2）问用 $r=\\frac{h\\sin C}{\\sqrt{1-\\sin^2C}}$ 求解正确同样给分；第（3）问写成 $4\\pi\\ \\mathrm{m^2}$ 或 $12.6\\ \\mathrm{m^2}$ 均给分，只写数值不带单位扣 1 分；第（4）问只答“不能”而不说明理由扣 2 分。",
+      "explanation": "思路：点光源发出的光射到水面时，入射角不大于临界角的光才能折射出水面，其边界光线的入射角等于临界角；由几何关系 $r=h\\tan C$ 求半径，再由圆面积公式求面积。易错点：把临界角公式写成 $\\sin C=n$；把半径误写成 $h\\sin C$ 或 $\\frac{h}{\\cos C}$；忽略光是从水射向空气这一条件而直接套用临界角；计算面积时忘记平方或漏写单位。",
+      "tags": ["全反射", "临界角", "折射率", "几何光学"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-optics-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于光的干涉、衍射、偏振和光导纤维，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "用同一双缝干涉装置做实验，红光的相邻亮条纹间距大于紫光的相邻亮条纹间距" },
+        { "id": "B", "text": "光的偏振现象说明光是一种纵波" },
+        { "id": "C", "text": "光导纤维能传输光信号，利用了光的全反射，其内芯的折射率应小于外套的折射率" },
+        { "id": "D", "text": "光的衍射现象说明光具有波动性；在相同条件下，波长越长的光衍射现象越明显" }
+      ],
+      "answer": ["A", "D"],
+      "reference": "",
+      "explanation": "正确答案：AD。双缝干涉相邻亮条纹间距 $\\Delta x=\\frac{L}{d}\\lambda$，红光波长大于紫光波长，故红光的条纹间距较大，A 正确。偏振现象说明光是横波，B 错误。光导纤维利用全反射传输光信号，全反射要求光从光密介质射向光疏介质，因此内芯的折射率应大于外套的折射率，C 错误。衍射是波特有的现象，能说明光具有波动性；波长越长，衍射现象越明显，D 正确。",
+      "tags": ["双缝干涉", "光的偏振", "全反射", "光的衍射"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-optics-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "一束单色光从空气以 $60^\\circ$ 的入射角射到一块上、下表面平行的玻璃砖上表面，玻璃砖的折射率 $n=\\sqrt{3}$、厚度 $d=3.0\\ \\mathrm{cm}$，光从下表面射出。已知真空中光速 $c=3.0\\times10^8\\ \\mathrm{m/s}$。则光在玻璃砖中传播的时间，以及出射光线相对入射光线的侧移量（两平行光线间的垂直距离）分别为（　　）",
+      "options": [
+        { "id": "A", "text": "$1.0\\times10^{-10}\\ \\mathrm{s}$，$1.73\\ \\mathrm{cm}$" },
+        { "id": "B", "text": "$2.0\\times10^{-10}\\ \\mathrm{s}$，$1.50\\ \\mathrm{cm}$" },
+        { "id": "C", "text": "$2.0\\times10^{-10}\\ \\mathrm{s}$，$3.00\\ \\mathrm{cm}$" },
+        { "id": "D", "text": "$2.0\\times10^{-10}\\ \\mathrm{s}$，$1.73\\ \\mathrm{cm}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。由折射定律 $n=\\frac{\\sin i}{\\sin r}$ 得 $\\sin r=\\frac{\\sin60^\\circ}{\\sqrt{3}}=\\frac{\\sqrt{3}/2}{\\sqrt{3}}=\\frac12$，故折射角 $r=30^\\circ$。光在玻璃砖中沿折射光线传播，路程 $s=\\frac{d}{\\cos r}=\\frac{3.0\\times10^{-2}}{\\cos30^\\circ}\\ \\mathrm{m}=0.020\\sqrt{3}\\ \\mathrm{m}$；光在玻璃中的速度 $v=\\frac{c}{n}=\\frac{3.0\\times10^8}{\\sqrt{3}}\\ \\mathrm{m/s}=\\sqrt{3}\\times10^8\\ \\mathrm{m/s}$；传播时间 $t=\\frac{s}{v}=\\frac{0.020\\sqrt{3}}{\\sqrt{3}\\times10^8}\\ \\mathrm{s}=2.0\\times10^{-10}\\ \\mathrm{s}$。由于上、下表面平行，出射光线与入射光线平行，侧移量 $\\Delta x=\\frac{d\\sin(i-r)}{\\cos r}=\\frac{3.0\\times\\sin(60^\\circ-30^\\circ)}{\\cos30^\\circ}\\ \\mathrm{cm}=\\sqrt{3}\\ \\mathrm{cm}\\approx1.73\\ \\mathrm{cm}$，D 正确。A 项把时间误算为 $t=\\frac{d}{c}=1.0\\times10^{-10}\\ \\mathrm{s}$；B 项求侧移量时漏除 $\\cos r$，误得 $d\\sin(i-r)=1.50\\ \\mathrm{cm}$；C 项求侧移量时把分母 $\\cos r$ 误写成 $\\cos i$，误得 $3.00\\ \\mathrm{cm}$。此外，若漏掉光在玻璃中斜射的路程，误用 $t=\\frac{d}{v}$ 会得到约 $1.7\\times10^{-10}\\ \\mathrm{s}$；若误用真空光速计算斜射路程，会得到约 $1.2\\times10^{-10}\\ \\mathrm{s}$，这些也是常见错误。",
+      "tags": ["折射定律", "光在介质中的传播速度", "平行玻璃砖", "光路分析"],
+      "source": "原创"
+    }
+  ]
+}

@@ -118,6 +118,11 @@ class PromptAssemblerTest {
         // LaTeX 公式说明中的 $ 已正确还原
         assertTrue(system.contains("行内公式写成 \$...\$"))
         assertTrue(system.contains("独立公式写成 \$\$...\$\$"))
+        // 1.9.5：出题前先在内部求解/自检，只把核对后的最终题卡呈现给学习者。
+        assertTrue(system.contains("出题前必须先在内部完成自检"))
+        assertTrue(system.contains("先独立求解题目，确认答案唯一且正确"))
+        assertTrue(system.contains("只有自检全部通过后，才输出一张最终 lh-question"))
+        assertTrue(system.contains("不要把草稿、试错、自我更正"))
 
         assertTrue(system.contains("学习目标：理解贝叶斯定理"))
         assertTrue(system.contains("学习者的基础/补充说明：学过概率论基础"))

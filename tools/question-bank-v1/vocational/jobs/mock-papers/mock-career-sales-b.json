@@ -1,0 +1,2047 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-career-sales-b",
+  "title": "销售助理岗位笔试模拟卷（B卷）",
+  "jobId": "job-career-sales",
+  "jobTitle": "销售助理",
+  "familyId": "fam-support",
+  "familyTitle": "通用职能与商务支持",
+  "directionId": "career",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "客户计划采购某产品 200 套。公司报价为 150 元/套；销售政策规定：单次采购满 100 套但不足 200 套的，产品金额按 95%（即 9.5 折）计算；满 200 套及以上的，产品金额按 92%（即 9.2 折）计算；另需向客户收取运费 800 元，运费不参与折扣。不考虑其他费用，销售助理核算的订单金额为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "28 400 元"
+        },
+        {
+          "id": "B",
+          "text": "29 300 元"
+        },
+        {
+          "id": "C",
+          "text": "30 800 元"
+        },
+        {
+          "id": "D",
+          "text": "27 600 元"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。采购 200 套已达到“满 200 套及以上”档，产品金额按 92%（9.2 折）计算：200×150×92% = 30 000×0.92 = 27 600 元；运费 800 元不参与折扣，订单金额 = 27 600+800 = 28 400 元。B 项错按 95%（9.5 折）计算，得 30 000×95%+800 = 29 300 元；C 项未计折扣，得 30 800 元；D 项虽按 92 折计算但漏加运费，得 27 600 元。",
+      "tags": [
+        "销售助理",
+        "订单金额",
+        "阶梯折扣"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理录入客户订单时发现，客户订单中某产品单价低于公司最新报价，且销售代表未附折扣审批。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先按客户订单上的低价录入并安排发货，以后再补审批"
+        },
+        {
+          "id": "B",
+          "text": "暂不按低价录入或发货，先向销售代表核实是否有有效审批；补充审批后按流程处理，同时保留客户订单原件和沟通记录"
+        },
+        {
+          "id": "C",
+          "text": "不告知任何人，直接把单价改成公司报价"
+        },
+        {
+          "id": "D",
+          "text": "直接退回客户订单并告知“价格错了”，不说明处理方式"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。订单价格低于最新报价且无折扣审批时，销售助理应暂缓录入和发货，向销售代表核实并补齐审批，同时保留客户订单和沟通记录，兼顾价格管控与客户关系。A 项先按低价执行再补审批，可能造成公司损失和既成事实；C 项擅自改价且不告知，容易引发客户投诉；D 项简单退回订单而不说明，影响客户体验，也未推动问题解决。",
+      "tags": [
+        "销售助理",
+        "订单审核",
+        "价格异常"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "客户订单约定周五前到货，仓库反馈其中一款产品库存不足，预计周三补货、周四才能发出，可能无法按约定时间送达。销售助理下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先不告知销售代表和客户，等周五看情况"
+        },
+        {
+          "id": "B",
+          "text": "让仓库先把有库存的部分发出，不通知客户"
+        },
+        {
+          "id": "C",
+          "text": "立即核实补货到货时间和物流时效，同步销售代表，与客户沟通说明情况并确认可接受的方案（如部分先发、调货或改期），按变更流程处理并留存记录"
+        },
+        {
+          "id": "D",
+          "text": "自行向客户承诺一定能在周五前送达"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。发现交付风险后，应尽快核实补货和物流时间，把信息同步给销售代表，并与客户确认可接受的交付方案，按变更流程办理并留存记录。A 项隐瞒等待，错失与客户协商的时机；B 项擅自部分发货，客户可能不知情并拒收；D 项明知可能无法按时送达仍作保证，属于不实承诺。",
+      "tags": [
+        "销售助理",
+        "交付异常",
+        "客户沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "客户寄回签署后的合同，销售助理核对时发现：合同金额与订单一致，但付款条款由“验收合格后 30 日内付清”被手写改为“验收合格后 90 日内付清”，修改处没有双方签章确认。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按手写修改后的条款直接归档并安排发货"
+        },
+        {
+          "id": "B",
+          "text": "自行把“90 日”改回“30 日”，不告知任何人"
+        },
+        {
+          "id": "C",
+          "text": "认为只是笔误，忽略手写内容，按原打印条款执行"
+        },
+        {
+          "id": "D",
+          "text": "暂停归档和发货，立即向销售代表及相关负责人报告，要求客户就修改处补充书面确认或重新签署，按合同评审流程处理后再执行"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。合同条款被单方手写修改且未签章确认，性质不明确，销售助理应暂停归档和发货，及时报告并请客户补充确认或重新签署，经合同评审后再执行。A 项按未确认的手写条款执行，可能损害公司回款权益；B 项自行改动合同文本，违反合同管理要求；C 项忽略修改内容，若客户主张按 90 日执行，容易产生争议。",
+      "tags": [
+        "销售助理",
+        "合同审核",
+        "条款变更"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理用电子表格汇总各客户季度订单金额。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用数据透视表按客户汇总订单金额，核对订单明细与系统数据是否一致，对缺失、重复或异常订单进行排查，保留原始明细备查"
+        },
+        {
+          "id": "B",
+          "text": "在上季度报表上直接改标题和合计数，不再核对明细"
+        },
+        {
+          "id": "C",
+          "text": "删除金额较小或不理想的订单，让报表更好看"
+        },
+        {
+          "id": "D",
+          "text": "把含所有客户价格的汇总表发给客户和同行参考"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。销售报表应以真实、完整的订单明细为基础，用数据透视表等工具按客户汇总，并与系统数据核对，排查缺失、重复和异常，保留原始明细以便追溯。B 项只改总数不核对明细，容易延续或放大错误；C 项删除订单数据，报表失真；D 项把含客户价格的汇总表外发，泄露客户和公司商业信息。",
+      "tags": [
+        "销售助理",
+        "销售报表",
+        "数据核对"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "某客户合同总价 120 000 元，约定签约后预付 30%，发货后支付 50%，验收合格后支付尾款 20%。销售助理对账时确认：客户已支付预付款 36 000 元、发货款 60 000 元，验收后支付 22 000 元。下列判断正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户已全部付清，累计回款率为 100%"
+        },
+        {
+          "id": "B",
+          "text": "客户尚欠 2 000 元尾款，累计回款率约为 98.3%"
+        },
+        {
+          "id": "C",
+          "text": "客户尚欠 24 000 元尾款，累计回款率为 80.0%"
+        },
+        {
+          "id": "D",
+          "text": "客户尚欠 2 000 元尾款，累计回款率为 83.3%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。尾款应为 120 000×20% = 24 000 元，客户验收后支付 22 000 元，尚欠 2 000 元；累计已收 = 36 000+60 000+22 000 = 118 000 元，累计回款率 = 118 000÷120 000×100% ≈ 98.33%，约为 98.3%。A 项未发现尾款差额；C 项把验收后已付的 22 000 元漏算；D 项回款率计算错误。",
+      "tags": [
+        "销售助理",
+        "回款核对",
+        "合同款项"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-03",
+      "topic": "产品呈现与异议处理",
+      "prompt": "客户对销售员说：“你们的产品比别家贵。”下列回应中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "我理解您对价格的关注。方便说说您主要对比的是哪方面的成本吗？我们可以结合使用效果、服务和长期成本一起看，也欢迎您先试用"
+        },
+        {
+          "id": "B",
+          "text": "我们的产品绝对不可能贵，是您看错价格了"
+        },
+        {
+          "id": "C",
+          "text": "那我现在就给您打最低折扣，别的不用多谈"
+        },
+        {
+          "id": "D",
+          "text": "别家的产品都不行，您不用再比较了"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。A 先表示理解，询问客户比较的对象和成本构成，再结合使用效果、服务、长期成本和试用说明价值，既尊重客户又有助于化解价格异议。B 直接否定客户、C 不问价值就大幅打折、D 贬低竞争对手，都不利于建立信任，且可能带来合规和利润风险。",
+      "tags": [
+        "异议处理",
+        "价格异议",
+        "客户沟通"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "在团队协作中，不少管理者认为，只要把任务分配清楚、把流程规定细致，协作效率自然就会提高。然而，实际工作中，任务边界往往无法事先划得那么清楚，突发情况也需要成员临时补位。如果每个人都只盯着自己“分内”的事，流程越细，交接环节反而越多，问题越容易被搁置。真正高效的协作，除了清晰的制度，还需要成员在共同目标下主动沟通、互相补位。\n这段文字意在强调（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高效协作既需要清晰制度，也需要成员主动沟通、互相补位"
+        },
+        {
+          "id": "B",
+          "text": "流程规定越细致，团队协作效率越低"
+        },
+        {
+          "id": "C",
+          "text": "任务分配不清是协作效率低下的根本原因"
+        },
+        {
+          "id": "D",
+          "text": "管理者应尽量减少制度对成员的约束"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。文段先提出“只要规定清楚效率就会提高”的看法，再用“然而”转折，指出任务边界难以完全划清、只守分内事会使问题被搁置，最后用“真正高效的协作……还需要……”给出结论，强调制度之外主动沟通与补位的重要性。B 项把“只盯着分内事、流程越细”这一条件下的结果扩大为普遍结论，表述绝对；C 项“根本原因”文中未提及；D 项“减少制度约束”并非文意，文段肯定“清晰的制度”的作用。",
+      "tags": [
+        "主旨概括",
+        "转折关系",
+        "对策"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-04",
+      "topic": "商务谈判准备与策略",
+      "prompt": "某供应商与采购商谈判时，双方没有只盯着单次价格，而是把采购批量、付款周期、交付时效、售后服务和长期合作一起纳入方案，通过在不同议题上各取所需，最终达成了双方都能接受的协议。这种谈判策略更接近（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "零和对抗，坚持己方全部要求"
+        },
+        {
+          "id": "B",
+          "text": "一味妥协，尽可能满足对方所有要求"
+        },
+        {
+          "id": "C",
+          "text": "合作共赢（整合型谈判）"
+        },
+        {
+          "id": "D",
+          "text": "回避问题，尽量推迟谈判"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。双方不只盯着单次价格，而是把批量、付款周期、交付、售后和长期合作等议题组合起来，通过条件交换各取所需，属于合作共赢（整合型）谈判。A 零和对抗坚持己方全部要求，容易导致僵局；B 一味妥协可能牺牲自身核心利益；D 回避拖延无助于解决问题，均不符合材料。",
+      "tags": [
+        "商务谈判",
+        "合作共赢",
+        "整合型谈判"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n文中“走过场”一词在文中的意思是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "师傅在车间里来回巡视，检查生产情况"
+        },
+        {
+          "id": "B",
+          "text": "企业按约定节点组织严格的实操考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认等环节流于形式，没有真正起到检验作用"
+        },
+        {
+          "id": "D",
+          "text": "师傅把岗位所需的整体流程详细讲解给徒弟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“走过场”本义是比喻敷衍了事、做做样子，文中说“把签字确认变成走过场，考核只看工时、不看操作规范”，结果是清单填满而徒弟能力没有提高，可见其指相关环节流于形式、未真正起作用，C 项正确。A 项按字面理解为“经过场地”；B 项与“只看工时、不看操作规范”的敷衍情形相反；D 项是文段希望达到的效果而非“走过场”的意思。",
+      "tags": [
+        "词句理解",
+        "语境义",
+        "词语含义"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-05",
+      "topic": "报价、让步与合同",
+      "prompt": "某设备供应商向客户报价：设备单价 120 元/件，若客户承诺采购 500 件以上可让利 8%，另由客户承担运费 600 元。客户计划采购 600 件，不考虑税费和其他优惠，则客户应付总金额为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "72 000 元"
+        },
+        {
+          "id": "B",
+          "text": "66 240 元"
+        },
+        {
+          "id": "C",
+          "text": "67 200 元"
+        },
+        {
+          "id": "D",
+          "text": "66 840 元"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。设备原价总额 = 120 × 600 = 72 000（元）；采购 600 件达到 500 件以上的让利条件，让利 8% 后货款 = 72 000 ×（1 - 8%）= 66 240（元）；再加由客户承担的运费 600 元，应付总金额 = 66 240 + 600 = 66 840（元）。A 72 000 元没有计算让利和运费；B 66 240 元只计算了让利、漏加运费；C 67 200 元误把 8% 当成每件让利 8 元，即 72 000 - 8 × 600 = 67 200（元）。",
+      "tags": [
+        "报价",
+        "让利",
+        "合同金额",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-06",
+      "topic": "客户关系维护与复盘",
+      "prompt": "某企业服务公司的销售员小周在年初负责维护 80 家活跃老客户。此后他减少了老客户回访，把主要精力放在开发新客户上。到年末，这 80 家客户中仍有 68 家与企业保持合作。若按“老客户留存率 = 期末仍保持合作的客户数 ÷ 期初客户数 × 100%”计算，小周负责的老客户留存率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "80%"
+        },
+        {
+          "id": "B",
+          "text": "85%"
+        },
+        {
+          "id": "C",
+          "text": "90%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。老客户留存率 = 期末仍保持合作的客户数 ÷ 期初客户数 × 100% = 68 ÷ 80 × 100% = 85%。A 80%、C 90%、D 75% 均计算有误，不符合题目给出的公式和人数。",
+      "tags": [
+        "客户关系维护",
+        "老客户留存率",
+        "复盘",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理协助报价与合同履行。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为争取订单，销售助理可按客户要求自行决定低于底价的报价，无需审批"
+        },
+        {
+          "id": "B",
+          "text": "报价前核对产品版本、配置、价格权限和适用客户，确认折扣、运费、交期与报价有效期"
+        },
+        {
+          "id": "C",
+          "text": "报价发出后保留审批记录和发送记录；客户有异议时先核实再修改，不随意变更已确认的报价条件"
+        },
+        {
+          "id": "D",
+          "text": "涉及价格、付款、违约等重要条款的变更，按流程重新审批并取得客户书面确认"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。报价和合同履行要守住价格权限和审批流程：报价前核对产品、配置和价格权限，发出后保留记录，客户有异议先核实，重要条款变更重新审批并取得客户书面确认。A 项销售助理擅自报低于底价、绕过审批，属于越权报价，可能给公司造成损失。",
+      "tags": [
+        "销售助理",
+        "报价管理",
+        "合同履行"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理协助回款与对账。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按合同账期建立回款提醒，及时核对发货、开票、回款和未收余额，发现逾期向销售代表和负责人提示"
+        },
+        {
+          "id": "B",
+          "text": "客户口头承诺下周付款后，即在台账中记为该笔款项已回款"
+        },
+        {
+          "id": "C",
+          "text": "对逾期款项，为不影响销售考核，先不记录逾期，等销售代表通知再处理"
+        },
+        {
+          "id": "D",
+          "text": "与客户对账时以合同、订单、发货签收和发票等为依据，形成书面对账记录并双方确认，发现差异及时查明"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。回款管理应以合同账期和实际到账为依据，建立提醒、定期核对未收余额、逾期及时提示，并与客户书面对账确认。B 项把口头承诺当作已回款，账实不符；C 项为考核隐瞒逾期，会使风险积累、错过催收时机；A、D 两项分别体现了过程提醒和以单据为依据的对账要求。",
+      "tags": [
+        "销售助理",
+        "回款管理",
+        "对账"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理协助订单发货与开票申请。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户要求把发票开成与实际交易不符的品名或金额，销售助理应客户要求照办"
+        },
+        {
+          "id": "B",
+          "text": "为赶发货进度，先出库后再补订单审批和系统录入，不必告知财务"
+        },
+        {
+          "id": "C",
+          "text": "发货前核对客户收货地址、联系人、订单内容和特殊要求，将发货信息准确传递给仓库或物流，并跟踪签收"
+        },
+        {
+          "id": "D",
+          "text": "按合同和客户要求及时提交开票申请，核对开票信息、金额和项目，发票开具后登记并跟进交付"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。发货前应核对收货地址、联系人、订单内容和特殊要求，传递准确信息并跟踪签收；开票应按合同和客户要求提交申请，核对信息、金额和项目，开具后登记并交付。A 项按客户要求开具与实际交易不符的发票，属于违法违规行为；B 项先出库后补审批、不告知财务，会造成发货和财务核算失控。",
+      "tags": [
+        "销售助理",
+        "发货管理",
+        "开票申请"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "关于下列成语的含义与用法，说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“首当其冲”比喻最先受到攻击或遭遇灾难，不能理解为“首先应当做某事”。"
+        },
+        {
+          "id": "B",
+          "text": "“差强人意”表示大体上还能使人满意，而不是“不能令人满意”。"
+        },
+        {
+          "id": "C",
+          "text": "“不刊之论”指不能刊登的言论，形容言论没有价值。"
+        },
+        {
+          "id": "D",
+          "text": "“文不加点”形容人写文章粗心、标点使用不规范。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。“首当其冲”的“冲”指要冲、交通要道，比喻最先受到攻击或遭遇灾难，A 正确；“差强人意”的“差”意为稍微、大致，“强”意为振奋，表示大体上还能使人满意，B 正确。C 错误：“不刊之论”的“刊”指削除、修改，形容言论精当，不可改动或磨灭，并非不能刊登。D 错误：“文不加点”的“点”指涂改，形容写文章一气呵成、无需修改，不是指标点使用不规范。",
+      "tags": [
+        "成语",
+        "词义",
+        "易错成语"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-02",
+      "topic": "客户开发与需求挖掘",
+      "prompt": "关于客户开发与需求挖掘，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "筛选潜在客户时，可从需求、购买能力、决策权和业务匹配度等方面评估"
+        },
+        {
+          "id": "B",
+          "text": "需求挖掘就是销售人员尽可能多地介绍产品卖点，客户听得越多越会购买"
+        },
+        {
+          "id": "C",
+          "text": "开放式提问有助于了解客户现状和真实痛点，销售人员还应认真倾听并复述确认"
+        },
+        {
+          "id": "D",
+          "text": "对暂时没有需求的客户，应尊重对方意愿，可征得同意后保持适度联系，而不是频繁骚扰"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。筛选潜在客户时可从需求、购买能力、决策权和业务匹配度等方面评估，A 正确；开放式提问有助于了解客户现状和真实痛点，销售人员还应认真倾听并复述确认，C 正确；对暂时没有需求的客户，应尊重对方意愿，可征得同意后保持适度联系，而不是频繁骚扰，D 正确。B 错误：需求挖掘应以客户为中心，通过提问、倾听和确认了解客户的问题与目标，而不是单向灌输产品卖点；说得越多并不等于客户越会购买。",
+      "tags": [
+        "客户开发",
+        "需求挖掘",
+        "开放提问",
+        "客户尊重"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "关于比例、百分数与平均数，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "某商品先涨价 10%，再按涨价后的价格降价 10%，最终价格比原价低。"
+        },
+        {
+          "id": "B",
+          "text": "某班男生平均身高 170 cm，女生平均身高 160 cm，则全班平均身高一定是 165 cm。"
+        },
+        {
+          "id": "C",
+          "text": "把 3∶4 的前项和后项同时乘 5，比值不变。"
+        },
+        {
+          "id": "D",
+          "text": "某公司今年利润比去年增长 20%，则去年利润是今年利润的 5/6。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 项，设原价为 1，先涨 10% 后为 1.1，再降 10% 后为 1.1 × 0.9 = 0.99，低于原价，正确；C 项，比的基本性质是前项、后项同时乘或除以同一个不为 0 的数，比值不变，正确；D 项，设去年利润为 1，则今年为 1.2，去年是今年的 1 ÷ 1.2 = 5/6，正确。B 项错误：全班平均身高应按男、女生人数加权计算，只有在男女生人数相等时才恰好为 165 cm，人数不等时一般不是 165 cm。",
+      "tags": [
+        "百分数",
+        "比的性质",
+        "加权平均"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "关于片段阅读与主旨概括，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "概括主旨时，应选择文段中出现次数最多的词语，出现频率最高的概念就是主旨。"
+        },
+        {
+          "id": "B",
+          "text": "判断主旨时，应关注转折、因果、对策等关联词，它们常提示作者强调的重点。"
+        },
+        {
+          "id": "C",
+          "text": "文段先提出一个问题、再给出解决对策时，主旨通常应落在对策上。"
+        },
+        {
+          "id": "D",
+          "text": "选项中的表述只要能在原文中找到个别词句对应，就可以判定为正确选项。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 项符合主旨概括的一般方法，转折、因果、对策类关联词常提示重点；C 项“提出问题—给出对策”的结构中，对策通常是作者强调的重点。A 项错误：高频词只是重要概念，不一定等于主旨，主旨要看作者的观点和写作目的；D 项错误：只对应个别词句可能是偷换概念、以偏概全或扩大范围，必须与文段整体意思一致。",
+      "tags": [
+        "主旨概括",
+        "方法",
+        "干扰项"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-04",
+      "topic": "商务谈判准备与策略",
+      "prompt": "关于商务谈判的准备与策略，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "谈判中只要坚持强硬、绝不妥协，就一定能获得最大利益"
+        },
+        {
+          "id": "B",
+          "text": "谈判前应明确自身的目标、底线和最佳替代方案，并了解对方的需求与关注点"
+        },
+        {
+          "id": "C",
+          "text": "合作共赢的谈判强调把不同议题组合起来进行条件交换，扩大共同利益"
+        },
+        {
+          "id": "D",
+          "text": "谈判应遵守诚信与合规要求，不进行商业贿赂，不泄露对方商业秘密"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。谈判前应明确自身的目标、底线和最佳替代方案，并了解对方的需求与关注点，B 正确；合作共赢的谈判强调把不同议题组合起来进行条件交换，扩大共同利益，C 正确；谈判应遵守诚信与合规要求，不进行商业贿赂，不泄露对方商业秘密，D 正确。A 错误：态度强硬、绝不妥协并不必然带来最大利益，可能导致谈判破裂或错失合作机会，谈判效果取决于准备、替代方案、议题设计和沟通策略等多种因素。",
+      "tags": [
+        "商务谈判",
+        "谈判准备",
+        "合作共赢",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理 9 月末统计其负责的 3 家客户回款情况：甲客户应收 80 000 元、已收 76 000 元；乙客户应收 120 000 元、已收 108 000 元；丙客户应收 60 000 元、已收 60 000 元。请回答：（1）计算 3 家客户的应收合计、已收合计和未收合计。（2 分）（2）计算整体回款率（百分数保留一位小数）。（2 分）（3）分别计算甲、乙、丙三家客户的回款率。（3 分）（4）针对未回款客户，提出至少三条跟进措施。（3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）应收合计 = 80 000+120 000+60 000 = 260 000 元；已收合计 = 76 000+108 000+60 000 = 244 000 元；未收合计 = 260 000-244 000 = 16 000 元。\n（2）整体回款率 = 244 000÷260 000×100% ≈ 93.846%，保留一位小数为 93.8%。\n（3）甲客户回款率 = 76 000÷80 000×100% = 95%；乙客户回款率 = 108 000÷120 000×100% = 90%；丙客户回款率 = 60 000÷60 000×100% = 100%。\n（4）①核对甲、乙客户的合同账期、发货签收、开票和已收款项，确认未收金额及是否逾期；②向销售代表反馈欠款明细，由销售代表或授权人员与客户沟通付款计划；③按合同约定发送对账函或付款提醒，并留存书面记录；④对逾期款项按流程上报负责人和财务，必要时采取进一步催收措施；⑤持续跟踪回款到账情况，及时更新台账。\n评分要点：第（1）问应收、已收、未收三项全对得 2 分，算出两项得 1 分，其余不得分；第（2）问 93.8% 得 2 分；第（3）问甲 95%、乙 90%、丙 100% 各得 1 分，共 3 分；第（4）问每条措施得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查销售助理汇总回款数据、计算回款率并跟进欠款的能力。整体回款率以应收合计为分母，不能把三家回款率简单平均；244 000÷260 000≈93.846%，保留一位小数应为 93.8%，不是 93.9%。常见错误是把已收和未收混淆、漏加丙客户已收款，或对未回款客户只写“催一下”而没有核对账期、书面对账和上报流程。",
+      "tags": [
+        "销售助理",
+        "回款统计",
+        "回款率"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "销售助理在工作中遇到以下情形：①销售代表要求把甲客户的报价单改个抬头发给乙客户，并称“两家关系好，无所谓”；②客户要求把一份合同拆成两份、分别以不同公司名义签订，以便“方便报销”；③销售代表让销售助理把公司底价表和客户名单发到其个人邮箱，以便在家加班；④客户要求先发货、后补签合同，且暂不支付预付款。请回答：（1）指出上述情形存在的风险或问题（至少三点，3 分）（2）销售助理应如何处置与沟通？（至少四点，4 分）（3）日常工作中如何防范此类风险？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①直接使用甲客户报价单或未经授权调整抬头，可能泄露甲客户报价、违反价格审批，而且对乙客户的报价未必准确；②将一份合同拆分为多份、以不同主体签订，可能涉及规避审批、虚假交易或不当开票等合规风险；③把底价表和客户名单发送到个人邮箱，超出工作授权范围，存在商业秘密和客户信息泄露风险；④先发货后补签合同、未收预付款，合同和回款保障不足，可能造成货物和资金风险。\n（2）①对甲客户报价单改抬头的要求，说明报价单与客户、配置和审批相对应，不能直接套用；如确需向乙客户报价，应重新履行核价和审批流程；②对拆分合同的要求，说明应按真实交易和公司合同管理制度办理，不擅自拆分或变通，必要时向负责人以及财务、法务部门报告；③对底价表和客户名单外发的要求，说明资料保密要求，不使用个人邮箱传输敏感资料，确有加班需要应按公司远程办公和权限规定处理；④对先发货后补合同的要求，按公司信用和发货政策处理，未满足条件不得擅自安排发货，并及时向销售代表和负责人说明；⑤对不当要求做好沟通记录，必要时向上级或合规负责人反映。\n（3）①熟悉公司价格、折扣、合同、发货、开票和保密制度，明确自身权限；②报价、合同、订单变更等按流程履行审批，留存书面或系统记录；③客户资料、底价、合同等敏感文件仅在公司授权系统和设备中处理，不通过个人邮箱、社交账号传输；④发现异常或不合规要求及时报告，不因销售压力或人情擅自变通；⑤定期参加合规培训，配合公司检查和审计。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查销售助理在报价、合同、保密和信用发货等环节的合规判断与沟通能力。销售助理常处于销售压力与制度执行之间，既要配合业务，也要守住授权、审批、保密和资金安全底线。常见错误是碍于销售代表要求直接照办、用个人邮箱发送敏感资料，或对拆分合同、先发货后补合同等要求不作判断；正确做法是说明依据、按流程办理并及时报告。",
+      "tags": [
+        "销售助理",
+        "合规风险",
+        "沟通处置"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-sales-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-sales",
+      "topic": "岗位专项",
+      "prompt": "月末，销售助理复盘日常支持工作，发现：订单信息常在多个表格中重复录入；发货与开票信息不同步；客户资料分散在销售人员个人手中；回款台账更新不及时；销售报表统计耗时较长。请回答：（1）分析上述问题可能的原因（至少三点，3 分）（2）提出改进措施（至少四点，4 分）（3）如何评估改进效果？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①订单、发货、开票和回款信息缺少统一台账或系统关联，数据分散在多个表格，靠人工重复录入；②客户资料未统一归口管理，销售人员各自保存，交接和共享困难；③回款台账更新依赖人工提醒，缺少与财务对账和到期提醒机制；④报表统计口径和模板不统一，数据需要反复核对、手工汇总；⑤销售、仓库、财务和销售助理之间的信息传递节点和时限不清晰。\n（2）①建立统一的订单和销售台账，明确字段和唯一编号，使订单、发货、开票、回款信息相互关联，减少重复录入；②客户资料统一录入公司客户管理系统或受控表格，设定维护责任人和更新要求，人员变动时办理交接；③建立回款计划和到期提醒，定期与财务对账，要求销售代表及时反馈回款信息；④统一报表模板和统计口径，利用数据透视表、筛选汇总等工具自动生成常用报表；⑤明确销售、仓库、财务和销售助理之间的信息传递节点和时限；⑥定期核对系统与台账数据，发现差异及时查明。答出四点即可。\n（3）①订单重复录入次数、数据差错率或订单处理时长；②发货与开票信息一致率、订单按期交付率；③客户资料完整率和更新及时率；④回款台账与财务数据一致率、逾期提醒及时率；⑤销售报表编制耗时及使用部门满意度。应定期统计并与改进前对比。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查销售助理从重复录入、信息不同步、资料分散和报表耗时等现象中分析原因、设计改进并验证效果的能力。改进的核心是建立统一台账和数据关联、明确客户资料归口与维护责任、设置回款提醒和统一报表口径。常见错误是只提出“认真核对、提高效率”等空泛措施，或没有对应问题和可量化指标。",
+      "tags": [
+        "销售助理",
+        "销售支持",
+        "流程改进"
+      ],
+      "source": "原创",
+      "jobId": "job-career-sales"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "阅读下面的短文，完成后面的任务。\n小张刚入职时对业务流程不熟悉，遇到问题总是不耻下问，主动向部门里的业务骨干请教。一次，他负责整理的数据出现遗漏，他没有文过饰非，而是主动向主管说明情况并及时补正。此后，他坚持每天复盘，业务能力迅速提高。年底，他被评为优秀新人，大家都说他获此殊荣是咎由自取。\n(1) 短文中“不耻下问”和“咎由自取”使用不当，请分别说明理由，并各给出一个恰当的成语替换。\n(2) 解释“文过饰非”的意思，并结合短文说说这个成语用在这里是否恰当。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1)“不耻下问”指不把向地位、学问比自己低的人请教当作可耻的事，强调请教对象应是不如自己的人。短文中向“业务骨干”请教，对方经验比自己丰富，属于向强者、前辈学习，对象不合，可改为“虚心请教”“勤学好问”等。“咎由自取”指罪过、灾祸是自己招来的，含贬义，只能用于不好的结果；短文用于小张获得“优秀新人”荣誉，褒贬色彩和适用对象都不合，可改为“实至名归”“名副其实”等。\n(2)“文过饰非”指用漂亮的言词掩饰自己的过失和错误。短文中用“没有文过饰非”描述小张没有掩盖数据遗漏，而是主动说明并补正，使用恰当。\n评分要点：第(1)问答出“不耻下问”对象不合、应指向自己请教的人，得 2 分，给出恰当替换得 1 分；答出“咎由自取”含贬义、只用于坏结果，得 2 分，给出恰当替换得 1 分。第(2)问答出“文过饰非”的含义得 2 分，判断使用恰当并结合语境说明得 1 分。意思相近即可。",
+      "explanation": "本题综合考查成语的对象、感情色彩与语境搭配。“不耻下问”的关键在“下”，指向地位、学问不如自己的人请教；“咎由自取”的关键在“咎”，指坏结果由自己造成，不能用于褒扬获奖。判断成语是否恰当，既要看词义，也要看适用对象和褒贬色彩。",
+      "tags": [
+        "成语",
+        "适用对象",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mkt-sales-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mkt-sales-04",
+      "topic": "商务谈判准备与策略",
+      "prompt": "某办公家具生产企业准备与一家大型企业客户谈判年度供货合同。客户希望价格下降 12%、账期延长至 90 天，并要求 24 小时内回复；企业自身希望维持价格、账期不超过 60 天，并希望客户承诺年度采购量。销售经理安排你负责谈判准备。请回答：（1）谈判前应做好哪些准备？请至少写出四个方面；（2）应如何确定本企业的目标、底线和最佳替代方案？（3）面对客户的降价和账期要求，可以采取哪些谈判策略？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）准备：收集客户资料（需求、规模、信用、采购流程、决策人、预算和合作历史）；分析自身成本、产品价值和可让利空间；研究竞争对手和客户的替代选择；明确谈判目标（理想目标、可接受目标、底线）和最佳替代方案；拟定议题组合（价格、账期、采购量、交付、售后、付款方式等）和让步顺序；准备报价单、方案、数据、案例和合同文本；确定团队分工、谈判时间和地点；预判对方异议和施压方式；进行合规审查（反商业贿赂、保密、合同条款等）。（2）目标：维持价格、账期不超过 60 天，争取年度采购量承诺；底线：最低可接受价格、最长账期和最小采购量，底线应基于成本、风险和替代方案确定；最佳替代方案（BATNA）：如与其他客户合作、维持现有订单、调整产能和资金安排等，评估其可行性和价值；明确授权范围，不越权承诺，目标、底线和替代方案需与企业负责人确认。（3）策略：先倾听和确认客户降价、延长账期的真实原因；不立即答应或拒绝，把要求拆分为可交换的议题；用条件交换，如价格下降换取更高首付比例、更大采购量、更长合约或更短账期；把讨论从单价扩展到总成本、交付、售后和长期合作价值；控制让步节奏和幅度，让步递减并索取对等回报；应对 24 小时时限，说明需要内部评估，不仓促承诺；必要时分阶段合作或先试订单；保持专业礼貌，不透露底线；触及底线时说明并提出替代方案，无法达成可暂缓或终止；所有关键条款形成书面合同，防范合规风险。评分要点：第（1）问答出至少四方面准备工作得 4 分；第（2）问目标、底线、最佳替代方案各 1 分，共 3 分；第（3）问答出至少三点合理策略得 2 分；条理清晰、结合材料得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查商务谈判的准备与策略。谈判前要知己知彼：了解客户需求、决策流程和预算，核算自身成本与可让利空间，明确目标、底线和最佳替代方案，并准备好报价、方案、数据和合同文本。面对客户的降价、延长账期和限时回复要求，不宜当场答应或生硬拒绝，而应把要求拆成议题，用条件交换争取采购量、首付比例、合约期限等对等回报，同时用总成本和长期价值来谈，而不是只纠缠单价。限时施压时更要坚持内部评估和授权边界。常见错误是只准备报价、不设底线，或把双赢理解为单方面让步。",
+      "tags": [
+        "商务谈判",
+        "谈判准备",
+        "BATNA",
+        "谈判策略"
+      ],
+      "source": "原创",
+      "courseId": "mkt-sales",
+      "courseTitle": "销售与商务谈判",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n(1) 计算 2026 年上半年该公司营业收入的同比增速（保留一位小数）；\n(2) 计算 2026 年 6 月营业收入的同比增长量；\n(3) 有同事认为：“6 月营业收入最高，所以 6 月的增速也最快。”请判断该说法是否成立，并结合表格说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 先求 2026 年上半年营业收入合计 = 420 + 360 + 460 + 500 + 520 + 560 = 2820（万元）。再求 2025 年同期营业收入：1 月 420 ÷ 1.05 = 400，2 月 360 ÷ 0.9 = 400，3 月 460 ÷ 1.15 = 400，4 月 500 ÷ 1.25 = 400，5 月 520 ÷ 1.04 = 500，6 月 560 ÷ 1.12 = 500，合计 2600 万元。同比增速 =（2820 − 2600）÷ 2600 × 100% ≈ 8.5%。\n(2) 6 月同比增长量 = 560 − 500 = 60（万元）。\n(3) 不成立。6 月营业收入最高（560 万元），但其同比增速为 12%，并不是最快；4 月同比增速为 25%，是六个月中最高的。营业收入是绝对量，增速是相对量，二者不能直接等同。\n评分要点：第(1)问算出 2026 年上半年合计 2820 万元、2025 年同期合计 2600 万元得 2 分，增速约 8.5% 得 2 分；第(2)问算出 2025 年 6 月为 500 万元、增长量 60 万元得 2 分；第(3)问判断不成立得 1 分，指出 4 月增速最高（25%）或说明绝对量与相对量区别得 2 分。意思相近即可，合理近似值可酌情给分。",
+      "explanation": "本题考查同比增速、同比增长量的综合计算及对“量”与“率”的辨析。求上半年同比增速时，必须先分别求出 2026 年和 2025 年上半年的合计，不能把各月增速简单平均；求增长量时用“本期量 − 基期量”；判断增速快慢要看增速列，不能由收入绝对量的大小直接推出。",
+      "tags": [
+        "同比增速",
+        "增长量",
+        "陷阱识别",
+        "资料分析"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-career-sales-07",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-career-sales-08",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-career-sales-09",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-career-sales-10",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-career-sales-11",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-career-sales-12",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mkt-sales-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-career-lang-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mkt-sales-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-career-lang-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mkt-sales-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mkt-sales-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-career-sales-16",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-career-sales-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-career-sales-18",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-career-lang-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-mkt-sales-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-career-quant-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-career-lang-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-mkt-sales-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-career-sales-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）应收合计 = 80 000+120 000+60 000 = 260 000 元；已收合计 = 76 000+108 000+60 000 = 244 000 元；未收合计 = 260 000-244 000 = 16 000 元。\n（2）整体回款率 = 244 000÷260 000×100% ≈ 93.846%，保留一位小数为 93.8%。\n（3）甲客户回款率 = 76 000÷80 000×100% = 95%；乙客户回款率 = 108 000÷120 000×100% = 90%；丙客户回款率 = 60 000÷60 000×100% = 100%。\n（4）①核对甲、乙客户的合同账期、发货签收、开票和已收款项，确认未收金额及是否逾期；②向销售代表反馈欠款明细，由销售代表或授权人员与客户沟通付款计划；③按合同约定发送对账函或付款提醒，并留存书面记录；④对逾期款项按流程上报负责人和财务，必要时采取进一步催收措施；⑤持续跟踪回款到账情况，及时更新台账。\n评分要点：第（1）问应收、已收、未收三项全对得 2 分，算出两项得 1 分，其余不得分；第（2）问 93.8% 得 2 分；第（3）问甲 95%、乙 90%、丙 100% 各得 1 分，共 3 分；第（4）问每条措施得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-career-sales-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①直接使用甲客户报价单或未经授权调整抬头，可能泄露甲客户报价、违反价格审批，而且对乙客户的报价未必准确；②将一份合同拆分为多份、以不同主体签订，可能涉及规避审批、虚假交易或不当开票等合规风险；③把底价表和客户名单发送到个人邮箱，超出工作授权范围，存在商业秘密和客户信息泄露风险；④先发货后补签合同、未收预付款，合同和回款保障不足，可能造成货物和资金风险。\n（2）①对甲客户报价单改抬头的要求，说明报价单与客户、配置和审批相对应，不能直接套用；如确需向乙客户报价，应重新履行核价和审批流程；②对拆分合同的要求，说明应按真实交易和公司合同管理制度办理，不擅自拆分或变通，必要时向负责人以及财务、法务部门报告；③对底价表和客户名单外发的要求，说明资料保密要求，不使用个人邮箱传输敏感资料，确有加班需要应按公司远程办公和权限规定处理；④对先发货后补合同的要求，按公司信用和发货政策处理，未满足条件不得擅自安排发货，并及时向销售代表和负责人说明；⑤对不当要求做好沟通记录，必要时向上级或合规负责人反映。\n（3）①熟悉公司价格、折扣、合同、发货、开票和保密制度，明确自身权限；②报价、合同、订单变更等按流程履行审批，留存书面或系统记录；③客户资料、底价、合同等敏感文件仅在公司授权系统和设备中处理，不通过个人邮箱、社交账号传输；④发现异常或不合规要求及时报告，不因销售压力或人情擅自变通；⑤定期参加合规培训，配合公司检查和审计。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-career-sales-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①订单、发货、开票和回款信息缺少统一台账或系统关联，数据分散在多个表格，靠人工重复录入；②客户资料未统一归口管理，销售人员各自保存，交接和共享困难；③回款台账更新依赖人工提醒，缺少与财务对账和到期提醒机制；④报表统计口径和模板不统一，数据需要反复核对、手工汇总；⑤销售、仓库、财务和销售助理之间的信息传递节点和时限不清晰。\n（2）①建立统一的订单和销售台账，明确字段和唯一编号，使订单、发货、开票、回款信息相互关联，减少重复录入；②客户资料统一录入公司客户管理系统或受控表格，设定维护责任人和更新要求，人员变动时办理交接；③建立回款计划和到期提醒，定期与财务对账，要求销售代表及时反馈回款信息；④统一报表模板和统计口径，利用数据透视表、筛选汇总等工具自动生成常用报表；⑤明确销售、仓库、财务和销售助理之间的信息传递节点和时限；⑥定期核对系统与台账数据，发现差异及时查明。答出四点即可。\n（3）①订单重复录入次数、数据差错率或订单处理时长；②发货与开票信息一致率、订单按期交付率；③客户资料完整率和更新及时率；④回款台账与财务数据一致率、逾期提醒及时率；⑤销售报表编制耗时及使用部门满意度。应定期统计并与改进前对比。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-career-lang-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1)“不耻下问”指不把向地位、学问比自己低的人请教当作可耻的事，强调请教对象应是不如自己的人。短文中向“业务骨干”请教，对方经验比自己丰富，属于向强者、前辈学习，对象不合，可改为“虚心请教”“勤学好问”等。“咎由自取”指罪过、灾祸是自己招来的，含贬义，只能用于不好的结果；短文用于小张获得“优秀新人”荣誉，褒贬色彩和适用对象都不合，可改为“实至名归”“名副其实”等。\n(2)“文过饰非”指用漂亮的言词掩饰自己的过失和错误。短文中用“没有文过饰非”描述小张没有掩盖数据遗漏，而是主动说明并补正，使用恰当。\n评分要点：第(1)问答出“不耻下问”对象不合、应指向自己请教的人，得 2 分，给出恰当替换得 1 分；答出“咎由自取”含贬义、只用于坏结果，得 2 分，给出恰当替换得 1 分。第(2)问答出“文过饰非”的含义得 2 分，判断使用恰当并结合语境说明得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-mkt-sales-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）准备：收集客户资料（需求、规模、信用、采购流程、决策人、预算和合作历史）；分析自身成本、产品价值和可让利空间；研究竞争对手和客户的替代选择；明确谈判目标（理想目标、可接受目标、底线）和最佳替代方案；拟定议题组合（价格、账期、采购量、交付、售后、付款方式等）和让步顺序；准备报价单、方案、数据、案例和合同文本；确定团队分工、谈判时间和地点；预判对方异议和施压方式；进行合规审查（反商业贿赂、保密、合同条款等）。（2）目标：维持价格、账期不超过 60 天，争取年度采购量承诺；底线：最低可接受价格、最长账期和最小采购量，底线应基于成本、风险和替代方案确定；最佳替代方案（BATNA）：如与其他客户合作、维持现有订单、调整产能和资金安排等，评估其可行性和价值；明确授权范围，不越权承诺，目标、底线和替代方案需与企业负责人确认。（3）策略：先倾听和确认客户降价、延长账期的真实原因；不立即答应或拒绝，把要求拆分为可交换的议题；用条件交换，如价格下降换取更高首付比例、更大采购量、更长合约或更短账期；把讨论从单价扩展到总成本、交付、售后和长期合作价值；控制让步节奏和幅度，让步递减并索取对等回报；应对 24 小时时限，说明需要内部评估，不仓促承诺；必要时分阶段合作或先试订单；保持专业礼貌，不透露底线；触及底线时说明并提出替代方案，无法达成可暂缓或终止；所有关键条款形成书面合同，防范合规风险。评分要点：第（1）问答出至少四方面准备工作得 4 分；第（2）问目标、底线、最佳替代方案各 1 分，共 3 分；第（3）问答出至少三点合理策略得 2 分；条理清晰、结合材料得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-career-quant-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 先求 2026 年上半年营业收入合计 = 420 + 360 + 460 + 500 + 520 + 560 = 2820（万元）。再求 2025 年同期营业收入：1 月 420 ÷ 1.05 = 400，2 月 360 ÷ 0.9 = 400，3 月 460 ÷ 1.15 = 400，4 月 500 ÷ 1.25 = 400，5 月 520 ÷ 1.04 = 500，6 月 560 ÷ 1.12 = 500，合计 2600 万元。同比增速 =（2820 − 2600）÷ 2600 × 100% ≈ 8.5%。\n(2) 6 月同比增长量 = 560 − 500 = 60（万元）。\n(3) 不成立。6 月营业收入最高（560 万元），但其同比增速为 12%，并不是最快；4 月同比增速为 25%，是六个月中最高的。营业收入是绝对量，增速是相对量，二者不能直接等同。\n评分要点：第(1)问算出 2026 年上半年合计 2820 万元、2025 年同期合计 2600 万元得 2 分，增速约 8.5% 得 2 分；第(2)问算出 2025 年 6 月为 500 万元、增长量 60 万元得 2 分；第(3)问判断不成立得 1 分，指出 4 月增速最高（25%）或说明绝对量与相对量区别得 2 分。意思相近即可，合理近似值可酌情给分。"
+    }
+  ]
+}

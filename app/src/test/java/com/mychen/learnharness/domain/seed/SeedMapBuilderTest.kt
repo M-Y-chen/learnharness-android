@@ -20,8 +20,9 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * 1.9.4 种子星图合并：灰色未点亮骨架、显式关联 + 标题/别名匹配、灰/学习中/已掌握、吸收与「我的星团」。
- * 纯 JVM 测试（不依赖 Android）。
+ * 1.9.4/1.9.5 种子星图合并：灰色未点亮骨架、显式关联 + 标题/别名匹配、灰/学习中/已掌握、吸收，
+ * 以及未被吸收的自学记录按内容归入学科并与相近种子点连线（不再有独立「我的星团/自学记录」分区）、
+ * v3 星座主题名传递（含经典点继承与同会话运行时簇）。纯 JVM 测试（不依赖 Android）。
  */
 class SeedMapBuilderTest {
 
@@ -71,19 +72,37 @@ class SeedMapBuilderTest {
         )
 
     private val points = listOf(
-        point("jm-1", "junior-math", "二元一次方程组", true, 1, "消元法").copy(relatedPointIds = listOf("jm-2")),
-        point("jm-2", "junior-math", "反比例函数", true, 2, "反比例函数图象").copy(relatedPointIds = listOf("jm-1")),
+        point("jm-1", "junior-math", "二元一次方程组", true, 1, "消元法").copy(
+            relatedPointIds = listOf("jm-2"),
+            constellationName = "几何证明",
+        ),
+        point("jm-2", "junior-math", "反比例函数", true, 2, "反比例函数图象").copy(
+            relatedPointIds = listOf("jm-1"),
+            constellationName = "几何证明",
+        ),
         point("jm-3", "junior-math", "全等三角形", false, 3, "三角形全等"),
-        point("jp-1", "junior-physics", "密度与物质鉴别", true, 1, "物质的密度").copy(relatedPointIds = listOf("jp-2")),
-        point("jp-2", "junior-physics", "声音的产生与传播", true, 2, "声音的传播").copy(relatedPointIds = listOf("jp-1")),
+        point("jp-1", "junior-physics", "密度与物质鉴别", true, 1, "物质的密度").copy(
+            relatedPointIds = listOf("jp-2"),
+            constellationName = "质量与惯性",
+        ),
+        point("jp-2", "junior-physics", "声音的产生与传播", true, 2, "声音的传播").copy(
+            relatedPointIds = listOf("jp-1"),
+            constellationName = "质量与惯性",
+        ),
         point("jp-3", "junior-physics", "串联与并联电路", false, 3, "串并联电路"),
-        point("sm-1", "senior-math", "导数与优化", true, 1, "导数应用").copy(relatedPointIds = listOf("sm-2")),
-        point("sm-2", "senior-math", "矩阵与线性变换", false, 2, "线性变换").copy(relatedPointIds = listOf("sm-1")),
+        point("sm-1", "senior-math", "导数与优化", true, 1, "导数应用").copy(
+            relatedPointIds = listOf("sm-2"),
+            constellationName = "导数与变化",
+        ),
+        point("sm-2", "senior-math", "矩阵与线性变换", false, 2, "线性变换").copy(
+            relatedPointIds = listOf("sm-1"),
+            constellationName = "导数与变化",
+        ),
     )
 
     private val catalog = SeedCatalog(
-        version = 2,
-        publishedAt = "2026-12-31",
+        version = 3,
+        publishedAt = "2027-01-01",
         stages = listOf(stage("junior", "初中", 1), stage("senior", "高中", 2)),
         clusters = listOf(
             cluster("junior-math", "junior", "数学", DiscoverCategory.MATH, "#E6B450", 1),
@@ -175,6 +194,8 @@ class SeedMapBuilderTest {
         assertTrue(cluster.nodes.all { it.sourceLabel == "预置知识星系" })
         assertEquals(listOf(true, true, false), cluster.nodes.map { it.seedRecommended })
         assertEquals("二元一次方程组 的一句话简介。", cluster.nodes.first().seedSummary)
+        // 1.9.5 v3：内容关联簇的星座主题名传入节点；孤立点为默认空串。
+        assertEquals(listOf("几何证明", "几何证明", ""), cluster.nodes.map { it.seedConstellationName })
         assertEquals(3, data.nodes.size)
         assertEquals(0, data.nodes.count { it.mastery == KnowledgeMastery.MASTERED })
         assertEquals(0, data.nodes.count { it.mastery == KnowledgeMastery.LEARNING })
@@ -185,10 +206,50 @@ class SeedMapBuilderTest {
         val junior = SeedMapBuilder.build(catalog, "junior", null, emptyList(), ReviewUiState())
         assertEquals(setOf("seed:junior-math", "seed:junior-physics"), junior.clusters.map { it.id }.toSet())
         assertEquals(6, junior.nodes.size)
+        assertEquals(
+            mapOf("jm-1" to "几何证明", "jm-2" to "几何证明", "jm-3" to "", "jp-1" to "质量与惯性", "jp-2" to "质量与惯性", "jp-3" to ""),
+            junior.nodes.associate { it.seedPointId to it.seedConstellationName },
+        )
 
         val senior = SeedMapBuilder.build(catalog, "senior", setOf("senior-math"), emptyList(), ReviewUiState())
         assertEquals(listOf("sm-1", "sm-2"), senior.nodes.map { it.seedPointId })
+        assertEquals(listOf("导数与变化", "导数与变化"), senior.nodes.map { it.seedConstellationName })
         assertTrue(senior.clusters.none { it.id.contains("junior") })
+    }
+
+    @Test
+    fun `classic point inherits constellation name with its related new point`() {
+        // 经典点（非推荐）与新点同属一个内容关联簇：两者应拿同一 constellationName，互相关联；孤立新点无星座名。
+        val points3 = listOf(
+            point("math-pythagorean", "c-classic", "勾股定理", false, 3).copy(
+                relatedPointIds = listOf("new-1"),
+                constellationName = "几何证明",
+            ),
+            point("new-1", "c-classic", "全等三角形", true, 1).copy(
+                relatedPointIds = listOf("math-pythagorean"),
+                constellationName = "几何证明",
+            ),
+            point("new-2", "c-classic", "反比例函数", true, 2),
+        )
+        val cards3 = listOf("勾股定理", "全等三角形", "反比例函数").mapIndexed { index, title ->
+            card(points3[index].id, title, DiscoverCategory.MATH, "数学", "c-classic")
+        }
+        val classicCatalog = SeedCatalog(
+            version = 3,
+            publishedAt = "2027-01-01",
+            stages = listOf(stage("junior", "初中", 1)),
+            clusters = listOf(cluster("c-classic", "junior", "数学", DiscoverCategory.MATH, "#E6B450", 1)),
+            points = points3,
+            cards = cards3,
+        )
+        val data = SeedMapBuilder.build(classicCatalog, "junior", setOf("c-classic"), emptyList(), ReviewUiState())
+        val byPoint = data.nodes.associateBy { it.seedPointId }
+        assertEquals("几何证明", byPoint.getValue("math-pythagorean").seedConstellationName)
+        assertEquals("几何证明", byPoint.getValue("new-1").seedConstellationName)
+        assertEquals("", byPoint.getValue("new-2").seedConstellationName)
+        assertEquals(listOf("new-1"), byPoint.getValue("math-pythagorean").seedRelatedPointIds)
+        assertEquals(listOf("math-pythagorean"), byPoint.getValue("new-1").seedRelatedPointIds)
+        assertTrue(byPoint.getValue("new-2").seedRelatedPointIds.isEmpty())
     }
 
     @Test
@@ -210,7 +271,7 @@ class SeedMapBuilderTest {
     // -----------------------------------------------------------------------
 
     @Test
-    fun `title and alias matching lights seed points and absorbs matching notes`() {
+    fun `title and alias matching absorbs matching notes and remaining notes join a field`() {
         val notes = listOf(
             note("n1", "二元一次方程组的解法", content = "消元法笔记"),
             note("n2", "反比例函数图象", content = "图象笔记"),
@@ -226,28 +287,77 @@ class SeedMapBuilderTest {
         assertEquals("消元法笔记", byPoint["jm-1"]?.content)
         assertEquals("n1", byPoint["jm-1"]?.noteId)
 
-        // 未被吸收的笔记进入「我的星团」（非种子聚类），保留中性星点。
-        val extras = data.clusters.filter { !it.seedCluster }
-        assertEquals(1, extras.size)
-        assertEquals("自学记录", extras.single().title)
-        assertNull(extras.single().color)
-        assertEquals(listOf("android:note:n3"), extras.single().nodes.map { it.id })
-        assertEquals(KnowledgeMastery.NOT_STARTED, extras.single().nodes.single().mastery)
+        // 未被直接吸收的笔记归入最相近的可见学科（数学），保留为要点星点；不再生成独立「我的星团」。
+        assertTrue(data.clusters.all { it.seedCluster })
+        assertEquals(1, data.clusters.size)
+        assertTrue(data.clusters.none { it.title == "自学记录" })
+        val extra = data.nodes.single { it.id == "android:note:n3" }
+        assertEquals("seed:junior-math", extra.clusterId)
+        assertEquals("数学", extra.clusterTitle)
+        assertNull(extra.seedPointId)
+        assertNull(extra.seedSummary)
+        assertTrue(extra.seedConstellationName.isEmpty())
+        assertTrue(extra.seedRelatedPointIds.isEmpty())
+        assertEquals(KnowledgeMastery.NOT_STARTED, extra.mastery)
         assertEquals(4, data.nodes.size)
         assertEquals(3, data.nodes.count { it.seedPointId != null })
     }
 
     @Test
-    fun `matching is conservative - unrelated notes stay as my stars`() {
+    fun `unrelated notes are still assigned to the nearest field without links`() {
         val data = SeedMapBuilder.build(
             catalog, "junior", setOf("junior-math"),
             listOf(note("n1", "惯性思维与日常决策"), note("n2", "概率论入门")),
             ReviewUiState(),
         )
         assertTrue(data.nodes.filter { it.seedPointId != null }.all { it.mastery == KnowledgeMastery.NOT_STARTED })
-        assertEquals("同一会话的两条未命中笔记聚成一个「我的星团」", 1, data.clusters.count { !it.seedCluster })
-        assertEquals(2, data.clusters.single { !it.seedCluster }.nodes.size)
+        assertTrue("不得再出现独立的自学记录分区", data.clusters.all { it.seedCluster })
+        assertTrue(data.clusters.none { it.title == "自学记录" })
+        val extras = data.nodes.filter { it.seedPointId == null }
+        assertEquals(2, extras.size)
+        assertTrue(extras.all { it.clusterId == "seed:junior-math" && it.clusterTitle == "数学" })
+        assertTrue("无显著文本匹配时不强连边", extras.all { it.seedRelatedPointIds.isEmpty() })
+        assertTrue(extras.all { it.mastery == KnowledgeMastery.NOT_STARTED })
         assertEquals(3 + 2, data.nodes.size)
+    }
+
+    @Test
+    fun `unmatched note content finds its field and links to similar seed points`() {
+        val n = note(
+            "n1",
+            "振动与传播笔记",
+            content = "物体振动产生声音；声音的传播需要介质，真空不能传声。声音遇到障碍物会反射形成回声。",
+        )
+        val data = SeedMapBuilder.build(catalog, "junior", setOf("junior-physics"), listOf(n), ReviewUiState())
+        val extra = data.nodes.single { it.id == "android:note:n1" }
+        assertEquals("seed:junior-physics", extra.clusterId)
+        assertEquals("物理", extra.clusterTitle)
+        assertEquals(listOf("jp-2"), extra.seedRelatedPointIds)
+        assertNull(extra.seedPointId)
+        assertEquals("", extra.seedConstellationName)
+        assertEquals(KnowledgeMastery.NOT_STARTED, extra.mastery)
+        assertTrue(data.clusters.all { it.seedCluster })
+        assertEquals(1, data.clusters.size)
+        assertEquals(4, data.nodes.size)
+    }
+
+    @Test
+    fun `unmatched note keeps review mastery inside its assigned seed field`() {
+        val n = note(
+            "n1",
+            "振动与传播笔记",
+            content = "物体振动产生声音；声音的传播需要介质，真空不能传声。声音遇到障碍物会反射形成回声。",
+        )
+        val learning = item("n1", "振动与传播笔记", stability = 2.31, reps = 1, rating = 3)
+        val data = SeedMapBuilder.build(catalog, "junior", setOf("junior-physics"), listOf(n), review(learning))
+        val extra = data.nodes.single { it.id == "android:note:n1" }
+        assertEquals("seed:junior-physics", extra.clusterId)
+        assertEquals(listOf("jp-2"), extra.seedRelatedPointIds)
+        assertEquals(KnowledgeMastery.LEARNING, extra.mastery)
+        assertEquals(2.31, extra.stability, 0.001)
+        assertTrue(extra.inReview)
+        assertEquals(1, data.clusters.size)
+        assertEquals(1, data.clusters.single().nodes.count { it.seedPointId == null })
     }
 
     // -----------------------------------------------------------------------
@@ -295,8 +405,11 @@ class SeedMapBuilderTest {
             listOf(n), ReviewUiState(), sessionLinks = mapOf("s-out" to "jm-1"),
         )
         assertTrue(data.nodes.filter { it.seedPointId != null }.all { it.mastery == KnowledgeMastery.NOT_STARTED })
-        val extra = data.clusters.single { !it.seedCluster }
-        assertEquals(listOf("android:note:n1"), extra.nodes.map { it.id })
+        assertTrue(data.clusters.all { it.seedCluster })
+        val extra = data.nodes.single { it.id == "android:note:n1" }
+        assertEquals("seed:junior-physics", extra.clusterId)
+        assertEquals("物理", extra.clusterTitle)
+        assertTrue("指向不可见学科的显式关联被忽略后，不连带可见点", extra.seedRelatedPointIds.isEmpty())
     }
 
     @Test
@@ -333,17 +446,22 @@ class SeedMapBuilderTest {
     }
 
     @Test
-    fun `unmatched review keeps its mastery in my clusters`() {
+    fun `unmatched review is assigned to a field and keeps its mastery`() {
         val n = note("n3", "我的独立主题", sessionTitle = "独立探索")
         val mastered = item("n3", "我的独立主题", stability = 12.0, reps = 3, rating = 4)
         val data = SeedMapBuilder.build(catalog, "junior", setOf("junior-math"), listOf(n), review(mastered))
-        val extra = data.clusters.single { !it.seedCluster }
-        assertEquals("独立探索", extra.title)
-        val node = extra.nodes.single()
+        assertTrue(data.clusters.all { it.seedCluster })
+        assertTrue(data.clusters.none { it.title == "独立探索" || it.title == "自学记录" })
+        val node = data.nodes.single { it.id == "android:note:n3" }
+        assertEquals("seed:junior-math", node.clusterId)
+        assertEquals("数学", node.clusterTitle)
         assertEquals("android:note:n3", node.id)
+        assertEquals("归入学科的自学要点不另作星座名", "", node.seedConstellationName)
+        assertTrue(node.seedRelatedPointIds.isEmpty())
         assertEquals(KnowledgeMastery.MASTERED, node.mastery)
         assertEquals(12.0, node.stability, 0.001)
         assertEquals(4, data.nodes.size)
+        assertEquals(1, data.clusters.size)
     }
 
     @Test
@@ -367,14 +485,17 @@ class SeedMapBuilderTest {
     }
 
     @Test
-    fun `notes from another stage fall into my clusters when not in scope`() {
+    fun `notes from another stage are kept and assigned within the visible stage`() {
         val n = note("n1", "导数与优化", sessionTitle = "高中自学")
         val data = SeedMapBuilder.build(catalog, "junior", setOf("junior-math"), listOf(n), ReviewUiState())
         assertTrue(data.clusters.none { it.id == "seed:senior-math" })
         assertEquals(3, data.nodes.count { it.seedPointId != null })
-        val extra = data.clusters.single { !it.seedCluster }
-        assertEquals("高中自学", extra.title)
-        assertEquals("android:note:n1", extra.nodes.single().id)
+        assertTrue(data.clusters.all { it.seedCluster })
+        assertTrue(data.clusters.none { it.title == "高中自学" })
+        val extra = data.nodes.single { it.id == "android:note:n1" }
+        assertEquals("seed:junior-math", extra.clusterId)
+        assertEquals("数学", extra.clusterTitle)
+        assertTrue(extra.seedRelatedPointIds.isEmpty())
     }
 
     // -----------------------------------------------------------------------
@@ -407,8 +528,8 @@ class SeedMapBuilderTest {
     fun `same session relations are added at runtime and merge stops at three point clusters`() {
         // 4 个同星系点：a1-a2 有内容标注；同一会话的四条要点应被限制在 ≤3 点的簇里（a4 保持孤立）。
         val points4 = listOf(
-            point("a1", "c1", "甲概念", true, 1).copy(relatedPointIds = listOf("a2")),
-            point("a2", "c1", "乙概念", true, 2).copy(relatedPointIds = listOf("a1")),
+            point("a1", "c1", "甲概念", true, 1).copy(relatedPointIds = listOf("a2"), constellationName = "甲星座"),
+            point("a2", "c1", "乙概念", true, 2).copy(relatedPointIds = listOf("a1"), constellationName = "甲星座"),
             point("a3", "c1", "丙概念", false, 3),
             point("a4", "c1", "丁概念", false, 4),
         )
@@ -416,8 +537,8 @@ class SeedMapBuilderTest {
             card("a${index + 1}", title, DiscoverCategory.MATH, "综合", "c1")
         }
         val catalog4 = SeedCatalog(
-            version = 2,
-            publishedAt = "2026-12-31",
+            version = 3,
+            publishedAt = "2027-01-01",
             stages = listOf(stage("junior", "初中", 1)),
             clusters = listOf(cluster("c1", "junior", "综合", DiscoverCategory.MATH, "#E6B450", 1)),
             points = points4,
@@ -435,6 +556,11 @@ class SeedMapBuilderTest {
         assertEquals(listOf("a1"), byPoint.getValue("a2").seedRelatedPointIds)
         assertEquals(listOf("a1"), byPoint.getValue("a3").seedRelatedPointIds)
         assertTrue("合并后不得超过 3 点：a4 应保持孤立", byPoint.getValue("a4").seedRelatedPointIds.isEmpty())
+        // 运行时簇只补关联边，不改写内容星座名：a1/a2 保留「甲星座」，被并入的 a3 与孤立的 a4 仍为空。
+        assertEquals("甲星座", byPoint.getValue("a1").seedConstellationName)
+        assertEquals("甲星座", byPoint.getValue("a2").seedConstellationName)
+        assertEquals("", byPoint.getValue("a3").seedConstellationName)
+        assertEquals("", byPoint.getValue("a4").seedConstellationName)
     }
 
     @Test
@@ -449,8 +575,8 @@ class SeedMapBuilderTest {
             card("a${index + 1}", title, DiscoverCategory.MATH, "综合", "c1")
         }
         val isolated = SeedCatalog(
-            version = 2,
-            publishedAt = "2026-12-31",
+            version = 3,
+            publishedAt = "2027-01-01",
             stages = listOf(stage("junior", "初中", 1)),
             clusters = listOf(cluster("c1", "junior", "综合", DiscoverCategory.MATH, "#E6B450", 1)),
             points = points4,

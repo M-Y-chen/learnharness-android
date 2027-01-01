@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-prog",
+  "courseTitle": "程序设计基础（Python）",
+  "pointId": "v2-soft-prog-01",
+  "topic": "变量、数据类型与输入输出",
+  "chapterNo": 1,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-prog-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 Python 中执行 `x = input('请输入：')` 后，变量 `x` 的数据类型是（　）。",
+      "options": [
+        {"id": "A", "text": "字符串（str）"},
+        {"id": "B", "text": "整数（int）"},
+        {"id": "C", "text": "浮点数（float）"},
+        {"id": "D", "text": "布尔值（bool）"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。Python 的 `input()` 函数把用户输入的内容按字符串返回，即使用户输入的是数字，得到的也是字符串（str），需要参与数值计算时通常要用 `int()` 或 `float()` 转换。B、C、D 都是数值或布尔类型，不是 `input()` 的默认返回类型。",
+      "tags": ["Python", "input", "数据类型"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`a = 5`\n`b = 2`\n`print(a // b, a % b, a / b)`",
+      "options": [
+        {"id": "A", "text": "`2 1 2`"},
+        {"id": "B", "text": "`2 1 2.5`"},
+        {"id": "C", "text": "`2.5 1 2`"},
+        {"id": "D", "text": "`2 1 2.0`"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。`//` 是整除，`5 // 2` 得 2；`%` 是取余，`5 % 2` 得 1；`/` 是浮点除法，`5 / 2` 得 2.5。`print()` 用空格分隔多个输出值，所以输出 `2 1 2.5`。A 把浮点除法结果误当成整数；C 把整除和浮点除法的结果顺序写反；D 误把 `/` 的结果写成 2.0（实际应为 2.5）。",
+      "tags": ["Python", "运算符", "输出"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请说明 Python 中变量赋值和数据类型转换的基本规则，并回答：执行 `n = int(input('请输入人数：'))` 时，如果输入 `28`，变量 `n` 的值和类型分别是什么？若要把 `n` 与字符串 `'人'` 连接成一个字符串，应如何修改或书写？直接写 `n + '人'` 会出现什么问题？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) Python 变量不需要事先声明类型，赋值语句会把右边的值绑定到变量名；变量可以重新赋值为不同类型的数据，变量的类型由当前绑定的值决定。\n(2) 输入 `28` 时，`input()` 先返回字符串 `'28'`，`int()` 再把它转换为整数，所以 `n` 的值为 28，类型为整数（int）。\n(3) 直接写 `n + '人'` 会抛出 TypeError，因为整数和字符串不能直接用 `+` 相加；应先把整数转换为字符串，例如 `str(n) + '人'`，也可使用 f-string：`f'{n}人'`。若只想在屏幕上分列展示，可以用 `print(n, '人')`，但输出会带空格，不属于字符串拼接。\n评分要点：第(1)问答出变量无需预先声明类型、由赋值对象决定类型得 2 分；第(2)问答出 `n=28`、类型为 int 得 2 分；第(3)问答出 `n + '人'` 会报错（类型错误）得 1 分，答出用 `str(n)`、f-string 等字符串转换方式得 1 分。意思相近即可。",
+      "explanation": "本题考查变量、类型转换与字符串连接。`input()` 总是返回字符串，所以需要用 `int()` 显式转换；转换后 `n` 变为整数。整数与字符串不能直接用 `+` 拼接，必须先用 `str()` 或 f-string 转成字符串；用 `print()` 分列输出只能用于展示，不属于字符串拼接。常见错误是忘记 `input()` 返回字符串、直接用 `+` 连接不同类型的值，以及误以为 `int()` 会直接修改原字符串。",
+      "tags": ["Python", "变量", "类型转换", "字符串"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-prog-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 Python 的变量、数据类型与输入输出，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "变量在使用前不需要声明类型，同一个变量可以重新赋值为不同类型的数据"},
+        {"id": "B", "text": "执行 `print(3, 4)`，输出结果为 `3 4`"},
+        {"id": "C", "text": "`input()` 函数的返回值一定是整数类型"},
+        {"id": "D", "text": "在 Python 中，表达式 `'5' + 3` 的结果是整数 `8`"}
+      ],
+      "answer": ["A", "B"],
+      "reference": "",
+      "explanation": "正确答案：A、B。Python 是动态类型语言，变量无需预先声明类型，可以先后绑定不同类型的数据，A 正确；`print()` 用空格分隔多个参数，`print(3, 4)` 输出 `3 4`，B 正确。C 错误：`input()` 返回字符串，不会自动变为整数；D 错误：字符串 `'5'` 与整数 `3` 不能直接用 `+` 相加，会引发 TypeError，而不会进行字符串拼接或数值相加。",
+      "tags": ["Python", "变量", "input", "类型"],
+      "source": "原创"
+    }
+  ]
+}

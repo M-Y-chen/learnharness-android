@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-math",
+  "categoryTitle": "数学",
+  "pointId": "gext-math-trig-identities-triangle",
+  "topic": "三角恒等变换与解三角形",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-math-trig-identities-triangle-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "$\\frac{2\\tan 15^\\circ}{1-\\tan^2 15^\\circ}=$（　　）",
+      "options": [
+        {"id": "A", "text": "$\\frac{\\sqrt3}{3}$"},
+        {"id": "B", "text": "$\\sqrt3$"},
+        {"id": "C", "text": "$\\frac{1}{2}$"},
+        {"id": "D", "text": "$\\frac{\\sqrt3}{2}$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。由二倍角的正切公式 $\\tan 2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}$，令 $\\alpha=15^\\circ$，得原式 $=\\tan 30^\\circ=\\frac{\\sqrt3}{3}$，选 A。B 项 $\\sqrt3=\\tan 60^\\circ$，是把 $2\\times15^\\circ$ 误算成 $60^\\circ$；C 项 $\\frac12$ 与 D 项 $\\frac{\\sqrt3}{2}$ 分别是 $\\sin 30^\\circ$、$\\sin 60^\\circ$ 的值，与正切公式不符。",
+      "tags": ["二倍角公式", "正切", "求值"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-identities-triangle-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "已知 $\\sin\\left(\\alpha+\\frac{\\pi}{6}\\right)=\\frac{1}{3}$，则 $\\cos\\left(2\\alpha+\\frac{\\pi}{3}\\right)=$（　　）",
+      "options": [
+        {"id": "A", "text": "$-\\frac{7}{9}$"},
+        {"id": "B", "text": "$\\frac{7}{9}$"},
+        {"id": "C", "text": "$\\frac{8}{9}$"},
+        {"id": "D", "text": "$-\\frac{8}{9}$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。注意到 $2\\alpha+\\frac{\\pi}{3}=2\\left(\\alpha+\\frac{\\pi}{6}\\right)$，令 $\\theta=\\alpha+\\frac{\\pi}{6}$，则 $\\sin\\theta=\\frac13$。由二倍角余弦公式 $\\cos 2\\theta=1-2\\sin^2\\theta=1-2\\times\\frac19=\\frac79$，所以 $\\cos\\left(2\\alpha+\\frac{\\pi}{3}\\right)=\\frac79$，选 B。A 项符号错误；C 项把 $1-2\\sin^2\\theta$ 误写成 $1-\\sin^2\\theta$，得到 $\\frac89$；D 项同时出现符号与系数错误。",
+      "tags": ["二倍角公式", "给值求值", "整体代换"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-identities-triangle-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$，已知 $b\\sin A=\\sqrt3 a\\cos B$。\n（1）求角 $B$ 的大小；\n（2）若 $a=2$，$c=3$，求 $b$ 及 $\\triangle ABC$ 的面积。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）$B=\\frac{\\pi}{3}$；（2）$b=\\sqrt7$，$\\triangle ABC$ 的面积为 $\\frac{3\\sqrt3}{2}$。\n（1）由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，得 $b\\sin A=a\\sin B$。代入 $b\\sin A=\\sqrt3 a\\cos B$，得 $a\\sin B=\\sqrt3 a\\cos B$。因为 $a>0$，所以 $\\sin B=\\sqrt3\\cos B$，即 $\\tan B=\\sqrt3$。又 $0<B<\\pi$，所以 $B=\\frac{\\pi}{3}$。\n（2）由余弦定理，$b^2=a^2+c^2-2ac\\cos B=2^2+3^2-2\\times2\\times3\\times\\frac12=7$，所以 $b=\\sqrt7$。$\\triangle ABC$ 的面积 $S=\\frac12 ac\\sin B=\\frac12\\times2\\times3\\times\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{2}$。\n评分要点：①由正弦定理化边为角，得 $a\\sin B=\\sqrt3 a\\cos B$，得 2 分；②约去 $a$ 并求得 $\\tan B=\\sqrt3$，得 2 分；③结合 $0<B<\\pi$ 得 $B=\\frac{\\pi}{3}$，得 1 分；④余弦定理列式正确并求得 $b=\\sqrt7$，得 3 分（只列式未求出得 2 分）；⑤面积公式与结果正确，得 2 分。若第（2）问用其他正确方法求得 $b$ 与面积，同等给分。本题满分 10 分。",
+      "explanation": "思路：第（1）问用正弦定理把边化为角，转化为关于 $\\tan B$ 的方程；第（2）问已知两边及夹角，直接用余弦定理求第三边，再用面积公式。易错点：化角后没有整理出 $\\tan B$，或忘记说明 $0<B<\\pi$；第（2）问误用正弦定理求 $b$（条件不足）；面积公式漏写 $\\frac12$。",
+      "tags": ["正弦定理", "余弦定理", "三角形面积", "边角互化"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-identities-triangle-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$。下列命题中，正确的有（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "“$\\sin A=\\sin B$”是“$A=B$”的充要条件"},
+        {"id": "B", "text": "$a\\cos B+b\\cos A=c$"},
+        {"id": "C", "text": "若 $a=2$，$b=3$，$A=\\frac{\\pi}{6}$，则满足条件的三角形有且只有一个"},
+        {"id": "D", "text": "对任意 $\\alpha$ 且 $\\cos\\alpha\\ne0$，都有 $\\sin 2\\alpha=\\frac{2\\tan\\alpha}{1+\\tan^2\\alpha}$"}
+      ],
+      "answer": ["A", "B", "D"],
+      "reference": "",
+      "explanation": "正确答案：ABD。A 正确：在 $\\triangle ABC$ 中，由 $\\sin A=\\sin B$ 得 $A=B$ 或 $A+B=\\pi$；但 $A+B=\\pi$ 会使 $C=0$，不可能，故 $A=B$；反之由 $A=B$ 显然有 $\\sin A=\\sin B$。B 正确：由正弦定理，$a\\cos B+b\\cos A=2R(\\sin A\\cos B+\\sin B\\cos A)=2R\\sin(A+B)=2R\\sin C=c$。C 错误：由正弦定理得 $\\sin B=\\frac{b\\sin A}{a}=\\frac34$，在 $(0,\\pi)$ 内有两个角满足，且它们对应的 $C$ 均为正，故满足条件的三角形有两个。D 正确：$\\frac{2\\tan\\alpha}{1+\\tan^2\\alpha}=\\frac{2\\cdot\\frac{\\sin\\alpha}{\\cos\\alpha}}{\\frac{1}{\\cos^2\\alpha}}=2\\sin\\alpha\\cos\\alpha=\\sin 2\\alpha$。",
+      "tags": ["正弦定理", "投影", "三角形解的个数", "三角恒等变换"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-identities-triangle-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "已知 $a,b,c$ 分别为锐角三角形 $ABC$ 内角 $A,B,C$ 的对边，且 $a=2$，$A=\\frac{\\pi}{3}$，则 $b+c$ 的取值范围是（　　）",
+      "options": [
+        {"id": "A", "text": "$(2,4)$"},
+        {"id": "B", "text": "$(2\\sqrt3,4)$"},
+        {"id": "C", "text": "$(2\\sqrt3,4]$"},
+        {"id": "D", "text": "$(2,2\\sqrt3]$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=\\frac{2}{\\frac{\\sqrt3}{2}}=\\frac{4}{\\sqrt3}$，得 $b=\\frac{4}{\\sqrt3}\\sin B$，$c=\\frac{4}{\\sqrt3}\\sin C$。又 $B+C=\\pi-A=\\frac{2\\pi}{3}$，所以 $b+c=\\frac{4}{\\sqrt3}(\\sin B+\\sin C)=\\frac{4}{\\sqrt3}\\left[\\sin B+\\sin\\left(\\frac{2\\pi}{3}-B\\right)\\right]=4\\sin\\left(B+\\frac{\\pi}{6}\\right)$。因为 $\\triangle ABC$ 是锐角三角形，所以 $0<B<\\frac{\\pi}{2}$ 且 $0<C=\\frac{2\\pi}{3}-B<\\frac{\\pi}{2}$，解得 $\\frac{\\pi}{6}<B<\\frac{\\pi}{2}$，从而 $B+\\frac{\\pi}{6}\\in\\left(\\frac{\\pi}{3},\\frac{2\\pi}{3}\\right)$，$\\sin\\left(B+\\frac{\\pi}{6}\\right)\\in\\left(\\frac{\\sqrt3}{2},1\\right]$。所以 $b+c\\in(2\\sqrt3,4]$，选 C。A 项把三角形两边之和大于第三边 $b+c>a=2$ 当成充要条件，范围过宽；B 项漏掉 $B=C=\\frac{\\pi}{3}$ 时 $b+c=4$ 可以取到；D 项把上界与下界弄反。",
+      "tags": ["正弦定理", "锐角三角形", "范围", "最值"],
+      "source": "原创"
+    }
+  ]
+}

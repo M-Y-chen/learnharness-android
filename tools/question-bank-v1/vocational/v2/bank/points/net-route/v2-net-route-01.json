@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "net",
+  "directionTitle": "计算机网络技术",
+  "courseId": "net-route",
+  "courseTitle": "路由与交换技术",
+  "pointId": "v2-net-route-01",
+  "topic": "交换机基础与VLAN",
+  "chapterNo": 1,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-net-route-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在同一台二层交换机上划分了多个 VLAN 后，不同 VLAN 中的主机（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在二层不能直接通信，需要借助路由器或三层交换机等三层设备转发"
+        },
+        {
+          "id": "B",
+          "text": "仍可通过交换机的二层转发直接通信，不受 VLAN 划分影响"
+        },
+        {
+          "id": "C",
+          "text": "只要连接在同一台交换机上，就属于同一个广播域"
+        },
+        {
+          "id": "D",
+          "text": "只能通过集线器连接后才能互相通信"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。VLAN 把一个物理局域网从逻辑上划分为多个广播域，不同 VLAN 之间在二层相互隔离，不能直接通过交换机二层转发通信，需要路由器或三层交换机进行三层转发，A 正确。B、C 错误：划分 VLAN 后，同一台交换机上的不同 VLAN 属于不同广播域，二层不能直接互通；D 错误：集线器只是物理层设备，不能实现不同 VLAN 间的转发互通，反而会扩大冲突域。",
+      "tags": [
+        "VLAN",
+        "广播域",
+        "三层转发"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-net-route-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "两台交换机通过一条物理链路相连，需要在该链路上承载多个 VLAN 的流量，并让不同 VLAN 的帧仍能被区分。下列做法和说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "链路两端都配置为 Access 端口，并把所有 VLAN 都加入该端口"
+        },
+        {
+          "id": "B",
+          "text": "链路两端配置为 Trunk 端口并允许所需 VLAN 通过，帧在链路上通常携带 VLAN 标签以区分所属 VLAN"
+        },
+        {
+          "id": "C",
+          "text": "配置为 Trunk 端口后，所有 VLAN 的帧在发送前都必须去掉 VLAN 标签"
+        },
+        {
+          "id": "D",
+          "text": "一条 Trunk 端口只能承载一个 VLAN 的流量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。Trunk 端口可以承载多个 VLAN 的流量，两端交换机通过在帧中携带 VLAN 标签（如 IEEE 802.1Q 标签）区分不同 VLAN，B 正确。A 错误：Access 端口通常只属于一个 VLAN，主要用于连接终端，不能承载多个 VLAN 的流量；C 错误：Trunk 链路上通常需要保留 VLAN 标签，以便对端识别帧属于哪个 VLAN；D 错误：一条 Trunk 端口可以承载多个 VLAN，只承载一个 VLAN 的是 Access 端口。",
+      "tags": [
+        "Trunk",
+        "VLAN 标签",
+        "交换机"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-net-route-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某公司市场部和财务部各使用交换机上的不同端口，管理员划分了 VLAN 10（市场部）和 VLAN 20（财务部），并计划把两台交换机连接起来，使两个部门在两台交换机上都能接入。请回答：\n(1) 说明 VLAN 的作用，以及划分 VLAN 后广播域发生了什么变化。\n(2) 写出 Access 端口和 Trunk 端口的主要区别。\n(3) 市场部与财务部的主机要相互通信，需要什么设备或功能？\n(4) 连接两台交换机的端口应如何配置？应注意什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) VLAN 是在物理局域网上划分出的逻辑广播域，可把不同部门或不同业务的主机分隔开。划分 VLAN 后，原本由一台交换机连接的一个广播域被划分为多个广播域，广播帧只在所属 VLAN 内泛洪，从而减少广播风暴的影响范围，并提高安全性和管理灵活性。\n(2) Access 端口通常只属于一个 VLAN，用于连接终端主机，收发该 VLAN 的帧时一般不带 VLAN 标签；Trunk 端口可以承载多个 VLAN 的流量，通常用于交换机之间的链路，通过 VLAN 标签区分不同 VLAN 的帧。\n(3) 市场部与财务部属于不同 VLAN，二层不能直接互通，需要路由器或三层交换机提供三层路由功能，并在两个 VLAN 之间转发数据；同时需要为两个 VLAN 分配不同网段的主机地址。\n(4) 连接两台交换机的端口应配置为 Trunk 端口，并允许 VLAN 10 和 VLAN 20 通过；两端的封装协议、允许通过的 VLAN 列表以及本征 VLAN 等配置应保持一致，避免某些 VLAN 的流量被丢弃或错误转发。\n评分要点：第(1)问答出 VLAN 是逻辑广播域、划分后广播域被分隔得 2 分（只答“隔离”未说明广播域得 1 分）；第(2)问答出 Access 单 VLAN 无标签、Trunk 多 VLAN 带标签的对比得 2 分；第(3)问答出需要路由器或三层交换机得 1 分；第(4)问答出两端配置为 Trunk 并允许相应 VLAN 通过得 1 分。意思相近即可。",
+      "explanation": "本题考查 VLAN、Access/Trunk 端口以及跨 VLAN 通信。VLAN 把物理网络划分为多个逻辑广播域，同一 VLAN 内二层互通，不同 VLAN 之间默认隔离；Access 端口连接终端，通常只属于一个 VLAN；Trunk 端口连接交换机，通过标签区分多个 VLAN 的帧；跨 VLAN 通信需要三层设备。回答时注意区分“同一 VLAN 内的二层转发”和“不同 VLAN 间的三层转发”。",
+      "tags": [
+        "VLAN",
+        "Access 端口",
+        "Trunk 端口",
+        "广播域",
+        "三层转发"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-net-route-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于交换机基础与 VLAN，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "VLAN 可以在逻辑上把一台物理交换机划分成多个广播域，减少广播帧的影响范围"
+        },
+        {
+          "id": "B",
+          "text": "Access 端口通常只属于一个 VLAN，用于连接终端主机，收发该 VLAN 的帧一般不带 VLAN 标签"
+        },
+        {
+          "id": "C",
+          "text": "在同一台二层交换机上，属于不同 VLAN 的主机默认可以直接通信"
+        },
+        {
+          "id": "D",
+          "text": "VLAN 是三层技术，划分后交换机会自动为各 VLAN 分配 IP 地址并实现 VLAN 间路由"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。VLAN 在二层把物理网络逻辑划分为多个广播域，使广播帧只在同一 VLAN 内泛洪，A 正确；Access 端口用于连接终端主机，通常只属于一个 VLAN，收发帧一般不带 VLAN 标签，B 正确。C 错误：同一台交换机上不同 VLAN 的主机二层隔离，默认不能直接通信，需要三层设备转发；D 错误：VLAN 是二层技术，不会自动为各 VLAN 分配 IP 地址；VLAN 间通信需要额外配置路由器或三层交换机。",
+      "tags": [
+        "VLAN",
+        "Access 端口",
+        "广播域",
+        "三层转发"
+      ],
+      "source": "原创"
+    }
+  ]
+}

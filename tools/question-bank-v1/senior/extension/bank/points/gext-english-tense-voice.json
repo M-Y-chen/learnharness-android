@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-english",
+  "categoryTitle": "英语",
+  "pointId": "gext-english-tense-voice",
+  "topic": "动词时态与语态",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-english-tense-voice-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "The new library ______ near our school last year.",
+      "options": [
+        {"id": "A", "text": "builds"},
+        {"id": "B", "text": "built"},
+        {"id": "C", "text": "is built"},
+        {"id": "D", "text": "was built"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。library 与 build 之间是被动关系，且 last year 表示过去时间，因此用一般过去时的被动语态 was built。A builds 为主动的一般现在时；B built 为主动的一般过去时；C is built 为一般现在时的被动语态，与 last year 不符。",
+      "tags": ["时态", "被动语态", "一般过去时"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-tense-voice-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "— You look tired.\n— I ______ for the maths exam since seven o'clock this morning.",
+      "options": [
+        {"id": "A", "text": "prepare"},
+        {"id": "B", "text": "prepared"},
+        {"id": "C", "text": "have been preparing"},
+        {"id": "D", "text": "had prepared"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。since seven o'clock this morning 表示动作从过去某一时刻持续到现在，且说话时仍在进行，用现在完成进行时 have been preparing 最贴切。A 一般现在时不能表示从过去持续到现在的动作；B 一般过去时与 since 引导的持续含义不符；D 过去完成时需要有过去的参照时间，本句以现在为参照，不适用。",
+      "tags": ["时态", "现在完成进行时", "语境判断"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-tense-voice-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "Read the passage and fill in each blank with the correct form of the verb in brackets.\n\nWelcome to our school's new reading room. The room (1) ______ (use) by students for the first time last Monday. Now it (2) ______ (clean) every evening by a group of volunteers. A second reading room (3) ______ (build) on the third floor at the moment, and it (4) ______ (finish) next month, before the new term begins. So far, more than 200 books (5) ______ (donate) by students and parents. Last week, while the workers (6) ______ (paint) the walls, some students came and brought them bottles of water.",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) was used (2) is cleaned (3) is being built (4) will be finished（is going to be finished 亦可） (5) have been donated (6) were painting\n评分要点：满分6分，每小题1分；必须同时满足时态与语态正确才能得满分，时态或语态错一项该小题不得分。(1) last Monday 提示一般过去时，room 与 use 为被动关系，用 was used；(2) Now 与 every evening 提示一般现在时，it 与 clean 为被动关系，用 is cleaned；(3) at the moment 提示现在进行时，room 与 build 为被动关系，用 is being built；(4) next month 与 before the new term begins 提示一般将来时，it 与 finish 为被动关系，用 will be finished 或 is going to be finished；(5) So far 提示现在完成时，books 与 donate 为被动关系，用 have been donated；(6) while 引导的动作在过去某一时刻正在进行，主语 workers 是动作执行者，用过去进行时 were painting。主谓一致错误（如写 is being build、has been donated）该小题不得分；词形完全正确、仅书写不够规范的可给分。",
+      "explanation": "思路：先看时间状语确定时态（last Monday、Now、at the moment、next month、So far、while），再判断主语与动词的主被动关系。本段除第(6)空外主语都是物，均用被动语态；第(6)空主语 workers 是动作执行者，用主动的过去进行时。易错点：看到 by 就用被动而忽略主语关系；把 So far 与一般过去时连用；在 while 从句中误用一般过去时；忽略 be 动词与过去分词的搭配。",
+      "tags": ["时态", "语态", "语法填空"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-tense-voice-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "Which of the following sentences are correct in tense and voice? （多选）",
+      "options": [
+        {"id": "A", "text": "I have finished the report yesterday, so I can hand it in now."},
+        {"id": "B", "text": "The old bridge is being repaired, so drivers have to take another road."},
+        {"id": "C", "text": "By the time the guests arrived, we had already prepared everything."},
+        {"id": "D", "text": "A new library will be built in our town next year, according to the local plan."}
+      ],
+      "answer": ["B", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 正确：is being repaired 为现在进行时的被动语态，表示旧桥正在被修缮；C 正确：by the time 从句用一般过去时，主句表示更早完成的动作用过去完成时 had prepared；D 正确：will be built 为一般将来时的被动语态。A 错误：yesterday 是明确的过去时间状语，不能与现在完成时 have finished 连用，应改为一般过去时 finished。",
+      "tags": ["时态", "语态", "时态一致", "多选"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-english-tense-voice-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "When we arrived at the theatre, the play ______ for ten minutes, and the children ______ at the funny scene.",
+      "options": [
+        {"id": "A", "text": "had begun; were still laughing"},
+        {"id": "B", "text": "had been on; were still laughing"},
+        {"id": "C", "text": "has been on; are still laughing"},
+        {"id": "D", "text": "was on; had still laughed"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。句意为“我们到剧院时，演出已经开演十分钟了，孩子们还在为那个滑稽的场景大笑”。begin 是短暂性动词，不能用 had begun for ten minutes；表示“上演、进行”要用延续性的 be on，故用过去完成时 had been on for ten minutes，与 arrived 的过去参照一致；后半句描述当时正在持续的动作，用过去进行时 were still laughing。A 的 had begun 不能与 for ten minutes 连用；C 的现在完成时与过去语境不符；D 的 had still laughed 既不能表示持续动作，也不符合“仍在笑”的语境。",
+      "tags": ["时态", "过去完成时", "过去进行时", "挑战"],
+      "source": "原创"
+    }
+  ]
+}

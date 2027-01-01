@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-solution-equilibrium",
+  "topic": "水溶液中的离子平衡",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-solution-equilibrium-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列关于弱电解质电离和水的电离的说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "常温下，pH = 0 的溶液呈中性"},
+        {"id": "B", "text": "将纯水加热至 100℃，水的 pH 不变"},
+        {"id": "C", "text": "常温下，向水中加入少量 $\\mathrm{HCl}$，水的电离平衡逆向移动，$K_w$ 不变"},
+        {"id": "D", "text": "0.1 mol/L $\\mathrm{CH_3COOH}$ 溶液中，$c(\\mathrm{H^+}) = 0.1\\ \\mathrm{mol/L}$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。向水中加入少量 HCl，溶液中 $c(\\mathrm{H^+})$ 增大，水的电离平衡 $\\mathrm{H_2O} \\rightleftharpoons \\mathrm{H^+} + \\mathrm{OH^-}$ 逆向移动；$K_w$ 只与温度有关，温度不变，$K_w$ 不变，C 正确。常温下 pH = 0 的溶液中 $c(\\mathrm{H^+}) = 1\\ \\mathrm{mol/L}$，溶液呈强酸性，A 错误。将纯水加热至 100℃，水的电离程度增大，$c(\\mathrm{H^+})$ 和 $c(\\mathrm{OH^-})$ 均增大，pH 减小（仍呈中性），B 错误。醋酸是弱酸，在溶液中部分电离，0.1 mol/L 醋酸溶液中 $c(\\mathrm{H^+}) < 0.1\\ \\mathrm{mol/L}$，D 错误。",
+      "tags": ["水的电离", "离子积常数", "弱电解质", "pH"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-solution-equilibrium-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "常温下，下列说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "向 0.1 mol/L $\\mathrm{CH_3COOH}$ 溶液中加入少量 $\\mathrm{CH_3COONa}$ 固体，溶液的 pH 减小"},
+        {"id": "B", "text": "pH 均为 3 的盐酸和醋酸分别稀释 100 倍，所得溶液的 pH 均变为 5"},
+        {"id": "C", "text": "0.1 mol/L $\\mathrm{NH_4Cl}$ 溶液中：$c(\\mathrm{Cl^-}) < c(\\mathrm{NH_4^+})$"},
+        {"id": "D", "text": "向 $\\mathrm{AgCl}$ 悬浊液中滴加少量 $\\mathrm{NaBr}$ 溶液，白色沉淀逐渐变为淡黄色，说明 $K_{sp}(\\mathrm{AgBr}) < K_{sp}(\\mathrm{AgCl})$"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。向 AgCl 悬浊液中滴加 NaBr 溶液，白色沉淀转化为淡黄色 AgBr 沉淀，说明 AgBr 比 AgCl 更难溶，$K_{sp}(\\mathrm{AgBr}) < K_{sp}(\\mathrm{AgCl})$，D 正确。向醋酸溶液中加入醋酸钠固体，$c(\\mathrm{CH_3COO^-})$ 增大，抑制醋酸电离，$c(\\mathrm{H^+})$ 减小，溶液 pH 增大，A 错误。pH = 3 的盐酸稀释 100 倍后 $c(\\mathrm{H^+}) = 10^{-5}\\ \\mathrm{mol/L}$，pH = 5；醋酸是弱酸，稀释过程中继续电离，pH 小于 5（约为 4），B 错误。$\\mathrm{NH_4Cl}$ 中 $\\mathrm{NH_4^+}$ 发生水解：$\\mathrm{NH_4^+} + \\mathrm{H_2O} \\rightleftharpoons \\mathrm{NH_3\\cdot H_2O} + \\mathrm{H^+}$，消耗部分 $\\mathrm{NH_4^+}$，故 $c(\\mathrm{Cl^-}) > c(\\mathrm{NH_4^+})$，C 错误。",
+      "tags": ["弱电解质电离", "盐类水解", "pH", "沉淀转化"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-solution-equilibrium-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "常温下，回答下列问题：\n(1) 已知 $\\mathrm{CH_3COOH}$ 的电离常数 $K_a = 1.8 \\times 10^{-5}$。求 0.10 mol/L $\\mathrm{CH_3COOH}$ 溶液中 $c(\\mathrm{H^+})$ 和 pH（$c(\\mathrm{H^+})$ 保留两位有效数字，pH 保留一位小数）。\n(2) 向 0.10 mol/L $\\mathrm{CH_3COONa}$ 溶液中滴加酚酞，溶液变红。写出 $\\mathrm{CH_3COO^-}$ 水解的离子方程式，并比较溶液中 $c(\\mathrm{Na^+})$、$c(\\mathrm{CH_3COO^-})$、$c(\\mathrm{OH^-})$、$c(\\mathrm{H^+})$ 的大小。\n(3) 将等体积、等物质的量浓度的盐酸和氨水混合，所得溶液呈酸性还是碱性？用离子方程式说明原因。\n(4) 已知常温下 $K_{sp}(\\mathrm{AgCl}) = 1.8 \\times 10^{-10}$。向 0.10 mol/L $\\mathrm{NaCl}$ 溶液中滴加 $\\mathrm{AgNO_3}$ 溶液（忽略溶液体积变化），求开始生成 AgCl 沉淀时所需的 $c(\\mathrm{Ag^+})$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 醋酸部分电离：$\\mathrm{CH_3COOH} \\rightleftharpoons \\mathrm{CH_3COO^-} + \\mathrm{H^+}$，近似有 $c(\\mathrm{H^+}) \\approx c(\\mathrm{CH_3COO^-})$、$c(\\mathrm{CH_3COOH}) \\approx 0.10\\ \\mathrm{mol/L}$。由 $K_a = \\frac{c(\\mathrm{H^+})\\cdot c(\\mathrm{CH_3COO^-})}{c(\\mathrm{CH_3COOH})} \\approx \\frac{c^2(\\mathrm{H^+})}{0.10} = 1.8 \\times 10^{-5}$，得 $c(\\mathrm{H^+}) = \\sqrt{1.8 \\times 10^{-6}} \\approx 1.3 \\times 10^{-3}\\ \\mathrm{mol/L}$，pH $= -\\lg(1.3 \\times 10^{-3}) \\approx 2.9$。\n(2) $\\mathrm{CH_3COO^-} + \\mathrm{H_2O} \\rightleftharpoons \\mathrm{CH_3COOH} + \\mathrm{OH^-}$；溶液中离子浓度大小关系为 $c(\\mathrm{Na^+}) > c(\\mathrm{CH_3COO^-}) > c(\\mathrm{OH^-}) > c(\\mathrm{H^+})$。\n(3) 所得溶液呈酸性。等体积、等物质的量浓度的盐酸和氨水恰好反应生成 $\\mathrm{NH_4Cl}$，$\\mathrm{NH_4^+}$ 水解：$\\mathrm{NH_4^+} + \\mathrm{H_2O} \\rightleftharpoons \\mathrm{NH_3\\cdot H_2O} + \\mathrm{H^+}$，使溶液呈酸性。\n(4) 开始生成 AgCl 沉淀时，$Q_c = c(\\mathrm{Ag^+})\\cdot c(\\mathrm{Cl^-}) = K_{sp}(\\mathrm{AgCl})$，$c(\\mathrm{Ag^+}) = \\frac{K_{sp}(\\mathrm{AgCl})}{c(\\mathrm{Cl^-})} = \\frac{1.8 \\times 10^{-10}}{0.10} = 1.8 \\times 10^{-9}\\ \\mathrm{mol/L}$。\n评分要点：共 12 分。\n① 列出电离常数表达式并作合理近似（1 分）；求得 $c(\\mathrm{H^+}) \\approx 1.3 \\times 10^{-3}\\ \\mathrm{mol/L}$（1 分）；求得 pH ≈ 2.9（1 分）。\n② 离子方程式正确（2 分：可逆号、配平、电荷正确）；离子浓度大小顺序正确（2 分：四个离子顺序完全正确得 2 分，仅 $c(\\mathrm{OH^-}) > c(\\mathrm{H^+})$ 正确得 1 分）。\n③ 判断溶液呈酸性（1 分）；离子方程式正确（1 分）。\n④ 由 $K_{sp}$ 与 $Q_c$ 关系列出 $c(\\mathrm{Ag^+}) = K_{sp}/c(\\mathrm{Cl^-})$（2 分）；结果 $1.8 \\times 10^{-9}\\ \\mathrm{mol/L}$（1 分，漏写单位扣 1 分）。\n若 (1) 中 pH 答 2.87 且过程合理，同样给分；若 (4) 中 $c(\\mathrm{Ag^+})$ 数量级正确但有效数字略有差异，不扣分。",
+      "explanation": "思路：(1) 醋酸为弱酸，电离程度小，可近似用 $K_a = c^2(\\mathrm{H^+})/c_0$ 求 $c(\\mathrm{H^+})$，再取负对数求 pH。(2) 醋酸根水解结合水电离出的 $\\mathrm{H^+}$，使溶液显碱性；水解程度很小，故 $c(\\mathrm{CH_3COO^-})$ 仍远大于 $c(\\mathrm{OH^-})$，可得 $c(\\mathrm{Na^+}) > c(\\mathrm{CH_3COO^-}) > c(\\mathrm{OH^-}) > c(\\mathrm{H^+})$。(3) 等物质的量的 HCl 与 $\\mathrm{NH_3\\cdot H_2O}$ 恰好生成 $\\mathrm{NH_4Cl}$，$\\mathrm{NH_4^+}$ 水解使溶液显酸性。(4) 沉淀开始生成时 $Q_c = K_{sp}$。\n易错点：电离常数表达式中漏写 $c(\\mathrm{CH_3COO^-})$；把醋酸当强酸计算 pH；误认为醋酸钠溶液中 $c(\\mathrm{OH^-})$ 大于 $c(\\mathrm{CH_3COO^-})$；认为等浓度、等体积的盐酸与氨水混合后呈中性；把 $K_{sp}$ 与溶解度混淆或忘记除以 $c(\\mathrm{Cl^-})$。",
+      "tags": ["弱电解质电离", "盐类水解", "离子浓度比较", "溶度积计算"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-solution-equilibrium-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "常温下，已知 $K_b(\\mathrm{NH_3\\cdot H_2O}) \\approx 1.8 \\times 10^{-5}$。下列有关说法正确的是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "向 0.1 mol/L $\\mathrm{CH_3COOH}$ 溶液中不断加水稀释，$c(\\mathrm{H^+})$ 减小，$\\mathrm{CH_3COOH}$ 的电离程度增大"},
+        {"id": "B", "text": "将 pH = 11 的氨水稀释 100 倍，所得溶液的 pH = 9"},
+        {"id": "C", "text": "常温下，$\\mathrm{AgCl}$ 在水中的溶解度大于在 0.1 mol/L $\\mathrm{NaCl}$ 溶液中的溶解度"},
+        {"id": "D", "text": "向 0.1 mol/L $\\mathrm{Na_2CO_3}$ 溶液中加入少量 $\\mathrm{CaCl_2}$ 固体，溶液的 pH 增大"}
+      ],
+      "answer": ["A", "C"],
+      "reference": "",
+      "explanation": "正确答案：AC。加水稀释促进弱电解质电离，醋酸的电离程度增大，但溶液体积增大得更多，$c(\\mathrm{H^+})$ 减小，A 正确。pH = 11 的氨水中 $c(\\mathrm{OH^-}) = 10^{-3}\\ \\mathrm{mol/L}$，由 $K_b \\approx \\frac{c^2(\\mathrm{OH^-})}{c(\\mathrm{NH_3\\cdot H_2O})}$ 得 $c(\\mathrm{NH_3\\cdot H_2O}) \\approx 0.056\\ \\mathrm{mol/L}$；稀释 100 倍后 $c(\\mathrm{NH_3\\cdot H_2O}) \\approx 5.6 \\times 10^{-4}\\ \\mathrm{mol/L}$，此时 $c(\\mathrm{OH^-}) \\approx \\sqrt{1.8 \\times 10^{-5} \\times 5.6 \\times 10^{-4}} \\approx 1.0 \\times 10^{-4}\\ \\mathrm{mol/L}$，pH 约为 10，而不是 9，B 错误。AgCl 存在沉淀溶解平衡 $\\mathrm{AgCl(s)} \\rightleftharpoons \\mathrm{Ag^+ + Cl^-}$，在 NaCl 溶液中 $c(\\mathrm{Cl^-})$ 较大，抑制 AgCl 溶解，故 AgCl 在水中的溶解度大于在 0.1 mol/L NaCl 溶液中的溶解度，C 正确。$\\mathrm{Na_2CO_3}$ 溶液中存在水解平衡 $\\mathrm{CO_3^{2-}} + \\mathrm{H_2O} \\rightleftharpoons \\mathrm{HCO_3^-} + \\mathrm{OH^-}$，加入 $\\mathrm{CaCl_2}$ 后 $\\mathrm{Ca^{2+}}$ 与 $\\mathrm{CO_3^{2-}}$ 生成 $\\mathrm{CaCO_3}$ 沉淀，$c(\\mathrm{CO_3^{2-}})$ 减小，水解平衡逆向移动，$c(\\mathrm{OH^-})$ 减小，pH 减小，D 错误。",
+      "tags": ["弱电解质电离", "盐类水解", "沉淀溶解平衡", "同离子效应"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-solution-equilibrium-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "常温下，用 0.1000 mol/L $\\mathrm{NaOH}$ 溶液滴定 20.00 mL 0.1000 mol/L $\\mathrm{CH_3COOH}$ 溶液，已知 $K_a(\\mathrm{CH_3COOH}) = 1.8 \\times 10^{-5}$。下列说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "加入 NaOH 溶液 20.00 mL 时，溶液中：$c(\\mathrm{Na^+}) > c(\\mathrm{CH_3COO^-}) > c(\\mathrm{OH^-}) > c(\\mathrm{H^+})$"},
+        {"id": "B", "text": "加入 NaOH 溶液 10.00 mL 时，溶液呈中性"},
+        {"id": "C", "text": "加入 NaOH 溶液 20.00 mL 时，溶液中：$c(\\mathrm{CH_3COO^-}) + c(\\mathrm{CH_3COOH}) = 0.1000\\ \\mathrm{mol/L}$"},
+        {"id": "D", "text": "加入 NaOH 溶液 10.00 mL 时，水的电离程度比加入 20.00 mL 时大"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。加入 20.00 mL NaOH 溶液时，二者恰好完全反应生成 $\\mathrm{CH_3COONa}$：$\\mathrm{CH_3COOH} + \\mathrm{NaOH} = \\mathrm{CH_3COONa} + \\mathrm{H_2O}$，溶液体积为 40.00 mL，$c(\\mathrm{CH_3COONa}) = 0.0500\\ \\mathrm{mol/L}$。$\\mathrm{CH_3COO^-}$ 水解使溶液呈碱性：$\\mathrm{CH_3COO^-} + \\mathrm{H_2O} \\rightleftharpoons \\mathrm{CH_3COOH} + \\mathrm{OH^-}$，故 $c(\\mathrm{Na^+}) > c(\\mathrm{CH_3COO^-}) > c(\\mathrm{OH^-}) > c(\\mathrm{H^+})$，A 正确。加入 10.00 mL NaOH 溶液时，反应后溶液为等物质的量的 $\\mathrm{CH_3COOH}$ 和 $\\mathrm{CH_3COONa}$ 的混合溶液，$c(\\mathrm{H^+}) \\approx K_a = 1.8 \\times 10^{-5}\\ \\mathrm{mol/L}$，pH 约为 4.7，溶液呈酸性，B 错误。加入 20.00 mL NaOH 溶液时，溶液体积为 40.00 mL，由物料守恒，$c(\\mathrm{CH_3COO^-}) + c(\\mathrm{CH_3COOH}) = \\frac{0.1000\\ \\mathrm{mol/L} \\times 20.00\\ \\mathrm{mL}}{40.00\\ \\mathrm{mL}} = 0.0500\\ \\mathrm{mol/L}$，C 错误。加入 10.00 mL 时，溶液呈酸性，$\\mathrm{CH_3COOH}$ 的电离抑制水的电离；加入 20.00 mL 时生成 $\\mathrm{CH_3COONa}$，$\\mathrm{CH_3COO^-}$ 的水解促进水的电离，故加入 20.00 mL 时水的电离程度更大，D 错误。",
+      "tags": ["中和滴定", "盐类水解", "离子浓度比较", "物料守恒"],
+      "source": "原创"
+    }
+  ]
+}

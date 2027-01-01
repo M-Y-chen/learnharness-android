@@ -1,0 +1,2062 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-mech-maintenance-a",
+  "title": "机电设备维修员岗位笔试模拟卷（A卷）",
+  "jobId": "job-mech-maintenance",
+  "jobTitle": "机电设备维修员",
+  "familyId": "fam-manufacturing",
+  "familyTitle": "机械与汽车制造",
+  "directionId": "mech",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-maintenance-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "在设备点检制度中，由操作人员每班在开机前、运行中或停机后，对设备进行听、看、摸、闻等检查并填写点检卡，这种点检属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "精密点检"
+        },
+        {
+          "id": "B",
+          "text": "日常点检"
+        },
+        {
+          "id": "C",
+          "text": "专项点检"
+        },
+        {
+          "id": "D",
+          "text": "故障诊断"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。日常点检是由操作人员按点检卡每班进行的经常性检查，主要依靠感官和简单工具发现异常；A 项精密点检通常由专业维修人员用仪器进行；C 项专项点检是针对特定部位或问题组织的检查；D 项故障诊断是在设备出现异常后分析原因，不属于每班的例行点检。",
+      "tags": [
+        "设备点检",
+        "日常点检"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-maintenance-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "设备润滑管理中的“五定”是指定点、定质、定量、定期和（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "定压"
+        },
+        {
+          "id": "B",
+          "text": "定温"
+        },
+        {
+          "id": "C",
+          "text": "定人"
+        },
+        {
+          "id": "D",
+          "text": "定速"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。润滑“五定”是定点（明确润滑部位）、定质（规定油品或脂的牌号）、定量（规定加注量）、定期（规定加注或换油周期）和定人（明确责任人），以保证润滑到位、防止漏加或错加。A、B、D 项不是“五定”的内容；油压、油温属于运行中检查的项目，速度也不是润滑管理的基本定项。",
+      "tags": [
+        "润滑管理",
+        "五定"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-maintenance-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "机电维修员准备对一台正在运行的冲压设备进行停机检修。开始拆卸防护罩前，首先应完成的安全措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "打开防护罩，观察运动部件是否还在转动"
+        },
+        {
+          "id": "B",
+          "text": "直接按停止按钮，然后立即拆线"
+        },
+        {
+          "id": "C",
+          "text": "通知操作工继续生产，自己从侧面拆检"
+        },
+        {
+          "id": "D",
+          "text": "停机、切断电源并挂牌上锁，验电确认无电，待运动部件停稳和储能释放后作业"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。停机检修必须先隔离能量源，执行停电、挂牌上锁和验电，并确认运动部件停稳、液压气压等储能释放，方可拆卸防护罩和电气接线；A 项在未断电时探头观察十分危险；B 项只按停止按钮未隔离电源，存在误启动风险；C 项设备运行中拆检严重违反安全规程。",
+      "tags": [
+        "检修安全",
+        "挂牌上锁"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-maintenance-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "机电维修员使用测振仪在电机轴承座上采集振动值，主要目的是判断（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轴承、齿轮等旋转部件是否存在磨损、不平衡、松动等异常状态"
+        },
+        {
+          "id": "B",
+          "text": "电机绕组的绝缘电阻是否合格"
+        },
+        {
+          "id": "C",
+          "text": "润滑油或润滑脂的黏度是否合适"
+        },
+        {
+          "id": "D",
+          "text": "车间环境噪声是否超标"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。振动值及频谱可反映旋转部件的运行状态，是点检和故障诊断的常用手段；B 项绝缘电阻应使用兆欧表测量；C 项油品黏度需取样化验或查换油记录；D 项环境噪声用声级计测量，与设备振动监测目的不同。",
+      "tags": [
+        "状态监测",
+        "测振仪"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-maintenance-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "一台设备故障排除并试运行正常后，机电维修员的下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "放下工具就离开现场，等操作工自己观察"
+        },
+        {
+          "id": "B",
+          "text": "清理现场、清点工具，填写维修记录，向操作人员说明情况并办理交接"
+        },
+        {
+          "id": "C",
+          "text": "只口头告诉操作工“修好了”，不必填写记录"
+        },
+        {
+          "id": "D",
+          "text": "把更换下来的备件留在设备旁边，方便下次查找"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。维修完成后应恢复现场和防护装置、清点工具、试车确认、填写维修记录并交接，便于追溯和设备状态跟踪；A 项未交接可能使设备在异常情况下继续运行；C 项不记录会造成故障历史、备件消耗无据可查；D 项废旧备件应按规定回收和分类处置，留在现场会影响通行和设备安全。",
+      "tags": [
+        "维修记录",
+        "交接"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-mech-maintenance-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某设备主接触器烧损需要更换，仓库现有多种规格的接触器。机电维修员领用备件时应重点核对（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要外形和安装孔尺寸相同即可替代"
+        },
+        {
+          "id": "B",
+          "text": "线圈额定电压可以任意选择，触头数量越多越好"
+        },
+        {
+          "id": "C",
+          "text": "型号、线圈额定电压、主触头额定电流和使用类别等是否符合原设备要求"
+        },
+        {
+          "id": "D",
+          "text": "只看线圈电压，主触头电流可按原型号的一半选取"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。接触器更换必须保证线圈电压与电源一致，主触头额定电流、使用类别满足负载要求，辅助触头数量和安装方式满足线路需要；A 项外形相同不能保证电气参数；B 项线圈电压选错会烧线圈或吸合不可靠，触头并非越多越好；D 项主触头电流选小会导致触头过热甚至熔焊。",
+      "tags": [
+        "备件更换",
+        "接触器"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "prompt": "在铰链四杆机构中，若两连架杆中一个能整周转动、另一个只能在小于 180° 的范围内摆动，则该机构称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "曲柄摇杆机构"
+        },
+        {
+          "id": "B",
+          "text": "双曲柄机构"
+        },
+        {
+          "id": "C",
+          "text": "双摇杆机构"
+        },
+        {
+          "id": "D",
+          "text": "导杆机构"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。铰链四杆机构中，能整周转动的连架杆称为曲柄，只能在一定角度范围内摆动的连架杆称为摇杆。一个连架杆为曲柄、另一个为摇杆时，即为曲柄摇杆机构。B 的双曲柄机构两个连架杆都能整周转动；C 的双摇杆机构两个连架杆都只能摆动；D 的导杆机构含有移动副，不属于铰链四杆机构。",
+      "tags": [
+        "机械基础",
+        "铰链四杆机构",
+        "曲柄摇杆机构"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "prompt": "在传感器的组成中，敏感元件的作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接感受被测量，并输出与被测量有确定关系的物理量"
+        },
+        {
+          "id": "B",
+          "text": "将敏感元件输出的物理量转换为电参量"
+        },
+        {
+          "id": "C",
+          "text": "对电信号进行放大和滤波处理"
+        },
+        {
+          "id": "D",
+          "text": "直接显示测量结果"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。敏感元件直接感受被测量，并输出与被测量有确定关系的物理量；B 是转换元件的作用，即把敏感元件的输出转换为电参量或电信号；C 是转换电路（信号调理电路）的作用；D 是显示仪表或显示单元的作用。",
+      "tags": [
+        "传感器",
+        "敏感元件",
+        "转换元件",
+        "组成"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-elec-motor-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-01",
+      "topic": "三相异步电动机结构与原理",
+      "prompt": "三相异步电动机的旋转磁场是由（　）产生的。",
+      "options": [
+        {
+          "id": "A",
+          "text": "定子三相绕组通以对称三相交流电"
+        },
+        {
+          "id": "B",
+          "text": "转子绕组通以直流电"
+        },
+        {
+          "id": "C",
+          "text": "转子上的换向器"
+        },
+        {
+          "id": "D",
+          "text": "定子上的永久磁铁"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。三相异步电动机的定子铁芯中嵌放三相对称绕组，通入三相对称交流电流后，在空间产生旋转磁场，其转速为同步转速。B 项转子绕组通以直流电是直流电动机励磁的思路；C 项换向器是直流电动机的部件；D 项永久磁铁不是三相异步电动机产生旋转磁场的方式，均不正确。",
+      "tags": [
+        "三相异步电动机",
+        "旋转磁场",
+        "定子绕组"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "prompt": "普通 V 带传动中，带与带轮之间的传动依靠（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轮齿啮合"
+        },
+        {
+          "id": "B",
+          "text": "液压力"
+        },
+        {
+          "id": "C",
+          "text": "摩擦力"
+        },
+        {
+          "id": "D",
+          "text": "磁力"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。普通 V 带传动属于摩擦传动，依靠带与带轮轮槽两侧面之间产生的摩擦力传递运动和动力。A 的轮齿啮合是同步带传动和链传动的传动方式；B 的液压力用于液压传动；D 的磁力用于磁力传动，均不符合普通 V 带传动的原理。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "V带",
+        "摩擦力"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-02",
+      "topic": "位置、位移与接近检测",
+      "prompt": "在自动化设备中，能非接触检测金属物体是否接近、常用于机床限位和计数的传感器是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电偶"
+        },
+        {
+          "id": "B",
+          "text": "光栅尺"
+        },
+        {
+          "id": "C",
+          "text": "电感式接近开关"
+        },
+        {
+          "id": "D",
+          "text": "压电式传感器"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。电感式接近开关利用金属物体接近时引起线圈电感量或涡流变化来输出开关信号，可非接触检测金属物体，常用于机床限位、定位和计数。A 的热电偶用于测量温度；B 的光栅尺用于测量直线位移；D 的压电式传感器多用于测量力、压力、加速度等，均不符合“检测金属物体接近”的要求。",
+      "tags": [
+        "传感器",
+        "接近开关",
+        "电感式",
+        "限位检测"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-elec-motor-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-02",
+      "topic": "电动机启动、制动与调速基础",
+      "prompt": "三相笼型异步电动机直接启动时，启动电流通常可达额定电流的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.1～0.5 倍"
+        },
+        {
+          "id": "B",
+          "text": "1～2 倍"
+        },
+        {
+          "id": "C",
+          "text": "4～7 倍"
+        },
+        {
+          "id": "D",
+          "text": "20～30 倍"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。笼型异步电动机直接启动时启动电流较大，一般为额定电流的 4～7 倍。A 项数值过小，不符合启动电流特点；B 项与额定电流接近，不能反映启动冲击；D 项 20～30 倍明显偏大。启动电流大但启动转矩并不大，因此较大容量电动机常采用降压启动等方式限制启动电流。",
+      "tags": [
+        "异步电动机",
+        "直接启动",
+        "启动电流"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "prompt": "一对渐开线直齿圆柱齿轮正确啮合的条件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两轮的齿数相等"
+        },
+        {
+          "id": "B",
+          "text": "两轮的模数和压力角分别相等"
+        },
+        {
+          "id": "C",
+          "text": "两轮的分度圆直径相等"
+        },
+        {
+          "id": "D",
+          "text": "两轮的齿宽相等"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。一对渐开线直齿圆柱齿轮正确啮合的条件是两轮的模数相等、压力角相等，即 m1 = m2、α1 = α2，这样两轮的基圆齿距相等，才能保证相邻齿廓连续啮合。A、C、D 都不是正确啮合条件：齿数、分度圆直径和齿宽可以根据传动比、中心距和承载要求分别选取，不必相等。",
+      "tags": [
+        "机械基础",
+        "齿轮传动",
+        "正确啮合条件",
+        "模数"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "prompt": "下列传感器中，利用热电效应测量温度的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电阻"
+        },
+        {
+          "id": "B",
+          "text": "热电偶"
+        },
+        {
+          "id": "C",
+          "text": "热敏电阻"
+        },
+        {
+          "id": "D",
+          "text": "双金属温度计"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。热电偶由两种不同的金属导体组成闭合回路，当两端温度不同时产生热电势，利用热电效应测量温度。A 的热电阻和 C 的热敏电阻都是利用电阻值随温度变化的特性测温；D 的双金属温度计利用两种金属热膨胀系数不同而产生弯曲变形来指示温度，均不属于热电效应。",
+      "tags": [
+        "传感器",
+        "温度检测",
+        "热电偶",
+        "热电效应"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-elec-motor-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-03",
+      "topic": "常用低压电器与电气识图",
+      "prompt": "某机床控制线路中，利用双金属片受热弯曲动作来实现电动机过载保护的电器，在电气原理图上的文字符号是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "KM"
+        },
+        {
+          "id": "B",
+          "text": "FR"
+        },
+        {
+          "id": "C",
+          "text": "FU"
+        },
+        {
+          "id": "D",
+          "text": "QF"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。利用双金属片受热弯曲动作实现过载保护的电器是热继电器，其文字符号为 FR。A 项 KM 表示交流接触器，用于通断控制；C 项 FU 表示熔断器，主要用于短路保护；D 项 QF 表示低压断路器，均不符合题意。",
+      "tags": [
+        "低压电器",
+        "热继电器",
+        "电气识图",
+        "文字符号"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "prompt": "在机械传动中，主要承受弯矩而不传递转矩的轴称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转轴"
+        },
+        {
+          "id": "B",
+          "text": "传动轴"
+        },
+        {
+          "id": "C",
+          "text": "曲轴"
+        },
+        {
+          "id": "D",
+          "text": "心轴"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。按承载情况，轴可分为心轴、传动轴和转轴：A 的转轴既承受弯矩又传递转矩；B 的传动轴主要传递转矩，不承受或只承受很小的弯矩；C 的曲轴是将回转运动与往复直线运动相互转换的专用轴；D 的心轴只承受弯矩而不传递转矩。因此只承受弯矩的轴为心轴，D 正确。",
+      "tags": [
+        "机械基础",
+        "轴",
+        "心轴",
+        "承载分类"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-04",
+      "topic": "光电检测与视觉检测",
+      "prompt": "下列光电器件中，利用光生伏特效应将光能直接转换为电能的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "光敏电阻"
+        },
+        {
+          "id": "B",
+          "text": "光电倍增管"
+        },
+        {
+          "id": "C",
+          "text": "发光二极管"
+        },
+        {
+          "id": "D",
+          "text": "硅光电池"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。硅光电池利用光生伏特效应，在光照下直接在 PN 结两端产生电势差，把光能转换为电能，D 正确。A 的光敏电阻利用光电导效应，光照使电阻值减小；B 的光电倍增管利用光电发射和二次电子倍增，需要外接高压电源；C 的发光二极管是电致发光器件，把电能转换为光能，方向相反。",
+      "tags": [
+        "传感器",
+        "光电检测",
+        "光生伏特效应",
+        "光电池"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-elec-motor-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-04",
+      "topic": "电动机正反转与顺序控制",
+      "prompt": "在电动机正反转控制线路中，实现自锁通常采用（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热继电器的常闭触点与启动按钮并联"
+        },
+        {
+          "id": "B",
+          "text": "停止按钮的常开触点与启动按钮串联"
+        },
+        {
+          "id": "C",
+          "text": "接触器的常闭辅助触点与启动按钮并联"
+        },
+        {
+          "id": "D",
+          "text": "接触器的常开辅助触点与启动按钮并联"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。自锁（自保）是把接触器自身的常开辅助触点与启动按钮的常开触点并联：按下启动按钮使接触器吸合后，常开辅助触点闭合，松开按钮时线圈仍经该触点保持通电。A 项热继电器常闭触点用于过载保护，不能实现自锁；B 项停止按钮通常采用常闭触点并串联在回路中；C 项接触器常闭辅助触点用于互锁或停止，与启动按钮并联不能实现自锁。",
+      "tags": [
+        "自锁",
+        "正反转控制",
+        "接触器",
+        "辅助触点"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "关于机电设备停机检修的安全措施，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要按下停止按钮，设备已停止运转，就可以不切断电源直接拆检"
+        },
+        {
+          "id": "B",
+          "text": "检修前应切断相关电源或能源，执行挂牌上锁，并验电确认无电"
+        },
+        {
+          "id": "C",
+          "text": "同时具有电、气、液压等能源的设备，应分别隔离并释放残余能量"
+        },
+        {
+          "id": "D",
+          "text": "检修结束后应清点工具、恢复防护装置和安全设施，确认人员撤离后再摘牌送电试车"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 项挂牌上锁和验电可防止误送电，是检修安全的基本要求；C 项多能源设备必须逐项隔离并泄压、释放储能；D 项恢复防护和清点工具可防止遗留物造成事故，送电前必须确认无人作业。A 项错误，停止按钮不能切断电源，他人误操作或电气故障都可能使设备突然启动。",
+      "tags": [
+        "检修安全",
+        "能量隔离"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "关于设备点检与状态监测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "点检应按规定路线、部位、周期和标准进行，并如实记录数据和结果"
+        },
+        {
+          "id": "B",
+          "text": "点检发现异常时可以先不记录，等停机后凭记忆补记"
+        },
+        {
+          "id": "C",
+          "text": "温度、振动等趋势数据对判断设备劣化没有价值，只须看是否超过立即停机值"
+        },
+        {
+          "id": "D",
+          "text": "对点检发现的异常应按严重程度分级处理，及时上报并跟踪直至闭环"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项点检标准化、记录真实是后续分析和追溯的基础；D 项分级处理、上报和闭环能防止小缺陷发展成停机事故。B 项错误，凭记忆补记容易遗漏、失真，也失去时效性；C 项错误，趋势数据能发现劣化苗头，在超过停机值前安排检修，避免突发故障。",
+      "tags": [
+        "点检标准",
+        "状态监测",
+        "闭环"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "关于设备润滑管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "不同牌号的润滑油只要黏度相近就可以随意混用"
+        },
+        {
+          "id": "B",
+          "text": "润滑脂加得越多越好，轴承腔应全部填满"
+        },
+        {
+          "id": "C",
+          "text": "换油、补油应使用规定牌号，加注器具和油口保持清洁，防止灰尘、水分进入"
+        },
+        {
+          "id": "D",
+          "text": "应定期检查油位、油质和油温，发现油液乳化、变黑或含有金属屑时应查明原因并处理"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项规定牌号和清洁加注能防止错油和污染；D 项通过油位、油质、油温和金属屑判断润滑状态和部件磨损，及时处理可避免设备损坏。A 项错误，不同牌号油品的添加剂和性能可能不同，混用可能产生沉淀、降低性能，不能随意混用；B 项错误，润滑脂过多会使轴承搅拌阻力增大、温升升高，一般按轴承腔容积的适当比例填充，而非填满。",
+      "tags": [
+        "润滑管理",
+        "油质检查"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "prompt": "关于平面连杆机构与凸轮机构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在满足杆长条件的前提下，铰链四杆机构以最短杆为机架时可得到双曲柄机构"
+        },
+        {
+          "id": "B",
+          "text": "凸轮机构依靠凸轮轮廓与从动件直接接触传递运动，从动件可实现较复杂的运动规律"
+        },
+        {
+          "id": "C",
+          "text": "机构的死点位置传动角最大，因此常用于高速传动"
+        },
+        {
+          "id": "D",
+          "text": "尖顶从动件摩擦阻力小，适用于高速、重载的凸轮机构"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。在满足杆长条件时，以最短杆为机架可得到双曲柄机构，A 正确；凸轮机构属于高副机构，依靠凸轮轮廓与从动件直接接触传递运动，只要合理设计凸轮轮廓，从动件就能实现预期的复杂运动规律，B 正确。C 错误：当摇杆为主动件、曲柄为从动件时，死点出现在曲柄与连杆共线的位置，此时传动角为 0°，机构不能正常传递运动，可能出现卡死或转向不定，通常应避免或设法利用惯性通过，而不是用于高速传动。D 错误：尖顶从动件结构简单，但尖顶处易磨损、摩擦阻力较大，只适用于低速、轻载场合；高速场合宜采用平底从动件或滚子从动件。",
+      "tags": [
+        "机械基础",
+        "双曲柄机构",
+        "凸轮机构",
+        "死点"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-01",
+      "topic": "三相异步电动机结构与原理",
+      "prompt": "关于三相异步电动机的结构与工作原理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "三相异步电动机的转子按结构可分为笼型和绕线型两类"
+        },
+        {
+          "id": "B",
+          "text": "在电动运行状态下，转子转速总是低于旋转磁场的同步转速，存在转差"
+        },
+        {
+          "id": "C",
+          "text": "转差率越大，说明转子转速越接近同步转速"
+        },
+        {
+          "id": "D",
+          "text": "三相异步电动机的定子绕组中通入的是恒定直流电流"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。三相异步电动机转子按结构分为笼型和绕线型两类，A 正确；电动运行状态下，转子必须与旋转磁场有相对运动才能产生电磁转矩，因此 n < n0，B 正确。C 错误：由 s = (n0 − n) / n0 可知，转差率越大，转子转速越低、离同步转速越远；D 错误：三相异步电动机的定子绕组通入的是三相对称交流电流，不是恒定直流电流。",
+      "tags": [
+        "三相异步电动机",
+        "笼型转子",
+        "转差率",
+        "定子绕组"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-02",
+      "topic": "位置、位移与接近检测",
+      "prompt": "关于位置、位移与接近检测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "增量式光电编码器输出 A、B 两相脉冲，通过比较两相脉冲的相位关系可判断旋转方向"
+        },
+        {
+          "id": "B",
+          "text": "光栅尺属于接触式测量，测量时必须与工件直接接触"
+        },
+        {
+          "id": "C",
+          "text": "电感式接近开关只能检测金属物体，电容式接近开关还可检测塑料、液体等非金属介质"
+        },
+        {
+          "id": "D",
+          "text": "绝对式编码器断电后位置信息不会丢失，重新上电无需回零即可获得绝对位置"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。增量式光电编码器通常输出 A、B 两相脉冲，两相相位差约为 90°，根据哪一相超前可判断旋转方向，A 正确；电感式接近开关主要检测金属，电容式接近开关还可检测塑料、液体等非金属介质，C 正确；绝对式编码器每个位置对应唯一编码，断电后位置信息不丢失，重新上电无需回零即可获得绝对位置，D 正确。B 错误：光栅尺利用光电原理进行非接触测量，读数头与光栅尺之间保持一定间隙，不需要与工件直接接触。",
+      "tags": [
+        "传感器",
+        "编码器",
+        "光栅尺",
+        "接近开关"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "prompt": "在减速器齿轮传动与轮系分析中，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一对齿轮啮合时，模数越大，分度圆直径一定越大"
+        },
+        {
+          "id": "B",
+          "text": "渐开线直齿圆柱齿轮外啮合时，传动比的大小等于两轮齿数的反比"
+        },
+        {
+          "id": "C",
+          "text": "周转轮系中，行星轮既绕自身轴线自转，又随行星架绕中心轮轴线公转"
+        },
+        {
+          "id": "D",
+          "text": "齿轮传动中，齿面点蚀通常发生在齿根部分，是因为齿根弯曲应力最大"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。渐开线直齿圆柱齿轮外啮合时，传动比 i12 = n1/n2 = z2/z1，其大小等于两轮齿数的反比，B 正确；周转轮系中的行星轮安装在行星架上，既绕自身轴线自转，又随行星架绕中心轮轴线公转，C 正确。A 错误：分度圆直径 d = mz，模数增大时分度圆直径还取决于齿数，不能一概说“一定越大”。D 错误：齿面点蚀属于齿面接触疲劳失效，多发生在节线附近靠近齿根处，并非因为齿根弯曲应力最大；齿根弯曲应力过大主要导致轮齿折断。",
+      "tags": [
+        "机械基础",
+        "齿轮传动",
+        "周转轮系",
+        "点蚀"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-03",
+      "topic": "常用低压电器与电气识图",
+      "prompt": "关于常用低压电器与电气识图，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "熔断器在电路中主要起过载保护作用，不能用作短路保护"
+        },
+        {
+          "id": "B",
+          "text": "按钮的常闭触点通常用于停止控制，常开触点通常用于启动控制"
+        },
+        {
+          "id": "C",
+          "text": "行程开关可利用机械运动部件的碰撞使其触点动作，实现位置控制和限位保护"
+        },
+        {
+          "id": "D",
+          "text": "电气原理图中，同一接触器的线圈和主触头必须画在相邻位置，不能分开绘制"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。按钮的常闭触点通常用于停止控制，常开触点通常用于启动控制，B 正确；行程开关利用机械碰撞使触点动作，可实现位置控制和限位保护，C 正确。A 错误：熔断器主要用作短路保护，不能把它的主要作用说成过载保护；D 错误：电气原理图中同一电器的线圈和触头可根据功能分别画在不同位置，用同一文字符号标注，不一定画在一起。",
+      "tags": [
+        "低压电器",
+        "按钮",
+        "行程开关",
+        "电气原理图"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "机电维修员在巡检中接到操作工报修：“一台连续运行的减速电机突然出现异常噪声，机身发热，负载没有明显变化。”请回答：\n(1) 从接到报修到修复交付，主要处理流程有哪些？请写出至少 6 步。（6 分）\n(2) 试车交付前应确认哪些安全事项？请写出至少 2 点。（4 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 处理流程：①向操作工询问故障发生时间、现象、有无异响、异味、跳闸及近期维修情况；②报告班组长或设备主管，确认是否需停机，办理停机手续；③停机、切断电源并挂牌上锁，验电、释放储能，设置警示；④检查现场：查看减速箱油位油质、轴承温度、电机绝缘与接线、联轴器及地脚紧固情况，必要时测振、测温、测电流；⑤分析原因，制定处理方案，如更换轴承或油脂、紧固连接、调整对中、修复电气线路等，并领用合格备件；⑥排除故障后恢复防护装置，空载点动试运行，再逐步加载，观察振动、温度、噪声、电流是否正常；⑦清理现场、清点工具，填写维修记录并向操作人员交接注意事项；⑧对重复性故障分析原因，提出预防措施或点检改进建议。\n(2) 安全确认：①确认所有人员撤离运动部件和危险区域，防护罩、盖板等复位并紧固；②清点工具和剩余备件，确认设备内外无遗留物；③确认电源、气源、液压等已按规程恢复，接地和急停等安全装置有效；④先点动、空载确认转向和声音正常，再按工艺要求试运行；⑤与操作人员办理交接，说明设备状态和运行注意事项。\n评分要点：第(1)问写出至少 6 个合理步骤得 6 分，写出 4～5 步得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(2)问写出至少 2 个安全确认事项得 4 分，写出 1 项得 2 分。合计 10 分，意思相近、流程合理即可。",
+      "explanation": "命题意图：考查机电维修员从接报到交付的规范流程及安全收尾。正确思路是先询问确认、再停机隔离，检查分析后处理，逐步试车并记录交接；安全确认重点在人员撤离、工具清点、防护复位、安全装置有效和先空载后负载。常见错误：未挂牌上锁就拆检；故障排除后直接满载启动；修完就走、不试车不记录；只写“更换零件”而缺少询问和原因分析。",
+      "tags": [
+        "维修流程",
+        "试车交付",
+        "安全确认"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某带式输送机的驱动装置为：三相异步电动机额定功率 4 kW、额定转速 1440 r/min，经传动比 `i = 10` 的齿轮减速器驱动滚筒，不计传动损失。请回答：\n(1) 计算滚筒的转速。（3 分）\n(2) 用 `T = 9550P/n`（P 单位 kW、n 单位 r/min、T 单位 N·m）计算滚筒轴上的输出转矩，结果保留一位小数。（3 分）\n(3) 若工艺要求把带速降低、使滚筒转速变为 90 r/min，电机转速不变，减速器传动比应改为多少？改动后使用中应注意什么？（4 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 滚筒转速 `n = 1440 ÷ 10 = 144 r/min`。\n(2) 输出转矩 `T = 9550 × 4 ÷ 144 ≈ 265.3 N·m`。\n(3) 要求滚筒转速 90 r/min，则所需传动比 `i′ = 1440 ÷ 90 = 16`。改动后应注意：电机功率不变时，滚筒转速降低会使输出转矩增大，按 `T′ = 9550 × 4 ÷ 90 ≈ 424.4 N·m` 校核减速器、联轴器和滚筒轴的承载能力，同时核对带速降低后输送能力是否满足工艺要求，并检查安全防护和制动、停机性能是否适应新工况。\n评分要点：第(1)问算出 144 r/min 得 3 分；第(2)问列出公式并算出约 265.3 N·m 得 3 分（数值 265 N·m 左右、方法正确可给分）；第(3)问算出传动比 16 得 2 分，能说明降速后转矩增大、需校核承载能力或输送能力得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查维修员在更换或调整传动装置时进行转速、转矩和传动比的核算。关键是掌握 `n = 电机转速 ÷ 传动比` 和 `T = 9550P/n`，并认识到降速后转矩增大，需校核承载能力。常见错误：把传动比乘到转速上；转矩公式单位错用；只算传动比而不考虑降速增矩对减速器和滚筒的影响。",
+      "tags": [
+        "传动计算",
+        "转速",
+        "转矩"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-mech-maintenance-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-mech-maintenance",
+      "topic": "岗位专项",
+      "prompt": "某机床的主电机按下启动按钮后不转，只发出嗡嗡声，几秒后热继电器动作跳闸；复位后再次启动仍重复同样现象。操作工反映前一天清扫设备时曾打开过电气柜。请回答：\n(1) 分析可能的原因。（至少 3 条，3 分）\n(2) 写出排查步骤和判断方法。（至少 4 步，4 分）\n(3) 排查过程中应遵守哪些安全要求？（至少 3 点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：①电源缺相，或主电路一相熔断器熔断、接触器主触头一相接触不良；②电机定子绕组一相断路，或接线端子、接线盒内接线松动、断线（清扫时碰松）；③电机轴承卡滞、负载过重或机械卡死，使启动电流过大；④热继电器整定值偏小或动作机构异常；⑤电源电压过低；⑥接触器触头或接线端子松动，接触电阻过大。\n(2) 排查步骤：①询问操作工故障发生前后的情况和清扫范围，查阅电气原理图和维修记录；②断开电源、挂牌上锁并验电，检查电气柜内外接线端子、熔断器、接触器主触头及电机接线盒有无松动、烧痕、断线；③检查机械负载能否手动盘车，排除卡滞和过载；④在确保安全的前提下，由持证电工按规程送电，用万用表、钳形电流表测量三相电压、电流是否平衡，判断缺相或过载；⑤检查热继电器整定值和动作情况，用兆欧表检查电机绕组通断与绝缘；⑥查明原因并处理后，先点动、空载试运行，再逐步加载，观察电流和声音。\n(3) 安全要求：①电气检查必须断电、验电并挂牌上锁，严禁带电拆接线；②电气测量和送电由持证电工按规程进行，使用合格仪表并注意量程；③禁止用铜丝、铁丝代替熔断器或短接热继电器；④试车前确认防护罩复位、人员撤离，先点动再运行；⑤发现电机冒烟、焦味或异常应立即断电，不反复强行启动。\n评分要点：第(1)问写出至少 3 条合理原因得 3 分，写出 2 条得 2 分，写出 1 条得 1 分；第(2)问写出至少 4 个合理排查步骤得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(3)问写出至少 3 点安全要求得 3 分，写出 2 点得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查机电维修员对电机不能启动、热继电器跳闸类故障的分析和排查，以及电气作业安全。应结合“嗡嗡声、几秒后跳闸、清扫过电气柜”等信息，重点排查缺相、接线松动、机械卡滞和热继电器状态，按“断电检查—手动盘车—测量电压电流—检查热继电器和绕组—试车”的顺序进行。常见错误：反复强行启动；带电拆接线；用铜丝代替熔断器；只换热继电器不查缺相和过载原因。",
+      "tags": [
+        "电机故障",
+        "热继电器",
+        "电气安全"
+      ],
+      "source": "原创",
+      "jobId": "job-mech-maintenance"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "prompt": "某自动送料装置采用曲柄摇杆机构带动棘轮实现间歇送料，另用盘形凸轮机构控制压紧动作。请回答：\n(1) 铰链四杆机构存在曲柄的条件是什么？\n(2) 什么是急回特性？写出行程速比系数 K 与极位夹角 θ 的关系式。\n(3) 凸轮机构由哪三个基本部分组成？\n(4) 凸轮从动件采用等速运动规律时会产生什么冲击？如何改善？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 铰链四杆机构存在曲柄须同时满足两个条件：① 最短杆与最长杆的长度之和小于或等于其余两杆长度之和，即满足杆长条件；② 最短杆为连架杆或机架。满足杆长条件时，以最短杆为机架可得到双曲柄机构，以最短杆的相邻杆为机架可得到曲柄摇杆机构，以最短杆的对边杆为机架则得到双摇杆机构。\n(2) 急回特性：曲柄等速回转一周，摇杆往复摆动的两个行程平均速度不相等，空回行程速度大于工作行程速度，这种特性称为急回特性，可用于缩短空回时间、提高生产率。行程速比系数 K = 工作行程时间 ÷ 空回行程时间 = (180° + θ) ÷ (180° − θ)，式中 θ 为极位夹角；K > 1 表示机构具有急回特性。\n(3) 凸轮机构由凸轮、从动件和机架三个基本部分组成。\n(4) 等速运动规律在行程开始和终止位置速度发生突变，产生刚性冲击，一般只适用于低速、轻载场合。改善措施：在行程两端加过渡圆弧或采用修正等速运动规律；改用等加速等减速运动规律或简谐运动规律，使冲击减小为柔性冲击；高速场合可采用摆线运动规律或五次多项式运动规律，使加速度连续变化，避免冲击。\n评分要点：第(1)问答出杆长条件得 2 分，答出最短杆为连架杆或机架得 1 分，共 3 分；第(2)问答出急回特性含义得 1 分，写出关系式 K = (180° + θ)/(180° − θ) 得 1 分，共 2 分；第(3)问答出凸轮、从动件、机架得 2 分；第(4)问答出刚性冲击得 1 分，答出两种改善措施得 2 分，共 3 分。意思相近即可。",
+      "explanation": "本题考查平面四杆机构的基本概念和凸轮机构运动规律。曲柄存在条件由杆长条件和最短杆的位置共同决定；急回特性用行程速比系数衡量，K 等于工作行程时间与空回行程时间之比，也等于 (180° + θ)/(180° − θ)。凸轮机构由凸轮、从动件和机架组成。等速运动规律在行程端点产生速度突变，导致刚性冲击；工程上常通过修正运动规律或采用等加速等减速、简谐、摆线等运动规律来减小或避免冲击。常见错误是把 K 写成空回行程时间与工作行程时间之比，或把刚性冲击与柔性冲击混淆：等加速等减速运动规律、简谐运动规律产生柔性冲击，摆线运动规律无冲击。",
+      "tags": [
+        "机械基础",
+        "曲柄存在条件",
+        "急回特性",
+        "凸轮机构"
+      ],
+      "source": "原创",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-elec-motor-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-elec-motor-03",
+      "topic": "常用低压电器与电气识图",
+      "prompt": "某机床控制柜的电气回路中装有熔断器 FU、交流接触器 KM、热继电器 FR、按钮 SB 和行程开关 SQ。请回答：\n(1) 分别说明熔断器 FU、交流接触器 KM、热继电器 FR 在该线路中的主要作用；\n(2) 热继电器 FR 的发热元件和常闭触点分别应串接在主电路还是控制电路中？\n(3) 熔断器能否代替热继电器实现电动机的过载保护？为什么？\n(4) 若用行程开关 SQ 实现工作台自动往返的限位保护，说明其动作原理。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 熔断器 FU 主要起短路保护作用，短路时熔体熔断切断电路；交流接触器 KM 通过线圈的小电流控制主触头通断主电路的大电流，实现电动机的启动、停止和自锁等控制；热继电器 FR 主要起过载保护作用，电动机过载时发热元件使双金属片弯曲，带动常闭触点断开控制回路，使接触器释放、电动机停转。\n(2) 热继电器的发热元件串接在主电路中（与电动机绕组串联，流过电动机电流）；其常闭触点串接在控制电路中（接触器线圈回路中）。\n(3) 不能完全代替。熔断器主要作短路保护；若按躲过电动机启动电流来选熔体，对较小的持续过载不能可靠、及时地熔断；热继电器具有反时限特性（过载电流越大动作越快），适合电动机过载保护，但不能切断短路电流。二者作用不同，通常配合使用。\n(4) 行程开关安装在工作台行程的两端，工作台运动到极限位置时碰撞行程开关的滚轮或撞块，使其触点动作：常闭触点断开相应的接触器线圈回路，使电动机停止或通过换向控制切换运动方向，从而限制工作台行程、防止越位，实现限位保护。\n评分要点：第(1)问答出 FU 短路保护、KM 通断控制、FR 过载保护得 3 分；第(2)问发热元件主电路、常闭触点控制电路得 2 分；第(3)问答出熔断器与热继电器保护特性不同、不能完全代替得 2 分；第(4)问答出行程开关由机械碰撞动作、切断或切换控制回路实现限位得 2 分。意思相近即可。",
+      "explanation": "本题考查常用低压电器的作用、接线位置和选用。熔断器、热继电器和接触器在控制线路中分工不同：熔断器主要防短路，热继电器主要防过载，接触器负责通断控制。热继电器的发热元件必须流过电动机电流，故串在主电路；其常闭触点要切断接触器线圈回路，故串在控制电路。行程开关把机械位置信号转换为触点动作，用于限位保护。",
+      "tags": [
+        "低压电器",
+        "熔断器",
+        "热继电器",
+        "行程开关",
+        "电气识图"
+      ],
+      "source": "原创",
+      "courseId": "elec-motor",
+      "courseTitle": "电机与电气控制",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-mech-sensor-06",
+      "topic": "自动化检测系统与抗干扰",
+      "prompt": "某车间自动化检测系统由传感器、信号调理、数据采集、PLC 和上位机组成，现场有变频器、接触器等电气设备。请回答：\n(1) 自动化检测系统一般由哪几个部分组成？\n(2) 现场常见的干扰来源有哪些？写出三类。\n(3) 针对电磁干扰，可采取哪些抗干扰措施？写出三点。\n(4) 系统投入运行前为什么要进行联调与校准？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 自动化检测系统一般由传感器（检测元件）、信号调理电路、数据采集与 A/D 转换单元、控制器（如 PLC 或计算机）、显示与记录单元、通信接口和执行机构等组成。\n(2) 常见干扰来源：电源干扰，如电网电压波动、浪涌和谐波；电磁干扰，如变频器、接触器、电机和高频设备产生的电磁场及传导干扰；静电与雷击；地电位差和地环路干扰；环境干扰，如温度、湿度、振动、腐蚀性气体和粉尘等；射频干扰。写出三类即可。\n(3) 抗干扰措施：采用屏蔽电缆、金属屏蔽罩或金属管；合理接地，采用一点接地、等电位连接，信号地与保护地分开；信号线与动力线分开敷设，避免平行长距离走线，交叉时尽量垂直交叉；在电源和信号线上加装滤波器、磁环；采用光电隔离或隔离放大器；选用稳压电源或隔离变压器；软件上采用多次采样求平均、限幅滤波、数字滤波等；缩短信号线长度，采用电流信号或差分传输；使设备远离强干扰源。写出三点即可。\n(4) 联调可检查各环节连接、信号极性、量程、通信和软件逻辑是否正常，验证系统能否按工艺要求协调工作；校准可确定传感器和测量通道的误差，修正零点和增益，使测量结果准确、可追溯，满足工艺和质量要求。同时，通过联调校准可及时发现安装、接线和参数设置问题，保证系统安全可靠运行。\n评分要点：第(1)问答出四个组成部分得 2 分；第(2)问每类干扰得 1 分，最多 3 分；第(3)问每点 1 分，最多 3 分；第(4)问答出联调检查系统功能与接线得 1 分、校准消除误差保证准确得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查自动化检测系统的组成、干扰来源、抗干扰措施以及联调校准。检测系统是传感器、调理、采集、控制和显示的有机整体，任一环节出现问题都会影响最终测量结果。工业现场的变频器、接触器等是常见电磁干扰源，可通过屏蔽、接地、分离布线、滤波、隔离和软件滤波等措施抑制。联调检查系统各环节能否协调工作，校准则消除系统误差、保证量值准确。常见错误是只重视传感器精度而忽视传输、采集和抗干扰环节，或把信号线与动力线捆在一起敷设；实际运维中还应定期检查接地、屏蔽和校准状态。",
+      "tags": [
+        "传感器",
+        "自动化检测",
+        "抗干扰",
+        "屏蔽接地",
+        "校准"
+      ],
+      "source": "原创",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-mech-maintenance-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-mech-maintenance-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-mech-maintenance-03",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-mech-maintenance-04",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-mech-maintenance-05",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-mech-maintenance-06",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mech-base-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-mech-sensor-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-elec-motor-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mech-base-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-mech-sensor-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-elec-motor-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mech-base-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-mech-sensor-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-elec-motor-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mech-base-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-mech-sensor-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-elec-motor-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-mech-maintenance-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-mech-maintenance-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-mech-maintenance-15",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-mech-base-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-elec-motor-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-mech-sensor-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-mech-base-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-elec-motor-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-mech-maintenance-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 处理流程：①向操作工询问故障发生时间、现象、有无异响、异味、跳闸及近期维修情况；②报告班组长或设备主管，确认是否需停机，办理停机手续；③停机、切断电源并挂牌上锁，验电、释放储能，设置警示；④检查现场：查看减速箱油位油质、轴承温度、电机绝缘与接线、联轴器及地脚紧固情况，必要时测振、测温、测电流；⑤分析原因，制定处理方案，如更换轴承或油脂、紧固连接、调整对中、修复电气线路等，并领用合格备件；⑥排除故障后恢复防护装置，空载点动试运行，再逐步加载，观察振动、温度、噪声、电流是否正常；⑦清理现场、清点工具，填写维修记录并向操作人员交接注意事项；⑧对重复性故障分析原因，提出预防措施或点检改进建议。\n(2) 安全确认：①确认所有人员撤离运动部件和危险区域，防护罩、盖板等复位并紧固；②清点工具和剩余备件，确认设备内外无遗留物；③确认电源、气源、液压等已按规程恢复，接地和急停等安全装置有效；④先点动、空载确认转向和声音正常，再按工艺要求试运行；⑤与操作人员办理交接，说明设备状态和运行注意事项。\n评分要点：第(1)问写出至少 6 个合理步骤得 6 分，写出 4～5 步得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(2)问写出至少 2 个安全确认事项得 4 分，写出 1 项得 2 分。合计 10 分，意思相近、流程合理即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-mech-maintenance-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 滚筒转速 `n = 1440 ÷ 10 = 144 r/min`。\n(2) 输出转矩 `T = 9550 × 4 ÷ 144 ≈ 265.3 N·m`。\n(3) 要求滚筒转速 90 r/min，则所需传动比 `i′ = 1440 ÷ 90 = 16`。改动后应注意：电机功率不变时，滚筒转速降低会使输出转矩增大，按 `T′ = 9550 × 4 ÷ 90 ≈ 424.4 N·m` 校核减速器、联轴器和滚筒轴的承载能力，同时核对带速降低后输送能力是否满足工艺要求，并检查安全防护和制动、停机性能是否适应新工况。\n评分要点：第(1)问算出 144 r/min 得 3 分；第(2)问列出公式并算出约 265.3 N·m 得 3 分（数值 265 N·m 左右、方法正确可给分）；第(3)问算出传动比 16 得 2 分，能说明降速后转矩增大、需校核承载能力或输送能力得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-mech-maintenance-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：①电源缺相，或主电路一相熔断器熔断、接触器主触头一相接触不良；②电机定子绕组一相断路，或接线端子、接线盒内接线松动、断线（清扫时碰松）；③电机轴承卡滞、负载过重或机械卡死，使启动电流过大；④热继电器整定值偏小或动作机构异常；⑤电源电压过低；⑥接触器触头或接线端子松动，接触电阻过大。\n(2) 排查步骤：①询问操作工故障发生前后的情况和清扫范围，查阅电气原理图和维修记录；②断开电源、挂牌上锁并验电，检查电气柜内外接线端子、熔断器、接触器主触头及电机接线盒有无松动、烧痕、断线；③检查机械负载能否手动盘车，排除卡滞和过载；④在确保安全的前提下，由持证电工按规程送电，用万用表、钳形电流表测量三相电压、电流是否平衡，判断缺相或过载；⑤检查热继电器整定值和动作情况，用兆欧表检查电机绕组通断与绝缘；⑥查明原因并处理后，先点动、空载试运行，再逐步加载，观察电流和声音。\n(3) 安全要求：①电气检查必须断电、验电并挂牌上锁，严禁带电拆接线；②电气测量和送电由持证电工按规程进行，使用合格仪表并注意量程；③禁止用铜丝、铁丝代替熔断器或短接热继电器；④试车前确认防护罩复位、人员撤离，先点动再运行；⑤发现电机冒烟、焦味或异常应立即断电，不反复强行启动。\n评分要点：第(1)问写出至少 3 条合理原因得 3 分，写出 2 条得 2 分，写出 1 条得 1 分；第(2)问写出至少 4 个合理排查步骤得 4 分，写出 2～3 步得 2 分，写出 1 步得 1 分；第(3)问写出至少 3 点安全要求得 3 分，写出 2 点得 2 分，写出 1 点得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-mech-base-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 铰链四杆机构存在曲柄须同时满足两个条件：① 最短杆与最长杆的长度之和小于或等于其余两杆长度之和，即满足杆长条件；② 最短杆为连架杆或机架。满足杆长条件时，以最短杆为机架可得到双曲柄机构，以最短杆的相邻杆为机架可得到曲柄摇杆机构，以最短杆的对边杆为机架则得到双摇杆机构。\n(2) 急回特性：曲柄等速回转一周，摇杆往复摆动的两个行程平均速度不相等，空回行程速度大于工作行程速度，这种特性称为急回特性，可用于缩短空回时间、提高生产率。行程速比系数 K = 工作行程时间 ÷ 空回行程时间 = (180° + θ) ÷ (180° − θ)，式中 θ 为极位夹角；K > 1 表示机构具有急回特性。\n(3) 凸轮机构由凸轮、从动件和机架三个基本部分组成。\n(4) 等速运动规律在行程开始和终止位置速度发生突变，产生刚性冲击，一般只适用于低速、轻载场合。改善措施：在行程两端加过渡圆弧或采用修正等速运动规律；改用等加速等减速运动规律或简谐运动规律，使冲击减小为柔性冲击；高速场合可采用摆线运动规律或五次多项式运动规律，使加速度连续变化，避免冲击。\n评分要点：第(1)问答出杆长条件得 2 分，答出最短杆为连架杆或机架得 1 分，共 3 分；第(2)问答出急回特性含义得 1 分，写出关系式 K = (180° + θ)/(180° − θ) 得 1 分，共 2 分；第(3)问答出凸轮、从动件、机架得 2 分；第(4)问答出刚性冲击得 1 分，答出两种改善措施得 2 分，共 3 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-elec-motor-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 熔断器 FU 主要起短路保护作用，短路时熔体熔断切断电路；交流接触器 KM 通过线圈的小电流控制主触头通断主电路的大电流，实现电动机的启动、停止和自锁等控制；热继电器 FR 主要起过载保护作用，电动机过载时发热元件使双金属片弯曲，带动常闭触点断开控制回路，使接触器释放、电动机停转。\n(2) 热继电器的发热元件串接在主电路中（与电动机绕组串联，流过电动机电流）；其常闭触点串接在控制电路中（接触器线圈回路中）。\n(3) 不能完全代替。熔断器主要作短路保护；若按躲过电动机启动电流来选熔体，对较小的持续过载不能可靠、及时地熔断；热继电器具有反时限特性（过载电流越大动作越快），适合电动机过载保护，但不能切断短路电流。二者作用不同，通常配合使用。\n(4) 行程开关安装在工作台行程的两端，工作台运动到极限位置时碰撞行程开关的滚轮或撞块，使其触点动作：常闭触点断开相应的接触器线圈回路，使电动机停止或通过换向控制切换运动方向，从而限制工作台行程、防止越位，实现限位保护。\n评分要点：第(1)问答出 FU 短路保护、KM 通断控制、FR 过载保护得 3 分；第(2)问发热元件主电路、常闭触点控制电路得 2 分；第(3)问答出熔断器与热继电器保护特性不同、不能完全代替得 2 分；第(4)问答出行程开关由机械碰撞动作、切断或切换控制回路实现限位得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-mech-sensor-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 自动化检测系统一般由传感器（检测元件）、信号调理电路、数据采集与 A/D 转换单元、控制器（如 PLC 或计算机）、显示与记录单元、通信接口和执行机构等组成。\n(2) 常见干扰来源：电源干扰，如电网电压波动、浪涌和谐波；电磁干扰，如变频器、接触器、电机和高频设备产生的电磁场及传导干扰；静电与雷击；地电位差和地环路干扰；环境干扰，如温度、湿度、振动、腐蚀性气体和粉尘等；射频干扰。写出三类即可。\n(3) 抗干扰措施：采用屏蔽电缆、金属屏蔽罩或金属管；合理接地，采用一点接地、等电位连接，信号地与保护地分开；信号线与动力线分开敷设，避免平行长距离走线，交叉时尽量垂直交叉；在电源和信号线上加装滤波器、磁环；采用光电隔离或隔离放大器；选用稳压电源或隔离变压器；软件上采用多次采样求平均、限幅滤波、数字滤波等；缩短信号线长度，采用电流信号或差分传输；使设备远离强干扰源。写出三点即可。\n(4) 联调可检查各环节连接、信号极性、量程、通信和软件逻辑是否正常，验证系统能否按工艺要求协调工作；校准可确定传感器和测量通道的误差，修正零点和增益，使测量结果准确、可追溯，满足工艺和质量要求。同时，通过联调校准可及时发现安装、接线和参数设置问题，保证系统安全可靠运行。\n评分要点：第(1)问答出四个组成部分得 2 分；第(2)问每类干扰得 1 分，最多 3 分；第(3)问每点 1 分，最多 3 分；第(4)问答出联调检查系统功能与接线得 1 分、校准消除误差保证准确得 1 分，共 2 分。意思相近即可。"
+    }
+  ]
+}

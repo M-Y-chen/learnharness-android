@@ -1,0 +1,2064 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-career-service-b",
+  "title": "客服专员岗位笔试模拟卷（B卷）",
+  "jobId": "job-career-service",
+  "jobTitle": "客服专员",
+  "familyId": "fam-support",
+  "familyTitle": "通用职能与商务支持",
+  "directionId": "career",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "某门店 3 月营业额为 48.6 万元，4 月营业额比 3 月增长 12.5%。4 月营业额约为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "53.5"
+        },
+        {
+          "id": "B",
+          "text": "54.7"
+        },
+        {
+          "id": "C",
+          "text": "55.8"
+        },
+        {
+          "id": "D",
+          "text": "57.2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。12.5% = 1/8，4 月营业额 = 48.6 × (1 + 1/8) = 48.6 + 6.075 = 54.675 ≈ 54.7（万元）。A 项 53.5 接近把 12.5% 误当作 10% 的结果（48.6 × 1.1 = 53.46）；C 项 55.8、D 项 57.2 均高于正确值，相当于把增长率误算为约 14.8% 和 17.7%，不符合题意。",
+      "tags": [
+        "百分数",
+        "估算",
+        "拆分"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客户预约了周六上午的上门安装服务，周五傍晚来电称临时有事，希望改到周日上午；系统显示该工程师周日上午已有两单预约。客服专员下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接答应客户周日上午，不做其他安排"
+        },
+        {
+          "id": "B",
+          "text": "让客户自行联系工程师协商时间"
+        },
+        {
+          "id": "C",
+          "text": "告知客户无法改约，只能按原时间上门"
+        },
+        {
+          "id": "D",
+          "text": "先查看服务区域和工程师排班，确认可调配资源或与工程师核实能否调整；向客户说明可选时段，若无法满足周日上午，推荐最早可选时间并致歉，客户确认后修改工单并同步工程师"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。改约属于常见服务变更，应先核实资源和排班，尽量协调，同时向客户说明真实可选时段，确认后修改工单并同步相关人员。A 项未核实就答应，可能导致工程师无法上门、客户再次失望；B 项把协调责任推给客户和工程师，服务记录也容易遗漏；C 项未做任何协调就拒绝，服务不够灵活。",
+      "tags": [
+        "客服专员",
+        "预约改约",
+        "资源协调"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客户来电称，其两周前申请的服务退款至今未到账，情绪着急。客服专员查询系统显示退款已提交至原支付渠道。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先安抚客户，核对退款申请时间、金额、退款状态和支付渠道流水，向客户说明查询结果；如系统显示已提交但客户仍未收到，协助提交支付渠道核查并告知预计处理时限，持续跟进至有结果"
+        },
+        {
+          "id": "B",
+          "text": "告诉客户“系统显示已退款，不是我们的问题”，让客户自行联系支付机构"
+        },
+        {
+          "id": "C",
+          "text": "直接再为客户办理一次退款，以免客户继续投诉"
+        },
+        {
+          "id": "D",
+          "text": "怀疑客户记错，要求客户提供近期全部银行流水后再处理"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。退款未到账要先安抚，再核对退款笔数、金额、时间和渠道状态；确认已提交但未到账时，应协助向支付渠道查询并告知处理时限，持续跟进。B 项直接推给支付机构，客户仍需自行奔波；C 项重复退款可能造成资金损失；D 项要求客户提供全部银行流水，超出必要范围且带有指责意味，容易引发投诉升级。",
+      "tags": [
+        "客服专员",
+        "退款查询",
+        "异常处理"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "某客服中心 4 月受理工单 500 单，其中 380 单在一次处理中解决，60 单转交二线处理，其余 60 单需客户再次联系后补充处理；当月回访 200 位客户，满意 184 位。该中心 4 月的一次解决率和回访满意率分别为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "76%、90%"
+        },
+        {
+          "id": "B",
+          "text": "76%、92%"
+        },
+        {
+          "id": "C",
+          "text": "80%、92%"
+        },
+        {
+          "id": "D",
+          "text": "60%、92%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。一次解决率 = 380÷500×100% = 76%；回访满意率 = 184÷200×100% = 92%。转交二线处理和需客户再次联系后补充处理的工单均不计入一次解决；A 项把满意率算成 90%，错误；C、D 两项的一次解决率分别为 80%、60%，均与 380÷500=76% 不符。",
+      "tags": [
+        "客服专员",
+        "一次解决率",
+        "服务数据"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客户来电称，客服三天前承诺“24 小时内回复”，但一直无人联系。客服专员查询工单发现确已超时，且原跟进同事临时调班。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "解释最近咨询量大、人手紧张，请客户再耐心等待"
+        },
+        {
+          "id": "B",
+          "text": "说明该工单不是自己接的，让客户找原客服"
+        },
+        {
+          "id": "C",
+          "text": "先向客户致歉并说明已核实到超时情况，复述客户诉求，立即协调相关人员给出处理方案和明确回复时间，更新工单并设置跟进提醒，办理后主动回访确认"
+        },
+        {
+          "id": "D",
+          "text": "当场承诺“今天一定解决”，但暂不记录，等有结果再说"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。出现服务承诺超时，应主动致歉、承接问题、核实并给出明确处理安排，同时更新工单和设置提醒，办结后回访，才能修复客户信任。A 项用客观困难搪塞，没有解决问题；B 项以“不是自己接的”推脱，违背首问负责；D 项虽承诺却不记录、不跟进，可能再次失约。",
+      "tags": [
+        "客服专员",
+        "服务补救",
+        "承诺超时"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "一位老年客户来电咨询账单扣费问题，对操作流程不熟悉，同一个问题反复询问了三遍，语气逐渐着急。客服专员下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提高音量、加快语速，尽快把流程说完"
+        },
+        {
+          "id": "B",
+          "text": "让客户自己看短信或网页说明，不再解释"
+        },
+        {
+          "id": "C",
+          "text": "告诉客户“刚才已经说过了”，请客户认真听"
+        },
+        {
+          "id": "D",
+          "text": "放慢语速、用通俗语言分步说明，每讲一步确认客户是否理解，必要时请客户记录关键信息或经客户同意后请其家人协助，并保持耐心、记录特殊沟通需求"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。面对年长或对流程不熟悉的客户，应放慢节奏、减少专业术语、分段确认理解，必要时提供记录提示或在其同意下请家人协助，体现耐心和适老化服务。A 项提高音量、加快语速只会加重焦虑；B、C 项让客户自行查看或指责客户“没认真听”，既不解决问题，也容易伤害客户感受。",
+      "tags": [
+        "客服专员",
+        "特殊客户",
+        "沟通技巧"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客服专员处理工单时发现自己误将甲客户的投诉内容录入到乙客户名下，且该工单已转交二线处理。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即报告主管并按流程更正工单归属，通知二线暂停处理并说明情况，保留修改记录和操作日志，必要时向两位客户致歉并核实是否造成影响"
+        },
+        {
+          "id": "B",
+          "text": "先不声张，等二线发现问题再说"
+        },
+        {
+          "id": "C",
+          "text": "直接删除乙客户名下的工单，不做记录"
+        },
+        {
+          "id": "D",
+          "text": "把甲、乙两位客户的信息合并到一个工单里，继续处理"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。工单归属错误不仅影响处理效率，还可能让客户信息错配、造成隐私泄露；应立即报告、按流程更正，通知二线暂停处理，保留操作记录，必要时向客户致歉并核实影响。B 项隐瞒拖延会让错误流转扩大；C 项擅自删除会丢失处理痕迹，也不利于查明影响；D 项把两位客户信息合并，进一步扩大信息混用风险。",
+      "tags": [
+        "客服专员",
+        "工单纠错",
+        "信息安全"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "某网店开展推广活动，投入广告费用 2500 元，带来点击 5000 次，成交订单 200 单，客单价为 75 元。若按“投入产出比 = 成交金额 ÷ 广告费用”计算，该次推广的投入产出比为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "6∶1"
+        },
+        {
+          "id": "B",
+          "text": "3∶1"
+        },
+        {
+          "id": "C",
+          "text": "2∶1"
+        },
+        {
+          "id": "D",
+          "text": "约 0.17∶1"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。成交金额 = 200 × 75 = 15000 元，投入产出比 = 15000 ÷ 2500 = 6，即 6∶1，表示每投入 1 元广告费带来 6 元成交金额。B 3∶1 是用成交金额除以点击量（15000 ÷ 5000 = 3），算的是每次点击带来的成交金额，不是投入产出比；C 2∶1 是用点击量除以广告费用（5000 ÷ 2500 = 2）；D 约 0.17∶1 是把广告费用除以成交金额（2500 ÷ 15000 ≈ 0.17），分子分母倒置。",
+      "tags": [
+        "网店运营",
+        "流量推广",
+        "投入产出比",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "在团队协作中，不少管理者认为，只要把任务分配清楚、把流程规定细致，协作效率自然就会提高。然而，实际工作中，任务边界往往无法事先划得那么清楚，突发情况也需要成员临时补位。如果每个人都只盯着自己“分内”的事，流程越细，交接环节反而越多，问题越容易被搁置。真正高效的协作，除了清晰的制度，还需要成员在共同目标下主动沟通、互相补位。\n这段文字意在强调（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高效协作既需要清晰制度，也需要成员主动沟通、互相补位"
+        },
+        {
+          "id": "B",
+          "text": "流程规定越细致，团队协作效率越低"
+        },
+        {
+          "id": "C",
+          "text": "任务分配不清是协作效率低下的根本原因"
+        },
+        {
+          "id": "D",
+          "text": "管理者应尽量减少制度对成员的约束"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。文段先提出“只要规定清楚效率就会提高”的看法，再用“然而”转折，指出任务边界难以完全划清、只守分内事会使问题被搁置，最后用“真正高效的协作……还需要……”给出结论，强调制度之外主动沟通与补位的重要性。B 项把“只盯着分内事、流程越细”这一条件下的结果扩大为普遍结论，表述绝对；C 项“根本原因”文中未提及；D 项“减少制度约束”并非文意，文段肯定“清晰的制度”的作用。",
+      "tags": [
+        "主旨概括",
+        "转折关系",
+        "对策"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-04",
+      "topic": "客服与售后",
+      "prompt": "消费者收到商品后发现存在与页面描述不符的瑕疵，要求退货。客服处理时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接拒绝，告知消费者“已拆封一律不退”"
+        },
+        {
+          "id": "B",
+          "text": "要求消费者自行联系生产厂家，店铺不再处理"
+        },
+        {
+          "id": "C",
+          "text": "先致歉并核实订单与问题凭证，按规则给出退换货、补发或补偿等处理方案，说明处理时限并持续跟进"
+        },
+        {
+          "id": "D",
+          "text": "不核实具体情况，先要求消费者删除差评，再决定是否处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。商品存在与描述不符的瑕疵，属于售后问题；客服应先致歉、核实订单和问题凭证，再按规则提供退换货、补发或补偿等方案，并说明处理时限、持续跟进，形成服务闭环。A 错误：以“已拆封一律不退”一刀切拒绝，忽视了商品存在瑕疵的实际情况；B 错误：店铺作为销售方应先行处理消费者的售后诉求，不能把责任直接推给生产厂家；D 错误：以删除差评作为处理前提，不是正当的售后处理方式，也不应把评价与售后捆绑。",
+      "tags": [
+        "网店运营",
+        "客服",
+        "售后处理",
+        "商品瑕疵"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n文中“走过场”一词在文中的意思是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "师傅在车间里来回巡视，检查生产情况"
+        },
+        {
+          "id": "B",
+          "text": "企业按约定节点组织严格的实操考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认等环节流于形式，没有真正起到检验作用"
+        },
+        {
+          "id": "D",
+          "text": "师傅把岗位所需的整体流程详细讲解给徒弟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“走过场”本义是比喻敷衍了事、做做样子，文中说“把签字确认变成走过场，考核只看工时、不看操作规范”，结果是清单填满而徒弟能力没有提高，可见其指相关环节流于形式、未真正起作用，C 项正确。A 项按字面理解为“经过场地”；B 项与“只看工时、不看操作规范”的敷衍情形相反；D 项是文段希望达到的效果而非“走过场”的意思。",
+      "tags": [
+        "词句理解",
+        "语境义",
+        "词语含义"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-05",
+      "topic": "数据分析与运营复盘",
+      "prompt": "某网店 10 月销售额为 48000 元，11 月销售额为 60000 元。该店 11 月销售额的环比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "80%"
+        },
+        {
+          "id": "C",
+          "text": "125%"
+        },
+        {
+          "id": "D",
+          "text": "25%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。环比增长率 =（本期数 - 上期数）÷ 上期数 × 100% =（60000 - 48000）÷ 48000 × 100% = 25%。A 20% 是用增长额除以本期（11 月）销售额（12000 ÷ 60000），分母用错；B 80% 是用 10 月销售额除以 11 月销售额（48000 ÷ 60000）；C 125% 是用 11 月销售额除以 10 月销售额（60000 ÷ 48000），得到的是本期为上期的 125%，没有减去 1，不是增长率。",
+      "tags": [
+        "网店运营",
+        "数据分析",
+        "增长率",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-06",
+      "topic": "店铺活动与会员运营",
+      "prompt": "某网店开展“满 200 减 30，满 300 减 50”的促销活动。一名会员购买了标价合计 280 元的商品，并有一张 10 元店铺无门槛优惠券，活动规则允许优惠券与满减同享，按先计算满减、再减优惠券的顺序结算。该会员实际需支付（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "230 元"
+        },
+        {
+          "id": "B",
+          "text": "240 元"
+        },
+        {
+          "id": "C",
+          "text": "250 元"
+        },
+        {
+          "id": "D",
+          "text": "270 元"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。280 元达到“满 200 减 30”档，未达到“满 300 减 50”档，因此先减 30 元，剩 250 元；再减 10 元无门槛优惠券，实付 250 - 10 = 240 元。A 230 元是误按“满 300 减 50”计算（280 - 50 = 230）；C 250 元只减了满减，漏减 10 元优惠券；D 270 元只减了 10 元优惠券，漏减“满 200 减 30”。",
+      "tags": [
+        "网店运营",
+        "店铺活动",
+        "满减",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客服专员在工作中会接触客户信息。下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为方便同事代班，把自己的工号、系统账号和密码共享给同事"
+        },
+        {
+          "id": "B",
+          "text": "查询、使用客户信息限于处理本次业务所需，不私自查看、复制或向无关人员提供"
+        },
+        {
+          "id": "C",
+          "text": "按流程核验客户身份，不在公共场合、社交群或私人设备上传播客户号码、地址等敏感信息"
+        },
+        {
+          "id": "D",
+          "text": "只要对方能提供客户姓名，就应把其订单信息发给对方提供的任意号码，无需核验"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。客户信息应限于业务所需、按权限使用，并防止在公共场合、社交群和私人设备上扩散。A 项共享工号和密码会使操作责任无法追溯，也容易造成越权查询；D 项仅凭姓名就向任意号码提供订单信息，未核实身份，可能泄露客户信息。",
+      "tags": [
+        "客服专员",
+        "客户隐私",
+        "账号安全"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客户来电反映，其购买的电热水壶在使用中出现异味并冒烟，客户情绪紧张。客服专员下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让客户继续通电观察是否还会冒烟，并指导客户自行拆开底座检查"
+        },
+        {
+          "id": "B",
+          "text": "先提醒客户立即停止使用并远离，在确保安全的情况下切断电源，必要时拨打火警或急救等专业电话"
+        },
+        {
+          "id": "C",
+          "text": "详细记录产品型号、购买时间、故障现象和使用环境，按流程上报质量或安全负责人"
+        },
+        {
+          "id": "D",
+          "text": "告知客户后续处理流程和联系方式，保持跟进，不随意判断事故原因或承诺赔偿"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。涉及电器冒烟等安全隐患，首要原则是保障人身安全，提醒客户停止使用、远离并在安全条件下断电，必要时求助专业救援；随后完整记录产品信息和故障现象，按流程上报，不擅自判断原因或承诺赔偿。A 项让客户继续通电观察、自行拆机，可能引发电击、火灾等严重后果，必须禁止。",
+      "tags": [
+        "客服专员",
+        "安全异常",
+        "上报流程"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客服专员参与服务改进时，下列做法恰当的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "汇总重复来电、高频问题、投诉原因和满意度数据，找出可改进环节，向主管提出具体建议"
+        },
+        {
+          "id": "B",
+          "text": "为提高满意度，回访时只联系满意客户，跳过不满意客户"
+        },
+        {
+          "id": "C",
+          "text": "把投诉记录删除或改为咨询，避免影响团队考核"
+        },
+        {
+          "id": "D",
+          "text": "参与更新常见问题口径和知识库，在权限范围内验证改进措施并跟踪效果"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。服务改进应以真实数据为依据，汇总重复来电、投诉和满意度信息，提出建议；同时参与知识库和口径更新，并跟踪改进效果。B 项只回访满意客户，数据被人为美化，无法发现真实问题；C 项删除或篡改投诉记录，既掩盖问题又违背记录真实性，属于严重违规。",
+      "tags": [
+        "客服专员",
+        "服务改进",
+        "数据分析"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "关于下列成语的含义与用法，说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“首当其冲”比喻最先受到攻击或遭遇灾难，不能理解为“首先应当做某事”。"
+        },
+        {
+          "id": "B",
+          "text": "“差强人意”表示大体上还能使人满意，而不是“不能令人满意”。"
+        },
+        {
+          "id": "C",
+          "text": "“不刊之论”指不能刊登的言论，形容言论没有价值。"
+        },
+        {
+          "id": "D",
+          "text": "“文不加点”形容人写文章粗心、标点使用不规范。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。“首当其冲”的“冲”指要冲、交通要道，比喻最先受到攻击或遭遇灾难，A 正确；“差强人意”的“差”意为稍微、大致，“强”意为振奋，表示大体上还能使人满意，B 正确。C 错误：“不刊之论”的“刊”指削除、修改，形容言论精当，不可改动或磨灭，并非不能刊登。D 错误：“文不加点”的“点”指涂改，形容写文章一气呵成、无需修改，不是指标点使用不规范。",
+      "tags": [
+        "成语",
+        "词义",
+        "易错成语"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-02",
+      "topic": "商品上架与详情页",
+      "prompt": "关于商品上架与详情页，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "商品标题应准确描述商品，不使用与商品无关的热门词或虚假承诺"
+        },
+        {
+          "id": "B",
+          "text": "详情页信息越夸张越能提高转化，可以适当隐瞒商品缺陷和使用限制"
+        },
+        {
+          "id": "C",
+          "text": "商品主图、详情页和参数信息应保持一致，避免消费者产生错误预期"
+        },
+        {
+          "id": "D",
+          "text": "上架前应核对类目属性、SKU 库存、价格与售后说明，减少信息错误和后续纠纷"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。商品标题应准确描述商品，不能用无关热门词或虚假承诺吸引点击，A 正确；主图、详情页和参数信息应保持一致，减少消费者的错误预期和售后纠纷，C 正确；上架前核对类目属性、SKU 库存、价格和售后说明，可以降低信息错误和履约风险，D 正确。B 错误：夸大信息、隐瞒商品缺陷和使用限制，容易误导消费者，导致退货、投诉和合规风险，短期转化提升不能弥补长期损失。",
+      "tags": [
+        "网店运营",
+        "商品上架",
+        "详情页",
+        "信息一致"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "关于定义判断，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "定义判断应先拆解定义中的主体、行为、条件、结果等关键要件，再与选项逐一比对。"
+        },
+        {
+          "id": "B",
+          "text": "只要选项中的事例与定义涉及同一领域，就可以判定其符合定义。"
+        },
+        {
+          "id": "C",
+          "text": "定义中出现“只有……才……”“必须”等限定词时，这些条件通常是定义的必要条件，不能遗漏。"
+        },
+        {
+          "id": "D",
+          "text": "选项若只符合定义的部分要件、不符合其他关键要件，应判为不符合定义。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 项，拆解关键要件并逐项比对是定义判断的基本方法；C 项，“只有……才……”“必须”等表述通常限定必要条件，比对时不能忽略；D 项，定义要求各关键要件同时满足，只符合部分要件不能判定符合定义。B 项错误：同一领域的事例不一定符合定义，例如同属“管理”领域的行为未必都构成“工作丰富化”，必须回到定义要件判断。",
+      "tags": [
+        "定义判断",
+        "方法",
+        "必要条件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "关于片段阅读与主旨概括，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "概括主旨时，应选择文段中出现次数最多的词语，出现频率最高的概念就是主旨。"
+        },
+        {
+          "id": "B",
+          "text": "判断主旨时，应关注转折、因果、对策等关联词，它们常提示作者强调的重点。"
+        },
+        {
+          "id": "C",
+          "text": "文段先提出一个问题、再给出解决对策时，主旨通常应落在对策上。"
+        },
+        {
+          "id": "D",
+          "text": "选项中的表述只要能在原文中找到个别词句对应，就可以判定为正确选项。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 项符合主旨概括的一般方法，转折、因果、对策类关联词常提示重点；C 项“提出问题—给出对策”的结构中，对策通常是作者强调的重点。A 项错误：高频词只是重要概念，不一定等于主旨，主旨要看作者的观点和写作目的；D 项错误：只对应个别词句可能是偷换概念、以偏概全或扩大范围，必须与文段整体意思一致。",
+      "tags": [
+        "主旨概括",
+        "方法",
+        "干扰项"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-04",
+      "topic": "客服与售后",
+      "prompt": "关于客服与售后，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "处理售后时，客服应尽量把责任推给物流或生产厂家，避免店铺承担任何责任"
+        },
+        {
+          "id": "B",
+          "text": "客服应熟悉商品信息、订单流程和售后规则，能够准确回答咨询并告知处理时限"
+        },
+        {
+          "id": "C",
+          "text": "面对消费者的投诉和差评，应先核实事实、耐心沟通、依法依规处理，不能以骚扰、威胁或诱导删除评价的方式应对"
+        },
+        {
+          "id": "D",
+          "text": "售后记录应完整保存，并定期汇总常见问题反馈给商品、仓储和运营环节，推动改进"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。客服熟悉商品信息、订单流程和售后规则，才能准确回答咨询并明确处理时限，B 正确；面对投诉和差评，应先核实事实、耐心沟通、依法依规处理，不能骚扰、威胁或诱导消费者删除评价，C 正确；完整保存售后记录并汇总常见问题反馈给商品、仓储和运营环节，有助于从源头减少问题，D 正确。A 错误：售后处理不应推诿责任，店铺作为销售方应积极受理并协调解决，属于物流或生产厂家责任的可再依约追偿，但不能以此为由拒绝消费者。",
+      "tags": [
+        "网店运营",
+        "客服",
+        "售后",
+        "服务闭环"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客户来电要求客服立即免除其全部服务费用，并额外赔偿其误工损失；客户称若不答应就一直不挂电话，还要向有关部门投诉。经查询，公司服务协议中并无相关免单和赔偿约定。请回答：（1）应如何回应和安抚客户？（至少四点，4 分）（2）在职责范围内可采取哪些处理方式？（至少三点，3 分）（3）哪些情形需要升级上报、升级时应准备哪些信息？（两类各至少写出一点，共至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①保持冷静和礼貌，先倾听客户诉求，表示理解其不满，不与客户争辩或使用刺激性语言；②待客户情绪缓和后，说明服务协议和相关处理规则，解释免单、赔偿需有依据并按流程核实；③明确告知自己可处理的范围和将采取的下一步措施，不直接说“办不到”，也不擅自承诺；④尊重客户提出投诉的权利，告知正式投诉渠道和受理方式；⑤记录客户诉求、沟通时间和答复内容，必要时请主管协助沟通。\n（2）①核对服务记录和协议约定，确认是否存在服务不达标或应承担责任的情形；②在权限内提供改进服务、重新处理、优先安排或按规则办理退费等方案；③将客户诉求和核实材料提交主管审批，申请合理范围内的补偿；④做好解释和回访，争取客户理解；⑤对无法满足的要求，说明依据并告知其他投诉或申诉渠道。\n（3）升级情形：①客户诉求超出客服权限，涉及免单、较大金额赔偿，或可能引发投诉升级、舆情；②客户反映产品或服务存在安全隐患、违法违规问题；③客户明确表示要向监管部门、媒体投诉，或现场已发生激烈冲突；④需要跨部门核实处理，或可能影响其他客户的共性问题。应准备的信息：①客户身份与联系方式（按权限）、订单或服务记录；②问题经过、核实情况和客户诉求；③已采取的措施、沟通记录及需要上级决策的事项。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问升级情形至少答出 1 点且准备信息至少答出 1 点，方可得 2 分；在两类均覆盖的基础上合计达到 3 点且合理，得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查客服专员面对超出协议和权限的诉求时，如何做到既不擅自承诺、又不简单拒绝，并正确识别升级情形。处理时要区分情绪安抚、事实核实、权限内处理和向上请示，尊重客户投诉权利，同时用协议和流程守住边界。常见错误是怕投诉而当场答应免单赔偿，或与客户争辩“协议没写所以不管”，前者造成损失，后者激化矛盾。第（3）问须同时覆盖升级情形与准备信息两类，只答一类不能得满分。",
+      "tags": [
+        "客服专员",
+        "异常诉求",
+        "升级上报"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "客服中心交接班时，下一班客服专员发现：上一班有 3 张未结工单未注明处理进度，其中一张是客户二次来电、一张涉及退款、一张需技术部门回复；另有 2 条客户回访任务未交接。请回答：（1）交接班应重点交接哪些内容？（至少四点，4 分）（2）接班后应如何处置这些未结工单和回访任务？（至少三点，3 分）（3）应如何改进交接班管理？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①当班已受理但未办结的工单，包括工单编号、客户诉求、处理进度、责任人和下一步安排；②重点或紧急事项，如客户二次来电、投诉升级、涉及退款或安全问题的工单；③需其他部门回复或协同的事项及预计回复时间；④客户回访、预约和承诺回电等时间敏感任务；⑤系统、设备、账号和常用资料等运行情况；⑥重要通知、服务口径变化及临时安排。\n（2）①先核对待办事项清单，逐条确认工单状态和客户最新诉求，紧急、二次来电或退款类事项优先处理；②对未注明进度的工单，向上一班或相关同事核实，联系客户说明当前进展和下一步安排，避免客户重复描述；③对应由技术部门回复的事项，确认是否已转办并跟进回复时间；④按时完成回访任务，无法立即完成的说明原因并重新安排；⑤处理后在工单中更新进展和结果，必要时向主管报告。\n（3）①制定统一的交接班表和必交事项清单，明确未结工单、投诉、回访、系统异常等必须逐项交接；②交接双方逐项核对并签字或系统确认，重要事项当面说明；③对交班时的紧急事项设置优先顺序和处理时限；④主管定期抽查交接记录和未结工单，对漏交接、记录不清等情况分析原因并改进；⑤通过系统设置待办提醒和工单状态必填项，减少对口头交接的依赖。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查客服交接班中的信息完整性和未结事项处置。交接班不是简单“说一声”，而要交接未结工单的进度、责任人和下一步安排，尤其关注二次来电、退款、跨部门回复和回访等时效敏感事项。常见错误是只交接新来电、不交接未结工单，或接班后不核实就重新建单，导致客户重复描述、工单重复和遗漏。",
+      "tags": [
+        "客服专员",
+        "交接班",
+        "未结工单"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-service-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-service",
+      "topic": "岗位专项",
+      "prompt": "某客服中心近一个月出现以下情况：重复来电增加；客户反映同一个问题每次都要重新描述；部分投诉被记录为咨询；夜间留言工单次日才处理；客户满意度有所下降，但缺少具体原因分析。请回答：（1）分析上述问题可能的原因（至少三点，3 分）（2）提出改进措施（至少四点，4 分）（3）如何验证改进效果？（至少三点，3 分）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①工单记录不完整或未关联历史工单，客户再次来电时无法快速了解前情，导致重复描述和重复来电；②工单分类标准不清晰，客服对投诉与咨询的界定不一致，或为规避考核将投诉记为咨询；③夜间留言工单缺少值班安排、分派规则和时限要求，导致次日才处理；④满意度调查和投诉原因分析缺失，无法定位服务短板；⑤知识库或常见问题口径不完善，客服现场答复能力不足。\n（2）①统一工单记录模板，必填客户信息、问题描述、处理措施和结果，并关联历史工单，客户再次来电时先查看记录；②明确工单分类标准和质检规则，定期抽查分类准确性，纠正将投诉记为咨询的做法；③建立夜间留言工单的值班或次日优先处理机制，明确响应和办结时限，设置超时提醒；④每月分析重复来电、投诉和不满意回访的原因，形成问题清单并反馈相关部门；⑤完善知识库和培训，提高一次解决能力；⑥优化排班，保障高峰和夜间的服务覆盖。答出四点即可。\n（3）①重复来电率及重复来电原因分布；②客户重复描述率或历史工单关联率、一次解决率；③工单分类准确率、投诉漏记率（质检抽查）；④夜间留言工单首次响应时长、按时办结率；⑤回访满意率和满意度调查结果；⑥不满意问题的闭环率。应设定统计周期和目标值，持续对比跟踪。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查客服专员从重复来电、重复描述、分类失真、夜间响应慢和满意度下降等现象中分析原因、提出改进并设计验证指标的能力。这些问题往往源于工单未关联、分类标准不清、夜间流程缺失和数据分析不足，改进要落到记录模板、分类质检、时限提醒和复盘机制。常见错误是把原因归为“客户记性差”，或只提“加强培训”而没有具体流程和数据指标。",
+      "tags": [
+        "客服专员",
+        "服务改进",
+        "质量分析"
+      ],
+      "source": "原创",
+      "jobId": "job-career-service"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "阅读下面的短文，完成后面的任务。\n小张刚入职时对业务流程不熟悉，遇到问题总是不耻下问，主动向部门里的业务骨干请教。一次，他负责整理的数据出现遗漏，他没有文过饰非，而是主动向主管说明情况并及时补正。此后，他坚持每天复盘，业务能力迅速提高。年底，他被评为优秀新人，大家都说他获此殊荣是咎由自取。\n(1) 短文中“不耻下问”和“咎由自取”使用不当，请分别说明理由，并各给出一个恰当的成语替换。\n(2) 解释“文过饰非”的意思，并结合短文说说这个成语用在这里是否恰当。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1)“不耻下问”指不把向地位、学问比自己低的人请教当作可耻的事，强调请教对象应是不如自己的人。短文中向“业务骨干”请教，对方经验比自己丰富，属于向强者、前辈学习，对象不合，可改为“虚心请教”“勤学好问”等。“咎由自取”指罪过、灾祸是自己招来的，含贬义，只能用于不好的结果；短文用于小张获得“优秀新人”荣誉，褒贬色彩和适用对象都不合，可改为“实至名归”“名副其实”等。\n(2)“文过饰非”指用漂亮的言词掩饰自己的过失和错误。短文中用“没有文过饰非”描述小张没有掩盖数据遗漏，而是主动说明并补正，使用恰当。\n评分要点：第(1)问答出“不耻下问”对象不合、应指向自己请教的人，得 2 分，给出恰当替换得 1 分；答出“咎由自取”含贬义、只用于坏结果，得 2 分，给出恰当替换得 1 分。第(2)问答出“文过饰非”的含义得 2 分，判断使用恰当并结合语境说明得 1 分。意思相近即可。",
+      "explanation": "本题综合考查成语的对象、感情色彩与语境搭配。“不耻下问”的关键在“下”，指向地位、学问不如自己的人请教；“咎由自取”的关键在“咎”，指坏结果由自己造成，不能用于褒扬获奖。判断成语是否恰当，既要看词义，也要看适用对象和褒贬色彩。",
+      "tags": [
+        "成语",
+        "适用对象",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-04",
+      "topic": "客服与售后",
+      "prompt": "消费者小陈在某网店购买了一双运动鞋，收货 5 天后反映鞋底开胶，要求退货退款。客服小周查询订单和物流后确认情况属实。该订单已超过店铺规定的 3 天无理由退货申请期，且小陈已剪掉吊牌。请回答：（1）小周应如何判断和处理这起售后；（2）处理过程中应注意哪些沟通要点；（3）如果小陈提出额外赔偿 300 元，超出小周的权限，小周应如何应对。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）判断：鞋底开胶属于商品质量问题或与描述不符，不同于消费者主观原因的无理由退货；不能仅以超过 3 天无理由退货期或吊牌已剪为由拒绝处理。小周应先向小陈致歉，核实订单、商品照片或视频等凭证，确认问题后按店铺质量售后规则和平台规则，给出退货退款、换货或维修、补偿等合理方案，并说明处理时限和运费承担方式；同时记录问题并反馈给商品或品控环节。（2）沟通要点：先倾听、复述问题并表示理解，安抚消费者情绪；如实说明核实情况和可提供的处理方案，不作无法兑现的承诺；语气礼貌、耐心，避免推诿、争辩或指责消费者；明确告知处理步骤、时限和后续联系方式；全程保留订单、聊天和凭证记录。（3）超出权限的赔偿：不应当场拒绝或与消费者争吵，也不要擅自承诺赔偿；应记录消费者诉求，说明自身权限范围，按规定上报售后主管或负责人审批；向消费者说明预计答复时间，留下联系方式，审批结果出来后及时回复并跟进落实。评分要点：第（1）问答出“属于质量问题，不能仅以无理由退货期或吊牌已剪拒绝”得 2 分，答出核实凭证并给出退货、换货或补偿等合理方案得 2 分，共 4 分；第（2）问答出三点沟通要点得 3 分；第（3）问答出“记录诉求、说明权限、上报审批、告知时限、跟进反馈”等要点得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查售后处理中的问题判断、沟通和权限意识。鞋底开胶属于商品质量问题，不能简单套用“超过无理由退货期”“已剪吊牌”等理由拒绝，而应按质量售后规则核实凭证并给出退换货、补偿等方案；沟通中要先倾听致歉、如实说明、明确时限，避免推诿；遇到超出权限的赔偿诉求，应记录、说明权限、上报审批并告知答复时间，而不是擅自承诺或生硬拒绝。常见错误是把“无理由退货期”与“质量问题售后”混为一谈，或为尽快平息投诉而越权承诺赔偿。",
+      "tags": [
+        "网店运营",
+        "客服",
+        "售后",
+        "权限管理"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某公司新员工入职培训上，负责人强调：“我们鼓励员工提出问题，但更看重带着方案来讨论；允许试错，但出了问题要第一时间如实报告，不隐瞒、不推诿。”\n请结合职业素养与企业文化的有关知识，谈谈你对这段话的理解，并说明在日常工作中应如何做到。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 理解：这段话强调主动思考和责任担当。“带着方案来讨论”要求员工发现问题时先调查、分析，提出可行的解决思路，而不是把问题原样上交；“允许试错”体现企业鼓励尝试、包容失误的文化；“出了问题第一时间如实报告、不隐瞒、不推诿”强调诚信、责任意识和及时纠错，避免小问题演变成大损失。\n(2) 日常做法：①发现问题先了解情况、收集数据，带着至少一个可行方案向负责人汇报；②对经手的工作负责，出现失误时不隐瞒、不推诿，第一时间报告并说明影响范围；③主动参与补救，配合团队查明原因、制定纠正和预防措施，做好复盘；④在制度框架内大胆尝试新方法，同时提前评估风险，重要事项按规定请示；⑤尊重同事，对事不对人，营造开放沟通、允许试错、重视改进的团队氛围。\n评分要点：能分别解读“带着方案来讨论”“允许试错”“如实报告、不隐瞒不推诿”三层含义，得 6 分（每层 2 分）；能结合日常岗位提出至少三条具体可做的行动，得 3 分；语言有条理、价值导向积极得 1 分。意思相近即可，鼓励多角度作答。",
+      "explanation": "本题考查职业素养与企业文化的理解与运用。作答时要先准确解读材料中的价值导向，再落到具体岗位行为。可从主动思考、责任担当、诚信报告、容错与复盘等角度展开，既要有观点，也要有可操作的做法，避免只喊口号。",
+      "tags": [
+        "职业素养",
+        "企业文化",
+        "责任意识",
+        "诚信"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-career-service-07",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-career-service-08",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-career-service-09",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-career-service-10",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-career-service-11",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-career-service-12",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-ecom-ops-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-career-lang-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-ecom-ops-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-career-lang-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-ecom-ops-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-ecom-ops-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-career-service-16",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-career-service-17",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-career-service-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-career-lang-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-ecom-ops-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-career-logic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-career-lang-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-ecom-ops-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-career-service-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①保持冷静和礼貌，先倾听客户诉求，表示理解其不满，不与客户争辩或使用刺激性语言；②待客户情绪缓和后，说明服务协议和相关处理规则，解释免单、赔偿需有依据并按流程核实；③明确告知自己可处理的范围和将采取的下一步措施，不直接说“办不到”，也不擅自承诺；④尊重客户提出投诉的权利，告知正式投诉渠道和受理方式；⑤记录客户诉求、沟通时间和答复内容，必要时请主管协助沟通。\n（2）①核对服务记录和协议约定，确认是否存在服务不达标或应承担责任的情形；②在权限内提供改进服务、重新处理、优先安排或按规则办理退费等方案；③将客户诉求和核实材料提交主管审批，申请合理范围内的补偿；④做好解释和回访，争取客户理解；⑤对无法满足的要求，说明依据并告知其他投诉或申诉渠道。\n（3）升级情形：①客户诉求超出客服权限，涉及免单、较大金额赔偿，或可能引发投诉升级、舆情；②客户反映产品或服务存在安全隐患、违法违规问题；③客户明确表示要向监管部门、媒体投诉，或现场已发生激烈冲突；④需要跨部门核实处理，或可能影响其他客户的共性问题。应准备的信息：①客户身份与联系方式（按权限）、订单或服务记录；②问题经过、核实情况和客户诉求；③已采取的措施、沟通记录及需要上级决策的事项。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问升级情形至少答出 1 点且准备信息至少答出 1 点，方可得 2 分；在两类均覆盖的基础上合计达到 3 点且合理，得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-career-service-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①当班已受理但未办结的工单，包括工单编号、客户诉求、处理进度、责任人和下一步安排；②重点或紧急事项，如客户二次来电、投诉升级、涉及退款或安全问题的工单；③需其他部门回复或协同的事项及预计回复时间；④客户回访、预约和承诺回电等时间敏感任务；⑤系统、设备、账号和常用资料等运行情况；⑥重要通知、服务口径变化及临时安排。\n（2）①先核对待办事项清单，逐条确认工单状态和客户最新诉求，紧急、二次来电或退款类事项优先处理；②对未注明进度的工单，向上一班或相关同事核实，联系客户说明当前进展和下一步安排，避免客户重复描述；③对应由技术部门回复的事项，确认是否已转办并跟进回复时间；④按时完成回访任务，无法立即完成的说明原因并重新安排；⑤处理后在工单中更新进展和结果，必要时向主管报告。\n（3）①制定统一的交接班表和必交事项清单，明确未结工单、投诉、回访、系统异常等必须逐项交接；②交接双方逐项核对并签字或系统确认，重要事项当面说明；③对交班时的紧急事项设置优先顺序和处理时限；④主管定期抽查交接记录和未结工单，对漏交接、记录不清等情况分析原因并改进；⑤通过系统设置待办提醒和工单状态必填项，减少对口头交接的依赖。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-career-service-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①工单记录不完整或未关联历史工单，客户再次来电时无法快速了解前情，导致重复描述和重复来电；②工单分类标准不清晰，客服对投诉与咨询的界定不一致，或为规避考核将投诉记为咨询；③夜间留言工单缺少值班安排、分派规则和时限要求，导致次日才处理；④满意度调查和投诉原因分析缺失，无法定位服务短板；⑤知识库或常见问题口径不完善，客服现场答复能力不足。\n（2）①统一工单记录模板，必填客户信息、问题描述、处理措施和结果，并关联历史工单，客户再次来电时先查看记录；②明确工单分类标准和质检规则，定期抽查分类准确性，纠正将投诉记为咨询的做法；③建立夜间留言工单的值班或次日优先处理机制，明确响应和办结时限，设置超时提醒；④每月分析重复来电、投诉和不满意回访的原因，形成问题清单并反馈相关部门；⑤完善知识库和培训，提高一次解决能力；⑥优化排班，保障高峰和夜间的服务覆盖。答出四点即可。\n（3）①重复来电率及重复来电原因分布；②客户重复描述率或历史工单关联率、一次解决率；③工单分类准确率、投诉漏记率（质检抽查）；④夜间留言工单首次响应时长、按时办结率；⑤回访满意率和满意度调查结果；⑥不满意问题的闭环率。应设定统计周期和目标值，持续对比跟踪。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-career-lang-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1)“不耻下问”指不把向地位、学问比自己低的人请教当作可耻的事，强调请教对象应是不如自己的人。短文中向“业务骨干”请教，对方经验比自己丰富，属于向强者、前辈学习，对象不合，可改为“虚心请教”“勤学好问”等。“咎由自取”指罪过、灾祸是自己招来的，含贬义，只能用于不好的结果；短文用于小张获得“优秀新人”荣誉，褒贬色彩和适用对象都不合，可改为“实至名归”“名副其实”等。\n(2)“文过饰非”指用漂亮的言词掩饰自己的过失和错误。短文中用“没有文过饰非”描述小张没有掩盖数据遗漏，而是主动说明并补正，使用恰当。\n评分要点：第(1)问答出“不耻下问”对象不合、应指向自己请教的人，得 2 分，给出恰当替换得 1 分；答出“咎由自取”含贬义、只用于坏结果，得 2 分，给出恰当替换得 1 分。第(2)问答出“文过饰非”的含义得 2 分，判断使用恰当并结合语境说明得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-ecom-ops-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）判断：鞋底开胶属于商品质量问题或与描述不符，不同于消费者主观原因的无理由退货；不能仅以超过 3 天无理由退货期或吊牌已剪为由拒绝处理。小周应先向小陈致歉，核实订单、商品照片或视频等凭证，确认问题后按店铺质量售后规则和平台规则，给出退货退款、换货或维修、补偿等合理方案，并说明处理时限和运费承担方式；同时记录问题并反馈给商品或品控环节。（2）沟通要点：先倾听、复述问题并表示理解，安抚消费者情绪；如实说明核实情况和可提供的处理方案，不作无法兑现的承诺；语气礼貌、耐心，避免推诿、争辩或指责消费者；明确告知处理步骤、时限和后续联系方式；全程保留订单、聊天和凭证记录。（3）超出权限的赔偿：不应当场拒绝或与消费者争吵，也不要擅自承诺赔偿；应记录消费者诉求，说明自身权限范围，按规定上报售后主管或负责人审批；向消费者说明预计答复时间，留下联系方式，审批结果出来后及时回复并跟进落实。评分要点：第（1）问答出“属于质量问题，不能仅以无理由退货期或吊牌已剪拒绝”得 2 分，答出核实凭证并给出退货、换货或补偿等合理方案得 2 分，共 4 分；第（2）问答出三点沟通要点得 3 分；第（3）问答出“记录诉求、说明权限、上报审批、告知时限、跟进反馈”等要点得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-career-logic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 理解：这段话强调主动思考和责任担当。“带着方案来讨论”要求员工发现问题时先调查、分析，提出可行的解决思路，而不是把问题原样上交；“允许试错”体现企业鼓励尝试、包容失误的文化；“出了问题第一时间如实报告、不隐瞒、不推诿”强调诚信、责任意识和及时纠错，避免小问题演变成大损失。\n(2) 日常做法：①发现问题先了解情况、收集数据，带着至少一个可行方案向负责人汇报；②对经手的工作负责，出现失误时不隐瞒、不推诿，第一时间报告并说明影响范围；③主动参与补救，配合团队查明原因、制定纠正和预防措施，做好复盘；④在制度框架内大胆尝试新方法，同时提前评估风险，重要事项按规定请示；⑤尊重同事，对事不对人，营造开放沟通、允许试错、重视改进的团队氛围。\n评分要点：能分别解读“带着方案来讨论”“允许试错”“如实报告、不隐瞒不推诿”三层含义，得 6 分（每层 2 分）；能结合日常岗位提出至少三条具体可做的行动，得 3 分；语言有条理、价值导向积极得 1 分。意思相近即可，鼓励多角度作答。"
+    }
+  ]
+}

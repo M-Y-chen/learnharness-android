@@ -1,0 +1,2083 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-soft-pydata-a",
+  "title": "Python数据开发工程师岗位笔试模拟卷（A卷）",
+  "jobId": "job-soft-pydata",
+  "jobTitle": "Python数据开发工程师",
+  "familyId": "fam-software",
+  "familyTitle": "互联网与软件",
+  "directionId": "soft",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-pydata-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "数据开发工程师每天把业务库中的订单数据抽取出来，经过格式转换和清洗后加载到分析库中，供报表使用。这一过程通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "CRUD"
+        },
+        {
+          "id": "B",
+          "text": "ACID"
+        },
+        {
+          "id": "C",
+          "text": "RPC"
+        },
+        {
+          "id": "D",
+          "text": "ETL"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。ETL 指抽取（Extract）、转换（Transform）、加载（Load），正是把业务数据抽取、清洗转换后加载到分析库的常见数据集成过程。A 的 CRUD 指增删改查基本操作；B 的 ACID 是事务的原子性、一致性、隔离性、持久性；C 的 RPC 指远程过程调用，均不是数据抽取转换加载的缩写。",
+      "tags": [
+        "Python数据开发",
+        "ETL",
+        "数据集成"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-pydata-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "财务部门每天上传一份 CSV 格式的销售对账单，文件使用 GBK 编码保存。数据开发用 Pandas 读取该文件时，为正确解析中文，应在 `pd.read_csv()` 中指定的参数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`encoding='gbk'`"
+        },
+        {
+          "id": "B",
+          "text": "`index_col=0`"
+        },
+        {
+          "id": "C",
+          "text": "`sep='\\t'`"
+        },
+        {
+          "id": "D",
+          "text": "`header=None`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。文件以 GBK 编码保存，读取时用 `encoding='gbk'` 指定字符编码，才能正确解析中文。B 的 `index_col=0` 是把第 0 列作为行索引；C 的 `sep='\\t'` 是把分隔符设为制表符，而该文件是逗号分隔的 CSV；D 的 `header=None` 表示文件没有表头，与中文乱码问题无关。",
+      "tags": [
+        "Python数据开发",
+        "Pandas",
+        "read_csv",
+        "编码"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-pydata-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "数据开发在清洗订单明细时，发现同一笔订单出现两条完全相同的记录，直接汇总会导致成交金额被重复计算。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "删除整张订单表后重新采集"
+        },
+        {
+          "id": "B",
+          "text": "先确认重复原因，按业务主键或整行去重，保留业务上有效的一条，并记录处理规则"
+        },
+        {
+          "id": "C",
+          "text": "把两条记录的金额相加后保留一条"
+        },
+        {
+          "id": "D",
+          "text": "忽略重复记录，按原数据直接汇总上报"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。发现重复后应先确认是采集重跑、多次同步还是业务本身所致，再按业务主键或整行去重，保留业务上有效的一条，并记录处理规则以便追溯。A 删除整张表重新采集代价大且可能再次出现同样问题；C 把金额相加会放大错误；D 直接汇总会重复计算成交金额，导致报表失真。",
+      "tags": [
+        "Python数据开发",
+        "数据清洗",
+        "去重",
+        "口径"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-pydata-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "某平台 2026 年 6 月完成支付的订单金额合计为 1200 万元，完成支付的订单数为 4 万单。按“客单价 = 支付金额合计 ÷ 支付订单数”计算，该月客单价为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 元"
+        },
+        {
+          "id": "B",
+          "text": "48 元"
+        },
+        {
+          "id": "C",
+          "text": "300 元"
+        },
+        {
+          "id": "D",
+          "text": "3000 元"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。1200 万元 = 1200 × 10000 元，4 万单 = 4 × 10000 单，客单价 = 1200 万 ÷ 4 万 = 300 元。A 的 30 元、B 的 48 元、D 的 3000 元均与正确的单位换算和除法结果不符，属于计算或小数点位置错误。",
+      "tags": [
+        "Python数据开发",
+        "业务指标",
+        "客单价",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-pydata-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "运营经理想在一个图表中直观看出本月各获客渠道（共 5 个渠道）的订单量占比。下列图表类型中最合适的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "折线图"
+        },
+        {
+          "id": "B",
+          "text": "散点图"
+        },
+        {
+          "id": "C",
+          "text": "箱线图"
+        },
+        {
+          "id": "D",
+          "text": "饼图（或环形图）"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。饼图或环形图用于展示各部分在整体中所占的比例，渠道数量不多（5 个）时能直观看出各渠道订单量占比。A 的折线图适合展示随时间变化的趋势；B 的散点图用于观察两个变量之间的关系或分布；C 的箱线图用于展示数据分布、中位数和异常值，均不适合直接表达占比构成。",
+      "tags": [
+        "Python数据开发",
+        "数据可视化",
+        "图表选择",
+        "占比"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-pydata-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "运营部门要统计“月活跃用户数”，财务部门也要用这个指标，但双方对“活跃”的判定（是否包含仅浏览未下单用户、是否按自然月）理解不一致。数据开发在开发报表前最应先做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "组织业务方统一指标定义与统计口径，形成书面口径说明，再据此设计和开发"
+        },
+        {
+          "id": "B",
+          "text": "先按自己的理解开发，等报表上线后再看业务方是否提出异议"
+        },
+        {
+          "id": "C",
+          "text": "给两个部门各开发一套不同口径的报表，不做说明"
+        },
+        {
+          "id": "D",
+          "text": "直接使用数据库中的用户表总行数作为月活跃用户数"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。指标口径不一致是数据报表争议的主要来源，开发前应先组织业务方明确“活跃”的定义、统计范围和时间规则，形成书面口径后再设计和计算。B 先开发后确认，容易返工并让业务方不信任数据；C 各做一套却不说明，会加剧口径混乱；D 用用户表总行数冒充月活跃用户，既没有“月”也没有“活跃”的判定，明显错误。",
+      "tags": [
+        "Python数据开发",
+        "指标口径",
+        "需求确认",
+        "报表"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "prompt": "在 Python 中执行 `x = input('请输入：')` 后，变量 `x` 的数据类型是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "字符串（str）"
+        },
+        {
+          "id": "B",
+          "text": "整数（int）"
+        },
+        {
+          "id": "C",
+          "text": "浮点数（float）"
+        },
+        {
+          "id": "D",
+          "text": "布尔值（bool）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。Python 的 `input()` 函数把用户输入的内容按字符串返回，即使用户输入的是数字，得到的也是字符串（str），需要参与数值计算时通常要用 `int()` 或 `float()` 转换。B、C、D 都是数值或布尔类型，不是 `input()` 的默认返回类型。",
+      "tags": [
+        "Python",
+        "input",
+        "数据类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "在 Python 中，以“键—值”对形式保存数据、并可通过键查找对应值的内置数据结构是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "字典（dict）"
+        },
+        {
+          "id": "B",
+          "text": "列表（list）"
+        },
+        {
+          "id": "C",
+          "text": "元组（tuple）"
+        },
+        {
+          "id": "D",
+          "text": "集合（set）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。字典由键值对组成，通过唯一的键可以查找对应的值，键不能重复。B 的列表是按位置索引的有序序列，元素可以修改和增删；C 的元组是有序但不可变的序列，不能按键查找值；D 的集合用于保存不重复的元素，元素无序，也不采用键值对形式。",
+      "tags": [
+        "Python",
+        "数据结构",
+        "字典"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-01",
+      "topic": "数据库与数据仓库基础",
+      "prompt": "在关系数据库中，`orders` 表的 `order_id` 用于唯一标识每一行订单记录，且不允许为空、不允许重复。实现这一作用的约束是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主键约束（PRIMARY KEY）"
+        },
+        {
+          "id": "B",
+          "text": "外键约束（FOREIGN KEY）"
+        },
+        {
+          "id": "C",
+          "text": "检查约束（CHECK）"
+        },
+        {
+          "id": "D",
+          "text": "默认值约束（DEFAULT）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。主键用于唯一标识表中的每一行记录，其值不能为 NULL，也不能重复，正好满足题干要求。B 的外键用于建立表与表之间的引用关系并维护参照完整性；C 的检查约束用于限定列值满足某个条件，如取值范围；D 的默认值约束用于在插入时未指定值的情况下自动填入默认值，三者都不能保证唯一标识。",
+      "tags": [
+        "SQL",
+        "数据库",
+        "主键"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "prompt": "某程序用 Python 计算 10 除以 3 的余数，表达式 `10 % 3` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`"
+        },
+        {
+          "id": "B",
+          "text": "`3`"
+        },
+        {
+          "id": "C",
+          "text": "`1`"
+        },
+        {
+          "id": "D",
+          "text": "`1.0`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`%` 是取余运算符，10 除以 3 的商为 3、余数为 1，且两个整数取余的结果仍是整数，所以 `10 % 3` 的值为 1。A 误把余数当作 0；B 把商 3 当成了余数；D 忽略了整数取余的结果应为整数，误写成浮点数 `1.0`。",
+      "tags": [
+        "Python",
+        "运算符",
+        "取余"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-02",
+      "topic": "NumPy数组与向量化计算",
+      "prompt": "在 NumPy 中执行 `a = np.array([1, 2, 3, 4])` 后，`a.shape` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`(1, 4)`"
+        },
+        {
+          "id": "B",
+          "text": "`[4]`"
+        },
+        {
+          "id": "C",
+          "text": "`(4,)`"
+        },
+        {
+          "id": "D",
+          "text": "`4`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`np.array([1, 2, 3, 4])` 创建的是一维数组，长度为 4，`shape` 以元组形式返回各维度的长度，因此是 `(4,)`。A 是二维数组（1 行 4 列）的形状，多写了一个维度；B 使用了列表而不是元组，不是 `shape` 的返回形式；D 只给出了元素个数，缺少表示维度的元组结构，元素个数应由 `a.size` 得到。",
+      "tags": [
+        "NumPy",
+        "数组",
+        "shape"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-02",
+      "topic": "SQL查询与条件过滤",
+      "prompt": "在标准 SQL 中，要查询 `orders` 表中 `amount` 大于或等于 100 且小于 200 的订单，下列 `WHERE` 条件写法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE amount > 100 AND amount < 200`"
+        },
+        {
+          "id": "B",
+          "text": "`WHERE amount >= 100 OR amount <= 200`"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE amount >= 100 AND amount < 200`"
+        },
+        {
+          "id": "D",
+          "text": "`WHERE amount BETWEEN 100 AND 200`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。题干要求金额大于或等于 100（含 100）且小于 200（不含 200），应写成 `amount >= 100 AND amount < 200`。A 的 `> 100` 会漏掉金额恰好为 100 的订单；B 使用 `OR`，只要满足任一条件就会返回，范围被大大放宽；D 的 `BETWEEN` 在标准 SQL 中包含两端，即等价于 `amount >= 100 AND amount <= 200`，会多出金额恰好为 200 的订单。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "BETWEEN",
+        "条件过滤"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`total = 0`\n`for i in range(1, 5):`\n`    total += i`\n`print(total)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`6`"
+        },
+        {
+          "id": "B",
+          "text": "`10`"
+        },
+        {
+          "id": "C",
+          "text": "`15`"
+        },
+        {
+          "id": "D",
+          "text": "`4`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`range(1, 5)` 生成的整数是 1、2、3、4（不包含上界 5），循环中依次累加：0+1=1、1+2=3、3+3=6、6+4=10，所以 `print(total)` 输出 10。A 误把范围当成 1 到 3，得到 1+2+3=6；C 误以为包含 5，得到 1+2+3+4+5=15；D 把循环次数 4 直接当成了累加结果。",
+      "tags": [
+        "Python",
+        "for循环",
+        "range",
+        "累加"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "某分析任务需要把 `orders.csv` 读入 Pandas 的 DataFrame，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.to_csv()`"
+        },
+        {
+          "id": "B",
+          "text": "`pd.read_csv()`"
+        },
+        {
+          "id": "C",
+          "text": "`pd.read_json()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.describe()`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`pd.read_csv()` 是 Pandas 读取逗号分隔文本文件并返回 DataFrame 的常用函数。A 的 `to_csv()` 用于把已有数据写出为 CSV 文件，方向相反；C 的 `read_json()` 用于读取 JSON 格式数据，不是读取 CSV；D 的 `describe()` 用于对数值列做描述性统计，不能读入文件。",
+      "tags": [
+        "Pandas",
+        "read_csv",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "prompt": "在标准 SQL 的 `SELECT` 查询中，要对“分组后的结果”按聚合值进行筛选，应使用的子句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE`"
+        },
+        {
+          "id": "B",
+          "text": "`HAVING`"
+        },
+        {
+          "id": "C",
+          "text": "`ORDER BY`"
+        },
+        {
+          "id": "D",
+          "text": "`GROUP BY`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`HAVING` 用于对 `GROUP BY` 分组后的各组进行筛选，条件中可以使用 `SUM()`、`COUNT()` 等聚合函数。A 的 `WHERE` 在分组之前对原始行进行筛选，不能直接筛选聚合结果；C 的 `ORDER BY` 用于对最终结果排序；D 的 `GROUP BY` 用于指定分组列，本身不负责按聚合值筛选。",
+      "tags": [
+        "SQL",
+        "HAVING",
+        "GROUP BY",
+        "聚合"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-prog-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "某程序需要保存一组创建后不允许修改的配置项序列，下列 Python 数据类型中最适合的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表（list）"
+        },
+        {
+          "id": "B",
+          "text": "字典（dict）"
+        },
+        {
+          "id": "C",
+          "text": "集合（set）"
+        },
+        {
+          "id": "D",
+          "text": "元组（tuple）"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。元组是不可变序列，创建后不能增删或替换其中的元素，适合保存不希望被修改的固定配置项。A 列表是可变序列，可随时增删改元素；B 字典保存键值对映射，且本身可变；C 集合保存不重复元素、无序，也支持增删，都不符合“不可变序列”的要求。",
+      "tags": [
+        "Python",
+        "元组",
+        "列表",
+        "数据类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "在 Pandas 中，要按 `city` 列把销售数据分组并计算每组的销售额均值，下列写法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.groupby('amount')['city'].mean()`"
+        },
+        {
+          "id": "B",
+          "text": "`df.groupby('city')['amount'].sum()`"
+        },
+        {
+          "id": "C",
+          "text": "`df.groupby('city')['amount'].count()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.groupby('city')['amount'].mean()`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`groupby('city')` 按城市分组，`['amount']` 选出要聚合的销售额列，`.mean()` 计算每组的均值，写法完整正确。A 把分组键和聚合列弄反了，按金额分组去求城市的均值没有业务意义且通常无法计算；B 虽然按城市分组正确，但 `sum()` 求的是合计而不是均值；C 的 `count()` 统计的是每组非空记录数，也不是均值。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "均值"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-sql-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-04",
+      "topic": "多表连接与子查询",
+      "prompt": "在标准 SQL 中执行 `LEFT JOIN` 时，如果左表的某一行在右表中没有匹配记录，那么结果中该行对应的右表列为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`"
+        },
+        {
+          "id": "B",
+          "text": "空字符串 `''`"
+        },
+        {
+          "id": "C",
+          "text": "该列在表结构中定义的默认值"
+        },
+        {
+          "id": "D",
+          "text": "`NULL`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`LEFT JOIN` 会保留左表的全部行；左表某一行在右表中找不到匹配记录时，结果中该行来自右表的各列用 `NULL` 填充，表示没有对应的右表数据。A 的 0 是数值，B 的空字符串是具体的字符串值，都不能表示“没有匹配”；C 的默认值只在插入数据时未指定该列值的情况下生效，外连接补位统一使用 NULL。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "NULL",
+        "外连接"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "关于业务数据的清洗，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "缺失值一律删除整行，不必考虑业务含义和缺失比例"
+        },
+        {
+          "id": "B",
+          "text": "清洗前应先明确字段含义、取值范围和业务规则，并保留清洗规则与处理记录"
+        },
+        {
+          "id": "C",
+          "text": "对重复数据可按业务主键去重，并注意保留最新或业务上有效的一条"
+        },
+        {
+          "id": "D",
+          "text": "对异常值要先核查来源（如录入错误、退货、刷单等），不能为让报表好看而直接剔除"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 正确：清洗前明确字段含义、取值范围和业务规则，并保留规则与记录，才能保证结果可解释、可追溯。C 正确：重复数据可按业务主键去重，并根据业务保留最新或有效的一条。D 正确：异常值可能对应退货、录入错误等真实情况，要核查来源后处理，不能为美化报表随意剔除。A 错误：缺失值处理要结合业务含义和缺失比例，有的需填补、有的需单独标记或核查采集环节，一律删除整行可能造成样本偏差和数据丢失。",
+      "tags": [
+        "Python数据开发",
+        "数据清洗",
+        "缺失值",
+        "异常值",
+        "去重"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "关于业务指标口径的管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "指标定义应在开发前与业务方确认，并形成书面口径说明（含统计范围、时间范围、排除规则等）"
+        },
+        {
+          "id": "B",
+          "text": "不同部门对同一指标可以各自使用不同算法，报表上不必注明，只要数据能对上即可"
+        },
+        {
+          "id": "C",
+          "text": "只要 SQL 查询结果一致，指标口径就不重要"
+        },
+        {
+          "id": "D",
+          "text": "当业务规则变化导致口径调整时，应评估对历史数据的影响，并在报表中说明调整情况"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 正确：开发前与业务方确认指标定义，并形成包含统计范围、时间范围、排除规则的书面口径，是避免争议的基础。D 正确：业务规则变化会影响历史数据可比性，应评估影响并在报表中说明口径调整。B 错误：同一指标不同算法又不注明，会造成数据“打架”和误读；C 错误：SQL 结果一致不等于口径正确，口径不清晰时结果也可能没有业务意义。",
+      "tags": [
+        "Python数据开发",
+        "指标口径",
+        "数据治理",
+        "报表"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "数据开发在报表任务中加入数据质量校验，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "数据质量校验只要检查结果行数不为 0 即可，无需校验关键字段"
+        },
+        {
+          "id": "B",
+          "text": "校验失败时可以直接把未通过校验的数据发给业务方参考"
+        },
+        {
+          "id": "C",
+          "text": "可校验关键字段非空率、主键唯一性、金额合计与上游是否一致、数据量环比是否异常等"
+        },
+        {
+          "id": "D",
+          "text": "校验失败应告警并阻断错误结果发布，定位原因后再重跑或修复"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 正确：数据质量校验应覆盖关键字段非空率、主键唯一性、金额合计与上游一致性、数据量环比异常等多类规则，只查行数远远不够。D 正确：校验失败应告警并阻断错误结果发布，定位原因后重跑或修复，防止错误数据流向业务。A 错误：行数不为 0 不能保证字段完整、主键不重复和金额正确；B 错误：把未通过校验的数据发给业务方，可能导致错误决策。",
+      "tags": [
+        "Python数据开发",
+        "数据质量",
+        "校验规则",
+        "任务监控"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "prompt": "关于 Python 的变量、数据类型与输入输出，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "变量在使用前不需要声明类型，同一个变量可以重新赋值为不同类型的数据"
+        },
+        {
+          "id": "B",
+          "text": "执行 `print(3, 4)`，输出结果为 `3 4`"
+        },
+        {
+          "id": "C",
+          "text": "`input()` 函数的返回值一定是整数类型"
+        },
+        {
+          "id": "D",
+          "text": "在 Python 中，表达式 `'5' + 3` 的结果是整数 `8`"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。Python 是动态类型语言，变量无需预先声明类型，可以先后绑定不同类型的数据，A 正确；`print()` 用空格分隔多个参数，`print(3, 4)` 输出 `3 4`，B 正确。C 错误：`input()` 返回字符串，不会自动变为整数；D 错误：字符串 `'5'` 与整数 `3` 不能直接用 `+` 相加，会引发 TypeError，而不会进行字符串拼接或数值相加。",
+      "tags": [
+        "Python",
+        "变量",
+        "input",
+        "类型"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-01",
+      "topic": "数据库与数据仓库基础",
+      "prompt": "关于数据库与数据仓库基础，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关系数据库中的表由行和列组成，主键用于唯一标识表中的一行记录"
+        },
+        {
+          "id": "B",
+          "text": "数据仓库通常按主题组织数据，并保留较长时间的历史数据供分析使用"
+        },
+        {
+          "id": "C",
+          "text": "在星型模型中，维度表主要存放可累加的度量值，事实表主要存放描述性属性"
+        },
+        {
+          "id": "D",
+          "text": "外键约束要求外键列的值不能重复，并且每一行都必须填写非空的外键值"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。关系数据库的表由行和列构成，主键唯一标识一行且不能为空，A 正确；数据仓库按主题组织、集成多源数据并保留较长的历史，B 正确。C 错误：星型模型中事实表存放度量值和维度外键，维度表存放描述性属性，选项把两者说反了；D 错误：外键用于维护引用完整性，其值可以重复，也允许为 NULL（除非另外声明非空），只要非空值能在被引用表中找到对应记录即可。",
+      "tags": [
+        "SQL",
+        "数据库",
+        "数据仓库",
+        "星型模型",
+        "外键"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-02",
+      "topic": "NumPy数组与向量化计算",
+      "prompt": "关于 NumPy 数组与向量化计算，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两个形状相同的数组相加时，对应位置的元素逐个相加"
+        },
+        {
+          "id": "B",
+          "text": "`np.mean(arr, axis=0)` 返回每一行的平均值，结果长度等于行数"
+        },
+        {
+          "id": "C",
+          "text": "对数组执行 `arr * 2` 会得到一个新数组，其中每个元素都乘以 2，不需要显式编写逐元素的 Python 循环"
+        },
+        {
+          "id": "D",
+          "text": "二维数组 `arr` 的 `arr.sum(axis=1)` 结果长度等于 `arr` 的行数"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。形状相同的数组做加法时按元素逐一相加，A 正确；`arr * 2` 是向量化的元素级运算，返回每个元素乘以 2 的新数组，C 正确；`arr.sum(axis=1)` 把每一行沿列方向聚合，结果长度等于行数，D 正确。B 错误：`axis=0` 是沿行方向把多行聚合，返回的是每一列的平均值，结果长度等于列数；若要对每一行求平均应使用 `axis=1`。",
+      "tags": [
+        "NumPy",
+        "向量化",
+        "axis",
+        "聚合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "prompt": "关于 Python 的分支与循环结构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`if 0:` 后面的语句块会执行，因为整数 0 在 Python 中表示真。"
+        },
+        {
+          "id": "B",
+          "text": "在 `for` 循环中，`break` 会立即结束当前循环；`continue` 则跳过本轮循环的剩余语句，进入下一轮循环。"
+        },
+        {
+          "id": "C",
+          "text": "`while` 循环先判断条件，条件为真时才执行循环体；如果初始条件为假，循环体一次也不会执行。"
+        },
+        {
+          "id": "D",
+          "text": "`for i in range(2, 9, 2):` 中 `i` 的取值依次为 2、4、6、9。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：`break` 会立刻跳出当前循环，`continue` 只结束本轮、继续下一轮。C 正确：`while` 先判断后执行，初始条件为假时循环体不会执行。A 错误：Python 中 0、空字符串、空列表、`None` 等都会被当作假，`if 0:` 后面的语句块不会执行。D 错误：`range(2, 9, 2)` 从 2 开始、步长为 2，且不包含上界 9，取值依次为 2、4、6、8。",
+      "tags": [
+        "Python",
+        "分支",
+        "循环",
+        "break",
+        "range"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "prompt": "关于 SQL 分组聚合与窗口函数，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`HAVING` 在分组之前对原始行进行筛选，因此可以替代 `WHERE` 过滤明细行"
+        },
+        {
+          "id": "B",
+          "text": "`COUNT(*)` 统计组内行数，包括含 NULL 的行；`COUNT(列名)` 不统计该列为 NULL 的行"
+        },
+        {
+          "id": "C",
+          "text": "`ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC)` 会为每个部门内部按薪资降序生成从 1 开始的连续序号"
+        },
+        {
+          "id": "D",
+          "text": "窗口函数与 `GROUP BY` 聚合一样，会把每个分组的多行合并为一行，结果行数一定等于分组数"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。`COUNT(*)` 统计组内所有行（包括含 NULL 的行），而 `COUNT(列名)` 只统计该列非 NULL 的行，B 正确；`ROW_NUMBER()` 按 `PARTITION BY dept` 在每个部门内部分区、按 `salary DESC` 降序编号，生成 1、2、3……的连续序号，C 正确。A 错误：`HAVING` 在分组之后对分组结果筛选，不能替代分组前对原始行筛选的 `WHERE`；D 错误：窗口函数不会把多行合并为一行，它在保留每一行明细的同时返回窗口计算结果，结果行数通常与原行数相同。",
+      "tags": [
+        "SQL",
+        "HAVING",
+        "COUNT",
+        "ROW_NUMBER",
+        "窗口函数"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "运营总监提出需求：“每月 1 日 9:00 前，自动生成上月各城市、各品类的销售报表，包括销售额、订单数、客单价和环比，并发送给区域负责人。”作为负责该需求的数据开发工程师，请说明从需求接收到交付上线的完整流程，并写出关键工作与交付物。要求写出至少 6 个阶段，并列出至少 4 项关键交付物或检查点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 需求澄清与口径确认：与运营确认销售额是否含退款和运费、订单数是否含取消单、城市按收货地还是下单地、环比基期如何确定，以及发送对象与时间，形成书面口径和验收标准；\n(2) 数据源梳理：确认订单、退款、商品品类、城市等数据所在表及字段，评估数据质量、更新时间和数据量；\n(3) 方案设计：设计 ETL 链路、分层表结构、指标计算逻辑、调度时间与依赖、失败重试与幂等方案；\n(4) 开发与自测：编写抽取、清洗、汇总的 SQL 或 Python 处理脚本，处理空值、重复、异常值，按口径计算指标并与业务抽样核对；\n(5) 数据质量校验：校验行数、主键唯一、关键字段非空、金额合计与上游一致性、环比异常波动等；\n(6) 报表与可视化：生成报表或看板，展示城市、品类、指标与环比，标注标题、单位和口径；\n(7) 调度与监控：配置定时调度、上游依赖、失败告警、重跑和发送通知机制；\n(8) 验收与交付：与业务方核对首期结果，输出口径文档、操作说明和运维手册，上线后跟踪首个周期运行。\n关键交付物或检查点：书面指标口径、数据源与字段清单、ETL 设计方案、数据校验规则、报表或看板、调度与告警配置、口径文档和运维手册、首期验收记录等。\n评分要点：答出至少 6 个阶段且顺序合理得 6 分（每少 1 个阶段扣 1 分）；答出至少 4 项关键交付物或检查点得 4 分（每项 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据报表需求的端到端开发流程。关键在于先确认口径与维度、再梳理数据源与 ETL 方案，之后开发、校验、可视化、调度监控和验收交付。常见错误是跳过口径确认直接写 SQL 取数，导致“销售额”“订单数”各说各话；或只关注报表样式，忽略数据质量校验、调度依赖和失败告警，使报表无法稳定按期产出。",
+      "tags": [
+        "Python数据开发",
+        "报表开发",
+        "需求流程",
+        "指标口径"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "数据开发收到一份物流运单明细表 `waybill.csv`，初步检查发现以下问题：① 同一运单号出现多条完全相同的记录，疑似重复扫描或重复导出；② `origin_station`（始发站点）列有约 6% 的空值；③ `weight_kg`（重量）列单位混杂：有的写成 `'1.2kg'`，有的写成 `'1200g'`，还有纯数字 `'1.2'`（按千克记录）；④ `scan_time`（扫描时间）格式不一，有 `'2026-07-01 08:30:00'`、`'2026/7/1 8:30'`，也有毫秒时间戳 `'1782865800000'`；⑤ `freight`（运费）列个别为负数；⑥ 同一运单会先记录“已揽收”、后记录“已签收”等多条轨迹，表中按扫描事件逐条存储。请回答：\n(1) 针对问题①③④，分别写出应使用的清洗方法或 Pandas 处理函数。\n(2) 针对问题②⑤，说明处理思路（不要简单删除或填 0 了事）。\n(3) 针对问题⑥，应如何确定统计口径并避免重复统计？\n(4) 清洗完成后，应保留哪些记录以便复核？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 完全相同记录：用 `df.drop_duplicates()` 去重；若同一运单存在合理的多次扫描轨迹，则应按业务规则（如运单号 + 扫描时间 + 状态）判重，不能把正常的多次轨迹一并删掉。③ 重量单位混杂：先识别并去掉单位文本，区分 `kg` 与 `g`，把以克为单位的数值除以 1000 换算为千克，纯数字按约定的千克处理，再用 `pd.to_numeric()` 转为数值；转换失败或单位无法识别的记录单独列出核查。④ 扫描时间：用 `pd.to_datetime()` 解析；可先统一分隔符或分别指定 `format` 处理两种日期时间写法；对毫秒时间戳先转为数值再用 `pd.to_datetime(..., unit='ms')` 转换（该时间戳对应北京时间 2026-07-01 08:30:00），最后统一为同一日期时间类型并明确时区。\n(2) ② 始发站点缺失约 6%：先核查缺失来源（上游未回传、站点主数据未维护、导出遗漏等），能回源补录则补录；无法回填时可统一标记为“未知站点”或“其他”，在按站点汇总时单独说明缺失比例与影响，不能随意删除记录或猜测站点。⑤ 运费为负数：核查是运费调整、退回、优惠冲减还是录入错误，按业务口径确认应保留冲减、回源修正还是剔除，并记录处理依据，不能直接删行或填 0。\n(3) 先与业务确认分析口径：若统计“已签收运单数”，应按运单号去重并取每单最新有效状态（如按 `scan_time` 排序后对运单号执行 `drop_duplicates(subset='waybill_id', keep='last')`），已取消、异常等状态按规则排除；若统计“扫描次数”，则保留多次轨迹但要去掉重复扫描。统计前核对运单号在目标口径下是否唯一，避免同一运单因多条状态被重复计数。\n(4) 保留原始文件或备份与清洗后数据；保留清洗脚本和规则版本、处理前后行数与关键汇总值、被删除或修改的记录清单（重复记录、单位换算、时间解析失败、空值标记、负数处理）、数据质量报告或日志，必要时保留处理人和处理时间，便于复核与追溯。\n评分要点：第(1)问答出三个问题对应的方法各得 1 分，共 3 分；第(2)问②、⑤每个问题答出“先核查、按业务处理、保留记录并说明”的合理思路各得 1.5 分，共 3 分；第(3)问答出口径确认与避免重复统计的方法得 2 分；第(4)问答出保留原始与处理后数据、清洗规则与异常明细、质量报告等复核记录得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查物流运单数据的清洗与统计口径。技术上要会用 `drop_duplicates()` 处理重复扫描、按单位换算重量、用 `pd.to_datetime()` 兼容多种日期时间写法和毫秒时间戳；业务上要区分站点缺失、负数运费、同一运单多条状态的含义，先核查再按口径处理，并保留规则与异常明细。常见错误是把同一运单的正常多条轨迹当成重复全部删除，或把克与千克混在一起直接求和、把毫秒时间戳当普通数字忽略，导致运单量和重量统计失真。",
+      "tags": [
+        "Python数据开发",
+        "数据清洗",
+        "物流运单",
+        "Pandas",
+        "数据质量"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "某连锁品牌 2026 年 6 月销售明细（单位：元）如下：A 城 3 笔：1200、800、1500；B 城 2 笔：900、1100；C 城 5 笔：600、400、1000、1300、1300。经核对：C 城两笔 1300 元中有 1 笔为重复录入；B 城 1100 元一笔已全额退款。约定口径：重复记录只保留一条；全额退款订单不计入有效订单；净销售额 = 去重后成交金额 - 全额退款金额；客单价 = 净销售额 ÷ 有效订单数。请回答（除特别说明外，金额保留两位小数，百分数保留两位小数）：\n(1) 清洗后 A、B、C 三城的有效订单数分别是多少？\n(2) 全品牌净销售额是多少元？\n(3) 全品牌客单价是多少元？\n(4) A 城净销售额占全品牌的百分比是多少？\n(5) 若错误地把已全额退款的订单也计入有效订单数，客单价会变成多少元？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 有效订单数：A 城 3 单；B 城 2 笔中 1 笔全额退款，有效订单为 1 单；C 城 5 笔中两笔 1300 元去重后保留 1 笔，有效订单为 4 单（合计 3、1、4）。\n(2) 净销售额：A 城 1200 + 800 + 1500 = 3500 元；B 城 900 + 1100 - 1100 = 900 元；C 城 600 + 400 + 1000 + 1300 = 3300 元；全品牌合计 3500 + 900 + 3300 = 7700 元。\n(3) 有效订单数 = 3 + 1 + 4 = 8 单，客单价 = 7700 ÷ 8 = 962.50 元。\n(4) A 城占比 = 3500 ÷ 7700 × 100% ≈ 45.45%。\n(5) 若把已全额退款订单也计入，则有效订单数为 3 + 2 + 4 = 9 单，客单价 = 7700 ÷ 9 ≈ 855.56 元。\n评分要点：第(1)问 A、B、C 三城各 1 分，共 3 分（答 3、1、4）；第(2)问 7700 元得 2 分；第(3)问 962.50 元（或 962.5 元）得 2 分；第(4)问 45.45% 得 2 分；第(5)问 855.56 元得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据清洗后的指标复算。先按口径处理重复与退款：C 城两笔 1300 元只保留一笔，B 城 1100 元全额退款不计入有效订单并扣减；得到有效订单数 3、1、4 共 8 单，净销售额 3500 + 900 + 3300 = 7700 元，客单价 7700 ÷ 8 = 962.50 元，A 城占比 45.45%；若把退款单误计入订单数，分母变为 9，客单价变成约 855.56 元。常见错误是忘记扣除退款金额或忘记扣减有效订单数、C 城去重后仍按 5 单计算，以及用 3500 ÷ 7700 后未换算成百分数。",
+      "tags": [
+        "Python数据开发",
+        "数据清洗",
+        "指标复算",
+        "客单价"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-01",
+      "topic": "变量、数据类型与输入输出",
+      "prompt": "请说明 Python 中变量赋值和数据类型转换的基本规则，并回答：执行 `n = int(input('请输入人数：'))` 时，如果输入 `28`，变量 `n` 的值和类型分别是什么？若要把 `n` 与字符串 `'人'` 连接成一个字符串，应如何修改或书写？直接写 `n + '人'` 会出现什么问题？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) Python 变量不需要事先声明类型，赋值语句会把右边的值绑定到变量名；变量可以重新赋值为不同类型的数据，变量的类型由当前绑定的值决定。\n(2) 输入 `28` 时，`input()` 先返回字符串 `'28'`，`int()` 再把它转换为整数，所以 `n` 的值为 28，类型为整数（int）。\n(3) 直接写 `n + '人'` 会抛出 TypeError，因为整数和字符串不能直接用 `+` 相加；应先把整数转换为字符串，例如 `str(n) + '人'`，也可使用 f-string：`f'{n}人'`。若只想在屏幕上分列展示，可以用 `print(n, '人')`，但输出会带空格，不属于字符串拼接。\n评分要点：第(1)问答出变量无需预先声明类型、由赋值对象决定类型得 2 分；第(2)问答出 `n=28`、类型为 int 得 2 分；第(3)问答出 `n + '人'` 会报错（类型错误）得 1 分，答出用 `str(n)`、f-string 等字符串转换方式得 1 分。意思相近即可。",
+      "explanation": "本题考查变量、类型转换与字符串连接。`input()` 总是返回字符串，所以需要用 `int()` 显式转换；转换后 `n` 变为整数。整数与字符串不能直接用 `+` 拼接，必须先用 `str()` 或 f-string 转成字符串；用 `print()` 分列输出只能用于展示，不属于字符串拼接。常见错误是忘记 `input()` 返回字符串、直接用 `+` 连接不同类型的值，以及误以为 `int()` 会直接修改原字符串。",
+      "tags": [
+        "Python",
+        "变量",
+        "类型转换",
+        "字符串"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "prompt": "订单明细表 `order_items` 的字段为 `order_id`（订单号）、`category`（品类）、`amount`（金额）。请回答：\n(1) 要统计每个品类的订单数和销售总额，应使用什么子句分组、使用哪些聚合函数？\n(2) 若要只保留销售总额超过 10 000 元的品类，应使用 `WHERE` 还是 `HAVING`？为什么？\n(3) 要查询每个品类中金额最高的前 2 笔明细，可使用什么窗口函数、如何定义窗口？窗口函数能否直接写在同一层查询的 `WHERE` 中？\n(4) 某品类金额为 300、200、200、100 的 4 行数据，按金额从高到低排列时，`ROW_NUMBER()` 与 `RANK()` 得到的序号分别是什么？若要按品类分区、按金额从高到低计算累计销售额，累计表达式应怎么写？\n(5) 窗口函数与 `GROUP BY` 聚合在结果行数上有什么不同？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 使用 `GROUP BY category` 分组；用 `COUNT(*)` 统计每个品类的订单数（行数），用 `SUM(amount)` 统计销售总额。例如 `SELECT category, COUNT(*) AS order_cnt, SUM(amount) AS total_amount FROM order_items GROUP BY category`。\n(2) 应使用 `HAVING`。`WHERE` 在分组之前对原始行筛选，且不能直接对 `SUM(amount)` 这类聚合结果进行筛选；`HAVING` 在分组之后对每个组筛选，可写 `HAVING SUM(amount) > 10000`。也可以先用 `WHERE` 过滤无关明细，减少参与分组的数据量，再用 `HAVING` 筛选组。\n(3) 可使用 `ROW_NUMBER()` 窗口函数：在子查询或公用表表达式中写 `ROW_NUMBER() OVER (PARTITION BY category ORDER BY amount DESC) AS rn`，再在外层查询中筛选 `rn <= 2`。窗口函数不能直接写在同一层查询的 `WHERE` 中，因为窗口计算发生在 `WHERE` 之后，通常需要通过子查询或公用表表达式包一层再筛选。若并列第 2 名也都要保留，可改用 `RANK()` 或 `DENSE_RANK()`，具体看业务要求。\n(4) 按金额从高到低 300、200、200、100：`ROW_NUMBER()` 的序号为 1、2、3、4，即使金额相同也依次编号；`RANK()` 的序号为 1、2、2、4，并列时序号相同，后续序号跳号。累计销售额可写 `SUM(amount) OVER (PARTITION BY category ORDER BY amount DESC ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)`。\n(5) `GROUP BY` 聚合把每个组的多行合并为一行，结果行数等于分组数；窗口函数不会减少行数，它在保留每一行明细的同时，为该行返回基于窗口或分区计算的值。\n评分要点：第(1)问答出 `GROUP BY category` 与 `COUNT`、`SUM` 得 1 分；第(2)问答出 `HAVING` 及原因得 2 分；第(3)问答出窗口定义与子查询筛选得 2 分；第(4)问两种序号都正确得 1 分，累计窗口表达式正确得 1 分，共 2 分；第(5)问答出聚合减少行数、窗口函数保留明细行得 1 分。意思相近即可。",
+      "explanation": "本题考查分组聚合、HAVING、窗口函数与累计计算。`WHERE` 筛选行、`HAVING` 筛选组；`COUNT(*)` 与 `SUM()` 用于品类汇总；`ROW_NUMBER()` 为分区内每行生成连续序号，`RANK()` 在并列时给相同序号并跳号，因此 300、200、200、100 的两种序号分别为 1、2、3、4 与 1、2、2、4；按品类累计可用带 `ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW` 窗口的 `SUM()`；窗口函数不改变结果行数。常见错误是把聚合条件写在 `WHERE` 中，以及误以为窗口函数可以直接在 `WHERE` 中过滤序号。",
+      "tags": [
+        "SQL",
+        "GROUP BY",
+        "HAVING",
+        "窗口函数",
+        "ROW_NUMBER",
+        "RANK"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-06",
+      "topic": "数据分析流程与业务指标",
+      "prompt": "某线上课程平台 2026 年 4 月运营数据如下：月初付费学员 2 000 人，月末付费学员 2 500 人；本月新增付费学员 800 人，本月流失付费学员 300 人；4 月平台访问用户 40 000 人，其中完成试听 8 000 人，完成试听后付费 2 400 人。另知 3 月完成试听 7 500 人、试听后付费 1 800 人。请回答：\n(1) 数据分析的一般流程包括哪些主要环节？（至少写出 4 个）\n(2) 计算 4 月付费学员的净增人数与净增长率（以月初付费学员数为基数）。\n(3) 计算 4 月试听转化率（付费人数 ÷ 完成试听人数 × 100%）。\n(4) 计算 3 月试听转化率，并说明 4 月试听转化率比 3 月提高了多少个百分点。\n(5) 除付费学员数外，再提出两个可用于评估平台运营效果的指标，并说明其含义或计算方式。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 一般流程包括：明确业务问题与分析目标 → 明确指标口径并收集数据 → 数据清洗与整理 → 数据分析与指标计算 → 可视化展示与解读 → 形成结论与行动建议。（答出其中 4 个主要环节即可）\n(2) 净增人数 = 本月新增 − 本月流失 = 800 − 300 = 500 人，也等于月末 2 500 − 月初 2 000 = 500 人。净增长率 = 净增人数 ÷ 月初付费学员数 × 100% = 500 ÷ 2 000 × 100% = 25%。\n(3) 4 月试听转化率 = 2 400 ÷ 8 000 × 100% = 30%。\n(4) 3 月试听转化率 = 1 800 ÷ 7 500 × 100% = 24%。4 月为 30%，所以 4 月比 3 月提高了 30% − 24% = 6 个百分点。\n(5) 可提出的指标例如：续费率 = 本期续费学员数 ÷ 本期到期应续费学员数 × 100%，衡量老学员的留存情况；客单价 = 付费总额 ÷ 付费人数，衡量每位付费学员的平均付费金额；完课率 = 完成全部课程的人数 ÷ 报名人数 × 100%，衡量课程交付效果；退款率 = 退款订单数 ÷ 支付订单数 × 100%，衡量课程与服务的满意度。答出任意两个并说明含义或公式即可。\n评分要点：第(1)问写出 4 个环节得 2 分；第(2)问净增 500 人得 1 分、净增长率 25% 得 1 分，共 2 分；第(3)问 30% 得 1 分；第(4)问 3 月转化率 24% 得 1 分、提高 6 个百分点得 1 分，共 2 分；第(5)问每个指标 0.5 分，共 1 分。意思相近即可，注意区分“百分点”与“百分比”。",
+      "explanation": "本题考查数据分析流程与常见业务指标的计算。净增人数是新增与流失的差额，也等于期末与期初的差额，净增长率以期初 2 000 人为基数得 25%；4 月试听转化率为 2 400 ÷ 8 000 = 30%，3 月为 1 800 ÷ 7 500 = 24%，两者之差应表述为 6 个百分点。评估运营效果不能只看付费学员数，还应结合续费率、客单价、完课率、退款率等指标，全面反映获客、留存与交付质量。常见错误是把两个百分数直接相减后说成“提高了 6%”，或把净增人数算成 800 人而忽略流失。",
+      "tags": [
+        "数据分析",
+        "分析流程",
+        "转化率",
+        "净增长率",
+        "业务指标"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-soft-pydata-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-soft-pydata-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-soft-pydata-03",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-soft-pydata-04",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-soft-pydata-05",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-soft-pydata-06",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-soft-prog-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-python-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-data-sql-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-soft-prog-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-python-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-data-sql-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-soft-prog-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-python-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-data-sql-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-soft-prog-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-python-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-data-sql-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-soft-pydata-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-soft-pydata-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-soft-pydata-15",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-soft-prog-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-data-sql-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-data-python-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-soft-prog-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-data-sql-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-soft-pydata-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 需求澄清与口径确认：与运营确认销售额是否含退款和运费、订单数是否含取消单、城市按收货地还是下单地、环比基期如何确定，以及发送对象与时间，形成书面口径和验收标准；\n(2) 数据源梳理：确认订单、退款、商品品类、城市等数据所在表及字段，评估数据质量、更新时间和数据量；\n(3) 方案设计：设计 ETL 链路、分层表结构、指标计算逻辑、调度时间与依赖、失败重试与幂等方案；\n(4) 开发与自测：编写抽取、清洗、汇总的 SQL 或 Python 处理脚本，处理空值、重复、异常值，按口径计算指标并与业务抽样核对；\n(5) 数据质量校验：校验行数、主键唯一、关键字段非空、金额合计与上游一致性、环比异常波动等；\n(6) 报表与可视化：生成报表或看板，展示城市、品类、指标与环比，标注标题、单位和口径；\n(7) 调度与监控：配置定时调度、上游依赖、失败告警、重跑和发送通知机制；\n(8) 验收与交付：与业务方核对首期结果，输出口径文档、操作说明和运维手册，上线后跟踪首个周期运行。\n关键交付物或检查点：书面指标口径、数据源与字段清单、ETL 设计方案、数据校验规则、报表或看板、调度与告警配置、口径文档和运维手册、首期验收记录等。\n评分要点：答出至少 6 个阶段且顺序合理得 6 分（每少 1 个阶段扣 1 分）；答出至少 4 项关键交付物或检查点得 4 分（每项 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-soft-pydata-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 完全相同记录：用 `df.drop_duplicates()` 去重；若同一运单存在合理的多次扫描轨迹，则应按业务规则（如运单号 + 扫描时间 + 状态）判重，不能把正常的多次轨迹一并删掉。③ 重量单位混杂：先识别并去掉单位文本，区分 `kg` 与 `g`，把以克为单位的数值除以 1000 换算为千克，纯数字按约定的千克处理，再用 `pd.to_numeric()` 转为数值；转换失败或单位无法识别的记录单独列出核查。④ 扫描时间：用 `pd.to_datetime()` 解析；可先统一分隔符或分别指定 `format` 处理两种日期时间写法；对毫秒时间戳先转为数值再用 `pd.to_datetime(..., unit='ms')` 转换（该时间戳对应北京时间 2026-07-01 08:30:00），最后统一为同一日期时间类型并明确时区。\n(2) ② 始发站点缺失约 6%：先核查缺失来源（上游未回传、站点主数据未维护、导出遗漏等），能回源补录则补录；无法回填时可统一标记为“未知站点”或“其他”，在按站点汇总时单独说明缺失比例与影响，不能随意删除记录或猜测站点。⑤ 运费为负数：核查是运费调整、退回、优惠冲减还是录入错误，按业务口径确认应保留冲减、回源修正还是剔除，并记录处理依据，不能直接删行或填 0。\n(3) 先与业务确认分析口径：若统计“已签收运单数”，应按运单号去重并取每单最新有效状态（如按 `scan_time` 排序后对运单号执行 `drop_duplicates(subset='waybill_id', keep='last')`），已取消、异常等状态按规则排除；若统计“扫描次数”，则保留多次轨迹但要去掉重复扫描。统计前核对运单号在目标口径下是否唯一，避免同一运单因多条状态被重复计数。\n(4) 保留原始文件或备份与清洗后数据；保留清洗脚本和规则版本、处理前后行数与关键汇总值、被删除或修改的记录清单（重复记录、单位换算、时间解析失败、空值标记、负数处理）、数据质量报告或日志，必要时保留处理人和处理时间，便于复核与追溯。\n评分要点：第(1)问答出三个问题对应的方法各得 1 分，共 3 分；第(2)问②、⑤每个问题答出“先核查、按业务处理、保留记录并说明”的合理思路各得 1.5 分，共 3 分；第(3)问答出口径确认与避免重复统计的方法得 2 分；第(4)问答出保留原始与处理后数据、清洗规则与异常明细、质量报告等复核记录得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-soft-pydata-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 有效订单数：A 城 3 单；B 城 2 笔中 1 笔全额退款，有效订单为 1 单；C 城 5 笔中两笔 1300 元去重后保留 1 笔，有效订单为 4 单（合计 3、1、4）。\n(2) 净销售额：A 城 1200 + 800 + 1500 = 3500 元；B 城 900 + 1100 - 1100 = 900 元；C 城 600 + 400 + 1000 + 1300 = 3300 元；全品牌合计 3500 + 900 + 3300 = 7700 元。\n(3) 有效订单数 = 3 + 1 + 4 = 8 单，客单价 = 7700 ÷ 8 = 962.50 元。\n(4) A 城占比 = 3500 ÷ 7700 × 100% ≈ 45.45%。\n(5) 若把已全额退款订单也计入，则有效订单数为 3 + 2 + 4 = 9 单，客单价 = 7700 ÷ 9 ≈ 855.56 元。\n评分要点：第(1)问 A、B、C 三城各 1 分，共 3 分（答 3、1、4）；第(2)问 7700 元得 2 分；第(3)问 962.50 元（或 962.5 元）得 2 分；第(4)问 45.45% 得 2 分；第(5)问 855.56 元得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-soft-prog-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) Python 变量不需要事先声明类型，赋值语句会把右边的值绑定到变量名；变量可以重新赋值为不同类型的数据，变量的类型由当前绑定的值决定。\n(2) 输入 `28` 时，`input()` 先返回字符串 `'28'`，`int()` 再把它转换为整数，所以 `n` 的值为 28，类型为整数（int）。\n(3) 直接写 `n + '人'` 会抛出 TypeError，因为整数和字符串不能直接用 `+` 相加；应先把整数转换为字符串，例如 `str(n) + '人'`，也可使用 f-string：`f'{n}人'`。若只想在屏幕上分列展示，可以用 `print(n, '人')`，但输出会带空格，不属于字符串拼接。\n评分要点：第(1)问答出变量无需预先声明类型、由赋值对象决定类型得 2 分；第(2)问答出 `n=28`、类型为 int 得 2 分；第(3)问答出 `n + '人'` 会报错（类型错误）得 1 分，答出用 `str(n)`、f-string 等字符串转换方式得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-data-sql-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 使用 `GROUP BY category` 分组；用 `COUNT(*)` 统计每个品类的订单数（行数），用 `SUM(amount)` 统计销售总额。例如 `SELECT category, COUNT(*) AS order_cnt, SUM(amount) AS total_amount FROM order_items GROUP BY category`。\n(2) 应使用 `HAVING`。`WHERE` 在分组之前对原始行筛选，且不能直接对 `SUM(amount)` 这类聚合结果进行筛选；`HAVING` 在分组之后对每个组筛选，可写 `HAVING SUM(amount) > 10000`。也可以先用 `WHERE` 过滤无关明细，减少参与分组的数据量，再用 `HAVING` 筛选组。\n(3) 可使用 `ROW_NUMBER()` 窗口函数：在子查询或公用表表达式中写 `ROW_NUMBER() OVER (PARTITION BY category ORDER BY amount DESC) AS rn`，再在外层查询中筛选 `rn <= 2`。窗口函数不能直接写在同一层查询的 `WHERE` 中，因为窗口计算发生在 `WHERE` 之后，通常需要通过子查询或公用表表达式包一层再筛选。若并列第 2 名也都要保留，可改用 `RANK()` 或 `DENSE_RANK()`，具体看业务要求。\n(4) 按金额从高到低 300、200、200、100：`ROW_NUMBER()` 的序号为 1、2、3、4，即使金额相同也依次编号；`RANK()` 的序号为 1、2、2、4，并列时序号相同，后续序号跳号。累计销售额可写 `SUM(amount) OVER (PARTITION BY category ORDER BY amount DESC ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)`。\n(5) `GROUP BY` 聚合把每个组的多行合并为一行，结果行数等于分组数；窗口函数不会减少行数，它在保留每一行明细的同时，为该行返回基于窗口或分区计算的值。\n评分要点：第(1)问答出 `GROUP BY category` 与 `COUNT`、`SUM` 得 1 分；第(2)问答出 `HAVING` 及原因得 2 分；第(3)问答出窗口定义与子查询筛选得 2 分；第(4)问两种序号都正确得 1 分，累计窗口表达式正确得 1 分，共 2 分；第(5)问答出聚合减少行数、窗口函数保留明细行得 1 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-data-python-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 一般流程包括：明确业务问题与分析目标 → 明确指标口径并收集数据 → 数据清洗与整理 → 数据分析与指标计算 → 可视化展示与解读 → 形成结论与行动建议。（答出其中 4 个主要环节即可）\n(2) 净增人数 = 本月新增 − 本月流失 = 800 − 300 = 500 人，也等于月末 2 500 − 月初 2 000 = 500 人。净增长率 = 净增人数 ÷ 月初付费学员数 × 100% = 500 ÷ 2 000 × 100% = 25%。\n(3) 4 月试听转化率 = 2 400 ÷ 8 000 × 100% = 30%。\n(4) 3 月试听转化率 = 1 800 ÷ 7 500 × 100% = 24%。4 月为 30%，所以 4 月比 3 月提高了 30% − 24% = 6 个百分点。\n(5) 可提出的指标例如：续费率 = 本期续费学员数 ÷ 本期到期应续费学员数 × 100%，衡量老学员的留存情况；客单价 = 付费总额 ÷ 付费人数，衡量每位付费学员的平均付费金额；完课率 = 完成全部课程的人数 ÷ 报名人数 × 100%，衡量课程交付效果；退款率 = 退款订单数 ÷ 支付订单数 × 100%，衡量课程与服务的满意度。答出任意两个并说明含义或公式即可。\n评分要点：第(1)问写出 4 个环节得 2 分；第(2)问净增 500 人得 1 分、净增长率 25% 得 1 分，共 2 分；第(3)问 30% 得 1 分；第(4)问 3 月转化率 24% 得 1 分、提高 6 个百分点得 1 分，共 2 分；第(5)问每个指标 0.5 分，共 1 分。意思相近即可，注意区分“百分点”与“百分比”。"
+    }
+  ]
+}

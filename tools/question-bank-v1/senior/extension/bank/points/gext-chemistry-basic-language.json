@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-basic-language",
+  "topic": "物质的分类、化学用语与物质的量",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-basic-language-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列物质中，属于纯净物的是（　　）",
+      "options": [
+        {"id": "A", "text": "液氯"},
+        {"id": "B", "text": "漂白粉"},
+        {"id": "C", "text": "生理盐水"},
+        {"id": "D", "text": "洁净的空气"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。液氯是液态的氯气，只含 $\\mathrm{Cl_2}$ 一种物质，属于纯净物。漂白粉的主要成分是 $\\mathrm{CaCl_2}$ 和 $\\mathrm{Ca(ClO)_2}$，属于混合物；生理盐水是 $\\mathrm{NaCl}$ 的水溶液，属于混合物；洁净的空气中含有 $\\mathrm{N_2}$、$\\mathrm{O_2}$、$\\mathrm{CO_2}$ 等多种物质，属于混合物。注意“液氯”是纯净物，而“氯水”是氯气的水溶液，属于混合物。",
+      "tags": ["物质分类", "纯净物与混合物", "液氯与漂白粉"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-basic-language-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "设 $N_{\\mathrm{A}}$ 为阿伏加德罗常数的值。下列说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "常温常压下，22.4 L $\\mathrm{CO_2}$ 中含有的分子数为 $N_{\\mathrm{A}}$"},
+        {"id": "B", "text": "1.8 g $\\mathrm{H_2O}$ 中含有的氢原子数为 $0.2N_{\\mathrm{A}}$"},
+        {"id": "C", "text": "0.1 mol/L $\\mathrm{Na_2SO_4}$ 溶液中含有的 $\\mathrm{Na^+}$ 数为 $0.2N_{\\mathrm{A}}$"},
+        {"id": "D", "text": "标准状况下，11.2 L $\\mathrm{H_2O}$ 中含有的分子数为 $0.5N_{\\mathrm{A}}$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。1.8 g 水的物质的量为 $1.8 \\div 18 = 0.10$ mol，每个水分子含 2 个氢原子，故氢原子为 0.20 mol，数目为 $0.2N_{\\mathrm{A}}$，B 正确。A 项常温常压下气体摩尔体积大于 22.4 L/mol，22.4 L $\\mathrm{CO_2}$ 的物质的量小于 1 mol，所含分子数小于 $N_{\\mathrm{A}}$；C 项只给出浓度而未给出溶液体积，无法确定 $\\mathrm{Na^+}$ 数目；D 项标准状况下水不是气体，不能用 22.4 L/mol 计算其物质的量。",
+      "tags": ["阿伏加德罗常数", "物质的量", "气体摩尔体积", "溶液浓度"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-basic-language-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "实验室需要配制 480 mL 0.10 mol/L 的 $\\mathrm{Na_2CO_3}$ 溶液。请回答：\n(1) 计算需要称取 $\\mathrm{Na_2CO_3}$ 固体的质量，并说明应选用的容量瓶规格及理由。\n(2) 若改用 $\\mathrm{Na_2CO_3\\cdot 10H_2O}$ 晶体配制，需称取晶体的质量是多少？\n(3) 从所配溶液中取出 50 mL，该 50 mL 溶液中 $\\mathrm{Na^+}$ 的物质的量浓度是多少？\n(4) 定容时若俯视容量瓶刻度线，所配溶液的浓度会偏高还是偏低？请说明理由（其他操作均正确）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 实验室没有 480 mL 规格的容量瓶，应选用 500 mL 容量瓶，并按 500 mL 溶液计算。$n(\\mathrm{Na_2CO_3}) = 0.500\\ \\mathrm{L} \\times 0.10\\ \\mathrm{mol/L} = 0.050\\ \\mathrm{mol}$，$m(\\mathrm{Na_2CO_3}) = 0.050\\ \\mathrm{mol} \\times 106\\ \\mathrm{g/mol} = 5.3\\ \\mathrm{g}$。\n(2) $\\mathrm{Na_2CO_3\\cdot 10H_2O}$ 的摩尔质量为 286 g/mol，需称取 $m = 0.050\\ \\mathrm{mol} \\times 286\\ \\mathrm{g/mol} = 14.3\\ \\mathrm{g}$。\n(3) 溶液具有均一性，取出 50 mL 后浓度不变，仍为 0.10 mol/L；其中 $c(\\mathrm{Na^+}) = 2 \\times 0.10\\ \\mathrm{mol/L} = 0.20\\ \\mathrm{mol/L}$。\n(4) 偏高。俯视容量瓶刻度线时，实际液面低于刻度线，所加蒸馏水偏少，溶液体积偏小；溶质的物质的量不变，根据 $c = n/V$，浓度偏高。\n评分要点：共 12 分。\n① 正确写出选用 500 mL 容量瓶及理由（2 分：规格 1 分，按 500 mL 计算的理由 1 分）；正确算出 $n = 0.050$ mol、$m = 5.3$ g（2 分，物质的量和质量各 1 分）。\n② 正确算出需称取晶体 14.3 g（2 分；只写出 0.050 mol 未换算成质量得 1 分；误按 480 mL 计算得 13.7 g 不得分）。\n③ 答出浓度仍为 0.10 mol/L，且 $c(\\mathrm{Na^+}) = 0.20$ mol/L（2 分，各 1 分；若只答出 50 mL 中 $\\mathrm{Na^+}$ 为 0.010 mol 而未回答浓度，最多得 1 分）。\n④ 判断偏高（1 分），理由正确（1 分：液面低于刻度线、溶液体积偏小，而溶质物质的量不变）。\n⑤ 计算过程规范、单位正确、结论完整（2 分：单位与符号规范 1 分，关键步骤完整 1 分）。\n等价表述同样给分；若按 480 mL 列式但明确指出应选用 500 mL 容量瓶并按 500 mL 计算，按上述标准给分。",
+      "explanation": "思路：配制溶液时容量瓶规格应等于或略大于所配溶液体积，实验室没有 480 mL 规格，故选用 500 mL 容量瓶并按 500 mL 计算；由 $n = cV$、$m = nM$ 求溶质质量；溶液均一，取出部分浓度不变；俯视定容使溶液体积偏小、浓度偏高。易错点：直接按 480 mL 计算质量；忽略每个 $\\mathrm{Na_2CO_3}$ 含 2 个 $\\mathrm{Na^+}$；误认为取出 50 mL 后浓度减半；把俯视、仰视对浓度的影响判断反了。",
+      "tags": ["物质的量浓度", "溶液配制", "容量瓶", "误差分析"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-basic-language-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于物质分类和化学用语的说法正确的是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "纯碱（$\\mathrm{Na_2CO_3}$）属于盐，其水溶液能使酚酞溶液变红"},
+        {"id": "B", "text": "质量数为 18、质子数为 8 的氧原子可表示为 $^{18}_{8}\\mathrm{O}$，其核内中子数为 10"},
+        {"id": "C", "text": "胶体区别于其他分散系的本质特征是能产生丁达尔效应"},
+        {"id": "D", "text": "酸性氧化物一定是非金属氧化物，非金属氧化物也一定是酸性氧化物"}
+      ],
+      "answer": ["A", "B"],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项纯碱是 $\\mathrm{Na_2CO_3}$，由金属阳离子和酸根阴离子构成，属于盐；其水溶液中 $\\mathrm{CO_3^{2-}}$ 水解使溶液显碱性，酚酞变红，A 正确。B 项质量数为 18、质子数为 8 的氧原子表示为 $^{18}_{8}\\mathrm{O}$，中子数为 $18 - 8 = 10$，B 正确。C 项胶体区别于其他分散系的本质特征是分散质粒子直径在 1～100 nm 之间，丁达尔效应只是胶体的性质之一，C 错误。D 项酸性氧化物不一定是非金属氧化物，如 $\\mathrm{Mn_2O_7}$ 是酸性氧化物但属于金属氧化物；非金属氧化物也不一定是酸性氧化物，如 CO 既不与酸也不与碱反应生成盐，属于不成盐氧化物，D 错误。",
+      "tags": ["物质分类", "化学用语", "同位素", "胶体", "酸性氧化物"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-basic-language-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "将 19.0 g 碳酸钠和碳酸氢钠的固体混合物充分加热至质量不再变化，冷却后称得固体质量为 15.9 g。则原混合物中碳酸钠的质量分数约为（　　）",
+      "options": [
+        {"id": "A", "text": "44.2%"},
+        {"id": "B", "text": "37.7%"},
+        {"id": "C", "text": "55.8%"},
+        {"id": "D", "text": "77.9%"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。混合物受热时只有 $\\mathrm{NaHCO_3}$ 分解：$2\\mathrm{NaHCO_3} \\xrightarrow{\\Delta} \\mathrm{Na_2CO_3} + \\mathrm{H_2O} + \\mathrm{CO_2}\\uparrow$。固体质量减少 $19.0\\ \\mathrm{g} - 15.9\\ \\mathrm{g} = 3.1\\ \\mathrm{g}$，即生成 $\\mathrm{H_2O}$ 和 $\\mathrm{CO_2}$ 的总质量。每 2 mol $\\mathrm{NaHCO_3}$ 分解，固体质量减少 $18 + 44 = 62$ g，故 $n(\\mathrm{NaHCO_3}) = 2 \\times \\frac{3.1}{62} = 0.10$ mol，$m(\\mathrm{NaHCO_3}) = 0.10 \\times 84 = 8.4$ g。原混合物中 $m(\\mathrm{Na_2CO_3}) = 19.0 - 8.4 = 10.6$ g，质量分数为 10.6 ÷ 19.0 × 100% ≈ 55.8%，C 正确。A 项 44.2% 是碳酸氢钠的质量分数；B 项 37.7% 是把 3.1 g 失重全部当作 $\\mathrm{CO_2}$ 计算所得；D 项 77.9% 是计算 $n(\\mathrm{NaHCO_3})$ 时漏掉化学计量数 2 所得，均错误。",
+      "tags": ["碳酸钠与碳酸氢钠", "混合物计算", "差量法", "质量分数"],
+      "source": "原创"
+    }
+  ]
+}

@@ -1,0 +1,3443 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "jobs-v1",
+  "stageId": "vocational",
+  "generatedAt": "2027-01-01",
+  "title": "职业教育岗位题库索引（12 大类 / 80 岗位 / 1920 道岗位专项题 / 160 套岗位模拟卷）",
+  "counts": {
+    "families": 12,
+    "jobs": 80,
+    "jobSpecificQuestions": 1920,
+    "mappedCourseQuestions": 5760,
+    "corePackQuestions": 7680,
+    "mockPapers": 160,
+    "mockPaperQuestionsPerPaper": 40,
+    "mockPaperTotalScore": 100,
+    "mockPaperDurationMinutes": 90,
+    "totalBankQuestions": 3339
+  },
+  "families": [
+    {
+      "id": "fam-software",
+      "title": "互联网与软件",
+      "jobCount": 5
+    },
+    {
+      "id": "fam-network",
+      "title": "网络与安全",
+      "jobCount": 5
+    },
+    {
+      "id": "fam-data",
+      "title": "数据与人工智能",
+      "jobCount": 5
+    },
+    {
+      "id": "fam-electrical",
+      "title": "电子电气与自动化",
+      "jobCount": 5
+    },
+    {
+      "id": "fam-manufacturing",
+      "title": "机械与汽车制造",
+      "jobCount": 10
+    },
+    {
+      "id": "fam-finance",
+      "title": "财经与税务",
+      "jobCount": 5
+    },
+    {
+      "id": "fam-commerce",
+      "title": "商贸与电商",
+      "jobCount": 10
+    },
+    {
+      "id": "fam-logistics",
+      "title": "物流与供应链",
+      "jobCount": 5
+    },
+    {
+      "id": "fam-health",
+      "title": "健康照护与养老服务",
+      "jobCount": 10
+    },
+    {
+      "id": "fam-tourism",
+      "title": "旅游与酒店服务",
+      "jobCount": 10
+    },
+    {
+      "id": "fam-digital",
+      "title": "数字媒体与设计",
+      "jobCount": 5
+    },
+    {
+      "id": "fam-support",
+      "title": "通用职能与商务支持",
+      "jobCount": 5
+    }
+  ],
+  "jobs": [
+    {
+      "jobId": "job-soft-backend",
+      "jobTitle": "后端开发工程师（Python）",
+      "familyId": "fam-software",
+      "familyTitle": "互联网与软件",
+      "directionId": "soft",
+      "directionTitle": "软件技术",
+      "mappedCourses": [
+        "soft-prog",
+        "soft-db",
+        "soft-web"
+      ],
+      "mappedCourseTitles": [
+        "程序设计基础（Python）",
+        "数据库应用",
+        "Web前端开发"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-soft-backend-a",
+          "title": "后端开发工程师（Python）岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-backend-a.json"
+        },
+        {
+          "paperId": "mock-soft-backend-b",
+          "title": "后端开发工程师（Python）岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-backend-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-soft-backend.json"
+    },
+    {
+      "jobId": "job-soft-frontend",
+      "jobTitle": "前端开发工程师",
+      "familyId": "fam-software",
+      "familyTitle": "互联网与软件",
+      "directionId": "soft",
+      "directionTitle": "软件技术",
+      "mappedCourses": [
+        "soft-web",
+        "soft-prog",
+        "soft-db"
+      ],
+      "mappedCourseTitles": [
+        "Web前端开发",
+        "程序设计基础（Python）",
+        "数据库应用"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-soft-frontend-a",
+          "title": "前端开发工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-frontend-a.json"
+        },
+        {
+          "paperId": "mock-soft-frontend-b",
+          "title": "前端开发工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-frontend-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-soft-frontend.json"
+    },
+    {
+      "jobId": "job-soft-test",
+      "jobTitle": "软件测试工程师",
+      "familyId": "fam-software",
+      "familyTitle": "互联网与软件",
+      "directionId": "soft",
+      "directionTitle": "软件技术",
+      "mappedCourses": [
+        "soft-prog",
+        "soft-db",
+        "soft-web"
+      ],
+      "mappedCourseTitles": [
+        "程序设计基础（Python）",
+        "数据库应用",
+        "Web前端开发"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-soft-test-a",
+          "title": "软件测试工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-test-a.json"
+        },
+        {
+          "paperId": "mock-soft-test-b",
+          "title": "软件测试工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-test-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-soft-test.json"
+    },
+    {
+      "jobId": "job-soft-pydata",
+      "jobTitle": "Python数据开发工程师",
+      "familyId": "fam-software",
+      "familyTitle": "互联网与软件",
+      "directionId": "soft",
+      "directionTitle": "软件技术",
+      "mappedCourses": [
+        "soft-prog",
+        "data-python",
+        "data-sql"
+      ],
+      "mappedCourseTitles": [
+        "程序设计基础（Python）",
+        "Python数据分析",
+        "SQL与数据仓库"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-soft-pydata-a",
+          "title": "Python数据开发工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-pydata-a.json"
+        },
+        {
+          "paperId": "mock-soft-pydata-b",
+          "title": "Python数据开发工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-pydata-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-soft-pydata.json"
+    },
+    {
+      "jobId": "job-soft-support",
+      "jobTitle": "软件实施与技术支持工程师",
+      "familyId": "fam-software",
+      "familyTitle": "互联网与软件",
+      "directionId": "soft",
+      "directionTitle": "软件技术",
+      "mappedCourses": [
+        "soft-db",
+        "soft-web",
+        "net-basic"
+      ],
+      "mappedCourseTitles": [
+        "数据库应用",
+        "Web前端开发",
+        "计算机网络基础"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-soft-support-a",
+          "title": "软件实施与技术支持工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-support-a.json"
+        },
+        {
+          "paperId": "mock-soft-support-b",
+          "title": "软件实施与技术支持工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-soft-support-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-soft-support.json"
+    },
+    {
+      "jobId": "job-net-ops",
+      "jobTitle": "网络运维工程师",
+      "familyId": "fam-network",
+      "familyTitle": "网络与安全",
+      "directionId": "net",
+      "directionTitle": "计算机网络技术",
+      "mappedCourses": [
+        "net-basic",
+        "net-route",
+        "net-sec"
+      ],
+      "mappedCourseTitles": [
+        "计算机网络基础",
+        "路由与交换技术",
+        "网络安全技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-net-ops-a",
+          "title": "网络运维工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-ops-a.json"
+        },
+        {
+          "paperId": "mock-net-ops-b",
+          "title": "网络运维工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-ops-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-net-ops.json"
+    },
+    {
+      "jobId": "job-net-engineer",
+      "jobTitle": "网络工程师（路由交换）",
+      "familyId": "fam-network",
+      "familyTitle": "网络与安全",
+      "directionId": "net",
+      "directionTitle": "计算机网络技术",
+      "mappedCourses": [
+        "net-basic",
+        "net-route",
+        "net-sec"
+      ],
+      "mappedCourseTitles": [
+        "计算机网络基础",
+        "路由与交换技术",
+        "网络安全技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-net-engineer-a",
+          "title": "网络工程师（路由交换）岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-engineer-a.json"
+        },
+        {
+          "paperId": "mock-net-engineer-b",
+          "title": "网络工程师（路由交换）岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-engineer-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-net-engineer.json"
+    },
+    {
+      "jobId": "job-net-security",
+      "jobTitle": "网络安全运维工程师",
+      "familyId": "fam-network",
+      "familyTitle": "网络与安全",
+      "directionId": "net",
+      "directionTitle": "计算机网络技术",
+      "mappedCourses": [
+        "net-sec",
+        "net-basic",
+        "net-route"
+      ],
+      "mappedCourseTitles": [
+        "网络安全技术",
+        "计算机网络基础",
+        "路由与交换技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-net-security-a",
+          "title": "网络安全运维工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-security-a.json"
+        },
+        {
+          "paperId": "mock-net-security-b",
+          "title": "网络安全运维工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-security-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-net-security.json"
+    },
+    {
+      "jobId": "job-net-integration",
+      "jobTitle": "系统集成工程师",
+      "familyId": "fam-network",
+      "familyTitle": "网络与安全",
+      "directionId": "net",
+      "directionTitle": "计算机网络技术",
+      "mappedCourses": [
+        "net-basic",
+        "net-route",
+        "net-sec"
+      ],
+      "mappedCourseTitles": [
+        "计算机网络基础",
+        "路由与交换技术",
+        "网络安全技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-net-integration-a",
+          "title": "系统集成工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-integration-a.json"
+        },
+        {
+          "paperId": "mock-net-integration-b",
+          "title": "系统集成工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-integration-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-net-integration.json"
+    },
+    {
+      "jobId": "job-net-helpdesk",
+      "jobTitle": "IT技术支持工程师",
+      "familyId": "fam-network",
+      "familyTitle": "网络与安全",
+      "directionId": "net",
+      "directionTitle": "计算机网络技术",
+      "mappedCourses": [
+        "net-basic",
+        "net-sec",
+        "soft-web"
+      ],
+      "mappedCourseTitles": [
+        "计算机网络基础",
+        "网络安全技术",
+        "Web前端开发"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-net-helpdesk-a",
+          "title": "IT技术支持工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-helpdesk-a.json"
+        },
+        {
+          "paperId": "mock-net-helpdesk-b",
+          "title": "IT技术支持工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-net-helpdesk-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-net-helpdesk.json"
+    },
+    {
+      "jobId": "job-data-analyst",
+      "jobTitle": "数据分析师",
+      "familyId": "fam-data",
+      "familyTitle": "数据与人工智能",
+      "directionId": "data",
+      "directionTitle": "大数据技术",
+      "mappedCourses": [
+        "data-python",
+        "data-sql",
+        "data-viz"
+      ],
+      "mappedCourseTitles": [
+        "Python数据分析",
+        "SQL与数据仓库",
+        "数据可视化与报表"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-data-analyst-a",
+          "title": "数据分析师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-analyst-a.json"
+        },
+        {
+          "paperId": "mock-data-analyst-b",
+          "title": "数据分析师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-analyst-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-data-analyst.json"
+    },
+    {
+      "jobId": "job-data-etl",
+      "jobTitle": "大数据开发（ETL）工程师",
+      "familyId": "fam-data",
+      "familyTitle": "数据与人工智能",
+      "directionId": "data",
+      "directionTitle": "大数据技术",
+      "mappedCourses": [
+        "data-sql",
+        "data-python",
+        "data-viz"
+      ],
+      "mappedCourseTitles": [
+        "SQL与数据仓库",
+        "Python数据分析",
+        "数据可视化与报表"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-data-etl-a",
+          "title": "大数据开发（ETL）工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-etl-a.json"
+        },
+        {
+          "paperId": "mock-data-etl-b",
+          "title": "大数据开发（ETL）工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-etl-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-data-etl.json"
+    },
+    {
+      "jobId": "job-data-collector",
+      "jobTitle": "数据采集工程师",
+      "familyId": "fam-data",
+      "familyTitle": "数据与人工智能",
+      "directionId": "data",
+      "directionTitle": "大数据技术",
+      "mappedCourses": [
+        "data-python",
+        "data-sql",
+        "net-basic"
+      ],
+      "mappedCourseTitles": [
+        "Python数据分析",
+        "SQL与数据仓库",
+        "计算机网络基础"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-data-collector-a",
+          "title": "数据采集工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-collector-a.json"
+        },
+        {
+          "paperId": "mock-data-collector-b",
+          "title": "数据采集工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-collector-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-data-collector.json"
+    },
+    {
+      "jobId": "job-data-bi",
+      "jobTitle": "BI与数据可视化工程师",
+      "familyId": "fam-data",
+      "familyTitle": "数据与人工智能",
+      "directionId": "data",
+      "directionTitle": "大数据技术",
+      "mappedCourses": [
+        "data-viz",
+        "data-sql",
+        "data-python"
+      ],
+      "mappedCourseTitles": [
+        "数据可视化与报表",
+        "SQL与数据仓库",
+        "Python数据分析"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-data-bi-a",
+          "title": "BI与数据可视化工程师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-bi-a.json"
+        },
+        {
+          "paperId": "mock-data-bi-b",
+          "title": "BI与数据可视化工程师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-bi-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-data-bi.json"
+    },
+    {
+      "jobId": "job-data-ops",
+      "jobTitle": "数据运营专员",
+      "familyId": "fam-data",
+      "familyTitle": "数据与人工智能",
+      "directionId": "data",
+      "directionTitle": "大数据技术",
+      "mappedCourses": [
+        "data-viz",
+        "data-python",
+        "ecom-ops"
+      ],
+      "mappedCourseTitles": [
+        "数据可视化与报表",
+        "Python数据分析",
+        "网店运营"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-data-ops-a",
+          "title": "数据运营专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-ops-a.json"
+        },
+        {
+          "paperId": "mock-data-ops-b",
+          "title": "数据运营专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-data-ops-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-data-ops.json"
+    },
+    {
+      "jobId": "job-elec-tech",
+      "jobTitle": "电气技术员",
+      "familyId": "fam-electrical",
+      "familyTitle": "电子电气与自动化",
+      "directionId": "elec",
+      "directionTitle": "电气自动化技术",
+      "mappedCourses": [
+        "elec-circuit",
+        "elec-motor",
+        "elec-plc"
+      ],
+      "mappedCourseTitles": [
+        "电工电子技术",
+        "电机与电气控制",
+        "PLC应用技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elec-tech-a",
+          "title": "电气技术员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-tech-a.json"
+        },
+        {
+          "paperId": "mock-elec-tech-b",
+          "title": "电气技术员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-tech-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elec-tech.json"
+    },
+    {
+      "jobId": "job-elec-maintenance",
+      "jobTitle": "维修电工",
+      "familyId": "fam-electrical",
+      "familyTitle": "电子电气与自动化",
+      "directionId": "elec",
+      "directionTitle": "电气自动化技术",
+      "mappedCourses": [
+        "elec-motor",
+        "elec-circuit",
+        "elec-plc"
+      ],
+      "mappedCourseTitles": [
+        "电机与电气控制",
+        "电工电子技术",
+        "PLC应用技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elec-maintenance-a",
+          "title": "维修电工岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-maintenance-a.json"
+        },
+        {
+          "paperId": "mock-elec-maintenance-b",
+          "title": "维修电工岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-maintenance-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elec-maintenance.json"
+    },
+    {
+      "jobId": "job-elec-plc",
+      "jobTitle": "PLC调试工程师助理",
+      "familyId": "fam-electrical",
+      "familyTitle": "电子电气与自动化",
+      "directionId": "elec",
+      "directionTitle": "电气自动化技术",
+      "mappedCourses": [
+        "elec-plc",
+        "elec-motor",
+        "mech-sensor"
+      ],
+      "mappedCourseTitles": [
+        "PLC应用技术",
+        "电机与电气控制",
+        "传感器与检测技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elec-plc-a",
+          "title": "PLC调试工程师助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-plc-a.json"
+        },
+        {
+          "paperId": "mock-elec-plc-b",
+          "title": "PLC调试工程师助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-plc-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elec-plc.json"
+    },
+    {
+      "jobId": "job-elec-automation",
+      "jobTitle": "自动化设备调试员",
+      "familyId": "fam-electrical",
+      "familyTitle": "电子电气与自动化",
+      "directionId": "elec",
+      "directionTitle": "电气自动化技术",
+      "mappedCourses": [
+        "elec-plc",
+        "mech-sensor",
+        "elec-motor"
+      ],
+      "mappedCourseTitles": [
+        "PLC应用技术",
+        "传感器与检测技术",
+        "电机与电气控制"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elec-automation-a",
+          "title": "自动化设备调试员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-automation-a.json"
+        },
+        {
+          "paperId": "mock-elec-automation-b",
+          "title": "自动化设备调试员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-automation-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elec-automation.json"
+    },
+    {
+      "jobId": "job-elec-substation",
+      "jobTitle": "变配电运维员",
+      "familyId": "fam-electrical",
+      "familyTitle": "电子电气与自动化",
+      "directionId": "elec",
+      "directionTitle": "电气自动化技术",
+      "mappedCourses": [
+        "elec-circuit",
+        "elec-motor",
+        "elec-plc"
+      ],
+      "mappedCourseTitles": [
+        "电工电子技术",
+        "电机与电气控制",
+        "PLC应用技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elec-substation-a",
+          "title": "变配电运维员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-substation-a.json"
+        },
+        {
+          "paperId": "mock-elec-substation-b",
+          "title": "变配电运维员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elec-substation-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elec-substation.json"
+    },
+    {
+      "jobId": "job-mech-design",
+      "jobTitle": "机械设计助理",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "mech",
+      "directionTitle": "机电一体化技术",
+      "mappedCourses": [
+        "mech-drawing",
+        "mech-base",
+        "mech-sensor"
+      ],
+      "mappedCourseTitles": [
+        "机械制图与CAD",
+        "机械基础",
+        "传感器与检测技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mech-design-a",
+          "title": "机械设计助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-design-a.json"
+        },
+        {
+          "paperId": "mock-mech-design-b",
+          "title": "机械设计助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-design-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mech-design.json"
+    },
+    {
+      "jobId": "job-mech-maintenance",
+      "jobTitle": "机电设备维修员",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "mech",
+      "directionTitle": "机电一体化技术",
+      "mappedCourses": [
+        "mech-base",
+        "mech-sensor",
+        "elec-motor"
+      ],
+      "mappedCourseTitles": [
+        "机械基础",
+        "传感器与检测技术",
+        "电机与电气控制"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mech-maintenance-a",
+          "title": "机电设备维修员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-maintenance-a.json"
+        },
+        {
+          "paperId": "mock-mech-maintenance-b",
+          "title": "机电设备维修员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-maintenance-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mech-maintenance.json"
+    },
+    {
+      "jobId": "job-mech-assembly",
+      "jobTitle": "装配调试员",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "mech",
+      "directionTitle": "机电一体化技术",
+      "mappedCourses": [
+        "mech-drawing",
+        "mech-base",
+        "mech-sensor"
+      ],
+      "mappedCourseTitles": [
+        "机械制图与CAD",
+        "机械基础",
+        "传感器与检测技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mech-assembly-a",
+          "title": "装配调试员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-assembly-a.json"
+        },
+        {
+          "paperId": "mock-mech-assembly-b",
+          "title": "装配调试员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-assembly-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mech-assembly.json"
+    },
+    {
+      "jobId": "job-mech-inspection",
+      "jobTitle": "设备巡检与质量检测员",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "mech",
+      "directionTitle": "机电一体化技术",
+      "mappedCourses": [
+        "mech-sensor",
+        "mech-base",
+        "mech-drawing"
+      ],
+      "mappedCourseTitles": [
+        "传感器与检测技术",
+        "机械基础",
+        "机械制图与CAD"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mech-inspection-a",
+          "title": "设备巡检与质量检测员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-inspection-a.json"
+        },
+        {
+          "paperId": "mock-mech-inspection-b",
+          "title": "设备巡检与质量检测员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-inspection-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mech-inspection.json"
+    },
+    {
+      "jobId": "job-mech-process",
+      "jobTitle": "机械工艺技术员",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "mech",
+      "directionTitle": "机电一体化技术",
+      "mappedCourses": [
+        "mech-drawing",
+        "mech-base",
+        "mech-sensor"
+      ],
+      "mappedCourseTitles": [
+        "机械制图与CAD",
+        "机械基础",
+        "传感器与检测技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mech-process-a",
+          "title": "机械工艺技术员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-process-a.json"
+        },
+        {
+          "paperId": "mock-mech-process-b",
+          "title": "机械工艺技术员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mech-process-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mech-process.json"
+    },
+    {
+      "jobId": "job-auto-mechanic",
+      "jobTitle": "汽车机电维修技师",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "mappedCourses": [
+        "auto-structure",
+        "auto-elec",
+        "auto-diag"
+      ],
+      "mappedCourseTitles": [
+        "汽车构造",
+        "汽车电气设备",
+        "汽车故障诊断与维护"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-auto-mechanic-a",
+          "title": "汽车机电维修技师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-mechanic-a.json"
+        },
+        {
+          "paperId": "mock-auto-mechanic-b",
+          "title": "汽车机电维修技师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-mechanic-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-auto-mechanic.json"
+    },
+    {
+      "jobId": "job-auto-nev",
+      "jobTitle": "新能源汽车维修技师",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "mappedCourses": [
+        "auto-elec",
+        "auto-diag",
+        "auto-structure"
+      ],
+      "mappedCourseTitles": [
+        "汽车电气设备",
+        "汽车故障诊断与维护",
+        "汽车构造"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-auto-nev-a",
+          "title": "新能源汽车维修技师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-nev-a.json"
+        },
+        {
+          "paperId": "mock-auto-nev-b",
+          "title": "新能源汽车维修技师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-nev-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-auto-nev.json"
+    },
+    {
+      "jobId": "job-auto-inspector",
+      "jobTitle": "汽车检测诊断师",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "mappedCourses": [
+        "auto-diag",
+        "auto-structure",
+        "auto-elec"
+      ],
+      "mappedCourseTitles": [
+        "汽车故障诊断与维护",
+        "汽车构造",
+        "汽车电气设备"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-auto-inspector-a",
+          "title": "汽车检测诊断师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-inspector-a.json"
+        },
+        {
+          "paperId": "mock-auto-inspector-b",
+          "title": "汽车检测诊断师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-inspector-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-auto-inspector.json"
+    },
+    {
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "mappedCourses": [
+        "auto-structure",
+        "auto-elec",
+        "auto-diag"
+      ],
+      "mappedCourseTitles": [
+        "汽车构造",
+        "汽车电气设备",
+        "汽车故障诊断与维护"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-auto-service-a",
+          "title": "汽车售后服务顾问岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-service-a.json"
+        },
+        {
+          "paperId": "mock-auto-service-b",
+          "title": "汽车售后服务顾问岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-service-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-auto-service.json"
+    },
+    {
+      "jobId": "job-auto-parts",
+      "jobTitle": "汽车配件管理员",
+      "familyId": "fam-manufacturing",
+      "familyTitle": "机械与汽车制造",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "mappedCourses": [
+        "auto-structure",
+        "auto-elec",
+        "log-warehouse"
+      ],
+      "mappedCourseTitles": [
+        "汽车构造",
+        "汽车电气设备",
+        "仓储与配送"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-auto-parts-a",
+          "title": "汽车配件管理员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-parts-a.json"
+        },
+        {
+          "paperId": "mock-auto-parts-b",
+          "title": "汽车配件管理员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-auto-parts-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-auto-parts.json"
+    },
+    {
+      "jobId": "job-acct-cashier",
+      "jobTitle": "出纳员",
+      "familyId": "fam-finance",
+      "familyTitle": "财经与税务",
+      "directionId": "acct",
+      "directionTitle": "大数据与会计",
+      "mappedCourses": [
+        "acct-basic",
+        "acct-finance",
+        "acct-tax"
+      ],
+      "mappedCourseTitles": [
+        "基础会计",
+        "财务会计",
+        "纳税实务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-acct-cashier-a",
+          "title": "出纳员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-cashier-a.json"
+        },
+        {
+          "paperId": "mock-acct-cashier-b",
+          "title": "出纳员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-cashier-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-acct-cashier.json"
+    },
+    {
+      "jobId": "job-acct-assistant",
+      "jobTitle": "会计助理",
+      "familyId": "fam-finance",
+      "familyTitle": "财经与税务",
+      "directionId": "acct",
+      "directionTitle": "大数据与会计",
+      "mappedCourses": [
+        "acct-basic",
+        "acct-finance",
+        "acct-tax"
+      ],
+      "mappedCourseTitles": [
+        "基础会计",
+        "财务会计",
+        "纳税实务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-acct-assistant-a",
+          "title": "会计助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-assistant-a.json"
+        },
+        {
+          "paperId": "mock-acct-assistant-b",
+          "title": "会计助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-assistant-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-acct-assistant.json"
+    },
+    {
+      "jobId": "job-acct-cost",
+      "jobTitle": "成本核算员",
+      "familyId": "fam-finance",
+      "familyTitle": "财经与税务",
+      "directionId": "acct",
+      "directionTitle": "大数据与会计",
+      "mappedCourses": [
+        "acct-finance",
+        "acct-basic",
+        "acct-tax"
+      ],
+      "mappedCourseTitles": [
+        "财务会计",
+        "基础会计",
+        "纳税实务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-acct-cost-a",
+          "title": "成本核算员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-cost-a.json"
+        },
+        {
+          "paperId": "mock-acct-cost-b",
+          "title": "成本核算员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-cost-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-acct-cost.json"
+    },
+    {
+      "jobId": "job-acct-tax",
+      "jobTitle": "税务申报专员",
+      "familyId": "fam-finance",
+      "familyTitle": "财经与税务",
+      "directionId": "acct",
+      "directionTitle": "大数据与会计",
+      "mappedCourses": [
+        "acct-tax",
+        "acct-basic",
+        "acct-finance"
+      ],
+      "mappedCourseTitles": [
+        "纳税实务",
+        "基础会计",
+        "财务会计"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-acct-tax-a",
+          "title": "税务申报专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-tax-a.json"
+        },
+        {
+          "paperId": "mock-acct-tax-b",
+          "title": "税务申报专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-tax-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-acct-tax.json"
+    },
+    {
+      "jobId": "job-acct-clerk",
+      "jobTitle": "财务文员/财务共享专员",
+      "familyId": "fam-finance",
+      "familyTitle": "财经与税务",
+      "directionId": "acct",
+      "directionTitle": "大数据与会计",
+      "mappedCourses": [
+        "acct-basic",
+        "acct-finance",
+        "acct-tax"
+      ],
+      "mappedCourseTitles": [
+        "基础会计",
+        "财务会计",
+        "纳税实务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-acct-clerk-a",
+          "title": "财务文员/财务共享专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-clerk-a.json"
+        },
+        {
+          "paperId": "mock-acct-clerk-b",
+          "title": "财务文员/财务共享专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-acct-clerk-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-acct-clerk.json"
+    },
+    {
+      "jobId": "job-ecom-ops",
+      "jobTitle": "电商运营专员",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "ecom",
+      "directionTitle": "电子商务",
+      "mappedCourses": [
+        "ecom-basic",
+        "ecom-ops",
+        "ecom-marketing"
+      ],
+      "mappedCourseTitles": [
+        "电子商务基础",
+        "网店运营",
+        "网络营销与直播"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-ecom-ops-a",
+          "title": "电商运营专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-ops-a.json"
+        },
+        {
+          "paperId": "mock-ecom-ops-b",
+          "title": "电商运营专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-ops-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-ecom-ops.json"
+    },
+    {
+      "jobId": "job-ecom-service",
+      "jobTitle": "网店客服主管",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "ecom",
+      "directionTitle": "电子商务",
+      "mappedCourses": [
+        "ecom-basic",
+        "ecom-ops",
+        "career-lang"
+      ],
+      "mappedCourseTitles": [
+        "电子商务基础",
+        "网店运营",
+        "言语理解与表达"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-ecom-service-a",
+          "title": "网店客服主管岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-service-a.json"
+        },
+        {
+          "paperId": "mock-ecom-service-b",
+          "title": "网店客服主管岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-service-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-ecom-service.json"
+    },
+    {
+      "jobId": "job-ecom-live",
+      "jobTitle": "直播运营专员",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "ecom",
+      "directionTitle": "电子商务",
+      "mappedCourses": [
+        "ecom-marketing",
+        "ecom-ops",
+        "ecom-basic"
+      ],
+      "mappedCourseTitles": [
+        "网络营销与直播",
+        "网店运营",
+        "电子商务基础"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-ecom-live-a",
+          "title": "直播运营专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-live-a.json"
+        },
+        {
+          "paperId": "mock-ecom-live-b",
+          "title": "直播运营专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-live-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-ecom-live.json"
+    },
+    {
+      "jobId": "job-ecom-content",
+      "jobTitle": "电商内容运营",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "ecom",
+      "directionTitle": "电子商务",
+      "mappedCourses": [
+        "ecom-marketing",
+        "ecom-ops",
+        "digi-video"
+      ],
+      "mappedCourseTitles": [
+        "网络营销与直播",
+        "网店运营",
+        "短视频与新媒体"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-ecom-content-a",
+          "title": "电商内容运营岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-content-a.json"
+        },
+        {
+          "paperId": "mock-ecom-content-b",
+          "title": "电商内容运营岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-content-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-ecom-content.json"
+    },
+    {
+      "jobId": "job-ecom-data",
+      "jobTitle": "电商数据分析专员",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "ecom",
+      "directionTitle": "电子商务",
+      "mappedCourses": [
+        "ecom-ops",
+        "data-viz",
+        "ecom-basic"
+      ],
+      "mappedCourseTitles": [
+        "网店运营",
+        "数据可视化与报表",
+        "电子商务基础"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-ecom-data-a",
+          "title": "电商数据分析专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-data-a.json"
+        },
+        {
+          "paperId": "mock-ecom-data-b",
+          "title": "电商数据分析专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-ecom-data-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-ecom-data.json"
+    },
+    {
+      "jobId": "job-log-warehouse",
+      "jobTitle": "仓储管理员",
+      "familyId": "fam-logistics",
+      "familyTitle": "物流与供应链",
+      "directionId": "log",
+      "directionTitle": "现代物流管理",
+      "mappedCourses": [
+        "log-basic",
+        "log-warehouse",
+        "log-scm"
+      ],
+      "mappedCourseTitles": [
+        "物流基础",
+        "仓储与配送",
+        "供应链管理"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-log-warehouse-a",
+          "title": "仓储管理员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-warehouse-a.json"
+        },
+        {
+          "paperId": "mock-log-warehouse-b",
+          "title": "仓储管理员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-warehouse-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-log-warehouse.json"
+    },
+    {
+      "jobId": "job-log-dispatch",
+      "jobTitle": "物流调度员",
+      "familyId": "fam-logistics",
+      "familyTitle": "物流与供应链",
+      "directionId": "log",
+      "directionTitle": "现代物流管理",
+      "mappedCourses": [
+        "log-warehouse",
+        "log-scm",
+        "log-basic"
+      ],
+      "mappedCourseTitles": [
+        "仓储与配送",
+        "供应链管理",
+        "物流基础"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-log-dispatch-a",
+          "title": "物流调度员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-dispatch-a.json"
+        },
+        {
+          "paperId": "mock-log-dispatch-b",
+          "title": "物流调度员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-dispatch-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-log-dispatch.json"
+    },
+    {
+      "jobId": "job-log-delivery",
+      "jobTitle": "配送主管助理",
+      "familyId": "fam-logistics",
+      "familyTitle": "物流与供应链",
+      "directionId": "log",
+      "directionTitle": "现代物流管理",
+      "mappedCourses": [
+        "log-warehouse",
+        "log-basic",
+        "career-quant"
+      ],
+      "mappedCourseTitles": [
+        "仓储与配送",
+        "物流基础",
+        "数量关系与资料分析"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-log-delivery-a",
+          "title": "配送主管助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-delivery-a.json"
+        },
+        {
+          "paperId": "mock-log-delivery-b",
+          "title": "配送主管助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-delivery-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-log-delivery.json"
+    },
+    {
+      "jobId": "job-log-procurement",
+      "jobTitle": "采购助理",
+      "familyId": "fam-logistics",
+      "familyTitle": "物流与供应链",
+      "directionId": "log",
+      "directionTitle": "现代物流管理",
+      "mappedCourses": [
+        "log-scm",
+        "log-basic",
+        "acct-basic"
+      ],
+      "mappedCourseTitles": [
+        "供应链管理",
+        "物流基础",
+        "基础会计"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-log-procurement-a",
+          "title": "采购助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-procurement-a.json"
+        },
+        {
+          "paperId": "mock-log-procurement-b",
+          "title": "采购助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-procurement-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-log-procurement.json"
+    },
+    {
+      "jobId": "job-log-scm",
+      "jobTitle": "供应链专员",
+      "familyId": "fam-logistics",
+      "familyTitle": "物流与供应链",
+      "directionId": "log",
+      "directionTitle": "现代物流管理",
+      "mappedCourses": [
+        "log-scm",
+        "log-warehouse",
+        "log-basic"
+      ],
+      "mappedCourseTitles": [
+        "供应链管理",
+        "仓储与配送",
+        "物流基础"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-log-scm-a",
+          "title": "供应链专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-scm-a.json"
+        },
+        {
+          "paperId": "mock-log-scm-b",
+          "title": "供应链专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-log-scm-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-log-scm.json"
+    },
+    {
+      "jobId": "job-mkt-sales",
+      "jobTitle": "销售代表",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "mkt",
+      "directionTitle": "市场营销",
+      "mappedCourses": [
+        "mkt-basic",
+        "mkt-consumer",
+        "mkt-sales"
+      ],
+      "mappedCourseTitles": [
+        "市场营销基础",
+        "消费者行为分析",
+        "销售与商务谈判"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mkt-sales-a",
+          "title": "销售代表岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-sales-a.json"
+        },
+        {
+          "paperId": "mock-mkt-sales-b",
+          "title": "销售代表岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-sales-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mkt-sales.json"
+    },
+    {
+      "jobId": "job-mkt-promotion",
+      "jobTitle": "市场推广专员",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "mkt",
+      "directionTitle": "市场营销",
+      "mappedCourses": [
+        "mkt-basic",
+        "mkt-consumer",
+        "ecom-marketing"
+      ],
+      "mappedCourseTitles": [
+        "市场营销基础",
+        "消费者行为分析",
+        "网络营销与直播"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mkt-promotion-a",
+          "title": "市场推广专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-promotion-a.json"
+        },
+        {
+          "paperId": "mock-mkt-promotion-b",
+          "title": "市场推广专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-promotion-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mkt-promotion.json"
+    },
+    {
+      "jobId": "job-mkt-brand",
+      "jobTitle": "品牌策划助理",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "mkt",
+      "directionTitle": "市场营销",
+      "mappedCourses": [
+        "mkt-basic",
+        "mkt-consumer",
+        "ecom-marketing"
+      ],
+      "mappedCourseTitles": [
+        "市场营销基础",
+        "消费者行为分析",
+        "网络营销与直播"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mkt-brand-a",
+          "title": "品牌策划助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-brand-a.json"
+        },
+        {
+          "paperId": "mock-mkt-brand-b",
+          "title": "品牌策划助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-brand-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mkt-brand.json"
+    },
+    {
+      "jobId": "job-mkt-account",
+      "jobTitle": "客户经理",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "mkt",
+      "directionTitle": "市场营销",
+      "mappedCourses": [
+        "mkt-sales",
+        "mkt-basic",
+        "mkt-consumer"
+      ],
+      "mappedCourseTitles": [
+        "销售与商务谈判",
+        "市场营销基础",
+        "消费者行为分析"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mkt-account-a",
+          "title": "客户经理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-account-a.json"
+        },
+        {
+          "paperId": "mock-mkt-account-b",
+          "title": "客户经理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-account-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mkt-account.json"
+    },
+    {
+      "jobId": "job-mkt-bd",
+      "jobTitle": "商务拓展专员",
+      "familyId": "fam-commerce",
+      "familyTitle": "商贸与电商",
+      "directionId": "mkt",
+      "directionTitle": "市场营销",
+      "mappedCourses": [
+        "mkt-sales",
+        "mkt-basic",
+        "mkt-consumer"
+      ],
+      "mappedCourseTitles": [
+        "销售与商务谈判",
+        "市场营销基础",
+        "消费者行为分析"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-mkt-bd-a",
+          "title": "商务拓展专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-bd-a.json"
+        },
+        {
+          "paperId": "mock-mkt-bd-b",
+          "title": "商务拓展专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-mkt-bd-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-mkt-bd.json"
+    },
+    {
+      "jobId": "job-nurse-clinical",
+      "jobTitle": "临床护士",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "mappedCourses": [
+        "nurse-basic",
+        "nurse-internal",
+        "nurse-surgical"
+      ],
+      "mappedCourseTitles": [
+        "基础护理技术",
+        "内科护理",
+        "外科护理"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-nurse-clinical-a",
+          "title": "临床护士岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-clinical-a.json"
+        },
+        {
+          "paperId": "mock-nurse-clinical-b",
+          "title": "临床护士岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-clinical-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-nurse-clinical.json"
+    },
+    {
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "mappedCourses": [
+        "nurse-basic",
+        "nurse-internal",
+        "elder-care"
+      ],
+      "mappedCourseTitles": [
+        "基础护理技术",
+        "内科护理",
+        "老年照护"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-nurse-community-a",
+          "title": "社区护士岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-community-a.json"
+        },
+        {
+          "paperId": "mock-nurse-community-b",
+          "title": "社区护士岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-community-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-nurse-community.json"
+    },
+    {
+      "jobId": "job-nurse-internal",
+      "jobTitle": "内科护士",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "mappedCourses": [
+        "nurse-internal",
+        "nurse-basic",
+        "nurse-surgical"
+      ],
+      "mappedCourseTitles": [
+        "内科护理",
+        "基础护理技术",
+        "外科护理"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-nurse-internal-a",
+          "title": "内科护士岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-internal-a.json"
+        },
+        {
+          "paperId": "mock-nurse-internal-b",
+          "title": "内科护士岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-internal-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-nurse-internal.json"
+    },
+    {
+      "jobId": "job-nurse-surgical",
+      "jobTitle": "外科护士",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "mappedCourses": [
+        "nurse-surgical",
+        "nurse-basic",
+        "nurse-internal"
+      ],
+      "mappedCourseTitles": [
+        "外科护理",
+        "基础护理技术",
+        "内科护理"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-nurse-surgical-a",
+          "title": "外科护士岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-surgical-a.json"
+        },
+        {
+          "paperId": "mock-nurse-surgical-b",
+          "title": "外科护士岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-surgical-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-nurse-surgical.json"
+    },
+    {
+      "jobId": "job-nurse-rehab",
+      "jobTitle": "康复护理员",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "mappedCourses": [
+        "nurse-basic",
+        "elder-rehab",
+        "elder-care"
+      ],
+      "mappedCourseTitles": [
+        "基础护理技术",
+        "老年康复",
+        "老年照护"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-nurse-rehab-a",
+          "title": "康复护理员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-rehab-a.json"
+        },
+        {
+          "paperId": "mock-nurse-rehab-b",
+          "title": "康复护理员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-nurse-rehab-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-nurse-rehab.json"
+    },
+    {
+      "jobId": "job-elder-caregiver",
+      "jobTitle": "养老护理员",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "elder",
+      "directionTitle": "智慧健康养老服务与管理",
+      "mappedCourses": [
+        "elder-care",
+        "elder-rehab",
+        "elder-admin"
+      ],
+      "mappedCourseTitles": [
+        "老年照护",
+        "老年康复",
+        "养老机构管理"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elder-caregiver-a",
+          "title": "养老护理员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-caregiver-a.json"
+        },
+        {
+          "paperId": "mock-elder-caregiver-b",
+          "title": "养老护理员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-caregiver-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elder-caregiver.json"
+    },
+    {
+      "jobId": "job-elder-dementia",
+      "jobTitle": "失智照护专员",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "elder",
+      "directionTitle": "智慧健康养老服务与管理",
+      "mappedCourses": [
+        "elder-care",
+        "elder-rehab",
+        "nurse-basic"
+      ],
+      "mappedCourseTitles": [
+        "老年照护",
+        "老年康复",
+        "基础护理技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elder-dementia-a",
+          "title": "失智照护专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-dementia-a.json"
+        },
+        {
+          "paperId": "mock-elder-dementia-b",
+          "title": "失智照护专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-dementia-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elder-dementia.json"
+    },
+    {
+      "jobId": "job-elder-rehab",
+      "jobTitle": "老年康复辅助员",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "elder",
+      "directionTitle": "智慧健康养老服务与管理",
+      "mappedCourses": [
+        "elder-rehab",
+        "elder-care",
+        "nurse-basic"
+      ],
+      "mappedCourseTitles": [
+        "老年康复",
+        "老年照护",
+        "基础护理技术"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elder-rehab-a",
+          "title": "老年康复辅助员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-rehab-a.json"
+        },
+        {
+          "paperId": "mock-elder-rehab-b",
+          "title": "老年康复辅助员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-rehab-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elder-rehab.json"
+    },
+    {
+      "jobId": "job-elder-manager",
+      "jobTitle": "养老机构管理员",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "elder",
+      "directionTitle": "智慧健康养老服务与管理",
+      "mappedCourses": [
+        "elder-admin",
+        "elder-care",
+        "elder-rehab"
+      ],
+      "mappedCourseTitles": [
+        "养老机构管理",
+        "老年照护",
+        "老年康复"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elder-manager-a",
+          "title": "养老机构管理员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-manager-a.json"
+        },
+        {
+          "paperId": "mock-elder-manager-b",
+          "title": "养老机构管理员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-manager-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elder-manager.json"
+    },
+    {
+      "jobId": "job-elder-community",
+      "jobTitle": "社区养老服务专员",
+      "familyId": "fam-health",
+      "familyTitle": "健康照护与养老服务",
+      "directionId": "elder",
+      "directionTitle": "智慧健康养老服务与管理",
+      "mappedCourses": [
+        "elder-care",
+        "elder-admin",
+        "elder-rehab"
+      ],
+      "mappedCourseTitles": [
+        "老年照护",
+        "养老机构管理",
+        "老年康复"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-elder-community-a",
+          "title": "社区养老服务专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-community-a.json"
+        },
+        {
+          "paperId": "mock-elder-community-b",
+          "title": "社区养老服务专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-elder-community-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-elder-community.json"
+    },
+    {
+      "jobId": "job-tour-guide",
+      "jobTitle": "导游",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "tour",
+      "directionTitle": "旅游管理",
+      "mappedCourses": [
+        "tour-guide",
+        "tour-culture",
+        "tour-policy"
+      ],
+      "mappedCourseTitles": [
+        "导游业务",
+        "旅游文化",
+        "旅游政策与法规"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-tour-guide-a",
+          "title": "导游岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-guide-a.json"
+        },
+        {
+          "paperId": "mock-tour-guide-b",
+          "title": "导游岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-guide-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-tour-guide.json"
+    },
+    {
+      "jobId": "job-tour-operator",
+      "jobTitle": "旅行社计调员",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "tour",
+      "directionTitle": "旅游管理",
+      "mappedCourses": [
+        "tour-guide",
+        "tour-policy",
+        "tour-culture"
+      ],
+      "mappedCourseTitles": [
+        "导游业务",
+        "旅游政策与法规",
+        "旅游文化"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-tour-operator-a",
+          "title": "旅行社计调员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-operator-a.json"
+        },
+        {
+          "paperId": "mock-tour-operator-b",
+          "title": "旅行社计调员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-operator-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-tour-operator.json"
+    },
+    {
+      "jobId": "job-tour-scenic",
+      "jobTitle": "景区服务专员",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "tour",
+      "directionTitle": "旅游管理",
+      "mappedCourses": [
+        "tour-guide",
+        "tour-culture",
+        "tour-policy"
+      ],
+      "mappedCourseTitles": [
+        "导游业务",
+        "旅游文化",
+        "旅游政策与法规"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-tour-scenic-a",
+          "title": "景区服务专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-scenic-a.json"
+        },
+        {
+          "paperId": "mock-tour-scenic-b",
+          "title": "景区服务专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-scenic-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-tour-scenic.json"
+    },
+    {
+      "jobId": "job-tour-consultant",
+      "jobTitle": "旅游顾问",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "tour",
+      "directionTitle": "旅游管理",
+      "mappedCourses": [
+        "tour-guide",
+        "tour-culture",
+        "tour-policy"
+      ],
+      "mappedCourseTitles": [
+        "导游业务",
+        "旅游文化",
+        "旅游政策与法规"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-tour-consultant-a",
+          "title": "旅游顾问岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-consultant-a.json"
+        },
+        {
+          "paperId": "mock-tour-consultant-b",
+          "title": "旅游顾问岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-consultant-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-tour-consultant.json"
+    },
+    {
+      "jobId": "job-tour-study",
+      "jobTitle": "研学旅行指导师",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "tour",
+      "directionTitle": "旅游管理",
+      "mappedCourses": [
+        "tour-guide",
+        "tour-culture",
+        "tour-policy"
+      ],
+      "mappedCourseTitles": [
+        "导游业务",
+        "旅游文化",
+        "旅游政策与法规"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-tour-study-a",
+          "title": "研学旅行指导师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-study-a.json"
+        },
+        {
+          "paperId": "mock-tour-study-b",
+          "title": "研学旅行指导师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-tour-study-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-tour-study.json"
+    },
+    {
+      "jobId": "job-hotel-front",
+      "jobTitle": "前厅接待员",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "hotel",
+      "directionTitle": "酒店管理与数字化运营",
+      "mappedCourses": [
+        "hotel-front",
+        "hotel-house",
+        "hotel-food"
+      ],
+      "mappedCourseTitles": [
+        "前厅服务",
+        "客房服务",
+        "餐饮服务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-hotel-front-a",
+          "title": "前厅接待员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-front-a.json"
+        },
+        {
+          "paperId": "mock-hotel-front-b",
+          "title": "前厅接待员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-front-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-hotel-front.json"
+    },
+    {
+      "jobId": "job-hotel-house",
+      "jobTitle": "客房服务员",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "hotel",
+      "directionTitle": "酒店管理与数字化运营",
+      "mappedCourses": [
+        "hotel-house",
+        "hotel-front",
+        "hotel-food"
+      ],
+      "mappedCourseTitles": [
+        "客房服务",
+        "前厅服务",
+        "餐饮服务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-hotel-house-a",
+          "title": "客房服务员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-house-a.json"
+        },
+        {
+          "paperId": "mock-hotel-house-b",
+          "title": "客房服务员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-house-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-hotel-house.json"
+    },
+    {
+      "jobId": "job-hotel-food",
+      "jobTitle": "餐饮服务员",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "hotel",
+      "directionTitle": "酒店管理与数字化运营",
+      "mappedCourses": [
+        "hotel-food",
+        "hotel-house",
+        "hotel-front"
+      ],
+      "mappedCourseTitles": [
+        "餐饮服务",
+        "客房服务",
+        "前厅服务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-hotel-food-a",
+          "title": "餐饮服务员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-food-a.json"
+        },
+        {
+          "paperId": "mock-hotel-food-b",
+          "title": "餐饮服务员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-food-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-hotel-food.json"
+    },
+    {
+      "jobId": "job-hotel-banquet",
+      "jobTitle": "宴会会议服务专员",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "hotel",
+      "directionTitle": "酒店管理与数字化运营",
+      "mappedCourses": [
+        "hotel-food",
+        "hotel-front",
+        "hotel-house"
+      ],
+      "mappedCourseTitles": [
+        "餐饮服务",
+        "前厅服务",
+        "客房服务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-hotel-banquet-a",
+          "title": "宴会会议服务专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-banquet-a.json"
+        },
+        {
+          "paperId": "mock-hotel-banquet-b",
+          "title": "宴会会议服务专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-banquet-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-hotel-banquet.json"
+    },
+    {
+      "jobId": "job-hotel-guest",
+      "jobTitle": "礼宾与宾客关系专员",
+      "familyId": "fam-tourism",
+      "familyTitle": "旅游与酒店服务",
+      "directionId": "hotel",
+      "directionTitle": "酒店管理与数字化运营",
+      "mappedCourses": [
+        "hotel-front",
+        "hotel-food",
+        "hotel-house"
+      ],
+      "mappedCourseTitles": [
+        "前厅服务",
+        "餐饮服务",
+        "客房服务"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-hotel-guest-a",
+          "title": "礼宾与宾客关系专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-guest-a.json"
+        },
+        {
+          "paperId": "mock-hotel-guest-b",
+          "title": "礼宾与宾客关系专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-hotel-guest-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-hotel-guest.json"
+    },
+    {
+      "jobId": "job-digi-graphic",
+      "jobTitle": "平面设计师",
+      "familyId": "fam-digital",
+      "familyTitle": "数字媒体与设计",
+      "directionId": "digi",
+      "directionTitle": "数字媒体技术",
+      "mappedCourses": [
+        "digi-design",
+        "digi-image",
+        "digi-video"
+      ],
+      "mappedCourseTitles": [
+        "设计基础",
+        "图像处理",
+        "短视频与新媒体"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-digi-graphic-a",
+          "title": "平面设计师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-graphic-a.json"
+        },
+        {
+          "paperId": "mock-digi-graphic-b",
+          "title": "平面设计师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-graphic-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-digi-graphic.json"
+    },
+    {
+      "jobId": "job-digi-ecommerce",
+      "jobTitle": "电商美工",
+      "familyId": "fam-digital",
+      "familyTitle": "数字媒体与设计",
+      "directionId": "digi",
+      "directionTitle": "数字媒体技术",
+      "mappedCourses": [
+        "digi-image",
+        "digi-design",
+        "digi-video"
+      ],
+      "mappedCourseTitles": [
+        "图像处理",
+        "设计基础",
+        "短视频与新媒体"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-digi-ecommerce-a",
+          "title": "电商美工岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-ecommerce-a.json"
+        },
+        {
+          "paperId": "mock-digi-ecommerce-b",
+          "title": "电商美工岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-ecommerce-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-digi-ecommerce.json"
+    },
+    {
+      "jobId": "job-digi-video",
+      "jobTitle": "短视频剪辑师",
+      "familyId": "fam-digital",
+      "familyTitle": "数字媒体与设计",
+      "directionId": "digi",
+      "directionTitle": "数字媒体技术",
+      "mappedCourses": [
+        "digi-video",
+        "digi-image",
+        "digi-design"
+      ],
+      "mappedCourseTitles": [
+        "短视频与新媒体",
+        "图像处理",
+        "设计基础"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-digi-video-a",
+          "title": "短视频剪辑师岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-video-a.json"
+        },
+        {
+          "paperId": "mock-digi-video-b",
+          "title": "短视频剪辑师岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-video-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-digi-video.json"
+    },
+    {
+      "jobId": "job-digi-newmedia",
+      "jobTitle": "新媒体编辑",
+      "familyId": "fam-digital",
+      "familyTitle": "数字媒体与设计",
+      "directionId": "digi",
+      "directionTitle": "数字媒体技术",
+      "mappedCourses": [
+        "digi-video",
+        "digi-design",
+        "ecom-marketing"
+      ],
+      "mappedCourseTitles": [
+        "短视频与新媒体",
+        "设计基础",
+        "网络营销与直播"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-digi-newmedia-a",
+          "title": "新媒体编辑岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-newmedia-a.json"
+        },
+        {
+          "paperId": "mock-digi-newmedia-b",
+          "title": "新媒体编辑岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-newmedia-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-digi-newmedia.json"
+    },
+    {
+      "jobId": "job-digi-ui",
+      "jobTitle": "UI设计助理",
+      "familyId": "fam-digital",
+      "familyTitle": "数字媒体与设计",
+      "directionId": "digi",
+      "directionTitle": "数字媒体技术",
+      "mappedCourses": [
+        "digi-image",
+        "digi-design",
+        "digi-video"
+      ],
+      "mappedCourseTitles": [
+        "图像处理",
+        "设计基础",
+        "短视频与新媒体"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-digi-ui-a",
+          "title": "UI设计助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-ui-a.json"
+        },
+        {
+          "paperId": "mock-digi-ui-b",
+          "title": "UI设计助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-digi-ui-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-digi-ui.json"
+    },
+    {
+      "jobId": "job-career-admin",
+      "jobTitle": "行政文员",
+      "familyId": "fam-support",
+      "familyTitle": "通用职能与商务支持",
+      "directionId": "career",
+      "directionTitle": "通用职业能力",
+      "mappedCourses": [
+        "career-lang",
+        "career-quant",
+        "career-logic"
+      ],
+      "mappedCourseTitles": [
+        "言语理解与表达",
+        "数量关系与资料分析",
+        "判断推理与职业素养"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-career-admin-a",
+          "title": "行政文员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-admin-a.json"
+        },
+        {
+          "paperId": "mock-career-admin-b",
+          "title": "行政文员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-admin-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-career-admin.json"
+    },
+    {
+      "jobId": "job-career-hr",
+      "jobTitle": "人力资源助理",
+      "familyId": "fam-support",
+      "familyTitle": "通用职能与商务支持",
+      "directionId": "career",
+      "directionTitle": "通用职业能力",
+      "mappedCourses": [
+        "career-lang",
+        "career-quant",
+        "career-logic"
+      ],
+      "mappedCourseTitles": [
+        "言语理解与表达",
+        "数量关系与资料分析",
+        "判断推理与职业素养"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-career-hr-a",
+          "title": "人力资源助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-hr-a.json"
+        },
+        {
+          "paperId": "mock-career-hr-b",
+          "title": "人力资源助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-hr-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-career-hr.json"
+    },
+    {
+      "jobId": "job-career-service",
+      "jobTitle": "客服专员",
+      "familyId": "fam-support",
+      "familyTitle": "通用职能与商务支持",
+      "directionId": "career",
+      "directionTitle": "通用职业能力",
+      "mappedCourses": [
+        "ecom-ops",
+        "career-lang",
+        "career-logic"
+      ],
+      "mappedCourseTitles": [
+        "网店运营",
+        "言语理解与表达",
+        "判断推理与职业素养"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-career-service-a",
+          "title": "客服专员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-service-a.json"
+        },
+        {
+          "paperId": "mock-career-service-b",
+          "title": "客服专员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-service-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-career-service.json"
+    },
+    {
+      "jobId": "job-career-sales",
+      "jobTitle": "销售助理",
+      "familyId": "fam-support",
+      "familyTitle": "通用职能与商务支持",
+      "directionId": "career",
+      "directionTitle": "通用职业能力",
+      "mappedCourses": [
+        "mkt-sales",
+        "career-lang",
+        "career-quant"
+      ],
+      "mappedCourseTitles": [
+        "销售与商务谈判",
+        "言语理解与表达",
+        "数量关系与资料分析"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-career-sales-a",
+          "title": "销售助理岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-sales-a.json"
+        },
+        {
+          "paperId": "mock-career-sales-b",
+          "title": "销售助理岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-sales-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-career-sales.json"
+    },
+    {
+      "jobId": "job-career-clerk",
+      "jobTitle": "商务文员",
+      "familyId": "fam-support",
+      "familyTitle": "通用职能与商务支持",
+      "directionId": "career",
+      "directionTitle": "通用职业能力",
+      "mappedCourses": [
+        "career-lang",
+        "career-quant",
+        "career-logic"
+      ],
+      "mappedCourseTitles": [
+        "言语理解与表达",
+        "数量关系与资料分析",
+        "判断推理与职业素养"
+      ],
+      "jobSpecificCount": 24,
+      "mappedCourseCount": 72,
+      "corePackCount": 96,
+      "mockPapers": [
+        {
+          "paperId": "mock-career-clerk-a",
+          "title": "商务文员岗位笔试模拟卷（A卷）",
+          "variant": "A",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-clerk-a.json"
+        },
+        {
+          "paperId": "mock-career-clerk-b",
+          "title": "商务文员岗位笔试模拟卷（B卷）",
+          "variant": "B",
+          "questionCount": 40,
+          "totalScore": 100,
+          "durationMinutes": 90,
+          "file": "jobs/mock-papers/mock-career-clerk-b.json"
+        }
+      ],
+      "packFile": "jobs/bank/jobs/job-career-clerk.json"
+    }
+  ]
+}

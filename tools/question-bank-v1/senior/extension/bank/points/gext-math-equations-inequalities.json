@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-math",
+  "categoryTitle": "数学",
+  "pointId": "gext-math-equations-inequalities",
+  "topic": "等式与不等式",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-math-equations-inequalities-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "不等式 $x^2-x-6<0$ 的解集是（　　）",
+      "options": [
+        {"id": "A", "text": "$(-\\infty,-2)\\cup(3,+\\infty)$"},
+        {"id": "B", "text": "$(-3,2)$"},
+        {"id": "C", "text": "$(-2,3)$"},
+        {"id": "D", "text": "$(-\\infty,-3)\\cup(2,+\\infty)$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。原不等式可化为 $(x-3)(x+2)<0$，相应方程的两根为 $-2$ 和 $3$，且二次项系数为正，所以解集为两根之间，即 $(-2,3)$，选 C。A 项是 $x^2-x-6>0$ 的解集，把不等号方向弄反了；B 项把两根误算成 $-3$ 和 $2$；D 项既算错了两根，又把解集取成了两根之外。",
+      "tags": ["一元二次不等式", "解集", "因式分解"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-equations-inequalities-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "若关于 $x$ 的不等式 $x^2-2x+a<0$ 的解集为空集，则实数 $a$ 的取值范围是（　　）",
+      "options": [
+        {"id": "A", "text": "$a<1$"},
+        {"id": "B", "text": "$a\\le1$"},
+        {"id": "C", "text": "$a>1$"},
+        {"id": "D", "text": "$a\\ge1$"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。$x^2-2x+a=(x-1)^2+a-1$，其最小值为 $a-1$。不等式 $x^2-2x+a<0$ 的解集为空集，等价于 $a-1\\ge0$，即 $a\\ge1$，选 D。当 $a=1$ 时，$(x-1)^2<0$ 无解，符合题意，所以端点 $a=1$ 可以取到；A、B 两项都包含 $a<1$ 的情形（如 $a=0$ 时 $x^2-2x<0$ 有解），C 项漏掉了 $a=1$。",
+      "tags": ["一元二次不等式", "空集", "参数范围"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-equations-inequalities-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知 $x>0$，$y>0$，且 $x+2y=1$。\n（1）求 $\\frac{1}{x}+\\frac{1}{y}$ 的最小值；\n（2）求 $xy$ 的最大值。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）$\\frac{1}{x}+\\frac{1}{y}$ 的最小值为 $3+2\\sqrt{2}$；（2）$xy$ 的最大值为 $\\frac{1}{8}$。\n（1）由 $x+2y=1$，得\n$$\\frac{1}{x}+\\frac{1}{y}=\\left(\\frac{1}{x}+\\frac{1}{y}\\right)(x+2y)=1+\\frac{2y}{x}+\\frac{x}{y}+2=3+\\frac{2y}{x}+\\frac{x}{y}.$$\n因为 $x>0$，$y>0$，由基本不等式得 $\\frac{2y}{x}+\\frac{x}{y}\\ge2\\sqrt{\\frac{2y}{x}\\cdot\\frac{x}{y}}=2\\sqrt{2}$，所以 $\\frac{1}{x}+\\frac{1}{y}\\ge3+2\\sqrt{2}$。当且仅当 $\\frac{2y}{x}=\\frac{x}{y}$，即 $x=\\sqrt{2}y$ 时取等号，结合 $x+2y=1$ 解得 $x=\\sqrt{2}-1$，$y=\\frac{2-\\sqrt{2}}{2}$，等号可以成立，故最小值为 $3+2\\sqrt{2}$。\n（2）由 $x>0$，$y>0$ 及基本不等式，得 $1=x+2y\\ge2\\sqrt{2xy}$，所以 $xy\\le\\frac{1}{8}$。当且仅当 $x=2y$ 且 $x+2y=1$，即 $x=\\frac{1}{2}$，$y=\\frac{1}{4}$ 时取等号，故 $xy$ 的最大值为 $\\frac{1}{8}$。\n评分要点：第（1）问 6 分：①把目标式乘以 $x+2y=1$ 并展开正确（2 分）；②对 $\\frac{2y}{x}+\\frac{x}{y}$ 正确使用基本不等式得出 $3+2\\sqrt{2}$（2 分）；③求出取等条件 $x=\\sqrt{2}-1$，$y=\\frac{2-\\sqrt{2}}{2}$ 并确认可取（2 分）。第（2）问 4 分：①对 $x+2y$ 正确使用基本不等式得出 $xy\\le\\frac{1}{8}$（2 分）；②求出取等条件 $x=\\frac{1}{2}$，$y=\\frac{1}{4}$ 并作答（2 分）。若第（1）问只写出最小值而未验证等号能否成立，扣 1 分；第（2）问忽略等号条件扣 1 分。用其他等价变形（如乘“1”后配凑）得到同样结果并说明取等条件的，同样给分。本题满分 10 分。",
+      "explanation": "思路：两问都先利用 $x+2y=1$ 作代换，把目标式化为适合基本不等式的形式，再验证等号成立的条件能否与已知等式同时满足。易错点：第（1）问直接对 $\\frac{1}{x}+\\frac{1}{y}$ 用基本不等式却无法得到定值，或只写出 $3+2\\sqrt{2}$ 而不验证取等条件；第（2）问把 $x+2y\\ge2\\sqrt{2xy}$ 中的系数弄错，或忽略 $x=2y$ 的取等条件。检验：取 $x=\\sqrt{2}-1$，$y=\\frac{2-\\sqrt{2}}{2}$，有 $x+2y=1$，且 $\\frac{1}{x}+\\frac{1}{y}=(\\sqrt{2}+1)+(2+\\sqrt{2})=3+2\\sqrt{2}$；取 $x=\\frac{1}{2}$，$y=\\frac{1}{4}$，有 $xy=\\frac{1}{8}$。",
+      "tags": ["基本不等式", "一的代换", "最值", "等号成立条件"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-equations-inequalities-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于不等式的性质与基本不等式，下列判断中正确的有（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "若 $a>b>0$，则 $\\frac{1}{a}<\\frac{1}{b}$"},
+        {"id": "B", "text": "若 $a>b$，则 $ac^2>bc^2$"},
+        {"id": "C", "text": "对任意实数 $a,b$，都有 $a^2+b^2\\ge2ab$"},
+        {"id": "D", "text": "若 $x<0$，则 $x+\\frac{1}{x}\\le-2$"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 正确：$a>b>0$ 时 $ab>0$，由 $a>b$ 两边同除以 $ab$ 得 $\\frac{1}{b}>\\frac{1}{a}$，即 $\\frac{1}{a}<\\frac{1}{b}$。B 错误：当 $c=0$ 时 $ac^2=bc^2=0$，不满足严格大于。C 正确：$a^2+b^2-2ab=(a-b)^2\\ge0$，所以 $a^2+b^2\\ge2ab$ 对任意实数恒成立。D 正确：因为 $x<0$，所以 $-x>0$，由基本不等式 $(-x)+\\frac{1}{-x}\\ge2$，两边同乘 $-1$ 得 $x+\\frac{1}{x}\\le-2$，当且仅当 $x=-1$ 时取等号。",
+      "tags": ["不等式性质", "基本不等式", "反例"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-equations-inequalities-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "已知关于 $x$ 的不等式 $x^2-(a+1)x+a<0$ 的解集中恰有 $2$ 个整数，则实数 $a$ 的取值范围是（　　）",
+      "options": [
+        {"id": "A", "text": "$[-2,-1)\\cup(3,4]$"},
+        {"id": "B", "text": "$(3,4]$"},
+        {"id": "C", "text": "$[-2,-1)\\cup(3,4)$"},
+        {"id": "D", "text": "$[-2,-1]\\cup[3,4]$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。原不等式可化为 $(x-1)(x-a)<0$。当 $a>1$ 时，解集为 $(1,a)$，其中恰有 $2$ 个整数需 $2,3\\in(1,a)$ 且 $4\\notin(1,a)$，即 $3<a\\le4$。当 $a=1$ 时，不等式为 $(x-1)^2<0$，解集为空集。当 $a<1$ 时，解集为 $(a,1)$，其中恰有 $2$ 个整数需 $-1,0\\in(a,1)$ 且 $-2\\notin(a,1)$，即 $-2\\le a<-1$。综上 $a\\in[-2,-1)\\cup(3,4]$，选 A。B 项只考虑了 $a>1$ 的情形，漏掉了 $a<1$；C 项漏掉了 $a=4$（此时 $(1,4)$ 中恰有整数 $2,3$）；D 项误包含 $a=-1$ 和 $a=3$（此时解集中分别只有 $1$ 个整数 $0$ 和 $2$）。",
+      "tags": ["一元二次不等式", "整数解", "分类讨论", "参数范围"],
+      "source": "原创"
+    }
+  ]
+}

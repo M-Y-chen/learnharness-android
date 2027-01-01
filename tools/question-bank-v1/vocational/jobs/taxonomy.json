@@ -1,0 +1,753 @@
+{
+  "version": "jobs-1.0",
+  "stageId": "vocational",
+  "generatedAt": "2027-01-01",
+  "title": "职业教育岗位题库分类（岗位优先）",
+  "description": "以岗位为第一入口：12 个岗位大类、80 个具体岗位；每个岗位映射 3 门专业课程（72 道章节题），另有 24 道岗位专项题与 A/B 两套岗位模拟卷（每套 40 题/100 分/90 分钟）。",
+  "families": [
+    {"id": "fam-software", "title": "互联网与软件"},
+    {"id": "fam-network", "title": "网络与安全"},
+    {"id": "fam-data", "title": "数据与人工智能"},
+    {"id": "fam-electrical", "title": "电子电气与自动化"},
+    {"id": "fam-manufacturing", "title": "机械与汽车制造"},
+    {"id": "fam-finance", "title": "财经与税务"},
+    {"id": "fam-commerce", "title": "商贸与电商"},
+    {"id": "fam-logistics", "title": "物流与供应链"},
+    {"id": "fam-health", "title": "健康照护与养老服务"},
+    {"id": "fam-tourism", "title": "旅游与酒店服务"},
+    {"id": "fam-digital", "title": "数字媒体与设计"},
+    {"id": "fam-support", "title": "通用职能与商务支持"}
+  ],
+  "jobs": [
+    {
+      "id": "job-soft-backend", "title": "后端开发工程师（Python）", "familyId": "fam-software", "directionId": "soft",
+      "aliases": ["Python后端", "后端开发", "服务端开发"],
+      "mappedCourses": ["soft-prog", "soft-db", "soft-web"],
+      "description": "负责 Python 后端接口、业务逻辑和数据库访问的开发、调试与维护，参与需求评审、联调测试和线上问题排查。",
+      "skills": ["Python编程", "SQL与数据库", "HTTP/REST基础", "调试与日志", "Git协作"],
+      "certificates": ["计算机等级考试（二级）", "1+X Web/软件开发相关证书（如有）"],
+      "careerPath": "初级后端开发 → 中级开发 → 技术负责人"
+    },
+    {
+      "id": "job-soft-frontend", "title": "前端开发工程师", "familyId": "fam-software", "directionId": "soft",
+      "aliases": ["Web前端", "网页开发", "前端开发"],
+      "mappedCourses": ["soft-web", "soft-prog", "soft-db"],
+      "description": "负责网页和管理系统的页面结构、样式与交互开发，完成与后端接口联调和浏览器兼容调试。",
+      "skills": ["HTML/CSS", "JavaScript/DOM", "响应式布局", "接口联调", "浏览器调试"],
+      "certificates": ["计算机等级考试", "1+X Web前端开发证书（如有）"],
+      "careerPath": "初级前端 → 中级前端 → 前端负责人"
+    },
+    {
+      "id": "job-soft-test", "title": "软件测试工程师", "familyId": "fam-software", "directionId": "soft",
+      "aliases": ["测试工程师", "功能测试", "测试"],
+      "mappedCourses": ["soft-prog", "soft-db", "soft-web"],
+      "description": "负责测试用例设计、功能测试、接口测试和缺陷跟踪，验证系统功能与质量。",
+      "skills": ["测试用例设计", "等价类/边界值", "功能与接口测试", "缺陷管理", "SQL基础"],
+      "certificates": ["计算机等级考试", "1+X 软件测试证书（如有）"],
+      "careerPath": "测试助理 → 测试工程师 → 测试负责人"
+    },
+    {
+      "id": "job-soft-pydata", "title": "Python数据开发工程师", "familyId": "fam-software", "directionId": "soft",
+      "aliases": ["Python开发", "数据开发", "数据处理工程师"],
+      "mappedCourses": ["soft-prog", "data-python", "data-sql"],
+      "description": "负责业务数据的采集、清洗、统计与可视化开发，为运营和管理决策提供数据支持。",
+      "skills": ["Python数据处理", "Pandas/NumPy", "SQL查询", "数据清洗", "图表与报表"],
+      "certificates": ["计算机等级考试", "数据分析相关证书（如有）"],
+      "careerPath": "数据开发助理 → 数据开发工程师 → 数据负责人"
+    },
+    {
+      "id": "job-soft-support", "title": "软件实施与技术支持工程师", "familyId": "fam-software", "directionId": "soft",
+      "aliases": ["实施工程师", "技术支持", "软件实施"],
+      "mappedCourses": ["soft-db", "soft-web", "net-basic"],
+      "description": "负责软件产品的部署实施、客户培训、使用答疑和现场/远程技术支持，协调处理系统使用问题。",
+      "skills": ["数据库基础", "Web/网络基础", "部署与配置", "客户沟通", "问题排查"],
+      "certificates": ["计算机等级考试", "1+X 软件实施/运维相关证书（如有）"],
+      "careerPath": "实施助理 → 实施顾问 → 项目经理"
+    },
+
+    {
+      "id": "job-net-ops", "title": "网络运维工程师", "familyId": "fam-network", "directionId": "net",
+      "aliases": ["网络运维", "运维工程师", "网络管理员"],
+      "mappedCourses": ["net-basic", "net-route", "net-sec"],
+      "description": "负责网络设备、链路与机房的日常巡检、配置维护和故障处理，保障网络稳定运行。",
+      "skills": ["TCP/IP与路由交换", "交换机/路由器配置", "网络排障", "监控与巡检", "文档记录"],
+      "certificates": ["计算机等级考试", "网络运维/网络管理员相关证书（如有）"],
+      "careerPath": "网络运维助理 → 网络运维工程师 → 运维主管"
+    },
+    {
+      "id": "job-net-engineer", "title": "网络工程师（路由交换）", "familyId": "fam-network", "directionId": "net",
+      "aliases": ["网络工程师", "路由交换工程师", "网络实施"],
+      "mappedCourses": ["net-basic", "net-route", "net-sec"],
+      "description": "负责局域网/广域网方案实施、VLAN、路由与访问控制等配置调试，以及网络优化。",
+      "skills": ["子网划分", "VLAN/STP", "静态/动态路由", "ACL/NAT", "网络测试"],
+      "certificates": ["网络工程师/网络管理员相关证书（如有）"],
+      "careerPath": "网络助理工程师 → 网络工程师 → 网络架构师"
+    },
+    {
+      "id": "job-net-security", "title": "网络安全运维工程师", "familyId": "fam-network", "directionId": "net",
+      "aliases": ["安全运维", "网络安全", "安全工程师"],
+      "mappedCourses": ["net-sec", "net-basic", "net-route"],
+      "description": "负责网络安全设备与策略维护、漏洞排查、日志分析和安全事件应急处置。",
+      "skills": ["防火墙/ACL", "常见攻击与防护", "加密与证书", "日志分析", "应急响应"],
+      "certificates": ["网络安全相关证书（如有）"],
+      "careerPath": "安全运维助理 → 网络安全工程师 → 安全负责人"
+    },
+    {
+      "id": "job-net-integration", "title": "系统集成工程师", "familyId": "fam-network", "directionId": "net",
+      "aliases": ["系统集成", "弱电工程师", "集成实施"],
+      "mappedCourses": ["net-basic", "net-route", "net-sec"],
+      "description": "负责服务器、网络、存储及弱电系统的集成实施、联调测试和交付验收。",
+      "skills": ["网络与服务器基础", "综合布线", "系统部署", "联调测试", "项目文档"],
+      "certificates": ["系统集成/网络相关证书（如有）"],
+      "careerPath": "集成助理 → 系统集成工程师 → 项目经理"
+    },
+    {
+      "id": "job-net-helpdesk", "title": "IT技术支持工程师", "familyId": "fam-network", "directionId": "net",
+      "aliases": ["IT支持", "桌面运维", "Helpdesk"],
+      "mappedCourses": ["net-basic", "net-sec", "soft-web"],
+      "description": "负责办公网络、终端设备与常用软件的安装配置、故障响应和用户支持。",
+      "skills": ["Windows/网络基础", "终端维护", "故障排查", "服务礼仪", "工单记录"],
+      "certificates": ["计算机等级考试", "1+X 运维/技术支持证书（如有）"],
+      "careerPath": "IT支持 → IT技术支持工程师 → IT主管"
+    },
+
+    {
+      "id": "job-data-analyst", "title": "数据分析师", "familyId": "fam-data", "directionId": "data",
+      "aliases": ["数据分析", "业务分析", "数据分析师"],
+      "mappedCourses": ["data-python", "data-sql", "data-viz"],
+      "description": "负责业务数据提取、清洗、指标计算与可视化分析，输出分析结论和报表。",
+      "skills": ["SQL", "Python/Pandas", "指标体系", "图表表达", "业务分析"],
+      "certificates": ["数据分析/计算机等级相关证书（如有）"],
+      "careerPath": "数据分析助理 → 数据分析师 → 数据分析负责人"
+    },
+    {
+      "id": "job-data-etl", "title": "大数据开发（ETL）工程师", "familyId": "fam-data", "directionId": "data",
+      "aliases": ["ETL工程师", "数据开发", "数仓开发"],
+      "mappedCourses": ["data-sql", "data-python", "data-viz"],
+      "description": "负责数据抽取、清洗转换、入库调度和数据质量检查，建设与维护数据仓库/数据管道。",
+      "skills": ["SQL与数据仓库", "Python/ETL", "数据建模基础", "调度与监控", "数据质量"],
+      "certificates": ["大数据/数据库相关证书（如有）"],
+      "careerPath": "ETL助理 → 数据开发工程师 → 数据平台负责人"
+    },
+    {
+      "id": "job-data-collector", "title": "数据采集工程师", "familyId": "fam-data", "directionId": "data",
+      "aliases": ["数据采集", "爬虫工程师", "采集开发"],
+      "mappedCourses": ["data-python", "data-sql", "net-basic"],
+      "description": "负责网页/接口/设备数据采集、数据清洗与入库，维护采集任务与数据质量。",
+      "skills": ["Python采集", "HTTP/网络基础", "数据处理", "SQL入库", "异常排查"],
+      "certificates": ["计算机等级考试", "大数据相关证书（如有）"],
+      "careerPath": "采集助理 → 数据采集工程师 → 数据负责人"
+    },
+    {
+      "id": "job-data-bi", "title": "BI与数据可视化工程师", "familyId": "fam-data", "directionId": "data",
+      "aliases": ["BI工程师", "数据可视化", "报表工程师"],
+      "mappedCourses": ["data-viz", "data-sql", "data-python"],
+      "description": "负责 BI 报表、仪表盘设计与数据可视化，将业务指标转化为可读的图表和报告。",
+      "skills": ["SQL", "图表选择", "仪表盘设计", "指标口径", "数据故事"],
+      "certificates": ["数据分析/BI相关证书（如有）"],
+      "careerPath": "BI助理 → BI工程师 → 数据产品负责人"
+    },
+    {
+      "id": "job-data-ops", "title": "数据运营专员", "familyId": "fam-data", "directionId": "data",
+      "aliases": ["数据运营", "运营分析", "业务数据专员"],
+      "mappedCourses": ["data-viz", "data-python", "ecom-ops"],
+      "description": "负责运营数据的日常监控、活动复盘、指标跟踪和增长分析，支持业务决策。",
+      "skills": ["数据分析", "电商/运营指标", "Excel/SQL", "可视化", "复盘表达"],
+      "certificates": ["数据分析相关证书（如有）"],
+      "careerPath": "数据运营助理 → 数据运营专员 → 运营分析负责人"
+    },
+
+    {
+      "id": "job-elec-tech", "title": "电气技术员", "familyId": "fam-electrical", "directionId": "elec",
+      "aliases": ["电气技术员", "电气助理工程师", "设备电气员"],
+      "mappedCourses": ["elec-circuit", "elec-motor", "elec-plc"],
+      "description": "负责电气设备安装、调试、巡检和维护，按图施工并处理常见电气故障。",
+      "skills": ["电工基础", "电气识图", "电机与拖动", "PLC基础", "安全用电"],
+      "certificates": ["低压电工证", "维修电工职业技能等级证书（如有）"],
+      "careerPath": "电气学徒 → 电气技术员 → 电气工程师"
+    },
+    {
+      "id": "job-elec-maintenance", "title": "维修电工", "familyId": "fam-electrical", "directionId": "elec",
+      "aliases": ["电工", "维修电工", "电气维修"],
+      "mappedCourses": ["elec-motor", "elec-circuit", "elec-plc"],
+      "description": "负责工厂/楼宇电气线路与设备的维修保养、故障排查和安全隐患整改。",
+      "skills": ["低压电器", "正反转控制", "万用表/仪表", "线路排查", "电气安全"],
+      "certificates": ["低压电工证", "维修电工职业技能等级证书（如有）"],
+      "careerPath": "维修电工 → 高级维修电工 → 设备主管"
+    },
+    {
+      "id": "job-elec-plc", "title": "PLC调试工程师助理", "familyId": "fam-electrical", "directionId": "elec",
+      "aliases": ["PLC调试", "PLC助理工程师", "自动化调试助理"],
+      "mappedCourses": ["elec-plc", "elec-motor", "mech-sensor"],
+      "description": "协助 PLC 程序调试、I/O 接线、参数设置和自动化设备联调，记录调试问题。",
+      "skills": ["PLC基础", "梯形图", "传感器接线", "变频器基础", "调试记录"],
+      "certificates": ["PLC/自动化相关证书（如有）"],
+      "careerPath": "PLC助理 → PLC调试工程师 → 自动化工程师"
+    },
+    {
+      "id": "job-elec-automation", "title": "自动化设备调试员", "familyId": "fam-electrical", "directionId": "elec",
+      "aliases": ["自动化调试", "设备调试员", "产线调试"],
+      "mappedCourses": ["elec-plc", "mech-sensor", "elec-motor"],
+      "description": "负责自动化产线/设备的安装调试、运行维护和故障处理，配合工艺优化。",
+      "skills": ["电气控制", "PLC/传感器", "机械基础", "设备调试", "安全规程"],
+      "certificates": ["低压电工证", "工业机器人/自动化相关证书（如有）"],
+      "careerPath": "调试员 → 自动化工程师 → 设备主管"
+    },
+    {
+      "id": "job-elec-substation", "title": "变配电运维员", "familyId": "fam-electrical", "directionId": "elec",
+      "aliases": ["配电值班员", "变配电运维", "值班电工"],
+      "mappedCourses": ["elec-circuit", "elec-motor", "elec-plc"],
+      "description": "负责变配电设备巡视、倒闸操作辅助、运行记录和异常上报，落实安全规程。",
+      "skills": ["配电系统", "变压器/开关柜", "安全工器具", "运行记录", "应急处置"],
+      "certificates": ["高压电工证/低压电工证（按岗位要求）"],
+      "careerPath": "配电值班员 → 变配电运维工程师 → 运维主管"
+    },
+
+    {
+      "id": "job-mech-design", "title": "机械设计助理", "familyId": "fam-manufacturing", "directionId": "mech",
+      "aliases": ["机械设计助理", "绘图员", "机械制图员"],
+      "mappedCourses": ["mech-drawing", "mech-base", "mech-sensor"],
+      "description": "负责机械零件/夹具的二维绘图、三维建模、尺寸标注和设计文档整理。",
+      "skills": ["机械制图/CAD", "公差配合", "机械基础", "三维建模基础", "设计规范"],
+      "certificates": ["CAD/机械制图相关证书（如有）"],
+      "careerPath": "绘图员 → 机械设计助理 → 机械设计师"
+    },
+    {
+      "id": "job-mech-maintenance", "title": "机电设备维修员", "familyId": "fam-manufacturing", "directionId": "mech",
+      "aliases": ["机电维修", "设备维修工", "机修工"],
+      "mappedCourses": ["mech-base", "mech-sensor", "elec-motor"],
+      "description": "负责机电设备的点检、润滑、维修和故障排除，保障设备正常运转。",
+      "skills": ["机械基础", "电气控制", "传感器", "故障诊断", "维护记录"],
+      "certificates": ["维修电工/机修钳工相关证书（如有）"],
+      "careerPath": "维修学徒 → 机电维修员 → 设备主管"
+    },
+    {
+      "id": "job-mech-assembly", "title": "装配调试员", "familyId": "fam-manufacturing", "directionId": "mech",
+      "aliases": ["装配工", "装配钳工", "调试员"],
+      "mappedCourses": ["mech-drawing", "mech-base", "mech-sensor"],
+      "description": "负责机械部件/整机的装配、调试、精度检查和现场安装。",
+      "skills": ["机械识图", "装配工艺", "常用工具/量具", "调试", "安全操作"],
+      "certificates": ["装配钳工/机修钳工证书（如有）"],
+      "careerPath": "装配工 → 装配调试员 → 装配主管"
+    },
+    {
+      "id": "job-mech-inspection", "title": "设备巡检与质量检测员", "familyId": "fam-manufacturing", "directionId": "mech",
+      "aliases": ["质检员", "巡检员", "质量检测员"],
+      "mappedCourses": ["mech-sensor", "mech-base", "mech-drawing"],
+      "description": "负责设备/产品的巡检、测量与质量记录，发现异常并及时上报。",
+      "skills": ["量具使用", "公差检测", "传感器基础", "巡检流程", "质量记录"],
+      "certificates": ["质检员/长度计量相关证书（如有）"],
+      "careerPath": "巡检员 → 质量检测员 → 质量主管"
+    },
+    {
+      "id": "job-mech-process", "title": "机械工艺技术员", "familyId": "fam-manufacturing", "directionId": "mech",
+      "aliases": ["工艺技术员", "工艺助理", "制造工艺"],
+      "mappedCourses": ["mech-drawing", "mech-base", "mech-sensor"],
+      "description": "负责机械加工/装配工艺文件执行、工装夹具配合、工艺改进与现场技术支持。",
+      "skills": ["机械制图", "工艺基础", "加工设备", "现场改善", "质量意识"],
+      "certificates": ["机械加工/工艺相关证书（如有）"],
+      "careerPath": "工艺助理 → 工艺技术员 → 工艺工程师"
+    },
+    {
+      "id": "job-auto-mechanic", "title": "汽车机电维修技师", "familyId": "fam-manufacturing", "directionId": "auto",
+      "aliases": ["汽车维修", "机电维修技师", "汽修技师"],
+      "mappedCourses": ["auto-structure", "auto-elec", "auto-diag"],
+      "description": "负责汽车发动机、底盘、电气等系统的保养、维修和故障排除。",
+      "skills": ["汽车构造", "汽车电气", "故障诊断", "维修工具", "安全操作"],
+      "certificates": ["汽车维修工职业技能等级证书（如有）"],
+      "careerPath": "维修学徒 → 汽车机电维修技师 → 技术主管"
+    },
+    {
+      "id": "job-auto-nev", "title": "新能源汽车维修技师", "familyId": "fam-manufacturing", "directionId": "auto",
+      "aliases": ["新能源汽修", "电动车维修", "新能源维修"],
+      "mappedCourses": ["auto-elec", "auto-diag", "auto-structure"],
+      "description": "负责新能源汽车常规维护、电气系统检查与故障诊断，遵守高压安全规范。",
+      "skills": ["新能源汽车基础", "高压安全", "汽车电气", "诊断设备", "维护流程"],
+      "certificates": ["新能源汽车维修/低压电工相关证书（如有）"],
+      "careerPath": "新能源维修助理 → 新能源维修技师 → 技术主管"
+    },
+    {
+      "id": "job-auto-inspector", "title": "汽车检测诊断师", "familyId": "fam-manufacturing", "directionId": "auto",
+      "aliases": ["汽车检测", "诊断技师", "二手车检测"],
+      "mappedCourses": ["auto-diag", "auto-structure", "auto-elec"],
+      "description": "负责车辆检测、故障诊断、检测报告和维修建议，使用检测设备完成诊断。",
+      "skills": ["汽车构造", "检测设备", "故障诊断", "数据分析", "检测报告"],
+      "certificates": ["汽车检测/维修相关证书（如有）"],
+      "careerPath": "检测助理 → 汽车检测诊断师 → 技术专家"
+    },
+    {
+      "id": "job-auto-service", "title": "汽车售后服务顾问", "familyId": "fam-manufacturing", "directionId": "auto",
+      "aliases": ["服务顾问", "售后顾问", "维修接待"],
+      "mappedCourses": ["auto-structure", "auto-elec", "auto-diag"],
+      "description": "负责客户接待、维修需求确认、报价交车和售后跟踪，协调维修进度。",
+      "skills": ["汽车基础知识", "服务流程", "客户沟通", "工单/报价", "投诉处理"],
+      "certificates": ["汽车维修/服务顾问相关证书（如有）"],
+      "careerPath": "服务助理 → 售后服务顾问 → 服务经理"
+    },
+    {
+      "id": "job-auto-parts", "title": "汽车配件管理员", "familyId": "fam-manufacturing", "directionId": "auto",
+      "aliases": ["配件管理员", "配件仓管", "汽车配件专员"],
+      "mappedCourses": ["auto-structure", "auto-elec", "log-warehouse"],
+      "description": "负责汽车配件入库、保管、盘点、领用和供应商对接，保障配件供应。",
+      "skills": ["汽车构造基础", "仓储管理", "配件识别", "库存盘点", "ERP/台账"],
+      "certificates": ["仓储/汽车相关证书（如有）"],
+      "careerPath": "配件员 → 配件主管 → 售后经理"
+    },
+
+    {
+      "id": "job-acct-cashier", "title": "出纳员", "familyId": "fam-finance", "directionId": "acct",
+      "aliases": ["出纳", "资金专员", "收银出纳"],
+      "mappedCourses": ["acct-basic", "acct-finance", "acct-tax"],
+      "description": "负责现金/银行存款收付、票据管理、日记账登记与对账，办理报销和银行业务。",
+      "skills": ["现金银行结算", "票据审核", "日记账", "对账", "财务制度"],
+      "certificates": ["初级会计职称/会计相关证书（如有）"],
+      "careerPath": "出纳 → 资金专员 → 财务主管"
+    },
+    {
+      "id": "job-acct-assistant", "title": "会计助理", "familyId": "fam-finance", "directionId": "acct",
+      "aliases": ["会计助理", "记账会计", "会计"],
+      "mappedCourses": ["acct-basic", "acct-finance", "acct-tax"],
+      "description": "协助记账凭证编制、账簿登记、发票管理和基础报表编制，完成会计日常事务。",
+      "skills": ["借贷记账", "凭证/账簿", "发票管理", "财务报表基础", "财务软件"],
+      "certificates": ["初级会计职称（如有）"],
+      "careerPath": "会计助理 → 会计 → 财务主管"
+    },
+    {
+      "id": "job-acct-cost", "title": "成本核算员", "familyId": "fam-finance", "directionId": "acct",
+      "aliases": ["成本会计", "成本核算", "成本专员"],
+      "mappedCourses": ["acct-finance", "acct-basic", "acct-tax"],
+      "description": "负责材料、人工、制造费用归集与分配，核算产品成本和单位成本。",
+      "skills": ["成本归集", "费用分配", "成本核算", "存货盘点", "报表分析"],
+      "certificates": ["初级会计职称（如有）"],
+      "careerPath": "成本助理 → 成本会计 → 成本主管"
+    },
+    {
+      "id": "job-acct-tax", "title": "税务申报专员", "familyId": "fam-finance", "directionId": "acct",
+      "aliases": ["税务专员", "办税员", "税务会计"],
+      "mappedCourses": ["acct-tax", "acct-basic", "acct-finance"],
+      "description": "负责发票开具认证、各税种计算申报和税务资料归档，跟进涉税事项。",
+      "skills": ["发票管理", "增值税/所得税基础", "纳税申报", "税务风险", "办税系统"],
+      "certificates": ["初级会计职称/税务相关证书（如有）"],
+      "careerPath": "税务助理 → 税务专员 → 税务主管"
+    },
+    {
+      "id": "job-acct-clerk", "title": "财务文员/财务共享专员", "familyId": "fam-finance", "directionId": "acct",
+      "aliases": ["财务文员", "财务共享", "财务助理"],
+      "mappedCourses": ["acct-basic", "acct-finance", "acct-tax"],
+      "description": "负责财务单据审核、凭证整理、报销核对、数据录入和财务档案管理。",
+      "skills": ["财务单据", "报销审核", "Excel", "财务系统", "档案管理"],
+      "certificates": ["会计/财务数字化相关证书（如有）"],
+      "careerPath": "财务文员 → 财务共享专员 → 财务主管"
+    },
+
+    {
+      "id": "job-ecom-ops", "title": "电商运营专员", "familyId": "fam-commerce", "directionId": "ecom",
+      "aliases": ["网店运营", "电商运营", "店铺运营"],
+      "mappedCourses": ["ecom-basic", "ecom-ops", "ecom-marketing"],
+      "description": "负责网店日常运营、商品上架、活动策划、数据监测和售后协同，提升店铺销量。",
+      "skills": ["平台规则", "商品运营", "活动策划", "数据分析", "客户服务"],
+      "certificates": ["电子商务师/1+X 电商运营证书（如有）"],
+      "careerPath": "运营助理 → 电商运营专员 → 运营经理"
+    },
+    {
+      "id": "job-ecom-service", "title": "网店客服主管", "familyId": "fam-commerce", "directionId": "ecom",
+      "aliases": ["电商客服", "客服主管", "网店客服"],
+      "mappedCourses": ["ecom-basic", "ecom-ops", "career-lang"],
+      "description": "负责售前咨询、订单跟进、退换货处理和客户投诉，维护店铺评分和客户满意度。",
+      "skills": ["商品知识", "客服话术", "售后流程", "投诉处理", "平台规则"],
+      "certificates": ["客服/电子商务相关证书（如有）"],
+      "careerPath": "客服 → 客服主管 → 客服经理"
+    },
+    {
+      "id": "job-ecom-live", "title": "直播运营专员", "familyId": "fam-commerce", "directionId": "ecom",
+      "aliases": ["直播运营", "直播场控", "直播助理"],
+      "mappedCourses": ["ecom-marketing", "ecom-ops", "ecom-basic"],
+      "description": "负责直播选品、脚本、场控、互动和复购，跟踪直播数据并复盘优化。",
+      "skills": ["直播流程", "选品/排品", "脚本话术", "数据指标", "合规"],
+      "certificates": ["直播电商/电子商务相关证书（如有）"],
+      "careerPath": "直播助理 → 直播运营 → 直播负责人"
+    },
+    {
+      "id": "job-ecom-content", "title": "电商内容运营", "familyId": "fam-commerce", "directionId": "ecom",
+      "aliases": ["内容运营", "电商内容", "图文运营"],
+      "mappedCourses": ["ecom-marketing", "ecom-ops", "digi-video"],
+      "description": "负责商品内容策划、图文/短视频制作与发布、内容投放和用户互动。",
+      "skills": ["内容策划", "文案", "短视频基础", "平台规则", "数据复盘"],
+      "certificates": ["新媒体/电子商务相关证书（如有）"],
+      "careerPath": "内容助理 → 内容运营 → 内容负责人"
+    },
+    {
+      "id": "job-ecom-data", "title": "电商数据分析专员", "familyId": "fam-commerce", "directionId": "ecom",
+      "aliases": ["电商数据", "运营数据分析", "电商分析"],
+      "mappedCourses": ["ecom-ops", "data-viz", "ecom-basic"],
+      "description": "负责电商经营数据分析、指标看板、活动效果评估与运营建议。",
+      "skills": ["电商指标", "SQL/Excel", "可视化", "活动复盘", "业务分析"],
+      "certificates": ["数据分析/电子商务相关证书（如有）"],
+      "careerPath": "数据助理 → 电商数据分析师 → 运营分析负责人"
+    },
+    {
+      "id": "job-log-warehouse", "title": "仓储管理员", "familyId": "fam-logistics", "directionId": "log",
+      "aliases": ["仓管员", "仓库管理员", "仓储专员"],
+      "mappedCourses": ["log-basic", "log-warehouse", "log-scm"],
+      "description": "负责货物入库验收、储位管理、保管、盘点和出库复核，保持账实相符。",
+      "skills": ["入库验收", "储位管理", "库存盘点", "出库复核", "仓储安全"],
+      "certificates": ["物流/仓储相关证书（如有）"],
+      "careerPath": "仓管员 → 仓储主管 → 仓储经理"
+    },
+    {
+      "id": "job-log-dispatch", "title": "物流调度员", "familyId": "fam-logistics", "directionId": "log",
+      "aliases": ["调度员", "运输调度", "物流调度"],
+      "mappedCourses": ["log-warehouse", "log-scm", "log-basic"],
+      "description": "负责运输任务安排、车辆调度、在途跟踪和异常处理，保障配送时效。",
+      "skills": ["调度流程", "路线规划", "运输单证", "在途跟踪", "异常处理"],
+      "certificates": ["物流管理相关证书（如有）"],
+      "careerPath": "调度助理 → 物流调度员 → 调度主管"
+    },
+    {
+      "id": "job-log-delivery", "title": "配送主管助理", "familyId": "fam-logistics", "directionId": "log",
+      "aliases": ["配送助理", "站点助理", "配送管理"],
+      "mappedCourses": ["log-warehouse", "log-basic", "career-quant"],
+      "description": "协助配送站点日常管理、配送员排班、订单分拣和时效/质量管理。",
+      "skills": ["配送流程", "分拣复核", "人员排班", "时效管理", "客户沟通"],
+      "certificates": ["物流/供应链相关证书（如有）"],
+      "careerPath": "配送助理 → 配送主管助理 → 站点主管"
+    },
+    {
+      "id": "job-log-procurement", "title": "采购助理", "familyId": "fam-logistics", "directionId": "log",
+      "aliases": ["采购助理", "采购专员", "采购文员"],
+      "mappedCourses": ["log-scm", "log-basic", "acct-basic"],
+      "description": "负责采购订单执行、询价比价、供应商跟进、到货对账和采购资料整理。",
+      "skills": ["采购流程", "询比价", "合同/订单", "供应商沟通", "Excel"],
+      "certificates": ["采购/供应链相关证书（如有）"],
+      "careerPath": "采购助理 → 采购专员 → 采购主管"
+    },
+    {
+      "id": "job-log-scm", "title": "供应链专员", "familyId": "fam-logistics", "directionId": "log",
+      "aliases": ["供应链专员", "供应链管理", "计划专员"],
+      "mappedCourses": ["log-scm", "log-warehouse", "log-basic"],
+      "description": "负责需求计划、采购/库存/物流协同、供应商绩效和供应链数据分析。",
+      "skills": ["供应链流程", "需求预测", "库存控制", "供应商管理", "数据分析"],
+      "certificates": ["供应链/物流相关证书（如有）"],
+      "careerPath": "供应链助理 → 供应链专员 → 供应链经理"
+    },
+    {
+      "id": "job-mkt-sales", "title": "销售代表", "familyId": "fam-commerce", "directionId": "mkt",
+      "aliases": ["销售", "业务员", "销售专员"],
+      "mappedCourses": ["mkt-basic", "mkt-consumer", "mkt-sales"],
+      "description": "负责客户开发、产品推介、报价谈判、合同签订和回款跟进，完成销售目标。",
+      "skills": ["客户开发", "产品介绍", "报价谈判", "合同/回款", "客户维护"],
+      "certificates": ["营销/销售相关证书（如有）"],
+      "careerPath": "销售助理 → 销售代表 → 销售经理"
+    },
+    {
+      "id": "job-mkt-promotion", "title": "市场推广专员", "familyId": "fam-commerce", "directionId": "mkt",
+      "aliases": ["市场推广", "市场专员", "活动执行"],
+      "mappedCourses": ["mkt-basic", "mkt-consumer", "ecom-marketing"],
+      "description": "负责市场活动策划执行、渠道推广、物料准备和活动数据复盘。",
+      "skills": ["活动策划", "推广执行", "渠道合作", "预算/物料", "数据复盘"],
+      "certificates": ["市场营销相关证书（如有）"],
+      "careerPath": "推广助理 → 市场推广专员 → 市场经理"
+    },
+    {
+      "id": "job-mkt-brand", "title": "品牌策划助理", "familyId": "fam-commerce", "directionId": "mkt",
+      "aliases": ["品牌策划", "品牌助理", "品牌专员"],
+      "mappedCourses": ["mkt-basic", "mkt-consumer", "ecom-marketing"],
+      "description": "协助品牌定位、文案策划、内容传播和品牌活动执行，维护品牌形象。",
+      "skills": ["品牌策划", "文案创意", "传播渠道", "活动执行", "效果评估"],
+      "certificates": ["营销/品牌相关证书（如有）"],
+      "careerPath": "品牌助理 → 品牌策划 → 品牌经理"
+    },
+    {
+      "id": "job-mkt-account", "title": "客户经理", "familyId": "fam-commerce", "directionId": "mkt",
+      "aliases": ["客户经理", "大客户经理", "KA"],
+      "mappedCourses": ["mkt-sales", "mkt-basic", "mkt-consumer"],
+      "description": "负责重点客户的维护、需求挖掘、方案沟通、续约和满意度管理。",
+      "skills": ["客户关系", "需求分析", "方案/演示", "商务谈判", "客户满意度"],
+      "certificates": ["市场营销/客户管理相关证书（如有）"],
+      "careerPath": "客户助理 → 客户经理 → 大客户经理"
+    },
+    {
+      "id": "job-mkt-bd", "title": "商务拓展专员", "familyId": "fam-commerce", "directionId": "mkt",
+      "aliases": ["BD", "商务拓展", "渠道拓展"],
+      "mappedCourses": ["mkt-sales", "mkt-basic", "mkt-consumer"],
+      "description": "负责新渠道/新客户拓展、商务洽谈、合作方案和合作伙伴关系维护。",
+      "skills": ["市场拓展", "商务谈判", "合作方案", "行业分析", "关系维护"],
+      "certificates": ["营销/商务相关证书（如有）"],
+      "careerPath": "商务助理 → 商务拓展专员 → 商务经理"
+    },
+
+    {
+      "id": "job-nurse-clinical", "title": "临床护士", "familyId": "fam-health", "directionId": "nurse",
+      "aliases": ["护士", "临床护理", "病房护士"],
+      "mappedCourses": ["nurse-basic", "nurse-internal", "nurse-surgical"],
+      "description": "负责患者基础护理、病情观察、治疗配合、健康宣教和护理记录。",
+      "skills": ["基础护理", "生命体征", "无菌技术", "给药安全", "护患沟通"],
+      "certificates": ["护士执业资格（按岗位准入要求）"],
+      "careerPath": "护士 → 护师 → 主管护师"
+    },
+    {
+      "id": "job-nurse-community", "title": "社区护士", "familyId": "fam-health", "directionId": "nurse",
+      "aliases": ["社区护理", "社区护士", "公卫护士"],
+      "mappedCourses": ["nurse-basic", "nurse-internal", "elder-care"],
+      "description": "负责社区居民健康档案、慢病随访、健康宣教、疫苗接种辅助和转诊协调。",
+      "skills": ["社区护理", "慢病管理", "健康评估", "健康教育", "沟通协调"],
+      "certificates": ["护士执业资格（按岗位准入要求）"],
+      "careerPath": "社区护士 → 社区护理主管 → 社区健康管理负责人"
+    },
+    {
+      "id": "job-nurse-internal", "title": "内科护士", "familyId": "fam-health", "directionId": "nurse",
+      "aliases": ["内科护理", "内科护士", "病房内科"],
+      "mappedCourses": ["nurse-internal", "nurse-basic", "nurse-surgical"],
+      "description": "负责内科患者病情观察、用药护理、饮食活动指导和健康教育。",
+      "skills": ["内科护理", "慢病护理", "病情观察", "用药观察", "健康宣教"],
+      "certificates": ["护士执业资格（按岗位准入要求）"],
+      "careerPath": "内科护士 → 护师 → 内科护理主管"
+    },
+    {
+      "id": "job-nurse-surgical", "title": "外科护士", "familyId": "fam-health", "directionId": "nurse",
+      "aliases": ["外科护理", "外科护士", "手术室护士"],
+      "mappedCourses": ["nurse-surgical", "nurse-basic", "nurse-internal"],
+      "description": "负责围手术期护理、伤口/引流观察、疼痛管理和术后康复指导。",
+      "skills": ["围手术期护理", "无菌操作", "伤口观察", "疼痛评估", "康复指导"],
+      "certificates": ["护士执业资格（按岗位准入要求）"],
+      "careerPath": "外科护士 → 护师 → 外科护理主管"
+    },
+    {
+      "id": "job-nurse-rehab", "title": "康复护理员", "familyId": "fam-health", "directionId": "nurse",
+      "aliases": ["康复护理", "康复护士", "康复助理"],
+      "mappedCourses": ["nurse-basic", "elder-rehab", "elder-care"],
+      "description": "协助康复护理、体位转移、日常活动训练和照护指导，预防并发症。",
+      "skills": ["基础护理", "体位转移", "康复训练", "压疮预防", "照护指导"],
+      "certificates": ["护士执业资格/康复护理相关证书（如有）"],
+      "careerPath": "康复护理员 → 康复护士 → 康复护理主管"
+    },
+    {
+      "id": "job-elder-caregiver", "title": "养老护理员", "familyId": "fam-health", "directionId": "elder",
+      "aliases": ["养老护理", "老年照护员", "护理员"],
+      "mappedCourses": ["elder-care", "elder-rehab", "elder-admin"],
+      "description": "负责老年人生活照料、饮食清洁、排泄照护、安全防护和情绪陪伴。",
+      "skills": ["生活照护", "饮食协助", "清洁照护", "防跌倒/压疮", "沟通陪伴"],
+      "certificates": ["养老护理员职业技能等级证书（如有）"],
+      "careerPath": "养老护理员 → 高级护理员 → 照护主管"
+    },
+    {
+      "id": "job-elder-dementia", "title": "失智照护专员", "familyId": "fam-health", "directionId": "elder",
+      "aliases": ["失智照护", "认知症照护", "认知症护理"],
+      "mappedCourses": ["elder-care", "elder-rehab", "nurse-basic"],
+      "description": "负责失智老年人的日常照护、沟通安抚、走失/误食/跌倒防范和照护者支持。",
+      "skills": ["失智照护", "沟通技巧", "行为应对", "安全环境", "照护记录"],
+      "certificates": ["失智照护/养老护理相关证书（如有）"],
+      "careerPath": "失智照护员 → 照护主管 → 照护顾问"
+    },
+    {
+      "id": "job-elder-rehab", "title": "老年康复辅助员", "familyId": "fam-health", "directionId": "elder",
+      "aliases": ["康复辅助", "老年康复", "康复照护员"],
+      "mappedCourses": ["elder-rehab", "elder-care", "nurse-basic"],
+      "description": "协助老年人康复训练、体位转移、助行辅具使用和居家无障碍改造。",
+      "skills": ["康复基础", "转移技术", "关节活动", "辅具使用", "安全防护"],
+      "certificates": ["康复辅助/养老护理相关证书（如有）"],
+      "careerPath": "康复辅助员 → 康复照护师 → 康复主管"
+    },
+    {
+      "id": "job-elder-manager", "title": "养老机构管理员", "familyId": "fam-health", "directionId": "elder",
+      "aliases": ["养老机构管理", "养老院主管", "养老运营"],
+      "mappedCourses": ["elder-admin", "elder-care", "elder-rehab"],
+      "description": "负责养老机构运营、质量与安全管理、人员排班、服务评估和家属沟通。",
+      "skills": ["机构管理", "服务质量", "风险防控", "人员管理", "政策标准"],
+      "certificates": ["养老机构管理/健康管理相关证书（如有）"],
+      "careerPath": "主管助理 → 养老机构管理员 → 院长/负责人"
+    },
+    {
+      "id": "job-elder-community", "title": "社区养老服务专员", "familyId": "fam-health", "directionId": "elder",
+      "aliases": ["社区养老", "居家养老专员", "养老顾问"],
+      "mappedCourses": ["elder-care", "elder-admin", "elder-rehab"],
+      "description": "负责社区养老需求评估、服务计划、资源链接、上门服务和活动组织。",
+      "skills": ["需求评估", "服务计划", "资源协调", "活动组织", "档案管理"],
+      "certificates": ["养老服务/社会工作相关证书（如有）"],
+      "careerPath": "社区养老专员 → 项目主管 → 社区养老负责人"
+    },
+
+    {
+      "id": "job-tour-guide", "title": "导游", "familyId": "fam-tourism", "directionId": "tour",
+      "aliases": ["导游", "全陪", "地陪"],
+      "mappedCourses": ["tour-guide", "tour-culture", "tour-policy"],
+      "description": "负责团队/散客导游服务、景点讲解、行程组织、安全提示和突发情况协助处理。",
+      "skills": ["导游讲解", "行程组织", "服务礼仪", "安全应急", "文化知识"],
+      "certificates": ["导游资格证（按岗位准入要求）"],
+      "careerPath": "实习导游 → 导游 → 金牌导游/领队"
+    },
+    {
+      "id": "job-tour-operator", "title": "旅行社计调员", "familyId": "fam-tourism", "directionId": "tour",
+      "aliases": ["计调", "旅行社计调", "团队计调"],
+      "mappedCourses": ["tour-guide", "tour-policy", "tour-culture"],
+      "description": "负责旅游线路报价、资源预订、行程确认、出团准备和团队跟踪协调。",
+      "skills": ["线路设计", "报价核算", "资源预订", "单证/合同", "应急协调"],
+      "certificates": ["导游/旅行社相关证书（如有）"],
+      "careerPath": "计调助理 → 计调员 → 计调主管"
+    },
+    {
+      "id": "job-tour-scenic", "title": "景区服务专员", "familyId": "fam-tourism", "directionId": "tour",
+      "aliases": ["景区服务", "景区讲解", "游客中心"],
+      "mappedCourses": ["tour-guide", "tour-culture", "tour-policy"],
+      "description": "负责景区游客接待、咨询导览、票务/检票、秩序维护和投诉协助处理。",
+      "skills": ["景区服务", "咨询导览", "票务流程", "秩序维护", "应急处置"],
+      "certificates": ["导游/景区服务相关证书（如有）"],
+      "careerPath": "景区服务员 → 景区服务主管 → 运营经理"
+    },
+    {
+      "id": "job-tour-consultant", "title": "旅游顾问", "familyId": "fam-tourism", "directionId": "tour",
+      "aliases": ["旅游顾问", "旅游销售", "门店顾问"],
+      "mappedCourses": ["tour-guide", "tour-culture", "tour-policy"],
+      "description": "负责旅游产品咨询、线路推荐、报价签约、行前说明和售后跟进。",
+      "skills": ["产品知识", "客户咨询", "报价签约", "行程说明", "售后跟进"],
+      "certificates": ["导游/旅游顾问相关证书（如有）"],
+      "careerPath": "旅游顾问助理 → 旅游顾问 → 门店经理"
+    },
+    {
+      "id": "job-tour-study", "title": "研学旅行指导师", "familyId": "fam-tourism", "directionId": "tour",
+      "aliases": ["研学导师", "研学旅行", "研学指导师"],
+      "mappedCourses": ["tour-guide", "tour-culture", "tour-policy"],
+      "description": "负责研学课程实施、行前准备、行程组织、安全管理和学生评价。",
+      "skills": ["研学课程", "活动组织", "安全管理", "讲解表达", "评价反馈"],
+      "certificates": ["研学旅行指导师/导游相关证书（如有）"],
+      "careerPath": "研学助教 → 研学指导师 → 研学项目负责人"
+    },
+    {
+      "id": "job-hotel-front", "title": "前厅接待员", "familyId": "fam-tourism", "directionId": "hotel",
+      "aliases": ["前台接待", "酒店前台", "前厅接待"],
+      "mappedCourses": ["hotel-front", "hotel-house", "hotel-food"],
+      "description": "负责宾客迎送、预订/入住/退房办理、房态管理、问询和投诉处理。",
+      "skills": ["预订/入住", "房态管理", "收银结账", "服务礼仪", "投诉处理"],
+      "certificates": ["酒店服务/前厅相关证书（如有）"],
+      "careerPath": "前台接待 → 前厅主管 → 前厅经理"
+    },
+    {
+      "id": "job-hotel-house", "title": "客房服务员", "familyId": "fam-tourism", "directionId": "hotel",
+      "aliases": ["客房服务", "客房清扫", "楼层服务员"],
+      "mappedCourses": ["hotel-house", "hotel-front", "hotel-food"],
+      "description": "负责客房及公共区域清洁、布草更换、客用品补充、设备检查和安全报告。",
+      "skills": ["客房清扫", "铺床", "布草管理", "卫生消毒", "安全报告"],
+      "certificates": ["客房服务相关证书（如有）"],
+      "careerPath": "客房服务员 → 客房领班 → 客房主管"
+    },
+    {
+      "id": "job-hotel-food", "title": "餐饮服务员", "familyId": "fam-tourism", "directionId": "hotel",
+      "aliases": ["餐厅服务员", "餐饮服务", "中餐服务员"],
+      "mappedCourses": ["hotel-food", "hotel-house", "hotel-front"],
+      "description": "负责餐前准备、迎宾点菜、上菜服务、酒水服务、结账和餐后整理。",
+      "skills": ["餐饮服务流程", "点菜/上菜", "酒水服务", "结账", "食品安全"],
+      "certificates": ["餐饮服务相关证书（如有）"],
+      "careerPath": "餐饮服务员 → 餐厅领班 → 餐厅主管"
+    },
+    {
+      "id": "job-hotel-banquet", "title": "宴会会议服务专员", "familyId": "fam-tourism", "directionId": "hotel",
+      "aliases": ["宴会服务", "会议服务", "宴会服务员"],
+      "mappedCourses": ["hotel-food", "hotel-front", "hotel-house"],
+      "description": "负责宴会/会议场地布置、席位安排、服务流程执行和现场协调。",
+      "skills": ["宴会布置", "服务流程", "礼仪", "现场协调", "安全卫生"],
+      "certificates": ["宴会/餐饮服务相关证书（如有）"],
+      "careerPath": "宴会服务员 → 宴会领班 → 宴会主管"
+    },
+    {
+      "id": "job-hotel-guest", "title": "礼宾与宾客关系专员", "familyId": "fam-tourism", "directionId": "hotel",
+      "aliases": ["礼宾员", "宾客关系", "GRO"],
+      "mappedCourses": ["hotel-front", "hotel-food", "hotel-house"],
+      "description": "负责礼宾接待、行李/问询、宾客关系维护、VIP 服务和投诉协助。",
+      "skills": ["礼宾服务", "沟通礼仪", "宾客关系", "问题处理", "信息协调"],
+      "certificates": ["酒店/礼宾相关证书（如有）"],
+      "careerPath": "礼宾员 → 宾客关系主管 → 前厅经理"
+    },
+
+    {
+      "id": "job-digi-graphic", "title": "平面设计师", "familyId": "fam-digital", "directionId": "digi",
+      "aliases": ["平面设计", "视觉设计", "设计师"],
+      "mappedCourses": ["digi-design", "digi-image", "digi-video"],
+      "description": "负责海报、品牌物料、宣传册等平面设计，完成排版、配色、图片处理和输出交付。",
+      "skills": ["版式设计", "色彩搭配", "图像处理", "字体创意", "输出规范"],
+      "certificates": ["设计/Adobe相关证书（如有）"],
+      "careerPath": "设计助理 → 平面设计师 → 设计主管"
+    },
+    {
+      "id": "job-digi-ecommerce", "title": "电商美工", "familyId": "fam-digital", "directionId": "digi",
+      "aliases": ["电商美工", "淘宝美工", "视觉美工"],
+      "mappedCourses": ["digi-image", "digi-design", "digi-video"],
+      "description": "负责商品主图、详情页、活动海报和店铺视觉设计，提升页面转化。",
+      "skills": ["电商视觉", "主图/详情页", "修图合成", "版式", "平台规范"],
+      "certificates": ["电商美工/设计相关证书（如有）"],
+      "careerPath": "美工助理 → 电商美工 → 视觉主管"
+    },
+    {
+      "id": "job-digi-video", "title": "短视频剪辑师", "familyId": "fam-digital", "directionId": "digi",
+      "aliases": ["短视频剪辑", "剪辑师", "视频剪辑"],
+      "mappedCourses": ["digi-video", "digi-image", "digi-design"],
+      "description": "负责短视频拍摄/剪辑、镜头组接、字幕音效、封面制作和导出交付。",
+      "skills": ["剪辑流程", "景别构图", "运镜", "字幕音效", "封面/导出"],
+      "certificates": ["短视频/新媒体相关证书（如有）"],
+      "careerPath": "剪辑助理 → 短视频剪辑师 → 视频主管"
+    },
+    {
+      "id": "job-digi-newmedia", "title": "新媒体编辑", "familyId": "fam-digital", "directionId": "digi",
+      "aliases": ["新媒体编辑", "新媒体运营", "内容编辑"],
+      "mappedCourses": ["digi-video", "digi-design", "ecom-marketing"],
+      "description": "负责新媒体账号内容策划、图文/短视频编辑、发布互动和数据复盘。",
+      "skills": ["内容策划", "文案编辑", "新媒体平台", "互动运营", "数据复盘"],
+      "certificates": ["新媒体运营相关证书（如有）"],
+      "careerPath": "新媒体助理 → 新媒体编辑 → 新媒体运营主管"
+    },
+    {
+      "id": "job-digi-ui", "title": "UI设计助理", "familyId": "fam-digital", "directionId": "digi",
+      "aliases": ["UI设计", "UI助理", "界面设计"],
+      "mappedCourses": ["digi-image", "digi-design", "digi-video"],
+      "description": "协助界面原型、图标、组件和视觉规范设计，配合产品/开发完成交付。",
+      "skills": ["界面设计", "图标/组件", "交互基础", "设计规范", "标注交付"],
+      "certificates": ["UI/交互设计相关证书（如有）"],
+      "careerPath": "UI助理 → UI设计师 → 设计负责人"
+    },
+
+    {
+      "id": "job-career-admin", "title": "行政文员", "familyId": "fam-support", "directionId": "career",
+      "aliases": ["行政助理", "行政文员", "办公室文员"],
+      "mappedCourses": ["career-lang", "career-quant", "career-logic"],
+      "description": "负责公文与办公文书、会议组织、档案管理、办公用品和日常行政事务。",
+      "skills": ["办公文书", "会议/日程", "档案管理", "办公软件", "沟通协调"],
+      "certificates": ["办公软件/行政管理相关证书（如有）"],
+      "careerPath": "行政助理 → 行政文员 → 行政主管"
+    },
+    {
+      "id": "job-career-hr", "title": "人力资源助理", "familyId": "fam-support", "directionId": "career",
+      "aliases": ["人事助理", "HR助理", "招聘助理"],
+      "mappedCourses": ["career-lang", "career-quant", "career-logic"],
+      "description": "协助招聘、入离职办理、员工档案、培训组织和考勤薪酬等日常人力资源工作。",
+      "skills": ["招聘流程", "员工关系", "劳动法规基础", "办公软件", "沟通协调"],
+      "certificates": ["人力资源管理/相关职业技能证书（如有）"],
+      "careerPath": "人事助理 → 人力资源专员 → HR主管"
+    },
+    {
+      "id": "job-career-service", "title": "客服专员", "familyId": "fam-support", "directionId": "career",
+      "aliases": ["客服", "客户服务", "在线客服"],
+      "mappedCourses": ["ecom-ops", "career-lang", "career-logic"],
+      "description": "负责客户咨询、订单/售后问题处理、投诉跟进和客户满意度维护。",
+      "skills": ["沟通表达", "客服流程", "投诉处理", "情绪管理", "系统录入"],
+      "certificates": ["客服/电子商务相关证书（如有）"],
+      "careerPath": "客服 → 客服主管 → 客服经理"
+    },
+    {
+      "id": "job-career-sales", "title": "销售助理", "familyId": "fam-support", "directionId": "career",
+      "aliases": ["销售助理", "业务助理", "销售文员"],
+      "mappedCourses": ["mkt-sales", "career-lang", "career-quant"],
+      "description": "协助销售订单、报价、合同、客户资料和回款跟进，支持销售团队日常事务。",
+      "skills": ["销售流程", "订单/合同", "报价/回款", "客户沟通", "Excel"],
+      "certificates": ["营销/商务相关证书（如有）"],
+      "careerPath": "销售助理 → 销售专员 → 销售主管"
+    },
+    {
+      "id": "job-career-clerk", "title": "商务文员", "familyId": "fam-support", "directionId": "career",
+      "aliases": ["商务文员", "商务助理", "文秘"],
+      "mappedCourses": ["career-lang", "career-quant", "career-logic"],
+      "description": "负责商务文书、数据录入、合同档案、会议记录和跨部门事务协调。",
+      "skills": ["商务文书", "数据录入", "档案管理", "办公软件", "沟通协调"],
+      "certificates": ["办公软件/商务相关证书（如有）"],
+      "careerPath": "商务文员 → 商务主管 → 行政商务经理"
+    }
+  ]
+}

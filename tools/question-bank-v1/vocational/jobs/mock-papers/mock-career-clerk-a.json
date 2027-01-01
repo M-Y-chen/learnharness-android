@@ -1,0 +1,2033 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-career-clerk-a",
+  "title": "商务文员岗位笔试模拟卷（A卷）",
+  "jobId": "job-career-clerk",
+  "jobTitle": "商务文员",
+  "familyId": "fam-support",
+  "familyTitle": "通用职能与商务支持",
+  "directionId": "career",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-office-software-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-software",
+      "topic": "办公软件综合应用",
+      "prompt": "在电子表格中，若要计算单元格区域 B2:B10 中数值的平均值，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "SUM"
+        },
+        {
+          "id": "B",
+          "text": "COUNT"
+        },
+        {
+          "id": "C",
+          "text": "MAX"
+        },
+        {
+          "id": "D",
+          "text": "AVERAGE"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。AVERAGE 用于计算数值的平均值，D 正确。SUM 用于求和，COUNT 用于统计数值单元格的个数，MAX 用于求最大值，A、B、C 均不符合“求平均值”的要求。",
+      "tags": [
+        "电子表格",
+        "常用函数",
+        "AVERAGE"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-office-software-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-software",
+      "topic": "办公软件综合应用",
+      "prompt": "某电子表格中，A 列存放商品单价，B 列存放对应数量，C2 单元格的公式为 `=A2*B2`。将 C2 的公式向下复制到 C3、C4 后，C3 单元格中的公式是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`=A2*B2`"
+        },
+        {
+          "id": "B",
+          "text": "`=$A$2*B3`"
+        },
+        {
+          "id": "C",
+          "text": "`=A3*B3`"
+        },
+        {
+          "id": "D",
+          "text": "`=A3*$B$2`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C2 中的 `=A2*B2` 使用相对引用，向下复制一行时行号随之加 1，因此 C3 中变为 `=A3*B3`，C 正确。A 是没有随复制调整的公式；B、D 引入了原公式中不存在的绝对引用，锁定部分不会随复制变化，均不是 C2 向下复制后的结果。",
+      "tags": [
+        "电子表格",
+        "相对引用",
+        "公式复制"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-office-writing-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-writing",
+      "topic": "常用办公文书写作",
+      "prompt": "某部门就购置一批办公设备一事，向公司领导请求批准并拨付经费，最适宜使用的文种是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "报告"
+        },
+        {
+          "id": "B",
+          "text": "请示"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。请示用于向上级请求指示或批准；购置设备并请求拨付经费属于请求批准事项，应使用请示，B 正确。报告主要用于汇报工作、反映情况或答复询问，一般不得夹带请示事项；通知用于发布、传达要求下级执行或周知的事项；会议纪要用于记载会议主要情况和议定事项，A、C、D 均不适用。",
+      "tags": [
+        "文种辨析",
+        "请示"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-office-writing-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-office-writing",
+      "topic": "常用办公文书写作",
+      "prompt": "下列关于请示写作的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示应一文一事，一般应在事前提出"
+        },
+        {
+          "id": "B",
+          "text": "为提高效率，可在一份请示中同时请求批准多个互不相关的事项"
+        },
+        {
+          "id": "C",
+          "text": "请示可以越过直接上级，直接报送更高层领导，不必告知直接上级"
+        },
+        {
+          "id": "D",
+          "text": "为节省时间，可以在工作报告中夹带请求批准的事项"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。请示应当一文一事，一般应事前请示，A 正确。B 违反一文一事要求，多个不相关事项应分别请示；C 不符合不越级请示的要求；D 报告一般不得夹带请示事项，否则容易造成批复对象不清、误事。",
+      "tags": [
+        "请示",
+        "报告",
+        "行文规则"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-clerk-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "下列工作内容中，属于商务文员典型职责的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "代表公司对外签署合同并决定合同价格"
+        },
+        {
+          "id": "B",
+          "text": "独立审批各部门的采购申请和费用报销"
+        },
+        {
+          "id": "C",
+          "text": "负责公司战略规划和年度经营目标制定"
+        },
+        {
+          "id": "D",
+          "text": "起草和校对商务文书、录入并核对商务数据、管理合同与档案、整理会议记录并协调跨部门事务"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。商务文员承担商务文书起草与校对、数据录入与核对、合同与档案管理、会议记录以及跨部门事务协调等支持性工作。A 项对外签约和定价须由授权人员按公司流程决定；B 项采购审批和报销审核属于相关业务或财务审批权限；C 项战略规划和经营目标由公司管理层负责，均不属于商务文员的职责范围。",
+      "tags": [
+        "商务文员",
+        "岗位职责",
+        "商务文书"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-clerk-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "商务文员起草对外商务函件时，下列写法符合商务文书规范的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主题明确、称呼得体、事项具体、数据准确，写明发函目的、需要对方办理或回复的事项及期限，落款和日期完整，附件齐全"
+        },
+        {
+          "id": "B",
+          "text": "为显得随意亲切，大量使用网络流行语和表情符号，不写落款和日期"
+        },
+        {
+          "id": "C",
+          "text": "事项越笼统越好，避免对方抓住具体承诺"
+        },
+        {
+          "id": "D",
+          "text": "只写“请知悉”，不说明具体事项和需要对方做什么"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。对外商务函件应主题明确、称呼得体、事项具体、数据准确，写清发函目的、需要对方办理或回复的事项及期限，落款、日期和附件齐全。B 项使用流行语和表情符号且缺少落款日期，不符合商务文书规范；C 项事项笼统，对方无法准确办理，也容易产生争议；D 项只写“请知悉”，没有说明具体事项和行动要求，无法达到沟通目的。",
+      "tags": [
+        "商务文员",
+        "商务函件",
+        "文书规范"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-clerk-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "某公司签订了一批采购合同，商务文员负责合同档案管理。下列做法最符合规范的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "合同正文由经办人随身携带，附件和补充协议不必归档"
+        },
+        {
+          "id": "B",
+          "text": "按“一合同一档”收集合同正本、附件、变更协议、验收或付款凭证等，统一编号登记，按权限借阅并记录归还情况"
+        },
+        {
+          "id": "C",
+          "text": "为节省空间，只保存合同封面和金额页，其余页面销毁"
+        },
+        {
+          "id": "D",
+          "text": "将合同扫描件上传到公开网盘，方便所有人下载"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。合同档案应按“一合同一档”收集正本、附件、变更协议、验收或付款凭证等，统一编号登记，按权限借阅并记录归还。A 项合同由个人随身携带、附件不归档，容易遗失且无法反映合同全貌；C 项只保存封面和金额页，关键条款和签署信息缺失，档案不完整；D 项上传公开网盘且不设权限，存在商业秘密泄露风险。",
+      "tags": [
+        "商务文员",
+        "合同档案",
+        "档案管理"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-clerk-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "商务文员将一批订单数据录入表格时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "凭记忆填写，先把数据录完，不必对照原始单据"
+        },
+        {
+          "id": "B",
+          "text": "遇到看不清的数据，自行估计一个合理数值填上"
+        },
+        {
+          "id": "C",
+          "text": "以原始单据为准逐项录入，录完核对关键字段；发现疑问或矛盾时退回来源部门确认，不擅自改动原始数据，更正时保留记录"
+        },
+        {
+          "id": "D",
+          "text": "为加快速度，关闭表格校验，录入后再随机抽查一次"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。数据录入应以原始单据为准，逐项录入并核对关键字段，发现疑问退回来源部门确认，不擅自改动原始数据，更正时保留痕迹。A 项凭记忆填写容易出错且无法追溯；B 项自行估计数值属于编造数据；D 项关闭校验且只随机抽查，难以发现系统性差错，数据质量无法保证。",
+      "tags": [
+        "商务文员",
+        "数据录入",
+        "核对"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-clerk-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "合作方代表按预约到公司拜访市场部负责人，商务文员小周负责接待。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接请来访者自行进入办公区寻找负责人，不必登记和通报"
+        },
+        {
+          "id": "B",
+          "text": "为节省时间，把其他客户的合同、报价资料摊放在会客区茶几上，让来访者自行等候"
+        },
+        {
+          "id": "C",
+          "text": "对来访者称负责人不在，不作核实和联系，请其改日再来"
+        },
+        {
+          "id": "D",
+          "text": "核对来访者单位、姓名和预约信息，通报被访人并引导至会客区等候，做好登记和茶水等基本接待，按被访人安排引导；对未预约来访者先联系被访人确认，不擅自放行进入办公区"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。商务接待应先核对来访者身份和预约信息，通报被访人并引导至会客区等候，做好登记和茶水等基本接待；对未预约来访者应先联系被访人确认，不能擅自放行进入办公区。A 项不登记、不通报就让来访者自行进入办公区，既失礼也不利于安全管理；B 项把其他客户的合同、报价资料放在会客区，存在商业秘密泄露风险；C 项不核实、不联系就称负责人不在，既失礼也可能耽误业务。",
+      "tags": [
+        "商务文员",
+        "来访接待",
+        "商务礼仪",
+        "安全保密"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-career-clerk-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "商务文员在工作中会接触供应商报价、客户名单、合同条款等敏感信息。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按岗位权限使用和保管相关资料，不在公共场合、社交平台谈论或发布，不向无关人员透露；离开工位时锁屏，纸质文件及时入柜"
+        },
+        {
+          "id": "B",
+          "text": "把客户名单和报价表发到个人邮箱，方便回家继续整理"
+        },
+        {
+          "id": "C",
+          "text": "和关系好的同事共享系统账号和密码，提高录入效率"
+        },
+        {
+          "id": "D",
+          "text": "将带有客户信息的会议照片发到社交平台，展示工作成果"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。商务文员应按岗位权限使用和保管敏感资料，不在公共场合或社交平台谈论、发布，离岗锁屏，纸质文件及时入柜。B 项把客户名单和报价发到个人邮箱，脱离公司管理，存在泄露风险；C 项共享账号密码，责任无法追溯，也不符合信息系统安全要求；D 项把含客户信息的会议照片发到社交平台，可能泄露商业秘密和客户隐私。",
+      "tags": [
+        "商务文员",
+        "保密",
+        "信息安全"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "面对突发设备故障，维修班组没有慌乱，而是______，逐项排查，最终找到了故障原因。填入横线处最恰当的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有条不紊"
+        },
+        {
+          "id": "B",
+          "text": "手忙脚乱"
+        },
+        {
+          "id": "C",
+          "text": "无所适从"
+        },
+        {
+          "id": "D",
+          "text": "半途而废"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。“有条不紊”形容做事有条理、不混乱，与“逐项排查”“最终找到故障原因”的语境相符。B“手忙脚乱”形容慌张而没有条理，C“无所适从”指不知听从哪一个好、不知怎么办，均与“没有慌乱”矛盾；D“半途而废”指事情做到一半就放弃，与“最终找到了故障原因”矛盾。",
+      "tags": [
+        "成语辨析",
+        "语境填空"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-02",
+      "topic": "病句与歧义辨析",
+      "prompt": "下列句子中，没有语病的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "通过这次岗位培训，使我掌握了设备巡检的基本流程。"
+        },
+        {
+          "id": "B",
+          "text": "为了防止类似事故不再发生，公司进一步完善了交接班制度。"
+        },
+        {
+          "id": "C",
+          "text": "这份方案既考虑了成本控制，也兼顾了交付周期，得到了评审组的一致认可。"
+        },
+        {
+          "id": "D",
+          "text": "能否严格执行操作规程，是保证生产安全的重要前提。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项结构完整、搭配得当。A 项“通过……使……”连用，导致句子缺少主语，应删去“通过”或“使”；B 项“防止……不再发生”否定不当，应删去“不再”或改为“防止……再次发生”；D 项“能否”包含肯定和否定两方面，与后面“保证生产安全”这一面性表述搭配不当，应删去“能否”或改为“能否严格执行操作规程，是能否保证生产安全的重要前提”。",
+      "tags": [
+        "病句",
+        "成分残缺",
+        "否定不当"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "许多人在学习新技能时，习惯先花大量时间搜集资料、比较课程，却迟迟不肯动手练习。事实上，技能的形成离不开反复练习和及时纠错；资料准备得再充分，也不能代替实际动手。因此，与其在准备阶段反复犹豫，不如先完成一个小任务，在实践中发现问题、补齐短板。\n这段文字意在说明（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "搜集资料是学习技能的必要前提"
+        },
+        {
+          "id": "B",
+          "text": "学习技能应重视实践，不宜过度停留在准备阶段"
+        },
+        {
+          "id": "C",
+          "text": "反复练习必然带来技能提升"
+        },
+        {
+          "id": "D",
+          "text": "学习新技能应先做好充分准备"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。文段先指出只准备不动手的现象，再以“事实上”强调练习和纠错不可替代，最后用“因此”落脚到“先完成一个小任务，在实践中发现问题”，主旨是重视实践、不要过度停留在准备阶段。A、D 与文段“资料准备得再充分，也不能代替实际动手”的倾向相反；C 项“必然”表述绝对，且不是文段重点。",
+      "tags": [
+        "主旨概括",
+        "转折",
+        "结论"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n根据这段文字，关于新的师徒制，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "新的师徒制已经完全取代了过去由老师傅带徒弟的方式"
+        },
+        {
+          "id": "B",
+          "text": "徒弟只要学到师傅的“拿手活”，就能通过阶段考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认是保证师徒制取得成效的唯一环节"
+        },
+        {
+          "id": "D",
+          "text": "新的师徒制借助技能清单和阶段考核，使经验传承有据可查"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。文段明确指出，新师徒制“配合岗位技能清单和阶段考核”，目的是“让经验传承有据可查”，D 项与原文一致。A 项“完全取代”文中未提，文段只是说“与过去……不同”；B 项与原文相反，文段强调要避免徒弟只学到“拿手活”而对整体流程一知半解；C 项“唯一环节”属于绝对化，文中还提到阶段考核、实操考核等。",
+      "tags": [
+        "细节判断",
+        "偷换概念",
+        "绝对化"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-clerk-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "商务文员起草和校对对外商务文书时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "文书主题明确、事项完整，发函目的、需要对方办理或回复的事项及期限写清楚"
+        },
+        {
+          "id": "B",
+          "text": "为抢时间，先发出文书，再补审批手续，抄送范围事后再说"
+        },
+        {
+          "id": "C",
+          "text": "涉及金额、日期、单位名称、数量、账号等关键信息逐项核对，正文与附件保持一致"
+        },
+        {
+          "id": "D",
+          "text": "按公司流程经主管审核后发出，留存定稿和发送记录，便于后续查询"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。对外商务文书应主题明确、事项完整，写清办理或回复要求及期限；金额、日期、单位名称、数量、账号等关键信息要逐项核对，正文与附件一致；并按流程经审核后发出，留存定稿和发送记录。B 项先发出再补审批、抄送范围事后决定，容易发出未经审核的内容或扩大知悉范围，不符合文书管理要求。",
+      "tags": [
+        "商务文员",
+        "商务文书",
+        "校对",
+        "审核"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-clerk-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "关于合同档案的归档、借阅和保管，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "合同正本由经办人带回家保管，用时再取回"
+        },
+        {
+          "id": "B",
+          "text": "合同正本、附件、变更协议、验收单、付款凭证等按“一合同一档”收集，统一编号、登记并存放于安全位置"
+        },
+        {
+          "id": "C",
+          "text": "借阅合同履行审批和登记手续，明确借阅人、用途和归还时间，归还时核对完整性"
+        },
+        {
+          "id": "D",
+          "text": "为方便查阅，可将全部合同扫描件发到公开共享空间，不设权限"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。合同档案应按“一合同一档”收集正本、附件、变更协议、验收单和付款凭证等，统一编号登记并安全存放；借阅应履行审批登记，明确借阅人、用途和归还时间，归还时核对完整性。A 项由经办人带回家保管，脱离档案管理，容易遗失和泄密；D 项把合同扫描件放在公开共享空间且不设权限，存在商业秘密泄露风险。",
+      "tags": [
+        "商务文员",
+        "合同档案",
+        "借阅管理"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-clerk-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "商务文员整理会议记录并形成会议纪要时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "会议纪要必须逐字照录每位参会者的全部发言"
+        },
+        {
+          "id": "B",
+          "text": "记录会议时间、地点、主持人、参会与缺席情况、议题及主要发言要点，重要数据与事实当场核对"
+        },
+        {
+          "id": "C",
+          "text": "纪要突出议定事项、责任部门或责任人、完成时限和需协调解决的问题，不写入个人臆测"
+        },
+        {
+          "id": "D",
+          "text": "纪要经主持人或负责人审核后按确定范围分发，并建立行动项清单跟踪落实情况"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。会议记录应包含时间、地点、主持人、参会与缺席情况、议题和主要发言要点，重要数据当场核对；纪要应突出议定事项、责任部门或责任人、完成时限和需协调问题，经审核后按范围分发并跟踪落实。A 项要求逐字照录全部发言，既不现实也不必要，纪要是提炼而非逐字稿。",
+      "tags": [
+        "商务文员",
+        "会议记录",
+        "会议纪要",
+        "跟踪落实"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "关于下列成语的含义与用法，说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“首当其冲”比喻最先受到攻击或遭遇灾难，不能理解为“首先应当做某事”。"
+        },
+        {
+          "id": "B",
+          "text": "“差强人意”表示大体上还能使人满意，而不是“不能令人满意”。"
+        },
+        {
+          "id": "C",
+          "text": "“不刊之论”指不能刊登的言论，形容言论没有价值。"
+        },
+        {
+          "id": "D",
+          "text": "“文不加点”形容人写文章粗心、标点使用不规范。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。“首当其冲”的“冲”指要冲、交通要道，比喻最先受到攻击或遭遇灾难，A 正确；“差强人意”的“差”意为稍微、大致，“强”意为振奋，表示大体上还能使人满意，B 正确。C 错误：“不刊之论”的“刊”指削除、修改，形容言论精当，不可改动或磨灭，并非不能刊登。D 错误：“文不加点”的“点”指涂改，形容写文章一气呵成、无需修改，不是指标点使用不规范。",
+      "tags": [
+        "成语",
+        "词义",
+        "易错成语"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "关于数字推理与数列规律，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "数列 1，4，9，16，25，（　）的下一项为 36，规律是连续自然数的平方。"
+        },
+        {
+          "id": "B",
+          "text": "数列 2，6，12，20，30，（　）的下一项为 42，相邻两项之差依次为 4、6、8、10、12。"
+        },
+        {
+          "id": "C",
+          "text": "数列 1，2，4，8，16，（　）的下一项为 30，规律是每次增加 2。"
+        },
+        {
+          "id": "D",
+          "text": "任何数列的下一项都可以通过相邻两项之差唯一确定，因此数字推理只有一种方法。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 项，各项依次为 1²、2²、3²、4²、5²，下一项为 6² = 36，正确；B 项，相邻两项之差为 4、6、8、10，下一个差为 12，30 + 12 = 42，正确。C 项错误：1、2、4、8、16 是依次乘 2 的等比数列，下一项应为 32，而不是每次加 2 得到 30；D 项错误：数列规律多样，常见的有差数列、倍数数列、间隔组合、递推等，求差只是方法之一，且有限项也可能存在多种延伸方式，应寻找最简、最自然的规律。",
+      "tags": [
+        "数字推理",
+        "平方数列",
+        "差数列",
+        "方法"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "关于比例、百分数与平均数，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "某商品先涨价 10%，再按涨价后的价格降价 10%，最终价格比原价低。"
+        },
+        {
+          "id": "B",
+          "text": "某班男生平均身高 170 cm，女生平均身高 160 cm，则全班平均身高一定是 165 cm。"
+        },
+        {
+          "id": "C",
+          "text": "把 3∶4 的前项和后项同时乘 5，比值不变。"
+        },
+        {
+          "id": "D",
+          "text": "某公司今年利润比去年增长 20%，则去年利润是今年利润的 5/6。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 项，设原价为 1，先涨 10% 后为 1.1，再降 10% 后为 1.1 × 0.9 = 0.99，低于原价，正确；C 项，比的基本性质是前项、后项同时乘或除以同一个不为 0 的数，比值不变，正确；D 项，设去年利润为 1，则今年为 1.2，去年是今年的 1 ÷ 1.2 = 5/6，正确。B 项错误：全班平均身高应按男、女生人数加权计算，只有在男女生人数相等时才恰好为 165 cm，人数不等时一般不是 165 cm。",
+      "tags": [
+        "百分数",
+        "比的性质",
+        "加权平均"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "prompt": "关于片段阅读与主旨概括，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "概括主旨时，应选择文段中出现次数最多的词语，出现频率最高的概念就是主旨。"
+        },
+        {
+          "id": "B",
+          "text": "判断主旨时，应关注转折、因果、对策等关联词，它们常提示作者强调的重点。"
+        },
+        {
+          "id": "C",
+          "text": "文段先提出一个问题、再给出解决对策时，主旨通常应落在对策上。"
+        },
+        {
+          "id": "D",
+          "text": "选项中的表述只要能在原文中找到个别词句对应，就可以判定为正确选项。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 项符合主旨概括的一般方法，转折、因果、对策类关联词常提示重点；C 项“提出问题—给出对策”的结构中，对策通常是作者强调的重点。A 项错误：高频词只是重要概念，不一定等于主旨，主旨要看作者的观点和写作目的；D 项错误：只对应个别词句可能是偷换概念、以偏概全或扩大范围，必须与文段整体意思一致。",
+      "tags": [
+        "主旨概括",
+        "方法",
+        "干扰项"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "关于类比推理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "类比推理只要两组词的词性相同，逻辑关系就一定相同。"
+        },
+        {
+          "id": "B",
+          "text": "做类比推理时，应先在题干词语之间确定最直接、最本质的关系，再逐一比对选项。"
+        },
+        {
+          "id": "C",
+          "text": "“汽车∶轮胎”是整体与部分的关系，不是种属关系，做题时要注意区分。"
+        },
+        {
+          "id": "D",
+          "text": "类比推理的选项只要与题干词语有一个共同点，就可以判定为正确答案。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 项，先确定题干内部最直接、最本质的关系，再与选项比对，是类比推理的基本方法；C 项，轮胎是汽车的组成部分，属于整体与部分关系，而种属关系是“A 是 B 的一种”，二者不能混淆。A 项错误：词性相同不等于逻辑关系相同，例如“书本∶知识”与“书本∶纸张”词性都相同，但分别是载体与内容、整体与部分的关系；D 项错误：仅有一个共同点不足以建立相似关系，还要看关系是否一致、是否更直接本质。",
+      "tags": [
+        "类比推理",
+        "方法",
+        "种属关系",
+        "整体部分"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-clerk-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "公司市场部需要向一家合作方发出一份关于联合推广活动的正式商务函件，并同步做好合同与资料归档，交由商务文员小周办理。请回答：\n(1) 起草前应做好哪些准备（至少三点）；\n(2) 起草与审核过程中应把握哪些要点（至少四点）；\n(3) 函件发出后应做好哪些发送、归档与跟进工作（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①明确发函目的、对象、事项和期望回复，向市场部确认活动方案、时间、费用、双方权责等关键信息；②查阅双方已签合同、往来函件和公司函件模板，确认口径与格式；③核对收件单位全称、地址、联系人及职务等基本信息；④确认审批流程、发函方式和时限要求。\n(2) ①主题明确、条理清楚，写清活动背景、合作事项、双方职责、时间安排、费用与结算方式、需要对方确认或回复的事项及期限；②数据、日期、金额、单位名称准确，正文与附件一致；③称呼、语气得体，符合商务礼仪，不使用模糊或夸大表述；④涉及合同条款、费用、承诺性内容提请市场部或主管确认，必要时经法务、财务审核；⑤按公司规定履行审批，保留修改稿。\n(3) ①按确认的方式发送，确认对方收到，记录发送时间、收件人和凭证；②建立跟进台账，在回复期限前提醒，及时向市场部反馈；③将定稿、审批单、发送记录、对方回函和合同资料按“一事一档”或“一合同一档”归档；④如需签署或变更合同，按流程办理并更新台账。\n评分要点：第(1)问每答出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查商务文员办理对外商务函件的全流程能力，包括起草前信息确认、文书写作与审核、发送归档和跟进。商务函件代表公司对外表达，必须事实准确、口径统一、审批合规、留痕可查。常见错误是未与业务部门确认关键信息就动笔、数据与附件不一致、跳过审批直接发出，或发出后不跟进、不归档。",
+      "tags": [
+        "商务文员",
+        "商务函件",
+        "文书起草",
+        "归档"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-clerk-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "商务文员小周在整理季度合同台账时发现：①两份合同记载的金额与付款记录不一致；②一份合同缺少对方盖章和签署日期；③一份合同已到履行期限，但业务部门仍在继续执行，且未见续签或变更文件；④两份合同归档时附件缺失。请回答：\n(1) 针对上述问题应如何逐项核实和处理（至少四点）；\n(2) 应如何报告并协调相关部门（至少三点）；\n(3) 后续应如何完善合同台账和归档核对机制（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①金额与付款不一致：调取合同正本、补充协议、审批单、付款凭证和系统记录逐项核对，确认差异原因，暂不擅自修改，按确认结果更正并留痕；②缺盖章或签署日期：在台账标注缺失，联系经办人确认合同效力和签署情况，商请对方补签、补盖章或出具确认文件；③到期仍执行：核对履行期限和续签、变更文件，提醒业务部门确认是否需要续签或停止执行，及时报告；④附件缺失：对照归档清单追回缺失附件，登记补交情况；⑤对暂无法核实的事项单独列出清单并按流程上报。\n(2) ①及时向主管和合同管理、财务等相关部门报告，说明问题清单、影响和风险；②与业务经办人核对业务事实，与财务核对付款和发票记录；③明确整改责任人和时限，跟踪补正结果；④对可能影响付款、履约或产生纠纷的事项，提请负责人决定，不擅自对外承诺。\n(3) ①建立合同台账字段标准，包括编号、对方名称、金额、签署日期、履行期限、付款节点、归档状态和附件清单等；②实行“签约—归档—付款—到期”联动核对和定期盘点，设置到期提醒；③完善归档清单和交接手续，合同变更、续签、解除及时登记；④加强经办人和文员的培训，定期抽查并通报问题。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查商务文员对合同台账异常问题的识别、核实、报告和机制完善能力。金额差异、签署缺失、到期未续签和附件缺失分别对应付款、效力、履约和档案风险，必须查清事实、按权限报告并留痕处理。常见错误是自行改数、私自补签补章、对到期合同置之不理，或只处理单份合同而不建立台账核对和提醒机制。",
+      "tags": [
+        "商务文员",
+        "合同台账",
+        "异常处理",
+        "合同档案"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-career-clerk-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-career-clerk",
+      "topic": "岗位专项",
+      "prompt": "公司计划召开一次由销售、采购、财务、技术等部门参加的跨部门协调会，商务文员小周负责会务与记录。会前一天，有两个部门表示材料未准备好，一名负责人临时无法到场，会议时间又与另一场活动冲突。请回答：\n(1) 会前应如何准备和协调（至少四点）；\n(2) 会上应如何做好记录并确认决议（至少三点）；\n(3) 会后应如何跟踪落实（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①与负责人确认会议目标、议题、参会范围和最终时间，及时通知调整并重新确认参会人员；②提前收集并催办会议材料，明确模板和提交时间；材料未齐的说明情况，安排会上口头汇报或会后补充；③对无法到场的负责人，协调授权他人参会或提前征求意见；④准备议程、参会名单、签到表、会议室设备、座次和会议材料；⑤发送会议通知，写明时间、地点、议题和准备事项。\n(2) ①记录会议时间、地点、主持人、参会与缺席情况、议题、主要发言要点和不同意见；②对议定事项逐项确认责任部门或责任人、完成时限和交付要求，当场复述核对，避免记录偏差；③如实记录未决事项和会后需补充的材料，不擅自写成结论；④会后及时整理纪要，报主持人审核。\n(3) ①纪要按范围分发并确认收到，建立行动项清单；②按时间节点跟踪提醒，统计完成情况，及时向负责人反馈滞后事项；③对需协调的问题组织沟通或提请会议再议；④办结后归档纪要、签到表、材料和落实情况记录。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查商务文员在会议筹备、记录确认和行动项跟踪中的协调能力。会前要把议题、人员、材料、设备和时间确认清楚并处理变化；会中要如实记录、当场核对议定事项；会后要分发纪要、跟踪落实并归档。常见错误是只发通知不确认参会和材料、记录遗漏不同意见、纪要不经审核就发布，或会后不跟踪行动项。",
+      "tags": [
+        "商务文员",
+        "会议组织",
+        "会议记录",
+        "跟踪落实"
+      ],
+      "source": "原创",
+      "jobId": "job-career-clerk"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-lang-01",
+      "topic": "词语与成语辨析",
+      "prompt": "阅读下面的短文，完成后面的任务。\n小张刚入职时对业务流程不熟悉，遇到问题总是不耻下问，主动向部门里的业务骨干请教。一次，他负责整理的数据出现遗漏，他没有文过饰非，而是主动向主管说明情况并及时补正。此后，他坚持每天复盘，业务能力迅速提高。年底，他被评为优秀新人，大家都说他获此殊荣是咎由自取。\n(1) 短文中“不耻下问”和“咎由自取”使用不当，请分别说明理由，并各给出一个恰当的成语替换。\n(2) 解释“文过饰非”的意思，并结合短文说说这个成语用在这里是否恰当。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1)“不耻下问”指不把向地位、学问比自己低的人请教当作可耻的事，强调请教对象应是不如自己的人。短文中向“业务骨干”请教，对方经验比自己丰富，属于向强者、前辈学习，对象不合，可改为“虚心请教”“勤学好问”等。“咎由自取”指罪过、灾祸是自己招来的，含贬义，只能用于不好的结果；短文用于小张获得“优秀新人”荣誉，褒贬色彩和适用对象都不合，可改为“实至名归”“名副其实”等。\n(2)“文过饰非”指用漂亮的言词掩饰自己的过失和错误。短文中用“没有文过饰非”描述小张没有掩盖数据遗漏，而是主动说明并补正，使用恰当。\n评分要点：第(1)问答出“不耻下问”对象不合、应指向自己请教的人，得 2 分，给出恰当替换得 1 分；答出“咎由自取”含贬义、只用于坏结果，得 2 分，给出恰当替换得 1 分。第(2)问答出“文过饰非”的含义得 2 分，判断使用恰当并结合语境说明得 1 分。意思相近即可。",
+      "explanation": "本题综合考查成语的对象、感情色彩与语境搭配。“不耻下问”的关键在“下”，指向地位、学问不如自己的人请教；“咎由自取”的关键在“咎”，指坏结果由自己造成，不能用于褒扬获奖。判断成语是否恰当，既要看词义，也要看适用对象和褒贬色彩。",
+      "tags": [
+        "成语",
+        "适用对象",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "请分析下列各组词语的逻辑关系，完成后面的任务。\n① 图书馆∶藏书\n② 仓库∶货物\n③ 医院∶医生\n④ 教室∶黑板\n(1) 指出哪两组词语的逻辑关系相同，并概括这种关系。\n(2) 分别说明另外两组词语的逻辑关系。\n(3) 若再给出“书店∶书籍”，它应与哪一组归为一类？请说明理由，并总结做类比推理时应注意什么。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①和②关系相同，都是“场所与其主要存放、保存的对象”的对应关系：图书馆存放藏书，仓库存放货物。\n(2) ③“医院∶医生”是“工作场所与工作人员”的关系；④“教室∶黑板”是“场所与内部设施（设备）”的关系。\n(3) “书店∶书籍”应与①②归为一类，因为书店是存放、陈列并销售书籍的场所，书籍是其主要的存放、陈列对象，与“场所—存放对象”关系一致。做类比推理时，应先确定题干词语之间最直接、最本质的逻辑关系，再逐一比对选项；注意区分“场所与存放对象”“场所与工作人员”“场所与设施”等相近关系，避免只看词性相同或凭语感作答。\n评分要点：第(1)问正确选出①②得 1 分，概括出“场所与存放对象”得 2 分；第(2)问③④关系各答对得 1 分（共 2 分）；第(3)问正确归类得 1 分、理由合理得 2 分，总结方法答出“先定关系、再比对、区分相近关系”等得 2 分。意思相近即可。",
+      "explanation": "本题考查类比推理中的对应关系辨析。四组词语都涉及“场所”，但场所与对象的关系不同：①②是存放对象，③是工作人员，④是设施设备。只看“都是场所”容易误判，必须找准场所与另一个词之间的具体关系。",
+      "tags": [
+        "类比推理",
+        "对应关系",
+        "场所"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n(1) 计算 2026 年上半年该公司营业收入的同比增速（保留一位小数）；\n(2) 计算 2026 年 6 月营业收入的同比增长量；\n(3) 有同事认为：“6 月营业收入最高，所以 6 月的增速也最快。”请判断该说法是否成立，并结合表格说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 先求 2026 年上半年营业收入合计 = 420 + 360 + 460 + 500 + 520 + 560 = 2820（万元）。再求 2025 年同期营业收入：1 月 420 ÷ 1.05 = 400，2 月 360 ÷ 0.9 = 400，3 月 460 ÷ 1.15 = 400，4 月 500 ÷ 1.25 = 400，5 月 520 ÷ 1.04 = 500，6 月 560 ÷ 1.12 = 500，合计 2600 万元。同比增速 =（2820 − 2600）÷ 2600 × 100% ≈ 8.5%。\n(2) 6 月同比增长量 = 560 − 500 = 60（万元）。\n(3) 不成立。6 月营业收入最高（560 万元），但其同比增速为 12%，并不是最快；4 月同比增速为 25%，是六个月中最高的。营业收入是绝对量，增速是相对量，二者不能直接等同。\n评分要点：第(1)问算出 2026 年上半年合计 2820 万元、2025 年同期合计 2600 万元得 2 分，增速约 8.5% 得 2 分；第(2)问算出 2025 年 6 月为 500 万元、增长量 60 万元得 2 分；第(3)问判断不成立得 1 分，指出 4 月增速最高（25%）或说明绝对量与相对量区别得 2 分。意思相近即可，合理近似值可酌情给分。",
+      "explanation": "本题考查同比增速、同比增长量的综合计算及对“量”与“率”的辨析。求上半年同比增速时，必须先分别求出 2026 年和 2025 年上半年的合计，不能把各月增速简单平均；求增长量时用“本期量 − 基期量”；判断增速快慢要看增速列，不能由收入绝对量的大小直接推出。",
+      "tags": [
+        "同比增速",
+        "增长量",
+        "陷阱识别",
+        "资料分析"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v1-ext-career-office-software-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v1-ext-career-office-software-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v1-ext-career-office-writing-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v1-ext-career-office-writing-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-career-clerk-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-career-clerk-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-career-clerk-03",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-career-clerk-04",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-career-clerk-05",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-career-clerk-06",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-career-lang-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-career-lang-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-career-lang-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-career-lang-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-career-clerk-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-career-clerk-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-career-clerk-15",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-career-lang-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-career-logic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-career-quant-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-career-lang-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-career-logic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-career-clerk-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①明确发函目的、对象、事项和期望回复，向市场部确认活动方案、时间、费用、双方权责等关键信息；②查阅双方已签合同、往来函件和公司函件模板，确认口径与格式；③核对收件单位全称、地址、联系人及职务等基本信息；④确认审批流程、发函方式和时限要求。\n(2) ①主题明确、条理清楚，写清活动背景、合作事项、双方职责、时间安排、费用与结算方式、需要对方确认或回复的事项及期限；②数据、日期、金额、单位名称准确，正文与附件一致；③称呼、语气得体，符合商务礼仪，不使用模糊或夸大表述；④涉及合同条款、费用、承诺性内容提请市场部或主管确认，必要时经法务、财务审核；⑤按公司规定履行审批，保留修改稿。\n(3) ①按确认的方式发送，确认对方收到，记录发送时间、收件人和凭证；②建立跟进台账，在回复期限前提醒，及时向市场部反馈；③将定稿、审批单、发送记录、对方回函和合同资料按“一事一档”或“一合同一档”归档；④如需签署或变更合同，按流程办理并更新台账。\n评分要点：第(1)问每答出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-career-clerk-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①金额与付款不一致：调取合同正本、补充协议、审批单、付款凭证和系统记录逐项核对，确认差异原因，暂不擅自修改，按确认结果更正并留痕；②缺盖章或签署日期：在台账标注缺失，联系经办人确认合同效力和签署情况，商请对方补签、补盖章或出具确认文件；③到期仍执行：核对履行期限和续签、变更文件，提醒业务部门确认是否需要续签或停止执行，及时报告；④附件缺失：对照归档清单追回缺失附件，登记补交情况；⑤对暂无法核实的事项单独列出清单并按流程上报。\n(2) ①及时向主管和合同管理、财务等相关部门报告，说明问题清单、影响和风险；②与业务经办人核对业务事实，与财务核对付款和发票记录；③明确整改责任人和时限，跟踪补正结果；④对可能影响付款、履约或产生纠纷的事项，提请负责人决定，不擅自对外承诺。\n(3) ①建立合同台账字段标准，包括编号、对方名称、金额、签署日期、履行期限、付款节点、归档状态和附件清单等；②实行“签约—归档—付款—到期”联动核对和定期盘点，设置到期提醒；③完善归档清单和交接手续，合同变更、续签、解除及时登记；④加强经办人和文员的培训，定期抽查并通报问题。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-career-clerk-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①与负责人确认会议目标、议题、参会范围和最终时间，及时通知调整并重新确认参会人员；②提前收集并催办会议材料，明确模板和提交时间；材料未齐的说明情况，安排会上口头汇报或会后补充；③对无法到场的负责人，协调授权他人参会或提前征求意见；④准备议程、参会名单、签到表、会议室设备、座次和会议材料；⑤发送会议通知，写明时间、地点、议题和准备事项。\n(2) ①记录会议时间、地点、主持人、参会与缺席情况、议题、主要发言要点和不同意见；②对议定事项逐项确认责任部门或责任人、完成时限和交付要求，当场复述核对，避免记录偏差；③如实记录未决事项和会后需补充的材料，不擅自写成结论；④会后及时整理纪要，报主持人审核。\n(3) ①纪要按范围分发并确认收到，建立行动项清单；②按时间节点跟踪提醒，统计完成情况，及时向负责人反馈滞后事项；③对需协调的问题组织沟通或提请会议再议；④办结后归档纪要、签到表、材料和落实情况记录。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-career-lang-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1)“不耻下问”指不把向地位、学问比自己低的人请教当作可耻的事，强调请教对象应是不如自己的人。短文中向“业务骨干”请教，对方经验比自己丰富，属于向强者、前辈学习，对象不合，可改为“虚心请教”“勤学好问”等。“咎由自取”指罪过、灾祸是自己招来的，含贬义，只能用于不好的结果；短文用于小张获得“优秀新人”荣誉，褒贬色彩和适用对象都不合，可改为“实至名归”“名副其实”等。\n(2)“文过饰非”指用漂亮的言词掩饰自己的过失和错误。短文中用“没有文过饰非”描述小张没有掩盖数据遗漏，而是主动说明并补正，使用恰当。\n评分要点：第(1)问答出“不耻下问”对象不合、应指向自己请教的人，得 2 分，给出恰当替换得 1 分；答出“咎由自取”含贬义、只用于坏结果，得 2 分，给出恰当替换得 1 分。第(2)问答出“文过饰非”的含义得 2 分，判断使用恰当并结合语境说明得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-career-logic-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①和②关系相同，都是“场所与其主要存放、保存的对象”的对应关系：图书馆存放藏书，仓库存放货物。\n(2) ③“医院∶医生”是“工作场所与工作人员”的关系；④“教室∶黑板”是“场所与内部设施（设备）”的关系。\n(3) “书店∶书籍”应与①②归为一类，因为书店是存放、陈列并销售书籍的场所，书籍是其主要的存放、陈列对象，与“场所—存放对象”关系一致。做类比推理时，应先确定题干词语之间最直接、最本质的逻辑关系，再逐一比对选项；注意区分“场所与存放对象”“场所与工作人员”“场所与设施”等相近关系，避免只看词性相同或凭语感作答。\n评分要点：第(1)问正确选出①②得 1 分，概括出“场所与存放对象”得 2 分；第(2)问③④关系各答对得 1 分（共 2 分）；第(3)问正确归类得 1 分、理由合理得 2 分，总结方法答出“先定关系、再比对、区分相近关系”等得 2 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-career-quant-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 先求 2026 年上半年营业收入合计 = 420 + 360 + 460 + 500 + 520 + 560 = 2820（万元）。再求 2025 年同期营业收入：1 月 420 ÷ 1.05 = 400，2 月 360 ÷ 0.9 = 400，3 月 460 ÷ 1.15 = 400，4 月 500 ÷ 1.25 = 400，5 月 520 ÷ 1.04 = 500，6 月 560 ÷ 1.12 = 500，合计 2600 万元。同比增速 =（2820 − 2600）÷ 2600 × 100% ≈ 8.5%。\n(2) 6 月同比增长量 = 560 − 500 = 60（万元）。\n(3) 不成立。6 月营业收入最高（560 万元），但其同比增速为 12%，并不是最快；4 月同比增速为 25%，是六个月中最高的。营业收入是绝对量，增速是相对量，二者不能直接等同。\n评分要点：第(1)问算出 2026 年上半年合计 2820 万元、2025 年同期合计 2600 万元得 2 分，增速约 8.5% 得 2 分；第(2)问算出 2025 年 6 月为 500 万元、增长量 60 万元得 2 分；第(3)问判断不成立得 1 分，指出 4 月增速最高（25%）或说明绝对量与相对量区别得 2 分。意思相近即可，合理近似值可酌情给分。"
+    }
+  ]
+}

@@ -48,6 +48,12 @@ object LearnIcons {
         stroke("M19.5 12a7.5 7.5 0 1 1-2.2-5.3")
         stroke("M19.5 4.6v4.6h-4.6")
     }
+    /** 下载：向下箭头 + 托盘（设置页本地语音模型下载）。 */
+    val Download: ImageVector = icon("Download") {
+        stroke("M12 4.5v9.8")
+        stroke("M8 10.6l4 4l4-4")
+        stroke("M5 19.2h14")
+    }
     val Filter: ImageVector = icon("Filter") {
         stroke("M4 7h16")
         stroke("M7 12h10")

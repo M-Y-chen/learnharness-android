@@ -1,0 +1,2084 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-soft-pydata-b",
+  "title": "Python数据开发工程师岗位笔试模拟卷（B卷）",
+  "jobId": "job-soft-pydata",
+  "jobTitle": "Python数据开发工程师",
+  "familyId": "fam-software",
+  "familyTitle": "互联网与软件",
+  "directionId": "soft",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "某连锁门店 2026 年 6 月日均到店客流为 400 人次，7 月为 460 人次。按“环比增长率 =（本期数 - 上期数）÷ 上期数 × 100%”计算，7 月日均到店客流的环比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "13.0%"
+        },
+        {
+          "id": "B",
+          "text": "15.0%"
+        },
+        {
+          "id": "C",
+          "text": "60.0%"
+        },
+        {
+          "id": "D",
+          "text": "115.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增长率 =（460 - 400）÷ 400 × 100% = 60 ÷ 400 × 100% = 15.0%。A 的 13.0% 用 60 ÷ 460 计算，分母错用了本期数；C 的 60.0% 把增长量 60 人次直接当成了百分数；D 的 115.0% 用 460 ÷ 400 计算，得到的是本期为上期的 115%，不是增长率。",
+      "tags": [
+        "Python数据开发",
+        "环比增长率",
+        "门店客流",
+        "指标计算"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "某电商平台统计用户复购情况：2026 年 6 月有 12000 名用户下单，其中 3600 名用户在 7 月再次下单，另有 600 名用户在 6 月内申请退款。按“次月复购率 = 次月再次下单用户数 ÷ 当月下单用户数 × 100%”计算，该平台 6 月下单用户在 7 月的复购率是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "5.0%"
+        },
+        {
+          "id": "B",
+          "text": "25.0%"
+        },
+        {
+          "id": "C",
+          "text": "30.0%"
+        },
+        {
+          "id": "D",
+          "text": "3.0%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。次月复购率 = 次月再次下单用户数 ÷ 当月下单用户数 × 100% = 3600 ÷ 12000 × 100% = 30.0%。A 的 5.0% 是退款用户数占当月下单用户数的比例（600 ÷ 12000）；B 的 25.0% 错误地从再次下单用户中扣除了退款用户（3000 ÷ 12000），退款与复购口径无关；D 的 3.0% 是小数点位置错误，把 30.0% 算小了 10 倍。",
+      "tags": [
+        "Python数据开发",
+        "复购率",
+        "用户运营",
+        "指标计算"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "数据开发在核对某日销售明细时发现：`quantity`（销售数量）字段大多在 1 到 20 之间，但出现了 `-5` 和 `999999` 两个值。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接删除当日全部数据，避免异常值影响报表"
+        },
+        {
+          "id": "B",
+          "text": "把 `-5` 改成 0、`999999` 改成 20 后直接汇总，不做任何记录"
+        },
+        {
+          "id": "C",
+          "text": "保留所有值直接上报，不必说明"
+        },
+        {
+          "id": "D",
+          "text": "先核查数据来源和业务规则（如退货、录入错误、刷单或测试数据等），按确认后的规则处理异常值，保留处理记录并在必要时向业务方说明"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。异常值背后可能是退货冲减、录入错误、刷单或测试数据，不能想当然地删除或修改；应先核查来源，按业务规则确认处理方式，保留处理记录并向业务方说明，避免影响报表的可信度。A 删除全天数据会丢失大量正常记录；B 无依据地改写数值且不留记录，会制造虚假数据；C 保留所有值直接上报，可能让错误数据进入经营决策。",
+      "tags": [
+        "Python数据开发",
+        "数据清洗",
+        "异常值",
+        "数据质量"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "运单表 `waybills(waybill_id, station_code, status, created_at)` 记录每笔运单的状态，`status` 有“已签收”“已退回”等取值，`created_at` 为日期时间类型。数据开发要统计 2026 年 7 月各站点的已签收运单数和已退回运单数（结果每个站点一行、两列计数），下列 SQL 写法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`SELECT station_code, SUM(CASE WHEN status = '已签收' THEN 1 ELSE 0 END) AS signed_cnt, SUM(CASE WHEN status = '已退回' THEN 1 ELSE 0 END) AS returned_cnt FROM waybills WHERE created_at >= '2026-07-01' AND created_at < '2026-08-01' GROUP BY station_code`"
+        },
+        {
+          "id": "B",
+          "text": "`SELECT station_code, COUNT(*) AS signed_cnt, COUNT(*) AS returned_cnt FROM waybills WHERE status IN ('已签收', '已退回') AND created_at >= '2026-07-01' AND created_at < '2026-08-01' GROUP BY station_code`"
+        },
+        {
+          "id": "C",
+          "text": "`SELECT station_code, SUM(CASE WHEN status = '已签收' THEN 1 ELSE 0 END) AS signed_cnt, SUM(CASE WHEN status = '已退回' THEN 1 ELSE 0 END) AS returned_cnt FROM waybills WHERE created_at >= '2026-07-01' AND created_at < '2026-08-01' GROUP BY station_code, status`"
+        },
+        {
+          "id": "D",
+          "text": "`SELECT station_code, SUM(CASE WHEN status = '已签收' THEN 1 ELSE 0 END) AS signed_cnt, SUM(CASE WHEN status = '已退回' THEN 1 ELSE 0 END) AS returned_cnt FROM waybills WHERE created_at BETWEEN '2026-07-01' AND '2026-07-31' GROUP BY station_code`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。要在一个结果行中同时得到两种状态的计数，应使用条件聚合：`SUM(CASE WHEN status = '已签收' THEN 1 ELSE 0 END)` 只统计已签收行，已退回同理；`created_at` 为日期时间类型，用 `>= '2026-07-01'` 且 `< '2026-08-01'` 的左闭右开区间才能完整覆盖 7 月。B 用 `COUNT(*)` 且只按状态 `IN` 过滤，两个计数都会等于该站符合时间条件的运单总数，无法区分已签收和已退回；C 在 `GROUP BY` 中多加了 `status`，会把每个站点拆成多行，不能得到“每站一行、两列计数”；D 用 `BETWEEN '2026-07-01' AND '2026-07-31'`，上界只到 7 月 31 日 0 点，会漏掉 7 月 31 日当天大部分记录。",
+      "tags": [
+        "Python数据开发",
+        "SQL",
+        "条件聚合",
+        "CASE WHEN",
+        "时间范围"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "每天 8:00 自动生成的销售日报，需要在 8:30 前发送给管理层。某日 7:50，数据开发发现上游同步的订单表数据量只有平时的 5%，且同步任务状态仍显示“运行中”。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按原定时间用当前数据生成并发送日报，保证不迟到"
+        },
+        {
+          "id": "B",
+          "text": "立即排查上游同步进度和延迟原因，评估预计完成时间；若无法按时产出，提前通知业务方说明延迟原因和预计发送时间，数据完整后再生成发布"
+        },
+        {
+          "id": "C",
+          "text": "把缺失的数据按昨日数据补齐后直接发送"
+        },
+        {
+          "id": "D",
+          "text": "关闭监控告警，等第二天再看"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。上游数据量明显异常，说明数据尚未同步完整；应立即排查延迟原因、评估完成时间，并在无法按时产出时提前告知业务方，数据完整后再发布。A 用不完整数据出日报，会给出错误结论；C 用昨日数据补齐等于编造数据，严重违背数据真实性；D 关闭告警是掩盖问题，会失去处理时机。",
+      "tags": [
+        "Python数据开发",
+        "任务异常",
+        "数据完整性",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "运营人员要求数据开发把用户手机号、收货地址和购买记录的全量明细导出，并直接发到公共聊天群里用于“营销分析”。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接导出全量明文数据发到群里"
+        },
+        {
+          "id": "B",
+          "text": "把手机号替换为姓名后再发群里"
+        },
+        {
+          "id": "C",
+          "text": "先确认使用目的和授权范围，按最小必要原则提供脱敏或汇总后的数据；确需明细时按流程审批，控制接收范围、传输方式和保存期限，并保留操作记录"
+        },
+        {
+          "id": "D",
+          "text": "将数据上传到公开网盘并把链接发到群里"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。涉及手机号、地址等个人信息，应坚持最小必要和授权原则：先确认用途与授权范围，优先提供脱敏或汇总数据；确需明细时走审批，控制接收范围、传输方式和保存期限并留痕。A 直接发群会导致敏感信息扩散；B 把手机号换成姓名仍然泄露个人身份和购买记录；D 上传公开网盘会让数据完全失控，均不可取。",
+      "tags": [
+        "Python数据开发",
+        "数据安全",
+        "个人信息",
+        "合规"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`x = 10`\n`while x > 0:`\n`    x -= 3`\n`print(x)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`-2`"
+        },
+        {
+          "id": "B",
+          "text": "`1`"
+        },
+        {
+          "id": "C",
+          "text": "`0`"
+        },
+        {
+          "id": "D",
+          "text": "`-1`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`while` 每轮先判断条件再执行循环体：x 依次变为 7、4、1、-2。当 x 为 1 时仍满足 `1 > 0`，会再执行一次 `x -= 3` 得到 -2；此时 `-2 > 0` 不成立，循环结束，所以输出 -2。B 是第三轮结束时的值，此时条件仍为真，不能停止；C、D 对循环结束时机判断错误，每轮减 3 不会恰好停在 0 或 -1。",
+      "tags": [
+        "Python",
+        "while循环",
+        "条件判断"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "某订单表的同一订单号可能记录多条状态流水，现要按订单号去重并保留每个订单号的最后一条记录：\n`df = pd.DataFrame({'order_id': [101, 101, 102, 103], 'status': ['待支付', '已支付', '已支付', '已支付'], 'amount': [50, 50, 80, 60]})`\n`result = df.drop_duplicates(subset=['order_id'], keep='last')`\n执行后 `result` 的行数和 `amount` 列合计分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 行，金额合计 190`"
+        },
+        {
+          "id": "B",
+          "text": "`4 行，金额合计 240`"
+        },
+        {
+          "id": "C",
+          "text": "`2 行，金额合计 140`"
+        },
+        {
+          "id": "D",
+          "text": "`3 行，金额合计 240`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`drop_duplicates(subset=['order_id'], keep='last')` 只按订单号判断重复，并保留每个订单号最后出现的一条记录：两条 101 中保留第二条（已支付，50），102 和 103 各保留一条，所以共 3 行，金额合计为 50 + 80 + 60 = 190。B 没有去重，保留了全部 4 行，合计 50 + 50 + 80 + 60 = 240；C 相当于把重复的两条 101 都删掉，只剩 102、103 两行，合计 140；D 行数虽然正确，但合计时把被去掉的第一条 50 也加了进去。",
+      "tags": [
+        "Pandas",
+        "去重",
+        "drop_duplicates",
+        "数据清洗"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-03",
+      "topic": "分组聚合与窗口函数",
+      "prompt": "某门店销售表 `sales(dept, amount)` 中有 6 行数据：`('A', 100)`、`('A', 200)`、`('A', NULL)`、`('B', 150)`、`('B', 150)`、`('C', 90)`。执行下列查询后，结果中 A 部门的 `cnt` 与 `avg_amt` 分别是（　）。\n`SELECT dept, COUNT(*) AS cnt, AVG(amount) AS avg_amt FROM sales GROUP BY dept`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 和 150`"
+        },
+        {
+          "id": "B",
+          "text": "`3 和 100`"
+        },
+        {
+          "id": "C",
+          "text": "`2 和 150`"
+        },
+        {
+          "id": "D",
+          "text": "`2 和 100`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。A 部门共有 3 行记录，`COUNT(*)` 统计组内行数，包括 `amount` 为 NULL 的那一行，所以 `cnt` 为 3；`AVG(amount)` 会忽略 NULL，只对 100 和 200 求平均，得 (100 + 200) ÷ 2 = 150，所以 `avg_amt` 为 150。B 把 NULL 当作 0 参与平均，得到 (100 + 200 + 0) ÷ 3 = 100；C 和 D 的 `cnt` 为 2，是把 `COUNT(*)` 与 `COUNT(amount)` 混淆了，`COUNT(amount)` 才只统计非空值。",
+      "tags": [
+        "SQL",
+        "COUNT",
+        "AVG",
+        "NULL",
+        "分组聚合"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`t = (1, 2, 3)`\n`t2 = t + (4,)`\n`print(len(t2), t2[-1])`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 3`"
+        },
+        {
+          "id": "B",
+          "text": "`3 4`"
+        },
+        {
+          "id": "C",
+          "text": "`4 4`"
+        },
+        {
+          "id": "D",
+          "text": "`4 3`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`t + (4,)` 把元组 `t` 与只含一个元素 4 的元组拼接，得到新元组 `(1, 2, 3, 4)`，原元组 `t` 不变；`len(t2)` 为 4，`t2[-1]` 取最后一个元素得 4。A 误以为拼接结果仍为原元组的长度且末元素不变；B 只算出末元素为 4，却把长度仍当作 3；D 误把末元素取成了 3。",
+      "tags": [
+        "Python",
+        "元组",
+        "拼接",
+        "len"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "执行下列 Pandas 代码后，`result.index.tolist()` 与 `result.loc['南京', 'avg']` 的值依次是（　）。\n`df = pd.DataFrame({'city': ['南京', '南京', '苏州', '苏州', '苏州', '无锡'], 'amount': [120, 80, 90, 60, 150, 70]})`\n`result = df.groupby('city')['amount'].agg(total='sum', avg='mean').sort_values('total', ascending=False)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`['苏州', '南京', '无锡']` 和 `70.0`"
+        },
+        {
+          "id": "B",
+          "text": "`['南京', '苏州', '无锡']` 和 `120.0`"
+        },
+        {
+          "id": "C",
+          "text": "`['苏州', '南京', '无锡']` 和 `100.0`"
+        },
+        {
+          "id": "D",
+          "text": "`['无锡', '南京', '苏州']` 和 `100.0`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。分组后各城市合计与均值分别为：苏州 90 + 60 + 150 = 300、均值 100；南京 120 + 80 = 200、均值 100；无锡 70、均值 70。按 `total` 降序排序后索引依次为 `['苏州', '南京', '无锡']`，南京的 `avg` 为 `(120 + 80) ÷ 2 = 100.0`。A 的均值 70 是无锡的均值；B 没有按合计降序排序，且 120 是南京的第一条记录而不是均值；D 的索引顺序相当于按合计升序排列。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "agg",
+        "排序"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-04",
+      "topic": "多表连接与子查询",
+      "prompt": "客户表 `customers` 中有 4 位客户：`C01`、`C02`、`C03`、`C04`；订单表 `orders` 中有 5 条订单，对应的客户编号依次为 `C01`、`C01`、`C02`、`C03`、`C05`，其中 `C05` 不在客户表中。执行下列查询后，返回的行数是（　）。\n`SELECT c.customer_id, o.order_id FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 行`"
+        },
+        {
+          "id": "B",
+          "text": "`4 行`"
+        },
+        {
+          "id": "C",
+          "text": "`5 行`"
+        },
+        {
+          "id": "D",
+          "text": "`6 行`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`LEFT JOIN` 会保留左表 `customers` 的全部 4 位客户，再去匹配订单：`C01` 匹配 2 条订单，产生 2 行；`C02`、`C03` 各匹配 1 条，各产生 1 行；`C04` 没有匹配订单，仍保留 1 行且右表列为 NULL。合计 2 + 1 + 1 + 1 = 5 行。订单 `C05` 在客户表中没有对应记录，左连接不会返回它。A 只算了有订单的 3 位客户；B 只算了客户数；D 是把 `C05` 的订单也保留下来，相当于两表全部保留的连接结果。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "多表连接"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-05",
+      "topic": "函数与模块",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`def calc(a, b=2):`\n`    return a * b + 1`\n`print(calc(3), calc(3, 4))`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`9 13`"
+        },
+        {
+          "id": "B",
+          "text": "`7 12`"
+        },
+        {
+          "id": "C",
+          "text": "`6 12`"
+        },
+        {
+          "id": "D",
+          "text": "`7 13`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`b=2` 是默认参数，调用 `calc(3)` 时没有传入 `b`，使用默认值 2，返回 3×2+1=7；调用 `calc(3, 4)` 时把 4 传给 `b`，返回 3×4+1=13，所以输出 `7 13`。A 误把第一次计算当成 `a * (b + 1)`，得到 9；B 漏掉了第二次计算中的“+1”，得到 12；C 两次都漏掉了“+1”，得到 `6 12`。",
+      "tags": [
+        "Python",
+        "函数",
+        "默认参数",
+        "return"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-05",
+      "topic": "数据可视化与图表表达",
+      "prompt": "某月各渠道订单量占比分别为：自有商城 45%、合作门店 30%、电话回访 15%、其他 10%。若用饼图展示，则“自有商城”对应的扇形圆心角约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "45°"
+        },
+        {
+          "id": "B",
+          "text": "90°"
+        },
+        {
+          "id": "C",
+          "text": "135°"
+        },
+        {
+          "id": "D",
+          "text": "162°"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。饼图用一个完整圆表示 100%，圆心角共 360°，某部分的圆心角 = 360° × 该部分占比。自有商城占 45%，圆心角为 360° × 45% = 162°。A 把百分比的数值直接当成了角度；B 对应 25% 的占比；C 对应 37.5% 的占比，均与 45% 不符。",
+      "tags": [
+        "Python",
+        "可视化",
+        "饼图",
+        "占比"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-05",
+      "topic": "数据增删改与事务",
+      "prompt": "某门店在一个事务中依次执行两条语句：① 把订单 2026001 的状态改为“已发货”；② 向发货流水表插入该订单的发货记录。语句①执行成功后，语句②因主键冲突失败，此时事务尚未提交。下列处理最符合事务特性的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只保留语句①的订单状态修改，发货流水缺失只是小问题，可以直接提交"
+        },
+        {
+          "id": "B",
+          "text": "语句①已经执行成功就不能撤销，应保持订单“已发货”状态并等待以后补录流水"
+        },
+        {
+          "id": "C",
+          "text": "先提交语句①，再单独重试语句②，把两条语句拆成两个独立事务处理"
+        },
+        {
+          "id": "D",
+          "text": "回滚整个事务，撤销语句①的状态修改，再排查语句②失败的原因后重新执行"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。两条语句属于同一个事务，事务具有原子性：要么全部成功提交，要么全部撤销，不能只生效一部分。语句②失败且事务尚未提交时，应回滚整个事务，撤销语句①已完成的状态修改，再排查失败原因后重新执行，避免出现“订单已发货却没有发货流水”的不一致状态。A 只保留一半结果，会破坏业务数据一致性；B 误解了“语句执行过”与“事务已提交”的区别，未提交的修改可以回滚；C 拆成两个事务后无法保证两条语句同成同败，同样会破坏一致性。",
+      "tags": [
+        "SQL",
+        "事务",
+        "原子性",
+        "ROLLBACK",
+        "一致性"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-06",
+      "topic": "面向对象基础与异常处理",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`class Counter:`\n`    total = 0`\n`    def __init__(self):`\n`        self.count = 0`\n`    def add(self, n=1):`\n`        self.count += n`\n`        Counter.total += n`\n`c = Counter()`\n`c.add()`\n`c.add(3)`\n`print(c.count, Counter.total)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`1 4`"
+        },
+        {
+          "id": "B",
+          "text": "`4 4`"
+        },
+        {
+          "id": "C",
+          "text": "`4 0`"
+        },
+        {
+          "id": "D",
+          "text": "`4 3`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`c = Counter()` 时 `__init__` 把实例属性 `count` 初始化为 0；`c.add()` 使用默认参数 `n=1`，实例属性 `count` 变为 1，类属性 `Counter.total` 也变为 1；`c.add(3)` 使 `count` 变为 4，`total` 变为 4，所以输出 `4 4`。A 误把 `self.count += n` 当成每次都重新赋值为 1；C 误以为类属性 `total` 不会被修改；D 漏算了 `c.add()` 对 `Counter.total` 的贡献。",
+      "tags": [
+        "Python",
+        "类",
+        "实例属性",
+        "类属性",
+        "方法"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-06",
+      "topic": "数据分析流程与业务指标",
+      "prompt": "某网店 2026 年 3 月访客数为 25 000 人，其中完成支付的人数为 1 500 人。按“支付转化率 = 支付人数 ÷ 访客数 × 100%”计算，该月支付转化率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.6%"
+        },
+        {
+          "id": "B",
+          "text": "6%"
+        },
+        {
+          "id": "C",
+          "text": "6.7%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。支付转化率 = 1 500 ÷ 25 000 × 100% = 0.06 × 100% = 6%。A 和 D 都是小数点位置出错，A 得到 0.6%，D 得到 60%；C 用 100 ÷ 1 500 约等于 6.7%，把分子、分母的关系弄错了。",
+      "tags": [
+        "数据分析",
+        "业务指标",
+        "转化率"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-06",
+      "topic": "索引、分区与查询优化基础",
+      "prompt": "某订单表在 `order_date` 列上建有普通索引。下列关于 2026 年订单的查询中，最有利于利用该索引的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE EXTRACT(YEAR FROM order_date) = 2026`"
+        },
+        {
+          "id": "B",
+          "text": "`WHERE order_date >= DATE '2026-01-01' AND order_date < DATE '2027-01-01'`"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE order_date IS NOT NULL`"
+        },
+        {
+          "id": "D",
+          "text": "`WHERE order_date <> DATE '2026-06-18'`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 直接对索引列 `order_date` 写范围条件，数据库可以利用有序的索引定位 2026 年的起止范围，只扫描命中的那部分数据。A 对索引列使用了 `EXTRACT` 函数，普通索引通常难以直接按函数的计算结果做范围定位，容易退化为全表扫描（除非有对应的函数索引）；C 条件几乎会命中所有非空行，区分度很低；D 只排除了某一天，仍会返回表中绝大部分记录，索引带来的收益很小，优化器可能直接选择全表扫描。",
+      "tags": [
+        "SQL",
+        "索引",
+        "范围查询",
+        "WHERE"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "某订单明细 CSV 文件约 20 GB，需要在数据开发服务器上用 Pandas 处理。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "可指定 `usecols` 只读取需要的列，并选择合适的数据类型，以降低内存占用"
+        },
+        {
+          "id": "B",
+          "text": "可先按日期或使用 `chunksize` 分块读取、分批处理，避免一次性全部载入内存"
+        },
+        {
+          "id": "C",
+          "text": "为方便查看，直接 `print(df)` 打印全部 20 GB 数据是推荐做法"
+        },
+        {
+          "id": "D",
+          "text": "用 Python 的 `for` 循环逐行访问 DataFrame 单元格，一定比向量化运算更快"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 正确：只读需要的列并把字段转换为更省内存的类型（如类别型、较小整数类型），能有效降低内存占用。B 正确：按日期筛选或使用 `chunksize` 分块读取、分批聚合，可以避免一次性加载造成内存溢出。C 错误：打印全部 20 GB 数据既没有分析意义，还会占满终端与内存；D 错误：逐行访问 DataFrame 通常远慢于向量化运算，数据量大时性能很差。",
+      "tags": [
+        "Python数据开发",
+        "Pandas",
+        "大文件处理",
+        "性能"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "关于给运营和管理层交付的数据报表与图表，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "图表标题、坐标轴、单位和统计口径应标注清楚，避免读者误读"
+        },
+        {
+          "id": "B",
+          "text": "为突出差异，柱状图和折线图的纵轴可以从任意非零值截断，不必说明"
+        },
+        {
+          "id": "C",
+          "text": "折线图适合展示随时间变化的趋势，柱状图便于比较不同类别的大小"
+        },
+        {
+          "id": "D",
+          "text": "汇报时应先给出关键发现和结论，再展示图表，并说明数据来源与口径"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 正确：标题、坐标轴、单位与统计口径标注清楚，读者才能正确理解数据。C 正确：折线图强调时间趋势，柱状图便于比较类别差异，这是基础的图表选择原则。D 正确：汇报先给结论再展示图表，并说明来源与口径，符合面向管理层的沟通习惯。B 错误：纵轴随意从非零值截断会放大或扭曲视觉差异，尤其柱状图应尽量从 0 开始；如确需截断应明确说明，不能让读者误判。",
+      "tags": [
+        "Python数据开发",
+        "数据可视化",
+        "报表交付",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "关于数据采集与 ETL 任务的运行维护，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "定时任务失败后只要第二天能跑就行，不需要监控和告警"
+        },
+        {
+          "id": "B",
+          "text": "任务应配置失败重试、超时和告警，并记录运行日志以便排查"
+        },
+        {
+          "id": "C",
+          "text": "重跑任务时要保证幂等（如按批次或分区覆盖写入），避免重复写入导致数据翻倍"
+        },
+        {
+          "id": "D",
+          "text": "为提高速度，可以关闭所有数据校验和任务依赖检查"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 正确：为任务配置失败重试、超时和告警并记录运行日志，才能及时发现和排查问题。C 正确：重跑要保持幂等，通常按批次或分区覆盖写入，避免重复执行造成数据翻倍。A 错误：任务失败不监控会导致报表缺数、延迟，甚至到业务方发现才知晓；D 错误：关闭数据校验和依赖检查会让任务在不完整数据上运行，产生错误结果且难以追溯。",
+      "tags": [
+        "Python数据开发",
+        "ETL运维",
+        "调度",
+        "幂等"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "某实习生整理了 Python 内置数据结构的使用笔记。下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表的元素可以修改，也可以用 `append()` 在列表末尾追加元素"
+        },
+        {
+          "id": "B",
+          "text": "字典通过键查找对应的值，同一个字典中键不能重复"
+        },
+        {
+          "id": "C",
+          "text": "元组中的元素可以随时替换，因此常用来保存会频繁变化的数据"
+        },
+        {
+          "id": "D",
+          "text": "集合中的元素按插入顺序保存，并且允许出现重复元素"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。列表是可变序列，可以修改元素，`append()` 用于在末尾追加元素，A 正确；字典是键值对映射，键具有唯一性，B 正确。C 错误：元组不可变，创建后不能替换元素；D 错误：集合无序且元素不重复，不按插入顺序保存，也不允许重复。",
+      "tags": [
+        "Python",
+        "列表",
+        "字典",
+        "元组",
+        "集合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "prompt": "关于 Python 运算符的运算规则与优先级，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`15 // 4` 的结果是 `3`，`15 % 4` 的结果是 `3`。"
+        },
+        {
+          "id": "B",
+          "text": "表达式 `2 ** 3 ** 2` 的结果是 `64`。"
+        },
+        {
+          "id": "C",
+          "text": "表达式 `3 == 3.0` 的结果是 `True`，表达式 `'3' == 3` 的结果是 `False`。"
+        },
+        {
+          "id": "D",
+          "text": "逻辑运算符 `and` 的优先级高于 `or`，因此 `True or False and False` 的结果是 `True`。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：15 除以 4 商为 3、余数为 3，`//` 得 3，`%` 得 3。B 错误：幂运算 `**` 是右结合的，`2 ** 3 ** 2` 等价于 `2 ** (3 ** 2)`，即 `2 ** 9`，结果为 512，而不是按 `(2 ** 3) ** 2` 算出的 64。C 正确：`==` 比较数值是否相等，整数 3 与浮点数 3.0 的值相等，结果为 `True`；整数与字符串类型不同，`'3' == 3` 为 `False`。D 正确：`and` 的优先级高于 `or`，先算 `False and False` 得 `False`，再算 `True or False` 得 `True`。",
+      "tags": [
+        "Python",
+        "运算符",
+        "优先级",
+        "比较运算"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-02",
+      "topic": "SQL查询与条件过滤",
+      "prompt": "关于 SQL 查询与条件过滤，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE` 子句在 `ORDER BY` 排序之前对行进行筛选，被过滤掉的行不会出现在查询结果中"
+        },
+        {
+          "id": "B",
+          "text": "在 `WHERE` 条件中，`AND` 的优先级低于 `OR`，所以 `a = 1 OR b = 2 AND c = 3` 等价于 `(a = 1 OR b = 2) AND c = 3`"
+        },
+        {
+          "id": "C",
+          "text": "`SELECT DISTINCT city FROM stores` 会返回去重后的城市列表"
+        },
+        {
+          "id": "D",
+          "text": "`ORDER BY amount DESC, order_date ASC` 表示先按金额降序排列，金额相同时再按日期升序排列"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。`WHERE` 在排序前筛选行，不满足条件的行不会进入后续处理，A 正确；`DISTINCT` 会去除结果中的重复值，C 正确；`ORDER BY` 指定多列时依次排序，前一列值相同再按后一列排序，D 正确。B 错误：`AND` 的优先级高于 `OR`，`a = 1 OR b = 2 AND c = 3` 实际等价于 `a = 1 OR (b = 2 AND c = 3)`；若想表达先或后与，需要加括号。",
+      "tags": [
+        "SQL",
+        "WHERE",
+        "优先级",
+        "DISTINCT",
+        "ORDER BY"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "关于 Pandas 的数据读取与清洗，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.fillna(0)` 会用每一列的均值自动填补该列的缺失值"
+        },
+        {
+          "id": "B",
+          "text": "用 `df.isna().sum()` 可以统计每一列的缺失值数量"
+        },
+        {
+          "id": "C",
+          "text": "`df.drop_duplicates()` 默认按整行所有列判断重复，并保留第一次出现的记录"
+        },
+        {
+          "id": "D",
+          "text": "用 `pd.read_csv()` 读取文件时，`'1,200'` 这类带千位分隔符的文本会自动转换为整数 1200"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。`df.isna().sum()` 对每一列统计缺失值 True 的个数，B 正确；`drop_duplicates()` 默认在所有列上判断整行是否重复，并保留首次出现的记录，C 正确。A 错误：`fillna(0)` 是用指定的常数 0 填补缺失值，不是用列均值；若要按列均值填补应先计算各列均值再传入。D 错误：带千位分隔符的文本默认不会被自动解析为整数，通常会被读成字符串，需要指定千位分隔符或先去掉逗号再转换为数值。",
+      "tags": [
+        "Pandas",
+        "缺失值",
+        "fillna",
+        "去重",
+        "read_csv"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "关于 Python 列表、元组和字符串的操作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表和字符串都可以直接通过下标修改其中的元素，例如 `[1, 2][0] = 9` 和 `'ab'[0] = 'c'` 都能成功执行。"
+        },
+        {
+          "id": "B",
+          "text": "`len('Python')` 的结果是 6，`'Py' + 'thon'` 的结果是 `'Python'`。"
+        },
+        {
+          "id": "C",
+          "text": "使用列表的 `append` 方法可以向列表末尾追加一个元素，而 `extend` 方法可以一次追加多个元素。"
+        },
+        {
+          "id": "D",
+          "text": "执行 `nums = [3, 1, 2]` 和 `nums.sort()` 后，`nums` 变为 `[1, 2, 3]`，且 `sort()` 会直接修改原列表。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。B 正确：字符串 `'Python'` 共有 6 个字符，字符串相加表示拼接。C 正确：`append` 追加单个对象，`extend` 会把可迭代对象中的元素依次追加到末尾。D 正确：`sort()` 是列表的原地排序方法，调用后原列表顺序变为 `[1, 2, 3]`。A 错误：列表支持下标赋值，但字符串是不可变对象，执行 `'ab'[0] = 'c'` 会抛出 TypeError，不会修改成功。",
+      "tags": [
+        "Python",
+        "列表",
+        "字符串",
+        "append",
+        "sort"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "公司计划把用户信息从业务库同步到数据分析库，并开放给运营、市场和外部合作方查询。同步的字段包括用户编号、姓名、手机号、身份证号、收货地址、订单记录。作为数据开发工程师，请回答：\n(1) 在数据同步和存储环节，应采取哪些安全与合规措施？（至少 3 点）\n(2) 在数据查询和开放环节，应采取哪些权限与脱敏措施？（至少 3 点）\n(3) 对外部合作方提供数据时，还需注意哪些要求？（至少 2 点）\n(4) 如果业务方要求“先同步全量数据，权限以后再管”，你会如何回应？（至少 2 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 明确同步目的与最小必要字段，身份证号等非必要敏感字段不同步；② 确需同步的敏感字段脱敏或加密存储；③ 数据传输使用加密通道；④ 为同步任务配置最小权限账号，不共用高权限账号；⑤ 记录同步日志与审计，并按保存期限清理或归档，遵守数据分级分类与个人信息保护要求。\n(2) ① 按角色和最小权限分配查询账号，运营、市场只能访问授权范围内的数据；② 敏感字段默认脱敏展示（如手机号中间四位隐藏、身份证号保留首尾、地址只到区或街道）；③ 对外部合作方只开放必要接口或视图，不直接开放底层库；④ 查询与导出操作留日志、可审计，批量导出设置审批和数量限制。\n(3) ① 确认合作方资质、数据使用目的和授权依据，签署数据保密或数据处理协议；② 明确使用范围、保存期限和销毁要求；③ 优先提供脱敏或汇总数据；④ 限定访问方式与频率，定期复核并收回权限。\n(4) ① 明确表示数据安全与合规要求应与功能同步设计，不能先上线后补权限；② 先识别敏感字段和实际用途，按最小必要原则调整同步范围；③ 如业务确有需要，先走数据共享审批并与安全合规确认；④ 提出可落地的替代方案（如脱敏、汇总、在受控环境内分析），并同步风险与责任。\n评分要点：第(1)问答出 3 点及以上得 3 分（每点 1 分）；第(2)问答出 3 点及以上得 3 分（每点 1 分）；第(3)问答出 2 点及以上得 2 分（每点 1 分）；第(4)问答出 2 点及以上得 2 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据同步与开放中的安全合规要求。应从最小必要、加密与脱敏、最小权限、层级开放、审计与审批、对外合作协议和受控交付等方面作答；面对“先同步后补权限”的要求，应明确风险并提出可执行替代方案。常见错误是把“同步到分析库”当作内部使用而忽略敏感字段保护，或只依赖页面上隐藏字段、事后删除数据来“补救”。",
+      "tags": [
+        "Python数据开发",
+        "数据安全",
+        "权限管理",
+        "合规",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "月度经营会上，运营负责人说：“我们自己的后台显示 6 月销售额是 1250 万元，你做的报表只有 1220 万元，少了 30 万元，数据开发肯定算错了。”作为报表的数据开发工程师，请回答：\n(1) 你会如何核查这 30 万元差异？请写出至少 4 个核查方向。\n(2) 若核查发现是口径不同（例如运营口径包含未支付订单或运费），你会如何与运营、财务沟通并给出处理方案？至少 3 点。\n(3) 为避免类似争议再次发生，应建立哪些机制？至少 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 核对统计时间范围是否一致（自然月、按下单时间还是支付时间、是否含跨月订单）；② 核对订单状态口径（是否含未支付、已取消、已退款订单）；③ 核对金额口径（是否含运费、优惠、退款、税费，单位是否一致）；④ 核对维度与去重（城市按收货地还是下单地、是否有重复计入）；⑤ 核对数据源是否一致（运营后台取自业务库实时数据，报表取自分析库 T+1 数据）；⑥ 核对抽取任务是否延迟、漏数或失败重跑；⑦ 抽取具体订单逐笔核对，定位差异来自哪些记录。\n(2) ① 先以核查结果和订单明细说明 30 万元差异的具体来源，不在会上直接争论谁对谁错；② 与运营、财务共同确认统一口径（如下单口径还是支付口径、是否扣除退款和运费等）；③ 形成书面口径说明并请相关方确认；④ 根据确认结果调整报表，或在报表中同时展示两种口径及差异说明；⑤ 如口径调整影响历史数据，评估并说明是否需要重算。\n(3) ① 建立指标口径文档和变更流程，每个指标写清业务定义、统计范围、时间范围、排除规则和负责人；② 报表上线前与业务方做口径确认和抽样核对；③ 在报表页面标注口径与数据更新时间；④ 建立数据质量校验和异常波动告警；⑤ 定期与业务方对账并保留核对记录。\n评分要点：第(1)问答出 4 点及以上核查方向得 4 分（每点 1 分）；第(2)问答出 3 点及以上沟通与处理方案得 3 分（每点 1 分）；第(3)问答出 3 点及以上机制得 3 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据口径争议的核查与沟通。面对质疑，应先从时间、状态、金额构成、维度去重、数据源与任务延迟等方向逐项核对，用数据明细说明差异来源；确认口径不同后推动统一口径、书面确认并调整报表；最终通过指标口径文档、上线前核对、报表标注和对账机制预防再发。常见错误是当场反驳“我算的没错”，或直接按运营口径改数却不确认规则，导致财务口径又对不上。",
+      "tags": [
+        "Python数据开发",
+        "数据对账",
+        "口径差异",
+        "沟通协作"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-pydata-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-pydata",
+      "topic": "岗位专项",
+      "prompt": "某数据开发团队近期出现四个问题：① 报表经常延迟到上午才发出，业务方投诉；② 不同报表的同一指标口径不一致，会上被质疑；③ 调度任务失败后无人知晓，往往由业务方发现；④ 运营临时取数需求多，开发人员大量时间花在手工导数据上。团队负责人请你提出改进方案。请回答：\n(1) 针对报表延迟，应如何改进任务调度与监控？（至少 2 点）\n(2) 针对口径不一致，应如何建立指标管理机制？（至少 3 点）\n(3) 针对任务失败无人知晓，应如何完善告警与应急？（至少 2 点）\n(4) 针对临时取数占用大量时间，应如何改进服务方式？（至少 3 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 梳理任务依赖与关键路径，让上游数据就绪时间、任务执行时长与报表产出时间对齐，必要时提前调度或拆分任务；② 对关键任务设置超时、重试和产出时间监控，延迟时及时通知业务方；③ 优化慢任务（分区裁剪、索引、减少扫描量），评估资源扩容。\n(2) ① 建立统一指标口径文档，写清指标名、业务定义、计算公式、统计范围、时间口径、数据来源和负责人；② 指标变更走评审与版本记录；③ 报表统一从公共指标层取数，避免各报表各写一套 SQL；④ 上线前与业务方确认并抽样核对，定期对账复核。\n(3) ① 配置任务失败、超时、数据量异常等告警，并明确接收人和升级机制；② 建立值班与应急流程：先重跑或止损、通知业务方、定位原因并记录；③ 保留任务运行日志和重跑记录，对高频故障做根因分析和改进。\n(4) ① 建设自助取数或报表平台、常用数据集，让业务方按权限自助查询；② 把高频临时需求沉淀为固定报表或数据接口；③ 建立需求受理、优先级和排期机制，减少随意插单；④ 提供数据字典和口径说明，降低沟通成本；⑤ 对重复取数做模板化、脚本化，并开展自助查询培训。\n评分要点：第(1)问答出 2 点及以上得 2 分（每点 1 分）；第(2)问答出 3 点及以上得 3 分（每点 1 分）；第(3)问答出 2 点及以上得 2 分（每点 1 分）；第(4)问答出 3 点及以上得 3 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据开发团队的体系化改进。报表延迟要从任务依赖、关键路径、性能与产出监控入手；口径问题要靠指标文档、公共指标层与评审；任务失败要有分级告警和应急流程；临时取数则通过自助平台、固定报表沉淀、需求排期和数据字典来减少重复劳动。常见错误是只对单个问题打补丁，如“多加几个人”或“延迟就手动催”，没有形成口径、监控和服务的长期机制。",
+      "tags": [
+        "Python数据开发",
+        "团队改进",
+        "调度监控",
+        "指标管理",
+        "数据服务"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-pydata"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "某数据运营岗的实习生第一次在个人电脑上搭建 Python 分析环境，并整理一份销售流水。请回答：\n(1) 为什么不建议把所有项目的第三方库都装在同一个全局环境里？为每个项目单独建立虚拟环境有什么好处？\n(2) 一条流水记录为 `['2026-03-01', '华东', 1200]`。如果后续只需要按顺序读取、不打算修改其中的元素，适合用列表还是元组？请说明理由。\n(3) 需要保存“商品编号 → 单价”的对应关系，应选用哪种内置数据结构？它由什么组成？\n(4) 有一批会员编号需要去重，选用哪种内置数据结构最直接？该结构中的元素有什么特点？\n(5) 已知 `info = {'a': 10, 'b': 20}`，写出 `info.get('c', 0)` 与 `len(info)` 的值。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。",
+      "explanation": "本题考查 Python 环境隔离与内置数据结构的选用。虚拟环境用于隔离不同项目的依赖；元组有序不可变，列表有序可变；字典按键值对保存映射关系，`get()` 可为不存在的键提供默认值；集合用于去重；`len()` 返回容器中元素的个数。常见错误是把可变列表当作只读记录、把字典当作有序序列，以及误以为 `get()` 访问不存在的键一定会报错。",
+      "tags": [
+        "Python",
+        "虚拟环境",
+        "列表",
+        "元组",
+        "字典",
+        "集合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "某待办程序用列表保存待办事项，用元组保存固定的星期名称。请回答：\n（1）列表和元组的主要区别是什么？\n（2）执行 `days = ('周一', '周二', '周三')` 后，若再执行 `days[0] = '星期日'`，会发生什么？为什么？\n（3）执行 `tasks = ['整理报表', '发送通知']` 后，依次执行 `tasks.append('归档')`、`tasks.remove('发送通知')`、`tasks.insert(0, '核对数据')`，最终 `tasks` 的内容是什么？\n（4）字符串 `s = 'hello'` 是不可变的，`s.upper()` 返回 `'HELLO'`。执行 `s.upper()` 后，`s` 本身是否改变？若要把转换结果保存下来应怎样写？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）列表是可变序列，创建后可以增删改元素；元组是不可变序列，创建后不能修改其中的元素，通常使用圆括号书写。\n（2）会抛出 TypeError，提示元组对象不支持元素赋值。因为元组不可变，不能通过下标修改元素；如需保存新内容，应创建一个新元组，例如 `days = ('星期日', '周二', '周三')`。\n（3）最终 `tasks` 的内容为 `['核对数据', '整理报表', '归档']`。过程：`append('归档')` 在末尾追加，得到 `['整理报表', '发送通知', '归档']`；`remove('发送通知')` 删除指定元素，得到 `['整理报表', '归档']`；`insert(0, '核对数据')` 在下标 0 处插入，得到最终结果。\n（4）`s` 本身不改变，仍然是 `'hello'`。因为字符串不可变，`upper()` 返回一个新的字符串而不修改原字符串；若要保存结果，可写 `s = s.upper()`，或赋给新变量 `s2 = s.upper()`。\n评分要点：第(1)问答出可变与不可变得 1 分；第(2)问答出报错（TypeError）及元组不可变得 2 分；第(3)问结果正确并说明三步操作得 2 分；第(4)问答出 `s` 不变、需用返回值重新赋值或另存得 1 分。意思相近即可。",
+      "explanation": "本题考查列表、元组与字符串的可变性和常用操作。列表支持 `append`、`remove`、`insert` 等原地修改操作；元组不可变，元素赋值会抛出 TypeError；字符串同样不可变，`upper()`、`replace()` 等方法返回新字符串，不会改变原变量。常见错误是把 `insert(0, x)` 的效果与追加混淆，或误以为 `s.upper()` 会直接修改 `s`。",
+      "tags": [
+        "Python",
+        "列表",
+        "元组",
+        "字符串",
+        "不可变"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-sql-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-sql-06",
+      "topic": "索引、分区与查询优化基础",
+      "prompt": "某电商平台的订单表 `orders` 已积累约 2 亿行数据，常用查询是按 `order_date` 查询最近一个月的订单，并统计各城市销售额。表的主键为 `order_id`，目前按日期查询较慢。请回答：\n(1) 在 `order_date` 列上建立索引，为什么能加快按日期范围的查询？\n(2) 若按 `order_date` 做按月范围分区，查询“2026 年 3 月订单”时可能获得什么优化效果？查询“按城市统计所有年份销售额”时，分区是否一定能提速？为什么？\n(3) 有人写了 `WHERE EXTRACT(YEAR FROM order_date) = 2026 AND EXTRACT(MONTH FROM order_date) = 3`，导致索引或分区过滤效果不佳。请改写该条件。\n(4) 查询只统计各城市销售额时，为什么应避免 `SELECT *`？引入覆盖索引有什么好处？\n(5) 如何判断一条查询是否用到了索引？应查看什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 在 `order_date` 上建立索引后，索引按日期值有序组织，范围查询可以先在索引中定位起始日期和结束日期的位置，只扫描落在该范围内的索引项，再回表取出对应行，避免扫描整张表的 2 亿行数据；当条件选择性较好时，扫描量会显著减少。\n(2) 按月范围分区后，查询“2026 年 3 月订单”时，数据库可以利用分区裁剪，只扫描 2026 年 3 月对应的分区，而不必扫描全部历史分区，从而减少 I/O 和扫描数据量。查询“按城市统计所有年份销售额”时，条件中没有针对分区键 `order_date` 的过滤，数据库通常需要扫描所有分区，分区裁剪无法发挥作用，因此不一定提速（仍可能因并行等略有收益，但不能保证）。\n(3) 改写为直接对列的范围条件：`WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01'`。这样索引和分区键可以直接用于范围定位与裁剪，避免在列上套函数。\n(4) `SELECT *` 会读取并返回所有列，其中可能包含大量本次统计不需要的字段，增加磁盘 I/O、内存占用和数据传输量，也可能妨碍使用覆盖索引。覆盖索引包含查询所需的全部列（例如包含 `city`、`amount` 等），数据库只需读取索引即可完成统计，不必再回表读取整行，可减少随机 I/O；查询时只写需要的列（如 `SELECT city, SUM(amount) ...`）更利于利用覆盖索引。\n(5) 应查看数据库优化器给出的执行计划（如使用 `EXPLAIN` 查看计划），关注是否进行了全表扫描、是否使用了索引、是否发生分区裁剪、预估扫描行数等信息；也可结合实际的执行时间、扫描行数等监控指标，对比优化前后的差异来验证效果。\n评分要点：第(1)问答出索引有序、可定位范围减少扫描得 2 分；第(2)问答出分区裁剪得 1 分、答出无分区键条件时不一定提速得 1 分，共 2 分；第(3)问改写为日期范围条件得 1 分；第(4)问答出减少不必要列读取、覆盖索引免回表各 1 分，共 2 分；第(5)问答出查看执行计划（如 `EXPLAIN`）得 1 分。意思相近即可。",
+      "explanation": "本题考查索引、分区裁剪与查询优化的基本思路。索引让数据库能够按有序键快速定位范围，避免全表扫描；分区裁剪只在查询条件能针对分区键过滤时有效，没有分区键条件通常要扫描全部分区；对索引列套函数会妨碍普通索引和分区裁剪，应改写为对列本身的半开区间；只查需要的列、利用覆盖索引可以减少 I/O 和回表；通过执行计划可判断索引是否生效。常见错误是认为分区对所有查询都能提速，以及在索引列上使用函数后仍期待普通索引生效。",
+      "tags": [
+        "SQL",
+        "索引",
+        "分区",
+        "执行计划",
+        "查询优化"
+      ],
+      "source": "原创",
+      "courseId": "data-sql",
+      "courseTitle": "SQL与数据仓库",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-soft-pydata-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-soft-pydata-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-soft-pydata-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-soft-pydata-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-soft-pydata-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-soft-pydata-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-soft-prog-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-python-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-data-sql-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-soft-prog-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-python-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-data-sql-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-soft-prog-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-python-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-data-sql-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-soft-prog-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-python-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-data-sql-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-soft-pydata-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-soft-pydata-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-soft-pydata-18",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-data-python-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-soft-prog-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-data-sql-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-data-python-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-soft-prog-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-soft-pydata-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 明确同步目的与最小必要字段，身份证号等非必要敏感字段不同步；② 确需同步的敏感字段脱敏或加密存储；③ 数据传输使用加密通道；④ 为同步任务配置最小权限账号，不共用高权限账号；⑤ 记录同步日志与审计，并按保存期限清理或归档，遵守数据分级分类与个人信息保护要求。\n(2) ① 按角色和最小权限分配查询账号，运营、市场只能访问授权范围内的数据；② 敏感字段默认脱敏展示（如手机号中间四位隐藏、身份证号保留首尾、地址只到区或街道）；③ 对外部合作方只开放必要接口或视图，不直接开放底层库；④ 查询与导出操作留日志、可审计，批量导出设置审批和数量限制。\n(3) ① 确认合作方资质、数据使用目的和授权依据，签署数据保密或数据处理协议；② 明确使用范围、保存期限和销毁要求；③ 优先提供脱敏或汇总数据；④ 限定访问方式与频率，定期复核并收回权限。\n(4) ① 明确表示数据安全与合规要求应与功能同步设计，不能先上线后补权限；② 先识别敏感字段和实际用途，按最小必要原则调整同步范围；③ 如业务确有需要，先走数据共享审批并与安全合规确认；④ 提出可落地的替代方案（如脱敏、汇总、在受控环境内分析），并同步风险与责任。\n评分要点：第(1)问答出 3 点及以上得 3 分（每点 1 分）；第(2)问答出 3 点及以上得 3 分（每点 1 分）；第(3)问答出 2 点及以上得 2 分（每点 1 分）；第(4)问答出 2 点及以上得 2 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-soft-pydata-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 核对统计时间范围是否一致（自然月、按下单时间还是支付时间、是否含跨月订单）；② 核对订单状态口径（是否含未支付、已取消、已退款订单）；③ 核对金额口径（是否含运费、优惠、退款、税费，单位是否一致）；④ 核对维度与去重（城市按收货地还是下单地、是否有重复计入）；⑤ 核对数据源是否一致（运营后台取自业务库实时数据，报表取自分析库 T+1 数据）；⑥ 核对抽取任务是否延迟、漏数或失败重跑；⑦ 抽取具体订单逐笔核对，定位差异来自哪些记录。\n(2) ① 先以核查结果和订单明细说明 30 万元差异的具体来源，不在会上直接争论谁对谁错；② 与运营、财务共同确认统一口径（如下单口径还是支付口径、是否扣除退款和运费等）；③ 形成书面口径说明并请相关方确认；④ 根据确认结果调整报表，或在报表中同时展示两种口径及差异说明；⑤ 如口径调整影响历史数据，评估并说明是否需要重算。\n(3) ① 建立指标口径文档和变更流程，每个指标写清业务定义、统计范围、时间范围、排除规则和负责人；② 报表上线前与业务方做口径确认和抽样核对；③ 在报表页面标注口径与数据更新时间；④ 建立数据质量校验和异常波动告警；⑤ 定期与业务方对账并保留核对记录。\n评分要点：第(1)问答出 4 点及以上核查方向得 4 分（每点 1 分）；第(2)问答出 3 点及以上沟通与处理方案得 3 分（每点 1 分）；第(3)问答出 3 点及以上机制得 3 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-soft-pydata-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 梳理任务依赖与关键路径，让上游数据就绪时间、任务执行时长与报表产出时间对齐，必要时提前调度或拆分任务；② 对关键任务设置超时、重试和产出时间监控，延迟时及时通知业务方；③ 优化慢任务（分区裁剪、索引、减少扫描量），评估资源扩容。\n(2) ① 建立统一指标口径文档，写清指标名、业务定义、计算公式、统计范围、时间口径、数据来源和负责人；② 指标变更走评审与版本记录；③ 报表统一从公共指标层取数，避免各报表各写一套 SQL；④ 上线前与业务方确认并抽样核对，定期对账复核。\n(3) ① 配置任务失败、超时、数据量异常等告警，并明确接收人和升级机制；② 建立值班与应急流程：先重跑或止损、通知业务方、定位原因并记录；③ 保留任务运行日志和重跑记录，对高频故障做根因分析和改进。\n(4) ① 建设自助取数或报表平台、常用数据集，让业务方按权限自助查询；② 把高频临时需求沉淀为固定报表或数据接口；③ 建立需求受理、优先级和排期机制，减少随意插单；④ 提供数据字典和口径说明，降低沟通成本；⑤ 对重复取数做模板化、脚本化，并开展自助查询培训。\n评分要点：第(1)问答出 2 点及以上得 2 分（每点 1 分）；第(2)问答出 3 点及以上得 3 分（每点 1 分）；第(3)问答出 2 点及以上得 2 分（每点 1 分）；第(4)问答出 3 点及以上得 3 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-data-python-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 不同项目可能依赖不同版本或不同组合的第三方库；全部装在全局环境里容易出现版本冲突，也会让项目依赖难以复现。为每个项目建立独立的虚拟环境可以隔离依赖，便于项目迁移、复现和清理，避免互相影响。\n(2) 适合用元组。元组是有序且不可变的序列，可以按位置依次读取，又能防止元素被误改；列表是可变的，用于此处不能表达“只读”的约束。\n(3) 应选用字典（dict）。字典由键值对组成，通过唯一的键查找对应的值，本题中商品编号作为键、单价作为值。\n(4) 应选用集合（set）。集合用于去重以及判断元素是否存在；集合中的元素无序、不重复，且必须是可哈希（通常为不可变）的对象；集合本身是可变的，可以增删元素。\n(5) `info.get('c', 0)` 的值为 0：键 `'c'` 不存在时返回指定的默认值 0；`len(info)` 的值为 2：字典中有两个键值对。\n评分要点：第(1)问答出全局环境易冲突、虚拟环境隔离依赖得 2 分；第(2)问答出元组及不可变、有序的理由得 2 分；第(3)问答出字典及其键值对组成得 1 分；第(4)问答出集合及元素唯一得 1 分；第(5)问两个结果都正确得 2 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-soft-prog-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）列表是可变序列，创建后可以增删改元素；元组是不可变序列，创建后不能修改其中的元素，通常使用圆括号书写。\n（2）会抛出 TypeError，提示元组对象不支持元素赋值。因为元组不可变，不能通过下标修改元素；如需保存新内容，应创建一个新元组，例如 `days = ('星期日', '周二', '周三')`。\n（3）最终 `tasks` 的内容为 `['核对数据', '整理报表', '归档']`。过程：`append('归档')` 在末尾追加，得到 `['整理报表', '发送通知', '归档']`；`remove('发送通知')` 删除指定元素，得到 `['整理报表', '归档']`；`insert(0, '核对数据')` 在下标 0 处插入，得到最终结果。\n（4）`s` 本身不改变，仍然是 `'hello'`。因为字符串不可变，`upper()` 返回一个新的字符串而不修改原字符串；若要保存结果，可写 `s = s.upper()`，或赋给新变量 `s2 = s.upper()`。\n评分要点：第(1)问答出可变与不可变得 1 分；第(2)问答出报错（TypeError）及元组不可变得 2 分；第(3)问结果正确并说明三步操作得 2 分；第(4)问答出 `s` 不变、需用返回值重新赋值或另存得 1 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-data-sql-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 在 `order_date` 上建立索引后，索引按日期值有序组织，范围查询可以先在索引中定位起始日期和结束日期的位置，只扫描落在该范围内的索引项，再回表取出对应行，避免扫描整张表的 2 亿行数据；当条件选择性较好时，扫描量会显著减少。\n(2) 按月范围分区后，查询“2026 年 3 月订单”时，数据库可以利用分区裁剪，只扫描 2026 年 3 月对应的分区，而不必扫描全部历史分区，从而减少 I/O 和扫描数据量。查询“按城市统计所有年份销售额”时，条件中没有针对分区键 `order_date` 的过滤，数据库通常需要扫描所有分区，分区裁剪无法发挥作用，因此不一定提速（仍可能因并行等略有收益，但不能保证）。\n(3) 改写为直接对列的范围条件：`WHERE order_date >= DATE '2026-03-01' AND order_date < DATE '2026-04-01'`。这样索引和分区键可以直接用于范围定位与裁剪，避免在列上套函数。\n(4) `SELECT *` 会读取并返回所有列，其中可能包含大量本次统计不需要的字段，增加磁盘 I/O、内存占用和数据传输量，也可能妨碍使用覆盖索引。覆盖索引包含查询所需的全部列（例如包含 `city`、`amount` 等），数据库只需读取索引即可完成统计，不必再回表读取整行，可减少随机 I/O；查询时只写需要的列（如 `SELECT city, SUM(amount) ...`）更利于利用覆盖索引。\n(5) 应查看数据库优化器给出的执行计划（如使用 `EXPLAIN` 查看计划），关注是否进行了全表扫描、是否使用了索引、是否发生分区裁剪、预估扫描行数等信息；也可结合实际的执行时间、扫描行数等监控指标，对比优化前后的差异来验证效果。\n评分要点：第(1)问答出索引有序、可定位范围减少扫描得 2 分；第(2)问答出分区裁剪得 1 分、答出无分区键条件时不一定提速得 1 分，共 2 分；第(3)问改写为日期范围条件得 1 分；第(4)问答出减少不必要列读取、覆盖索引免回表各 1 分，共 2 分；第(5)问答出查看执行计划（如 `EXPLAIN`）得 1 分。意思相近即可。"
+    }
+  ]
+}

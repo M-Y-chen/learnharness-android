@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-electrostatics",
+  "topic": "静电场与带电粒子在电场中的运动",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-electrostatics-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于静电场，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "电场强度为零的地方，电势一定为零" },
+        { "id": "B", "text": "电势为零的地方，电场强度一定为零" },
+        { "id": "C", "text": "沿电场线方向，电势逐渐降低" },
+        { "id": "D", "text": "电场强度越大的地方，电势一定越高" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。电场线方向是电势降低最快的方向，沿电场线方向电势逐渐降低，C 正确。电场强度与电势没有直接的大小对应关系：电场强度为零的地方电势不一定为零（如等量同种正电荷连线中点），电势为零的地方电场强度不一定为零（如等量异种电荷连线的中垂线），A、B 错误；电场强度大的地方电势不一定高，D 错误。",
+      "tags": ["电场强度", "电势", "电场线", "静电场"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-electrostatics-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在真空中，两个点电荷 A、B 固定在 $x$ 轴上，A 位于 $x=0$ 处，电荷量 $Q_A=+4.0\\times10^{-9}\\ \\mathrm{C}$；B 位于 $x=6.0\\ \\mathrm{m}$ 处，电荷量 $Q_B=-9.0\\times10^{-9}\\ \\mathrm{C}$。静电力常量 $k=9.0\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$。则 $x$ 轴上合电场强度为零的点的位置为（　　）",
+      "options": [
+        { "id": "A", "text": "$x=2.4\\ \\mathrm{m}$" },
+        { "id": "B", "text": "$x=3.6\\ \\mathrm{m}$" },
+        { "id": "C", "text": "$x=12\\ \\mathrm{m}$" },
+        { "id": "D", "text": "$x=-12\\ \\mathrm{m}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。点电荷产生的电场强度大小 $E=k\\frac{|Q|}{r^2}$，方向沿两点电荷连线。在 A、B 之间，正电荷 A 和负电荷 B 产生的电场方向都沿 $x$ 轴正方向，不能相互抵消；合场强为零的点只能在 A 的左侧或 B 的右侧。设该点在 A 左侧，到 A 的距离为 $d$，则到 B 的距离为 $6.0+d$，由 $k\\frac{Q_A}{d^2}=k\\frac{|Q_B|}{(6.0+d)^2}$，得 $\\frac{2.0}{d}=\\frac{3.0}{6.0+d}$，解得 $d=12\\ \\mathrm{m}$，即 $x=-12\\ \\mathrm{m}$。若该点在 B 右侧，设其坐标为 $x>6.0\\ \\mathrm{m}$，同理有 $\\frac{2.0}{x}=\\frac{3.0}{x-6.0}$，解得 $x=-12\\ \\mathrm{m}$，与 $x>6.0\\ \\mathrm{m}$ 矛盾，舍去。故合场强为零的点为 $x=-12\\ \\mathrm{m}$，D 正确。A 项误在两点电荷之间列式，得到 $x=2.4\\ \\mathrm{m}$；B 项把电荷量大小代入位置颠倒，得到 $x=3.6\\ \\mathrm{m}$；C 项把位置取在 B 的右侧 $x=12\\ \\mathrm{m}$ 处，该处 A、B 产生的电场方向相反，但大小分别为 $k\\frac{4.0\\times10^{-9}}{12^2}$ 和 $k\\frac{9.0\\times10^{-9}}{6.0^2}$，并不相等，不能抵消。",
+      "tags": ["库仑定律", "电场叠加", "点电荷电场", "合场强"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-electrostatics-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "一束带正电的粒子（比荷 $\\frac{q}{m}=1.0\\times10^8\\ \\mathrm{C/kg}$，不计重力）由静止经电压 $U_1=5000\\ \\mathrm{V}$ 的电场加速后，沿两平行金属板的中线垂直于板间电场方向射入偏转电场。偏转极板长 $L=0.20\\ \\mathrm{m}$，板间距 $d=0.040\\ \\mathrm{m}$，两板间电压 $U_2=200\\ \\mathrm{V}$，上极板电势较高。求：\n（1）粒子射入偏转电场时的速度大小 $v_0$；\n（2）粒子在偏转电场中运动的加速度大小 $a$；\n（3）粒子射出偏转电场时的偏转距离 $y$；\n（4）粒子射出偏转电场时速度方向与入射方向夹角的正切值 $\\tan\\theta$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）加速过程由动能定理 $qU_1=\\frac{1}{2}mv_0^2$，得 $v_0=\\sqrt{\\frac{2qU_1}{m}}=\\sqrt{2\\times1.0\\times10^8\\times5000}\\ \\mathrm{m/s}=1.0\\times10^6\\ \\mathrm{m/s}$。\n（2）偏转电场强度 $E=\\frac{U_2}{d}=\\frac{200}{0.040}\\ \\mathrm{V/m}=5.0\\times10^3\\ \\mathrm{V/m}$，粒子所受电场力为 $qE$，加速度 $a=\\frac{qE}{m}=\\frac{q}{m}\\cdot\\frac{U_2}{d}=1.0\\times10^8\\times5.0\\times10^3\\ \\mathrm{m/s^2}=5.0\\times10^{11}\\ \\mathrm{m/s^2}$。\n（3）粒子在偏转电场中做类平抛运动，运动时间 $t=\\frac{L}{v_0}=\\frac{0.20}{1.0\\times10^6}\\ \\mathrm{s}=2.0\\times10^{-7}\\ \\mathrm{s}$，偏转距离 $y=\\frac{1}{2}at^2=\\frac{1}{2}\\times5.0\\times10^{11}\\times(2.0\\times10^{-7})^2\\ \\mathrm{m}=1.0\\times10^{-2}\\ \\mathrm{m}=0.010\\ \\mathrm{m}$。因 $y=0.010\\ \\mathrm{m}<\\frac{d}{2}=0.020\\ \\mathrm{m}$，粒子能从偏转电场射出。\n（4）粒子射出时沿电场方向的分速度 $v_y=at=5.0\\times10^{11}\\times2.0\\times10^{-7}\\ \\mathrm{m/s}=1.0\\times10^5\\ \\mathrm{m/s}$，故 $\\tan\\theta=\\frac{v_y}{v_0}=\\frac{1.0\\times10^5}{1.0\\times10^6}=0.10$。\n评分要点：①由动能定理求出 $v_0=1.0\\times10^6\\ \\mathrm{m/s}$（2 分）；②求出板间电场强度 $E=5.0\\times10^3\\ \\mathrm{V/m}$ 和加速度 $a=5.0\\times10^{11}\\ \\mathrm{m/s^2}$（2 分）；③求出运动时间 $t=2.0\\times10^{-7}\\ \\mathrm{s}$ 及偏转距离 $y=0.010\\ \\mathrm{m}$（2 分）；④求出 $v_y=1.0\\times10^5\\ \\mathrm{m/s}$ 及 $\\tan\\theta=0.10$（2 分）。本题满分 8 分。第（3）（4）问也可由 $y=\\frac{qU_2L^2}{2mdv_0^2}$、$v_y=\\frac{qU_2L}{mdv_0}$ 直接代入求解，方法正确同样给分；若未写出 $y<d/2$ 的检验但结果正确，不扣分。",
+      "explanation": "思路：粒子先在加速电场中由动能定理求速度，再垂直进入匀强偏转电场做类平抛运动；沿初速度方向匀速，沿电场方向匀加速，用运动时间联系两方向，求偏转距离和速度偏角。易错点：把加速电压与偏转电压混用；把板间距 $d$ 当作偏转距离；类平抛运动时间误用 $t=\\frac{L}{v_y}$；求 $\\tan\\theta$ 时把分速度与初速度位置写反。",
+      "tags": ["带电粒子", "匀强电场", "加速", "偏转", "类平抛运动"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-electrostatics-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于静电场和电容器，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "电场力对电荷做正功时，电荷的电势能一定减少" },
+        { "id": "B", "text": "电场强度越大的地方，电势一定越高" },
+        { "id": "C", "text": "平行板电容器与电源断开后，若只增大两极板间的距离，极板间的电势差将增大" },
+        { "id": "D", "text": "沿电场线方向移动负电荷时，电场力一定做正功" }
+      ],
+      "answer": ["A", "C"],
+      "reference": "",
+      "explanation": "正确答案：AC。电场力做功等于电势能的减少量，即 $W_{AB}=E_{pA}-E_{pB}$，电场力做正功时电势能一定减少，A 正确。平行板电容器与电源断开后电荷量 $Q$ 不变，由 $C=\\frac{\\varepsilon S}{4\\pi kd}$ 可知只增大板间距 $d$ 时电容 $C$ 减小，再由 $U=\\frac{Q}{C}$ 可知极板间电势差 $U$ 增大，C 正确。电场强度与电势大小没有必然联系，电场强度大的地方电势不一定高，B 错误。负电荷所受电场力方向与电场线方向相反，沿电场线方向移动负电荷时电场力做负功，D 错误。",
+      "tags": ["电场力做功", "电势能", "电容器动态分析", "电势差"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-electrostatics-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "水平放置的平行金属板 A、B 与电源相连，A 板在上、B 板在下，两板间距 $d=0.020\\ \\mathrm{m}$，板间电压 $U=400\\ \\mathrm{V}$，B 板带正电、A 板带负电。两板间有一质量 $m=2.0\\times10^{-6}\\ \\mathrm{kg}$、电荷量 $q=+1.0\\times10^{-9}\\ \\mathrm{C}$ 的带电油滴恰好静止。取 $g=10\\ \\mathrm{m/s^2}$，不计空气阻力。若保持开关闭合，将 A 板向下平移 $\\Delta d=0.005\\ \\mathrm{m}$，B 板不动，移动后油滴仍在两板之间，则油滴刚开始运动时的加速度大小为（　　）",
+      "options": [
+        { "id": "A", "text": "$3.3\\ \\mathrm{m/s^2}$，方向竖直向上" },
+        { "id": "B", "text": "$0$" },
+        { "id": "C", "text": "$3.3\\ \\mathrm{m/s^2}$，方向竖直向下" },
+        { "id": "D", "text": "$13.3\\ \\mathrm{m/s^2}$，方向竖直向上" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。初始时油滴静止，电场力与重力平衡；B 板带正电、A 板带负电，板间电场方向由 B 板指向 A 板，即竖直向上，有 $q\\frac{U}{d}=mg$。代入数据：$qE=1.0\\times10^{-9}\\times\\frac{400}{0.020}\\ \\mathrm{N}=2.0\\times10^{-5}\\ \\mathrm{N}$，$mg=2.0\\times10^{-6}\\times10\\ \\mathrm{N}=2.0\\times10^{-5}\\ \\mathrm{N}$，恰好平衡。保持开关闭合，极板间电压 $U=400\\ \\mathrm{V}$ 不变；A 板下移后板间距 $d'=d-\\Delta d=0.015\\ \\mathrm{m}$，电场强度 $E'=\\frac{U}{d'}=\\frac{400}{0.015}\\ \\mathrm{V/m}\\approx2.67\\times10^4\\ \\mathrm{V/m}$，方向仍竖直向上，电场力 $qE'=1.0\\times10^{-9}\\times2.67\\times10^4\\ \\mathrm{N}\\approx2.67\\times10^{-5}\\ \\mathrm{N}$。由牛顿第二定律 $qE'-mg=ma$，得 $a=\\frac{qE'-mg}{m}=\\frac{2.67\\times10^{-5}-2.0\\times10^{-5}}{2.0\\times10^{-6}}\\ \\mathrm{m/s^2}\\approx3.3\\ \\mathrm{m/s^2}$，方向竖直向上，A 正确。B 项误认为板间电场强度不变，油滴仍平衡；C 项把合力方向判断反了；D 项只由电场力产生加速度（漏掉重力），得到 $a=\\frac{qE'}{m}\\approx13.3\\ \\mathrm{m/s^2}$。",
+      "tags": ["电容器", "电场力", "受力平衡", "牛顿第二定律", "带电微粒"],
+      "source": "原创"
+    }
+  ]
+}

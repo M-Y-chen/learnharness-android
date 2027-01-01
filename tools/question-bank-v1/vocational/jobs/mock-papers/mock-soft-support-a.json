@@ -1,0 +1,2064 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-soft-support-a",
+  "title": "软件实施与技术支持工程师岗位笔试模拟卷（A卷）",
+  "jobId": "job-soft-support",
+  "jobTitle": "软件实施与技术支持工程师",
+  "familyId": "fam-software",
+  "familyTitle": "互联网与软件",
+  "directionId": "soft",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-support-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "某软件实施工程师准备到客户现场部署一套业务管理系统。进入安装部署前，首先应确认的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "服务器、操作系统、数据库版本、网络访问与端口策略等环境条件是否满足部署要求"
+        },
+        {
+          "id": "B",
+          "text": "先把系统安装到客户正在运行的生产服务器上试用，有问题再调整"
+        },
+        {
+          "id": "C",
+          "text": "先组织客户培训，再根据培训反馈决定是否部署环境"
+        },
+        {
+          "id": "D",
+          "text": "为减少沟通，直接把系统的管理员口令统一改成默认口令"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。实施部署前应先核对服务器资源、操作系统与数据库版本、网络连通和端口策略等环境条件，确认满足要求后再制定部署步骤，避免装到一半返工或影响客户业务。B 未做评估和备份就装到生产环境，风险很大；C 系统尚未部署，缺少可操作环境，培训难以取得实效，顺序不合理；D 使用统一默认口令会带来严重的安全隐患。",
+      "tags": [
+        "软件实施",
+        "部署准备",
+        "环境核对"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-support-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "软件实施工程师准备为客户的生产环境做版本升级。升级前最应优先完成的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "通知客户自行把数据库拷到 U 盘留档，实施工程师无需确认"
+        },
+        {
+          "id": "B",
+          "text": "对数据库和关键配置做完整备份，确认备份可用并准备好回滚方案"
+        },
+        {
+          "id": "C",
+          "text": "先升级再备份，以免备份文件占用服务器空间"
+        },
+        {
+          "id": "D",
+          "text": "只备份新增的表，原有表结构不会发生变化"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。生产环境升级前应做完整备份，并验证备份可恢复、明确回滚步骤和触发条件，一旦升级异常可以迅速恢复到升级前状态。A 把备份责任转给客户且没有验证可用性；C 顺序颠倒，升级失败时将无备份可用；D 版本升级可能涉及表结构、配置和历史数据变化，“只备份新增表”不足以支撑恢复。",
+      "tags": [
+        "软件实施",
+        "版本升级",
+        "备份",
+        "回滚"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-support-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "实施工程师拿到一份包含清表语句的数据库初始化脚本，准备在客户环境执行。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要脚本来自开发人员，就直接在客户生产库执行"
+        },
+        {
+          "id": "B",
+          "text": "先执行，执行完再让客户确认数据是否正确"
+        },
+        {
+          "id": "C",
+          "text": "核对脚本适用环境与目标库，确认已有备份，经客户确认后在指定环境执行，并保留执行记录"
+        },
+        {
+          "id": "D",
+          "text": "为让环境干净，先删除数据库中的所有表再重新建库，不保留原数据"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。清表脚本会删除数据，执行前必须确认脚本针对的环境、目标库和影响范围，确认备份可用并取得客户确认，执行后保留记录以便追溯。A 仅凭脚本来源就操作生产库，可能误删客户真实数据；B 先执行后确认，损失可能已经发生；D 删除所有表并重新建库属于破坏性操作，会清除客户历史数据，未经备份和确认不得执行。",
+      "tags": [
+        "软件实施",
+        "数据库",
+        "初始化脚本",
+        "变更确认"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-support-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "实施工程师接到客户电话，要求立即远程登录其服务器排查问题。下列做法最规范的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为尽快解决问题，直接使用客户提供的管理员账号登录，不记录操作过程"
+        },
+        {
+          "id": "B",
+          "text": "先将客户生产数据下载到本地分析，再通知客户"
+        },
+        {
+          "id": "C",
+          "text": "远程过程中若发现其他配置问题，可顺手修改，不必告知客户"
+        },
+        {
+          "id": "D",
+          "text": "核对客户身份和工单信息，取得远程授权并约定操作范围，全程记录操作，结束后退出并更新工单"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。远程支持涉及客户生产环境，应先核实身份和工单，取得明确授权并约定操作范围，操作过程留痕，结束后退出并更新工单，既保证安全也便于追溯。A 缺少授权和记录；B 把生产数据下载到本地会扩大数据泄露风险；C 未经客户同意顺手改动配置，可能引发新的故障。",
+      "tags": [
+        "软件实施",
+        "远程支持",
+        "授权",
+        "工单记录"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-support-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "实施工程师在客户现场排查问题时，需要查看系统中的客户资料。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按排查所需的最小范围查看，不复制与问题无关的敏感信息，离开现场前按要求清理临时文件"
+        },
+        {
+          "id": "B",
+          "text": "把客户全部客户资料导出到个人电脑，方便以后远程分析"
+        },
+        {
+          "id": "C",
+          "text": "为方便同事协助，把客户资料发到公开工作群"
+        },
+        {
+          "id": "D",
+          "text": "只要不对外发布，可以把客户数据带回家长期保存"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。实施人员因排查需要接触客户数据时，应遵循最小必要原则，只查看与问题相关的数据，不复制无关敏感信息，并按要求清理临时文件。B、D 把客户数据导出或带离受控环境，存在泄露和违规风险；C 发到公开工作群会使数据脱离授权范围，同样违反保密要求。",
+      "tags": [
+        "软件实施",
+        "数据安全",
+        "保密",
+        "最小必要"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-soft-support-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "软件实施工程师完成客户操作人员培训后，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "培训结束即视为项目完成，不再跟进"
+        },
+        {
+          "id": "B",
+          "text": "保留培训签到、课件和操作手册，确认关键用户能独立完成基本操作，并明确后续答疑与升级渠道"
+        },
+        {
+          "id": "C",
+          "text": "让客户自行摸索，减少实施人员工作量"
+        },
+        {
+          "id": "D",
+          "text": "只培训客户负责人，普通操作人员遇到问题再临时电话询问"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。培训的目标是让操作人员真正会用，因此应保留签到、课件和手册，确认关键用户能独立完成基本操作，并告知后续答疑和升级渠道，方便培训成果延续。A 培训后不跟进容易造成上线初期问题集中；C 把学习成本完全转给客户，服务质量差；D 只培训负责人，一线操作人员仍不会用，问题会反复出现。",
+      "tags": [
+        "软件实施",
+        "客户培训",
+        "知识转移",
+        "服务"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "某学校数据库中有一张学生表，表中一行保存一名学生的学号、姓名和班级。在关系模型中，这样的一行称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "元组（记录）"
+        },
+        {
+          "id": "B",
+          "text": "属性（字段）"
+        },
+        {
+          "id": "C",
+          "text": "域"
+        },
+        {
+          "id": "D",
+          "text": "关系模式"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。关系模型把一张二维表称为关系，表中的一行称为元组（也常称为记录），一列称为属性（字段）。B 属性对应表中的列；C 域是属性的取值范围；D 关系模式是对关系结构的描述（如关系名及属性组成），都不是指表中的一行。",
+      "tags": [
+        "数据库",
+        "关系模型",
+        "元组",
+        "属性"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-01",
+      "topic": "HTML文档结构与常用标签",
+      "prompt": "编写一个标准 HTML 页面时，文件开头用于声明文档类型、告诉浏览器按 HTML 标准解析的语句是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`<!DOCTYPE html>`"
+        },
+        {
+          "id": "B",
+          "text": "`<html>`"
+        },
+        {
+          "id": "C",
+          "text": "`<head>`"
+        },
+        {
+          "id": "D",
+          "text": "`<body>`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`<!DOCTYPE html>` 是文档类型声明，告诉浏览器按 HTML5 标准解析文档，通常写在文档最前面。B 的 `<html>` 是根元素，包裹整个页面；C 的 `<head>` 存放标题、字符编码等元信息；D 的 `<body>` 存放页面可见内容，它们都不是文档类型声明。",
+      "tags": [
+        "HTML",
+        "DOCTYPE",
+        "文档结构"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-01",
+      "topic": "网络体系结构与OSI/TCP-IP模型",
+      "prompt": "在 OSI 参考模型中，负责逻辑寻址、路由选择并在不同网络之间转发数据包的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "网络层"
+        },
+        {
+          "id": "B",
+          "text": "数据链路层"
+        },
+        {
+          "id": "C",
+          "text": "传输层"
+        },
+        {
+          "id": "D",
+          "text": "应用层"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。网络层负责逻辑寻址、路由选择和分组转发，把数据包从源网络送到目的网络。B 数据链路层负责在相邻节点之间成帧、进行 MAC 地址寻址和差错检测；C 传输层负责端到端的连接、可靠传输与流量控制；D 应用层直接面向用户提供网络服务。",
+      "tags": [
+        "OSI",
+        "网络层",
+        "分层模型"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-02",
+      "topic": "SQL查询与条件筛选",
+      "prompt": "某门店要查询订单表中出现过哪些客户编号，且每个客户编号只显示一次。在 SQL 的 `SELECT` 后应使用的关键字是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`UNIQUE`"
+        },
+        {
+          "id": "B",
+          "text": "`ALL`"
+        },
+        {
+          "id": "C",
+          "text": "`DISTINCT`"
+        },
+        {
+          "id": "D",
+          "text": "`ORDER`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`DISTINCT` 用于去掉查询结果中的重复行，`SELECT DISTINCT customer_id FROM orders;` 会让每个客户编号只出现一次。A 的 `UNIQUE` 是定义唯一约束时使用的关键字，不是 `SELECT` 的去重关键字；B 的 `ALL` 表示保留重复行，是默认行为；D 的 `ORDER` 用于排序（完整写法为 `ORDER BY`），不能去重。",
+      "tags": [
+        "SQL",
+        "SELECT",
+        "DISTINCT",
+        "去重"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "prompt": "某页面中多个提示段落都设置了 `class=\"note\"`。要在 CSS 中统一选中这些元素，应使用的选择器是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`#note`"
+        },
+        {
+          "id": "B",
+          "text": "`note`"
+        },
+        {
+          "id": "C",
+          "text": "`.note`"
+        },
+        {
+          "id": "D",
+          "text": "`*note`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。类选择器以点号开头，`.note` 会选中所有 `class` 属性包含 `note` 的元素。A 的 `#note` 是 id 选择器，只匹配 id 为 `note` 的一个元素；B 的 `note` 是元素（标签）选择器，匹配名为 `note` 的标签而不是 class；D 的 `*note` 不是合法的类选择器写法。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "类选择器"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-02",
+      "topic": "物理层与传输介质",
+      "prompt": "下列传输介质中，利用光的全反射传输信号、不受电磁干扰影响且适合长距离主干传输的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "非屏蔽双绞线"
+        },
+        {
+          "id": "B",
+          "text": "同轴电缆"
+        },
+        {
+          "id": "C",
+          "text": "光纤"
+        },
+        {
+          "id": "D",
+          "text": "无线电波"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。光纤利用光在纤芯中的全反射传输信号，不受外界电磁干扰影响，传输损耗低、带宽高，常用于楼宇之间或运营商的主干链路。A 非屏蔽双绞线以电信号传输，距离较短且易受电磁干扰；B 同轴电缆同样传输电信号，抗干扰能力有限；D 无线电波需要开放空间传播，易受遮挡和干扰，不适合作为长距离主干介质。",
+      "tags": [
+        "物理层",
+        "光纤",
+        "传输介质"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "某报表需要统计订单表中共有多少条订单记录，应使用的 SQL 聚合函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`SUM()`"
+        },
+        {
+          "id": "B",
+          "text": "`COUNT()`"
+        },
+        {
+          "id": "C",
+          "text": "`AVG()`"
+        },
+        {
+          "id": "D",
+          "text": "`MAX()`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`COUNT()` 用于统计行数或非空值的个数，`COUNT(*)` 可以统计订单表中的记录条数。A 的 `SUM()` 用于求和，C 的 `AVG()` 用于求平均值，D 的 `MAX()` 用于求最大值，它们都不能直接得到记录条数。",
+      "tags": [
+        "SQL",
+        "聚合函数",
+        "COUNT"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某导航栏容器设置了 `display: flex;`，未设置 `flex-direction`。其子项默认的排列方向是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "从上到下垂直排列"
+        },
+        {
+          "id": "B",
+          "text": "从左到右水平排列（主轴为水平方向）"
+        },
+        {
+          "id": "C",
+          "text": "从右下到左上沿对角线排列"
+        },
+        {
+          "id": "D",
+          "text": "按子项在 HTML 中出现的顺序随机排列"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`display: flex` 建立 Flex 容器后，`flex-direction` 的默认值为 `row`，即主轴为水平方向，子项从左到右依次排列。A 对应的是 `flex-direction: column`；C、D 都不是 Flex 布局的默认排列方式。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "flex-direction",
+        "页面布局"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "以太网交换机在转发数据帧时，主要根据帧中的（　）地址决定从哪个端口转发。",
+      "options": [
+        {
+          "id": "A",
+          "text": "源 IP 地址"
+        },
+        {
+          "id": "B",
+          "text": "目的 MAC 地址"
+        },
+        {
+          "id": "C",
+          "text": "源端口号"
+        },
+        {
+          "id": "D",
+          "text": "目的端口号"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。二层交换机维护 MAC 地址表，转发时查找帧的目的 MAC 地址对应的端口，从而把帧从正确端口送出。A 源 IP 地址和 D 目的端口号属于网络层、传输层及以上信息，不是二层交换机转发帧的依据；C 源端口号用来标识发送方进程，也不用于交换机查找转发端口。",
+      "tags": [
+        "交换机",
+        "MAC 地址",
+        "数据链路层"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-db-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-04",
+      "topic": "多表连接与子查询",
+      "prompt": "员工表与部门表通过部门编号关联。若要查询“有对应部门记录的员工”，即只返回两表连接条件能够匹配上的记录，应使用的连接是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`LEFT JOIN`"
+        },
+        {
+          "id": "B",
+          "text": "`RIGHT JOIN`"
+        },
+        {
+          "id": "C",
+          "text": "`FULL JOIN`"
+        },
+        {
+          "id": "D",
+          "text": "`INNER JOIN`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`INNER JOIN`（内连接）只返回两表连接条件匹配成功的行，正好满足“只返回匹配记录”的要求。A 的 `LEFT JOIN` 会保留左表全部行，左表中没有匹配的行也会出现（右表列为 NULL）；B 的 `RIGHT JOIN` 会保留右表全部行；C 的 `FULL JOIN` 会保留两表所有未匹配的行。",
+      "tags": [
+        "SQL",
+        "INNER JOIN",
+        "多表连接"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-soft-web-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "prompt": "在 JavaScript 中，希望声明一个只在当前代码块内有效、且后续可以重新赋值的变量，应使用的关键字是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`var`"
+        },
+        {
+          "id": "B",
+          "text": "`const`"
+        },
+        {
+          "id": "C",
+          "text": "`function`"
+        },
+        {
+          "id": "D",
+          "text": "`let`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`let` 声明的变量具有块级作用域，并且可以重新赋值，符合“只在当前代码块内有效、后续可以重新赋值”的要求。A 的 `var` 声明的变量是函数作用域（或全局作用域），不限于当前代码块；B 的 `const` 也是块级作用域，但声明后不能重新赋值；C 的 `function` 用于声明函数，不是声明普通变量的关键字。",
+      "tags": [
+        "JavaScript",
+        "let",
+        "块级作用域",
+        "变量声明"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-net-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某主机配置的 IPv4 地址为 192.168.1.100，子网掩码为 255.255.255.0，该主机所在网段的网络地址是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "192.168.1.255"
+        },
+        {
+          "id": "B",
+          "text": "192.168.0.0"
+        },
+        {
+          "id": "C",
+          "text": "192.168.1.100"
+        },
+        {
+          "id": "D",
+          "text": "192.168.1.0"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。将 IP 地址与子网掩码按位进行与运算：192.168.1.100 与 255.255.255.0 运算后得到 192.168.1.0，即该网段的网络地址。A 192.168.1.255 是该网段的广播地址；B 192.168.0.0 是把第三段也掩去后得到的结果，与 /24 掩码不符；C 192.168.1.100 是主机自身的地址，不是网络地址。",
+      "tags": [
+        "IPv4",
+        "子网掩码",
+        "网络地址"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-support-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "实施工程师在客户现场开展系统安装部署前，下列准备工作正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "阅读合同与需求文档，确认部署范围、版本、环境要求和验收标准"
+        },
+        {
+          "id": "B",
+          "text": "为方便演示，直接把客户生产库连接到演示环境"
+        },
+        {
+          "id": "C",
+          "text": "只要拿到安装包即可，无需了解客户网络与防火墙策略"
+        },
+        {
+          "id": "D",
+          "text": "与客户确认服务器、数据库、网络策略、备份与回滚等条件，形成实施计划与分工"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。部署前应弄清合同和需求约定的范围、版本、环境与验收标准，并与客户确认服务器、数据库、网络策略和备份回滚安排，形成实施计划。B 把生产库接入演示环境会造成数据泄露和生产风险；C 不了解网络与防火墙策略，部署后很可能出现端口不通、系统无法访问等问题。",
+      "tags": [
+        "软件实施",
+        "部署准备",
+        "实施计划",
+        "环境确认"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-support-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "实施工程师为客户做数据迁移和系统切换，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "迁移前不做备份，迁移失败后让客户自行重录数据"
+        },
+        {
+          "id": "B",
+          "text": "为赶进度，迁移过程中发现源数据与目标数据不一致也继续上线"
+        },
+        {
+          "id": "C",
+          "text": "迁移前制定方案与回滚预案，明确迁移范围、字段映射、校验规则和责任人"
+        },
+        {
+          "id": "D",
+          "text": "迁移后核对记录数、金额合计等关键指标，留存迁移与校验记录，并请客户确认"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。数据迁移前应明确范围、映射、校验规则和回滚预案，迁移后要用记录数、金额合计等关键指标核对，留存记录并请客户确认，确保数据完整准确。A 不做备份且把补录责任推给客户，一旦失败代价很大；B 带着数据不一致继续上线，会把错误数据带入生产，必须查清并修正后再切换。",
+      "tags": [
+        "软件实施",
+        "数据迁移",
+        "数据校验",
+        "回滚"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-support-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "在客户培训和上线支持阶段，实施工程师的下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按岗位设计培训内容，安排实操演练，并提供操作手册和常见问题说明"
+        },
+        {
+          "id": "B",
+          "text": "上线初期安排现场或远程值守，及时响应用户操作问题并记录高频问题"
+        },
+        {
+          "id": "C",
+          "text": "培训时只讲系统优点，不提示操作风险与注意事项"
+        },
+        {
+          "id": "D",
+          "text": "用户提出问题后，统一回复“看文档”，不再跟进"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。培训应结合岗位实际，安排实操并提供手册和常见问题说明；上线初期做好值守，及时响应用户并沉淀高频问题，帮助客户平稳过渡。C 只讲优点、不提示风险，容易让用户误操作；D 把用户简单推给文档且不跟进，问题可能反复出现，影响客户体验。",
+      "tags": [
+        "软件实施",
+        "客户培训",
+        "上线支持",
+        "服务"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "关于关系模型的基本概念与完整性约束，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关系模型要求每个属性都是不可再分的原子值，表中不允许出现嵌套表。"
+        },
+        {
+          "id": "B",
+          "text": "在未设置非空约束的情况下，外键的值可以为空，也可以取被参照表中已存在的主键值。"
+        },
+        {
+          "id": "C",
+          "text": "在关系模型中，同一个关系允许出现两行所有属性值都完全相同的元组，因为关系可以包含重复记录。"
+        },
+        {
+          "id": "D",
+          "text": "一张表的主键只能由单个字段组成，不能由多个字段组合而成。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：关系模型要求属性具有原子性，每个分量不可再分，表中不能出现嵌套表，这是规范化的基本要求。B 正确：参照完整性允许外键为空（在未设置非空约束时），或取被参照表中已存在的主键值，不能引用不存在的主键。C 错误：关系是元组的集合，元组不能重复，同一关系中不允许出现两行所有属性值完全相同的记录。D 错误：主键可以由多个字段组合而成，即复合主键；例如选课表的（学号, 课程号）就是复合主键。",
+      "tags": [
+        "数据库",
+        "关系模型",
+        "完整性约束",
+        "主键",
+        "外键"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-01",
+      "topic": "网络体系结构与OSI/TCP-IP模型",
+      "prompt": "关于网络体系结构、OSI 参考模型与 TCP/IP 模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分层设计使各层相对独立，某一层的实现发生变化时，其他层受到的影响通常较小"
+        },
+        {
+          "id": "B",
+          "text": "应用层产生的数据向下传递时，传输层会加上相应首部，再交给网际层处理"
+        },
+        {
+          "id": "C",
+          "text": "OSI 参考模型是互联网中实际广泛运行的协议集合，TCP/IP 只是一个理论参考模型"
+        },
+        {
+          "id": "D",
+          "text": "数据链路层负责端到端的可靠传输，传输层负责相邻节点之间的帧传输"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。分层模型的核心思想是把复杂通信任务划分给若干相对独立的层次，每层通过接口为上层提供服务，某层实现变化对其他层影响较小，A 正确；发送方数据从应用层向下传递，传输层添加相应首部（TCP 或 UDP）后交给网际层，B 正确。C 错误：OSI 是理论参考模型，互联网中实际广泛使用的是 TCP/IP 协议族及其体系结构；D 错误：数据链路层负责相邻节点之间的帧传输，传输层负责端到端的数据传输，二者职责被说反了。",
+      "tags": [
+        "OSI",
+        "TCP/IP",
+        "分层模型",
+        "封装"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "prompt": "关于 CSS 选择器与盒模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "块级元素设置固定宽度后，`margin: 0 auto;` 可使其在父容器中水平居中（父容器内容宽度大于该元素总宽度时）。"
+        },
+        {
+          "id": "B",
+          "text": "为元素设置 `padding` 会增加内容区与边框之间的距离，但不会影响该元素在页面中占据的总尺寸。"
+        },
+        {
+          "id": "C",
+          "text": "`box-sizing: border-box;` 时，设置的 `width` 包含内容区、内边距和边框的宽度，但不包含外边距。"
+        },
+        {
+          "id": "D",
+          "text": "选择器 `#header .nav a` 表示选择 id 为 `header` 的元素内部 class 为 `nav` 的元素中的所有 `<a>` 元素。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：块级元素有固定宽度时，左右 `margin` 设为 `auto` 会把剩余空间平均分到两侧，使元素水平居中。C 正确：`border-box` 下 `width` 包含内容、内边距和边框，外边距始终在 `width` 之外。D 正确：`#header` 是 id 选择器，`.nav` 是类选择器，`a` 是元素选择器，空格表示后代关系。B 错误：`padding` 会把边框向外推开，通常会增大元素占据的尺寸；即使在 `border-box` 下总宽度固定，内容区也会因 `padding` 增大而缩小，因此不能说“不会影响总尺寸”。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "盒模型",
+        "margin",
+        "padding"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "关于 SQL 聚合函数、`GROUP BY` 与 `ORDER BY`，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE` 子句可以直接对聚合函数的结果进行筛选，例如 `WHERE COUNT(*) > 3`。"
+        },
+        {
+          "id": "B",
+          "text": "使用 `GROUP BY` 后，`SELECT` 列表中非聚合的列通常必须出现在 `GROUP BY` 子句中。"
+        },
+        {
+          "id": "C",
+          "text": "`ORDER BY` 默认按升序排序，若要降序需使用 `DESC`；`ORDER BY` 通常写在 `GROUP BY` 和 `HAVING` 之后。"
+        },
+        {
+          "id": "D",
+          "text": "`COUNT(*)` 会忽略值为 NULL 的行，而 `COUNT(列名)` 会统计所有行。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：按标准 SQL，使用 `GROUP BY` 后，`SELECT` 中出现的非聚合列应包含在 `GROUP BY` 子句中，否则分组后的取值不确定。C 正确：`ORDER BY` 默认升序，降序需加 `DESC`，其书写顺序通常在 `GROUP BY`、`HAVING` 之后。A 错误：`WHERE` 在分组前筛选原始行，不能使用聚合函数；对聚合结果筛选应使用 `HAVING`。D 错误：说法正好相反，`COUNT(*)` 统计行数、不忽略 NULL，`COUNT(列名)` 才会忽略该列为 NULL 的行。",
+      "tags": [
+        "SQL",
+        "聚合",
+        "GROUP BY",
+        "ORDER BY",
+        "HAVING"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "关于数据链路层与以太网，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "以太网 MAC 地址长度为 32 位，由网络层协议统一分配"
+        },
+        {
+          "id": "B",
+          "text": "以太网帧中除数据字段外，还包括目的 MAC 地址、源 MAC 地址、类型等字段，帧尾包含用于差错检测的校验序列"
+        },
+        {
+          "id": "C",
+          "text": "交换机通过记录“MAC 地址—端口”映射表，可以把已知单播帧从对应端口精确转发出去"
+        },
+        {
+          "id": "D",
+          "text": "交换式全双工以太网中，每个端口仍然必须启用 CSMA/CD 才能正常通信"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。以太网帧封装了目的 MAC 地址、源 MAC 地址、类型、数据和帧校验序列等字段，接收方通过帧校验序列检测传输中的比特差错，B 正确；交换机学习源 MAC 地址与端口的对应关系，查找目的 MAC 地址后可从对应端口精确转发已知单播帧，C 正确。A 错误：MAC 地址长度为 48 位，通常由网卡厂商分配，不是网络层统一分配的 32 位地址；D 错误：交换式全双工以太网中收发各自使用独立通道，端口之间不产生冲突，不需要依赖 CSMA/CD，CSMA/CD 主要针对早期共享式半双工以太网。",
+      "tags": [
+        "以太网帧",
+        "MAC 地址",
+        "交换机",
+        "CSMA/CD"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-support-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "某连锁企业采购了一套门店运营管理系统，计划在 3 个月内完成上线。你作为实施工程师负责该项目从启动到上线的实施交付。请回答：\n(1) 项目实施前期的调研与准备应确认哪些内容？至少写出 4 项。\n(2) 从环境准备到上线切换，主要应经过哪些阶段？至少写出 3 个阶段。\n(3) 上线后第一周，现场支持应重点关注哪些事项？至少写出 3 项。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①业务范围与实施边界：涉及哪些门店、岗位、业务流程，以及哪些内容不在本期范围；②环境与网络：服务器、数据库、终端、网络连通、端口与安全策略；③基础数据与历史数据：商品、门店、人员、权限、期初数据及迁移范围；④接口与外部系统：需要对接的收银、支付、打印、扫码等系统及责任分工；⑤实施计划、里程碑与双方人员分工；⑥培训计划、上线方案与切换时间窗口。（答出 4 项及以上得 4 分，每少 1 项扣 1 分）\n(2) 环境准备与系统部署→系统参数配置与基础数据初始化→历史数据迁移与校验→联调测试和用户验证→用户培训→上线切换与试运行。（答出 3 个及以上合理阶段得 3 分，每少 1 个扣 1 分）\n(3) 用户登录与权限是否正常；收银、下单、打印、扫码等关键业务能否走通；数据是否准确、有无重复或丢失；高频操作问题能否及时响应并记录；客户情绪与预期管理；异常问题的升级与闭环。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查软件实施项目从启动到上线的基本流程与现场支持要点。合理的实施应先明确范围和环境，再完成部署、配置、数据迁移、测试和培训，最后组织上线切换并在初期重点保障关键业务和用户使用。常见错误是把实施等同于“装软件”，忽略前期调研、数据迁移校验、培训与上线后支持，或缺少文档与问题闭环。",
+      "tags": [
+        "软件实施",
+        "实施流程",
+        "上线支持",
+        "项目管理"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-support-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "某客户上午 8:30 反馈：系统登录后加载首页很慢，部分用户甚至提示“请求超时”，但昨天同一时段使用正常；客户称昨晚机房做过网络设备调整，具体内容不清楚。作为远程支持工程师，请回答：\n(1) 接到报障后，应先向客户了解哪些信息？至少写出 3 项。\n(2) 你会按什么顺序排查？至少写出 4 个排查步骤。\n(3) 排查期间应如何与客户沟通并控制影响？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 受影响范围和用户数；开始时间及前后变化；具体报错信息和请求地址；昨晚网络调整的时间、内容与操作人；其他系统或同一网络内其他应用是否正常；近期是否有版本发布、数据量突增或权限变更。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n(2) ①先确认应用、数据库和服务器资源是否正常，查看监控与日志；②检查网络连通性、DNS、负载均衡、防火墙策略和端口是否正常；③对比网络调整前后的配置、路由和访问路径；④检查应用连接池、慢查询、接口耗时和缓存状态；⑤若怀疑与调整有关，按预案回滚或切换，并验证业务恢复。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(3) 明确对接人和反馈节奏，及时告知当前判断与预计恢复时间；使用客户能理解的语言说明影响；未经客户同意不擅自改动生产环境，必要操作先确认备份与回滚；问题升级时同步已掌握的信息，事后提交故障说明与改进措施。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查实施工程师的远程故障排查与客户沟通能力。由于故障在前一晚网络调整后出现，排查应兼顾应用、数据库、网络和近期变更，先确认影响、再按层次定位，必要时回滚或切换恢复。常见错误是只盯应用日志或直接重启服务，忽视变更线索；或排查过程中不向客户同步，导致客户焦虑和重复催问。",
+      "tags": [
+        "软件实施",
+        "远程支持",
+        "故障排查",
+        "客户沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-support-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-support",
+      "topic": "岗位专项",
+      "prompt": "项目上线后，客户业务部门要求实施工程师把生产数据库中的客户姓名、手机号、订单明细导出成表格，通过个人邮箱发给其用于“做营销分析”。请回答：\n(1) 面对这一要求，实施工程师应如何判断和处理？至少写出 3 点。\n(2) 如果业务分析确有必要，应采取哪些合规与安全措施？至少写出 4 点。\n(3) 如果对方坚持要求，实施工程师应如何沟通并留存记录？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 先确认数据用途、必要性和使用范围；核对合同、保密协议及客户数据管理制度对数据导出的要求；识别个人邮箱传递敏感数据的泄露风险；不立即导出，向客户项目负责人和本方主管报告，按审批流程决定是否支持；不以“客户口头要求”为由绕过合规与授权。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 只提供分析必需的最小字段；对姓名、手机号等敏感信息脱敏或去标识化；履行导出审批与授权，限定使用人和用途；在受控环境内处理，使用加密通道或受控共享方式传输，不用个人邮箱；设置文件访问权限和有效期，使用后及时删除；保留操作记录并明确接收方保管与销毁责任。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 用书面方式说明安全与合规风险，不简单拒绝；提出替代方案（脱敏明细、汇总数据或由实施方在受控环境内分析）；请客户方负责人确认并按流程审批；保留邮件、工单或审批记录，必要时由双方公司层面协调解决。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查实施岗位的数据合规与客户沟通。实施人员接触客户数据时，应以授权、最小必要、受控传输和可追溯为原则，个人邮箱传递含个人信息的明细风险很高，不能因业务催促而妥协。常见错误是直接把数据导出“给客户就没事”，忽视数据来源方责任、保密义务和客户内部审批，或只生硬拒绝而不提供替代方案。",
+      "tags": [
+        "软件实施",
+        "数据合规",
+        "个人信息",
+        "客户沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-support"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "某公司数据库中有部门表 departments(dept_id, dept_name) 和员工表 employees(emp_id, name, dept_id)。其中每个部门有唯一的 dept_id，每名员工有唯一的 emp_id；每名员工只属于一个部门，一个部门可以有多名员工。请回答：\n（1）上述两张表在关系模型中分别称为什么？表中的一行和一列分别称为什么？\n（2）departments 表和 employees 表的主键分别应选哪个字段？\n（3）employees 表中的 dept_id 称为什么？它参照了哪张表的哪个字段？它的取值应遵循什么规则？\n（4）若删除某个仍有多名员工的部门记录，在启用参照完整性约束时，数据库通常会怎样处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）两张表分别对应关系模型中的两个关系；表中的一行称为元组（记录），一列称为属性（字段）。\n（2）departments 表的主键应选 `dept_id`；employees 表的主键应选 `emp_id`。\n（3）employees 表中的 `dept_id` 是外键，参照 departments 表的 `dept_id`（主键）。根据参照完整性，外键的取值只能为空（若业务允许），或等于被参照表中某个已存在的主键值；本题中每名员工都属于一个部门，因此该字段应取 departments 表中已存在的 dept_id，不能引用不存在的部门。\n（4）数据库通常会拒绝删除该部门记录（即限制删除），以保护参照完整性；也可以按事先定义的外键策略选择级联删除相关员工记录，或把相关员工记录的外键置空，具体取决于约束定义和业务规则，直接删除而不处理关联记录通常不被允许。\n评分要点：第(1)问答出关系、元组、属性得 2 分；第(2)问答对两个主键得 1 分；第(3)问答出外键、参照对象，并指出本题中 `dept_id` 不能为空、应取 departments 表中已存在的 `dept_id` 得 2 分；第(4)问答出默认拒绝删除或说明级联、置空等策略得 1 分。意思相近即可。",
+      "explanation": "本题考查关系模型的基本术语和完整性约束。关系对应表，元组对应行，属性对应列；主键唯一标识元组，不能为空；外键实现表间联系，并遵循参照完整性。常见错误是把主键与外键混淆，或认为可以随意删除被其他表引用的记录。",
+      "tags": [
+        "数据库",
+        "主键",
+        "外键",
+        "参照完整性",
+        "关系模型"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "某公司局域网中，一台交换机刚上电，MAC 地址表为空。主机 H1 首次向同一局域网内的主机 H2 发送数据帧，H2 随后向 H1 回复数据帧。请回答：\n(1) MAC 地址的长度是多少位？通常由哪两部分组成？\n(2) 交换机收到 H1 发出的帧后，如何学习 MAC 地址？在不知道 H2 连接在哪个端口时，交换机会如何处理该帧？\n(3) H2 回复后，交换机如何转发给 H1？\n(4) 若交换机之后收到一个广播帧，应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) MAC 地址长度为 48 位（6 个字节）。前 3 个字节通常是由相关机构分配给厂商的组织唯一标识符，后 3 个字节由厂商分配给具体的网络接口；广播 MAC 地址为全 1，即 FF-FF-FF-FF-FF-FF。\n(2) 交换机从收到帧的端口上学习帧的源 MAC 地址，把“H1 的 MAC 地址—入端口”的对应关系写入 MAC 地址表，并记录时间戳。此时 MAC 地址表中没有 H2 的表项，交换机把该未知单播帧从除入端口以外的其他端口泛洪出去。\n(3) H2 收到帧后向 H1 回复，交换机从收到回复帧的端口学习 H2 的 MAC 地址对应的端口，同时查找目的 MAC 地址 H1，发现 MAC 地址表中已有 H1 的“MAC 地址—端口”映射，于是只把帧从 H1 所在端口转发出去，不再泛洪。\n(4) 广播帧的目的 MAC 地址是全 1，交换机会把它从除入端口以外的所有端口泛洪出去，广播帧不会被交换机当作普通已知单播帧只发往某一个端口。\n评分要点：第(1)问答出 48 位、前 3 字节为厂商标识、后 3 字节为接口标识得 2 分（答出长度得 1 分）；第(2)问答出学习源 MAC 地址与端口对应关系得 1 分，答出未知单播泛洪得 1 分；第(3)问答出学习 H2 的 MAC 地址并依据已有表项从 H1 端口转发得 1 分；第(4)问答出广播帧从除入端口外的其他端口泛洪得 1 分。意思相近即可。",
+      "explanation": "本题考查以太网 MAC 地址与交换机的地址学习、转发机制。交换机“学习”依据的是帧的源 MAC 地址和入端口，“转发”依据的是目的 MAC 地址查表结果；未知单播和广播帧都会泛洪，但已知单播帧只从对应端口转发。需要区分“源 MAC 地址用于学习、目的 MAC 地址用于转发”，以及 MAC 地址表项老化后未知单播会再次泛洪。",
+      "tags": [
+        "数据链路层",
+        "以太网",
+        "MAC 地址",
+        "交换机",
+        "MAC 地址表"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-06",
+      "topic": "浏览器调试与前端工程基础",
+      "prompt": "某前端项目上线前，测试人员反馈：在浏览器中打开页面时，图片没有显示，控制台有一条 404 报错，同时点击按钮没有任何反应。请回答：\n（1）开发者工具中哪个面板可以查看这个 404 请求及请求的 URL、状态码？应如何根据它定位图片不显示的原因？\n（2）要排查“点击按钮没有反应”的脚本问题，可以如何利用控制台和断点调试？请写出至少两种做法。\n（3）项目由多人协作开发，代码放在版本控制仓库中，为什么要先创建分支再修改，修改后由同伴评审再合并？\n（4）上线前通常会对 CSS、JavaScript 做压缩合并，这样做有什么好处？为什么还需要保留源码和构建配置？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）使用开发者工具的“网络”（Network）面板，可以查看该请求的 URL、状态码、请求方法以及响应信息。404 表示服务器找不到请求的资源，可据此检查图片路径和文件名是否写错、文件是否已部署到对应目录、路径大小写是否与服务器一致等，修正后重新加载验证。\n（2）可先看“控制台”（Console）面板中的报错信息及提示的行号，判断是否是脚本语法错误、变量未定义或文件未加载；也可以在“源代码/调试器”（Sources）中找到按钮点击事件的代码，设置断点后单步执行，观察变量值和执行流程；还可在关键位置使用 `console.log()` 输出中间结果，检查事件是否绑定成功、元素是否取到等。\n（3）先创建分支可以把修改与主分支隔离，避免未完成的改动影响他人；修改完成后由同伴评审，有助于发现遗漏和缺陷、统一代码风格；确认无误后再合并，主分支保持稳定，提交历史也更清晰、便于追溯。\n（4）压缩合并可以减少请求次数、减少传输体积，缩短页面加载时间；保留源码和构建配置便于后续阅读、调试和维护，也能在新的环境中重新生成构建产物，保证发布可重复、可追溯。压缩后的文件可读性差，不应直接在其上修改业务逻辑。\n评分要点：第(1)问答出网络面板及 404 的含义与排查思路得 2 分；第(2)问答出控制台看报错、断点单步调试、`console.log()` 等至少两种做法得 2 分；第(3)问答出分支隔离与同伴评审的作用得 1 分；第(4)问答出压缩合并的好处及保留源码/构建配置的原因得 1 分。意思相近即可。",
+      "explanation": "本题考查浏览器调试与前端工程基础。网络面板用于查看请求与响应，404 通常表示资源路径错误或文件未部署；控制台与断点调试是定位 JavaScript 逻辑问题的常用手段；多人协作中通过分支隔离修改、同伴评审后合并，可以降低风险；压缩合并与内容哈希、缓存策略配合，是上线前的常见工程化措施。",
+      "tags": [
+        "前端调试",
+        "网络面板",
+        "断点调试",
+        "前端工程",
+        "版本控制"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-soft-support-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-soft-support-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-soft-support-03",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-soft-support-04",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-soft-support-05",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-soft-support-06",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-soft-db-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-soft-web-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-net-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-soft-db-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-soft-web-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-net-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-soft-db-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-soft-web-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-net-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-soft-db-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-soft-web-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-net-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-soft-support-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-soft-support-14",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-soft-support-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-soft-db-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-net-basic-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-soft-web-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-soft-db-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-net-basic-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-soft-support-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①业务范围与实施边界：涉及哪些门店、岗位、业务流程，以及哪些内容不在本期范围；②环境与网络：服务器、数据库、终端、网络连通、端口与安全策略；③基础数据与历史数据：商品、门店、人员、权限、期初数据及迁移范围；④接口与外部系统：需要对接的收银、支付、打印、扫码等系统及责任分工；⑤实施计划、里程碑与双方人员分工；⑥培训计划、上线方案与切换时间窗口。（答出 4 项及以上得 4 分，每少 1 项扣 1 分）\n(2) 环境准备与系统部署→系统参数配置与基础数据初始化→历史数据迁移与校验→联调测试和用户验证→用户培训→上线切换与试运行。（答出 3 个及以上合理阶段得 3 分，每少 1 个扣 1 分）\n(3) 用户登录与权限是否正常；收银、下单、打印、扫码等关键业务能否走通；数据是否准确、有无重复或丢失；高频操作问题能否及时响应并记录；客户情绪与预期管理；异常问题的升级与闭环。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-soft-support-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 受影响范围和用户数；开始时间及前后变化；具体报错信息和请求地址；昨晚网络调整的时间、内容与操作人；其他系统或同一网络内其他应用是否正常；近期是否有版本发布、数据量突增或权限变更。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n(2) ①先确认应用、数据库和服务器资源是否正常，查看监控与日志；②检查网络连通性、DNS、负载均衡、防火墙策略和端口是否正常；③对比网络调整前后的配置、路由和访问路径；④检查应用连接池、慢查询、接口耗时和缓存状态；⑤若怀疑与调整有关，按预案回滚或切换，并验证业务恢复。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(3) 明确对接人和反馈节奏，及时告知当前判断与预计恢复时间；使用客户能理解的语言说明影响；未经客户同意不擅自改动生产环境，必要操作先确认备份与回滚；问题升级时同步已掌握的信息，事后提交故障说明与改进措施。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-soft-support-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 先确认数据用途、必要性和使用范围；核对合同、保密协议及客户数据管理制度对数据导出的要求；识别个人邮箱传递敏感数据的泄露风险；不立即导出，向客户项目负责人和本方主管报告，按审批流程决定是否支持；不以“客户口头要求”为由绕过合规与授权。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 只提供分析必需的最小字段；对姓名、手机号等敏感信息脱敏或去标识化；履行导出审批与授权，限定使用人和用途；在受控环境内处理，使用加密通道或受控共享方式传输，不用个人邮箱；设置文件访问权限和有效期，使用后及时删除；保留操作记录并明确接收方保管与销毁责任。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 用书面方式说明安全与合规风险，不简单拒绝；提出替代方案（脱敏明细、汇总数据或由实施方在受控环境内分析）；请客户方负责人确认并按流程审批；保留邮件、工单或审批记录，必要时由双方公司层面协调解决。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-soft-db-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）两张表分别对应关系模型中的两个关系；表中的一行称为元组（记录），一列称为属性（字段）。\n（2）departments 表的主键应选 `dept_id`；employees 表的主键应选 `emp_id`。\n（3）employees 表中的 `dept_id` 是外键，参照 departments 表的 `dept_id`（主键）。根据参照完整性，外键的取值只能为空（若业务允许），或等于被参照表中某个已存在的主键值；本题中每名员工都属于一个部门，因此该字段应取 departments 表中已存在的 dept_id，不能引用不存在的部门。\n（4）数据库通常会拒绝删除该部门记录（即限制删除），以保护参照完整性；也可以按事先定义的外键策略选择级联删除相关员工记录，或把相关员工记录的外键置空，具体取决于约束定义和业务规则，直接删除而不处理关联记录通常不被允许。\n评分要点：第(1)问答出关系、元组、属性得 2 分；第(2)问答对两个主键得 1 分；第(3)问答出外键、参照对象，并指出本题中 `dept_id` 不能为空、应取 departments 表中已存在的 `dept_id` 得 2 分；第(4)问答出默认拒绝删除或说明级联、置空等策略得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-net-basic-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) MAC 地址长度为 48 位（6 个字节）。前 3 个字节通常是由相关机构分配给厂商的组织唯一标识符，后 3 个字节由厂商分配给具体的网络接口；广播 MAC 地址为全 1，即 FF-FF-FF-FF-FF-FF。\n(2) 交换机从收到帧的端口上学习帧的源 MAC 地址，把“H1 的 MAC 地址—入端口”的对应关系写入 MAC 地址表，并记录时间戳。此时 MAC 地址表中没有 H2 的表项，交换机把该未知单播帧从除入端口以外的其他端口泛洪出去。\n(3) H2 收到帧后向 H1 回复，交换机从收到回复帧的端口学习 H2 的 MAC 地址对应的端口，同时查找目的 MAC 地址 H1，发现 MAC 地址表中已有 H1 的“MAC 地址—端口”映射，于是只把帧从 H1 所在端口转发出去，不再泛洪。\n(4) 广播帧的目的 MAC 地址是全 1，交换机会把它从除入端口以外的所有端口泛洪出去，广播帧不会被交换机当作普通已知单播帧只发往某一个端口。\n评分要点：第(1)问答出 48 位、前 3 字节为厂商标识、后 3 字节为接口标识得 2 分（答出长度得 1 分）；第(2)问答出学习源 MAC 地址与端口对应关系得 1 分，答出未知单播泛洪得 1 分；第(3)问答出学习 H2 的 MAC 地址并依据已有表项从 H1 端口转发得 1 分；第(4)问答出广播帧从除入端口外的其他端口泛洪得 1 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-soft-web-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）使用开发者工具的“网络”（Network）面板，可以查看该请求的 URL、状态码、请求方法以及响应信息。404 表示服务器找不到请求的资源，可据此检查图片路径和文件名是否写错、文件是否已部署到对应目录、路径大小写是否与服务器一致等，修正后重新加载验证。\n（2）可先看“控制台”（Console）面板中的报错信息及提示的行号，判断是否是脚本语法错误、变量未定义或文件未加载；也可以在“源代码/调试器”（Sources）中找到按钮点击事件的代码，设置断点后单步执行，观察变量值和执行流程；还可在关键位置使用 `console.log()` 输出中间结果，检查事件是否绑定成功、元素是否取到等。\n（3）先创建分支可以把修改与主分支隔离，避免未完成的改动影响他人；修改完成后由同伴评审，有助于发现遗漏和缺陷、统一代码风格；确认无误后再合并，主分支保持稳定，提交历史也更清晰、便于追溯。\n（4）压缩合并可以减少请求次数、减少传输体积，缩短页面加载时间；保留源码和构建配置便于后续阅读、调试和维护，也能在新的环境中重新生成构建产物，保证发布可重复、可追溯。压缩后的文件可读性差，不应直接在其上修改业务逻辑。\n评分要点：第(1)问答出网络面板及 404 的含义与排查思路得 2 分；第(2)问答出控制台看报错、断点单步调试、`console.log()` 等至少两种做法得 2 分；第(3)问答出分支隔离与同伴评审的作用得 1 分；第(4)问答出压缩合并的好处及保留源码/构建配置的原因得 1 分。意思相近即可。"
+    }
+  ]
+}

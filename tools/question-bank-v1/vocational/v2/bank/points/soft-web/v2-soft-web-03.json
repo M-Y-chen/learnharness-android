@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-web",
+  "courseTitle": "Web前端开发",
+  "pointId": "v2-soft-web-03",
+  "topic": "页面布局与响应式基础",
+  "chapterNo": 3,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-web-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "某导航栏容器设置了 `display: flex;`，未设置 `flex-direction`。其子项默认的排列方向是（　）。",
+      "options": [
+        {"id": "A", "text": "从上到下垂直排列"},
+        {"id": "B", "text": "从左到右水平排列（主轴为水平方向）"},
+        {"id": "C", "text": "从右下到左上沿对角线排列"},
+        {"id": "D", "text": "按子项在 HTML 中出现的顺序随机排列"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。`display: flex` 建立 Flex 容器后，`flex-direction` 的默认值为 `row`，即主轴为水平方向，子项从左到右依次排列。A 对应的是 `flex-direction: column`；C、D 都不是 Flex 布局的默认排列方式。",
+      "tags": ["CSS", "Flex", "flex-direction", "页面布局"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某容器设置 `display: flex; justify-content: space-between;`，内部有 3 个宽度合计小于容器宽度的子项。关于排列效果，下列说法正确的是（　）。",
+      "options": [
+        {"id": "A", "text": "3 个子项排在主轴上，第一项靠容器起始端、最后一项靠结束端，相邻子项之间平均分配剩余空间。"},
+        {"id": "B", "text": "3 个子项均匀分布，每个子项左右两侧的间隔都相等。"},
+        {"id": "C", "text": "3 个子项靠容器起始端依次排列，剩余空间留在末尾。"},
+        {"id": "D", "text": "3 个子项作为一个整体在主轴方向居中，彼此紧挨。"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。`justify-content: space-between` 会让第一个子项贴近主轴起始端、最后一个子项贴近结束端，剩余空间平均分配给相邻子项之间的间隙。B 描述的是 `space-around`（每个子项两侧间隔相等，两端间隔为中间的一半）；C 描述的是 `flex-start`；D 描述的是 `center`。",
+      "tags": ["CSS", "Flex", "justify-content", "主轴对齐"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某网页包含顶部导航栏和下方内容区，希望在手机（视口宽度不大于 768px）上导航项竖向排列，在电脑上横向排列。请回答：\n（1）写出使用 Flex 让导航项在电脑上横向排列的关键 CSS 代码（导航容器类名为 `nav`）。\n（2）说明 `@media` 媒体查询在响应式设计中的作用，并写出一个针对 `max-width: 768px` 的媒体查询结构，使导航项在手机上竖向排列。\n（3）在手机上希望内容区（类名为 `content`）左右各留 12px 内边距，在电脑上左右各留 24px，应如何用媒体查询实现？\n（4）响应式布局中为什么通常还要在 HTML 的 `<head>` 中加入 `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">`？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`.nav { display: flex; flex-direction: row; }`（`flex-direction: row` 是默认值，也可省略；需要时可用 `gap` 设置子项间距）。\n（2）媒体查询可以根据视口宽度等条件应用不同的 CSS 规则，使同一页面适配不同尺寸的设备。示例：`@media (max-width: 768px) { .nav { flex-direction: column; } }`，当视口宽度不大于 768px 时，导航子项改为竖向排列。\n（3）默认样式写 `.content { padding: 0 24px; }`，再在媒体查询中覆盖：`@media (max-width: 768px) { .content { padding: 0 12px; } }`。媒体查询中的规则在条件满足时生效，通常会覆盖前面的同名规则（在优先级相同且书写在后的情况下）。\n（4）这行 `viewport` 元信息告诉移动设备浏览器：布局视口宽度等于设备宽度（`width=device-width`），初始缩放比例为 1.0。这样页面不会被按桌面宽度渲染后整体缩小，媒体查询和响应式布局才能按预期生效，文字和控件也更易读、易操作。\n评分要点：第(1)问写出 `display: flex` 并正确设置横向排列得 1 分；第(2)问答出媒体查询的作用并写出语法正确的 `@media (max-width: 768px)` 结构得 2 分；第(3)问写出两套 `padding` 规则并用媒体查询切换得 1 分；第(4)问答出视口宽度等于设备宽度、初始缩放为 1.0 及作用得 2 分。意思相近即可。",
+      "explanation": "本题考查 Flex 布局与响应式设计基础。Flex 容器通过 `display: flex` 开启，默认主轴为水平方向；`@media` 媒体查询根据视口条件切换样式；`viewport` 元信息让移动设备的布局视口与设备宽度一致，是移动端响应式页面的常见前提。常见错误是漏写 `viewport` 元信息导致手机按桌面宽度缩放、媒体查询断点不生效，或媒体查询中的覆盖规则书写位置不当。",
+      "tags": ["CSS", "Flex", "媒体查询", "响应式", "viewport"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-web-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于页面布局与响应式设计，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "在 Flex 布局中，`flex: 1` 会让子项固定为 100px 宽，不会随容器宽度变化。"},
+        {"id": "B", "text": "`flex-wrap: wrap;` 允许 Flex 子项在主轴空间不足时换行，而默认值 `nowrap` 会尽量把子项挤在一行。"},
+        {"id": "C", "text": "使用相对单位（如 `%`、`rem`）或媒体查询，可以让页面在不同宽度的屏幕上调整布局；媒体查询依据视口宽度等条件应用不同样式。"},
+        {"id": "D", "text": "响应式设计只依靠设置固定的像素宽度即可实现，不需要考虑视口宽度。"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：`flex-wrap` 默认值为 `nowrap`，设置 `wrap` 后子项空间不足时会换到下一行。C 正确：相对单位能随参考尺寸变化，媒体查询能针对不同视口应用不同样式，二者都是响应式设计的常用手段。A 错误：`flex: 1` 是 `flex-grow: 1`、`flex-shrink: 1`、`flex-basis: 0%` 的简写，子项会按比例分配剩余空间，并不是固定 100px。D 错误：只使用固定像素宽度难以适配不同屏幕，响应式设计需要结合视口、相对单位和媒体查询等手段。",
+      "tags": ["CSS", "Flex", "响应式", "媒体查询", "相对单位"],
+      "source": "原创"
+    }
+  ]
+}

@@ -1,0 +1,3877 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "jobs-v1",
+  "stageId": "vocational",
+  "packVersion": "jobs-pack-1.0",
+  "packId": "job-auto-service",
+  "generatedAt": "2027-01-01",
+  "job": {
+    "id": "job-auto-service",
+    "title": "汽车售后服务顾问",
+    "familyId": "fam-manufacturing",
+    "familyTitle": "机械与汽车制造",
+    "directionId": "auto",
+    "directionTitle": "汽车检测与维修技术",
+    "description": "负责客户接待、维修需求确认、报价交车和售后跟踪，协调维修进度。",
+    "aliases": [
+      "服务顾问",
+      "售后顾问",
+      "维修接待"
+    ],
+    "skills": [
+      "汽车基础知识",
+      "服务流程",
+      "客户沟通",
+      "工单/报价",
+      "投诉处理"
+    ],
+    "certificates": [
+      "汽车维修/服务顾问相关证书（如有）"
+    ],
+    "careerPath": "服务助理 → 售后服务顾问 → 服务经理"
+  },
+  "summary": {
+    "jobSpecificCount": 24,
+    "mappedCourseCount": 72,
+    "corePackCount": 96,
+    "mockPaperCount": 2,
+    "mappedCourses": [
+      "auto-structure",
+      "auto-elec",
+      "auto-diag"
+    ],
+    "questionTypes": {
+      "single": 48,
+      "multi": 24,
+      "short": 24
+    },
+    "difficulty": {
+      "basic": 24,
+      "standard": 72
+    },
+    "mockPaperIds": [
+      "mock-auto-service-a",
+      "mock-auto-service-b"
+    ]
+  },
+  "jobSpecific": {
+    "questionCount": 24,
+    "questionIds": [
+      "qb-job-auto-service-01",
+      "qb-job-auto-service-02",
+      "qb-job-auto-service-03",
+      "qb-job-auto-service-04",
+      "qb-job-auto-service-05",
+      "qb-job-auto-service-06",
+      "qb-job-auto-service-07",
+      "qb-job-auto-service-08",
+      "qb-job-auto-service-09",
+      "qb-job-auto-service-10",
+      "qb-job-auto-service-11",
+      "qb-job-auto-service-12",
+      "qb-job-auto-service-13",
+      "qb-job-auto-service-14",
+      "qb-job-auto-service-15",
+      "qb-job-auto-service-16",
+      "qb-job-auto-service-17",
+      "qb-job-auto-service-18",
+      "qb-job-auto-service-19",
+      "qb-job-auto-service-20",
+      "qb-job-auto-service-21",
+      "qb-job-auto-service-22",
+      "qb-job-auto-service-23",
+      "qb-job-auto-service-24"
+    ],
+    "sourceFile": "jobs/bank/points/job-auto-service.json"
+  },
+  "mappedCourses": [
+    {
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-auto-structure-01",
+        "v2-auto-structure-02",
+        "v2-auto-structure-03",
+        "v2-auto-structure-04",
+        "v2-auto-structure-05",
+        "v2-auto-structure-06"
+      ],
+      "questionIds": [
+        "qb-v2-auto-structure-01-01",
+        "qb-v2-auto-structure-01-02",
+        "qb-v2-auto-structure-01-03",
+        "qb-v2-auto-structure-01-04",
+        "qb-v2-auto-structure-02-01",
+        "qb-v2-auto-structure-02-02",
+        "qb-v2-auto-structure-02-03",
+        "qb-v2-auto-structure-02-04",
+        "qb-v2-auto-structure-03-01",
+        "qb-v2-auto-structure-03-02",
+        "qb-v2-auto-structure-03-03",
+        "qb-v2-auto-structure-03-04",
+        "qb-v2-auto-structure-04-01",
+        "qb-v2-auto-structure-04-02",
+        "qb-v2-auto-structure-04-03",
+        "qb-v2-auto-structure-04-04",
+        "qb-v2-auto-structure-05-01",
+        "qb-v2-auto-structure-05-02",
+        "qb-v2-auto-structure-05-03",
+        "qb-v2-auto-structure-05-04",
+        "qb-v2-auto-structure-06-01",
+        "qb-v2-auto-structure-06-02",
+        "qb-v2-auto-structure-06-03",
+        "qb-v2-auto-structure-06-04"
+      ]
+    },
+    {
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-auto-elec-01",
+        "v2-auto-elec-02",
+        "v2-auto-elec-03",
+        "v2-auto-elec-04",
+        "v2-auto-elec-05",
+        "v2-auto-elec-06"
+      ],
+      "questionIds": [
+        "qb-v2-auto-elec-01-01",
+        "qb-v2-auto-elec-01-02",
+        "qb-v2-auto-elec-01-03",
+        "qb-v2-auto-elec-01-04",
+        "qb-v2-auto-elec-02-01",
+        "qb-v2-auto-elec-02-02",
+        "qb-v2-auto-elec-02-03",
+        "qb-v2-auto-elec-02-04",
+        "qb-v2-auto-elec-03-01",
+        "qb-v2-auto-elec-03-02",
+        "qb-v2-auto-elec-03-03",
+        "qb-v2-auto-elec-03-04",
+        "qb-v2-auto-elec-04-01",
+        "qb-v2-auto-elec-04-02",
+        "qb-v2-auto-elec-04-03",
+        "qb-v2-auto-elec-04-04",
+        "qb-v2-auto-elec-05-01",
+        "qb-v2-auto-elec-05-02",
+        "qb-v2-auto-elec-05-03",
+        "qb-v2-auto-elec-05-04",
+        "qb-v2-auto-elec-06-01",
+        "qb-v2-auto-elec-06-02",
+        "qb-v2-auto-elec-06-03",
+        "qb-v2-auto-elec-06-04"
+      ]
+    },
+    {
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "directionId": "auto",
+      "directionTitle": "汽车检测与维修技术",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-auto-diag-01",
+        "v2-auto-diag-02",
+        "v2-auto-diag-03",
+        "v2-auto-diag-04",
+        "v2-auto-diag-05",
+        "v2-auto-diag-06"
+      ],
+      "questionIds": [
+        "qb-v2-auto-diag-01-01",
+        "qb-v2-auto-diag-01-02",
+        "qb-v2-auto-diag-01-03",
+        "qb-v2-auto-diag-01-04",
+        "qb-v2-auto-diag-02-01",
+        "qb-v2-auto-diag-02-02",
+        "qb-v2-auto-diag-02-03",
+        "qb-v2-auto-diag-02-04",
+        "qb-v2-auto-diag-03-01",
+        "qb-v2-auto-diag-03-02",
+        "qb-v2-auto-diag-03-03",
+        "qb-v2-auto-diag-03-04",
+        "qb-v2-auto-diag-04-01",
+        "qb-v2-auto-diag-04-02",
+        "qb-v2-auto-diag-04-03",
+        "qb-v2-auto-diag-04-04",
+        "qb-v2-auto-diag-05-01",
+        "qb-v2-auto-diag-05-02",
+        "qb-v2-auto-diag-05-03",
+        "qb-v2-auto-diag-05-04",
+        "qb-v2-auto-diag-06-01",
+        "qb-v2-auto-diag-06-02",
+        "qb-v2-auto-diag-06-03",
+        "qb-v2-auto-diag-06-04"
+      ]
+    }
+  ],
+  "mockPapers": [
+    {
+      "paperId": "mock-auto-service-a",
+      "title": "汽车售后服务顾问岗位笔试模拟卷（A卷）",
+      "variant": "A",
+      "questionCount": 40,
+      "totalScore": 100,
+      "durationMinutes": 90,
+      "file": "jobs/mock-papers/mock-auto-service-a.json"
+    },
+    {
+      "paperId": "mock-auto-service-b",
+      "title": "汽车售后服务顾问岗位笔试模拟卷（B卷）",
+      "variant": "B",
+      "questionCount": 40,
+      "totalScore": 100,
+      "durationMinutes": 90,
+      "file": "jobs/mock-papers/mock-auto-service-b.json"
+    }
+  ],
+  "questions": [
+    {
+      "id": "qb-job-auto-service-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "客户驾车到店维修保养，汽车售后服务顾问接待时首先应做到（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主动迎接并问候客户，确认客户来意和预约信息，了解车辆及客户需求"
+        },
+        {
+          "id": "B",
+          "text": "先让客户到财务处交费，再安排维修"
+        },
+        {
+          "id": "C",
+          "text": "直接让客户把车交给技师，自己先去处理其他事务"
+        },
+        {
+          "id": "D",
+          "text": "不询问客户需求，按固定项目直接开工"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。服务顾问接待客户时应主动迎接、问候，确认来意和预约信息，了解车辆状况与客户需求，这是建立信任和准确受理工单的起点。B 未了解需求先收费，容易让客户产生抵触；C 把客户直接交给技师而缺少接待和记录，需求容易遗漏；D 不询问需求就按固定项目开工，可能漏修或增修，侵犯客户知情权。",
+      "tags": [
+        "汽车售后服务顾问",
+        "客户接待"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-02",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "服务顾问在接待客户描述车辆故障时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户描述时多次打断，直接告诉客户可能是哪里坏了"
+        },
+        {
+          "id": "B",
+          "text": "认真倾听并复述确认，记录故障出现的条件、时间和频率，必要时陪同客户路试或请技师检查"
+        },
+        {
+          "id": "C",
+          "text": "只记录客户说的第一句话，细节不必记录"
+        },
+        {
+          "id": "D",
+          "text": "凭自己的经验直接判断故障原因，不必转告技师"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。倾听并复述确认、记录故障出现的条件、时间和频率，必要时路试或请技师检查，有助于准确理解客户诉求并形成完整工单。A 打断客户并主观判断，容易遗漏关键信息；C 只记一句会丢失故障细节，影响技师判断；D 服务顾问不应凭经验替代检查，更不能把判断结果不告知技师。",
+      "tags": [
+        "汽车售后服务顾问",
+        "需求确认"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-03",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "服务顾问为客户开具维修工单时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只填写客户姓名和电话，车辆信息可由车间补填"
+        },
+        {
+          "id": "B",
+          "text": "故障描述按自己的理解简化，不必记录客户原话"
+        },
+        {
+          "id": "C",
+          "text": "完整记录客户和车辆信息、故障描述、检查与维修项目、预估费用和交车时间，并向客户说明确认"
+        },
+        {
+          "id": "D",
+          "text": "预估费用和交车时间先不写，以免后续变动"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。工单应完整记录客户和车辆信息、故障描述、检查与维修项目、预估费用和交车时间，并向客户说明确认，作为后续施工、结算和追溯的依据。A 车辆信息缺失会影响配件准备和维修记录；B 按自己理解简化可能偏离客户本意；D 预估费用和交车时间不写，客户无法形成合理预期，容易引发后续纠纷。",
+      "tags": [
+        "汽车售后服务顾问",
+        "维修工单"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-04",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "客户询问本次维修的费用，服务顾问下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉客户一个大概总价，不说明项目构成"
+        },
+        {
+          "id": "B",
+          "text": "先按最低价格报价，维修中再逐步增加项目"
+        },
+        {
+          "id": "C",
+          "text": "客户不问就不主动说明费用"
+        },
+        {
+          "id": "D",
+          "text": "逐项说明维修项目、配件费和工时费，告知预估总价及可能变动的情况，经客户同意后再施工"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。报价应逐项说明维修项目、配件费和工时费，告知预估总价和可能变动的情况，经客户同意后再施工，保障客户知情权和选择权。A 只报总价不说明构成，客户难以判断费用是否合理；B 先低价诱导后加价，属于不诚信报价；C 不主动说明费用，容易在结算时产生争议。",
+      "tags": [
+        "汽车售后服务顾问",
+        "报价说明"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-05",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "服务顾问接车时对车辆进行检查，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "与客户共同检查车辆外观、内饰、随车物品和原有损伤，记录在接车单上并请客户确认"
+        },
+        {
+          "id": "B",
+          "text": "只记录行驶里程，不检查外观"
+        },
+        {
+          "id": "C",
+          "text": "客户赶时间时可省略车辆检查"
+        },
+        {
+          "id": "D",
+          "text": "发现车辆原有损伤时，为避免客户介意可以不记录"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。接车时应与客户共同检查外观、内饰、随车物品和原有损伤，如实记录并请客户确认，以避免交车时对车辆状态产生争议。B 只记里程无法反映车辆原有状态；C 赶时间省略检查，事后难以界定责任；D 原有损伤不记录，交车时容易被误认为维修造成，引发纠纷。",
+      "tags": [
+        "汽车售后服务顾问",
+        "接车检查"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-06",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "车辆维修完成，服务顾问准备向客户交车，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "把钥匙交给客户后即可，不需说明维修内容"
+        },
+        {
+          "id": "B",
+          "text": "核对工单项目和结算费用，向客户说明维修内容、更换配件、注意事项和后续建议，陪同验车后办理交车手续"
+        },
+        {
+          "id": "C",
+          "text": "让客户自己看工单，有问题再联系"
+        },
+        {
+          "id": "D",
+          "text": "为节省时间，不做车辆清洁和验车直接交车"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。交车时应核对工单项目和费用，向客户说明维修内容、更换配件、注意事项及后续建议，陪同验车并办理手续，让客户清楚车辆状态和后续使用要求。A 不说明维修内容，客户无法了解维修结果；C 让客户自行看工单，缺少解释和确认；D 省略清洁和验车，可能遗漏维修质量问题，交车后难以界定。",
+      "tags": [
+        "汽车售后服务顾问",
+        "交车服务"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-07",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "维修进行中，客户来电询问车辆进度，服务顾问应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "告诉客户“不知道，正在修”后挂断"
+        },
+        {
+          "id": "B",
+          "text": "让客户不要催，修好了自然会通知"
+        },
+        {
+          "id": "C",
+          "text": "查询工单和车间实际进度，向客户说明当前状态、预计完成时间和可能的变化，如遇延误提前沟通并协调"
+        },
+        {
+          "id": "D",
+          "text": "无论实际情况如何都承诺马上交车"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户询问进度时，应查询工单和车间实际进度，如实说明当前状态、预计完成时间和可能的变化，遇到延误要提前沟通并协调，让客户有合理预期。A 生硬回复会让客户感到被敷衍；B 让客户不要催，缺少对客户关切的理解；D 不顾实际承诺马上交车，一旦无法兑现会严重损害信任。",
+      "tags": [
+        "汽车售后服务顾问",
+        "进度协调"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-08",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "技师检查后告知服务顾问，车辆需要增加维修项目，费用将超出原预估。服务顾问应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先安排施工，交车时再告诉客户"
+        },
+        {
+          "id": "B",
+          "text": "只告知客户总价增加，不说明增加的项目"
+        },
+        {
+          "id": "C",
+          "text": "为控制费用，自行取消新增项目且不告知客户"
+        },
+        {
+          "id": "D",
+          "text": "向客户说明新增项目的必要性、费用和工期变化，提供可选方案，经客户同意并更新工单后再安排施工"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。出现增项时，服务顾问应先向客户说明新增项目的必要性、费用和工期变化，提供可选方案，取得客户同意并更新工单后再施工。A 先施工后告知，侵犯客户知情权和选择权，结算时极易产生纠纷；B 只报总价不说明项目，客户无法判断增项是否必要；C 自行取消新增项目且不告知，可能留下安全隐患，也让客户无法了解车辆真实状况。",
+      "tags": [
+        "汽车售后服务顾问",
+        "增项管理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-09",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "客户投诉上次维修后故障仍未解决，到店时情绪比较激动。服务顾问下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先安抚情绪、耐心倾听并记录诉求，表达重视，核对维修记录和故障情况，安排复检并说明处理流程和时限"
+        },
+        {
+          "id": "B",
+          "text": "与客户争辩，说明不是自己的责任"
+        },
+        {
+          "id": "C",
+          "text": "直接让客户去找厂家投诉"
+        },
+        {
+          "id": "D",
+          "text": "承诺一定免费修好，但不确定时间和方案"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。处理投诉应先安抚情绪、耐心倾听并记录诉求，核对维修记录和故障情况，安排复检并说明处理流程和时限，让客户感到被重视且知道后续如何解决。B 争辩和推责会激化矛盾；C 把客户推给厂家，既不负责任也容易升级投诉；D 未经核实就承诺免费修好，缺少方案和时限，后续难以兑现。",
+      "tags": [
+        "汽车售后服务顾问",
+        "投诉接待"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-10",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "客户致电咨询某次保养的大致费用，服务顾问下列回复最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接报出最低价，先把客户约到店再说"
+        },
+        {
+          "id": "B",
+          "text": "说明保养费用与车型、里程、车况和所选项目有关，请客户提供车辆信息或到店检查后给出明细报价，并提示可能的增项及确认方式"
+        },
+        {
+          "id": "C",
+          "text": "告诉客户“到店再说”，电话里不提供任何信息"
+        },
+        {
+          "id": "D",
+          "text": "按上次其他车辆的保养价格报给客户"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。电话咨询费用时，应说明费用与车型、里程、车况和项目有关，请客户提供车辆信息或到店检查后给出明细报价，并提示可能的增项及确认方式，既专业又避免误导。A 用最低价吸引到店，后续容易因费用增加引发不满；C 完全不提供信息，客户体验差；D 拿其他车辆的保养价格套用，车型和项目不同会导致报价失准。",
+      "tags": [
+        "汽车售后服务顾问",
+        "电话咨询"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-11",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "客户取车时发现车内物品摆放位置与接车时不同，且脚垫上有污渍，向服务顾问反映。服务顾问应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "告诉客户可能是客户自己弄脏的，与店里无关"
+        },
+        {
+          "id": "B",
+          "text": "让客户直接找洗车人员理论"
+        },
+        {
+          "id": "C",
+          "text": "核对交车记录，向客户致歉并核实情况，安排清洁和物品查找，说明处理结果，必要时按流程上报"
+        },
+        {
+          "id": "D",
+          "text": "先让客户签字接车，再处理问题"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户对车辆清洁和物品摆放提出异议时，应核对交车记录，先致歉并核实情况，安排清洁和物品查找，说明处理结果，必要时上报处理。A 无依据地推给客户，容易激化矛盾；B 让客户自行找洗车人员，是把内部问题推给客户；D 让客户先签字再处理，容易被视为推卸责任，也损害客户信任。",
+      "tags": [
+        "汽车售后服务顾问",
+        "交车异议"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-12",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "维修高峰期工位紧张，客户到店后预计等待时间较长。服务顾问应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "不告知客户，让其一直等待"
+        },
+        {
+          "id": "B",
+          "text": "告诉客户“很快就轮到”，不作具体说明"
+        },
+        {
+          "id": "C",
+          "text": "让客户自己决定等不等，不提供其他帮助"
+        },
+        {
+          "id": "D",
+          "text": "如实告知预计等待时间和原因，说明可选的预约改期、先做快速检查或到休息区等候等安排，记录客户选择并跟进"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。工位紧张时应如实告知预计等待时间和原因，提供预约改期、先做快速检查或到休息区等候等可选安排，记录客户选择并跟进，体现尊重与主动服务。A 不告知会让客户在不确定中等待，容易产生不满；B 模糊承诺“很快就轮到”一旦落空会失去信任；C 完全让客户自行决定而不提供帮助，服务意识不足。",
+      "tags": [
+        "汽车售后服务顾问",
+        "等待管理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-13",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "服务顾问在接车和需求确认阶段，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核对客户和车辆信息，询问故障现象、出现条件和近期维修历史"
+        },
+        {
+          "id": "B",
+          "text": "为节省时间，可以先拆检再补写接车单，不请客户确认车辆外观"
+        },
+        {
+          "id": "C",
+          "text": "客户描述的故障不必记录，凭印象转述给技师即可"
+        },
+        {
+          "id": "D",
+          "text": "对制动异常等可能影响安全的故障，优先安排检查并向客户说明风险"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。接车和需求确认时应核对客户与车辆信息，详细询问故障现象、出现条件和维修历史；对制动异常等可能影响安全的故障应优先安排检查并说明风险。B 先拆检再补单、不让客户确认车辆外观，容易造成车况争议；C 凭印象转述会丢失或曲解客户描述，影响技师诊断。",
+      "tags": [
+        "汽车售后服务顾问",
+        "接车与需求确认"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-14",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "某车维修中需要向客户报价并可能产生增项，服务顾问下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "可以先维修，之后再向客户报价，客户不接受再协商"
+        },
+        {
+          "id": "B",
+          "text": "为促成客户维修，可以先报低价，再逐步增加费用"
+        },
+        {
+          "id": "C",
+          "text": "报价应项目清楚、费用透明，说明工时费和配件费的构成"
+        },
+        {
+          "id": "D",
+          "text": "增加维修项目应先与客户沟通必要性、费用和工期影响，并取得客户同意"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。报价应项目清楚、费用透明，说明工时费和配件费构成；增项应先沟通必要性、费用和工期影响并取得客户同意。A 先维修后报价，客户未在施工前确认，容易引发费用纠纷；B 先低价后加价属于诱导消费和不诚信报价，违背服务规范。",
+      "tags": [
+        "汽车售后服务顾问",
+        "报价与增项"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-15",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "服务顾问在管理维修工单时，应做到（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "工单信息真实完整，故障描述、检查结论、维修项目和费用可追溯"
+        },
+        {
+          "id": "B",
+          "text": "增项、减项、改期等变更及时记录并告知客户确认"
+        },
+        {
+          "id": "C",
+          "text": "客户口头同意即可，变更不需要记录在工单上"
+        },
+        {
+          "id": "D",
+          "text": "工单完成后可按需要随意涂改或销毁"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。工单应真实完整，故障描述、检查结论、维修项目和费用可追溯；增项、减项、改期等变更应及时记录并告知客户确认。C 口头同意不记录，事后难以核实，也容易引发争议；D 随意涂改或销毁工单会破坏记录的真实性和可追溯性，不符合档案管理要求。",
+      "tags": [
+        "汽车售后服务顾问",
+        "工单管理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-16",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "客户投诉维修后故障复发，服务顾问处理时应（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "耐心倾听、记录客户诉求，表达重视，不在客户面前推诿或与技师争执"
+        },
+        {
+          "id": "B",
+          "text": "先判定是客户使用不当，要求客户自行承担全部费用"
+        },
+        {
+          "id": "C",
+          "text": "调取工单和维修记录，安排技师复检，必要时请技术负责人参与，向客户说明处理方案和时限"
+        },
+        {
+          "id": "D",
+          "text": "按约定跟踪处理结果并及时回访，记录投诉及处理过程"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。处理故障复发投诉应耐心倾听记录、表达重视，调取工单和维修记录安排复检，必要时请技术负责人参与，说明处理方案和时限，并按约定跟踪回访、记录处理过程。B 未经检查就认定客户使用不当并要求其承担全部费用，既缺乏依据，也会进一步激化矛盾。",
+      "tags": [
+        "汽车售后服务顾问",
+        "投诉处理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-17",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "车辆维修完成后的交车与跟踪服务，正确的做法有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "交车时只需交付钥匙，不必说明维修内容和注意事项"
+        },
+        {
+          "id": "B",
+          "text": "交车前核对维修项目、费用结算和车辆状态，陪同客户验车并说明更换配件和注意事项"
+        },
+        {
+          "id": "C",
+          "text": "按约定时间回访客户，了解车辆使用情况，记录反馈并处理遗留问题"
+        },
+        {
+          "id": "D",
+          "text": "只要客户没有主动联系，就不需要安排回访"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。交车前应核对维修项目、结算费用和车辆状态，陪同客户验车并说明更换配件和注意事项；交车后应按约定回访，了解使用情况并处理反馈。A 只交钥匙不说明维修内容和注意事项，客户难以正确使用车辆，也不符合服务规范；D 客户不主动联系就不回访，会失去发现问题和维护客户关系的机会，售后跟踪应主动开展。",
+      "tags": [
+        "汽车售后服务顾问",
+        "交车与回访"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-18",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "面对对维修费用有异议的客户，服务顾问的恰当做法有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "以“店里规定”为由拒绝解释"
+        },
+        {
+          "id": "B",
+          "text": "出示工单和报价记录，逐项解释工时费、配件费和优惠的构成，耐心回答客户疑问"
+        },
+        {
+          "id": "C",
+          "text": "核对是否存在重复收费或计算错误，确有差错及时更正并致歉"
+        },
+        {
+          "id": "D",
+          "text": "对超出自身权限的减免，按流程上报处理，不擅自承诺或与客户发生冲突"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。客户对费用有异议时，应出示工单和报价记录，逐项解释费用构成；核对是否存在重复收费或计算错误，有错即改并致歉；超出权限的减免按流程上报，不擅自承诺或与客户冲突。A 以“店里规定”拒绝解释，没有回应客户关切，容易使异议升级，也不符合透明服务要求。",
+      "tags": [
+        "汽车售后服务顾问",
+        "费用异议"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-19",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请按先后顺序写出汽车售后服务顾问从客户到店到售后跟踪的五个主要服务环节，并简要说明每个环节的关键动作。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 预约与接待准备：确认预约信息，准备工单和接待区域；车辆到店后主动迎接、问询来意并核对客户和车辆信息。\n(2) 接车与需求确认：与客户共同检查车辆外观、内饰和随车物品并记录，倾听并复述客户的故障或保养需求，安排技师检查。\n(3) 检查诊断与报价确认：跟踪技师检查结果，向客户逐项说明维修项目、配件费、工时费、预估总价和交车时间；有增项时先说明并取得客户同意，完善工单。\n(4) 维修进度协调与交车：跟踪维修进度并及时向客户反馈，出现延期或缺件时主动沟通并提供解决方案；交车前核对项目和费用，陪同验车、说明维修内容和注意事项后办理交车。\n(5) 售后回访与跟踪：按约定回访，了解车辆使用情况，记录客户意见和问题，安排处理并跟踪关闭，提醒下次保养和后续服务。\n评分要点：第(1)至(5)环节每答对一个得 2 分，共 10 分；环节名称相近、顺序合理且关键动作正确即可得分，只写环节名称无说明的酌情扣分。意思相近即可。",
+      "explanation": "本题考查售后服务顾问的完整服务流程。合理顺序是“接待—接车需求确认—检查报价确认—进度协调与交车—回访跟踪”，贯穿其中的是如实告知、客户确认和闭环跟进。常见失分是漏掉报价确认或回访跟踪，或把服务顾问的职责写成技师的具体维修操作。",
+      "tags": [
+        "汽车售后服务顾问",
+        "服务流程"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-20",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "客户反映车辆维修后异响仍然存在，认为维修无效，要求退款，到店时情绪激动。请写出服务顾问的处置步骤与沟通要点（至少五点，每点 2 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 稳定情绪：主动迎接并请客户到单独区域沟通，先倾听、不打断、不与客户争辩，表达对客户困扰的理解。\n(2) 记录诉求：详细记录异响出现的情况、客户期望（如复检、返修或退款等）和联系方式，并向客户复述确认。\n(3) 核对事实：调取工单和维修记录，安排技师或技术负责人复检，确认问题是否仍存在、原因及与上次维修的关联，必要时留存检测记录。\n(4) 说明方案：向客户如实说明复检结果、拟采取的处理方案、责任判定流程与时限；涉及退款或费用减免的，按店内权限和流程上报，不擅自承诺，也不推诿。\n(5) 跟进与记录：按约定时限推进复检、返修或费用处理，及时向客户反馈结果，完整记录投诉及处理过程，处理结束后回访确认。\n评分要点：每点 2 分，共 10 分；答出五点且体现安抚倾听、核实事实、按权限处理和闭环跟进即可得分。意思相近即可。",
+      "explanation": "本题考查故障复发类投诉的处置。客户要求退款时，服务顾问不能当场简单拒绝或随意承诺，而应先安抚、记录诉求，再组织复检核实原因，按权限和流程提出处理方案，并做好跟进记录。常见错误是与客户争辩、直接答应退款、把责任推给技师，或只口头安抚而不安排复检。",
+      "tags": [
+        "汽车售后服务顾问",
+        "投诉处置"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-21",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "客户要求服务顾问把未实际完成的维修项目写成已完成，以便向单位报销；还提出把本次保养日期提前，以符合其车辆保养要求。请回答：\n(1) 服务顾问应如何处置？请写出至少三点（6 分）；\n(2) 应如何与客户沟通？请写出至少两点（4 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 处置：① 拒绝按客户要求虚增维修项目、虚开票据或提前保养日期，如实记录实际完成的项目、费用和日期；② 向客户说明虚假记录和票据的后果及诚信要求，不因业务压力违规操作；③ 按流程向服务主管报告，并在合规前提下提供替代方案，如按实际项目出具明细清单或说明，供客户与单位正常沟通。\n(2) 沟通：① 态度诚恳、语气平和，先理解客户需求，再解释相关制度和风险，不与客户发生冲突；② 明确告知哪些可以做、哪些不能做，保持专业和耐心；如客户坚持不合理要求，按流程上报并做好记录。\n评分要点：第(1)问每点 2 分，最多 6 分；第(2)问每点 2 分，最多 4 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查服务顾问的合规底线。维修项目、票据和保养日期必须真实，服务顾问应拒绝虚增项目和提前日期，说明后果并按流程上报，同时以合规方式提供真实明细等替代方案。常见错误是为了成单或怕得罪客户而配合造假，或只生硬拒绝而不解释、不上报。",
+      "tags": [
+        "汽车售后服务顾问",
+        "合规与诚信"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-22",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "客户预约上午到店更换某配件，但配件因物流原因未按时送达，客户已在休息区等待。请写出服务顾问的处理步骤与沟通要点（至少五点，每点 2 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 立即核实：向配件部门确认缺件原因、预计到货时间和可否调货，同步了解车辆当前状态及是否已完成其他项目。\n(2) 主动致歉与说明：第一时间向客户致歉，如实说明配件未到货的原因和预计时间，不隐瞒、不推诿。\n(3) 提供方案：根据到货时间提供可行选择，如等待并安排休息、先做其他项目、改约时间、调货或经客户同意采用其他合规方案。\n(4) 协调与确认：与车间、配件部门协调优先级，按客户选择更新工单或预约记录，明确新的时间安排并请客户确认。\n(5) 跟进与关怀：配件到货后主动通知客户并优先安排，记录延误情况；确需关怀或补偿的按店内权限和流程处理，事后回访。\n评分要点：每点 2 分，共 10 分；答出五点且体现主动告知、可行方案、客户确认和后续跟进即可得分。意思相近即可。",
+      "explanation": "本题考查配件延误类异常的服务处置。客户已到店等待时，服务顾问应第一时间核实并主动说明，不能等客户追问；随后提供可选方案、协调资源、更新记录并持续跟进。常见失分是只说“配件没到，请等”，没有预计时间、替代方案和后续安排，导致客户长时间无所适从。",
+      "tags": [
+        "汽车售后服务顾问",
+        "配件延误处置"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-23",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某车维修结算单显示：工时费按 2.5 工时计，工时单价 120 元/工时；配件费 760 元。客户为预约客户，工时费可享 9 折优惠；客户另持有一张 100 元代金券，可在折后总费用中抵扣，不找零。请计算并写出过程：\n(1) 折前工时费（2 分）；\n(2) 折后工时费（2 分）；\n(3) 折后总费用（3 分）；\n(4) 使用代金券后客户实付金额（3 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 折前工时费：2.5 × 120 = 300（元）。\n(2) 折后工时费：300 × 0.9 = 270（元）。\n(3) 折后总费用：270 + 760 = 1030（元）。\n(4) 使用代金券后实付：1030 - 100 = 930（元）。\n评分要点：第(1)问 2 分；第(2)问 2 分；第(3)问 3 分；第(4)问 3 分；列式、结果和单位正确即可得分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查服务顾问结算时的费用核算。先算工时费并打 9 折，再加配件费得到折后总费用，最后按代金券使用规则抵扣。常见错误是把 9 折用在总费用上，或先减代金券再打折，导致实付金额计算错误；报价和结算时应把项目和金额向客户解释清楚。",
+      "tags": [
+        "汽车售后服务顾问",
+        "结算核算"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-auto-service-24",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "售后回访数据显示，客户对等待时间、费用解释和回访及时性的满意度有所下降。请从汽车售后服务顾问岗位出发提出至少四条改进措施，并说明每条措施针对的问题（8 分）；再说明如何验证改进效果（2 分）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 等待时间：优化预约排期和工位协调，提前告知预计等待时长，高峰时段增派接待人员或分流车辆，减少客户无效等待。\n(2) 费用解释：报价前逐项说明工时费、配件费和可能的增项，提供明细报价并确认；变更先沟通再施工，结算时对照工单解释，减少费用误解。\n(3) 回访及时性：建立回访清单和时限要求，按约定时间回访并记录，明确责任人，未接通时另行安排，确保回访闭环。\n(4) 沟通与服务规范：加强服务话术、客户情绪处理和投诉流程培训，完善工单和交接记录，避免因信息传递不清导致重复沟通或投诉。\n(5) 效果验证：统计并对比改进前后客户平均等待时间、费用类投诉数量、回访及时率和满意度评分；抽查回访记录和工单，定期复盘并调整措施。\n评分要点：每条措施及其针对的问题得 2 分，最多 8 分；验证方式具体可行得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查服务顾问参与服务改进的能力。改进措施应分别对应等待时间、费用解释和回访及时性等回访中暴露的问题，并落到排期、报价确认、回访清单和培训等可执行动作上；效果验证要有等待时间、投诉量、回访及时率和满意度等指标。常见失分是建议空泛，未对应问题，也没有验证方法。",
+      "tags": [
+        "汽车售后服务顾问",
+        "服务改进"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "pointId": "job-auto-service",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-v2-auto-structure-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "按照汽车总体构造的划分，汽车底盘一般由（　）组成。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传动系、行驶系、转向系和制动系"
+        },
+        {
+          "id": "B",
+          "text": "发动机、传动系和车身"
+        },
+        {
+          "id": "C",
+          "text": "电源系、起动系和点火系"
+        },
+        {
+          "id": "D",
+          "text": "车架、车桥和车轮"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。汽车底盘通常由传动系、行驶系、转向系和制动系四部分组成，其作用是接受发动机的动力，使汽车产生运动并按驾驶员的意图行驶。B 把属于动力装置的发动机和属于车身的部分混入底盘；C 中的电源系、起动系和点火系属于电气设备；D 中的车架、车桥和车轮只是行驶系的主要部件，不能概括整个底盘。",
+      "tags": [
+        "汽车构造",
+        "汽车底盘",
+        "总体构造"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-01",
+      "chapterNo": 1,
+      "topic": "汽车总体构造与分类"
+    },
+    {
+      "id": "qb-v2-auto-structure-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "按照常见的用途分类，汽车通常分为乘用车和商用车。下列关于这一分类的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "乘用车包括所有用于载运货物的汽车"
+        },
+        {
+          "id": "B",
+          "text": "商用车包括客车、货车、牵引车等用于运送人员或货物的汽车"
+        },
+        {
+          "id": "C",
+          "text": "乘用车和商用车完全按发动机功率的大小划分"
+        },
+        {
+          "id": "D",
+          "text": "商用车只包括自重较大的载货汽车"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。按用途分类，乘用车主要用于载运乘客及其随身行李，包括驾驶员座位在内最多不超过 9 个座位；商用车用于运送人员和货物，包括客车、货车、半挂牵引车等，还可包括专用作业车。A 把载货汽车错误地归入乘用车；C 错误，分类依据是用途及设计和技术特征，不是发动机功率；D 错误，商用车不限于载货汽车，还包括客车、牵引车等。",
+      "tags": [
+        "汽车分类",
+        "乘用车",
+        "商用车"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-01",
+      "chapterNo": 1,
+      "topic": "汽车总体构造与分类"
+    },
+    {
+      "id": "qb-v2-auto-structure-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "传统燃油汽车通常由哪几大部分组成？请简述各部分的主要功能，并说明纯电动汽车与传统燃油汽车在动力系统组成上的主要区别。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 传统燃油汽车一般由发动机、底盘、车身和电气设备四大部分组成。\n(2) 发动机是汽车的动力装置，把燃料的化学能转化为机械能；底盘接受发动机的动力，使汽车产生运动并按驾驶员意图行驶，一般包括传动系、行驶系、转向系和制动系；车身用于容纳驾驶员、乘客和货物，并对乘员和货物起保护作用；电气设备包括电源、起动、点火、照明、信号、仪表及辅助电气等，保证汽车正常运行和行车安全。\n(3) 纯电动汽车以动力电池、驱动电机和电机控制器（电控）等代替传统燃油汽车的发动机及燃油供给、进排气、点火等系统，由驱动电机把电能转化为机械能驱动车轮，并可通过外接电源给动力电池充电。纯电动汽车的高压系统电压远高于普通低压电路，维修时必须由具备资质的人员按高压安全规范操作。\n评分要点：答出四大部分得1分；发动机、底盘、车身、电气设备的功能答对三项及以上得2分；答出纯电动汽车以动力电池、驱动电机及电控替代发动机等动力装置得2分；点明高压安全注意事项得1分。意思相近即可。",
+      "explanation": "本题考查汽车的总体构造和动力系统差异。传统燃油汽车按发动机、底盘、车身、电气设备四部分理解，各部分功能要与所在部分对应；纯电动汽车的动力系统以动力电池、驱动电机和电控为核心，不再需要传统燃油发动机及其燃油供给、进排气和点火系统，同时带来高压安全问题。",
+      "tags": [
+        "汽车构造",
+        "总体构造",
+        "纯电动汽车"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-01",
+      "chapterNo": 1,
+      "topic": "汽车总体构造与分类"
+    },
+    {
+      "id": "qb-v2-auto-structure-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车总体构造与分类，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "汽车底盘一般包括传动系、行驶系、转向系和制动系"
+        },
+        {
+          "id": "B",
+          "text": "纯电动汽车通常以动力电池为能源、驱动电机为动力装置，不再装备传统燃油发动机"
+        },
+        {
+          "id": "C",
+          "text": "发动机是底盘的一部分，负责把动力传递给驱动车轮"
+        },
+        {
+          "id": "D",
+          "text": "汽车行驶系主要由离合器、变速器、万向传动装置和驱动桥组成"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。底盘由传动系、行驶系、转向系和制动系组成，A 正确；纯电动汽车以动力电池为能源、驱动电机为动力装置，不再装备传统燃油发动机，B 正确。C 错误，发动机是汽车的动力装置，不属于底盘；D 错误，离合器、变速器、万向传动装置和驱动桥属于传动系，行驶系主要由车架、车桥、悬架和车轮等组成。",
+      "tags": [
+        "汽车构造",
+        "底盘",
+        "纯电动汽车"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-01",
+      "chapterNo": 1,
+      "topic": "汽车总体构造与分类"
+    },
+    {
+      "id": "qb-v2-auto-structure-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "四冲程汽油发动机完成一个工作循环时，曲轴旋转（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "半周（180°）"
+        },
+        {
+          "id": "B",
+          "text": "一周（360°）"
+        },
+        {
+          "id": "C",
+          "text": "两周（720°）"
+        },
+        {
+          "id": "D",
+          "text": "四周（1440°）"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。四冲程发动机一个工作循环包括进气、压缩、做功、排气四个行程，活塞往复运动四次，曲轴旋转两周（720°），凸轮轴旋转一周（360°）。A、B 的转数不足以完成四个行程；D 相当于把曲轴转数多算了一倍。",
+      "tags": [
+        "发动机",
+        "四冲程",
+        "工作循环"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-02",
+      "chapterNo": 2,
+      "topic": "发动机结构与工作原理"
+    },
+    {
+      "id": "qb-v2-auto-structure-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某四冲程发动机单缸的气缸总容积为 600 cm³，燃烧室容积为 60 cm³，则该发动机的压缩比为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "9.0"
+        },
+        {
+          "id": "B",
+          "text": "9.5"
+        },
+        {
+          "id": "C",
+          "text": "11.0"
+        },
+        {
+          "id": "D",
+          "text": "10.0"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。压缩比等于气缸总容积与燃烧室容积之比，即 600 ÷ 60 = 10.0。若误用（气缸总容积 − 燃烧室容积）÷ 燃烧室容积，会得到 9.0，这是气缸工作容积与燃烧室容积之比；11.0 相当于把 600 与 60 相加后再除以 60；9.5 没有正确依据。压缩比反映气缸内气体被压缩的程度。",
+      "tags": [
+        "发动机",
+        "压缩比",
+        "计算"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-02",
+      "chapterNo": 2,
+      "topic": "发动机结构与工作原理"
+    },
+    {
+      "id": "qb-v2-auto-structure-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述四冲程汽油发动机一个工作循环中四个行程的名称及主要工作过程，并说明汽油机与柴油机在着火方式上的主要区别。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 四冲程汽油发动机一个工作循环包括进气、压缩、做功、排气四个行程。\n(2) 进气行程：活塞由上止点下行，进气门开启，气缸容积增大形成真空，吸入汽油与空气的可燃混合气（缸内直喷汽油机吸入空气，燃油在进气后期或压缩行程直接喷入气缸）；压缩行程：进、排气门关闭，活塞上行压缩混合气，使混合气的压力和温度升高；做功行程：活塞接近上止点时火花塞产生电火花点燃混合气，燃烧产生的高温高压气体推动活塞下行，通过连杆带动曲轴旋转对外输出功；排气行程：排气门开启，活塞上行把废气排出气缸。\n(3) 汽油机采用点燃式着火，由火花塞产生的电火花点燃可燃混合气；柴油机采用压燃式着火，进气行程吸入纯空气，压缩行程接近终了时喷油器把柴油喷入气缸，柴油在高温高压空气中自行着火燃烧。\n评分要点：答出四个行程名称得2分；进气、压缩、做功、排气的工作过程答对三项及以上得2分；答出汽油机由火花塞点燃、柴油机靠压缩空气高温自燃（喷油压燃）得2分。意思相近即可。",
+      "explanation": "本题考查四冲程发动机的工作循环和汽、柴油机着火方式的区别。四个行程按进气、压缩、做功、排气顺序进行，曲轴旋转两周；汽油机是点燃式，柴油机是压燃式，着火方式不同决定了两者的燃料供给和燃烧组织方式不同。",
+      "tags": [
+        "发动机",
+        "四冲程",
+        "着火方式",
+        "汽油机",
+        "柴油机"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-02",
+      "chapterNo": 2,
+      "topic": "发动机结构与工作原理"
+    },
+    {
+      "id": "qb-v2-auto-structure-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于四冲程发动机的结构与工作原理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "四冲程发动机每完成一个工作循环，曲轴旋转两周，凸轮轴旋转一周"
+        },
+        {
+          "id": "B",
+          "text": "柴油机在进气行程中吸入的是汽油与空气的混合气"
+        },
+        {
+          "id": "C",
+          "text": "汽油机由火花塞点火，柴油机依靠压缩空气的高温使喷入的柴油自行着火"
+        },
+        {
+          "id": "D",
+          "text": "四冲程发动机的四个行程依次为进气、压缩、做功、排气"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。四冲程发动机一个工作循环中曲轴旋转两周，凸轮轴由曲轴半速驱动、旋转一周，A 正确；汽油机采用火花塞点燃，柴油机采用压燃，C 正确；四个行程的顺序为进气、压缩、做功、排气，D 正确。B 错误，柴油机在进气行程吸入的是纯空气，不是汽油与空气的混合气，柴油是在压缩行程末期由喷油器喷入的。",
+      "tags": [
+        "发动机",
+        "四冲程",
+        "汽油机",
+        "柴油机"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-02",
+      "chapterNo": 2,
+      "topic": "发动机结构与工作原理"
+    },
+    {
+      "id": "qb-v2-auto-structure-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在曲柄连杆机构中，承受气体压力并作往复直线运动的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "曲轴"
+        },
+        {
+          "id": "B",
+          "text": "活塞"
+        },
+        {
+          "id": "C",
+          "text": "飞轮"
+        },
+        {
+          "id": "D",
+          "text": "凸轮轴"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。活塞在气缸内承受燃气压力并作往复直线运动，通过连杆把力传给曲轴。A 的曲轴作旋转运动，把活塞连杆传来的力转变为转矩输出；C 的飞轮储存能量、使发动机运转平稳；D 的凸轮轴属于配气机构，用于驱动气门开闭。",
+      "tags": [
+        "曲柄连杆机构",
+        "活塞",
+        "发动机"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-03",
+      "chapterNo": 3,
+      "topic": "曲柄连杆机构与配气机构"
+    },
+    {
+      "id": "qb-v2-auto-structure-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于四冲程发动机气门间隙的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "气门间隙是为补偿气门等零件受热膨胀而预留的间隙，间隙过小可能导致气门关闭不严"
+        },
+        {
+          "id": "B",
+          "text": "气门间隙过大时，气门开启时刻提前、关闭时刻推迟，有利于提高充气效率"
+        },
+        {
+          "id": "C",
+          "text": "调整气门间隙时应把间隙调为零，以获得最大的气门升程"
+        },
+        {
+          "id": "D",
+          "text": "气门间隙只在排气门上设置，进气门不需要"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。气门间隙用于补偿气门等零件受热后的膨胀量，保证气门在热态下仍能关闭严密；间隙过小，热态时气门可能关闭不严，造成漏气、压缩压力下降、功率下降，甚至气门烧蚀。B 说反了，间隙过大时气门开启时刻推迟、关闭时刻提前，且开度减小，充气不足；C 错误，间隙调为零会使气门热态关闭不严；D 错误，进气门和排气门一般都需要预留气门间隙。",
+      "tags": [
+        "配气机构",
+        "气门间隙",
+        "发动机"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-03",
+      "chapterNo": 3,
+      "topic": "曲柄连杆机构与配气机构"
+    },
+    {
+      "id": "qb-v2-auto-structure-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述曲柄连杆机构的组成及主要部件的作用，并说明配气机构中气门间隙的作用，以及气门间隙过大、过小可能产生的影响。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 曲柄连杆机构由机体组、活塞连杆组和曲轴飞轮组组成。机体组（气缸体、气缸盖、油底壳等）构成发动机的骨架，用于安装和支承运动件并承受气体压力；活塞连杆组（活塞、活塞环、活塞销、连杆等）把燃气压力传给曲轴，其中活塞作往复直线运动，活塞环起密封、导热和刮油布油作用，连杆把活塞的往复运动转化为曲轴的旋转运动；曲轴飞轮组（曲轴、飞轮等）把活塞连杆传来的力转变为曲轴转矩并对外输出，飞轮储存能量、使发动机运转平稳。\n(2) 配气机构一般由气门组和气门传动组组成，其作用是按照发动机工作循环和点火顺序定时开启、关闭进、排气门，使新鲜充量进入气缸并及时排出废气。\n(3) 气门间隙是为补偿气门等零件受热膨胀而预留的间隙，用以保证气门在热态下仍能关闭严密。间隙过小：气门受热后可能关闭不严，造成漏气、气缸压缩压力下降、功率下降，甚至气门烧蚀；间隙过大：气门开启时刻推迟、关闭时刻提前，气门开度减小，充气不足、功率下降，同时产生敲击异响并加剧气门与气门座磨损。\n评分要点：答出机体组、活塞连杆组、曲轴飞轮组得1分，三组作用答对两组及以上得2分；答出配气机构定时开闭气门的作用得1分；答出气门间隙的作用得1分；间隙过大、过小的影响各答对一项得1分。意思相近即可。",
+      "explanation": "本题考查曲柄连杆机构与配气机构的组成、作用和气门间隙。曲柄连杆机构完成能量转换并把活塞的往复运动变为曲轴旋转运动；配气机构按工作循环定时开闭气门；气门间隙既要补偿热膨胀，又必须保持在合理范围，过大或过小都会影响发动机的充气、密封和运转平稳性。",
+      "tags": [
+        "曲柄连杆机构",
+        "配气机构",
+        "气门间隙"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-03",
+      "chapterNo": 3,
+      "topic": "曲柄连杆机构与配气机构"
+    },
+    {
+      "id": "qb-v2-auto-structure-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于曲柄连杆机构与配气机构，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "曲轴飞轮组中的飞轮主要用于在进气行程中驱动凸轮轴"
+        },
+        {
+          "id": "B",
+          "text": "活塞环包括气环和油环，气环主要起密封作用，油环兼有刮油和布油作用"
+        },
+        {
+          "id": "C",
+          "text": "四冲程发动机的凸轮轴一般由曲轴通过正时机构驱动，其转速约为曲轴转速的一半"
+        },
+        {
+          "id": "D",
+          "text": "气门间隙越大，气门开度越大，发动机充气效率越高"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。活塞环分为气环和油环，气环主要起密封燃气和导热作用，油环用于刮除气缸壁上多余的机油并布油，B 正确；四冲程发动机的凸轮轴一般由曲轴通过正时带、正时链或齿轮驱动，转速为曲轴的一半，C 正确。A 错误，飞轮用于储存能量、使发动机运转平稳并对外输出动力，并不负责驱动凸轮轴；D 错误，气门间隙过大会使气门开启迟、关闭早、开度减小，充气效率反而下降。",
+      "tags": [
+        "曲柄连杆机构",
+        "配气机构",
+        "活塞环",
+        "凸轮轴"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-03",
+      "chapterNo": 3,
+      "topic": "曲柄连杆机构与配气机构"
+    },
+    {
+      "id": "qb-v2-auto-structure-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在现代汽油机电控燃油喷射系统中，将燃油雾化并喷入进气歧管或气缸的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "燃油泵"
+        },
+        {
+          "id": "B",
+          "text": "燃油滤清器"
+        },
+        {
+          "id": "C",
+          "text": "空气滤清器"
+        },
+        {
+          "id": "D",
+          "text": "喷油器"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。喷油器在电子控制单元的控制下开启，把一定压力和数量的燃油雾化后喷入进气歧管或气缸，与空气形成可燃混合气。A 的燃油泵负责把燃油从油箱输送并建立压力；B 的燃油滤清器负责过滤燃油中的杂质；C 的空气滤清器负责过滤进入发动机的空气。",
+      "tags": [
+        "汽油机",
+        "燃油供给",
+        "喷油器"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-04",
+      "chapterNo": 4,
+      "topic": "燃油供给与进排气系统"
+    },
+    {
+      "id": "qb-v2-auto-structure-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "汽油机排气净化中，三元催化转化器的主要作用是把废气中的（　）转化为二氧化碳、水和氮气等无害物质。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一氧化碳转化为二氧化碳"
+        },
+        {
+          "id": "B",
+          "text": "碳氢化合物转化为水"
+        },
+        {
+          "id": "C",
+          "text": "一氧化碳、碳氢化合物和氮氧化物"
+        },
+        {
+          "id": "D",
+          "text": "二氧化碳转化为一氧化碳和氧气"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。三元催化转化器在合适的空燃比条件下，把废气中的一氧化碳、碳氢化合物和氮氧化物通过氧化、还原反应转化为二氧化碳、水和氮气。A、B 都只说出其中一部分转化，不完整；D 把反应方向说反了，三元催化转化器不会把二氧化碳转化为一氧化碳和氧气。",
+      "tags": [
+        "汽油机",
+        "排气净化",
+        "三元催化转化器"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-04",
+      "chapterNo": 4,
+      "topic": "燃油供给与进排气系统"
+    },
+    {
+      "id": "qb-v2-auto-structure-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽油机电控燃油喷射系统的主要组成和工作过程，并说明空气滤清器、三元催化转化器和消声器在进排气系统中的作用。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 汽油机电控燃油喷射系统一般由空气供给系统、燃油供给系统和电子控制系统组成。空气供给系统包括空气滤清器、进气管道、节气门等；燃油供给系统包括燃油箱、燃油泵、燃油滤清器、油压调节器、喷油器等；电子控制系统包括空气流量计（或进气歧管绝对压力传感器）、节气门位置传感器、转速传感器、氧传感器等传感器，电子控制单元（ECU）和执行器。\n(2) 工作过程：燃油泵把燃油从油箱压出，经燃油滤清器过滤、调压后送到喷油器；ECU 根据进气量、发动机转速、节气门开度、氧传感器等信号，计算并控制喷油器的喷油时刻和喷油量，使燃油雾化后与空气形成一定浓度的可燃混合气；混合气在气缸内燃烧后，废气经排气系统排出，氧传感器把废气中的氧含量信号反馈给 ECU，实现闭环修正。\n(3) 空气滤清器：滤除进入发动机空气中的灰尘和杂质，减少气缸、活塞等零件的磨损；三元催化转化器：在合适的空燃比条件下，把废气中的一氧化碳、碳氢化合物和氮氧化物转化为二氧化碳、水和氮气；消声器：降低排气噪声，并减小排气压力脉动。\n评分要点：答出空气供给、燃油供给、电子控制三大子系统得1分；喷油器、燃油泵、ECU 等主要工作过程答对得2分；空气滤清器、三元催化转化器、消声器的作用各得1分，共3分。意思相近即可。",
+      "explanation": "本题考查汽油机电控燃油喷射系统的组成、工作过程和进排气主要部件的作用。电控燃油喷射系统围绕进气量检测、喷油量控制和空燃比反馈展开；空气滤清器、三元催化转化器和消声器分别承担进气净化、排气净化和降低排气噪声的功能。",
+      "tags": [
+        "汽油机",
+        "燃油喷射",
+        "进排气系统",
+        "三元催化转化器"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-04",
+      "chapterNo": 4,
+      "topic": "燃油供给与进排气系统"
+    },
+    {
+      "id": "qb-v2-auto-structure-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于燃油供给与进排气系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "汽油机燃油滤清器的主要作用是滤除进入气缸空气中的灰尘"
+        },
+        {
+          "id": "B",
+          "text": "涡轮增压器利用发动机排出的废气能量驱动压气机，提高进气压力"
+        },
+        {
+          "id": "C",
+          "text": "柴油机采用压燃方式，喷油器在压缩行程末期把柴油喷入气缸"
+        },
+        {
+          "id": "D",
+          "text": "排气再循环（EGR）可降低燃烧温度，从而减少氮氧化物的生成"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。涡轮增压器利用排气能量驱动压气机，提高进气压力和充气量，B 正确；柴油机靠压缩空气的高温自燃着火，喷油器在压缩行程末期喷油，C 正确；EGR 把部分废气引入进气，降低燃烧温度和氧浓度，从而减少氮氧化物生成，D 正确。A 错误，燃油滤清器过滤的是燃油中的杂质，过滤空气的是空气滤清器。",
+      "tags": [
+        "燃油供给",
+        "进排气系统",
+        "涡轮增压",
+        "EGR"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-04",
+      "chapterNo": 4,
+      "topic": "燃油供给与进排气系统"
+    },
+    {
+      "id": "qb-v2-auto-structure-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车传动系中，位于发动机与变速器之间、用于平顺接合和彻底分离动力传递的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "离合器"
+        },
+        {
+          "id": "B",
+          "text": "万向传动装置"
+        },
+        {
+          "id": "C",
+          "text": "主减速器"
+        },
+        {
+          "id": "D",
+          "text": "差速器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。离合器安装在发动机与变速器之间，用于接合或切断动力传递，使汽车起步平稳、换挡平顺。B 的万向传动装置用于连接不在同一轴线或相对位置变化的轴；C 的主减速器用于降速增扭并改变传动方向；D 的差速器用于使左右驱动轮可以不同转速旋转。",
+      "tags": [
+        "传动系",
+        "离合器",
+        "汽车构造"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-05",
+      "chapterNo": 5,
+      "topic": "传动系与行驶系"
+    },
+    {
+      "id": "qb-v2-auto-structure-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车差速器的作用，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使左右驱动轮始终以相同转速旋转，以保证直线行驶稳定"
+        },
+        {
+          "id": "B",
+          "text": "将发动机的动力直接传递给转向轮"
+        },
+        {
+          "id": "C",
+          "text": "主要作用是降低转速、增大扭矩，并改变动力传递方向"
+        },
+        {
+          "id": "D",
+          "text": "在传递动力的同时，允许左右驱动轮以不同转速旋转，以适应汽车转弯或路面不平"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。差速器在传递动力的同时，允许左右驱动轮以不同转速旋转：转弯时外侧车轮行程长、转速高，内侧车轮行程短、转速低。A 错误，差速器并不是让左右轮始终同速；B 错误，动力经主减速器、差速器和半轴传给驱动轮，并非直接传给转向轮；C 描述的是主减速器降速增扭、改变传动方向的作用。",
+      "tags": [
+        "传动系",
+        "差速器",
+        "汽车构造"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-05",
+      "chapterNo": 5,
+      "topic": "传动系与行驶系"
+    },
+    {
+      "id": "qb-v2-auto-structure-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽车传动系的主要组成，并说明离合器、变速器和差速器各自的主要作用。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 汽车传动系一般由离合器、变速器、万向传动装置、主减速器、差速器和半轴等组成。不同布置形式（如前置前驱、前置后驱）的传动系在部件连接和具体结构上有所不同，但基本功能相同。\n(2) 离合器：连接或切断发动机与传动系之间的动力传递，使汽车起步平稳、换挡平顺，并能在传动系过载时通过打滑起到保护作用。\n(3) 变速器：改变传动比，实现变速变矩，以适应不同行驶阻力和车速要求；设置倒挡实现倒车，设置空挡中断动力传递，便于发动机起动和怠速运转。\n(4) 差速器：在把动力传给左右驱动轮的同时，允许左右驱动轮以不同转速旋转，以适应汽车转弯或路面不平的情况。\n评分要点：答出离合器、变速器、万向传动装置、主减速器、差速器、半轴中的四项及以上得2分；离合器作用答出“接合/切断动力”和“起步平稳/过载保护”得2分；变速器作用答出“变速变矩、倒挡、空挡”得1分；差速器作用答出“允许左右轮不同转速、传递动力”得1分。意思相近即可。",
+      "explanation": "本题考查传动系的组成和主要总成的作用。传动系把发动机动力传给驱动车轮，并完成切断与接合、变速变矩、改变传动方向和允许左右车轮差速等功能，各总成的作用要区分清楚。",
+      "tags": [
+        "传动系",
+        "离合器",
+        "变速器",
+        "差速器"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-05",
+      "chapterNo": 5,
+      "topic": "传动系与行驶系"
+    },
+    {
+      "id": "qb-v2-auto-structure-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车传动系与行驶系，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "悬架一般由弹性元件、减振器和导向机构等组成，减振器用于衰减车架与车桥之间的振动"
+        },
+        {
+          "id": "B",
+          "text": "汽车行驶系只包括车架和车轮，悬架不属于行驶系"
+        },
+        {
+          "id": "C",
+          "text": "离合器从动盘上的扭转减振器主要用于提高车身高度"
+        },
+        {
+          "id": "D",
+          "text": "轮胎具有承载、传递驱动力和制动力、缓冲吸振等作用"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。悬架一般由弹性元件、减振器和导向机构等组成，减振器用来衰减车架与车桥之间的振动，A 正确；轮胎具有承载、传递驱动力和制动力、缓冲吸振等作用，D 正确。B 错误，行驶系一般由车架、车桥、悬架和车轮等组成，悬架属于行驶系；C 错误，扭转减振器用于衰减传动系的扭转振动、缓和冲击，与提高车身高度无关。",
+      "tags": [
+        "行驶系",
+        "悬架",
+        "轮胎",
+        "传动系"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-05",
+      "chapterNo": 5,
+      "topic": "传动系与行驶系"
+    },
+    {
+      "id": "qb-v2-auto-structure-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车转向系中，用于放大转向力矩并改变力的传递方向、把转向盘的转动转换为转向传动机构运动的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转向盘"
+        },
+        {
+          "id": "B",
+          "text": "转向轴"
+        },
+        {
+          "id": "C",
+          "text": "转向器"
+        },
+        {
+          "id": "D",
+          "text": "转向节"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。转向器（转向机）的作用是放大转向盘传到转向传动机构的力，并改变力的传递方向；转向盘和转向轴属于转向操纵机构，转向节与车轮相连并绕主销（或转向轴线）偏转，属于转向传动机构的组成部分。",
+      "tags": [
+        "转向系",
+        "转向器",
+        "汽车构造"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-06",
+      "chapterNo": 6,
+      "topic": "转向系与制动系"
+    },
+    {
+      "id": "qb-v2-auto-structure-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车制动系统，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "行车制动系统主要用于使已停驶的汽车保持不动"
+        },
+        {
+          "id": "B",
+          "text": "汽车制动时，由于惯性作用，前轴（前轮）载荷通常增加，后轴载荷减小"
+        },
+        {
+          "id": "C",
+          "text": "ABS 的主要作用是缩短所有路面上的制动距离，因此可以完全替代驾驶员制动"
+        },
+        {
+          "id": "D",
+          "text": "汽车制动器只能采用盘式结构，鼓式制动器已不再使用"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。制动时由于惯性，整车载荷向前转移，前轴（前轮）载荷增加、后轴载荷减小，因此前轮制动力通常较大。A 描述的是驻车制动的作用；C 错误，ABS 的主要作用是防止车轮抱死、保持转向能力和方向稳定性，并不能缩短所有路面上的制动距离，也不能替代驾驶员操作；D 错误，鼓式制动器仍用于部分车辆的后轮以及不少商用车。",
+      "tags": [
+        "制动系",
+        "制动载荷",
+        "ABS"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-06",
+      "chapterNo": 6,
+      "topic": "转向系与制动系"
+    },
+    {
+      "id": "qb-v2-auto-structure-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽车转向系的主要组成及动力转向系统的作用，并说明汽车制动系的基本组成和 ABS（防抱死制动系统）的主要作用。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 转向系一般由转向操纵机构（转向盘、转向轴等）、转向器和转向传动机构（转向摇臂、直拉杆、横拉杆、转向节臂等）组成，不同布置形式的具体部件有所不同。转向器用于放大转向力矩、改变力的传递方向；转向传动机构把转向器的运动传给转向轮，使左右转向轮按一定关系偏转。\n(2) 动力转向系统借助发动机或电动机提供的动力帮助驾驶员克服转向阻力，使转向轻便、灵敏，减轻驾驶疲劳，并保证转向的随动性和路感；电动助力转向还可根据车速等信号调节助力大小。\n(3) 制动系一般由供能装置、控制装置、传动装置和制动器组成；按功能可分为行车制动系统、驻车制动系统、应急制动系统和辅助制动系统等。\n(4) ABS 通过轮速传感器监测车轮运动状态，在制动过程中自动调节制动压力，防止车轮抱死，使车轮保持一定的侧向附着和转向能力，从而提高制动时的方向稳定性和操纵性；ABS 不能消除所有工况下的制动距离，也不能替代驾驶员的安全操作。\n评分要点：转向系组成答对得1分，动力转向系统作用答对得1分；制动系组成答对得2分；ABS 作用答出“防止车轮抱死、保持转向能力和方向稳定性”得2分。意思相近即可。",
+      "explanation": "本题考查转向系、制动系的组成和 ABS 的作用。转向系按操纵机构、转向器、传动机构三部分理解，动力转向用于减小操纵力；制动系按功能有行车制动、驻车制动等，ABS 通过调节制动压力防止车轮抱死，提升制动时的方向稳定性和转向能力，但不能夸大其作用。",
+      "tags": [
+        "转向系",
+        "制动系",
+        "动力转向",
+        "ABS"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-06",
+      "chapterNo": 6,
+      "topic": "转向系与制动系"
+    },
+    {
+      "id": "qb-v2-auto-structure-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于转向系与制动系，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转向盘自由行程越大，转向操纵越灵敏"
+        },
+        {
+          "id": "B",
+          "text": "驻车制动系统只能在车辆行驶中用于减速停车"
+        },
+        {
+          "id": "C",
+          "text": "盘式制动器散热条件一般较好，抗热衰退性能相对较好，常用于轿车前轮"
+        },
+        {
+          "id": "D",
+          "text": "制动液泄漏或制动管路中进入空气，可能导致制动踏板发软、制动力下降"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。盘式制动器散热条件一般较好，抗热衰退性能相对较好，常用于轿车前轮，C 正确；制动液泄漏或管路进入空气会使制动系统压力建立不起来，表现为踏板发软、行程变长、制动力下降，D 正确。A 错误，转向盘自由行程过大说明转向传动机构存在间隙，转向会变得不灵敏、滞后；B 错误，驻车制动系统主要用于停车后使车辆保持不动，行车制动系统才用于行驶中减速停车。",
+      "tags": [
+        "转向系",
+        "制动系",
+        "盘式制动器",
+        "制动液"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-structure",
+      "courseTitle": "汽车构造",
+      "pointId": "v2-auto-structure-06",
+      "chapterNo": 6,
+      "topic": "转向系与制动系"
+    },
+    {
+      "id": "qb-v2-auto-elec-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车上常用的铅酸蓄电池在发动机起动时主要向（　）提供大电流。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起动机"
+        },
+        {
+          "id": "B",
+          "text": "前照灯"
+        },
+        {
+          "id": "C",
+          "text": "鼓风机"
+        },
+        {
+          "id": "D",
+          "text": "音响"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。起动发动机时，蓄电池向起动机提供大电流，由起动机产生电磁转矩带动曲轴旋转；发动机起动后，发电机向全车用电设备供电并给蓄电池充电。前照灯、鼓风机和音响属于一般用电设备，不是起动时蓄电池大电流的主要供给对象。",
+      "tags": [
+        "电源系统",
+        "蓄电池",
+        "起动机"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-01",
+      "chapterNo": 1,
+      "topic": "汽车电源系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车交流发电机和电压调节器，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发动机正常运行时，汽车用电设备完全由蓄电池供电，发电机不发电"
+        },
+        {
+          "id": "B",
+          "text": "交流发电机发出的三相交流电经整流器整流后变为直流电，电压调节器通过调节励磁电流使输出电压保持稳定"
+        },
+        {
+          "id": "C",
+          "text": "电压调节器的主要作用是调节发电机转速，使输出电压保持稳定"
+        },
+        {
+          "id": "D",
+          "text": "蓄电池在发动机运行时始终处于大电流放电状态"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。交流发电机定子绕组产生三相交流电，经整流器整流后输出直流电；电压调节器通过调节发电机的励磁电流，使输出电压在转速和负载变化时保持稳定。A 错误，发动机正常运行时发电机是主要电源，向用电设备供电并给蓄电池充电；C 错误，调节器调节的是励磁电流而不是发电机转速；D 错误，发动机正常运行时蓄电池一般处于充电或浮充状态，而不是始终大电流放电。",
+      "tags": [
+        "电源系统",
+        "交流发电机",
+        "电压调节器"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-01",
+      "chapterNo": 1,
+      "topic": "汽车电源系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽车电源系统的主要组成和工作过程，并说明蓄电池与交流发电机各自的主要作用。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 汽车电源系统一般由蓄电池、交流发电机（含整流器、电压调节器等）、充电指示灯、连接线路及保护装置等组成。\n(2) 工作过程：发动机起动前和起动时由蓄电池向起动机及点火、电控等系统供电；发动机起动后，曲轴通过传动带驱动交流发电机转子旋转，定子绕组产生三相交流电，经整流器整流后输出直流电；电压调节器通过调节励磁电流使发电机输出电压保持稳定。发电机正常工作后成为汽车的主要电源，向用电设备供电并向蓄电池充电；充电时发电机输出电压略高于蓄电池电压。\n(3) 蓄电池的主要作用：起动发动机时向起动机提供大电流；发动机未运转或发电机发电不足时向用电设备供电；在发电机电压波动或负载突变时吸收脉冲、稳定系统电压；储存发电机输出的多余电能。\n(4) 交流发电机的主要作用：发动机正常运转时向全车用电设备供电，并给蓄电池补充充电。\n评分要点：答出蓄电池、交流发电机及调节器等主要组成得2分；工作过程答出起动前蓄电池供电、起动后发电机发电并整流、调节器稳压得2分；蓄电池作用答出“起动供电、储能、稳压”中两项及以上得1分；发电机作用答对得1分。意思相近即可。",
+      "explanation": "本题考查汽车电源系统的组成、工作过程和两个电源的作用。蓄电池和发电机是汽车上的两个电源：起动时以蓄电池为主，起动后以发电机为主；两者并联工作，发电机向用电设备供电并给蓄电池充电，电压调节器保证电压稳定。",
+      "tags": [
+        "电源系统",
+        "蓄电池",
+        "交流发电机",
+        "电压调节器"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-01",
+      "chapterNo": 1,
+      "topic": "汽车电源系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车电源系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起动发动机时，蓄电池向起动机提供大电流；起动后发电机成为主要电源"
+        },
+        {
+          "id": "B",
+          "text": "交流发电机一般由转子、定子、整流器、端盖以及电压调节器（现代多为内置）等组成"
+        },
+        {
+          "id": "C",
+          "text": "交流发电机输出的是交流电，可以直接供给车载用电设备，不需要整流"
+        },
+        {
+          "id": "D",
+          "text": "发动机正常运转时，发电机只给蓄电池充电，不向其他用电设备供电"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。起动时蓄电池向起动机提供大电流，起动后发电机成为主要电源，A 正确；交流发电机一般由转子、定子、整流器、端盖以及电压调节器（现代多内置）等组成，B 正确。C 错误，发电机发出的三相交流电必须经整流器整流为直流电后才能供车载用电设备和蓄电池使用；D 错误，发动机正常运转时发电机既要给蓄电池充电，也要向全车用电设备供电。",
+      "tags": [
+        "电源系统",
+        "交流发电机",
+        "蓄电池"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-01",
+      "chapterNo": 1,
+      "topic": "汽车电源系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽油机点火系统中，产生电火花点燃可燃混合气的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "点火线圈"
+        },
+        {
+          "id": "B",
+          "text": "分电器"
+        },
+        {
+          "id": "C",
+          "text": "火花塞"
+        },
+        {
+          "id": "D",
+          "text": "起动机"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。火花塞安装在气缸盖上，其电极间隙被高压电击穿时产生电火花，点燃气缸内的可燃混合气。A 的点火线圈用于把低压电转变为高压电；B 的分电器在传统点火系统中用于分配高压电并控制点火时刻；D 的起动机用于起动发动机，不产生点火火花。",
+      "tags": [
+        "点火系统",
+        "火花塞",
+        "汽油机"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-02",
+      "chapterNo": 2,
+      "topic": "起动与点火系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车起动系统，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起动机主电路的大电流直接通过点火开关，不需要电磁开关或继电器控制"
+        },
+        {
+          "id": "B",
+          "text": "发动机起动后，起动机驱动齿轮应继续与飞轮齿圈啮合，以帮助发动机运转"
+        },
+        {
+          "id": "C",
+          "text": "起动机采用直流串励电动机，起动时转矩很小，不能用于起动发动机"
+        },
+        {
+          "id": "D",
+          "text": "起动系统一般由蓄电池、起动机、起动继电器或电磁开关、点火开关（或起动按钮）及控制线路等组成"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。起动系统一般由蓄电池、起动机、起动继电器或电磁开关、点火开关（或起动按钮）及控制线路等组成。A 错误，点火开关只控制起动继电器或电磁开关线圈的小电流，起动机主电路的大电流由电磁开关接通；B 错误，发动机起动后单向离合器使驱动齿轮自动打滑或退出啮合，防止发动机反拖起动机；C 错误，直流串励电动机起动转矩大，适合用作起动机。",
+      "tags": [
+        "起动系统",
+        "起动机",
+        "电磁开关"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-02",
+      "chapterNo": 2,
+      "topic": "起动与点火系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某汽油机起动时，起动机带动曲轴旋转，发动机随后着火运转。请回答：\n（1）汽车起动系统一般由哪些部分组成？起动机的主要作用是什么？\n（2）起动机中单向离合器的作用是什么？\n（3）传统点火系统由哪些部分组成？点火线圈的主要作用是什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 起动系统一般由蓄电池、起动机、起动继电器或电磁开关、点火开关（或起动按钮）以及控制线路等组成。起动机的主要作用是把蓄电池的电能转化为机械能，产生电磁转矩，通过驱动齿轮带动发动机飞轮旋转，使发动机曲轴达到能够自行着火运转所需的转速。\n(2) 单向离合器的作用是在起动时把起动机的转矩传给飞轮齿圈；发动机起动后，当飞轮转速高于起动机时，单向离合器打滑或使驱动齿轮退出啮合，防止发动机反过来带动起动机高速旋转而损坏起动机。\n(3) 传统点火系统一般由电源（蓄电池和发电机）、点火开关、点火线圈、分电器（含断电器和配电装置）、火花塞及高压导线等组成。点火线圈的主要作用是把电源提供的低压电转变为足以击穿火花塞间隙的高压电，使火花塞产生电火花点燃混合气。\n评分要点：第(1)问答出蓄电池、起动机、电磁开关或继电器、点火开关得1分，起动机作用答对得1分；第(2)问答出“起动时传递转矩、起动后防止发动机反拖起动机”得2分；第(3)问答出点火线圈、分电器、火花塞得1分，点火线圈作用答对得1分。意思相近即可。",
+      "explanation": "本题考查起动系统和传统点火系统的组成与工作。起动系统由控制电路和主电路组成，起动机通过驱动齿轮带动飞轮；单向离合器保证转矩单向传递，起动后自动脱开。传统点火系统由电源、点火开关、点火线圈、分电器、火花塞等组成，点火线圈负责升压，分电器负责分配高压电。",
+      "tags": [
+        "起动系统",
+        "点火系统",
+        "单向离合器",
+        "点火线圈"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-02",
+      "chapterNo": 2,
+      "topic": "起动与点火系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于起动与点火系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "起动机的电磁开关在起动时接通电动机主电路，并推动驱动齿轮与飞轮齿圈啮合"
+        },
+        {
+          "id": "B",
+          "text": "起动机的单向离合器在发动机起动后仍将驱动齿轮锁死在飞轮齿圈上，防止其脱落"
+        },
+        {
+          "id": "C",
+          "text": "点火线圈的作用是将低压电转变为高压电，使火花塞能够产生电火花"
+        },
+        {
+          "id": "D",
+          "text": "传统点火系统中，分电器负责将点火线圈产生的高压电按点火顺序分配给各缸火花塞"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。起动时电磁开关接通起动机主电路，并通过拨叉推动驱动齿轮与飞轮齿圈啮合，A 正确；点火线圈把低压电转变为高压电，C 正确；传统点火系统中分电器按点火顺序把高压电分配给各缸火花塞，D 正确。B 错误，单向离合器只单向传递转矩，发动机起动后会打滑或使驱动齿轮退出啮合，避免发动机反拖起动机。",
+      "tags": [
+        "起动系统",
+        "点火系统",
+        "电磁开关",
+        "分电器"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-02",
+      "chapterNo": 2,
+      "topic": "起动与点火系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车前照灯的主要作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在夜间或低能见度时向其他车辆显示本车的宽度和位置"
+        },
+        {
+          "id": "B",
+          "text": "照亮车辆前方道路，保证夜间或低能见度条件下的行车安全"
+        },
+        {
+          "id": "C",
+          "text": "向其他道路使用者指示车辆的转向意图"
+        },
+        {
+          "id": "D",
+          "text": "照亮车厢内部，方便乘员阅读"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。前照灯安装在汽车前部，用于在夜间或低能见度条件下照亮车辆前方道路，保证行车安全，一般有远光和近光两种工作状态。A 描述的是示廓灯、位置灯的作用；C 描述的是转向信号灯的作用；D 描述的是车内照明灯的作用。",
+      "tags": [
+        "照明系统",
+        "前照灯",
+        "汽车电气"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-03",
+      "chapterNo": 3,
+      "topic": "照明与信号系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车照明与信号系统，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转向信号灯由闪光器控制闪烁，向其他道路使用者指示车辆的转向或变道意图"
+        },
+        {
+          "id": "B",
+          "text": "危险警告灯只能在车辆发生故障时使用，其他情况下不得使用"
+        },
+        {
+          "id": "C",
+          "text": "制动灯和位置灯都由制动踏板直接控制，踩下制动踏板时同时点亮"
+        },
+        {
+          "id": "D",
+          "text": "前雾灯光色通常为蓝色，主要用于夜间高速行驶照明"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。转向信号灯由闪光器控制，以一定频率闪烁，向其他道路使用者指示车辆转弯或变道意图。B 错误，危险警告灯在车辆故障、发生事故、临时停车或能见度很低等情况下均可使用；C 错误，制动灯由制动踏板控制，位置灯由灯光开关控制，二者控制方式不同；D 错误，前雾灯一般为黄色或白色，光色并非蓝色，主要用于雾天等低能见度条件下改善前方照明。",
+      "tags": [
+        "信号系统",
+        "转向信号灯",
+        "危险警告灯",
+        "雾灯"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-03",
+      "chapterNo": 3,
+      "topic": "照明与信号系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽车照明系统与信号系统的主要组成，并说明前照灯、转向信号灯、制动灯和危险警告灯的作用。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 照明系统一般包括前照灯（远光灯、近光灯）、雾灯、示廓灯、位置灯、牌照灯、倒车灯、车内照明灯和仪表照明灯等；信号系统一般包括转向信号灯、危险警告灯、制动灯、喇叭及倒车蜂鸣器等。不同教材对个别灯光的归类可能略有差异，但作用相同。\n(2) 前照灯：在夜间或低能见度条件下照亮车辆前方道路，远光灯用于远距离照明，近光灯用于会车和跟车时照明，避免使对方驾驶员眩目。\n(3) 转向信号灯：由闪光器控制闪烁，向其他道路使用者指示车辆转弯或变道的意图；危险警告灯：在车辆故障、发生事故、临时停车或能见度很低等情况下，使左右转向灯同时闪烁，警示周围车辆和行人。\n(4) 制动灯：驾驶员踩下制动踏板时点亮，向后方车辆发出减速或停车信号，提醒后车注意保持车距。\n评分要点：照明系统与信号系统的组成各答出两项及以上得2分；前照灯作用答对得1分；转向信号灯作用答对得1分；制动灯作用答对得1分；危险警告灯作用答对得1分。意思相近即可。",
+      "explanation": "本题考查照明与信号系统的组成和常见灯光的作用。照明系统侧重为驾驶员和乘员提供照明，信号系统侧重向其他道路使用者传递车辆状态和驾驶意图；前照灯、转向信号灯、制动灯和危险警告灯分别对应前方照明、转向示意、制动警示和危险警示。",
+      "tags": [
+        "照明系统",
+        "信号系统",
+        "前照灯",
+        "危险警告灯"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-03",
+      "chapterNo": 3,
+      "topic": "照明与信号系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车照明与信号系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "前照灯的远光灯和近光灯可以同时作为制动灯使用"
+        },
+        {
+          "id": "B",
+          "text": "转向信号灯由闪光器控制闪烁，向其他道路使用者指示车辆的转向或变道意图"
+        },
+        {
+          "id": "C",
+          "text": "制动灯在驾驶员踩下制动踏板时点亮，用于提醒后方车辆注意减速"
+        },
+        {
+          "id": "D",
+          "text": "汽车喇叭属于照明系统的一部分，用于照亮前方道路"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。转向信号灯由闪光器控制闪烁，用于指示转向或变道意图，B 正确；制动灯由制动踏板控制，踩下制动踏板时点亮，提醒后方车辆减速，C 正确。A 错误，前照灯用于前方道路照明，远、近光灯不能兼作制动灯；D 错误，喇叭属于信号装置，利用声音发出警示信号，不具备照明功能。",
+      "tags": [
+        "照明系统",
+        "信号系统",
+        "转向信号灯",
+        "制动灯"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-03",
+      "chapterNo": 3,
+      "topic": "照明与信号系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车仪表中，用于显示发动机冷却液温度的仪表是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "燃油表"
+        },
+        {
+          "id": "B",
+          "text": "车速里程表"
+        },
+        {
+          "id": "C",
+          "text": "转速表"
+        },
+        {
+          "id": "D",
+          "text": "水温表"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。水温表用于显示发动机冷却液的温度，帮助驾驶员判断冷却系统工作是否正常。A 的燃油表显示油箱内燃油量；B 的车速里程表显示行驶速度和累计行驶里程；C 的转速表显示发动机曲轴转速。",
+      "tags": [
+        "仪表",
+        "水温表",
+        "汽车电气"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-04",
+      "chapterNo": 4,
+      "topic": "仪表与辅助电气"
+    },
+    {
+      "id": "qb-v2-auto-elec-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车仪表与报警装置，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "机油压力报警灯亮起时，说明机油压力正常，可以继续高速行驶"
+        },
+        {
+          "id": "B",
+          "text": "发动机水温过高报警时，应立即打开散热器盖加注冷却液"
+        },
+        {
+          "id": "C",
+          "text": "机油压力报警灯亮起时，应立即安全停车、熄火检查，避免因润滑不足造成发动机损坏"
+        },
+        {
+          "id": "D",
+          "text": "燃油表显示燃油不足时，燃油报警灯点亮表示燃油充足"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。机油压力报警灯亮起说明机油压力过低，应立即在确保安全的前提下停车、熄火检查，避免因润滑不足造成发动机损坏。A 错误，报警灯亮起不是压力正常的标志，不能继续高速行驶；B 错误，水温过高时不能立即打开散热器盖，否则高温冷却液可能喷出烫伤，应停车自然降温后再检查；D 错误，燃油报警灯点亮表示燃油不足，应尽快加注。",
+      "tags": [
+        "仪表",
+        "报警灯",
+        "机油压力",
+        "水温"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-04",
+      "chapterNo": 4,
+      "topic": "仪表与辅助电气"
+    },
+    {
+      "id": "qb-v2-auto-elec-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽车仪表与辅助电气设备的主要组成，并说明机油压力报警灯和水温报警灯点亮时驾驶员的正确处置原则。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 汽车仪表一般包括车速里程表、转速表、燃油表、水温表、机油压力表（或机油压力报警灯）、充电指示灯、制动系统报警灯等；辅助电气设备一般包括雨刮与洗涤系统、电动车窗、中控门锁、电动座椅、音响与信息娱乐系统、倒车雷达或影像、电源插座等。\n(2) 机油压力报警灯点亮时，说明机油压力低于正常范围，驾驶员应保持冷静，在确保安全的前提下尽快靠边停车、关闭发动机，检查机油液位和有无泄漏；在未查明原因前不得继续行驶，以免因润滑不足造成发动机严重损坏。\n(3) 水温报警灯点亮时，应尽快安全停车，让发动机怠速运转或熄火自然降温；不得立即打开散热器盖，以免高温冷却液喷出烫伤。待发动机冷却后，检查冷却液液位、有无泄漏及冷却系统工作是否正常；若温度持续过高或伴随其他异常，应联系专业维修人员处理。\n评分要点：仪表与辅助电气各答出两项及以上得2分；机油压力报警灯处置答出“安全停车熄火、检查机油、不得继续行驶”得2分；水温报警灯处置答出“停车降温、不立即打开散热器盖、冷却后检查”得2分。意思相近即可。",
+      "explanation": "本题考查仪表与辅助电气的常见组成，以及报警灯点亮时的安全处置。仪表和报警灯用于反映车辆状态，机油压力过低和水温过高都属于需要立即关注的异常，处置时应把人身安全和防止发动机损坏放在首位，避免高温冷却液烫伤等二次伤害。",
+      "tags": [
+        "仪表",
+        "辅助电气",
+        "报警灯",
+        "安全处置"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-04",
+      "chapterNo": 4,
+      "topic": "仪表与辅助电气"
+    },
+    {
+      "id": "qb-v2-auto-elec-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车仪表与辅助电气，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "机油压力报警灯点亮说明机油压力过高，无需处理"
+        },
+        {
+          "id": "B",
+          "text": "雨刮与洗涤系统包括刮水器、洗涤泵、储液罐和喷嘴等，用于清除风窗玻璃上的雨水、雪和污物"
+        },
+        {
+          "id": "C",
+          "text": "中控门锁和电动车窗属于辅助电气设备，通常由车身控制模块根据开关信号进行控制"
+        },
+        {
+          "id": "D",
+          "text": "发动机运转时充电指示灯持续点亮，可能表示充电系统存在异常，应进行检查"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。雨刮与洗涤系统由刮水器、洗涤泵、储液罐、喷嘴等组成，用于清除风窗玻璃上的雨水、雪和污物，B 正确；中控门锁和电动车窗属于辅助电气设备，通常由车身控制模块根据开关信号控制，C 正确；发动机运转时充电指示灯持续点亮，可能表示发电机不发电或充电线路异常，应检查，D 正确。A 错误，机油压力报警灯点亮表示机油压力过低，是需要立即停车检查的故障提示，不能不处理。",
+      "tags": [
+        "仪表",
+        "辅助电气",
+        "雨刮",
+        "充电指示灯"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-04",
+      "chapterNo": 4,
+      "topic": "仪表与辅助电气"
+    },
+    {
+      "id": "qb-v2-auto-elec-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车空调制冷系统中，吸收车内空气热量并使制冷剂由液态变为气态的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "蒸发器"
+        },
+        {
+          "id": "B",
+          "text": "冷凝器"
+        },
+        {
+          "id": "C",
+          "text": "压缩机"
+        },
+        {
+          "id": "D",
+          "text": "膨胀阀"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。蒸发器位于车厢内，低温低压制冷剂在其中吸收流经空气的热量而蒸发，使空气降温，鼓风机再把冷空气送入车厢。B 的冷凝器位于车外，把制冷剂的热量散发到车外空气；C 的压缩机把制冷剂气体压缩成高温高压气体；D 的膨胀阀对制冷剂节流降压。",
+      "tags": [
+        "空调系统",
+        "蒸发器",
+        "制冷原理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-05",
+      "chapterNo": 5,
+      "topic": "空调与舒适系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车空调制冷系统，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制冷剂在冷凝器中吸收车内热量，在蒸发器中向车外放热"
+        },
+        {
+          "id": "B",
+          "text": "传统燃油汽车的空调压缩机由蓄电池直接驱动，发动机不运转时也能正常工作"
+        },
+        {
+          "id": "C",
+          "text": "制冷剂泄漏到大气中不会影响制冷效果，也不会污染环境"
+        },
+        {
+          "id": "D",
+          "text": "制冷系统一般由压缩机、冷凝器、膨胀阀（或节流装置）、蒸发器等组成，制冷剂在系统内循环实现热量转移"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。汽车空调制冷系统一般由压缩机、冷凝器、膨胀阀（或节流管等节流装置）、蒸发器等组成，制冷剂在密闭系统内循环，把车内热量转移到车外。A 把冷凝器和蒸发器的吸、放热位置说反了；B 错误，传统燃油汽车的空调压缩机通常由发动机通过传动带驱动，发动机不运转时压缩机不工作；C 错误，制冷剂泄漏会导致制冷能力下降，部分制冷剂还会破坏臭氧层或加剧温室效应，必须检漏并按规定回收加注。",
+      "tags": [
+        "空调系统",
+        "制冷剂",
+        "压缩机"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-05",
+      "chapterNo": 5,
+      "topic": "空调与舒适系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽车空调制冷系统的基本工作原理，并说明使用空调时应注意的事项（至少写出三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 工作原理：空调压缩机把低温低压制冷剂气体压缩成高温高压气体；高温高压气体进入冷凝器，向车外空气放出热量后冷凝为液体；液态制冷剂经膨胀阀（或节流装置）节流降压，变成低温低压的雾状气液混合物进入蒸发器；在蒸发器中，制冷剂吸收流过蒸发器空气的热量而蒸发为气体，使空气温度降低，鼓风机把冷却后的空气送入车厢；吸热后的制冷剂气体又被压缩机吸入，如此循环，实现把车内热量转移到车外。\n(2) 注意事项：①使用前关闭车窗，合理使用内、外循环，长时间内循环后适时通风换气；②定期检查和更换空调滤芯，保持出风清洁、畅通；③定期检查制冷剂和管路，发现制冷不足、异味或泄漏及时检修，制冷剂应由专业人员使用设备回收和加注，不得随意排入大气；④避免长时间怠速开空调，注意通风，防止一氧化碳中毒和车内缺氧；⑤制冷系统检修时注意制冷剂低温冻伤和压力伤害，不擅自拆解管路。\n评分要点：工作原理答出“压缩、冷凝放热、节流降压、蒸发吸热”四个环节得3分；注意事项答出三点及以上得2分；表述符合安全环保要求得1分。意思相近即可。",
+      "explanation": "本题考查空调制冷系统的工作原理和使用注意事项。制冷循环通过压缩机、冷凝器、膨胀阀和蒸发器完成，制冷剂在蒸发器中吸热、在冷凝器中放热，从而把车内热量转移到车外；使用中要兼顾制冷效果、空气质量、安全与环保，尤其注意通风和制冷剂回收。",
+      "tags": [
+        "空调系统",
+        "制冷循环",
+        "使用注意事项"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-05",
+      "chapterNo": 5,
+      "topic": "空调与舒适系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车空调与舒适系统，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传统燃油汽车的暖风系统通常利用发动机冷却液的热量加热空气，再送入车厢"
+        },
+        {
+          "id": "B",
+          "text": "空调制冷剂可以任意排放到大气中，不会影响环境"
+        },
+        {
+          "id": "C",
+          "text": "空调滤清器堵塞只会影响出风声音，不会影响制冷效果和空气质量"
+        },
+        {
+          "id": "D",
+          "text": "空调制冷不足可能与制冷剂不足、压缩机工作不良、冷凝器散热不良或空调滤芯堵塞等有关"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。传统燃油汽车的暖风系统通常利用发动机冷却液的热量加热空气后送入车厢，A 正确；空调制冷不足可能与制冷剂不足或泄漏、压缩机工作不良、冷凝器散热不良、空调滤芯堵塞等有关，D 正确。B 错误，制冷剂随意排放会影响环境，必须使用回收设备按规定处理；C 错误，空调滤清器堵塞会减小风量、影响制冷效果，还可能滋生细菌、产生异味，影响空气质量。",
+      "tags": [
+        "空调系统",
+        "暖风",
+        "空调滤清器",
+        "制冷不足"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-05",
+      "chapterNo": 5,
+      "topic": "空调与舒适系统"
+    },
+    {
+      "id": "qb-v2-auto-elec-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车电路中，熔断器（保险丝）的主要作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "升高电压，保证用电设备正常工作"
+        },
+        {
+          "id": "B",
+          "text": "储存电能，供发动机起动时使用"
+        },
+        {
+          "id": "C",
+          "text": "当电路电流超过允许值时熔断，切断电路以保护线路和用电设备"
+        },
+        {
+          "id": "D",
+          "text": "把交流电变为直流电，向蓄电池充电"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。熔断器串联在电路上，当电路发生短路或过载、电流超过允许值时，熔体熔断而切断电路，保护线束和用电设备。A 错误，熔断器不能升高电压；B 错误，储存电能的是蓄电池；D 错误，把交流电变为直流电的是整流器。",
+      "tags": [
+        "汽车电路",
+        "熔断器",
+        "电路保护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-06",
+      "chapterNo": 6,
+      "topic": "汽车电路识图与故障检修"
+    },
+    {
+      "id": "qb-v2-auto-elec-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车电路识图，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "汽车用电设备通常采用串联连接，任何一个用电器断路都会使全部用电器停止工作"
+        },
+        {
+          "id": "B",
+          "text": "读电路图时应先找到电源、熔断器、开关、继电器和用电设备，沿电流路径分析控制关系与搭铁回路"
+        },
+        {
+          "id": "C",
+          "text": "电路图中导线标注的截面积越大，表示导线越细，允许通过的电流越小"
+        },
+        {
+          "id": "D",
+          "text": "搭铁就是电源正极与车身金属直接相连"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。读汽车电路图时，一般先找到电源、熔断器、开关、继电器和用电设备，再沿电流路径分析控制关系和搭铁回路，弄清各支路的工作条件。A 错误，汽车用电设备大多并联连接，各支路可独立工作；C 错误，导线截面积越大，导线越粗，允许通过的电流越大；D 错误，搭铁是电源负极（或电路负极）与车身金属连接，车身作为公共回路。",
+      "tags": [
+        "汽车电路",
+        "电路识图",
+        "搭铁"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-06",
+      "chapterNo": 6,
+      "topic": "汽车电路识图与故障检修"
+    },
+    {
+      "id": "qb-v2-auto-elec-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在检修汽车电路时，常用的基本方法有哪些（至少写出三种）？使用试灯或万用表检查电路时应注意哪些事项（至少写出三点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 常用方法：直观检查法，观察线束、插接件、熔断器、用电设备有无松动、破损、烧蚀、异味等；断路法（分段断开法），通过分段断开线路或用电设备判断故障所在；短路法，用导线或工具短接某段线路，观察故障现象变化以判断断路位置（电子电路中慎用）；替换法，用确认良好的同规格元件替换可疑元件；试灯法，用试灯检查电路是否有电；万用表测量法，测量电压、电阻、通断或电流；示波器法，观察信号波形；必要时使用诊断仪读取故障信息或数据流。\n(2) 注意事项：作业前了解电路图、线路走向和连接关系，关闭点火开关并断开相关电源；正确选择万用表的挡位和量程，测电压时表笔并联、注意极性，测电阻和通断时必须断电，禁止用电流挡测电压；试灯应选择合适功率，避免大电流损坏电子控制单元，检查电子电路时优先使用高输入阻抗万用表；不得随意短接线路或加大熔断器规格；涉及安全气囊、新能源汽车高压系统等，应由具备资质的人员按规范操作，不擅自作业；维修后检查线路连接、固定和绝缘，恢复原状后通电验证。\n评分要点：常用方法答出三种及以上得3分；注意事项答出三点及以上得2分；体现先断电、防止损坏电子元件等安全规范得1分。意思相近即可。",
+      "explanation": "本题考查汽车电路检修的基本方法和仪表使用注意事项。检修应遵循先分析原理、后动手检测，先简单后复杂的原则；使用试灯和万用表时要选对挡位和量程，测电阻必须断电，并注意保护电子控制单元和人身安全。",
+      "tags": [
+        "汽车电路",
+        "故障检修",
+        "万用表",
+        "试灯"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-06",
+      "chapterNo": 6,
+      "topic": "汽车电路识图与故障检修"
+    },
+    {
+      "id": "qb-v2-auto-elec-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车电路识图与故障检修，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "更换熔断器时，可以用铜丝或额定电流更大的熔断器代替，以彻底排除熔断故障"
+        },
+        {
+          "id": "B",
+          "text": "用万用表测量某支路电阻时，应保持电路通电，以便读数更准确"
+        },
+        {
+          "id": "C",
+          "text": "汽车电路一般采用单线制、负极搭铁，多数用电设备并联连接"
+        },
+        {
+          "id": "D",
+          "text": "查找短路故障时，可分段断开用电设备或线路，观察故障现象是否消失，逐步缩小范围"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。汽车电路一般采用单线制、负极搭铁，多数用电设备并联连接，C 正确；查找短路故障时，可分段断开用电设备或线路，观察故障现象是否消失，逐步缩小故障范围，D 正确。A 错误，用铜丝或更大额定电流的熔断器代替会失去过流保护作用，可能烧毁线束甚至引发火灾；B 错误，测量电阻必须断电，带电测量不仅读数不准，还可能损坏万用表。",
+      "tags": [
+        "汽车电路",
+        "单线制",
+        "短路故障",
+        "检修安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-elec",
+      "courseTitle": "汽车电气设备",
+      "pointId": "v2-auto-elec-06",
+      "chapterNo": 6,
+      "topic": "汽车电路识图与故障检修"
+    },
+    {
+      "id": "qb-v2-auto-diag-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在汽车维护制度中，以清洁、补给和安全检视为中心，通常由驾驶员在出车前、行车中和收车后执行的维护是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "日常维护"
+        },
+        {
+          "id": "B",
+          "text": "一级维护"
+        },
+        {
+          "id": "C",
+          "text": "二级维护"
+        },
+        {
+          "id": "D",
+          "text": "总成修理"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。日常维护由驾驶员在出车前、行车中和收车后执行，以清洁、补给和安全检视为中心。B 的一级维护通常以清洁、润滑、紧固为中心；C 的二级维护通常以检查、调整为中心，并包含轮胎换位等作业；D 的总成修理属于修理作业，不属于日常维护。",
+      "tags": [
+        "汽车维护",
+        "日常维护",
+        "保养制度"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-01",
+      "chapterNo": 1,
+      "topic": "汽车维护制度与保养项目"
+    },
+    {
+      "id": "qb-v2-auto-diag-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于汽车维护与保养项目，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "机油滤清器在维护中只需清洁，不需要按周期更换"
+        },
+        {
+          "id": "B",
+          "text": "制动液具有吸湿性，长期使用后含水量升高会降低沸点、影响制动性能，应按维护周期检查并按需更换"
+        },
+        {
+          "id": "C",
+          "text": "冷却液只需检查颜色，不需要检查液位和冰点"
+        },
+        {
+          "id": "D",
+          "text": "轮胎气压过高或过低都不会影响行驶安全和轮胎寿命"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。制动液具有吸湿性，长期使用后含水量升高会使沸点降低，制动时容易产生气泡，导致制动力下降，因此应按维护周期检查并按需更换。A 错误，机油滤清器过滤机油中的杂质，应按周期更换；C 错误，冷却液要检查液位、冰点或状态以及有无泄漏；D 错误，轮胎气压过高会使接地面积减小、磨损加剧，过低会使胎侧变形增大、温度升高、油耗增加，均影响行驶安全和轮胎寿命。",
+      "tags": [
+        "汽车维护",
+        "制动液",
+        "冷却液",
+        "轮胎气压"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-01",
+      "chapterNo": 1,
+      "topic": "汽车维护制度与保养项目"
+    },
+    {
+      "id": "qb-v2-auto-diag-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述汽车定期维护的主要内容（从发动机、底盘、电气三个方面各写出一项），并说明为什么不能只凭“车辆能正常行驶”就省略维护项目。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 发动机方面：按周期更换机油和机油滤清器，检查空气滤清器、冷却液液位和状态、传动带、火花塞及有无油液渗漏等。\n(2) 底盘方面：检查轮胎气压、磨损和换位，检查制动片（盘）磨损、制动液液位与状态，检查转向拉杆球头、悬架减振器、传动轴防尘套等。\n(3) 电气方面：检查蓄电池状态和接线柱、发电机充电情况、灯光、喇叭、雨刮、仪表报警及线束连接等。\n(4) 不能省略的原因：许多零部件磨损、老化是逐渐发展的，早期往往没有明显驾驶感觉；定期检查可以及早发现制动、轮胎、转向、线束等方面的安全隐患，避免小故障扩大为事故；同时有利于保持车辆动力性、经济性和排放性能，延长使用寿命。维护应按车辆使用说明书和维护手册规定的周期和项目进行，并结合使用环境、路况和车辆实际状况合理调整，保留维护记录。\n评分要点：发动机、底盘、电气三方面各答出一项具体项目得3分；答出“早期隐患不易察觉、预防事故、保持性能”等理由得2分；答出按维护手册和实际使用情况合理调整得1分。意思相近即可。",
+      "explanation": "本题考查汽车定期维护的主要内容和预防性维护的意义。维护项目覆盖发动机、底盘、电气等多个系统，其价值在于在故障和磨损的早期发现并处理；车辆能够正常行驶并不代表各系统状态良好，制动、轮胎、转向等部位一旦失效后果严重，因此不能省略规定的维护项目。",
+      "tags": [
+        "汽车维护",
+        "定期维护",
+        "保养项目"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-01",
+      "chapterNo": 1,
+      "topic": "汽车维护制度与保养项目"
+    },
+    {
+      "id": "qb-v2-auto-diag-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于汽车维护制度与保养项目，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "日常维护由驾驶员在出车前、行车中和收车后执行，以清洁、补给和安全检视为中心"
+        },
+        {
+          "id": "B",
+          "text": "维护作业应参照车辆使用说明书和维护手册规定的周期与项目进行，并可结合使用条件合理调整"
+        },
+        {
+          "id": "C",
+          "text": "二级维护的主要工作只是更换机油和机油滤清器，不需要检查制动和轮胎"
+        },
+        {
+          "id": "D",
+          "text": "只要车辆外观干净，就可以不检查制动液液位和轮胎气压"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。日常维护由驾驶员在出车前、行车中和收车后执行，以清洁、补给和安全检视为中心，A 正确；维护作业应参照车辆使用说明书和维护手册规定的周期与项目，并结合使用条件合理调整，B 正确。C 错误，二级维护通常以检查、调整为中心，需要检查制动、轮胎等，不只是更换机油和机油滤清器；D 错误，外观清洁与制动液液位、轮胎气压等安全项目无关，不能据此省略检查。",
+      "tags": [
+        "汽车维护",
+        "维护制度",
+        "保养项目"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-01",
+      "chapterNo": 1,
+      "topic": "汽车维护制度与保养项目"
+    },
+    {
+      "id": "qb-v2-auto-diag-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "用分度值为 0.02 mm 的游标卡尺测量某工件外径，主尺读数为 12 mm，游标尺上第 8 条刻线与主尺刻线对齐，则测量结果为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.08 mm"
+        },
+        {
+          "id": "B",
+          "text": "12.80 mm"
+        },
+        {
+          "id": "C",
+          "text": "12.16 mm"
+        },
+        {
+          "id": "D",
+          "text": "12.20 mm"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。游标卡尺读数等于主尺读数加上游标对齐格数乘以分度值，即 12 mm + 8 × 0.02 mm = 12.16 mm。A 误把 8 格当成 0.08 mm；B 把 0.16 mm 误读为 0.80 mm；D 误把 10 格对应的 0.20 mm 当成结果。",
+      "tags": [
+        "量具",
+        "游标卡尺",
+        "读数"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-02",
+      "chapterNo": 2,
+      "topic": "常用工具、量具与检测设备"
+    },
+    {
+      "id": "qb-v2-auto-diag-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "关于常用量具和检测设备的使用，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "外径千分尺使用前不需要检查零位，测量时可以用力转动微分筒直到工件变形"
+        },
+        {
+          "id": "B",
+          "text": "用万用表测量电阻时，应在电路通电状态下进行，读数才准确"
+        },
+        {
+          "id": "C",
+          "text": "用气缸压力表测量汽油机气缸压力时，应将节气门完全关闭，以便测得准确读数"
+        },
+        {
+          "id": "D",
+          "text": "使用外径千分尺测量前应检查零位，测量时轻轻转动棘轮（测力装置），使测量面与工件可靠接触并避免用力过大"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。外径千分尺使用前应清洁测量面并检查零位；测量时轻轻转动棘轮（测力装置），使测量面与工件可靠接触，避免用力过大导致测微螺杆变形或读数失真。A 错误，不校零和用力过拧都会造成测量误差甚至损坏量具；B 错误，测电阻必须断电；C 错误，测量汽油机气缸压力时通常应使节气门全开，并按规定断开点火或喷油等，以获得准确读数并保证安全。",
+      "tags": [
+        "量具",
+        "千分尺",
+        "万用表",
+        "气缸压力表"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-02",
+      "chapterNo": 2,
+      "topic": "常用工具、量具与检测设备"
+    },
+    {
+      "id": "qb-v2-auto-diag-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述使用游标卡尺测量工件外径时的操作要点，并说明用万用表测量电压和电阻时的主要注意事项。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 游标卡尺测量外径的操作要点：使用前清洁测量爪和工件测量面，检查零位；根据工件尺寸选择合适量程；测量时使两测量爪与工件轴线垂直、轻轻卡住工件，测量力适中，不歪斜、不强行卡入；读数时先读主尺整毫米数，再读游标尺与主尺对齐刻线对应的格数乘以分度值，两者相加；可在不同位置多次测量取平均值；使用后清洁、涂防锈油、放回盒内，避免碰撞和锈蚀。\n(2) 万用表注意事项：测量前确认挡位和量程，电压挡、电阻挡、电流挡不能混用；测电压时表笔与被测电路并联，注意红、黑表笔极性和交流、直流挡位，量程应大于估计值；测电阻时必须先切断被测电路电源，且不能接触表笔金属部分；测通断同样应在断电状态下进行；禁止用电流挡测电压；测量电子控制电路时宜选用高输入阻抗万用表，防止损坏电子元件；使用完毕关闭电源或拨至合适挡位。\n评分要点：游标卡尺操作要点答出“清洁校零、垂直轻卡、正确读数、使用后保养”中三点及以上得3分；万用表注意事项答出“选挡选量程、测压并联、测阻断电、禁止电流挡测压”中三点及以上得3分。意思相近即可。",
+      "explanation": "本题考查游标卡尺和万用表的基本操作规范。游标卡尺读数为“主尺读数 + 对齐格数 × 分度值”，测量时要注意清洁、校零、测量力和测量位置；万用表使用时要先选对挡位和量程，测电压并联、测电阻断电，避免因挡位错误或带电测量损坏仪表和电子元件。",
+      "tags": [
+        "量具",
+        "游标卡尺",
+        "万用表",
+        "操作规范"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-02",
+      "chapterNo": 2,
+      "topic": "常用工具、量具与检测设备"
+    },
+    {
+      "id": "qb-v2-auto-diag-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于常用工具、量具与检测设备，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用扭力扳手紧固螺栓时，应按规定的扭矩值和拧紧顺序操作，避免超拧或漏拧"
+        },
+        {
+          "id": "B",
+          "text": "用万用表测量电阻时，必须保持被测电路通电，才能得到准确读数"
+        },
+        {
+          "id": "C",
+          "text": "使用举升机或千斤顶升起车辆时，应选择正确的支撑点，并在作业前用安全支架可靠支撑"
+        },
+        {
+          "id": "D",
+          "text": "使用诊断仪读取数据流前，应先确认诊断设备与车辆连接正确、点火开关位置合适，再按提示操作"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。扭力扳手应按规定的扭矩值和拧紧顺序紧固螺栓，避免超拧、漏拧或螺栓变形，A 正确；举升车辆应选择正确支撑点并用安全支架可靠支撑，C 正确；使用诊断仪前应确认连接正确、点火开关位置合适并按提示操作，D 正确。B 错误，万用表测电阻必须断电，带电测量会损坏仪表并使读数失去意义。",
+      "tags": [
+        "工具",
+        "扭力扳手",
+        "举升设备",
+        "诊断仪"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-02",
+      "chapterNo": 2,
+      "topic": "常用工具、量具与检测设备"
+    },
+    {
+      "id": "qb-v2-auto-diag-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "发动机起动时，起动机能带动曲轴正常转动，但发动机不能着火运转。首先应检查（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轮胎气压是否正常"
+        },
+        {
+          "id": "B",
+          "text": "燃油是否充足、点火系统能否正常产生电火花"
+        },
+        {
+          "id": "C",
+          "text": "制动液液位是否正常"
+        },
+        {
+          "id": "D",
+          "text": "空调制冷剂是否充足"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。起动机能带动曲轴正常转动，说明蓄电池和起动系统基本正常，发动机不能着火应重点检查燃油供给和点火系统，如燃油是否充足、喷油器是否喷油、火花塞能否正常跳火，以及进气和气缸压缩是否正常等。A、C、D 分别属于行驶系、制动系和空调系统，与发动机能否着火没有直接关系。",
+      "tags": [
+        "发动机",
+        "起动故障",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-03",
+      "chapterNo": 3,
+      "topic": "发动机常见故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某汽油机怠速时抖动明显、加速无力，检查发现某一缸工作不良。下列检查思路中，比较合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按“先易后难、先外后内”的原则，检查该缸火花塞、点火线圈、喷油器及进气密封情况，必要时做气缸压力对比"
+        },
+        {
+          "id": "B",
+          "text": "直接更换发动机总成，不必做基础检查"
+        },
+        {
+          "id": "C",
+          "text": "只要故障提示灯熄灭，故障就算排除，不必查找原因"
+        },
+        {
+          "id": "D",
+          "text": "先拆解气缸盖检查气缸垫，再检查火花塞和喷油器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。对单缸工作不良的故障，应先从外部、易检查的部位入手，检查该缸火花塞、点火线圈、喷油器和进气密封等，必要时做各缸气缸压力对比，逐步判断是点火、喷油、进气还是气缸密封问题。B 错误，未诊断就更换发动机总成成本高且可能无法解决问题；C 错误，故障提示灯熄灭不等于故障原因已排除；D 错误，拆解气缸盖属于较大作业，应在基础检查之后再决定，不能作为首选。",
+      "tags": [
+        "发动机",
+        "单缸工作不良",
+        "诊断思路"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-03",
+      "chapterNo": 3,
+      "topic": "发动机常见故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某汽车发动机出现排气冒蓝烟、机油消耗明显增加的现象。请分析可能的原因，并说明初步检查步骤和维修注意事项。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：活塞环磨损、卡滞或断裂，导致气缸密封不良、机油窜入燃烧室；气缸壁磨损或拉伤；气门油封老化、损坏，使机油经气门导管进入燃烧室；曲轴箱通风系统工作不良，曲轴箱压力过高，机油被吸入进气道；装有涡轮增压器的发动机，增压器油封损坏也可能使机油进入进排气系统；此外，机油加注过多或使用规格不符的机油也会加重机油消耗和蓝烟。\n(2) 初步检查步骤：先询问并确认故障出现的时机和条件（冷起动、怠速、加速时是否明显），检查机油液位和规格、外部有无漏油；检查曲轴箱通风系统是否堵塞、管路是否老化；检查火花塞积碳和电极状况；进行气缸压力测试或漏气率测试，必要时用内窥镜观察缸壁、气门；结合各缸工作情况和排气烟色判断故障部位。\n(3) 维修注意事项：先诊断后维修，不盲目拆解或只靠添加剂掩盖问题；按规范拆装，保持清洁，注意螺栓扭矩、正时和油封安装质量；更换活塞环、气门油封或增压器油封等应按诊断结果实施；维修后按规定加注机油，复查机油液位和排气烟色，并做路试验证。\n评分要点：原因答出活塞环、气缸壁、气门油封、曲轴箱通风、增压器油封中三项及以上得2分；检查步骤答出机油液位、外部检漏、曲轴箱通风、气缸压力或漏气率测试、内窥镜等中三项及以上得2分；维修注意事项答出先诊断后维修、规范拆装、维修后复查得2分。意思相近即可。",
+      "explanation": "本题考查发动机烧机油类故障的原因分析和检修思路。排气冒蓝烟且机油消耗增加，通常说明机油进入了燃烧室，可能来自活塞环与气缸壁间隙、气门油封、曲轴箱通风系统或增压器油封等；检查时应从机油液位、外部泄漏、通风系统和气缸密封性逐项排查，维修要在明确原因后进行并做好维修后验证。",
+      "tags": [
+        "发动机",
+        "烧机油",
+        "故障诊断",
+        "维修"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-03",
+      "chapterNo": 3,
+      "topic": "发动机常见故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于发动机常见故障诊断，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "发动机水温过高时，应立即打开散热器盖检查冷却液，以便快速降温"
+        },
+        {
+          "id": "B",
+          "text": "冷起动困难可能与蓄电池电量不足、起动系统故障、燃油供给不足或点火能量弱等有关"
+        },
+        {
+          "id": "C",
+          "text": "诊断发动机故障时，应结合故障现象、工作原理和检测数据进行分析，先简单后复杂，避免盲目更换零件"
+        },
+        {
+          "id": "D",
+          "text": "排气冒黑烟通常说明混合气过稀，应减少喷油量"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。冷起动困难的原因可能涉及蓄电池电量不足、起动系统故障、燃油供给不足、点火能量弱以及进气或气缸压缩异常等，B 正确；诊断发动机故障应结合故障现象、工作原理和检测数据，先简单后复杂，避免盲目更换零件，C 正确。A 错误，水温过高时不能立即打开散热器盖，以免高温冷却液喷出烫伤，应停车自然降温后再检查；D 错误，排气冒黑烟通常说明混合气过浓、燃烧不完全，而不是过稀。",
+      "tags": [
+        "发动机",
+        "故障诊断",
+        "冷起动",
+        "排烟"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-03",
+      "chapterNo": 3,
+      "topic": "发动机常见故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车行驶中制动时，车辆明显向道路一侧偏转，这种现象通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制动拖滞"
+        },
+        {
+          "id": "B",
+          "text": "制动失效"
+        },
+        {
+          "id": "C",
+          "text": "制动异响"
+        },
+        {
+          "id": "D",
+          "text": "制动跑偏"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。制动时车辆明显向一侧偏转，说明左右车轮制动力不一致或悬架、转向等部位存在异常，这种现象称为制动跑偏。A 的制动拖滞指松开制动踏板后制动不能及时解除；B 的制动失效指制动力严重不足或完全丧失；C 的制动异响指制动时产生异常噪声。",
+      "tags": [
+        "制动系统",
+        "制动跑偏",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-04",
+      "chapterNo": 4,
+      "topic": "底盘与制动系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某汽车行驶中车轮处发出“嗡嗡”声，车速越高声音越明显，转弯时声音有所变化。下列检查思路中，比较合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接判定为发动机故障，拆检发动机"
+        },
+        {
+          "id": "B",
+          "text": "只要把音响声音调大，就可以不必处理"
+        },
+        {
+          "id": "C",
+          "text": "检查轮胎气压与磨损、车轮轴承间隙及润滑、半轴与等速万向节、制动器是否有干涉，必要时举升车辆转动车轮判断声源"
+        },
+        {
+          "id": "D",
+          "text": "先更换制动片，若无效再检查轮胎"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。车轮处随车速变化的“嗡嗡”声，可能来自轮胎磨损不均或气压异常、车轮轴承磨损松旷、半轴或等速万向节、制动器干涉等；应检查轮胎、轴承、传动部件和制动器，必要时举升车辆转动车轮查找声源。A 错误，声源在车轮处，不应先拆检发动机；B 错误，异响可能是行驶系或制动系故障的早期表现，不能靠调大音响掩盖；D 错误，应先检查再确定维修项目，盲目更换制动片可能无法排除故障。",
+      "tags": [
+        "底盘",
+        "车轮异响",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-04",
+      "chapterNo": 4,
+      "topic": "底盘与制动系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某汽车制动时感觉制动踏板行程变长、踏板发软，制动力明显下降。请分析可能的原因，并说明检查与处置原则。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：制动系统内进入空气，例如更换制动液或检修管路后未排净空气；制动液不足或管路、主缸、轮缸（制动钳）泄漏；制动液变质、含水量升高或连续制动产生气阻；主缸或轮缸密封件损坏；制动器间隙过大、摩擦片（制动片）磨损严重或表面有油污；制动助力系统或 ABS 工作异常（视车型）；制动踏板自由行程调整不当等。\n(2) 检查与处置原则：发现制动异常应立即减速，在确保安全的前提下靠边停车，不得带故障继续高速行驶；检查制动液液位和有无泄漏，检查制动片、制动盘（鼓）磨损和制动器间隙；按规定排净系统空气、补充或更换符合要求的制动液；修复泄漏或损坏部件，检查助力装置和 ABS 工作状态；维修后检查踏板自由行程和制动液液位，进行低速路试确认制动性能正常后方可交付。\n(3) 安全提示：制动液有毒、有腐蚀性，避免接触皮肤和眼睛，按环保要求处理废液；不使用不同规格或劣质制动液；制动系统关乎行车安全，没有把握时应由专业维修人员处理。\n评分要点：原因答出系统有空气、制动液不足或泄漏、制动液变质或气阻、密封件损坏、制动器磨损等中三项及以上得3分；处置答出安全停车、检查液位和泄漏、排空气、更换或维修、路试验证中三点及以上得2分；体现安全操作和环保意识得1分。意思相近即可。",
+      "explanation": "本题考查制动踏板发软、行程变长和制动力下降的原因与处置。液压制动系统依靠不可压缩的制动液传递压力，系统中有空气、制动液不足或泄漏、密封件损坏等都会使踏板发软、行程变长；处置时应把安全停车放在首位，查明原因、排空气、修复泄漏并完成路试验证。",
+      "tags": [
+        "制动系统",
+        "踏板发软",
+        "故障诊断",
+        "检修安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-04",
+      "chapterNo": 4,
+      "topic": "底盘与制动系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于底盘与制动系统故障诊断，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "制动跑偏一定是轮胎气压过高造成的，不需要检查制动器"
+        },
+        {
+          "id": "B",
+          "text": "车辆行驶中制动拖滞可能表现为制动鼓或制动盘发热、油耗增加、加速无力，原因可能包括制动器回位不良、制动液管路堵塞或驻车制动调整不当等"
+        },
+        {
+          "id": "C",
+          "text": "转向时发出“咔咔”声并伴有抖动，可能与半轴等速万向节磨损或转向拉杆球头松旷有关"
+        },
+        {
+          "id": "D",
+          "text": "检查悬架漏油和减振器失效时，可观察减振器筒体有无油迹，并通过按压车身、路试观察回弹情况等辅助判断"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。制动拖滞会使制动鼓或制动盘发热、行驶阻力增大，表现为油耗增加、加速无力，原因可能包括制动器回位不良、制动液管路堵塞或驻车制动调整不当等，B 正确；转向时出现“咔咔”声并伴有抖动，可能与半轴等速万向节磨损或转向拉杆球头松旷有关，C 正确；检查减振器漏油和失效可观察筒体油迹，并通过按压车身、路试观察回弹情况辅助判断，D 正确。A 错误，制动跑偏可能由左右制动力不一致、轮胎气压或磨损差异、悬架或转向系统异常等引起，需要系统检查，不能武断认定。",
+      "tags": [
+        "底盘",
+        "制动系统",
+        "制动拖滞",
+        "悬架"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-04",
+      "chapterNo": 4,
+      "topic": "底盘与制动系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "汽车前照灯一侧不亮，另一侧正常。首先应检查（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "该侧灯泡是否损坏、相应熔断器和插接件是否正常"
+        },
+        {
+          "id": "B",
+          "text": "发动机机油液位是否正常"
+        },
+        {
+          "id": "C",
+          "text": "轮胎气压是否正常"
+        },
+        {
+          "id": "D",
+          "text": "冷却液冰点是否合格"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。前照灯一侧不亮、另一侧正常，说明公共电源和灯光开关基本正常，应重点检查不亮一侧的灯泡是否损坏、该支路熔断器是否熔断、插接件和搭铁是否松动或氧化。B、C、D 分别属于发动机润滑、行驶系和冷却系统，与前照灯单侧不亮没有直接关系。",
+      "tags": [
+        "电气系统",
+        "前照灯",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-05",
+      "chapterNo": 5,
+      "topic": "电气与空调系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某汽车空调制冷效果差。下列排查思路中，比较合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先直接补充制冷剂，不需要检查泄漏和系统压力"
+        },
+        {
+          "id": "B",
+          "text": "只要压缩机转动，就说明制冷系统完全正常"
+        },
+        {
+          "id": "C",
+          "text": "制冷效果差只可能是鼓风机故障"
+        },
+        {
+          "id": "D",
+          "text": "检查空调滤芯是否堵塞、冷凝器表面是否脏污、制冷剂是否不足或泄漏、压缩机及膨胀阀工作是否正常，并结合压力表读数判断"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空调制冷效果差可能由空调滤芯堵塞、冷凝器散热不良、制冷剂不足或泄漏、压缩机工作不良、膨胀阀异常、风门控制异常等多种原因造成，应结合外观检查、压力表读数和必要的数据检测综合判断。A 错误，未检漏就补加制冷剂可能掩盖泄漏，制冷剂还会再次流失；B 错误，压缩机转动不代表其压缩性能和系统压力正常；C 错误，鼓风机只是送风部件，制冷效果差的原因不止一种。",
+      "tags": [
+        "空调系统",
+        "制冷效果差",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-05",
+      "chapterNo": 5,
+      "topic": "电气与空调系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某汽车发动机运转时充电指示灯持续点亮，同时蓄电池有亏电现象。请分析可能的原因，并说明初步检查步骤和安全注意事项。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可能原因：发电机传动带松弛、打滑或断裂；发电机发电不足或不发电，如电刷与滑环接触不良、整流器损坏、定子或转子绕组故障、电压调节器损坏等；充电线路断路、接触不良或搭铁不良；蓄电池老化、硫化、极柱氧化或连接松动（蓄电池本身存电不足也会加重亏电现象）；充电指示灯线路或仪表显示异常造成误报；相关熔断器熔断等。\n(2) 初步检查步骤：先进行外观检查，查看传动带张紧度和磨损、发电机与蓄电池之间的线束和插接件、蓄电池极柱有无氧化或松动；用万用表测量蓄电池静态电压，起动后测量发电机输出电压并与蓄电池端电压比较；检查发电机搭铁和充电线路是否接触良好；必要时用诊断仪读取充电系统相关数据流，或使用发电机测试设备检测；检查蓄电池容量和健康状态。\n(3) 安全注意事项：作业时避免金属工具同时接触蓄电池正极和车身搭铁造成短路；不随意短接线路或拆除蓄电池后继续运转发动机；检查旋转部件时防止衣物、手部被传动带卷入；蓄电池电解液有腐蚀性，避免接触皮肤和眼睛，充电区域保持通风；涉及发电机、蓄电池更换或线路维修时按维修手册规范操作，不确定时交由专业人员处理。\n评分要点：原因答出传动带、发电机故障、线路接触不良、蓄电池故障等中三项及以上得3分；检查步骤答出外观检查、万用表测电压、检查线路或搭铁、检测蓄电池等中三点及以上得2分；安全注意事项答出防短路、防旋转部件伤人、防电解液伤害等中两点及以上得1分。意思相近即可。",
+      "explanation": "本题考查充电系统故障的判断与安全检修。充电指示灯常亮且蓄电池亏电，通常说明发电机发电不足或充电线路不能把电能送到蓄电池，也可能与传动带、调节器或蓄电池本身有关；检查应按外观检查、电压测量、线路和蓄电池检测的顺序进行，操作中注意防短路、防旋转部件伤害和防电解液腐蚀。",
+      "tags": [
+        "电气系统",
+        "充电系统",
+        "蓄电池",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-05",
+      "chapterNo": 5,
+      "topic": "电气与空调系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于电气与空调系统故障诊断，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "更换熔断器前应先查明熔断原因，排除短路或过载故障，不能随意加大熔断器额定电流"
+        },
+        {
+          "id": "B",
+          "text": "空调系统制冷剂不足时，可以直接向大气排放剩余制冷剂后再加注，无需回收"
+        },
+        {
+          "id": "C",
+          "text": "只要仪表盘上没有故障灯点亮，就说明电气系统完全正常，无需检查"
+        },
+        {
+          "id": "D",
+          "text": "空调制冷不足可能与制冷剂泄漏、压缩机工作不良、冷凝器散热差、空调滤芯堵塞或风口控制异常等有关"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。熔断器熔断说明电路可能存在短路或过载，应先查明原因，排除故障后更换同规格熔断器，不能随意加大额定电流，A 正确；空调制冷不足可能与制冷剂泄漏、压缩机工作不良、冷凝器散热差、空调滤芯堵塞或风口控制异常等有关，D 正确。B 错误，制冷剂应使用专业设备回收，不得直接排入大气；C 错误，仪表盘没有故障灯不代表电气系统完全正常，一些早期故障或未监测的电路异常不会点亮故障灯，仍需按需检查。",
+      "tags": [
+        "电气系统",
+        "空调系统",
+        "熔断器",
+        "故障诊断"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-05",
+      "chapterNo": 5,
+      "topic": "电气与空调系统故障诊断"
+    },
+    {
+      "id": "qb-v2-auto-diag-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列选项中，符合纯电动汽车基本特征的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只靠内燃机驱动，不装备动力电池"
+        },
+        {
+          "id": "B",
+          "text": "只能使用汽油，不能从外部电源充电"
+        },
+        {
+          "id": "C",
+          "text": "以车载动力电池为能源，由驱动电机驱动车轮，可通过外接电源充电"
+        },
+        {
+          "id": "D",
+          "text": "不需要任何高压安全防护措施"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。纯电动汽车以车载动力电池为能源，由驱动电机把电能转化为机械能驱动车轮，并可通过外接电源给动力电池充电。A 描述的是传统内燃机汽车；B 错误，纯电动汽车不从外部加注汽油，而是通过充电设施补充电能；D 错误，纯电动汽车的高压系统电压远高于人体安全电压，维修和救援必须遵守高压安全规范。",
+      "tags": [
+        "新能源汽车",
+        "纯电动汽车",
+        "基础"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-06",
+      "chapterNo": 6,
+      "topic": "新能源汽车基础与安全作业"
+    },
+    {
+      "id": "qb-v2-auto-diag-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在进行新能源汽车检修作业前，关于高压安全，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要车辆熄火，高压系统就已完全断电，可以直接拆检高压部件"
+        },
+        {
+          "id": "B",
+          "text": "应由经过培训并具备相应资质的人员按规范执行断电、验电、绝缘防护和挂牌上锁等措施，非专业人员不得擅自拆装高压部件"
+        },
+        {
+          "id": "C",
+          "text": "戴普通棉线手套即可接触高压线束和高压接插件"
+        },
+        {
+          "id": "D",
+          "text": "发现高压线束破损时，可以用手直接拉开检查"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。新能源汽车高压系统电压高、能量大，检修作业应由经过专业培训并具备相应资质的人员进行，按规范执行断电、等待电容放电、验电、挂牌上锁和绝缘防护等措施，非专业人员不得擅自拆装高压部件。A 错误，车辆熄火不等于高压系统已经安全断电，必须按规程确认；C 错误，普通棉线手套不能提供高压绝缘防护，应使用检查合格的绝缘手套；D 错误，高压线束破损时带电部位可能暴露，直接用手触碰极其危险，应远离并交由专业人员处置。",
+      "tags": [
+        "新能源汽车",
+        "高压安全",
+        "维修资质"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-06",
+      "chapterNo": 6,
+      "topic": "新能源汽车基础与安全作业"
+    },
+    {
+      "id": "qb-v2-auto-diag-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请简述新能源汽车高压系统维修作业应遵循的基本安全原则，并说明新能源汽车发生碰撞、泡水或起火时现场人员应采取的处置措施。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 维修作业基本安全原则：①人员资质：只有经过专业培训并具备相应资质的人员才能从事高压系统作业，非专业人员不得触碰、拆装高压部件；②识别隔离：识别高压部件、橙色高压线束及警示标识，在作业区域设置警示牌和隔离区；③按规程操作：严格按车辆维修手册规定执行断电、等待电容放电、验电、挂牌上锁等安全流程，确认高压系统无电后方可作业；④个人防护：佩戴检查合格的绝缘手套、护目镜、绝缘鞋，使用绝缘工具，摘除手表、戒指等金属物品；⑤规范作业：不擅自短接高压互锁、不随意改装高压线路，避免同时接触不同电位；作业环境保持干燥通风，远离火源；维修后确认连接可靠、绝缘良好；⑥电池安全：不擅自拆解动力电池，发现电池鼓包、漏液、异味、冒烟等异常，应立即停止作业、疏散人员并联系专业人员处置。\n(2) 碰撞、泡水或起火时的处置：立即在安全前提下停车、关闭车辆电源，开启危险警告灯，在车后设置警示标志并疏散人员至安全区域，拨打报警和救援电话；不要触碰破损的高压部件、橙色线束或泄漏物，不擅自移动车辆；碰撞或泡水后，即使外观完好，也应经专业人员检查动力电池和高压系统绝缘状态，确认安全后方可使用；车辆起火时人员应迅速撤离并报警，在确保自身安全的前提下可使用适用的灭火器材扑救初起火灾，避免吸入烟气；火势较大或有电池热失控风险时，应远离车辆并等待专业消防人员处置，不得冒险靠近。\n评分要点：维修安全原则答出“持证作业、识别隔离、按规程断电验电、绝缘防护、不擅自拆解高压部件”中四点及以上得3分；碰撞或泡水处置答出“安全停车、切断电源、设置警示、疏散报警、不触碰破损高压部件、检查后使用”中三点及以上得2分；起火处置答出“撤离报警、量力扑救初起火灾、避免靠近和吸入烟气”得1分。意思相近即可。",
+      "explanation": "本题考查新能源汽车高压安全作业原则和事故现场处置。高压系统具有高电压、大电流和电池热失控风险，必须由具备资质的人员按规程作业，并做好识别、隔离和绝缘防护；发生碰撞、泡水或起火时，首要任务是保障人员安全、疏散报警和避免直接接触破损高压部件，不能冒险自行处置。",
+      "tags": [
+        "新能源汽车",
+        "高压安全",
+        "应急处置"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-06",
+      "chapterNo": 6,
+      "topic": "新能源汽车基础与安全作业"
+    },
+    {
+      "id": "qb-v2-auto-diag-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于新能源汽车基础与安全作业，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "维修新能源汽车高压系统时，戴上普通棉线手套即可有效防止触电"
+        },
+        {
+          "id": "B",
+          "text": "新能源汽车只要关闭点火开关，高压系统就立即完全断电，可以不经确认直接拆检高压部件"
+        },
+        {
+          "id": "C",
+          "text": "纯电动汽车通常由动力电池、驱动电机和电机控制器等高压部件组成，维修时需识别高压标识和橙色高压线束"
+        },
+        {
+          "id": "D",
+          "text": "新能源汽车发生碰撞、泡水或严重托底后，即使外观完好，也应经专业人员检查高压系统和动力电池状态，确认安全后再使用"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。纯电动汽车通常由动力电池、驱动电机和电机控制器等高压部件组成，维修时需识别高压标识和橙色高压线束，C 正确；发生碰撞、泡水或严重托底后，即使外观完好，也应经专业人员检查高压系统和动力电池状态，确认安全后再使用，D 正确。A 错误，普通棉线手套不具备高压绝缘性能，必须使用合格的绝缘防护用品；B 错误，关闭点火开关后高压系统可能仍有残余电量，必须按规程确认断电、验电后才能作业。",
+      "tags": [
+        "新能源汽车",
+        "高压安全",
+        "事故检查"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-auto-service",
+      "jobTitle": "汽车售后服务顾问",
+      "courseId": "auto-diag",
+      "courseTitle": "汽车故障诊断与维护",
+      "pointId": "v2-auto-diag-06",
+      "chapterNo": 6,
+      "topic": "新能源汽车基础与安全作业"
+    }
+  ]
+}

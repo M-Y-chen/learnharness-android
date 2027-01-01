@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-vibration-wave",
+  "topic": "机械振动与机械波",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-vibration-wave-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于简谐运动，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "简谐运动的回复力是恒力" },
+        { "id": "B", "text": "简谐运动的速度方向总与加速度方向相同" },
+        { "id": "C", "text": "单摆的周期随摆球质量的增大而增大" },
+        { "id": "D", "text": "弹簧振子通过平衡位置时，速度最大，加速度为零" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。弹簧振子做简谐运动时，回复力 $F=-kx$，通过平衡位置时位移 $x=0$，回复力与加速度均为零，速度达到最大，D 正确。回复力大小与位移成正比、方向与位移相反，不是恒力，A 错误；简谐运动的加速度总指向平衡位置，与速度方向不一定相同（例如向平衡位置运动时相同，远离平衡位置时相反），B 错误；单摆的周期 $T=2\\pi\\sqrt{L/g}$ 与摆球质量无关，C 错误。",
+      "tags": ["简谐运动", "回复力", "平衡位置", "单摆周期"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-vibration-wave-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "一列简谐横波沿 $x$ 轴正方向传播。在 $t=0$ 时刻，位于 $x_A=0$ 处的质点 A 位于波峰，位于 $x_B=1.5\\ \\mathrm{m}$ 处的质点 B 位于平衡位置且沿 $y$ 轴负方向运动，A、B 之间（不含 A、B）只有一个波谷。已知该波的周期 $T=0.40\\ \\mathrm{s}$，则该波的波速为（　　）",
+      "options": [
+        { "id": "A", "text": "$15\\ \\mathrm{m/s}$" },
+        { "id": "B", "text": "$7.5\\ \\mathrm{m/s}$" },
+        { "id": "C", "text": "$5.0\\ \\mathrm{m/s}$" },
+        { "id": "D", "text": "$3.75\\ \\mathrm{m/s}$" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。波沿 $x$ 轴正方向传播，A 在波峰，从 A 向右经过 $\\lambda/4$ 处的质点位于平衡位置且向上运动，经过 $3\\lambda/4$ 处的质点位于平衡位置且向下运动；结合“A、B 之间只有一个波谷”，可知 $x_B-x_A=\\frac{3}{4}\\lambda=1.5\\ \\mathrm{m}$，得 $\\lambda=2.0\\ \\mathrm{m}$。由 $v=\\lambda/T$ 得 $v=2.0/0.40\\ \\mathrm{m/s}=5.0\\ \\mathrm{m/s}$，C 正确。A 项误取 $\\lambda/4=1.5\\ \\mathrm{m}$，得 $\\lambda=6.0\\ \\mathrm{m}$、$v=15\\ \\mathrm{m/s}$；B 项误取 $\\lambda/2=1.5\\ \\mathrm{m}$，得 $\\lambda=3.0\\ \\mathrm{m}$、$v=7.5\\ \\mathrm{m/s}$；D 项误把 $x_B-x_A$ 直接当作波长，得 $v=1.5/0.40\\ \\mathrm{m/s}=3.75\\ \\mathrm{m/s}$。",
+      "tags": ["机械波", "波长与波速", "质点振动方向", "波的传播"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-vibration-wave-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在“用单摆测量重力加速度”的实验中，某次测量得到：摆线长 $l=0.980\\ \\mathrm{m}$，摆球直径 $d=2.0\\ \\mathrm{cm}$；将摆球拉开一个很小的角度后由静止释放，摆球在竖直平面内做小角度摆动，测得 $40$ 次全振动所用时间 $t=80.0\\ \\mathrm{s}$。取 $\\pi^2=9.86$。求：\n（1）单摆的摆长 $L$；\n（2）单摆的周期 $T$；\n（3）当地重力加速度 $g$（结果保留三位有效数字）；\n（4）若该同学在计算摆长时漏加了摆球半径，直接用摆线长 $l$ 作为摆长，则测得的重力加速度比真实值偏大还是偏小？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）单摆的摆长等于摆线长加上摆球半径：$L=l+\\frac{d}{2}=0.980\\ \\mathrm{m}+\\frac{0.020}{2}\\ \\mathrm{m}=0.990\\ \\mathrm{m}$。\n（2）单摆做 $40$ 次全振动用时 $80.0\\ \\mathrm{s}$，周期 $T=\\frac{t}{n}=\\frac{80.0}{40}\\ \\mathrm{s}=2.00\\ \\mathrm{s}$。\n（3）由单摆周期公式 $T=2\\pi\\sqrt{\\frac{L}{g}}$，得 $g=\\frac{4\\pi^2L}{T^2}=\\frac{4\\times9.86\\times0.990}{2.00^2}\\ \\mathrm{m/s^2}=9.76\\ \\mathrm{m/s^2}$。\n（4）若漏加摆球半径，则代入公式的摆长偏小，而周期测量值不变，由 $g=\\frac{4\\pi^2L}{T^2}$ 可知测得的 $g$ 偏小。\n评分要点：①正确求出摆长 $L=0.990\\ \\mathrm{m}$（2 分）；②正确求出周期 $T=2.00\\ \\mathrm{s}$（2 分）；③正确使用单摆周期公式并求出 $g=9.76\\ \\mathrm{m/s^2}$（3 分）；④判断测得 $g$ 偏小并说明理由（1 分）。本题满分 8 分。第（3）问结果在 $9.75\\sim9.77\\ \\mathrm{m/s^2}$ 范围内均可；若第（1）问摆长错误但后面方法正确，按后续步骤酌情给分。",
+      "explanation": "思路：单摆摆长等于摆线长加摆球半径；由 $n$ 次全振动的总时间求出周期；再用单摆周期公式变形求重力加速度。易错点：漏加摆球半径；把 $40$ 次全振动的总时间当成一个周期；计算 $g$ 时忘记将周期平方；误差分析时把摆长偏小对 $g$ 的影响方向判断反。",
+      "tags": ["单摆", "周期公式", "重力加速度测量", "误差分析"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-vibration-wave-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于机械波，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "机械波在介质中的传播速度由波源的频率决定" },
+        { "id": "B", "text": "机械波传播过程中，介质中的质点不随波迁移，只在各自的平衡位置附近振动" },
+        { "id": "C", "text": "在同一种均匀介质中，波长越长，波的频率一定越高" },
+        { "id": "D", "text": "障碍物或孔的尺寸跟波长差不多，或者比波长更小时，能发生明显的衍射现象" }
+      ],
+      "answer": ["B", "D"],
+      "reference": "",
+      "explanation": "正确答案：BD。机械波传播的是振动形式和能量，介质中的质点只在平衡位置附近振动，并不随波迁移，B 正确；发生明显衍射的条件是障碍物或孔的尺寸比波长小或跟波长差不多，D 正确。机械波在介质中的传播速度由介质本身的性质决定，频率由波源决定，A 错误；在同一种均匀介质中波速一定，由 $v=\\lambda f$ 可知波长越长，频率越低，C 错误。",
+      "tags": ["机械波", "波速", "明显衍射", "质点振动"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-vibration-wave-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "一列简谐横波沿 $x$ 轴正方向传播，波速 $v=20\\ \\mathrm{m/s}$，振幅 $A=4.0\\ \\mathrm{cm}$，周期 $T=0.20\\ \\mathrm{s}$。在 $t=0$ 时刻，位于 $x=0$ 处的波源从平衡位置开始沿 $y$ 轴正方向振动。则 $t=0.45\\ \\mathrm{s}$ 时，平衡位置在 $x=6.0\\ \\mathrm{m}$ 处的质点（　　）",
+      "options": [
+        { "id": "A", "text": "位移为 $4.0\\ \\mathrm{cm}$，路程为 $12\\ \\mathrm{cm}$" },
+        { "id": "B", "text": "位移为 $-4.0\\ \\mathrm{cm}$，路程为 $12\\ \\mathrm{cm}$" },
+        { "id": "C", "text": "位移为 $-4.0\\ \\mathrm{cm}$，路程为 $4.0\\ \\mathrm{cm}$" },
+        { "id": "D", "text": "位移为 $0$，路程为 $12\\ \\mathrm{cm}$" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。波传到 $x=6.0\\ \\mathrm{m}$ 处所需时间 $t_1=\\frac{x}{v}=\\frac{6.0}{20}\\ \\mathrm{s}=0.30\\ \\mathrm{s}$，故该质点在 $t=0.45\\ \\mathrm{s}$ 时已振动的时间为 $\\Delta t=t-t_1=0.15\\ \\mathrm{s}=\\frac{3}{4}T$。波源从平衡位置沿 $y$ 轴正方向起振，介质中各质点的起振方向均沿 $y$ 轴正方向；经过 $\\frac{3}{4}T$，质点从平衡位置向上到达波峰（用 $\\frac{1}{4}T$），再回到平衡位置（用 $\\frac{1}{4}T$），最后向下到达波谷（用 $\\frac{1}{4}T$），因此位移为 $-A=-4.0\\ \\mathrm{cm}$，路程为 $3A=12\\ \\mathrm{cm}$，B 正确。A 项把波谷误判为波峰，位移符号错误；C 项只计算了 $\\frac{1}{4}T$ 的路程；D 项误认为经过 $\\frac{3}{4}T$ 回到了平衡位置。",
+      "tags": ["波的传播", "振动与波", "质点路程", "起振方向"],
+      "source": "原创"
+    }
+  ]
+}

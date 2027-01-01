@@ -8,15 +8,19 @@ import java.io.ByteArrayOutputStream
 
 /**
  * 录音抽象：生产实现使用 Android AudioRecord（16 kHz / 单声道 / PCM16），仅保存在内存中，
- * 停止后封装为 WAV 交给 DeepSeek 云端 ASR；不写磁盘、不记录日志。
+ * 停止后封装为 WAV 交给本地 SenseVoice 或云端 ASR（自备 Key / 理阶 Pro）；不写磁盘、不记录日志。
  * 测试与未初始化场景使用假实现 / [NoOpVoiceRecorder]。
  */
 interface VoiceRecorder {
     /**
      * 阻塞式录音循环（应在 IO 线程调用）。约每 200ms 回调一次已录时长；[requestStop] 后尽快结束并返回录音；
-     * [cancel] 后返回 [RecordOutcome.Cancelled] 且不返回音频。到达 120 秒 / 8MiB 上限时自动停止并在结果中标记。
+     * [cancel] 后返回 [RecordOutcome.Cancelled] 且不返回音频。到达 [maxDurationMs]（默认 120 秒；Pro 60 秒）
+     * 或 8MiB 上限时自动停止并在结果中标记。录音 PCM 不会超过 [maxDurationMs] 对应字节数。
      */
-    suspend fun record(onTick: (elapsedMs: Long) -> Unit): RecordOutcome
+    suspend fun record(
+        onTick: (elapsedMs: Long) -> Unit,
+        maxDurationMs: Long = WavEncoder.MAX_DURATION_MS,
+    ): RecordOutcome
 
     /** 请求停止录音（保留已录内容）。 */
     fun requestStop()
@@ -27,7 +31,7 @@ interface VoiceRecorder {
 
 /** 无可用录音设备/测试替身：点击语音时会收到明确错误，而不是崩溃。 */
 class NoOpVoiceRecorder : VoiceRecorder {
-    override suspend fun record(onTick: (elapsedMs: Long) -> Unit): RecordOutcome =
+    override suspend fun record(onTick: (elapsedMs: Long) -> Unit, maxDurationMs: Long): RecordOutcome =
         RecordOutcome.Failure("当前设备不支持录音，请使用系统输入法的语音输入。")
 
     override fun requestStop() = Unit
@@ -37,8 +41,8 @@ class NoOpVoiceRecorder : VoiceRecorder {
 /**
  * Android AudioRecord 实现。
  * - 采集：16 kHz、单声道、PCM16（little-endian），每次读取 3200 字节（100ms）；
- * - 只累积在内存（最大 3.84MB PCM ≈ 120 秒），不落盘；
- * - 到达 120 秒（或极端情况下 8MiB）自动停止并返回 [RecordOutcome.Success.autoStopped] = true；
+ * - 只累积在内存（默认最大 3.84MB PCM ≈ 120 秒；Pro 来源 1.92MB ≈ 60 秒），不落盘；
+ * - 到达 [maxDurationMs]（或极端情况下 8MiB）自动停止并返回 [RecordOutcome.Success.autoStopped] = true；
  * - 取消/停止标志为 @Volatile，可从主线程调用；AudioRecord 在 finally 中 stop/release，避免泄漏。
  */
 class AndroidVoiceRecorder : VoiceRecorder {
@@ -53,9 +57,11 @@ class AndroidVoiceRecorder : VoiceRecorder {
     private var activeRecord: AudioRecord? = null
 
     @SuppressLint("MissingPermission") // 运行时权限由 ChatScreen 在开始录音前请求；SecurityException 也会被捕获并映射为中文提示。
-    override suspend fun record(onTick: (elapsedMs: Long) -> Unit): RecordOutcome {
+    override suspend fun record(onTick: (elapsedMs: Long) -> Unit, maxDurationMs: Long): RecordOutcome {
         stopRequested = false
         cancelRequested = false
+        val limitMs = maxDurationMs.coerceIn(1L, WavEncoder.MAX_DURATION_MS)
+        val maxPcmBytes = WavEncoder.maxPcmBytesForDuration(limitMs)
 
         val minBuffer = try {
             AudioRecord.getMinBufferSize(
@@ -101,7 +107,8 @@ class AndroidVoiceRecorder : VoiceRecorder {
                 if (cancelRequested) return RecordOutcome.Cancelled
                 if (read < 0) return RecordOutcome.Failure("录音过程中发生错误，请重试。")
                 if (read > 0) {
-                    val remaining = WavEncoder.MAX_PCM_BYTES - pcm.size()
+                    val remaining = maxPcmBytes - pcm.size()
+                    if (remaining <= 0) break
                     if (read >= remaining) {
                         if (remaining > 0) pcm.write(buffer, 0, remaining)
                         break
@@ -113,7 +120,7 @@ class AndroidVoiceRecorder : VoiceRecorder {
                     lastTick = elapsed
                     onTick(elapsed)
                 }
-                if (elapsed >= WavEncoder.MAX_DURATION_MS) break
+                if (elapsed >= limitMs) break
                 if (stopRequested) break
             }
             if (cancelRequested) return RecordOutcome.Cancelled
@@ -121,7 +128,7 @@ class AndroidVoiceRecorder : VoiceRecorder {
             if (bytes.isEmpty()) return RecordOutcome.Failure("录音时间太短，请重试。")
             val duration = WavEncoder.durationMsForPcm(bytes.size)
             if (duration < MIN_DURATION_MS) return RecordOutcome.Failure("录音时间太短，请重试。")
-            val autoStopped = duration >= WavEncoder.MAX_DURATION_MS
+            val autoStopped = duration >= limitMs
             onTick(duration)
             return RecordOutcome.Success(
                 wav = WavEncoder.encode(bytes),

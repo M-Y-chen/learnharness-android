@@ -1,0 +1,2083 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-hotel-food-b",
+  "title": "餐饮服务员岗位笔试模拟卷（B卷）",
+  "jobId": "job-hotel-food",
+  "jobTitle": "餐饮服务员",
+  "familyId": "fam-tourism",
+  "familyTitle": "旅游与酒店服务",
+  "directionId": "hotel",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "一位宾客点菜时说明自己对花生严重过敏，希望服务员推荐菜品。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "告诉客人“少吃一点没关系”，照常推荐招牌菜"
+        },
+        {
+          "id": "B",
+          "text": "认真记录过敏原并向客人复述确认，与厨房沟通菜品原料和制作过程，推荐可替代菜品；上菜时再次确认，必要时请主管协助"
+        },
+        {
+          "id": "C",
+          "text": "凭经验判断哪些菜不含花生，直接下单，不必告知厨房"
+        },
+        {
+          "id": "D",
+          "text": "建议客人自己把菜里的花生挑出来再吃"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。客人明确告知严重过敏时，必须认真记录并复述确认，与厨房核实原料和制作过程，推荐可替代菜品，上菜时再次确认。A 项“少吃一点没关系”和 D 项让客人自行挑出，都不能排除过敏原和交叉污染风险；C 项凭经验判断，可能遗漏酱料、配菜中的隐藏过敏原，十分危险。",
+      "tags": [
+        "餐饮服务员",
+        "过敏原",
+        "点菜服务",
+        "食品安全"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "晚餐高峰，一桌客人反映已等待较长时间，所点菜品仍未上齐，催促服务员尽快上菜。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "告诉客人“厨房太忙，只能等着”，不作进一步处理"
+        },
+        {
+          "id": "B",
+          "text": "为安抚客人，随口承诺马上全部上齐，不必与厨房核实"
+        },
+        {
+          "id": "C",
+          "text": "先致歉安抚客人，立即查看点菜单和出菜进度，与厨房确认预计时间并如实告知；可先上已出菜品或主食，及时跟进并向客人反馈，超出权限报主管"
+        },
+        {
+          "id": "D",
+          "text": "建议客人取消整桌菜品，改去其他餐厅"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客人催菜时应先致歉安抚，查看点单和出菜进度，与厨房确认时间并如实告知，可先上已出菜品或主食，持续跟进并反馈。A 项推给厨房、B 项随口承诺，都可能进一步激怒客人；D 项直接建议取消整桌，既未解决问题，也损害餐厅经营。",
+      "tags": [
+        "餐饮服务员",
+        "催菜处理",
+        "沟通安抚"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "客人用餐结束，要求将未吃完的菜品打包带走。服务员的下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "告诉客人餐厅一律不提供打包服务"
+        },
+        {
+          "id": "B",
+          "text": "把客人吃剩的菜品直接倒进一个塑料袋交给客人"
+        },
+        {
+          "id": "C",
+          "text": "让客人自己到后厨取打包盒，服务员不参与"
+        },
+        {
+          "id": "D",
+          "text": "主动提供干净打包盒或打包袋，协助客人分类装好并避免汤汁洒漏，提醒客人尽快食用或冷藏、再次食用前彻底加热"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。客人要求打包时，应主动提供清洁的打包盒或袋，协助分类装好、防止洒漏，并提醒尽快食用或冷藏、再次食用前彻底加热。A 项一律拒绝，不符合通常服务规范；B 项用塑料袋直接装带汤汁菜品，不卫生也不安全；C 项让客人自行到后厨取盒，不符合食品安全和餐厅管理要求。",
+      "tags": [
+        "餐饮服务员",
+        "打包服务",
+        "食品安全"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "一位宾客在用餐时不小心碰倒水杯，水洒在桌面和客人衣服上，宾客显得很尴尬。服务员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即上前致歉并关切询问客人是否被烫到或受伤，用干净毛巾协助处理桌面和衣物，清理地面并放置防滑警示，必要时为客人更换餐具、调整菜品位置"
+        },
+        {
+          "id": "B",
+          "text": "责备客人不小心，要求其自行清理"
+        },
+        {
+          "id": "C",
+          "text": "先继续上菜，等客人自己处理完再清理"
+        },
+        {
+          "id": "D",
+          "text": "用餐厅抹布擦拭后直接放回原位，不作说明"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。客人打翻水杯时，服务员应第一时间关心客人是否受伤，协助处理衣物和桌面，清理地面并放置防滑警示，必要时更换餐具。B 项责备客人，C 项延误清理，D 项用不洁抹布擦拭后放回，均不符合服务和安全卫生要求。",
+      "tags": [
+        "餐饮服务员",
+        "餐中意外",
+        "服务补救",
+        "防滑"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "服务员在备餐台准备摆台餐具时，发现几只餐盘有缺口、杯具内壁有水渍，旁边的抹布刚擦过餐桌。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "把有缺口的餐盘摆在不显眼的位置，水渍用抹布擦干后继续使用"
+        },
+        {
+          "id": "B",
+          "text": "将不合格餐具撤下，重新清洗消毒或更换完好餐具；擦餐具使用专用洁净抹布，不与其他抹布混用，备餐台保持整洁"
+        },
+        {
+          "id": "C",
+          "text": "只要杯具没有异味，有水渍也可以使用"
+        },
+        {
+          "id": "D",
+          "text": "让客人入座后再更换，不影响摆台进度"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。有缺口、水渍的餐具不得摆上台面，应撤下重新清洗消毒或更换；擦餐具须使用专用洁净抹布。A、C 项把不合格餐具继续使用，存在划伤、交叉污染风险；D 项等客人入座后再更换，会让客人直接看到不合格餐具，影响用餐体验和餐厅形象。",
+      "tags": [
+        "餐饮服务员",
+        "摆台准备",
+        "餐具卫生"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "一桌客人消费菜品 260 元、酒水 80 元、主食 40 元，酒店按上述消费合计的 10% 加收服务费；客人使用一张 50 元餐饮代金券，代金券可直接抵扣应付总额且不找零。客人应付金额为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "330 元"
+        },
+        {
+          "id": "B",
+          "text": "360 元"
+        },
+        {
+          "id": "C",
+          "text": "368 元"
+        },
+        {
+          "id": "D",
+          "text": "418 元"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。菜品、酒水和主食合计 260+80+40=380 元，服务费为 380×10%=38 元，应付总额为 418 元；抵扣 50 元代金券后，客人应付 368 元。A 项漏计服务费（380-50=330），D 项未抵扣代金券，B 项无正确计算依据。",
+      "tags": [
+        "餐饮服务员",
+        "结账服务",
+        "服务费",
+        "计算题"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-03",
+      "topic": "西餐服务与酒水",
+      "prompt": "客人点了一瓶红葡萄酒佐餐。服务员进行酒水服务时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先向客人展示酒标确认酒品，按规范开瓶后请点酒客人品尝确认，再按先宾后主、先女后男的顺序为其他客人斟酒，红葡萄酒斟至杯容量的约三分之一，瓶口不接触杯口"
+        },
+        {
+          "id": "B",
+          "text": "开瓶后直接给每位客人倒满一杯，无需请点酒客人确认"
+        },
+        {
+          "id": "C",
+          "text": "先给所有客人倒满，最后再请点酒客人品尝确认"
+        },
+        {
+          "id": "D",
+          "text": "把整瓶酒一次性倒入大水壶中分给客人，以节省时间"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。葡萄酒服务应遵循“展示酒标—开瓶—请点酒客人品尝确认—按顺序斟酒”的流程：先请点酒客人确认酒品质量，再按先宾后主、先女后男等顺序服务；斟倒红葡萄酒一般为杯容量的约三分之一，瓶口不接触杯口，以保持卫生和酒温。B 未请点酒客人确认且倒得过满；C 顺序颠倒，未先确认就为其他客人斟酒；D 将酒倒入大水壶分装会破坏葡萄酒的香气与品质，也不符合服务规范。",
+      "tags": [
+        "西餐服务",
+        "葡萄酒",
+        "酒水服务"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-03",
+      "topic": "铺床与布草管理",
+      "prompt": "某酒店共有客房 200 间，每间客房配床单 1 条；布草按“在用、洗涤、备用”共 3 套配置；在此基础上，再按床单配置总量的 5% 增加应急备用。该酒店床单的配备总量至少应为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "630 条"
+        },
+        {
+          "id": "B",
+          "text": "600 条"
+        },
+        {
+          "id": "C",
+          "text": "660 条"
+        },
+        {
+          "id": "D",
+          "text": "640 条"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。基础配置量＝200 间×1 条/间×3 套＝600（条）；应急备用＝600×5%＝30（条）；配备总量＝600＋30＝630（条）。B 只算了 3 套基础配置，漏掉 5% 的应急备用；C 相当于按配置总量的 10% 增加备用，比例有误；D 的 640 条没有依据。",
+      "tags": [
+        "布草管理",
+        "布草配备",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-03",
+      "topic": "入住登记与退房结账",
+      "prompt": "客人入住某酒店 2 晚，房费为每晚 480 元，入住时已交押金 1000 元；住宿期间在餐厅签单消费 168 元，除此之外无其他费用。客人退房结账时，前台核算后应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请客人补付 128 元，并按规定出具相应票据"
+        },
+        {
+          "id": "B",
+          "text": "退还客人 40 元"
+        },
+        {
+          "id": "C",
+          "text": "请客人补付 168 元"
+        },
+        {
+          "id": "D",
+          "text": "退还客人 128 元"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。房费合计 480×2＝960（元），加上餐饮签单 168 元，消费合计 960＋168＝1128（元）；押金 1000 元，尚需补付 1128－1000＝128（元）。B 只算房费、漏掉餐饮签单，误以为应退 1000－960＝40 元；C 漏掉押金抵扣，把餐饮签单金额直接当作应补金额；D 把应补付误算成应退还，方向弄反。",
+      "tags": [
+        "退房结账",
+        "押金",
+        "账单核算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-04",
+      "topic": "宴会与会议服务",
+      "prompt": "某公司预订了一间可容纳 100 人的会议室，会议期间需要提供茶水、纸笔和投影设备，并有一位主讲人需提前 30 分钟到场调试。作为会议服务员，下列准备最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等会议开始后再布置桌椅和茶水，设备由主讲人自行解决"
+        },
+        {
+          "id": "B",
+          "text": "只摆放矿泉水，不检查投影设备，也不安排现场值守"
+        },
+        {
+          "id": "C",
+          "text": "提前与会议负责人确认议程、人数和设备需求，按要求摆台并检查投影、话筒、灯光等设备，备好茶水与应急用品，安排专人值守，主讲人提前到场时协助调试"
+        },
+        {
+          "id": "D",
+          "text": "把会议室钥匙交给主办方后不再过问，会议期间不安排服务人员"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。会议服务应在会前与主办方确认议程、人数、台型和设备需求，提前检查并调试投影、话筒、灯光等设备，准备茶水与应急物品；会中安排专人值守，及时响应主讲人和参会者需求，主讲人提前到场调试时应主动协助。A 准备滞后且未承担设备保障；B 忽略设备检查与现场服务；D 交钥匙后不闻不问，无法保障会议顺利进行。",
+      "tags": [
+        "会议服务",
+        "会前准备",
+        "设备检查",
+        "现场值守"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-04",
+      "topic": "公共区域清洁与保养",
+      "prompt": "雨雪天气，酒店大堂入口处的地面容易被宾客带入的水渍弄湿。公共区域清洁人员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等雨雪停止后再统一清洁大堂地面"
+        },
+        {
+          "id": "B",
+          "text": "关闭大堂入口，禁止宾客通行"
+        },
+        {
+          "id": "C",
+          "text": "在入口处铺设吸水地垫并放置防滑警示牌，增加除水频次，及时清理水渍，提醒宾客注意防滑"
+        },
+        {
+          "id": "D",
+          "text": "在大堂入口地面撒上大量洗涤剂，防止宾客滑倒"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。雨雪天应以防滑和及时除水为重点：入口铺设吸水地垫、放置防滑警示牌、增加巡视频次和清理水渍，必要时安排人员引导，既保持环境整洁又降低滑倒风险。A 雨雪期间不处理会使水渍累积，滑倒风险更高；B 关闭入口影响正常经营和宾客通行，不是合适做法；D 洗涤剂会使地面更滑，反而增加危险。",
+      "tags": [
+        "公共区域",
+        "大堂",
+        "防滑",
+        "清洁安全"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-04",
+      "topic": "礼宾与宾客关系",
+      "prompt": "一位多次入住的常客即将带家人再次到店，客人以往偏好高楼层、远离电梯的安静房间。前台在房源允许的情况下，最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按普通散客随机排房，不必查看客史记录"
+        },
+        {
+          "id": "B",
+          "text": "等客人到店后再询问偏好，之前不做任何准备"
+        },
+        {
+          "id": "C",
+          "text": "提前查看客史档案和相关记录，在房源允许时预留符合偏好的房间，到店时主动问候并确认需求，同时做好信息更新与隐私保护"
+        },
+        {
+          "id": "D",
+          "text": "未经客人同意，把客人的入住习惯和联系方式告知其他住客，以示重视"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。宾客关系管理强调在合法合规和保护隐私的前提下，利用客史信息识别客人偏好，提前做好排房和接待准备，到店时主动确认，提升宾客体验。A 浪费了可用的客史信息，服务缺乏连续性；B 到店后再询问会降低效率，也可能因房源紧张无法满足；D 泄露客人信息，严重违反隐私保护要求。",
+      "tags": [
+        "宾客关系",
+        "客史档案",
+        "个性化服务",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-05",
+      "topic": "餐饮营销与成本控制",
+      "prompt": "某餐厅 5 月食品收入为 60 万元，酒水收入为 20 万元，当月食品成本为 21 万元。该餐厅 5 月的食品成本率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "26.25%"
+        },
+        {
+          "id": "B",
+          "text": "30%"
+        },
+        {
+          "id": "C",
+          "text": "33.3%"
+        },
+        {
+          "id": "D",
+          "text": "35%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。食品成本率＝食品成本÷食品收入×100%＝21÷60×100%＝35%。A 用 21÷（60＋20）＝26.25%，把酒水收入也计入了分母；B 的 30% 没有依据；C 用 20÷60≈33.3%，是把酒水收入误作分子计算，均不正确。",
+      "tags": [
+        "成本控制",
+        "食品成本率",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-05",
+      "topic": "客房安全与消防",
+      "prompt": "客房服务员在楼层工作时，发现一间客房的门缝有烟雾渗出并有明显焦糊味。按通用酒店消防应急预案，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即打开房门查看，并用大量水扑救冒烟的电器"
+        },
+        {
+          "id": "B",
+          "text": "逐间敲开附近客房，让宾客自行下楼查看情况"
+        },
+        {
+          "id": "C",
+          "text": "先乘电梯到一楼报告，再返回楼层处理"
+        },
+        {
+          "id": "D",
+          "text": "立即向消防控制室和主管报警并说明位置与情况，提醒附近宾客，按应急预案协助引导疏散，不乘坐电梯，不盲目进入烟雾弥漫的房间"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。发现火情迹象应第一时间报警并报告主管，说明准确位置和现场情况，同时按预案提醒并引导宾客疏散；火场中不乘电梯，不盲目进入烟雾弥漫的房间，确保自身和宾客安全。A 错误：用水扑救可能带电的设备有触电风险，且未报警、未疏散会延误处置；B 错误：让宾客自行下楼查看既不安全，也容易造成混乱；C 错误：火警时严禁乘坐电梯，且应先报警、按预案处置，不能擅自返回火场。",
+      "tags": [
+        "客房安全",
+        "消防",
+        "火警",
+        "应急预案",
+        "疏散"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-05",
+      "topic": "前厅投诉与突发事件",
+      "prompt": "夜间，酒店大堂区域突然停电，部分宾客正在前台办理业务。前台人员的下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让客人乘电梯上楼回房，前台继续用手写方式办理业务"
+        },
+        {
+          "id": "B",
+          "text": "立即关闭应急照明，等待电力自行恢复"
+        },
+        {
+          "id": "C",
+          "text": "不作说明，照常办理业务，避免引起客人注意"
+        },
+        {
+          "id": "D",
+          "text": "立即启动停电应急预案，开启应急照明，安抚宾客并做好现场秩序维护，通知工程部和安保部排查，必要时按预案引导宾客，劝阻宾客使用电梯"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。夜间大堂停电属于突发情况，应先启动预案、保障照明和现场秩序，安抚宾客，通知工程部与安保部处置，并防止宾客在停电时使用电梯。A 停电时乘电梯有被困风险；B 关闭应急照明会加剧混乱和安全隐患；C 不说明情况容易引发恐慌，也不利于客人配合。",
+      "tags": [
+        "突发事件",
+        "停电",
+        "应急预案",
+        "前厅安全"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-06",
+      "topic": "餐饮安全、卫生与投诉处理",
+      "prompt": "客人在餐厅用餐时反映菜品中有异物，情绪较为激动。服务员最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即与客人争辩，说明异物不是酒店造成的"
+        },
+        {
+          "id": "B",
+          "text": "立即致歉并表达关切，稳定客人情绪，保留菜品、异物及相关记录，及时报告主管，按流程核实处理，必要时协助客人就医，不擅自销毁或推诿"
+        },
+        {
+          "id": "C",
+          "text": "趁客人不注意把菜品和异物撤走倒掉，再告诉客人无法处理"
+        },
+        {
+          "id": "D",
+          "text": "只给客人一张优惠券，不记录、不报告，也不核实"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。菜品中出现异物属于食品安全投诉，应先致歉安抚、稳定客人情绪，保留菜品和异物作为核查依据，及时报告主管并按酒店流程处理；如客人身体不适，应协助就医。A 与客人争辩会激化矛盾且回避责任；C 销毁证据、隐瞒问题，既不负责任也影响后续核查；D 仅用优惠券打发、不记录不报告，无法查明原因和防范风险。",
+      "tags": [
+        "餐饮安全",
+        "异物投诉",
+        "投诉处理"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-06",
+      "topic": "客房服务与个性化需求",
+      "prompt": "住客通过客房电话提出：需要加两瓶饮用水、更换一个低枕，并希望下午 2 点以后再打扫房间。客房服务员最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "统一回复客人无法满足，请其自行解决"
+        },
+        {
+          "id": "B",
+          "text": "记录房号与具体需求，确认可提供后按约定时间送达饮用水和低枕，将清扫时间调整到下午 2 点以后，并做好交接记录"
+        },
+        {
+          "id": "C",
+          "text": "不理会清扫时间要求，按原计划立即进房打扫"
+        },
+        {
+          "id": "D",
+          "text": "让客人自行到前台领取饮用水和枕头，并取消当日清扫"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。个性化服务要在酒店能力范围内及时响应客人合理需求：准确记录、按约定时间送达物品、尊重客人对清扫时间的要求，并通过交接记录确保班次之间信息不断档。A 未核实就拒绝，服务意识不足；C 无视客人约定的清扫时间，可能打扰客人休息；D 让客人自行领取且擅自取消清扫，未履行客房服务职责。",
+      "tags": [
+        "客房服务",
+        "个性化需求",
+        "清扫时间",
+        "交接记录"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-06",
+      "topic": "前厅收益管理与数字化系统",
+      "prompt": "某酒店共有客房 200 间，其中维修房 20 间不对外出售；某日售出客房 144 间，当日客房总收入为 72000 元。该酒店当日每间可售房收入（RevPAR）为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "360"
+        },
+        {
+          "id": "B",
+          "text": "400"
+        },
+        {
+          "id": "C",
+          "text": "450"
+        },
+        {
+          "id": "D",
+          "text": "500"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。可售房数＝200－20＝180（间），RevPAR＝客房总收入÷可售房数＝72000÷180＝400（元）。A 错误地用客房总数 200 间作分母，得 72000÷200＝360 元；D 的 500 元是平均房价，即 72000÷144＝500 元，不是 RevPAR；C 的 450 元没有依据。本题也可用“平均房价×入住率”检验：入住率＝144÷180＝80%，500×80%＝400（元）。",
+      "tags": [
+        "收益管理",
+        "RevPAR",
+        "可售房",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "关于餐厅服务人员的个人卫生与操作卫生，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上岗前穿戴清洁的工作衣帽，头发不外露，不留长指甲、不佩戴戒指手镯等饰物，操作前及接触污染物后按规范洗手消毒"
+        },
+        {
+          "id": "B",
+          "text": "手部有伤口时，只要戴上棉线手套就可以继续接触直接入口食品"
+        },
+        {
+          "id": "C",
+          "text": "生食和熟食可以使用同一砧板和刀具，用抹布擦一下即可"
+        },
+        {
+          "id": "D",
+          "text": "上菜时手指不接触食品和餐具内壁，不将掉落的食品或可疑菜品上桌，发现异常及时报告"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。服务人员应保持个人卫生，穿戴清洁衣帽、不留长指甲、不佩戴饰物，按规范洗手消毒；上菜时手指不接触食品和餐具内壁，可疑食品不上桌。B 项手部有伤口时仅戴棉线手套不能防止污染，应报告并调离直接接触食品的岗位或按制度规范处理；C 项生熟混用砧板刀具会造成交叉污染。",
+      "tags": [
+        "餐饮服务员",
+        "个人卫生",
+        "操作卫生",
+        "食品安全"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "关于餐厅宾客投诉与食品安全事件处理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客人投诉上菜慢时，服务员应立即解释是厨房的问题，与自己无关"
+        },
+        {
+          "id": "B",
+          "text": "客人在菜品中发现异物时，为不影响其他客人，应迅速撤走倒掉，不必报告"
+        },
+        {
+          "id": "C",
+          "text": "客人投诉时先倾听、致歉安抚，复述确认诉求，能当场解决的及时处理，超出权限及时报告主管"
+        },
+        {
+          "id": "D",
+          "text": "多名客人餐后出现呕吐、腹泻等疑似食物中毒情况时，立即报告主管，封存可疑食品与留样，保留消费和就诊记录，协助就医并配合调查，不擅自销毁可疑食品或继续供餐"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。处理投诉应先倾听、致歉、复述确认诉求，能当场解决的及时处理，超出权限报主管；出现多名客人呕吐、腹泻等疑似食物中毒情况，应立即报告、封存可疑食品和留样、协助就医并配合调查。A 项推给厨房、B 项擅自销毁异物菜品，都是推卸责任且可能破坏证据，不能作为正确处理方式。",
+      "tags": [
+        "餐饮服务员",
+        "投诉处理",
+        "食品安全事件",
+        "应急处置"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "关于餐厅餐前准备与餐后整理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "开餐前检查台面、餐具、调味品、菜单和环境卫生，破损餐具不上台，设备异常及时报修"
+        },
+        {
+          "id": "B",
+          "text": "餐后收台时分类处理餐具、布草和垃圾，做好清洁消毒和台面复位，为下一餐次做好准备"
+        },
+        {
+          "id": "C",
+          "text": "抹布可以混用，擦完餐桌后再擦餐具，不必区分"
+        },
+        {
+          "id": "D",
+          "text": "客人未用完的调味品和食品可回收，留给下一桌使用"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。开餐前应检查台面、餐具、调味品、菜单和环境卫生，破损餐具不上台，设备异常及时报修；餐后分类处理餐具、布草和垃圾，做好清洁消毒与台面复位。C 项抹布混用、擦完餐桌再擦餐具会造成交叉污染；D 项回收客人未用完的调味品和食品供下一桌使用，不符合食品安全要求。",
+      "tags": [
+        "餐饮服务员",
+        "餐前准备",
+        "餐后整理",
+        "卫生规范"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-01",
+      "topic": "客房部组织与岗位职责",
+      "prompt": "关于客房部组织与岗位职责，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客房部通常设有楼层服务、布草房、公共区域清洁和洗衣等岗位或班组，具体设置会随酒店规模有所差异"
+        },
+        {
+          "id": "B",
+          "text": "客房服务员进入客房清扫前应敲门并报明身份，确认无人或经客人同意后再进入，尊重宾客隐私"
+        },
+        {
+          "id": "C",
+          "text": "客房部只负责客房内部清洁，公共区域卫生和布草管理全部由前厅部负责"
+        },
+        {
+          "id": "D",
+          "text": "客房服务员发现客人遗留的现金、首饰等物品，可以自行保管，等客人来问再归还"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。客房部岗位设置因酒店规模而异，常见有楼层服务、布草、公共区域和洗衣等，A 正确；进入客房应先敲门报明身份并确认，尊重客人隐私，B 正确。C 错误：公共区域清洁与布草管理属于客房部的重要职责；D 错误：客人遗留物品应按规定及时上报、清点登记并上交，不得私自保管或自行处理。",
+      "tags": [
+        "客房部",
+        "岗位设置",
+        "服务规范",
+        "遗留物品"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-02",
+      "topic": "中餐服务与摆台",
+      "prompt": "关于中餐服务与摆台，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "摆台前应检查餐具是否清洁、完好，有缺口、裂纹或污渍的餐具不得摆上餐桌"
+        },
+        {
+          "id": "B",
+          "text": "中餐上菜时为求速度，可以把菜盘随意叠放在一起，压住已有菜品"
+        },
+        {
+          "id": "C",
+          "text": "点菜时应准确记录菜品、数量、做法与忌口要求，复述确认后及时通知厨房，必要时注明上菜顺序"
+        },
+        {
+          "id": "D",
+          "text": "上菜时应先向宾客示意并报菜名，轻拿轻放、避免汤汁溅出，菜盘摆放不重叠、不遮挡宾客视线"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。摆台前检查餐具的清洁与完好，是对外服务的基本要求，A 正确；点菜信息准确、复述确认并及时传达到厨房，能减少上错菜和忌口遗漏，C 正确；上菜应示意报菜名、轻拿轻放、摆放合理，D 正确。B 错误：菜盘随意叠放会压坏菜品、造成洒漏和交叉污染，也不美观，不符合上菜规范。",
+      "tags": [
+        "中餐服务",
+        "摆台",
+        "点菜",
+        "上菜"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-02",
+      "topic": "客房预订与房态管理",
+      "prompt": "关于客房预订与房态管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "预订确认后，应完整记录客人姓名、抵离日期、房型、房价、联系方式及特殊要求，并便于后续查询和核对"
+        },
+        {
+          "id": "B",
+          "text": "所有客房预订都必须由客人预先支付全部房费，否则预订一律无效"
+        },
+        {
+          "id": "C",
+          "text": "房态信息应在前厅、预订处和客房部之间及时核对更新，排房时兼顾已确认预订与特殊需求，避免重复排房或超售"
+        },
+        {
+          "id": "D",
+          "text": "客人取消预订时，应按预订时已确认的取消政策和时限办理，并留存取消记录"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。预订资料是接待、排房和结账的基础，必须完整准确，A 正确；房态是预订与排房的核心依据，需多岗位核对联动，C 正确；取消预订应依约办理并留痕，D 正确。B 错误：预订可采用担保预订、预付或按酒店政策保留等不同方式，并非一律要求预付全部房费才有效。",
+      "tags": [
+        "客房预订",
+        "房态管理",
+        "预订资料",
+        "取消政策"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-03",
+      "topic": "铺床与布草管理",
+      "prompt": "关于铺床与布草管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "撤换下来的脏布草可以和干净布草一起堆放在工作车上，只要不落地即可"
+        },
+        {
+          "id": "B",
+          "text": "撤换脏布草时应轻拿轻放，不在地面拖拽、不抖动抖散，避免扬尘和二次污染"
+        },
+        {
+          "id": "C",
+          "text": "干净布草应存放在清洁、干燥、防尘的布草房或干净布草车上，与脏布草分开存放和运送"
+        },
+        {
+          "id": "D",
+          "text": "布草出现无法洗净的污渍或破损时，为节约成本可继续提供给客人使用"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。撤换脏布草时轻拿轻放、不抖动、不拖地，可减少扬尘和污染，B 正确；干净布草须与脏布草分开存放和运送，并做好防尘、防潮，C 正确。A 错误：脏布草与干净布草混放会造成交叉污染，即使不落地也不符合要求；D 错误：无法洗净或破损严重的布草应按规定报损，不能继续提供给客人使用。",
+      "tags": [
+        "铺床",
+        "布草管理",
+        "布草存放",
+        "报损"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-04",
+      "topic": "宴会与会议服务",
+      "prompt": "关于宴会与会议服务，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "宴会菜单确定后，如客人临时提出严重食物过敏，无需告知厨房，按原菜单上菜即可"
+        },
+        {
+          "id": "B",
+          "text": "宴会前应与主办方确认活动名称、时间、人数、台型、菜单、酒水、设备及特殊需求，并形成书面或系统记录"
+        },
+        {
+          "id": "C",
+          "text": "宴会进行中应保持与厨房、传菜、酒吧、工程等岗位沟通，控制上菜节奏与菜品温度，及时更换餐具、补充酒水"
+        },
+        {
+          "id": "D",
+          "text": "会议服务中应提前检查灯光、音响、投影等设备并准备应急预案，服务人员应保持安静、及时响应，不随意翻看会议资料或传播会议内容"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。宴会前逐项确认并留痕，是避免准备偏差的基础，B 正确；宴会进行中需多岗位协同，控制上菜节奏、温度和餐中服务，C 正确；会议服务要保障设备可靠、现场安静并及时响应，同时尊重会议保密要求，D 正确。A 错误：严重食物过敏可能危及客人健康，必须立即告知厨房并核实、调整菜品，不能按原菜单继续上菜。",
+      "tags": [
+        "宴会服务",
+        "会议服务",
+        "会前确认",
+        "过敏",
+        "保密"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "某餐厅推出一款双人套餐，每套食材成本为 84 元；餐厅要求食品成本率不超过 35%，不考虑服务费、税费等其他费用。请回答：\n（1）按食品成本率定价法，计算该套餐的最低售价；\n（2）若该套餐实际售价定为 268 元，计算其食品成本率（百分数保留两位小数）；\n（3）若该套餐月售 500 套，售价为 268 元/套，计算当月食材成本总额、销售收入和毛利额；\n（4）提出三条控制食材成本或提升套餐收益的建议（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）最低售价 = 食材成本 ÷ 目标食品成本率 = 84 ÷ 35% = 240（元）。售价低于 240 元时，食品成本率将超过 35%。\n（2）食品成本率 = 84 ÷ 268 × 100% ≈ 31.34%。\n（3）当月食材成本总额 = 84×500 = 42000（元）；销售收入 = 268×500 = 134000（元）；毛利额 = 134000-42000 = 92000（元）（毛利率约为 68.66%）。\n（4）①加强采购和验收管理，比较供应商报价、按需采购，减少因变质、积压造成的损耗；②规范初加工和出品分量，提高食材利用率，边角料合理利用，减少浪费；③优化菜单结构，提高高毛利、高销量菜品的推荐比例，设计饮品或加菜组合提升套餐收益；④控制套餐折扣和赠送成本，做好销量与毛利分析，根据成本变化及时调整售价或菜品搭配。答出三条并说明做法即可。\n评分要点：第（1）问 240 元得 2 分；第（2）问 31.34% 得 2 分；第（3）问食材成本总额 42000 元、销售收入 134000 元、毛利额 92000 元，每项 1 分，本问最高 3 分；第（4）问每条建议得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查餐厅服务员理解套餐定价、成本率和毛利的基本方法，并能从岗位角度提出控本增效建议。成本率定价法用成本除以目标成本率，实际成本率用成本除以售价；月毛利额等于销售收入减食材成本。常见错误是把成本率算成“成本÷收入”却用错分子分母、把 240 元当作最高售价，或建议以降低食材品质来压成本。",
+      "tags": [
+        "餐饮服务员",
+        "成本控制",
+        "套餐定价",
+        "计算题"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "餐厅开餐前，值班主管在检查中发现：①一名服务员留着长指甲并佩戴戒指；②传菜员用刚擦过餐桌的抹布擦拭备用餐盘；③一批直接入口的凉菜提前摆放在备餐台上，未见防尘、防蝇设施，也无人看管。请回答：\n（1）指出上述做法存在的问题及可能风险（至少三点）？\n（2）现场应如何整改（至少三点）？\n（3）日常应如何落实餐饮个人卫生和餐用具清洗消毒要求（至少两点）？\n（4）应如何通过培训和检查防止问题再次发生（至少两点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①留长指甲、佩戴戒指容易藏污纳垢，可能脱落异物或污染食品；②用擦过餐桌的抹布擦餐盘，会把桌面污物带到餐具上，造成交叉污染；③直接入口的凉菜提前摆放在备餐台，缺少防尘、防蝇、冷藏或保温措施且无人看管，容易受到污染或变质；④上述做法不符合餐饮服务人员个人卫生和餐用具、食品存放的卫生要求，可能引发食源性疾病和投诉。\n（2）①要求该服务员修剪指甲、取下戒指等饰物，按规范洗手消毒后再上岗；②撤下被抹布擦拭过的餐盘，重新清洗消毒后使用，擦餐具使用专用洁净抹布；③将提前摆放的凉菜撤回归档或按冷藏要求在合适温度下存放，需要摆台时再取出，并加装防尘、防蝇设施，安排人员看护；④现场整改后由主管复核，确认符合要求再开餐，并记录问题。\n（3）①从业人员上岗前穿戴清洁工作衣帽，头发不外露，不留长指甲，不佩戴戒指、手镯等饰物，操作前及接触污染物后按规范洗手消毒；②餐用具使用后及时清洗消毒，消毒后存放在清洁保洁柜或保洁区域，防止二次污染；③抹布、砧板、刀具等工具分类使用、定位存放，生熟分开；④直接入口食品应按规定冷藏或保温存放，做好防尘、防蝇、防鼠和防交叉污染措施。\n（4）①开展岗前和定期卫生培训，把个人卫生、抹布使用、凉菜存放等要求讲清并考核到人；②完善开餐前检查表，由领班或主管逐项检查并签字，发现问题立即整改和记录；③加强日常巡查和不定期抽查，将检查结果与考核挂钩；④对反复出现的问题进行分析，调整物品配置和操作流程，如配备充足的专用抹布、餐用具和冷藏设施。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 2 分；第（4）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查餐厅服务员识别餐饮卫生隐患、现场整改和落实卫生制度的能力。长指甲和戒指、抹布混用、凉菜长时间暴露都是典型问题，既有交叉污染风险，也可能引发食品安全事件。常见错误是认为“外观干净就行”、把抹布混用当作小事，或整改只做表面处理而不建立检查和培训机制。",
+      "tags": [
+        "餐饮服务员",
+        "卫生检查",
+        "交叉污染",
+        "整改落实"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-hotel-food-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-hotel-food",
+      "topic": "岗位专项",
+      "prompt": "某酒店中餐厅 10 月共接待 3200 人次，客单价 88 元，当月食材成本为 98560 元；当月收到顾客投诉 48 起，其中上菜慢 20 起、菜品质量 12 起、服务态度 8 起、其他 8 起。请回答：\n（1）计算 10 月营业收入和食材成本率；\n（2）计算上菜慢类投诉占投诉总量的比例（百分数保留两位小数）；\n（3）分析上菜慢的可能原因并提出改进措施（至少三点，原因与措施对应）？\n（4）还可选用哪些指标验证改进效果（至少三点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）营业收入 = 3200×88 = 281600（元）；食材成本率 = 98560 ÷ 281600 × 100% = 35%。\n（2）上菜慢类投诉占比 = 20 ÷ 48 × 100% ≈ 41.67%。\n（3）①原因：高峰时段客流集中、厨房产能不足或排班不足；措施：根据预订和客流预测安排班次，高峰前备料、提前预制部分菜品，必要时增派人手。②原因：点单、传菜和厨房之间信息传递不畅，出现漏单、错单或出菜顺序混乱；措施：规范点单和传菜交接，设置划单、催菜和超时提醒，明确传菜责任。③原因：服务员对菜品制作时间不了解，未提前提醒客人；措施：熟悉菜品出餐时间，点菜时告知预计等候时间，催菜时主动与厨房确认并反馈。④原因：部分菜品制作工序复杂、出餐慢；措施：优化菜单结构，对耗时菜品标注或调整，推出出餐快的组合。答出三点且原因与措施对应即可。\n（4）①上菜慢类投诉数量及其占投诉总量的比例是否下降；②从点单到上齐菜品的平均时长、超时订单比例是否缩短或下降；③顾客满意度、回访评价和在线评分是否提升；④退菜、免单、折扣等补偿金额是否下降；⑤高峰时段翻台率和营业收入是否改善。答出三点即可。\n评分要点：第（1）问营业收入 281600 元得 1 分、食材成本率 35% 得 1 分，本问最高 2 分；第（2）问 41.67% 得 2 分；第（3）问每答出一组对应的原因与措施得 1 分，本问最高 3 分；第（4）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查餐厅服务员从经营和投诉数据中发现上菜慢问题，并从人员、流程、菜品等角度分析改进的能力。营业收入和成本率要与给出的数据口径一致，上菜慢占比要以投诉总量为分母。常见错误是把食材成本率算成利润或毛利率、上菜慢占比用错分母，或改进措施只写“提高效率”而缺少可执行的安排。",
+      "tags": [
+        "餐饮服务员",
+        "投诉分析",
+        "上菜慢",
+        "数据改进"
+      ],
+      "source": "原创",
+      "jobId": "job-hotel-food"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-house-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-house-01",
+      "topic": "客房部组织与岗位职责",
+      "prompt": "某酒店客房部进行岗位培训，请回答：\n(1) 客房部通常设置哪些主要岗位或班组？各自的主要职责是什么？\n(2) 客房部与前厅部、工程部、洗衣与布草部门在日常工作中应如何协作？\n(3) 客房服务员在进入客房、接触客人财物和处理客人遗留物品时应遵守哪些基本岗位规范？\n(4) 客房部交接班应重点交接哪些事项？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 常见岗位或班组：①客房部经理或主管：负责部门计划、排班、质量与成本管理；②楼层领班：安排、督导和检查楼层清洁与服务质量；③客房服务员：按标准清扫、整理客房，补充客用品，报告设施故障和客人遗留物品；④布草房管理员：负责干净与脏布草的收发、存放、盘点、报损和洗涤交接；⑤公共区域清洁员：负责大堂、走廊、电梯、公共卫生间等公共区域清洁保养；⑥洗衣房人员（如酒店自设）：负责布草与客衣洗涤、消毒和熨烫。不同酒店规模不同，岗位可合并设置。\n(2) 与前厅部：及时核对房态，按走客房、住客房、空房、维修房等信息安排清扫，退房查房结果和遗留物品及时反馈前台；与工程部：发现设施故障及时报修，跟进维修结果，维修房按流程停售或恢复；与洗衣及布草部门：按数量、品类和污损情况交接布草，保证周转和清洁质量；遇客人特殊需求时与前厅、餐饮等协同落实。\n(3) 基本规范：进入客房前先敲门并报明身份，确认无人或经客人同意后进入，尊重客人隐私；清扫时不翻看、不使用客人物品，不泄露客人信息；发现客人遗留物品应立即上报、清点登记并按规定上交或交接，不得私自处理；操作中爱护客人财物，发现损坏或异常情况及时报告。\n(4) 交接班重点：当班房态、待清扫与已清扫房间、维修房和待修事项；客人特殊需求与未完成服务；客人遗留物品与认领情况；借用物品、工作车、钥匙或房卡、清洁工具和耗材；安全异常、投诉及跟进事项；领班布置的待办任务。\n评分要点：第(1)问答出四个主要岗位及基本职责得 3 分；第(2)问答出与前厅、工程、洗衣与布草部门的协作要点得 3 分；第(3)问答出敲门报身份、尊重隐私、不翻动物品、遗留物上报登记中的 2 项得 2 分；第(4)问答出房态与待办、特殊需求、遗留物、物品工具、安全投诉中的 2 项得 2 分。意思相近即可。",
+      "explanation": "本题考查客房部的组织岗位、跨部门协作与岗位规范。客房部工作直接关系宾客的住宿体验和安全，既要分工明确，又要与前厅、工程、布草等部门形成信息闭环。常见错误是把布草、公共区域、楼层服务职责混淆；认为进入客房只要敲门即可、不必等确认；发现遗留物品自行留存；交接班只交接工具而不交接特殊客人和待办事项。",
+      "tags": [
+        "客房部",
+        "岗位职责",
+        "跨部门协作",
+        "遗留物品",
+        "交接班"
+      ],
+      "source": "原创",
+      "courseId": "hotel-house",
+      "courseTitle": "客房服务",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-food-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-food-04",
+      "topic": "宴会与会议服务",
+      "prompt": "某酒店将承接一场 20 桌婚宴和次日上午的 60 人会议。请回答：\n(1) 宴会前需与主办方确认哪些事项？\n(2) 宴会服务中应如何做好餐前准备、上菜节奏和餐中服务？\n(3) 次日上午的会议服务应做好哪些准备与现场保障？\n(4) 宴会和会议结束后的收尾工作包括哪些？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 宴会前确认：活动名称、日期时间、场地、桌数、预计人数与备桌、台型与主桌要求、菜单与酒水、上菜时间与节奏、特殊饮食需求与过敏信息、舞台或背景、音响投影需求、签到与引导、停车与交通、付款方式与结账联系人、布置与撤场时间等；形成宴会通知单并请主办方确认，重要变更及时通报厨房和相关岗位。\n(2) 宴会服务：餐前按时完成摆台、桌椅定位、餐具检查、酒水与茶水准备，召开班前会明确分工、上菜顺序、主桌服务和特殊要求；上菜时按菜单顺序和约定时间统一指挥、分桌同步，冷菜先上、热菜趁热，控制出菜速度与菜温，避免空盘或堆积；餐中及时分菜、撤换骨碟、添加茶水酒水，关注主桌和老人、儿童等宾客，保持服务安静有序；发现菜品遗漏、上错或客人忌口不符，立即报告并协调更换。\n(3) 会议服务：提前确认会议议程、人数、座位布置（课桌式、剧院式等按要求）、签到台、茶水与茶歇、纸笔和桌牌；检查投影、幕布、音响、话筒、灯光、网络和电源等设备，必要时提前试运行并准备备用方案；安排专人值守，及时添茶、调整设备、处理临时需求；保持会场安静，尊重会议内容与资料保密，不随意翻看或传播；主讲人提前到场时协助调试设备。\n(4) 收尾工作：宴会结束后协助宾客离场、提醒携带物品，检查桌面、椅面、地面有无遗留物；按规范收台，分类回收餐具、布草和剩余酒水，及时送洗与清点，减少浪费；检查设施设备是否损坏、遗失，关闭不需要的电源和水源，做好安全和消防检查；按酒店规定核算宴会账单，与主办方核对消费项目并结账；清扫整理场地、恢复原状；会议结束后及时整理会场、清点设备与物品，归还借用设备，做好记录和交接；收集主办方意见，形成总结并反馈问题。\n评分要点：第(1)问答出时间人数、菜单酒水、台型设备、特殊需求中的 3 项得 2 分；第(2)问答出餐前分工检查、上菜同步与节奏、餐中服务与异常处理中的 3 项得 3 分；第(3)问答出设备检查调试、茶水与值守、保密与安静中的 2 项得 2 分；第(4)问答出遗留物检查、分类收台与设备交接、账单核对、场地恢复与总结中的 3 项得 3 分。意思相近即可。",
+      "explanation": "本题考查宴会与会议服务的前期确认、现场执行和收尾管理。宴会服务的关键是确认清楚、分工明确、上菜同步、餐中细致；会议服务的关键是设备可靠、服务安静、响应及时、尊重保密。常见错误是宴会前不与主办方逐项确认、上菜不统一导致冷热不均或桌面堆积、会议设备不提前试运行、服务人员随意翻看会议资料，以及结束后不检查遗留物品、不核对账单和不做设备交接。",
+      "tags": [
+        "宴会服务",
+        "会议服务",
+        "上菜节奏",
+        "设备保障",
+        "收尾"
+      ],
+      "source": "原创",
+      "courseId": "hotel-food",
+      "courseTitle": "餐饮服务",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-hotel-front-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-hotel-front-06",
+      "topic": "前厅收益管理与数字化系统",
+      "prompt": "某酒店共有客房 200 间，其中 20 间为维修房不对外出售；某日客房售出 126 间，当日客房总收入为 63000 元。请回答：\n(1) 计算当日可售房数、入住率、平均房价（ADR）和每间可售房收入（RevPAR），写出计算过程。\n(2) 说明收益管理的基本思路，并列举至少三种常用的收益管理措施。\n(3) 前厅使用数字化管理系统时，应如何保证数据准确和宾客信息安全？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 可售房数＝200－20＝180（间）；入住率＝已售房数÷可售房数×100%＝126÷180×100%＝70%；平均房价（ADR）＝客房总收入÷已售房数＝63000÷126＝500（元）；每间可售房收入（RevPAR）＝客房总收入÷可售房数＝63000÷180＝350（元）。检验：ADR×入住率＝500×70%＝350（元），与上式一致。\n(2) 基本思路：在房源有限的条件下，根据市场需求、预订进度、竞争环境和客人细分，动态调整价格与房量分配，把合适的房间在合适的时间以合适的价格卖给合适的客人，追求客房收入最大化，而不是单纯追求最高房价或最高入住率。常用措施：按需求淡旺季和预订进度实施动态定价或差别定价；控制不同渠道和价格的房量配额；设置担保预订、取消时限和提前预订优惠；对团队、协议、散客等细分市场合理分配房量；需求旺盛时适度减少低价房、保留高价散客；需求不足时推出套餐、连住优惠或与餐饮等组合产品；运用超订策略时须配套应急预案；定期分析入住率、ADR、RevPAR 与渠道贡献。\n(3) 数据准确与安全：按岗位权限录入和操作，不共用账号、不越权修改房价和房态；预订、排房、结账等关键数据应双人核对或系统复核，交接班时核对房态和账务；发现数据异常及时报告并留痕；定期备份，按酒店规定处理系统故障与手工应急流程；保护宾客个人信息，不随意查询、复制、传播客人资料，不将账号密码告知无关人员；打印或废弃的单据按流程妥善处理；遵守酒店数据安全与隐私保护制度。\n评分要点：第(1)问可售房数、入住率、平均房价、RevPAR 每个结果 1 分共 4 分，计算过程合理；第(2)问答出收益管理基本思路得 1 分，答出三种措施得 2 分；第(3)问答出权限管理、数据核对与备份、宾客信息保护中的 2 项得 3 分。意思相近即可。",
+      "explanation": "本题考查收益管理指标计算与数字化系统应用。RevPAR 的分母是可售房数（应扣除维修房等不可售房），ADR 的分母是已售房数；两者与入住率的关系为 RevPAR＝ADR×入住率。收益管理不是简单涨价，而是通过需求预测、动态定价和房量配额实现收入优化。数字化系统提高了效率，但也带来数据核对、权限管理和宾客隐私保护要求。常见错误是把客房总数或已售房数用错分母、把 RevPAR 与 ADR 混淆，以及为了追求出租率无限制低价销售。",
+      "tags": [
+        "收益管理",
+        "RevPAR",
+        "ADR",
+        "入住率",
+        "数字化系统",
+        "信息安全"
+      ],
+      "source": "原创",
+      "courseId": "hotel-front",
+      "courseTitle": "前厅服务",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-hotel-food-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-hotel-food-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-hotel-food-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-hotel-food-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-hotel-food-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-hotel-food-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-hotel-food-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-hotel-house-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-hotel-front-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-hotel-food-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-hotel-house-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-hotel-front-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-hotel-food-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-hotel-house-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-hotel-front-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-hotel-food-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-hotel-house-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-hotel-front-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-hotel-food-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-hotel-food-17",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-hotel-food-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-hotel-house-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-hotel-food-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-hotel-front-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-hotel-house-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-hotel-food-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-hotel-food-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）最低售价 = 食材成本 ÷ 目标食品成本率 = 84 ÷ 35% = 240（元）。售价低于 240 元时，食品成本率将超过 35%。\n（2）食品成本率 = 84 ÷ 268 × 100% ≈ 31.34%。\n（3）当月食材成本总额 = 84×500 = 42000（元）；销售收入 = 268×500 = 134000（元）；毛利额 = 134000-42000 = 92000（元）（毛利率约为 68.66%）。\n（4）①加强采购和验收管理，比较供应商报价、按需采购，减少因变质、积压造成的损耗；②规范初加工和出品分量，提高食材利用率，边角料合理利用，减少浪费；③优化菜单结构，提高高毛利、高销量菜品的推荐比例，设计饮品或加菜组合提升套餐收益；④控制套餐折扣和赠送成本，做好销量与毛利分析，根据成本变化及时调整售价或菜品搭配。答出三条并说明做法即可。\n评分要点：第（1）问 240 元得 2 分；第（2）问 31.34% 得 2 分；第（3）问食材成本总额 42000 元、销售收入 134000 元、毛利额 92000 元，每项 1 分，本问最高 3 分；第（4）问每条建议得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-hotel-food-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①留长指甲、佩戴戒指容易藏污纳垢，可能脱落异物或污染食品；②用擦过餐桌的抹布擦餐盘，会把桌面污物带到餐具上，造成交叉污染；③直接入口的凉菜提前摆放在备餐台，缺少防尘、防蝇、冷藏或保温措施且无人看管，容易受到污染或变质；④上述做法不符合餐饮服务人员个人卫生和餐用具、食品存放的卫生要求，可能引发食源性疾病和投诉。\n（2）①要求该服务员修剪指甲、取下戒指等饰物，按规范洗手消毒后再上岗；②撤下被抹布擦拭过的餐盘，重新清洗消毒后使用，擦餐具使用专用洁净抹布；③将提前摆放的凉菜撤回归档或按冷藏要求在合适温度下存放，需要摆台时再取出，并加装防尘、防蝇设施，安排人员看护；④现场整改后由主管复核，确认符合要求再开餐，并记录问题。\n（3）①从业人员上岗前穿戴清洁工作衣帽，头发不外露，不留长指甲，不佩戴戒指、手镯等饰物，操作前及接触污染物后按规范洗手消毒；②餐用具使用后及时清洗消毒，消毒后存放在清洁保洁柜或保洁区域，防止二次污染；③抹布、砧板、刀具等工具分类使用、定位存放，生熟分开；④直接入口食品应按规定冷藏或保温存放，做好防尘、防蝇、防鼠和防交叉污染措施。\n（4）①开展岗前和定期卫生培训，把个人卫生、抹布使用、凉菜存放等要求讲清并考核到人；②完善开餐前检查表，由领班或主管逐项检查并签字，发现问题立即整改和记录；③加强日常巡查和不定期抽查，将检查结果与考核挂钩；④对反复出现的问题进行分析，调整物品配置和操作流程，如配备充足的专用抹布、餐用具和冷藏设施。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 2 分；第（4）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-hotel-food-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）营业收入 = 3200×88 = 281600（元）；食材成本率 = 98560 ÷ 281600 × 100% = 35%。\n（2）上菜慢类投诉占比 = 20 ÷ 48 × 100% ≈ 41.67%。\n（3）①原因：高峰时段客流集中、厨房产能不足或排班不足；措施：根据预订和客流预测安排班次，高峰前备料、提前预制部分菜品，必要时增派人手。②原因：点单、传菜和厨房之间信息传递不畅，出现漏单、错单或出菜顺序混乱；措施：规范点单和传菜交接，设置划单、催菜和超时提醒，明确传菜责任。③原因：服务员对菜品制作时间不了解，未提前提醒客人；措施：熟悉菜品出餐时间，点菜时告知预计等候时间，催菜时主动与厨房确认并反馈。④原因：部分菜品制作工序复杂、出餐慢；措施：优化菜单结构，对耗时菜品标注或调整，推出出餐快的组合。答出三点且原因与措施对应即可。\n（4）①上菜慢类投诉数量及其占投诉总量的比例是否下降；②从点单到上齐菜品的平均时长、超时订单比例是否缩短或下降；③顾客满意度、回访评价和在线评分是否提升；④退菜、免单、折扣等补偿金额是否下降；⑤高峰时段翻台率和营业收入是否改善。答出三点即可。\n评分要点：第（1）问营业收入 281600 元得 1 分、食材成本率 35% 得 1 分，本问最高 2 分；第（2）问 41.67% 得 2 分；第（3）问每答出一组对应的原因与措施得 1 分，本问最高 3 分；第（4）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-hotel-house-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 常见岗位或班组：①客房部经理或主管：负责部门计划、排班、质量与成本管理；②楼层领班：安排、督导和检查楼层清洁与服务质量；③客房服务员：按标准清扫、整理客房，补充客用品，报告设施故障和客人遗留物品；④布草房管理员：负责干净与脏布草的收发、存放、盘点、报损和洗涤交接；⑤公共区域清洁员：负责大堂、走廊、电梯、公共卫生间等公共区域清洁保养；⑥洗衣房人员（如酒店自设）：负责布草与客衣洗涤、消毒和熨烫。不同酒店规模不同，岗位可合并设置。\n(2) 与前厅部：及时核对房态，按走客房、住客房、空房、维修房等信息安排清扫，退房查房结果和遗留物品及时反馈前台；与工程部：发现设施故障及时报修，跟进维修结果，维修房按流程停售或恢复；与洗衣及布草部门：按数量、品类和污损情况交接布草，保证周转和清洁质量；遇客人特殊需求时与前厅、餐饮等协同落实。\n(3) 基本规范：进入客房前先敲门并报明身份，确认无人或经客人同意后进入，尊重客人隐私；清扫时不翻看、不使用客人物品，不泄露客人信息；发现客人遗留物品应立即上报、清点登记并按规定上交或交接，不得私自处理；操作中爱护客人财物，发现损坏或异常情况及时报告。\n(4) 交接班重点：当班房态、待清扫与已清扫房间、维修房和待修事项；客人特殊需求与未完成服务；客人遗留物品与认领情况；借用物品、工作车、钥匙或房卡、清洁工具和耗材；安全异常、投诉及跟进事项；领班布置的待办任务。\n评分要点：第(1)问答出四个主要岗位及基本职责得 3 分；第(2)问答出与前厅、工程、洗衣与布草部门的协作要点得 3 分；第(3)问答出敲门报身份、尊重隐私、不翻动物品、遗留物上报登记中的 2 项得 2 分；第(4)问答出房态与待办、特殊需求、遗留物、物品工具、安全投诉中的 2 项得 2 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-hotel-food-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 宴会前确认：活动名称、日期时间、场地、桌数、预计人数与备桌、台型与主桌要求、菜单与酒水、上菜时间与节奏、特殊饮食需求与过敏信息、舞台或背景、音响投影需求、签到与引导、停车与交通、付款方式与结账联系人、布置与撤场时间等；形成宴会通知单并请主办方确认，重要变更及时通报厨房和相关岗位。\n(2) 宴会服务：餐前按时完成摆台、桌椅定位、餐具检查、酒水与茶水准备，召开班前会明确分工、上菜顺序、主桌服务和特殊要求；上菜时按菜单顺序和约定时间统一指挥、分桌同步，冷菜先上、热菜趁热，控制出菜速度与菜温，避免空盘或堆积；餐中及时分菜、撤换骨碟、添加茶水酒水，关注主桌和老人、儿童等宾客，保持服务安静有序；发现菜品遗漏、上错或客人忌口不符，立即报告并协调更换。\n(3) 会议服务：提前确认会议议程、人数、座位布置（课桌式、剧院式等按要求）、签到台、茶水与茶歇、纸笔和桌牌；检查投影、幕布、音响、话筒、灯光、网络和电源等设备，必要时提前试运行并准备备用方案；安排专人值守，及时添茶、调整设备、处理临时需求；保持会场安静，尊重会议内容与资料保密，不随意翻看或传播；主讲人提前到场时协助调试设备。\n(4) 收尾工作：宴会结束后协助宾客离场、提醒携带物品，检查桌面、椅面、地面有无遗留物；按规范收台，分类回收餐具、布草和剩余酒水，及时送洗与清点，减少浪费；检查设施设备是否损坏、遗失，关闭不需要的电源和水源，做好安全和消防检查；按酒店规定核算宴会账单，与主办方核对消费项目并结账；清扫整理场地、恢复原状；会议结束后及时整理会场、清点设备与物品，归还借用设备，做好记录和交接；收集主办方意见，形成总结并反馈问题。\n评分要点：第(1)问答出时间人数、菜单酒水、台型设备、特殊需求中的 3 项得 2 分；第(2)问答出餐前分工检查、上菜同步与节奏、餐中服务与异常处理中的 3 项得 3 分；第(3)问答出设备检查调试、茶水与值守、保密与安静中的 2 项得 2 分；第(4)问答出遗留物检查、分类收台与设备交接、账单核对、场地恢复与总结中的 3 项得 3 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-hotel-front-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 可售房数＝200－20＝180（间）；入住率＝已售房数÷可售房数×100%＝126÷180×100%＝70%；平均房价（ADR）＝客房总收入÷已售房数＝63000÷126＝500（元）；每间可售房收入（RevPAR）＝客房总收入÷可售房数＝63000÷180＝350（元）。检验：ADR×入住率＝500×70%＝350（元），与上式一致。\n(2) 基本思路：在房源有限的条件下，根据市场需求、预订进度、竞争环境和客人细分，动态调整价格与房量分配，把合适的房间在合适的时间以合适的价格卖给合适的客人，追求客房收入最大化，而不是单纯追求最高房价或最高入住率。常用措施：按需求淡旺季和预订进度实施动态定价或差别定价；控制不同渠道和价格的房量配额；设置担保预订、取消时限和提前预订优惠；对团队、协议、散客等细分市场合理分配房量；需求旺盛时适度减少低价房、保留高价散客；需求不足时推出套餐、连住优惠或与餐饮等组合产品；运用超订策略时须配套应急预案；定期分析入住率、ADR、RevPAR 与渠道贡献。\n(3) 数据准确与安全：按岗位权限录入和操作，不共用账号、不越权修改房价和房态；预订、排房、结账等关键数据应双人核对或系统复核，交接班时核对房态和账务；发现数据异常及时报告并留痕；定期备份，按酒店规定处理系统故障与手工应急流程；保护宾客个人信息，不随意查询、复制、传播客人资料，不将账号密码告知无关人员；打印或废弃的单据按流程妥善处理；遵守酒店数据安全与隐私保护制度。\n评分要点：第(1)问可售房数、入住率、平均房价、RevPAR 每个结果 1 分共 4 分，计算过程合理；第(2)问答出收益管理基本思路得 1 分，答出三种措施得 2 分；第(3)问答出权限管理、数据核对与备份、宾客信息保护中的 2 项得 3 分。意思相近即可。"
+    }
+  ]
+}

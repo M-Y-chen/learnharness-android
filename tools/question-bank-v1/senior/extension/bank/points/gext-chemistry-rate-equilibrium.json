@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-rate-equilibrium",
+  "topic": "化学反应速率与化学平衡",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-rate-equilibrium-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列关于化学反应速率和化学平衡的说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "增大反应物浓度，单位体积内活化分子数增多，有效碰撞频率增大，反应速率加快"},
+        {"id": "B", "text": "使用催化剂能降低反应的活化能，使化学平衡正向移动"},
+        {"id": "C", "text": "可逆反应达到化学平衡时，正反应速率和逆反应速率均等于零"},
+        {"id": "D", "text": "对于反应 $2\\mathrm{SO_2(g)} + \\mathrm{O_2(g)} \\rightleftharpoons 2\\mathrm{SO_3(g)}$，增大压强，正反应速率增大，逆反应速率减小"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。增大反应物浓度，单位体积内活化分子数增多，有效碰撞频率增大，反应速率加快，A 正确。催化剂能降低反应的活化能，同等程度地加快正、逆反应速率，使平衡不移动，B 错误。化学平衡是动态平衡，达到平衡时正、逆反应速率相等且不为零，C 错误。对于有气体参加的反应，增大压强（缩小容器体积），正、逆反应速率均增大，平衡向气体分子数减小的方向移动，D 错误。",
+      "tags": ["反应速率", "活化分子", "化学平衡", "压强对平衡的影响"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-rate-equilibrium-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某温度下，向体积为 2 L 的密闭容器中充入 1.0 mol $\\mathrm{X(g)}$ 和 2.0 mol $\\mathrm{Y(g)}$，发生反应：$\\mathrm{X(g)} + 2\\mathrm{Y(g)} \\rightleftharpoons 2\\mathrm{Z(g)}$。5 min 后反应达到平衡，测得 $\\mathrm{Z}$ 的浓度为 0.4 mol/L。下列说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "平衡时 Y 的转化率为 20%"},
+        {"id": "B", "text": "0～5 min 内，$v(\\mathrm{X}) = 0.04\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$"},
+        {"id": "C", "text": "平衡时 X 的浓度为 0.4 mol/L"},
+        {"id": "D", "text": "平衡时混合气体的总物质的量为 2.4 mol"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。平衡时 $n(\\mathrm{Z}) = 0.4\\ \\mathrm{mol/L} \\times 2\\ \\mathrm{L} = 0.8\\ \\mathrm{mol}$，则 $\\Delta n(\\mathrm{X}) = 0.4\\ \\mathrm{mol}$、$\\Delta n(\\mathrm{Y}) = 0.8\\ \\mathrm{mol}$。$v(\\mathrm{X}) = \\frac{0.4\\ \\mathrm{mol}}{2\\ \\mathrm{L} \\times 5\\ \\mathrm{min}} = 0.04\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$，B 正确。Y 的转化率为 $\\frac{0.8\\ \\mathrm{mol}}{2.0\\ \\mathrm{mol}} \\times 100\\% = 40\\%$，A 错误。平衡时 X 的物质的量为 $1.0 - 0.4 = 0.6\\ \\mathrm{mol}$，浓度为 $\\frac{0.6\\ \\mathrm{mol}}{2\\ \\mathrm{L}} = 0.3\\ \\mathrm{mol/L}$，C 错误。平衡时各物质的物质的量：X 0.6 mol、Y 1.2 mol、Z 0.8 mol，总物质的量为 2.6 mol，D 错误。",
+      "tags": ["反应速率计算", "化学平衡", "转化率", "三段式"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-rate-equilibrium-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "一定温度下，向 1 L 恒容密闭容器中充入 0.10 mol $\\mathrm{CO(g)}$ 和 0.10 mol $\\mathrm{H_2O(g)}$，发生反应：$\\mathrm{CO(g)} + \\mathrm{H_2O(g)} \\rightleftharpoons \\mathrm{CO_2(g)} + \\mathrm{H_2(g)}$。达到平衡时，测得 $\\mathrm{CO_2}$ 的物质的量为 0.06 mol。请回答：\n(1) 平衡时 $\\mathrm{H_2O}$ 的转化率为多少？该温度下反应的平衡常数 $K$ 为多少？\n(2) 若向上述平衡体系中再充入 0.10 mol $\\mathrm{H_2O(g)}$，其他条件不变，平衡向哪个方向移动？CO 的转化率如何变化？平衡常数 $K$ 是否改变？\n(3) 若升高温度，测得平衡常数 $K$ 减小，则该反应正反应的 $\\Delta H$ 是大于 0 还是小于 0？升高温度时，正反应速率、逆反应速率如何变化？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 平衡时 $n(\\mathrm{CO_2}) = 0.06\\ \\mathrm{mol}$，则反应消耗 $\\mathrm{H_2O}$ 0.06 mol，$\\mathrm{H_2O}$ 的转化率为 $\\frac{0.06\\ \\mathrm{mol}}{0.10\\ \\mathrm{mol}} \\times 100\\% = 60\\%$。平衡时各物质的浓度（容器体积为 1 L）：$c(\\mathrm{CO}) = 0.04\\ \\mathrm{mol/L}$、$c(\\mathrm{H_2O}) = 0.04\\ \\mathrm{mol/L}$、$c(\\mathrm{CO_2}) = 0.06\\ \\mathrm{mol/L}$、$c(\\mathrm{H_2}) = 0.06\\ \\mathrm{mol/L}$。$K = \\frac{c(\\mathrm{CO_2})\\cdot c(\\mathrm{H_2})}{c(\\mathrm{CO})\\cdot c(\\mathrm{H_2O})} = \\frac{0.06 \\times 0.06}{0.04 \\times 0.04} = 2.25$。\n(2) 充入 $\\mathrm{H_2O(g)}$ 后，$c(\\mathrm{H_2O})$ 增大，浓度商 $Q = \\frac{0.06 \\times 0.06}{0.04 \\times 0.14} \\approx 0.64 < K$，平衡向正反应方向移动；CO 的转化率增大；温度不变，平衡常数 $K$ 不变。\n(3) 升高温度，$K$ 减小，说明平衡向逆反应方向移动，正反应为放热反应，$\\Delta H < 0$。升高温度时，正反应速率和逆反应速率均增大，且逆反应速率增大的倍数大于正反应速率，故平衡逆向移动。\n评分要点：共 10 分。\n① $\\mathrm{H_2O}$ 的转化率为 60%（2 分：列式或物质的量关系正确 1 分，结果正确 1 分）；平衡常数 $K = 2.25$（2 分：平衡浓度正确 1 分，$K$ 表达式与结果正确 1 分，未写单位不扣分）。\n② 平衡向正反应方向移动（1 分）；CO 的转化率增大（1 分）；平衡常数 $K$ 不变（1 分，答“不变”并说明温度不变可给满分）。\n③ 正反应 $\\Delta H < 0$（或正反应放热）（1 分）；正反应速率、逆反应速率均增大（1 分，只答一个增大不得分）；逆反应速率增大的倍数大于正反应速率（1 分）。\n若 (1) 中平衡浓度用物质的量直接代入且 $K$ 结果正确（因容器体积为 1 L），同样给分。",
+      "explanation": "思路：(1) 由 $\\mathrm{CO_2}$ 的平衡量推知反应消耗的 CO、$\\mathrm{H_2O}$ 均为 0.06 mol，生成 $\\mathrm{H_2}$ 0.06 mol，利用容器体积 1 L 写出平衡浓度，代入平衡常数表达式求 $K$。(2) 增加反应物 $\\mathrm{H_2O}$ 的浓度，$Q < K$，平衡正向移动，CO 转化率增大；$K$ 只与温度有关。(3) 升温平衡向吸热方向移动；$K$ 减小说明逆反应吸热、正反应放热，$\\Delta H < 0$；升温时正、逆反应速率均增大，但逆反应速率增大得更多。\n易错点：忽略容器体积为 1 L，把平衡浓度与物质的量混淆；转化率计算时误用剩余量；认为充入 $\\mathrm{H_2O}$ 后 $K$ 改变；只答正反应速率增大而漏答逆反应速率增大；把升温时放热反应的正反应速率误答为减小。",
+      "tags": ["化学平衡常数", "转化率", "平衡移动", "温度对平衡的影响"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-rate-equilibrium-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于化学反应速率与化学平衡的说法正确的是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "对于已达平衡的 $2\\mathrm{NO_2(g)} \\rightleftharpoons \\mathrm{N_2O_4(g)}$，缩小容器体积，气体颜色先变深后变浅，但最终比原平衡时深"},
+        {"id": "B", "text": "对于反应 $\\mathrm{H_2(g)} + \\mathrm{I_2(g)} \\rightleftharpoons 2\\mathrm{HI(g)}$，保持容器体积不变，充入 $\\mathrm{He}$，正、逆反应速率均不变，平衡不移动"},
+        {"id": "C", "text": "对于放热反应，升高温度，正反应速率减小、逆反应速率增大，平衡逆向移动"},
+        {"id": "D", "text": "使用合适的催化剂能降低反应的活化能，增大单位时间内有效碰撞的次数，加快反应速率，但不改变反应的平衡转化率"}
+      ],
+      "answer": ["A", "B", "D"],
+      "reference": "",
+      "explanation": "正确答案：ABD。A 项缩小容器体积，$c(\\mathrm{NO_2})$ 瞬间增大，气体颜色变深；随后平衡向生成 $\\mathrm{N_2O_4}$ 的方向移动，颜色变浅；但平衡移动只能减弱不能消除浓度的增大，最终 $c(\\mathrm{NO_2})$ 仍比原平衡时大，颜色比原平衡时深，A 正确。B 项恒容下充入 $\\mathrm{He}$，各反应物、生成物的浓度均不变，正、逆反应速率均不变，平衡不移动，B 正确。C 项升高温度，正、逆反应速率均增大，只是放热反应中逆反应速率增大得更多，平衡逆向移动，C 错误。D 项催化剂降低反应的活化能，使更多分子成为活化分子，单位时间内有效碰撞次数增多，反应速率加快；催化剂同等程度地加快正、逆反应速率，不改变平衡状态和平衡转化率，D 正确。",
+      "tags": ["化学平衡移动", "压强对平衡的影响", "催化剂", "惰性气体"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-rate-equilibrium-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "一定温度下，向体积为 2 L 的恒容密闭容器中充入 2.0 mol $\\mathrm{SO_2(g)}$ 和 1.0 mol $\\mathrm{O_2(g)}$，发生反应：$2\\mathrm{SO_2(g)} + \\mathrm{O_2(g)} \\rightleftharpoons 2\\mathrm{SO_3(g)}$。达到平衡时，测得 $\\mathrm{SO_3}$ 的物质的量为 1.2 mol。下列说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "平衡时 $\\mathrm{SO_2}$ 的转化率为 40%"},
+        {"id": "B", "text": "该温度下反应的平衡常数 $K = 5.625$"},
+        {"id": "C", "text": "平衡时 $\\mathrm{SO_3}$ 的体积分数为 50%"},
+        {"id": "D", "text": "若起始时改为充入 2.0 mol $\\mathrm{SO_3}$，其他条件不变，达到平衡时 $\\mathrm{SO_3}$ 的转化率为 60%"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。平衡时 $n(\\mathrm{SO_3}) = 1.2\\ \\mathrm{mol}$，则反应消耗 $\\mathrm{SO_2}$ 1.2 mol、$\\mathrm{O_2}$ 0.6 mol，平衡时 $n(\\mathrm{SO_2}) = 0.8\\ \\mathrm{mol}$、$n(\\mathrm{O_2}) = 0.4\\ \\mathrm{mol}$。$\\mathrm{SO_2}$ 的转化率为 $\\frac{1.2\\ \\mathrm{mol}}{2.0\\ \\mathrm{mol}} \\times 100\\% = 60\\%$，A 错误。各物质的平衡浓度：$c(\\mathrm{SO_2}) = 0.4\\ \\mathrm{mol/L}$、$c(\\mathrm{O_2}) = 0.2\\ \\mathrm{mol/L}$、$c(\\mathrm{SO_3}) = 0.6\\ \\mathrm{mol/L}$，$K = \\frac{(0.6)^2}{(0.4)^2 \\times 0.2} = 11.25$，B 错误（5.625 是误用物质的量代替浓度所得的结果）。平衡时混合气体的总物质的量为 $0.8 + 0.4 + 1.2 = 2.4\\ \\mathrm{mol}$，$\\mathrm{SO_3}$ 的体积分数为 $\\frac{1.2}{2.4} \\times 100\\% = 50\\%$，C 正确。起始充入 2.0 mol $\\mathrm{SO_3}$ 与起始充入 2.0 mol $\\mathrm{SO_2}$、1.0 mol $\\mathrm{O_2}$ 在恒温恒容下可达等效平衡；设平衡时 $\\mathrm{SO_3}$ 的物质的量为 $2.0 - 2x$，则 $\\mathrm{SO_2}$ 为 $2x$、$\\mathrm{O_2}$ 为 $x$，由 $K = \\frac{[(2.0-2x)/2]^2}{[(2x)/2]^2 \\cdot (x/2)} = 11.25$ 解得 $x = 0.4$，$\\mathrm{SO_3}$ 的转化率为 $\\frac{2x}{2.0} \\times 100\\% = 40\\%$，D 错误。",
+      "tags": ["化学平衡计算", "平衡常数", "转化率", "等效平衡"],
+      "source": "原创"
+    }
+  ]
+}

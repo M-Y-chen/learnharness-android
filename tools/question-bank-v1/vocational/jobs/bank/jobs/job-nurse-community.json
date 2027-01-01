@@ -1,0 +1,3905 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "jobs-v1",
+  "stageId": "vocational",
+  "packVersion": "jobs-pack-1.0",
+  "packId": "job-nurse-community",
+  "generatedAt": "2027-01-01",
+  "job": {
+    "id": "job-nurse-community",
+    "title": "社区护士",
+    "familyId": "fam-health",
+    "familyTitle": "健康照护与养老服务",
+    "directionId": "nurse",
+    "directionTitle": "护理",
+    "description": "负责社区居民健康档案、慢病随访、健康宣教、疫苗接种辅助和转诊协调。",
+    "aliases": [
+      "社区护理",
+      "社区护士",
+      "公卫护士"
+    ],
+    "skills": [
+      "社区护理",
+      "慢病管理",
+      "健康评估",
+      "健康教育",
+      "沟通协调"
+    ],
+    "certificates": [
+      "护士执业资格（按岗位准入要求）"
+    ],
+    "careerPath": "社区护士 → 社区护理主管 → 社区健康管理负责人"
+  },
+  "summary": {
+    "jobSpecificCount": 24,
+    "mappedCourseCount": 72,
+    "corePackCount": 96,
+    "mockPaperCount": 2,
+    "mappedCourses": [
+      "nurse-basic",
+      "nurse-internal",
+      "elder-care"
+    ],
+    "questionTypes": {
+      "single": 48,
+      "multi": 24,
+      "short": 24
+    },
+    "difficulty": {
+      "basic": 24,
+      "standard": 72
+    },
+    "mockPaperIds": [
+      "mock-nurse-community-a",
+      "mock-nurse-community-b"
+    ]
+  },
+  "jobSpecific": {
+    "questionCount": 24,
+    "questionIds": [
+      "qb-job-nurse-community-01",
+      "qb-job-nurse-community-02",
+      "qb-job-nurse-community-03",
+      "qb-job-nurse-community-04",
+      "qb-job-nurse-community-05",
+      "qb-job-nurse-community-06",
+      "qb-job-nurse-community-07",
+      "qb-job-nurse-community-08",
+      "qb-job-nurse-community-09",
+      "qb-job-nurse-community-10",
+      "qb-job-nurse-community-11",
+      "qb-job-nurse-community-12",
+      "qb-job-nurse-community-13",
+      "qb-job-nurse-community-14",
+      "qb-job-nurse-community-15",
+      "qb-job-nurse-community-16",
+      "qb-job-nurse-community-17",
+      "qb-job-nurse-community-18",
+      "qb-job-nurse-community-19",
+      "qb-job-nurse-community-20",
+      "qb-job-nurse-community-21",
+      "qb-job-nurse-community-22",
+      "qb-job-nurse-community-23",
+      "qb-job-nurse-community-24"
+    ],
+    "sourceFile": "jobs/bank/points/job-nurse-community.json"
+  },
+  "mappedCourses": [
+    {
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-nurse-basic-01",
+        "v2-nurse-basic-02",
+        "v2-nurse-basic-03",
+        "v2-nurse-basic-04",
+        "v2-nurse-basic-05",
+        "v2-nurse-basic-06"
+      ],
+      "questionIds": [
+        "qb-v2-nurse-basic-01-01",
+        "qb-v2-nurse-basic-01-02",
+        "qb-v2-nurse-basic-01-03",
+        "qb-v2-nurse-basic-01-04",
+        "qb-v2-nurse-basic-02-01",
+        "qb-v2-nurse-basic-02-02",
+        "qb-v2-nurse-basic-02-03",
+        "qb-v2-nurse-basic-02-04",
+        "qb-v2-nurse-basic-03-01",
+        "qb-v2-nurse-basic-03-02",
+        "qb-v2-nurse-basic-03-03",
+        "qb-v2-nurse-basic-03-04",
+        "qb-v2-nurse-basic-04-01",
+        "qb-v2-nurse-basic-04-02",
+        "qb-v2-nurse-basic-04-03",
+        "qb-v2-nurse-basic-04-04",
+        "qb-v2-nurse-basic-05-01",
+        "qb-v2-nurse-basic-05-02",
+        "qb-v2-nurse-basic-05-03",
+        "qb-v2-nurse-basic-05-04",
+        "qb-v2-nurse-basic-06-01",
+        "qb-v2-nurse-basic-06-02",
+        "qb-v2-nurse-basic-06-03",
+        "qb-v2-nurse-basic-06-04"
+      ]
+    },
+    {
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "directionId": "nurse",
+      "directionTitle": "护理",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-nurse-internal-01",
+        "v2-nurse-internal-02",
+        "v2-nurse-internal-03",
+        "v2-nurse-internal-04",
+        "v2-nurse-internal-05",
+        "v2-nurse-internal-06"
+      ],
+      "questionIds": [
+        "qb-v2-nurse-internal-01-01",
+        "qb-v2-nurse-internal-01-02",
+        "qb-v2-nurse-internal-01-03",
+        "qb-v2-nurse-internal-01-04",
+        "qb-v2-nurse-internal-02-01",
+        "qb-v2-nurse-internal-02-02",
+        "qb-v2-nurse-internal-02-03",
+        "qb-v2-nurse-internal-02-04",
+        "qb-v2-nurse-internal-03-01",
+        "qb-v2-nurse-internal-03-02",
+        "qb-v2-nurse-internal-03-03",
+        "qb-v2-nurse-internal-03-04",
+        "qb-v2-nurse-internal-04-01",
+        "qb-v2-nurse-internal-04-02",
+        "qb-v2-nurse-internal-04-03",
+        "qb-v2-nurse-internal-04-04",
+        "qb-v2-nurse-internal-05-01",
+        "qb-v2-nurse-internal-05-02",
+        "qb-v2-nurse-internal-05-03",
+        "qb-v2-nurse-internal-05-04",
+        "qb-v2-nurse-internal-06-01",
+        "qb-v2-nurse-internal-06-02",
+        "qb-v2-nurse-internal-06-03",
+        "qb-v2-nurse-internal-06-04"
+      ]
+    },
+    {
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "directionId": "elder",
+      "directionTitle": "智慧健康养老服务与管理",
+      "pointCount": 6,
+      "questionCount": 24,
+      "pointIds": [
+        "v2-elder-care-01",
+        "v2-elder-care-02",
+        "v2-elder-care-03",
+        "v2-elder-care-04",
+        "v2-elder-care-05",
+        "v2-elder-care-06"
+      ],
+      "questionIds": [
+        "qb-v2-elder-care-01-01",
+        "qb-v2-elder-care-01-02",
+        "qb-v2-elder-care-01-03",
+        "qb-v2-elder-care-01-04",
+        "qb-v2-elder-care-02-01",
+        "qb-v2-elder-care-02-02",
+        "qb-v2-elder-care-02-03",
+        "qb-v2-elder-care-02-04",
+        "qb-v2-elder-care-03-01",
+        "qb-v2-elder-care-03-02",
+        "qb-v2-elder-care-03-03",
+        "qb-v2-elder-care-03-04",
+        "qb-v2-elder-care-04-01",
+        "qb-v2-elder-care-04-02",
+        "qb-v2-elder-care-04-03",
+        "qb-v2-elder-care-04-04",
+        "qb-v2-elder-care-05-01",
+        "qb-v2-elder-care-05-02",
+        "qb-v2-elder-care-05-03",
+        "qb-v2-elder-care-05-04",
+        "qb-v2-elder-care-06-01",
+        "qb-v2-elder-care-06-02",
+        "qb-v2-elder-care-06-03",
+        "qb-v2-elder-care-06-04"
+      ]
+    }
+  ],
+  "mockPapers": [
+    {
+      "paperId": "mock-nurse-community-a",
+      "title": "社区护士岗位笔试模拟卷（A卷）",
+      "variant": "A",
+      "questionCount": 40,
+      "totalScore": 100,
+      "durationMinutes": 90,
+      "file": "jobs/mock-papers/mock-nurse-community-a.json"
+    },
+    {
+      "paperId": "mock-nurse-community-b",
+      "title": "社区护士岗位笔试模拟卷（B卷）",
+      "variant": "B",
+      "questionCount": 40,
+      "totalScore": 100,
+      "durationMinutes": 90,
+      "file": "jobs/mock-papers/mock-nurse-community-b.json"
+    }
+  ],
+  "questions": [
+    {
+      "id": "qb-job-nurse-community-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "社区护士为辖区新迁入的居民建立健康档案。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "健康档案只需记录一次，以后不再更新"
+        },
+        {
+          "id": "B",
+          "text": "为方便工作，可将居民健康信息随意分享给社区商家"
+        },
+        {
+          "id": "C",
+          "text": "只记录居民的疾病诊断，不必了解生活方式和家族史"
+        },
+        {
+          "id": "D",
+          "text": "通过门诊、入户等方式采集居民基本信息、健康状况、生活方式和既往史等，经居民确认后建档，按规定保护隐私并动态更新"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。居民健康档案应通过门诊、入户、健康体检等途径采集基本信息、健康状况、生活方式和既往史等内容，经居民确认后建立，并按规定保护隐私、动态更新。A 项健康档案需要随居民健康变化更新；B 项健康信息属于个人隐私，不得随意分享；C 项生活方式和家族史是健康评估的重要内容，不能遗漏。",
+      "tags": [
+        "社区护士",
+        "健康档案",
+        "信息采集"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-02",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "社区护士对辖区慢性病患者进行随访管理。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按管理要求定期随访，测量血压、血糖等指标，了解用药、症状和生活方式，记录并给予针对性健康指导"
+        },
+        {
+          "id": "B",
+          "text": "随访时只口头询问患者有没有不适，不必测量或记录"
+        },
+        {
+          "id": "C",
+          "text": "患者指标异常时，社区护士可直接为其更改药物种类和剂量"
+        },
+        {
+          "id": "D",
+          "text": "只要患者没有不适，就可以不再随访"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。慢性病随访应定期进行，测量相关指标，了解用药、症状和生活方式，做好记录并给予个体化健康指导。B 项只问不测、不记录无法评估病情；C 项更改药物种类和剂量属于医生职责，社区护士应按医嘱执行并建议患者复诊；D 项慢性病患者即使暂无不适也可能存在指标异常，不能因此停止随访。",
+      "tags": [
+        "社区护士",
+        "慢病随访",
+        "健康管理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-03",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "社区护士协助开展预防接种工作。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "受种者一到接种点即可直接接种，不必核对信息"
+        },
+        {
+          "id": "B",
+          "text": "接种前核对受种者身份和接种信息，询问健康状况、过敏史和既往接种反应，告知注意事项；接种后按规范留观并观察有无异常反应"
+        },
+        {
+          "id": "C",
+          "text": "为节省时间，接种后受种者可立即离开，不必留观"
+        },
+        {
+          "id": "D",
+          "text": "受种者正在发热也可正常接种，不必报告医生"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。预防接种前应核对受种者身份和接种信息，询问健康状况、过敏史和既往接种反应，告知注意事项；接种后按规范留观，观察有无异常反应，并做好记录和报告。A 项不核对、不询问可能造成错种或漏判禁忌；C 项接种后立即离开不利于及时发现和处理异常反应；D 项发热等不宜接种情况应暂缓并报告医生评估。",
+      "tags": [
+        "社区护士",
+        "预防接种",
+        "接种辅助"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-04",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于社区护士的岗位职责，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "社区护士只负责门诊注射和发药，不参与预防保健"
+        },
+        {
+          "id": "B",
+          "text": "社区护士只做健康档案整理，不参与慢病随访"
+        },
+        {
+          "id": "C",
+          "text": "社区护士承担居民健康档案管理、慢病随访、健康教育、预防接种辅助和转诊协调等工作，并与全科医生、公共卫生人员等协作"
+        },
+        {
+          "id": "D",
+          "text": "社区护士可独立诊断疾病并开具处方，无需与其他医务人员协作"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。社区护士的职责涵盖健康档案管理、慢病随访、健康教育、预防接种辅助、转诊协调等，需要与全科医生、公共卫生人员和社区组织协作。A、B 项把社区护理职责理解得过于狭窄；D 项诊断疾病和开具处方超出护士执业范围。",
+      "tags": [
+        "社区护士",
+        "岗位职责",
+        "协作"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-05",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "社区护士按计划到居民家中进行家庭访视。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，可在未预约的情况下直接进入居民家中"
+        },
+        {
+          "id": "B",
+          "text": "入户后不必说明身份和来意，直接开始操作"
+        },
+        {
+          "id": "C",
+          "text": "可以随意翻看居民家中物品和他人病历"
+        },
+        {
+          "id": "D",
+          "text": "访视前预约并了解家庭基本情况，入户时表明身份、说明目的，尊重居民生活习惯和隐私，访视后记录并跟进"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。家庭访视前应预约并了解家庭基本情况，入户时表明身份、说明来意，尊重居民的生活习惯和隐私，访视结束后及时记录并跟进。A 项未经预约进入居民家中不符合服务规范；B 项不说明身份和目的易引起误解；C 项随意翻看物品和他人病历侵犯隐私。",
+      "tags": [
+        "社区护士",
+        "家庭访视",
+        "服务规范"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-06",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "社区护士指导高血压患者在家自测血压。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "选择合格的上臂式电子血压计，测量前安静休息，保持坐位、上臂与心脏同高，记录测量时间和数值，复诊时提供给医生参考"
+        },
+        {
+          "id": "B",
+          "text": "测量前可先喝浓茶或吸烟提神，结果更准确"
+        },
+        {
+          "id": "C",
+          "text": "只要在家测一次血压偏高，就可以自行诊断为高血压并开始服药"
+        },
+        {
+          "id": "D",
+          "text": "血压计袖带越紧越好，不必考虑松紧"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。家庭自测血压应选择合格的上臂式电子血压计，测量前安静休息，保持坐位、上臂与心脏同高，记录测量时间和数值，复诊时供医生参考。B 项浓茶、吸烟等会影响血压读数；C 项单次血压偏高不能自行诊断和用药，应由医生评估；D 项袖带松紧不当会影响测量准确性。",
+      "tags": [
+        "社区护士",
+        "高血压",
+        "家庭血压监测"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-07",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某社区卫生服务中心辖区糖尿病患者 480 人，本季度规范随访 384 人。该季度规范随访率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "75%"
+        },
+        {
+          "id": "B",
+          "text": "80%"
+        },
+        {
+          "id": "C",
+          "text": "85%"
+        },
+        {
+          "id": "D",
+          "text": "90%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。规范随访率＝规范随访人数÷辖区管理患者数×100%＝384÷480×100%＝80%。A、C、D 项均与计算结果不符，计算时应注意分子、分母对应。",
+      "tags": [
+        "社区护士",
+        "规范随访率",
+        "数据计算"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-08",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "社区护士电话随访一位独居的 78 岁高血压老人。老人说近两天起身时头晕、眼前发黑，今天自测血压 168/98 mmHg，但认为“年纪大了，血压高一点没关系”，不愿来诊。护士的下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "尊重老人意愿，结束随访，等下次随访时再说"
+        },
+        {
+          "id": "B",
+          "text": "告诉老人血压稍高不必在意，注意休息即可"
+        },
+        {
+          "id": "C",
+          "text": "向老人说明血压明显升高伴头晕的风险，嘱其避免突然起身、不要自行增减药物，尽快安排社区复诊或联系家庭医生评估，必要时协助转诊，并做好记录和追踪"
+        },
+        {
+          "id": "D",
+          "text": "让老人自行加大降压药剂量，待血压正常后再复查"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。老人血压明显升高且伴头晕、眼前发黑，社区护士应说明风险，叮嘱避免突然起身、不自行调整药物，尽快安排复诊或联系家庭医生评估，必要时协助转诊，并记录追踪。A、B 项忽视症状和血压异常，可能延误处理；D 项让老人自行加量属于擅自调整用药，可能造成低血压等风险。",
+      "tags": [
+        "社区护士",
+        "高血压随访",
+        "异常处理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-09",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "社区护士在接种点留观区巡视时，发现一位受种者接种后约 10 分钟出现面色苍白、出冷汗、头晕、恶心，神志清楚，无呼吸困难。护士首先应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让受种者喝杯热水后自行回家休息"
+        },
+        {
+          "id": "B",
+          "text": "让受种者站立活动一下，看症状是否缓解"
+        },
+        {
+          "id": "C",
+          "text": "告诉受种者这是紧张，不必处理"
+        },
+        {
+          "id": "D",
+          "text": "让其立即平卧、保持呼吸道通畅，呼叫医生，监测生命体征，按规范处置并记录报告，待情况稳定后再评估能否离开"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。受种者留观期间出现面色苍白、出冷汗、头晕等症状，应首先让其平卧、保持呼吸道通畅，呼叫医生，监测生命体征，按规范处置并记录报告，待情况稳定后再评估能否离开。A、B 项让受种者自行回家或站立活动可能加重症状；C 项简单归因于紧张而不处理可能漏诊异常反应。",
+      "tags": [
+        "社区护士",
+        "预防接种",
+        "留观观察",
+        "应急处置"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-10",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "社区护士在健康讲座上讲解减盐与高血压的关系，一位老人说：“我吃了几十年咸菜，改不了，少吃一点行不行？”下列回应最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "肯定老人愿意调整的想法，用通俗语言说明减盐的好处，与其商量从逐步减少用量、用葱姜蒜等调味替代部分盐等可做到的小目标开始，并约定下次随访了解落实情况"
+        },
+        {
+          "id": "B",
+          "text": "直接批评老人“不改就等着中风”，要求其立刻完全不吃盐"
+        },
+        {
+          "id": "C",
+          "text": "告诉老人饮食改不改都无所谓，按时吃药就行"
+        },
+        {
+          "id": "D",
+          "text": "不回应老人的问题，继续照读幻灯片"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。健康教育应尊重居民的生活习惯，先肯定其改变意愿，再用通俗语言说明减盐的意义，与居民共同制定可执行的小目标，并在随访中关注落实。B 项批评和极端要求容易引起抵触；C 项低估生活方式干预的作用；D 项忽视居民提问，达不到教育效果。",
+      "tags": [
+        "社区护士",
+        "健康教育",
+        "沟通技巧"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-11",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "社区护士在随访中发现一位糖尿病患者足部出现溃疡，血糖控制不理想，社区处理条件有限，建议转诊。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只给患者一张转诊单，让其自行前往，不必登记"
+        },
+        {
+          "id": "B",
+          "text": "向患者说明转诊原因和必要性，协助联系上级医院相关科室，整理并转交健康档案、检查结果和用药情况，做好转诊登记，转诊后追踪结果并纳入随访"
+        },
+        {
+          "id": "C",
+          "text": "认为足部溃疡是小问题，继续在社区换药观察，不必转诊"
+        },
+        {
+          "id": "D",
+          "text": "转诊后即与社区无关，不必再联系患者"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。社区转诊应做好解释、联络、资料交接、登记和转诊后追踪，形成上下联动的连续管理。A 项只开单不交接、不登记，患者可能辗转延误；C 项糖尿病足溃疡需要及时评估处理，不能因“小问题”延误转诊；D 项转诊后不再联系会中断慢病管理。",
+      "tags": [
+        "社区护士",
+        "转诊协调",
+        "糖尿病足"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-12",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "社区护士上门访视一位独居、行动不便的老人，发现其卫生间地面湿滑、过道电线散落、夜间照明不足，老人说最近曾险些跌倒。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只口头提醒老人小心点，不做其他处理"
+        },
+        {
+          "id": "B",
+          "text": "替老人把所有电线剪掉，并让其以后少走动"
+        },
+        {
+          "id": "C",
+          "text": "评估跌倒风险，向老人和家属说明隐患，协助或建议改善照明、防滑和整理电线，指导穿防滑鞋、必要时使用助行器，建议家属增加陪伴和联系，记录并安排复查"
+        },
+        {
+          "id": "D",
+          "text": "告诉老人这是正常现象，不必在意"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。发现居家跌倒隐患时，社区护士应评估风险，向老人和家属说明并协助或建议整改环境，指导防滑鞋、助行器等使用，建议加强陪伴，做好记录和复查。A 项仅口头提醒难以消除隐患；B 项擅自剪断电线可能造成用电安全和生活不便；D 项忽视跌倒风险。",
+      "tags": [
+        "社区护士",
+        "居家安全",
+        "跌倒预防"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-13",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "社区护士在建立和管理居民健康档案时，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "健康档案建立后内容固定不变，无需更新"
+        },
+        {
+          "id": "B",
+          "text": "档案内容应真实、完整、规范，记录居民基本信息、健康状况、慢病管理、随访和转诊等情况"
+        },
+        {
+          "id": "C",
+          "text": "居民健康档案涉及个人信息，应按规定保管和使用，不得随意泄露或用于无关用途"
+        },
+        {
+          "id": "D",
+          "text": "可通过门诊、入户、健康体检等多种途径采集信息，并做好动态更新"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。健康档案应真实、完整、规范，通过多种途径采集并动态更新，同时严格保护居民个人信息。A 项档案需要随着居民健康变化和随访管理情况更新，不能“一次建档、长期不变”。",
+      "tags": [
+        "社区护士",
+        "健康档案",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-14",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "社区护士对辖区高血压、糖尿病患者进行随访管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "随访时测量血压、血糖等指标，了解用药、饮食、运动和不适症状，评估控制情况"
+        },
+        {
+          "id": "B",
+          "text": "患者没有不适就可以减少随访或不再随访"
+        },
+        {
+          "id": "C",
+          "text": "指标控制不理想时，社区护士可直接为患者更改药物种类和剂量"
+        },
+        {
+          "id": "D",
+          "text": "对控制不理想、出现并发症线索或病情变化的居民，及时建议复诊或协助转诊，并追踪结果"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。慢病随访应测量相关指标、了解用药和生活方式并评估控制情况；对控制不理想或出现并发症线索的居民，应及时建议复诊或协助转诊并追踪结果。B 项有无不适不是停止随访的依据；C 项更改药物种类和剂量应由医生负责，社区护士不能擅自更改。",
+      "tags": [
+        "社区护士",
+        "慢病管理",
+        "随访评估"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-15",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "社区护士协助开展预防接种工作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "受种者到达后可直接接种，不必询问健康状况和过敏史"
+        },
+        {
+          "id": "B",
+          "text": "接种后出现局部红肿疼痛等情况，不必告知受种者和记录"
+        },
+        {
+          "id": "C",
+          "text": "接种前核对受种者身份和接种信息，询问健康状况、过敏史和既往接种反应，发现不宜接种情况及时报告医生"
+        },
+        {
+          "id": "D",
+          "text": "接种后按规范留观，观察有无异常反应，做好记录；发现异常及时处理并报告"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。接种前应核对身份和接种信息，询问健康状况、过敏史和既往接种反应，发现不宜接种情况及时报告医生；接种后按规范留观、观察反应并记录，异常时及时处理和报告。A 项省略健康询问可能造成接种风险；B 项接种后局部反应也应告知受种者、做好观察和记录，必要时指导就医。",
+      "tags": [
+        "社区护士",
+        "预防接种",
+        "接种安全"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-16",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "社区护士策划并实施一次面向老年人的糖尿病健康教育讲座，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "事先了解居民的需求、文化程度和接受能力，确定针对性主题和方式"
+        },
+        {
+          "id": "B",
+          "text": "采用通俗语言、示范和互动等方式，结束后通过提问或小测试了解掌握情况"
+        },
+        {
+          "id": "C",
+          "text": "健康教育只需发放宣传资料，无需评估效果"
+        },
+        {
+          "id": "D",
+          "text": "对所有居民采用完全相同的教育内容和方式，不必考虑个体差异"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。社区健康教育应先评估居民需求和接受能力，选择针对性内容和通俗、互动的方式，并在结束后评价掌握情况。C 项只发资料不评价难以了解效果；D 项忽视居民年龄、文化程度和健康需求的差异，教育效果会打折扣。",
+      "tags": [
+        "社区护士",
+        "健康教育",
+        "活动策划"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-17",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "社区护士进行家庭访视时，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "访视前预约并了解家庭基本情况，携带必要物品，告知同事访视去向"
+        },
+        {
+          "id": "B",
+          "text": "入户后为尽快完成工作，可直接翻看居民家中物品和病历，不必说明来意"
+        },
+        {
+          "id": "C",
+          "text": "尊重居民的生活习惯、隐私和文化差异，操作前说明目的并取得配合"
+        },
+        {
+          "id": "D",
+          "text": "访视中注意自身安全，遇到紧急情况先确保安全并求助，访视后及时记录和跟进"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。家庭访视应做好访视前准备，尊重居民的生活习惯和隐私，注意护士自身安全，访视后及时记录和跟进。B 项不说明来意、随意翻看物品和病历侵犯居民隐私，也不符合服务规范。",
+      "tags": [
+        "社区护士",
+        "家庭访视",
+        "服务规范"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-18",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "社区护士对居家失能老人的照护者进行指导，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为方便喂食，应让老人平卧进食，喂完后立即平卧休息"
+        },
+        {
+          "id": "B",
+          "text": "定时协助老人翻身、更换体位，保持皮肤清洁干燥，观察受压部位皮肤情况"
+        },
+        {
+          "id": "C",
+          "text": "进食时协助老人取坐位或半卧位，小口慢咽，出现呛咳时暂停进食并观察"
+        },
+        {
+          "id": "D",
+          "text": "长期卧床老人应尽量减少活动，以免发生意外"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。居家失能老人照护中，应定时翻身、保持皮肤清洁干燥并观察受压皮肤；进食时取坐位或半卧位、小口慢咽，出现呛咳时暂停进食并观察，以防误吸。A 项平卧进食易发生误吸；D 项长期卧床老人应在病情允许和照护者协助下适当活动，以减少并发症。",
+      "tags": [
+        "社区护士",
+        "失能老人",
+        "照护指导"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-19",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "社区护士在辖区筛查中新发现一位 2 型糖尿病患者，需要为其建立健康档案并纳入慢病管理。请简述从信息采集到建档、随访管理的主要流程（至少写出五点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 信息采集：通过门诊、入户或健康体检，采集居民基本信息、既往史、家族史、生活方式、用药情况和本次血糖等检查结果，了解有无并发症相关症状。\n(2) 健康评估：结合血糖水平、体重、血压、血脂、吸烟饮酒、饮食运动和自我管理能力等，评估病情和风险，必要时请全科医生共同评估。\n(3) 建立健康档案：按规范填写健康档案，向居民说明建档目的和隐私保护要求，请其确认信息，纳入辖区慢病管理。\n(4) 制定管理与随访计划：根据评估结果确定随访方式、频次和内容，开展饮食、运动、用药、血糖监测和足部护理等健康教育，指导自我管理。\n(5) 随访实施与动态管理：按计划随访，测量和记录血糖、血压、体重等指标，了解用药和生活方式，评价管理效果；出现异常、并发症线索或控制不理想时，及时建议复诊或协助转诊并追踪结果，动态更新档案。\n评分要点：答出上述五点，每点 2 分，共 10 分。第(1)点须体现多渠道采集信息；第(2)点须体现健康评估；第(3)点须体现规范建档和隐私保护；第(4)点须体现随访计划或健康教育；第(5)点须体现随访记录、异常转诊或动态更新。各点意思相近即可，只写“建档、随访”而未展开的适当扣分。合计 10 分。",
+      "explanation": "本题考查社区护士对新发现糖尿病患者的建档与慢病管理流程。关键是把信息采集、健康评估、规范建档、制定随访计划和动态管理连成闭环，体现社区慢病管理“评估—管理—随访—转诊—更新”的工作逻辑。常见错误是只建档不评估、不制定随访计划，或建档后不更新、发现异常不转诊追踪。",
+      "tags": [
+        "社区护士",
+        "健康档案",
+        "慢病管理",
+        "工作流程"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-20",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "社区护士按预约上门访视一位独居老人，进门后发现老人倒在卧室地面，意识清楚，诉右髋部疼痛、不能站立，室内地面湿滑。请回答：\n（1）现场应如何处置？（至少写出四点）\n（2）如何联系和配合转诊？（至少写出三点）\n（3）事后应做好哪些记录与随访工作？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 现场处置：① 保持冷静，表明身份，迅速评估老人意识、呼吸、疼痛部位及有无出血、畸形等，必要时立即呼救；② 告知老人不要自行站起或活动，不强行扶起、拖拽或搬动，注意保暖；③ 根据情况立即拨打急救电话，或联系家庭医生及家属，必要时启动社区应急联动；④ 在旁观察生命体征和意识变化，保持呼吸道通畅，暂不喂食喂水，安抚老人情绪。\n(2) 联系与转诊配合：① 说清详细地址、老人当前情况和联系方式，安排人到路口引导急救人员；② 协助准备健康档案、用药信息和既往病史，配合急救人员搬运和交接；③ 及时通知家属，说明情况和转诊去向，做好转诊登记。\n(3) 记录与随访：① 记录发现时间、现场情况、处置措施、转诊去向和交接情况；② 按规定报告机构负责人或相关管理部门；③ 跟踪老人诊疗结果，开展随访，重新评估居家跌倒风险并指导改善地面防滑、照明和扶手等，纳入重点管理。\n评分要点：第(1)问答出至少四点，每点 1 分，共 4 分，须体现评估、避免强行搬动、呼叫专业帮助和观察安抚；第(2)问答出至少三点，每点 1 分，共 3 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，处置应体现安全第一、不擅自搬动和及时转诊，合计 10 分。",
+      "explanation": "本题考查社区护士在家庭访视中遇到老年人跌倒后的应急处置与转诊协调。老人跌倒后诉髋部疼痛、不能站立，可能存在骨折，现场应评估、安抚、避免强行搬动并及时呼叫专业急救，同时打通转诊和家属联系，事后做好记录、报告、随访和居家风险整改。常见错误是立即搀扶老人起身、给老人喂水喂食，或只送医不记录、不追踪、不改进居家环境。",
+      "tags": [
+        "社区护士",
+        "家庭访视",
+        "跌倒应急",
+        "转诊协调"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-21",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "社区护士在随访中了解到，一位高血压居民经常漏服降压药，血压控制不理想，并且认为“是药三分毒”，对长期服药有顾虑。请回答：\n（1）护士与居民沟通时应把握哪些要点？（至少写出三点）\n（2）可提供哪些用药与生活管理指导？（至少写出两点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 沟通要点：① 先倾听居民对药物副作用和长期服药的顾虑，表达理解，不批评、不训斥；② 用通俗语言说明高血压长期管理的意义，血压平稳是规范用药和生活方式共同作用的结果，自行漏服或停药可导致血压波动、增加心脑血管风险；③ 说明用药方案由医生根据病情制定和调整，有不适或疑问应及时告知医务人员，不自行增减或停药；④ 了解漏服的原因，如忘记、担心副作用、取药不便等，与居民一起想办法，如设置提醒、家属协助等；⑤ 确认居民理解，约定复诊和随访时间，鼓励家属参与。\n(2) 用药与生活指导：① 遵医嘱规律服药，不漏服、不自行停药或换药；有漏服或不适先咨询医生或药师，不自行加倍补服；② 定期测量并记录血压，复诊时带给医生参考；③ 低盐饮食、控制体重、戒烟限酒、规律作息、适度运动、保持情绪稳定；④ 出现明显头晕、头痛、胸痛、气促等及时就医。\n评分要点：第(1)问答出至少三点，每点 2 分，共 6 分，须体现倾听共情、解释规律用药意义、不自行调整药物、了解漏服原因或确认理解；第(2)问答出至少两点，每点 2 分，共 4 分，须体现规范用药、血压监测或生活方式指导。各点意思相近即可，合计 10 分。",
+      "explanation": "本题考查社区护士针对高血压患者用药顾虑开展沟通和健康指导的能力。居民“是药三分毒”的想法和漏服行为，往往与对疾病和药物认识不足、担心不良反应有关，沟通时应先共情、再解释，帮助其找到可执行的解决办法，而不是简单说教。常见错误是只强调“必须吃药”而不回应顾虑，或建议居民自行停药、加倍补服。",
+      "tags": [
+        "社区护士",
+        "高血压",
+        "用药依从性",
+        "护患沟通"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-22",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "社区护士负责管理居民健康档案。请回答：\n（1）健康档案管理应遵循哪些原则？（至少写出三点）\n（2）居民或家属要求查阅档案，或外部人员要求提供居民信息时，应如何处理？（至少写出两点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 管理原则：① 真实、完整、规范、及时，如实记录居民健康状况和随访管理信息并动态更新；② 依法依规保护居民隐私和个人信息，明确使用范围，不随意泄露、传播或用于商业推销等无关用途；③ 尊重居民知情同意，建立档案和采集信息时说明目的；④ 专人负责、规范保管，纸质和电子档案采取相应安全措施，电子档案设置权限和账号管理；⑤ 便于居民和医务人员按规定查阅、使用，保证健康管理的连续性。\n(2) 查阅与提供：① 居民本人查阅本人档案的，按规定核实身份后提供或协助查阅、复制；② 家属代查须核实身份及授权或监护关系，按机构规定办理；③ 外部单位或个人因工作查询的，须按规定履行审批或协查手续，不得擅自提供；④ 对商业推销等与健康管理无关的用途应拒绝并报告；⑤ 做好查阅登记，防止信息泄露。\n评分要点：第(1)问答出至少三点，每点 2 分，共 6 分，须体现真实完整、隐私保护、知情同意、规范保管或动态更新；第(2)问答出至少两点，每点 2 分，共 4 分，须体现核实身份、授权审批或拒绝无关用途并登记。各点意思相近即可，合计 10 分。",
+      "explanation": "本题考查社区护士在健康档案管理中的合规与隐私保护意识。健康档案既是连续健康管理的依据，也是敏感个人信息，管理上要做到真实完整、规范保管、知情同意和限定使用；对外提供信息时必须核实身份、履行手续、做好登记。常见错误是碍于情面向家属或熟人随意提供他人信息、将居民名单用于商业推广，或电子档案不设权限。",
+      "tags": [
+        "社区护士",
+        "健康档案",
+        "隐私保护",
+        "合规"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-23",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "社区护士对辖区糖尿病患者随访数据进行统计：纳入管理的患者 360 人，本季度规范随访 288 人，其中血糖控制达标 216 人（达标率以纳入管理的患者数为分母）。请计算：\n（1）本季度规范随访率是多少？\n（2）本季度血糖控制达标率是多少？\n（3）若下季度规范随访率目标提高到 90%，按现有管理患者数计算，至少应规范随访多少人？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 规范随访率＝288÷360×100%＝80%。\n(2) 血糖控制达标率＝216÷360×100%＝60%。\n(3) 至少应规范随访人数＝360×90%＝324（人）。\n评分要点：第(1)问列式正确、结果 80%，得 3 分；第(2)问按管理患者数为分母列式正确、结果 60%，得 3 分；第(3)问列式 360×90% 得 2 分，结果 324 人得 2 分，共 4 分。结果须带百分号或单位；意思相近即可，合计 10 分。",
+      "explanation": "本题考查社区慢病随访常用统计指标的计算。规范随访率＝规范随访人数÷管理患者数，血糖控制达标率按题干给定口径也以管理患者数为分母；已知目标比例和管理人数求目标人数，用乘法。常见错误是把 288 当作达标率分母，得出 216÷288＝75%，与题干规定的口径不符；或漏写百分号、单位。",
+      "tags": [
+        "社区护士",
+        "随访统计",
+        "数据计算",
+        "慢病管理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-job-nurse-community-24",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某社区卫生服务中心对辖区高血压、糖尿病患者开展随访管理，发现规范管理率偏低、部分居民失访。请回答：\n（1）可从哪些方面分析原因？（至少写出三点）\n（2）可采取哪些改进措施？（至少写出四点）\n（3）可用哪些指标评价改进效果？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 原因分析：① 居民因素，如健康意识不足、工作忙、外出或搬迁、联系方式变更、对随访不重视等；② 随访方式与时间安排，如仅靠电话、时间与居民作息冲突、预约困难；③ 服务能力与协作，如社区护士人力不足、分工不清、家庭医生团队协作不畅、转诊衔接不顺；④ 健康教育与信任，如宣教不到位、居民对社区管理不了解、依从性低；⑤ 档案信息不准确或更新不及时，导致失访。\n(2) 改进措施：① 准确核对并动态更新居民基本信息和联系方式，分类管理，重点标注失访高风险居民；② 采取门诊、电话、家庭访视、线上等多种方式随访，错峰预约，减少失访；③ 发挥家庭医生团队作用，明确分工，提高随访质量和效率；④ 开展针对性健康教育，让居民了解随访意义，鼓励自我管理，提高依从性；⑤ 建立失访追踪机制，通过家属、社区网格等联系，记录追访结果；⑥ 对控制不理想或出现并发症线索的居民及时转诊并追踪，形成双向转诊闭环；⑦ 加强质量督导、培训和数据分析，持续改进。\n(3) 评价指标：规范管理率、规范随访率、失访率及失访追踪成功率、血压和血糖控制率、居民满意度、健康知识知晓率、档案完整率、转诊追踪率等。\n评分要点：第(1)问答出至少三点，每点 1 分，共 3 分；第(2)问答出至少四点，每点 1 分，共 4 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，原因、措施和指标应相互对应，合计 10 分。",
+      "explanation": "本题考查社区护士分析和改进慢病随访管理的能力。规范管理率偏低、失访增多，需要从居民、服务方式、团队协作、健康教育和档案信息等多方面查找原因，再采取分类管理、多渠道随访、失访追踪、健康教育和质量督导等综合措施，并用管理率、失访率、控制率等指标检验成效。常见错误是把原因全部归为“居民不配合”，措施停留在“多打电话”，缺少追踪机制和效果评价。",
+      "tags": [
+        "社区护士",
+        "慢病随访",
+        "质量改进",
+        "失访管理"
+      ],
+      "source": "原创",
+      "origin": "job-specific",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "pointId": "job-nurse-community",
+      "topic": "岗位专项"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "按照护理程序的步骤，护士为患者实施护理的第一项工作是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "护理评估"
+        },
+        {
+          "id": "B",
+          "text": "护理诊断"
+        },
+        {
+          "id": "C",
+          "text": "护理计划"
+        },
+        {
+          "id": "D",
+          "text": "护理评价"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。护理程序是以促进和恢复患者健康为目标、按系统化步骤进行整体护理的工作方法，依次包括护理评估、护理诊断、护理计划、护理实施和护理评价五个步骤。护士首先要收集患者的健康资料，才能作出护理诊断并制定计划，因此第一项工作是护理评估。B、C、D 分别是评估之后的环节，其中护理评价用于判断预期目标是否达到。",
+      "tags": [
+        "护理程序",
+        "护理评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者说：“我这两天晚上总睡不着，心里很担心明天的手术。”护士在护理记录中写下“患者主诉入睡困难、担心手术”。这些资料属于护理评估中的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客观资料"
+        },
+        {
+          "id": "B",
+          "text": "主观资料"
+        },
+        {
+          "id": "C",
+          "text": "护理诊断"
+        },
+        {
+          "id": "D",
+          "text": "护理目标"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。主观资料是患者本人对其健康状况、感受和需求的陈述，如疼痛、焦虑、入睡困难等，主要通过交谈获得；题干内容来自患者自述，属于主观资料。A 客观资料是护士通过观察、测量、体检等获得的资料，如体温、血压、切口渗血等；C 护理诊断是护士对收集到的资料进行分析后作出的专业判断，题干只是原始资料；D 护理目标是对预期结果的描述。C、D 均不是资料分类。",
+      "tags": [
+        "护理评估",
+        "主观资料",
+        "护理程序"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，52岁，因腹部不适入院，责任护士准备为其进行入院评估和首次护患沟通。请回答：\n（1）护理程序包括哪五个步骤？\n（2）护士与患者沟通时应遵循哪些基本原则或沟通技巧？请写出至少 3 点。\n（3）交谈中患者突然沉默、低头不语，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）护理程序包括护理评估、护理诊断、护理计划、护理实施和护理评价五个步骤。\n（2）沟通原则与技巧（答出任意 3 点即可）：①尊重患者，态度真诚，称呼恰当；②耐心倾听，不随意打断，适当点头或回应；③使用通俗易懂的语言，避免过多专业术语，语速适中；④表达同理心，理解患者的感受，不指责、不评判；⑤注意非语言沟通，如眼神、表情、姿态和适当距离；⑥保护患者隐私，涉及敏感信息时注意环境和保密；⑦必要时通过开放式提问引导患者表达，并核对信息、确认理解。\n（3）患者沉默时，护士可先保持安静并给予陪伴，不急于追问；观察患者的表情和情绪，用温和、开放式的话语鼓励其表达，如“您愿意说说现在的感受吗？”；若患者暂时不愿交谈，可告知会稍后再来，尊重其意愿，并将情况记录、交接。\n评分要点：第（1）问五个步骤齐全、顺序正确得 2 分；第（2）问答出 3 点合理原则或技巧，每点 1 分，共 3 分，意思相近即可；第（3）问答出尊重、陪伴、耐心沟通、不强迫等处理得 1 分。",
+      "explanation": "本题考查护理程序的基本步骤和护患沟通。护理程序是一个动态、循环、以患者为中心的过程，评估是起点，实施和评价过程中仍需不断收集资料；沟通既是评估收集资料的重要途径，也是建立信任关系的基础。答题时先准确写出五个步骤，再结合尊重、倾听、同理、通俗表达、隐私保护等沟通原则作答；面对沉默，应理解患者可能有顾虑或情绪，给予时间和陪伴，而不是追问或指责。常见失分点是步骤顺序写错、把护理诊断等同于医疗诊断、沟通原则只写“态度好”而缺少可操作做法。",
+      "tags": [
+        "护理程序",
+        "护患沟通",
+        "护理评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于护理程序与护患沟通，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "护理评估不仅在第一阶段进行，在实施护理和评价效果的过程中也需要不断收集和补充资料"
+        },
+        {
+          "id": "B",
+          "text": "与患者交谈时，护士应使用通俗易懂的语言，耐心倾听并适时回应"
+        },
+        {
+          "id": "C",
+          "text": "护理诊断是对患者所患疾病的医学诊断，必须由医生独立作出"
+        },
+        {
+          "id": "D",
+          "text": "为提高工作效率，护士可以在其他患者在场时讨论该患者的病情和隐私"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。护理评估是护理程序的起点，但患者的病情和需求会不断变化，护士在实施护理和评价过程中仍需持续收集资料，A 正确；护患沟通应使用患者能理解的语言，认真倾听并给予回应，以建立信任、准确获取信息，B 正确。C 错误：护理诊断是护士对患者健康问题及反应的判断，与医生作出的医疗诊断不同；D 错误：讨论患者病情应注意保护隐私，避免在无关人员或其他患者面前随意谈论。",
+      "tags": [
+        "护理程序",
+        "护患沟通",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-01",
+      "chapterNo": 1,
+      "topic": "护理程序与护患沟通"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "正常成人安静状态下，脉搏频率一般为每分钟（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "30～50 次"
+        },
+        {
+          "id": "B",
+          "text": "50～59 次"
+        },
+        {
+          "id": "C",
+          "text": "60～100 次"
+        },
+        {
+          "id": "D",
+          "text": "110～140 次"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。正常成人安静状态下脉搏频率为 60～100 次/分，平均约 70～80 次/分。A、B 均低于 60 次/分，属于脉搏过缓；D 高于 100 次/分，属于脉搏过速。测量脉搏时还应观察其节律和强弱，并注意运动、情绪、进食等因素对脉搏的影响。",
+      "tags": [
+        "生命体征",
+        "脉搏频率"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士为一位心房颤动患者测量生命体征时，发现同一时间内脉率少于心率。为准确测量心率和脉率，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只测量桡动脉脉搏 30 秒，将结果乘以 2 即可"
+        },
+        {
+          "id": "B",
+          "text": "先由一名护士测心率，再由另一名护士在不同时间测脉率"
+        },
+        {
+          "id": "C",
+          "text": "只记录心率，不必测量脉率"
+        },
+        {
+          "id": "D",
+          "text": "由两名护士同时测量，一人听心率、一人测脉搏，持续 1 分钟"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。脉率少于心率称为脉搏短绌，常见于心房颤动。测量时需由两名护士同时进行，一人用听诊器听心率，一人触诊脉搏，计时 1 分钟，分别记录心率和脉率，才能准确反映两者差异。A 错误：脉搏短绌时脉率不规整，不能只测 30 秒乘 2；B 错误：心率与脉率必须同时测量，先后或不同时间测量无法比较；C 错误：脉搏短绌患者必须同时记录心率和脉率。",
+      "tags": [
+        "生命体征",
+        "脉搏短绌",
+        "脉搏测量"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，60岁，刚入院。责任护士准备为其测量生命体征并进行入院健康评估。请回答：\n（1）测量生命体征前，护士应让患者处于什么状态？为什么？\n（2）测量腋下体温、脉搏和血压时，各应注意哪些要点？请至少写出 3 点。\n（3）若首次测得患者血压为 150/95 mmHg，患者无明显不适，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）测量前应让患者安静休息约 20～30 分钟，避免运动、进食、吸烟、饮咖啡或浓茶、情绪激动等；因为活动和情绪会使心率、呼吸加快、血压升高，影响测量结果的准确性。\n（2）测量要点（答出任意 3 点即可）：①腋下测温前应擦干腋窝汗液，将体温计水银端置于腋窝深处并让患者夹紧上臂，测量约 10 分钟；②测脉搏时以示指、中指、无名指指腹轻按桡动脉，计数 30 秒（异常者测 1 分钟），并注意脉搏的速率、节律和强弱；③测呼吸时可保持诊脉姿势，观察胸腹起伏，不特意告知患者，避免其有意改变呼吸；④测血压前应让患者安静休息，取坐位或卧位，使肱动脉与心脏处于同一水平；袖带平整缠绕，松紧以能插入一指为宜；⑤避免在患侧肢体、输液侧肢体测量血压，读数时视线与刻度保持水平。\n（3）首次测得血压 150/95 mmHg，应让患者安静休息后再次测量，核实测量方法和袖带位置是否正确，并询问既往血压情况、有无不适及服药情况；若复测仍高，应如实记录并及时报告医生，由医生评估处理；同时告知患者不要紧张、不要自行调整降压药，按医嘱规律测量和复诊。\n评分要点：第（1）问答出安静休息 20～30 分钟及原因得 1 分；第（2）问答出 3 点正确要点，每点 1 分，共 3 分，意思相近即可；第（3）问答出休息后复测、核实方法并报告医生得 2 分，擅自诊断或自行给药不得分。",
+      "explanation": "本题考查生命体征测量的准备、操作要点及异常血压的初步处理。体温、脉搏、呼吸、血压都容易受活动、情绪、进食、体位等因素影响，测量前应让患者充分休息；腋温要擦干腋窝并夹紧，脉搏异常时需测 1 分钟，测呼吸时避免患者察觉而改变呼吸，测血压时注意手臂位置、袖带松紧和避免患侧肢体。首次血压偏高不能直接诊断为高血压，也不能自行给药，应规范复测、核实并报告医生。常见错误是未让患者休息、血压袖带位置不当以及首次血压偏高就擅自处理。",
+      "tags": [
+        "生命体征",
+        "血压测量",
+        "体温测量",
+        "健康评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于生命体征测量与健康评估，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "患者刚进食过热饮品时，不宜立即测量口腔温度，应间隔一段时间后再测"
+        },
+        {
+          "id": "B",
+          "text": "患者刚做完剧烈运动，护士应立即测量脉搏，以节省时间"
+        },
+        {
+          "id": "C",
+          "text": "测量血压时，袖带应与心脏处于同一水平，松紧以能插入一指为宜"
+        },
+        {
+          "id": "D",
+          "text": "测量呼吸时，可保持诊脉姿势，不特意告知患者，避免其有意改变呼吸频率"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。进食冷热饮、吸烟等会影响口腔温度，应间隔约 30 分钟后再测，A 正确；测血压时肱动脉应与心脏同高，袖带松紧以能插入一指为宜，C 正确；测呼吸时保持诊脉姿势、不特意告知患者，可避免其因紧张或有意识地控制呼吸而影响结果，D 正确。B 错误：剧烈运动后应让患者安静休息约 20～30 分钟再测脉搏，否则脉搏和心率会偏快，不能反映安静状态下的真实数值。",
+      "tags": [
+        "生命体征",
+        "体温测量",
+        "血压测量",
+        "呼吸测量"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-02",
+      "chapterNo": 2,
+      "topic": "生命体征与健康评估"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "进行无菌操作时，无菌物品一经取出，即使尚未使用，正确的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "放回原无菌容器内，以免浪费"
+        },
+        {
+          "id": "B",
+          "text": "不得再放回无菌容器内"
+        },
+        {
+          "id": "C",
+          "text": "用消毒液擦拭后放回"
+        },
+        {
+          "id": "D",
+          "text": "只要手未接触物品，即可放回"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。无菌物品一旦从容器中取出，即视为已离开无菌环境，即使未使用也不得再放回无菌容器内，以防污染容器内其余无菌物品。A、C、D 均试图将已取出的物品重新放回，违反无菌技术操作原则；取出的无菌物品如未使用，应按要求更换或按医疗废物处理。",
+      "tags": [
+        "无菌技术",
+        "无菌物品"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士为一位患者进行护理操作，预计可能接触到患者的血液、体液。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按标准预防要求，根据暴露风险选择手套、口罩、护目镜等防护用品，操作后规范处理用物并做好手卫生"
+        },
+        {
+          "id": "B",
+          "text": "只要患者外观看起来健康，就不需要采取任何防护措施"
+        },
+        {
+          "id": "C",
+          "text": "戴手套可以代替手卫生，脱手套后不必再洗手"
+        },
+        {
+          "id": "D",
+          "text": "为方便操作，可将使用过的针头直接放入病室生活垃圾桶"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。标准预防认为所有患者的血液、体液、分泌物、排泄物等均可能含有病原体，护士应根据操作中可能发生的暴露风险选择手套、口罩、护目镜或防护面屏等，操作后正确脱摘防护用品、处理用物并做好手卫生。B 错误：不能以“看起来健康”判断是否具有传染性；C 错误：戴手套不能代替手卫生，脱手套后仍应洗手或手消毒；D 错误：使用过的针头属于损伤性医疗废物，应放入利器盒，不能丢入生活垃圾桶。",
+      "tags": [
+        "标准预防",
+        "感染控制",
+        "职业防护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "护士小林准备为一位术后患者更换切口敷料，需要打开无菌包、取用无菌敷料，并处理换下的污染敷料。请回答：\n（1）无菌技术操作应遵循哪些基本原则？请写出至少 4 条。\n（2）操作前后应如何做好手卫生？\n（3）换下的污染敷料属于哪类医疗废物？应如何处置？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）无菌技术操作原则（答出任意 4 条即可）：①操作前做好准备，环境清洁、光线充足，操作者修剪指甲、洗手、戴口罩帽子，必要时穿隔离衣、戴无菌手套；②明确无菌区与非无菌区，无菌物品与非无菌物品分开放置，无菌物品须存放于清洁干燥处并在有效期内使用；③操作时手臂保持在腰部以上，不可跨越无菌区，身体不可接触无菌物品；④无菌物品一经取出不得再放回原容器，无菌巾、无菌包等被浸湿或疑有污染时应视为污染，停止使用并更换；⑤取用无菌物品应使用无菌持物钳，一套无菌物品仅供一位患者使用；⑥操作中若手套破损、物品被污染，应立即更换或重新处理；⑦操作结束后及时整理用物，按医疗废物分类处理，并做好手卫生。\n（2）操作前应洗手或手消毒；操作后、脱去手套后应再次洗手或手消毒，遵循规范的手卫生方法，注意指尖、指缝、拇指和腕部等部位。\n（3）污染敷料属于感染性医疗废物，应放入黄色医疗废物袋中，不得随意丢弃在生活垃圾中；袋口按要求封扎、标识清楚，由专人按医疗废物管理规定集中收集处理。\n评分要点：第（1）问答出 4 条正确原则，每条 1 分，共 4 分，意思相近即可；第（2）问答出操作前后及脱手套后手卫生得 1 分；第（3）问准确判断感染性医疗废物并答出黄色医疗废物袋、规范封扎处理得 1 分。",
+      "explanation": "本题考查无菌技术操作原则、手卫生和医疗废物处置。无菌技术的核心是防止微生物进入无菌区域：要分清无菌区与非无菌区、不跨越无菌区、不把取出的物品放回、疑有污染立即更换，并做到一人一用。手卫生是预防交叉感染最基本、最有效的措施，操作前后和脱手套后都不能省略。污染敷料属于感染性医疗废物，应使用黄色医疗废物袋规范收集。常见错误是认为“没使用就能放回”、戴手套后不洗手以及把污染敷料混入生活垃圾。",
+      "tags": [
+        "无菌技术",
+        "手卫生",
+        "医疗废物",
+        "消毒隔离"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于消毒隔离与感染控制，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用后的一次性针头应徒手回套针帽后再放入锐器盒"
+        },
+        {
+          "id": "B",
+          "text": "接触患者前后、接触患者血液体液后以及接触患者周围环境后，均应按要求做好手卫生"
+        },
+        {
+          "id": "C",
+          "text": "感染性医疗废物应放入黄色医疗废物袋，损伤性医疗废物应放入利器盒，不得混入生活垃圾"
+        },
+        {
+          "id": "D",
+          "text": "隔离患者使用过的被服可直接与普通患者被服一起清洗，无需预处理"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。手卫生是切断接触传播的重要措施，接触患者前后、接触血液体液后和接触患者周围环境后都应做好手卫生，B 正确；医疗废物应按类别收集，感染性废物放入黄色医疗废物袋，损伤性废物（如针头、玻璃安瓿）放入利器盒，C 正确。A 错误：使用后的针头禁止徒手回套针帽，应直接放入利器盒，以免发生针刺伤；D 错误：隔离患者使用过的被服应按医院感染管理规定单独收集、密闭转运，并按规范进行洗涤消毒处理，不能直接与普通患者被服混洗。",
+      "tags": [
+        "手卫生",
+        "医疗废物",
+        "消毒隔离",
+        "感染控制"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-03",
+      "chapterNo": 3,
+      "topic": "无菌技术、消毒隔离与感染控制"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "给药操作中“操作前查、操作中查、操作后查，并对床号、姓名、药名、浓度、剂量、用法、时间进行核对”的制度，通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一查七对"
+        },
+        {
+          "id": "B",
+          "text": "二查七对"
+        },
+        {
+          "id": "C",
+          "text": "三查六对"
+        },
+        {
+          "id": "D",
+          "text": "三查七对"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。临床给药必须严格执行“三查七对”：操作前查、操作中查、操作后查；核对床号、姓名、药名、浓度、剂量、用法和时间。三查强调给药全过程的核对，七对强调核对的具体内容，缺一不可。A、B 的“一查”“二查”不完整；C 的“六对”遗漏了核对项目，均不正确。",
+      "tags": [
+        "给药技术",
+        "三查七对",
+        "用药安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士向患者讲解口服药物的服用时间，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对胃黏膜刺激性较强的药物宜在空腹时服用"
+        },
+        {
+          "id": "B",
+          "text": "口服药物均可用浓茶送服，以促进吸收"
+        },
+        {
+          "id": "C",
+          "text": "催眠药宜在睡前服用"
+        },
+        {
+          "id": "D",
+          "text": "所有口服药物都应在饭前服用"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。催眠药一般宜在睡前服用，以帮助入睡；具体服用时间仍应遵医嘱并参照药品说明书。A 错误：对胃黏膜刺激性较强的药物一般宜饭后服用，以减少对胃的刺激；B 错误：口服药一般用温开水送服，浓茶中的成分可能与药物结合而影响吸收；D 错误：不同药物的服用时间不同，不能一律饭前服用，应按医嘱和说明书执行。",
+      "tags": [
+        "给药技术",
+        "口服给药",
+        "用药指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "护士为一位新入院患者执行口服给药，并准备进行用药指导。请回答：\n（1）安全给药应遵循哪些基本原则？\n（2）发药前发现医嘱字迹不清、剂量或用法有疑问时，护士应如何处理？\n（3）发药时患者提出“这个药我以前吃了过敏”，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）安全给药原则：①按医嘱给药，不擅自更改药物、剂量、用法或停药；②严格执行查对制度，做到操作前、操作中、操作后查，核对床号、姓名、药名、浓度、剂量、用法和时间；③核对患者身份，至少使用两种身份标识（如姓名和住院号或腕带），并检查药品质量、有效期、包装是否完整、有无变质；④安全、正确地给药，掌握给药途径和方法，口服药指导患者用温开水送服，缓释片、肠溶片等一般应整片吞服，不可随意掰开或研碎；⑤给药后密切观察疗效和不良反应，发现异常及时报告并记录；⑥做好用药解释与健康教育，尊重患者知情权，保护隐私。\n（2）发现医嘱字迹不清或有疑问时，护士不得凭猜测执行，应暂停给药，及时向开具医嘱的医生核实，必要时与药师沟通，确认无误后再执行，并做好记录。\n（3）患者提出既往过敏史时，应立即暂停给药，再次核对医嘱和患者过敏史，报告医生和药师，由医生评估是否调整医嘱；在病历、腕带等处做好过敏标识和交接，并对患者进行宣教，不可自行换药或让患者“先试试”。\n评分要点：第（1）问答出 4 点原则，每点 1 分，共 4 分，意思相近即可；第（2）问答出暂停、核实、确认后执行得 1 分；第（3）问答出暂停给药、核对过敏史、报告医生并标识记录得 1 分。",
+      "explanation": "本题考查安全给药原则、疑问医嘱和过敏史的处理。给药安全的关键是按医嘱、严查对、核对身份、检查药品、正确给药和观察反应；对字迹不清或有疑问的医嘱，绝不能凭猜测执行，而应暂停并核实；患者主动提出过敏史时，应视为重要安全信息，立即暂停给药并报告，不应抱有侥幸心理让其“试服”。常见错误是只核对床号、凭记忆给药、发现疑问仍先执行以及忽视患者既往过敏史。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "查对制度",
+        "过敏史"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于给药核对、用药观察与过敏史询问，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，可将不同患者的药物放在同一个药杯内一起发放"
+        },
+        {
+          "id": "B",
+          "text": "发药前应核对患者身份，至少使用两种身份标识，如姓名和住院号"
+        },
+        {
+          "id": "C",
+          "text": "给药后应观察药物疗效和不良反应，出现异常及时报告并记录"
+        },
+        {
+          "id": "D",
+          "text": "对易发生过敏反应的药物，给药前应询问过敏史，并按医嘱做好相应准备"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。发药前使用姓名、住院号或腕带等至少两种身份标识核对，可避免给错患者，B 正确；给药后应观察疗效和不良反应，发现异常及时报告并记录，C 正确；对易致敏药物，给药前应详细询问过敏史，并按医嘱做好相应准备和观察，D 正确。A 错误：不同患者的药物必须分开摆放、分别核对和发放，混放容易导致给药错误和交叉污染。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "用药观察"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-04",
+      "chapterNo": 4,
+      "topic": "给药技术基础"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "为昏迷或全身麻醉尚未清醒的患者安置卧位时，为防止呕吐物误吸和舌后坠，一般应取（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "去枕仰卧位，头偏向一侧"
+        },
+        {
+          "id": "B",
+          "text": "半坐卧位"
+        },
+        {
+          "id": "C",
+          "text": "头低足高位"
+        },
+        {
+          "id": "D",
+          "text": "俯卧位"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。昏迷或全麻未清醒的患者吞咽和咳嗽反射减弱，去枕仰卧并将头偏向一侧，有利于口腔分泌物和呕吐物流出，防止误吸，同时避免舌后坠阻塞气道。B 半坐卧位适用于呼吸困难、腹部手术后等情况；C 头低足高位适用于某些特殊情况，不能常规用于昏迷患者；D 俯卧位不利于观察病情和保持呼吸道通畅，也不是昏迷患者的常规体位。",
+      "tags": [
+        "卧位",
+        "昏迷护理",
+        "误吸预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者，男，72岁，长期卧床。护士交接班时发现其骶尾部有一处皮肤完整、呈指压不变白的红斑，局部有疼痛感。该表现属于压力性损伤的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 期"
+        },
+        {
+          "id": "B",
+          "text": "3 期"
+        },
+        {
+          "id": "C",
+          "text": "4 期"
+        },
+        {
+          "id": "D",
+          "text": "1 期"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。1 期压力性损伤表现为局部皮肤完整，出现指压不变白的红斑，常伴有疼痛、温度或硬度改变，题干描述符合 1 期。A 2 期已有部分皮层缺失，可表现为浅表开放性溃疡或完整/破损的水疱；B 3 期为全层皮肤缺失，可见皮下脂肪；C 4 期为全层皮肤和组织缺失，可累及肌肉、骨骼等。因此 A、B、C 均不符合“皮肤完整、指压不变白红斑”的特点。",
+      "tags": [
+        "压力性损伤",
+        "分期",
+        "皮肤评估"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，78岁，脑卒中后长期卧床，大小便失禁，护士需要为其制定压力性损伤预防计划。请回答：\n（1）压力性损伤好发于哪些部位？请写出至少 3 个。\n（2）翻身与体位管理应注意什么？\n（3）针对该患者的皮肤护理和营养支持应怎么做？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）好发部位：骶尾部、坐骨结节、股骨大转子、肩胛部、枕后、足跟、髂嵴、腓骨头、肘部等骨突处，其中骶尾部最常见。\n（2）翻身与体位管理：①根据病情和皮肤情况定时翻身，一般每 2 小时一次，必要时缩短间隔，并建立翻身记录；②翻身时避免拖、拉、拽和推，防止剪切力和摩擦力损伤皮肤；③侧卧位时可在两膝之间垫软枕，避免骨突部位直接受压，尽量采用 30° 左右侧卧位，避免长时间 90° 侧卧压迫大转子；④使用软枕、海绵垫、气垫床等减压装置，保持床单位平整、干燥、无碎屑；⑤除非病情需要，床头抬高角度不宜过大，以减少骶尾部剪切力；⑥翻身前后观察受压部位皮肤情况，发现异常及时报告并处理。\n（3）皮肤护理与营养支持：①失禁后及时用温水和柔软清洁用品清洁皮肤，轻轻拍干，必要时使用皮肤保护剂，避免用力擦洗和长时间潮湿刺激；②保持皮肤清洁干燥，及时更换污染的床单、衣裤和护理垫；③避免在发红或受压部位用力按摩，观察皮肤有无水疱、破损、渗液及感染征象；④与营养师、医生配合评估营养状况，在病情允许时给予高蛋白、高维生素、易消化的食物，保证足够能量和水分，必要时按医嘱进行营养支持；⑤做好交接班和记录，向患者及家属进行预防宣教。\n评分要点：第（1）问答出 3 个正确部位得 1 分；第（2）问答出定时翻身、避免拖拽、骨突减压等 3 点得 3 分，每点 1 分，意思相近即可；第（3）问答出失禁后及时清洁和保护皮肤、保持干燥、营养支持等 2 点得 2 分。",
+      "explanation": "本题考查压力性损伤的好发部位、翻身与皮肤护理。压力性损伤是局部组织长期受压、摩擦、剪切力及潮湿等共同作用的结果，常见于骨突部位，骶尾部最典型。预防的关键是定时翻身、正确体位、减压装置、避免拖拽和保持皮肤干燥清洁；失禁患者要及时清洁和保护皮肤，但不能用力按摩发红部位。营养状况与组织修复密切相关，应在病情允许时保证蛋白质和维生素摄入。常见错误是认为“按摩发红皮肤有好处”、翻身时拖拽患者以及只处理皮肤而忽视营养和减压。",
+      "tags": [
+        "压力性损伤",
+        "翻身",
+        "皮肤护理",
+        "营养支持"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于卧位、搬运与压力性损伤预防，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "长期卧床患者一般可每 2 小时翻身一次，必要时缩短间隔，翻身时避免拖、拉、拽"
+        },
+        {
+          "id": "B",
+          "text": "为减少翻身次数，应让患者长时间保持同一个舒适卧位"
+        },
+        {
+          "id": "C",
+          "text": "搬运患者时，为节省体力，可尽量拖、拉患者"
+        },
+        {
+          "id": "D",
+          "text": "对长期卧床患者可使用软枕、气垫床等减压装置，并保持床单位平整、干燥、无碎屑"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。定时翻身是预防压力性损伤最基本、有效的措施之一，一般每 2 小时翻身一次，皮肤脆弱或病情需要时应缩短间隔；翻身时抬起患者、避免拖拽，可减少摩擦和剪切力，A 正确；合理使用软枕、气垫床等减压装置，保持床单位平整、干燥、无碎屑，可改善局部受压和潮湿环境，D 正确。B 错误：长时间保持同一卧位会使骨突部位持续受压，应定时更换体位；C 错误：拖、拉患者会增加摩擦力、剪切力，加重皮肤损伤风险，搬运时应尽量抬起或使用移位辅具。",
+      "tags": [
+        "卧位",
+        "搬运",
+        "压力性损伤",
+        "减压"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-05",
+      "chapterNo": 5,
+      "topic": "卧位、搬运与压力性损伤预防"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "正常成人 24 小时尿量一般为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "100～300 mL"
+        },
+        {
+          "id": "B",
+          "text": "400～900 mL"
+        },
+        {
+          "id": "C",
+          "text": "1000～2000 mL"
+        },
+        {
+          "id": "D",
+          "text": "2600～4000 mL"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。正常成人 24 小时尿量约为 1000～2000 mL，平均约 1500 mL。A 各数值均少于 400 mL，属于少尿范围（24 小时尿量少于 400 mL 为少尿，少于 100 mL 为无尿）；B 低于正常范围；D 各数值均超过 2500 mL，属于多尿范围（24 小时尿量超过 2500 mL 为多尿）。",
+      "tags": [
+        "排泄",
+        "尿量",
+        "正常值"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士指导一位疑似尿路感染的女患者留取清洁中段尿标本做细菌培养。下列指导正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "留取任意时段的前段尿即可，不需要清洁外阴"
+        },
+        {
+          "id": "B",
+          "text": "清洁外阴后留取中段尿于无菌容器中，并及时送检"
+        },
+        {
+          "id": "C",
+          "text": "留取后放置到次日再送检"
+        },
+        {
+          "id": "D",
+          "text": "留取时可将前段尿一并留入无菌容器，以增加标本量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。留取清洁中段尿细菌培养标本时，应先清洁外阴，弃去前段尿，将中段尿留入无菌容器，避免污染，并按要求及时送检，B 正确。A 错误：前段尿易受外阴部细菌污染，不能反映膀胱内尿液情况；C 错误：标本放置过久会导致细菌繁殖或死亡，影响培养结果，应及时送检；D 错误：前段尿易受尿道口和外阴细菌污染，应弃去前段尿后再留取中段尿。",
+      "tags": [
+        "标本采集",
+        "尿标本",
+        "中段尿"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，45岁，因发热、腹泻入院，医嘱需要留取粪便标本和 24 小时尿标本。请回答：\n（1）标本采集应遵循哪些基本原则？请写出至少 4 点。\n（2）留取粪便标本时应注意什么？\n（3）留取 24 小时尿标本应如何计时和保存？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）标本采集原则（答出任意 4 点即可）：①按医嘱采集，采集前核对患者信息、检验项目和标本容器，向患者说明目的和方法；②根据检验目的选择合适容器，容器应清洁、干燥、无渗漏，必要时使用无菌容器；③采集的标本应具有代表性，注意采集时机、部位和量，避免混入尿液、粪便、污水、经血等；④严格遵守无菌操作和查对制度，防止污染；⑤采集后及时送检，并粘贴清晰标签，注明患者信息、标本种类和采集时间；⑥采集过程中注意患者安全和隐私，做好指导，特殊标本按要求添加防腐剂或保温、避光保存。\n（2）粪便标本：①取新鲜粪便，一般取蚕豆大小即可，尽量挑取脓血、黏液等异常部分；②标本不得混入尿液、污水、消毒液或经血；③留取后放入清洁、干燥、带盖容器中，及时送检；④若检查隐血，应按检验要求提前告知患者清淡饮食，避免动物血、肝脏、瘦肉及含铁药物等干扰因素；⑤腹泻患者应观察并记录粪便的次数、性状、颜色和量。\n（3）24 小时尿标本：①通常于清晨某一固定时间（如早 7 时）排空膀胱，弃去此次尿液，从此开始计时，留取此后至次日同一时间（次日早 7 时）的全部尿液，包括次晨最后一次尿；②容器应清洁、带盖、足够大，置于阴凉处或按要求冷藏，避免粪便、经血等污染；③根据检验项目遵医嘱添加防腐剂，不得自行添加；④准确记录尿量和留取起止时间，及时送检；⑤留尿期间指导患者正常饮食饮水（特殊要求遵医嘱），如有遗漏应及时报告。\n评分要点：第（1）问答出 4 条原则，每条 1 分，共 4 分，意思相近即可；第（2）问答出取新鲜、取异常部位、避免污染、及时送检中的 2 点得 1 分；第（3）问答出起止时间、全部尿液留取、容器和防腐剂按要求得 1 分。",
+      "explanation": "本题考查标本采集原则以及粪便、24 小时尿标本的留取。标本采集直接影响检验结果的准确性，必须核对医嘱和患者、选对容器、保证标本代表性、防止污染并及时送检。粪便标本应取新鲜、异常的脓血黏液部分，避免混入尿液或污水；隐血试验前需按检验要求调整饮食。24 小时尿标本的关键是计时准确、留全全部尿液、容器清洁带盖、按要求防腐保存。常见错误包括只留取部分尿液、将前段尿或粪便混入标本、标本放置过久以及自行添加防腐剂。",
+      "tags": [
+        "标本采集",
+        "粪标本",
+        "24小时尿标本",
+        "排泄护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-basic-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于营养、排泄与标本采集，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "便秘患者应长期依赖泻药，不必调整饮食和排便习惯"
+        },
+        {
+          "id": "B",
+          "text": "留取粪便隐血试验标本前，应鼓励患者多食动物肝脏和瘦肉，以补充营养"
+        },
+        {
+          "id": "C",
+          "text": "协助吞咽困难的患者进食时，一般宜取坐位或半卧位，进食后保持体位一段时间，防止反流误吸"
+        },
+        {
+          "id": "D",
+          "text": "留取尿标本应使用清洁、干燥、带盖的容器，避免粪便、经血等污染，并按要求及时送检"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。吞咽困难患者进食时取坐位或半卧位，可借助重力减少反流和误吸，进食后保持体位一段时间、少量慢咽，C 正确；尿标本应使用清洁、干燥、带盖容器，避免粪便、经血、污水等污染，留取后及时送检，D 正确。A 错误：便秘应首先通过增加膳食纤维、保证饮水、规律排便和适当活动等方式调整，长期依赖泻药可能引起不良反应，应遵医嘱使用；B 错误：动物肝脏、瘦肉、动物血等富含铁和动物蛋白，可使隐血试验出现假阳性，检查前一般应按检验要求避免食用，而不是鼓励多食。",
+      "tags": [
+        "营养",
+        "排泄",
+        "标本采集",
+        "隐血试验"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "pointId": "v2-nurse-basic-06",
+      "chapterNo": 6,
+      "topic": "营养、排泄与标本采集"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "慢性阻塞性肺疾病患者进行长期家庭氧疗时，一般宜采用（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "低流量、低浓度持续吸氧"
+        },
+        {
+          "id": "B",
+          "text": "高流量、高浓度持续吸氧"
+        },
+        {
+          "id": "C",
+          "text": "仅在活动后给予高浓度吸氧"
+        },
+        {
+          "id": "D",
+          "text": "间断给予高流量吸氧，流量越大越好"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。慢性阻塞性肺疾病患者常存在慢性二氧化碳潴留，呼吸中枢对二氧化碳的敏感性降低，主要依靠低氧刺激维持呼吸。高流量、高浓度吸氧可能削弱低氧对呼吸的刺激，导致呼吸抑制、二氧化碳潴留加重，因此一般宜采用低流量、低浓度持续吸氧，具体流量和浓度遵医嘱。B、C、D 均强调高流量或高浓度给氧，存在加重二氧化碳潴留的风险，不正确。",
+      "tags": [
+        "呼吸系统",
+        "慢性阻塞性肺疾病",
+        "氧疗"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士指导慢性阻塞性肺疾病患者进行缩唇呼吸训练，下列方法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "用口吸气，用鼻快速呼气，尽量加快呼吸频率"
+        },
+        {
+          "id": "B",
+          "text": "用鼻吸气，呼气时嘴唇缩成吹口哨状，缓慢呼出，吸气与呼气时间之比约为 1:2～1:3"
+        },
+        {
+          "id": "C",
+          "text": "用鼻吸气后屏气，再用口用力快速呼出"
+        },
+        {
+          "id": "D",
+          "text": "吸气时缩唇，呼气时张口，呼吸频率越快越好"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。缩唇呼吸时经鼻吸气，呼气时双唇缩成吹口哨状，缓慢呼气，使呼气时间延长，吸气与呼气时间之比约为 1:2～1:3；这样可增加气道内压、防止小气道过早塌陷，帮助肺泡内气体排出，改善通气。A、D 强调快速呼吸或吸气缩唇，不符合缩唇呼吸的方法；C 要求用力快速呼气，也不能达到延长呼气、防止气道塌陷的目的。",
+      "tags": [
+        "呼吸系统",
+        "慢性阻塞性肺疾病",
+        "缩唇呼吸",
+        "呼吸训练"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，58岁，确诊肺结核，痰涂片阳性，目前有咳嗽、低热、乏力、食欲下降。请回答：\n（1）肺结核主要通过什么途径传播？护士应采取哪些呼吸道隔离措施？\n（2）患者咳嗽、咳痰时应注意什么？痰液应如何处理？\n（3）在休息、营养和用药方面应给予哪些健康指导？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）肺结核主要通过呼吸道飞沫（飞沫核）传播，患者咳嗽、打喷嚏、大声说话时可将结核分枝杆菌排至空气中。隔离措施：①将患者安置在通风良好的单人间，条件不允许时做好床位隔离和通风；②进入病室时按规范佩戴医用防护口罩，必要时穿隔离衣、戴手套；③减少探视，限制无关人员进入，患者外出检查时佩戴口罩；④病室定时通风，物表、地面按规范清洁消毒；⑤做好手卫生，患者使用过的物品按规范处理。\n（2）咳嗽礼仪与痰液处理：咳嗽、打喷嚏时用纸巾或肘部掩住口鼻，不随地吐痰；痰液应吐入带盖的专用容器或纸巾中，按医嘱和医院规定进行消毒处理，纸巾丢入医疗废物容器；操作后做好手卫生；观察痰的量、颜色、性状，记录并及时送检。\n（3）健康指导：①休息与活动：急性期或症状明显时以休息为主，保证充足睡眠，病情好转后逐渐增加活动，避免劳累；②营养：给予高热量、高蛋白、高维生素、易消化的食物，少量多餐，保证水分摄入，改善营养状况；③用药：遵医嘱规律、全程、按时服药，不可自行停药、减量或漏服；观察药物不良反应，如出现胃肠道不适、肝功能异常、视力改变、关节痛等及时报告；④定期复查痰液、胸部影像等，按医嘱随访；⑤遵守咳嗽礼仪，保持居室通风，不随地吐痰，保护家人和他人；⑥保持乐观情绪，戒烟限酒。\n评分要点：第（1）问答出呼吸道传播及 3 点隔离措施得 2 分；第（2）问答出咳嗽礼仪、痰液带盖容器或消毒处理、及时送检得 2 分；第（3）问答出休息、营养、规律全程用药中的 2 点得 2 分，意思相近即可。",
+      "explanation": "本题考查肺结核的传播途径、呼吸道隔离和健康指导。肺结核经呼吸道飞沫传播，因此管理传染源、切断传播途径和保护易感人群是护理重点：病室通风、规范佩戴口罩、减少探视、做好咳嗽礼仪和痰液消毒。患者常有低热、乏力、食欲下降等消耗表现，应保证休息和营养；抗结核治疗强调规律、全程、按时，护士要重点做好用药依从性教育和不良反应观察。常见错误是认为肺结核只需接触隔离、痰液可随意吐入马桶或垃圾桶、症状好转就自行停药。",
+      "tags": [
+        "呼吸系统",
+        "肺结核",
+        "呼吸道隔离",
+        "健康指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于呼吸系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "支气管哮喘患者应尽量避免接触已知过敏原，保持病室空气清新，避免刺激性气体"
+        },
+        {
+          "id": "B",
+          "text": "肺结核患者咳嗽时应掩住口鼻，痰液按要求消毒处理，病室注意通风"
+        },
+        {
+          "id": "C",
+          "text": "对呼吸困难的患者，均应让其取平卧位休息，并尽量减少一切活动"
+        },
+        {
+          "id": "D",
+          "text": "慢性阻塞性肺疾病患者出现烦躁、嗜睡、呼吸浅慢时，应立即给予高流量、高浓度吸氧"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。支气管哮喘常由过敏原或刺激物诱发，避免接触过敏原和刺激性气体有助于减少发作，A 正确；肺结核经呼吸道传播，咳嗽时掩住口鼻、规范处理痰液并保持病室通风，可减少传播，B 正确。C 错误：呼吸困难患者一般取半坐卧位或端坐位，以利于膈肌下降和肺扩张，平卧位反而可能加重呼吸困难；D 错误：慢性阻塞性肺疾病患者出现烦躁、嗜睡、呼吸浅慢，可能提示二氧化碳潴留和肺性脑病，应立即报告医生并配合处理，不宜自行给予高流量、高浓度吸氧，以免加重呼吸抑制。",
+      "tags": [
+        "呼吸系统",
+        "支气管哮喘",
+        "肺结核",
+        "氧疗安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-01",
+      "chapterNo": 1,
+      "topic": "呼吸系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "慢性心力衰竭最常见的诱因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "情绪激动"
+        },
+        {
+          "id": "B",
+          "text": "过度劳累"
+        },
+        {
+          "id": "C",
+          "text": "呼吸道感染"
+        },
+        {
+          "id": "D",
+          "text": "输液过快"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。慢性心力衰竭最常见的诱因是感染，尤其是呼吸道感染；感染引起的发热、缺氧和代谢增加会加重心脏负担，诱发或加重心力衰竭。情绪激动、过度劳累、输液过快等也可诱发心力衰竭，但属于其他常见诱因，不是最常见的。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "诱因"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "护士指导慢性心力衰竭患者进行自我监测，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "每天在不同时间、使用不同体重秤随意测量体重"
+        },
+        {
+          "id": "B",
+          "text": "体重增加说明营养状况改善，不需要特别关注"
+        },
+        {
+          "id": "C",
+          "text": "出现体重增加时，应自行增加利尿剂用量"
+        },
+        {
+          "id": "D",
+          "text": "每日晨起排尿后、进食前，用同一体重秤测量体重并记录，若短期内体重明显增加应及时报告或就医"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。体重变化是反映体内液体潴留的简便指标。慢性心力衰竭患者应在每天同一条件下测量体重，通常为晨起排尿后、进食前，穿相似衣物，使用同一体重秤并记录；若短期内体重明显增加，提示水肿或液体潴留加重，应及时报告医生或就医。A 错误：测量条件不一致会影响结果判断；B 错误：心力衰竭患者体重短期内增加多与体液潴留有关，不是营养改善；C 错误：利尿剂应按医嘱使用，患者不可自行增加用量，以免引起电解质紊乱等不良反应。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "体重监测"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，65岁，因慢性心力衰竭入院，活动后气促、双下肢水肿。请回答：\n（1）休息与体位护理应注意什么？\n（2）饮食与体液管理有哪些要点？\n（3）应重点观察哪些病情变化？请写出至少 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）休息与体位：根据心功能状态安排休息和活动，急性期或症状明显时卧床休息，病情稳定后循序渐进地活动，避免劳累；呼吸困难时取半坐卧位或端坐位，使膈肌下降、减少回心血量、减轻呼吸困难；卧床期间协助翻身、活动下肢，预防压力性损伤和下肢深静脉血栓；保持病室安静、温暖，保证睡眠。\n（2）饮食与体液管理：①饮食宜低盐、低脂、清淡易消化，少量多餐，避免过饱、暴饮暴食；②限制钠盐摄入，具体量遵医嘱；③控制液体入量，必要时记录 24 小时出入量，遵医嘱限制饮水量；④戒烟限酒，避免浓茶、咖啡；⑤每日监测体重，观察水肿变化；⑥保持大便通畅，避免用力排便；⑦营养支持与电解质监测遵医嘱。\n（3）病情观察（答出任意 3 点即可）：①呼吸困难、咳嗽、咳痰（尤其粉红色泡沫痰）、夜间阵发性呼吸困难；②心率、心律、血压、脉搏、呼吸；③尿量及出入量、体重；④水肿的部位和程度、颈静脉怒张、肝大；⑤肺部啰音、皮肤温度、末梢循环；⑥意识状态、乏力、食欲；⑦用药后的反应及电解质情况；⑧有无心律失常等。\n评分要点：第（1）问答出半坐卧位、休息与活动安排得 2 分；第（2）问答出低盐饮食、控制液体入量、少量多餐中的 2 点得 2 分；第（3）问答出 3 个观察要点得 2 分，意思相近即可。",
+      "explanation": "本题考查慢性心力衰竭的休息与体位、饮食体液管理和病情观察。心衰患者的核心问题是心排血量不足和体液潴留，半坐卧位可减少回心血量、减轻呼吸困难；低盐、控制液体入量、少量多餐有助于减轻心脏负荷；每日体重、尿量、水肿和呼吸困难变化是重要监测指标。还要注意避免感染、劳累、情绪激动等诱因，保持大便通畅。常见错误是让患者完全长期卧床不动、不限制钠盐和液体、以及只在出现明显症状时才观察。",
+      "tags": [
+        "循环系统",
+        "慢性心力衰竭",
+        "饮食护理",
+        "病情观察"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于循环系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高血压患者应限制钠盐摄入，控制体重，戒烟限酒，保持情绪稳定"
+        },
+        {
+          "id": "B",
+          "text": "心绞痛发作时应鼓励患者继续活动，以促进血液循环"
+        },
+        {
+          "id": "C",
+          "text": "心力衰竭患者输液时应控制输液速度和总量，遵医嘱慢速滴注，防止诱发急性心力衰竭"
+        },
+        {
+          "id": "D",
+          "text": "长期服用降压药的患者不可自行停药或随意更改剂量，应遵医嘱调整并定期监测血压"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。限制钠盐、控制体重、戒烟限酒和保持情绪稳定是高血压生活方式干预的重要内容，A 正确；心力衰竭患者循环负荷能力下降，输液速度过快或量过多可诱发急性心力衰竭，应严格控制并遵医嘱执行，C 正确；降压药需长期规律服用，自行停药或随意更改剂量可能导致血压波动，D 正确。B 错误：心绞痛发作时应立即停止活动、安静休息，并通知医护人员处理，继续活动会增加心肌耗氧量，加重病情。",
+      "tags": [
+        "循环系统",
+        "高血压",
+        "心力衰竭",
+        "心绞痛"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-02",
+      "chapterNo": 2,
+      "topic": "循环系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "十二指肠溃疡患者上腹痛的典型节律是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "进食后立即疼痛，进食不能缓解"
+        },
+        {
+          "id": "B",
+          "text": "饥饿时或夜间疼痛明显，进食后缓解"
+        },
+        {
+          "id": "C",
+          "text": "疼痛与进食无关，持续存在"
+        },
+        {
+          "id": "D",
+          "text": "进食后疼痛加重，呕吐后明显缓解"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。十二指肠溃疡的典型疼痛具有节律性，常表现为饥饿痛和夜间痛，即疼痛多在餐后 2～4 小时或夜间出现，进食后可缓解，呈现“疼痛—进食—缓解”的规律。A 更符合胃溃疡餐后痛的特点；C 疼痛与进食无关多见于其他腹痛疾病；D 进食后加重、呕吐后缓解可见于幽门梗阻等情况，均不是十二指肠溃疡的典型节律。",
+      "tags": [
+        "消化系统",
+        "十二指肠溃疡",
+        "腹痛特点"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者，男，45岁，有消化性溃疡病史。今晨突然呕出咖啡色液体约 200 mL，并解柏油样便。护士首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即协助患者取平卧位、头偏向一侧，保持呼吸道通畅，并迅速报告医生"
+        },
+        {
+          "id": "B",
+          "text": "立即给予腹部热水袋热敷"
+        },
+        {
+          "id": "C",
+          "text": "鼓励患者进食温热、粗糙的食物以补充能量"
+        },
+        {
+          "id": "D",
+          "text": "让患者下床活动，观察病情变化"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。患者有溃疡病史，呕咖啡色液体并解柏油样便，提示上消化道出血。护士首先应保持患者呼吸道通畅，取平卧位并头偏向一侧，防止呕血时误吸，同时立即报告医生，监测生命体征、建立静脉通路等抢救准备遵医嘱进行。B 错误：腹部热敷可能扩张血管、加重出血，不宜使用；C 错误：活动性出血期应暂禁食，不能进食温热、粗糙食物，以免加重出血；D 错误：患者应绝对卧床休息，下床活动可能加重出血或引起晕厥。",
+      "tags": [
+        "消化系统",
+        "上消化道出血",
+        "急救护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，58岁，肝硬化伴腹水。请回答：\n（1）饮食护理有哪些要点？若出现肝性脑病先兆，饮食应如何调整？\n（2）针对腹水，护士应如何观察和护理？\n（3）为预防肝性脑病，应避免哪些常见诱因？请写出至少 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食护理：①给予高热量、高蛋白、高维生素、易消化、清淡的饮食，少量多餐，保证营养；②限制钠盐和水分摄入，具体量遵医嘱；③避免进食粗糙、坚硬、带刺、过烫的食物，防止食管胃底静脉曲张破裂出血；④戒烟限酒，避免浓茶、咖啡和刺激性食物；⑤若出现肝性脑病先兆（如性格行为改变、睡眠颠倒、计算力下降、扑翼样震颤等），应遵医嘱限制蛋白质摄入，以碳水化合物为主保证热量，待病情好转后再逐渐增加蛋白质，具体遵医嘱；⑥必要时遵医嘱给予营养支持。\n（2）腹水护理与观察：①取半卧位，使膈肌下降、减轻呼吸困难；②每日测量体重、腹围，记录 24 小时出入量，观察尿量、水肿和腹围变化；③观察腹部有无膨隆、腹壁紧张、压痛，注意有无呼吸困难、心悸；④做好皮肤护理，保持皮肤清洁干燥，避免长时间受压，防止压力性损伤和皮肤破损；⑤遵医嘱限制钠盐和水分，观察利尿效果及有无电解质紊乱；⑥必要时协助医生进行腹腔穿刺放腹水并做好护理，观察穿刺点有无渗液；⑦加强营养支持，预防感染。\n（3）常见诱因（答出任意 3 点即可）：①上消化道出血；②感染（如自发性腹膜炎、呼吸道感染等）；③便秘，排便用力增加腹压；④高蛋白饮食；⑤大量放腹水；⑥不合理使用利尿剂导致电解质紊乱（如低钾性碱中毒）；⑦使用镇静催眠药等中枢抑制药物；⑧饮酒、劳累、情绪激动；⑨低血糖、低氧血症等。\n评分要点：第（1）问答出高热量高蛋白高维生素易消化、限钠限水、避免粗糙食物中的 2 点得 2 分，答出肝性脑病先兆时限制蛋白质得 1 分；第（2）问答出半卧位、测体重腹围、记录出入量、观察利尿反应中的 3 点得 2 分；第（3）问答出 3 个诱因得 1 分，意思相近即可。",
+      "explanation": "本题考查肝硬化伴腹水的饮食、腹水护理和肝性脑病预防。肝硬化患者既有营养不足，又存在门静脉高压和肝功能减退：饮食要保证热量和维生素、限制钠水、避免粗糙坚硬食物；出现肝性脑病先兆时，应遵医嘱暂时限制蛋白质，减少氨的来源。腹水护理的重点是半卧位、体重腹围和出入量监测、皮肤保护及利尿反应观察。肝性脑病常由出血、感染、便秘、高蛋白饮食、大量放腹水、电解质紊乱等诱发，护理中应主动识别并避免。常见错误是认为肝硬化患者应尽量多吃高蛋白食物、忽视便秘和感染的管理、以及对腹水患者不做体重腹围记录。",
+      "tags": [
+        "消化系统",
+        "肝硬化",
+        "腹水",
+        "肝性脑病"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于消化系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上消化道出血患者应鼓励进食热烫、粗糙的食物，以促进恢复"
+        },
+        {
+          "id": "B",
+          "text": "消化性溃疡患者应规律进食、少量多餐，避免辛辣刺激、过冷过热食物及烟酒、浓茶、咖啡"
+        },
+        {
+          "id": "C",
+          "text": "肝硬化患者应避免进食粗糙、坚硬、带刺的食物，以防食管胃底静脉曲张破裂出血"
+        },
+        {
+          "id": "D",
+          "text": "肝硬化伴大量腹水的患者应取平卧位休息，并尽量减少测量体重和腹围"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。消化性溃疡患者应养成规律进食、少量多餐的习惯，避免辛辣刺激、过冷过热、浓茶咖啡、烟酒等，以减少胃酸刺激和黏膜损伤，B 正确；肝硬化患者存在食管胃底静脉曲张，粗糙、坚硬、带刺食物可能划破曲张静脉引起大出血，C 正确。A 错误：上消化道出血活动期应暂禁食，恢复饮食后也应从温凉、清淡流质逐步过渡，不能进食热烫、粗糙食物；D 错误：大量腹水患者宜取半卧位以减轻呼吸困难，同时应每日测量体重和腹围，评估腹水消长。",
+      "tags": [
+        "消化系统",
+        "消化性溃疡",
+        "肝硬化",
+        "饮食护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-03",
+      "chapterNo": 3,
+      "topic": "消化系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "糖尿病患者典型的“三多一少”症状是指（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "多饮、多食、多尿，体重增加"
+        },
+        {
+          "id": "B",
+          "text": "多饮、少食、多尿，体重减轻"
+        },
+        {
+          "id": "C",
+          "text": "少饮、多食、少尿，体重减轻"
+        },
+        {
+          "id": "D",
+          "text": "多饮、多食、多尿，体重减轻"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。糖尿病由于胰岛素分泌不足或作用障碍，血糖升高，超过肾糖阈后出现渗透性利尿，引起多尿；失水后患者口渴多饮；葡萄糖不能被充分利用，患者常易饥多食；同时脂肪和蛋白质分解增加，导致体重减轻。因此典型表现为多饮、多食、多尿和体重减轻，即“三多一少”。A 的体重增加、B 的少食、C 的少饮少尿均不符合。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "典型症状"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "糖尿病患者在院外出现心悸、出汗、手抖、乏力，意识清楚。此时最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即让患者注射胰岛素"
+        },
+        {
+          "id": "B",
+          "text": "让患者继续活动，观察症状是否自行缓解"
+        },
+        {
+          "id": "C",
+          "text": "立即让患者口服含糖食物或饮料，并监测血糖、及时联系医护人员"
+        },
+        {
+          "id": "D",
+          "text": "让患者大量饮用白开水后卧床休息"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。心悸、出汗、手抖、乏力是低血糖的常见表现。患者意识清楚时，应立即让其口服含糖食物或含糖饮料（如糖水、果汁等），并尽快监测血糖、联系医护人员进一步处理；症状缓解后仍需查明原因、配合医护人员调整后续方案。A 错误：低血糖时注射胰岛素会进一步降低血糖，十分危险；B 错误：继续活动会增加能量消耗，加重低血糖；D 错误：单纯大量饮水不能升高血糖。若患者意识不清，则不可强行喂食，应保持呼吸道通畅并立即呼叫急救。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "低血糖"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，56岁，新诊断为 2 型糖尿病，护士为其进行健康指导。请回答：\n（1）饮食治疗应遵循哪些基本原则？\n（2）运动时应注意什么？\n（3）日常足部护理有哪些要点？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食原则：①在医生或营养师指导下，根据体重、活动量和病情确定总热量，控制体重；②合理分配碳水化合物、蛋白质和脂肪的比例，保证营养均衡；③定时定量、少量多餐，避免暴饮暴食和含糖高的食物；④增加膳食纤维，主食粗细搭配，多吃新鲜蔬菜；⑤限制钠盐摄入，戒烟限酒，少吃油腻、油炸食物；⑥如使用降糖药物，应按医嘱时间进餐，避免因进食不及时发生低血糖；⑦饮食方案应个体化，并定期评估调整。\n（2）运动注意：①在病情稳定、医生允许的情况下进行，以有氧运动为主，如步行、慢跑、太极拳等，循序渐进、量力而行；②一般宜在餐后 1 小时左右运动，避免空腹运动，防止低血糖；③运动时随身携带含糖食品和身份信息卡，最好有人陪同；④运动前检查足部，穿合脚、柔软、透气的鞋袜；⑤出现头晕、心悸、出汗、乏力等不适立即停止运动并处理；⑥血糖控制差、合并严重并发症或感染时，应暂停运动并咨询医生。\n（3）足部护理：①每天检查双足皮肤，包括趾缝、足底，观察有无红肿、破损、水疱、鸡眼等；②每日用温水洗脚，水温适宜，不宜过烫，洗后用柔软毛巾轻轻擦干，尤其注意趾缝；③皮肤干燥时可使用润肤霜，但趾缝间不涂抹；④穿合脚、柔软、透气的鞋袜，不赤脚行走，不穿拖鞋外出；⑤不自行修剪鸡眼、胼胝或使用刺激性药物，不用热水袋、电热毯直接暖脚，防止烫伤；⑥发现足部破损、感染、颜色改变等及时就医。\n评分要点：第（1）问答出控制总热量、定时定量、合理搭配、少食多餐中的 3 点得 2 分；第（2）问答出餐后运动、避免空腹、随身带糖、足部保护中的 2 点得 2 分；第（3）问答出每日检查双足、温水洗脚并擦干、穿合适鞋袜、不赤脚中的 2 点得 2 分，意思相近即可。",
+      "explanation": "本题考查糖尿病的饮食、运动和足部护理。饮食和运动是糖尿病综合管理的基础：饮食要控制总热量、定时定量、营养均衡，运动要循序渐进、避免空腹和低血糖，并随身携带含糖食品。糖尿病患者常合并周围神经病变和血管病变，足部感觉减退、愈合能力差，因此足部护理重点是每日检查、温水洗脚擦干、穿合适鞋袜、防止烫伤和外伤。常见错误是过度节食、空腹运动、赤脚行走或自行处理鸡眼胼胝。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "饮食治疗",
+        "运动",
+        "足部护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于内分泌与代谢疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "糖尿病患者血糖越低越好，应尽量把血糖控制在正常范围以下"
+        },
+        {
+          "id": "B",
+          "text": "糖尿病患者应定时定量进餐，使用降糖药物后按医嘱时间进餐，避免空腹运动，随身携带含糖食品"
+        },
+        {
+          "id": "C",
+          "text": "糖尿病患者应每日检查双足皮肤，穿合脚柔软的鞋袜，洗脚水温适宜并擦干趾缝，避免赤脚行走"
+        },
+        {
+          "id": "D",
+          "text": "甲状腺功能亢进症患者应注意休息，避免精神刺激，遵医嘱用药并观察心率、体重等变化"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。糖尿病患者规律进餐、避免空腹运动、随身携带含糖食品，有助于预防低血糖，B 正确；每日检查双足、穿合适鞋袜、温水洗脚并擦干趾缝、不赤脚行走，可预防糖尿病足，C 正确；甲亢患者代谢率增高、易激动，应注意休息、避免精神刺激，遵医嘱用药并观察心率、体重和甲状腺功能等变化，D 正确。A 错误：血糖并非越低越好，低血糖可引起心悸、出汗、意识障碍甚至危及生命，血糖控制目标应个体化并遵医嘱，不能盲目追求低于正常。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "甲状腺功能亢进",
+        "低血糖预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-04",
+      "chapterNo": 4,
+      "topic": "内分泌与代谢疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "急性肾小球肾炎患者水肿最早、最常见的部位是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "眼睑及颜面部"
+        },
+        {
+          "id": "B",
+          "text": "双下肢"
+        },
+        {
+          "id": "C",
+          "text": "腰骶部"
+        },
+        {
+          "id": "D",
+          "text": "腹腔"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。急性肾小球肾炎的水肿多由肾小球滤过率下降、水钠潴留引起，常首先出现在眼睑及颜面部，晨起时较明显，严重时可波及全身。B 双下肢水肿多见于心源性、肝源性或下肢静脉回流障碍等；C 腰骶部水肿常见于长期卧床者的低垂部位水肿；D 腹腔积液不是肾炎水肿最早出现的部位。",
+      "tags": [
+        "泌尿系统",
+        "急性肾小球肾炎",
+        "水肿"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者，男，28岁，有癫痫病史。在病房突然发作，表现为意识丧失、四肢抽搐、口吐白沫。护士此时最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即强行按住患者四肢，制止抽搐"
+        },
+        {
+          "id": "B",
+          "text": "立即撬开患者口腔，塞入毛巾或压舌板，防止咬伤舌头"
+        },
+        {
+          "id": "C",
+          "text": "立即喂水并给予口服药物"
+        },
+        {
+          "id": "D",
+          "text": "让患者就地平卧、头偏向一侧，移开周围危险物品，保持呼吸道通畅，并观察记录发作情况"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。癫痫发作时，护士应就地保护患者，使其平卧、头偏向一侧，解开衣领，移开周围危险物品，保持呼吸道通畅，观察发作持续时间、抽搐部位和意识恢复情况，并及时报告医生。A 错误：强行按压肢体可能导致骨折或软组织损伤；B 错误：不可强行撬开口腔塞入物品，以免造成牙齿损伤、异物误吸或施救者受伤；C 错误：发作时意识不清，喂水喂药易导致误吸，不能进行。",
+      "tags": [
+        "神经系统",
+        "癫痫",
+        "发作护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，女，32岁，出现尿频、尿急、尿痛，诊断为急性尿路感染。请回答：\n（1）休息与饮水方面应如何指导？\n（2）会阴部清洁和日常卫生应注意什么？\n（3）用药和复诊方面应如何宣教？需要观察哪些异常情况？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）休息与饮水：急性期应适当休息，避免劳累和受凉；无禁忌证时应鼓励多饮水、勤排尿，每日饮水量可遵医嘱保持在充足水平（如 2000 mL 以上），通过增加尿量冲洗尿路、减少细菌停留；但合并心功能不全、肾功能不全等需限制水分的患者应遵医嘱。\n（2）会阴部清洁与卫生：①每日用温水清洗外阴，保持局部清洁干燥，避免使用刺激性洗液；②勤换内裤，内裤宜选择棉质、宽松、透气材质，并单独清洗、阳光下晾晒；③排便后由前向后擦拭，避免将肛门周围细菌带到尿道口；④经期注意卫生用品更换；⑤治疗期间避免性生活，避免盆浴、游泳；⑥不憋尿，有尿意及时排尿。\n（3）用药与复诊：①遵医嘱按时、足量、足疗程用药，不可因症状缓解就自行停药或减量；②观察药物疗效及不良反应，如出现皮疹、恶心、腹泻等及时报告；③观察尿频、尿急、尿痛是否缓解，尿色、尿量有无异常；④若出现发热、寒战、腰痛、血尿、恶心呕吐或症状加重，应及时就医；⑤按医嘱复查尿常规和尿培养，必要时排查诱因；⑥反复发作者应寻找并纠正诱因，如尿路梗阻、糖尿病等，遵医嘱处理。\n评分要点：第（1）问答出适当休息、多饮水勤排尿得 2 分；第（2）问答出温水清洗、勤换棉质内裤、由前向后擦拭、不憋尿中的 3 点得 2 分；第（3）问答出足疗程用药、不自行停药、观察发热腰痛血尿、按时复查中的 3 点得 2 分，意思相近即可。",
+      "explanation": "本题考查急性尿路感染的休息、饮水、会阴卫生和用药宣教。尿路感染常见致病菌多来自肠道或会阴部，女性尿道短而直，更易发生。无禁忌时多饮水、勤排尿可冲洗尿路；保持会阴清洁、由前向后擦拭、不憋尿、勤换棉质内裤可减少细菌入侵。抗菌治疗需遵医嘱足疗程，症状好转不等于治愈，不能自行停药；出现发热、腰痛等提示上尿路感染或病情加重，要及时就医。常见错误是症状一缓解就停药、因怕排尿疼痛而少喝水、以及经期或性生活卫生管理不当。",
+      "tags": [
+        "泌尿系统",
+        "尿路感染",
+        "健康指导"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于泌尿与神经系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "急性肾小球肾炎患者水肿明显时，应遵医嘱适当限制钠盐和水分摄入，并观察尿量、体重和水肿变化"
+        },
+        {
+          "id": "B",
+          "text": "尿路感染患者应尽量少饮水、减少排尿次数，以减轻尿痛"
+        },
+        {
+          "id": "C",
+          "text": "癫痫患者发作时，应立即强行按压其肢体，以防其乱动"
+        },
+        {
+          "id": "D",
+          "text": "脑卒中后吞咽障碍患者进食时，宜取坐位或床头抬高的半卧位，少量慢咽，进食后保持体位一段时间，防止误吸"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。急性肾小球肾炎水肿与水钠潴留有关，水肿明显时应遵医嘱限制钠盐和水分，并监测尿量、体重和水肿消长，A 正确；脑卒中后吞咽障碍患者进食时取坐位或床头抬高的半卧位，少量慢咽，进食后保持体位一段时间，可减少反流和误吸，D 正确。B 错误：尿路感染患者无禁忌时应多饮水、勤排尿，以冲洗尿路，少饮水会加重感染；C 错误：癫痫发作时强行按压肢体可能导致骨折或软组织损伤，应就地保护、保持呼吸道通畅。",
+      "tags": [
+        "泌尿系统",
+        "神经系统",
+        "肾小球肾炎",
+        "脑卒中",
+        "癫痫"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-05",
+      "chapterNo": 5,
+      "topic": "泌尿与神经系统疾病护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "缺铁性贫血最常见的病因是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "叶酸缺乏"
+        },
+        {
+          "id": "B",
+          "text": "维生素 B12 缺乏"
+        },
+        {
+          "id": "C",
+          "text": "慢性失血"
+        },
+        {
+          "id": "D",
+          "text": "骨髓造血功能障碍"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。铁是合成血红蛋白的重要原料。慢性失血，如月经过多、消化道慢性失血、痔疮出血等，是缺铁性贫血最常见的病因，长期少量失血使铁丢失超过摄入和吸收，最终导致铁储备耗竭。A 叶酸缺乏和 B 维生素 B12 缺乏引起的是巨幼细胞性贫血；D 骨髓造血功能障碍多见于再生障碍性贫血等，不是缺铁性贫血的常见病因。",
+      "tags": [
+        "血液系统",
+        "缺铁性贫血",
+        "病因"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患者因白血病接受化疗，复查血常规提示白细胞明显降低。下列护理措施正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "鼓励患者多去人员密集的公共场所活动"
+        },
+        {
+          "id": "B",
+          "text": "做好保护性隔离，减少探视，注意手卫生，指导患者佩戴口罩"
+        },
+        {
+          "id": "C",
+          "text": "出现发热时自行服用退热药，不必报告医生"
+        },
+        {
+          "id": "D",
+          "text": "多进食生冷食物，以补充维生素"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。化疗后白细胞明显降低，患者免疫力低下，易发生感染。应做好保护性隔离，保持病室清洁通风，减少探视，医护人员和探视者注意手卫生、必要时戴口罩，指导患者戴口罩、避免去人员密集场所，并注意口腔、皮肤、会阴护理及体温监测。A 错误：人员密集场所感染风险高；C 错误：化疗后发热可能提示感染，应及时报告医生，不能自行服用退热药掩盖病情；D 错误：生冷食物可能携带病原体，应选择清洁、熟透、易消化的食物。",
+      "tags": [
+        "血液系统",
+        "化疗护理",
+        "骨髓抑制",
+        "感染预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "患者，男，50岁，白血病接受化疗，出现恶心、食欲下降，复查血常规提示白细胞和血小板减少。请回答：\n（1）化疗期间恶心、食欲下降的饮食与口腔护理要点有哪些？\n（2）针对白细胞减少，应如何预防感染？\n（3）针对血小板减少，应如何预防出血？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）饮食与口腔护理：①饮食宜清淡、易消化、少量多餐，选择患者喜欢的食物，避免油腻、辛辣、过甜和刺激性食物；②化疗前不宜过饱，化疗后根据反应调整进食时间；③保证足够的水分和营养，必要时按医嘱给予止吐、营养支持；④保持口腔清洁，进食前后漱口，使用软毛牙刷，观察口腔黏膜有无充血、糜烂、溃疡；⑤恶心明显时可深呼吸、听音乐转移注意力，保持病室空气清新，及时清理呕吐物，记录呕吐次数和量；⑥进食后避免立即平卧，防止反流。\n（2）预防感染：①评估感染风险，必要时遵医嘱实施保护性隔离，减少探视人数和次数；②保持病室清洁、定期通风和消毒，探视者注意手卫生、戴口罩；③医护人员严格执行手卫生和无菌操作；④指导患者注意个人卫生，勤洗手、戴口罩，避免去人多拥挤场所；⑤做好口腔、皮肤、会阴和肛周护理，保持皮肤清洁干燥，避免抓挠和破损；⑥监测体温及感染征象，如发热、咽痛、咳嗽、口腔溃疡、肛周疼痛等，及时报告医生；⑦必要时遵医嘱使用升白细胞药物或抗感染治疗，注意观察反应。\n（3）预防出血：①血小板明显减少时，指导患者卧床休息，减少活动，避免碰撞、跌倒和剧烈运动；②使用软毛牙刷刷牙，不用牙签、不剔牙，避免用力擤鼻、抠鼻；③避免抓挠皮肤，修剪指甲，不用剃须刀片，必要时使用电动剃须刀；④避免进食坚硬、带刺、过烫食物，防止口腔和消化道出血；⑤保持大便通畅，避免用力排便，必要时遵医嘱使用缓泻剂；⑥避免不必要的有创操作，必要的穿刺后延长按压时间；⑦观察皮肤瘀点瘀斑、牙龈出血、鼻出血、黑便、血尿、头痛呕吐等，出现异常及时报告；⑧必要时遵医嘱输注血小板等血液制品。\n评分要点：第（1）问答出少量多餐清淡饮食、保持口腔清洁、观察口腔黏膜中的 3 点得 2 分；第（2）问答出保护性隔离、手卫生、戴口罩、避免去人多场所、监测体温中的 3 点得 2 分；第（3）问答出软毛牙刷、避免碰撞和抓挠、避免坚硬带刺食物、观察出血征象中的 3 点得 2 分，意思相近即可。",
+      "explanation": "本题考查化疗患者的饮食、口腔护理及骨髓抑制的防护。化疗常引起恶心、呕吐、食欲下降和口腔黏膜炎，应少量多餐、清淡易消化、保持口腔清洁，必要时遵医嘱止吐和营养支持。骨髓抑制时白细胞减少易感染、血小板减少易出血，护理重点是保护性隔离、手卫生、个人卫生和体温监测，以及减少碰撞、使用软毛牙刷、避免坚硬食物和用力排便等出血预防措施。常见错误是让白细胞减少的患者去人多场所、发热自行吃退热药、血小板减少时仍用硬毛牙刷或用力挖鼻。",
+      "tags": [
+        "血液系统",
+        "化疗护理",
+        "骨髓抑制",
+        "感染预防",
+        "出血预防"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    },
+    {
+      "id": "qb-v2-nurse-internal-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于血液系统疾病护理与化疗护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "缺铁性贫血患者应多饮浓茶，以促进铁的吸收"
+        },
+        {
+          "id": "B",
+          "text": "化疗后血小板明显降低的患者应使用硬毛牙刷、用力擤鼻，以保持清洁"
+        },
+        {
+          "id": "C",
+          "text": "化疗期间应观察血常规变化，出现发热、出血、口腔溃疡等情况及时报告"
+        },
+        {
+          "id": "D",
+          "text": "化疗患者宜少量多餐，选择清淡易消化的食物，保持口腔清洁，必要时按医嘱给予止吐和营养支持"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。化疗药物可抑制骨髓造血，引起白细胞、血小板下降，护士应关注血常规变化，观察发热、出血、口腔溃疡等表现并及时报告，C 正确；化疗患者常有恶心、食欲下降，宜少量多餐、清淡易消化，保持口腔清洁，必要时遵医嘱给予止吐和营养支持，D 正确。A 错误：浓茶中的鞣酸可与铁结合，影响铁的吸收，缺铁性贫血患者不宜多饮浓茶；B 错误：血小板明显降低时使用硬毛牙刷、用力擤鼻易引起牙龈出血和鼻出血，应使用软毛牙刷、避免用力擤鼻。",
+      "tags": [
+        "血液系统",
+        "缺铁性贫血",
+        "化疗护理",
+        "骨髓抑制"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "pointId": "v2-nurse-internal-06",
+      "chapterNo": 6,
+      "topic": "血液系统疾病护理与化疗护理"
+    },
+    {
+      "id": "qb-v2-elder-care-01-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于老年人的皮肤特点及日常照护，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "皮肤变薄、弹性下降，皮下脂肪减少，骨突部位受压后容易发生损伤"
+        },
+        {
+          "id": "B",
+          "text": "皮肤含水量增加，弹性增强，不易因摩擦受损"
+        },
+        {
+          "id": "C",
+          "text": "皮脂腺和汗腺分泌更旺盛，皮肤总是湿润有光泽"
+        },
+        {
+          "id": "D",
+          "text": "皮下脂肪层增厚，对骨突部位的缓冲保护作用增强"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。随着年龄增长，老年人皮肤变薄、弹性纤维减少，皮下脂肪也会减少，骨突部位缺乏缓冲，受压、摩擦后容易受损，因此要注意保护皮肤、定时变换体位。B、C 与老年皮肤特点相反，老年人皮肤往往较干燥、弹性下降；D 错误，皮下脂肪减少而非增厚，骨突处更需保护。",
+      "tags": [
+        "老年生理",
+        "皮肤特点",
+        "皮肤保护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-01",
+      "chapterNo": 1,
+      "topic": "老年人生理与心理特点"
+    },
+    {
+      "id": "qb-v2-elder-care-01-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "照护员与 80 岁的陈爷爷交流时，发现他常听不清说话内容，吃饭时又说“菜没什么味道”。结合老年人的感觉功能变化，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提高音量并贴近其耳边大声喊叫，以保证他听见"
+        },
+        {
+          "id": "B",
+          "text": "选择安静环境，面对面、放慢语速、吐字清楚地说，同时关注其听力与味觉变化，饭菜在健康饮食原则下兼顾口感与营养"
+        },
+        {
+          "id": "C",
+          "text": "老年人味觉减退是正常现象，饭菜多放盐即可让他吃得香"
+        },
+        {
+          "id": "D",
+          "text": "老年人听不清是因为不专心，应要求他集中注意力再重复听"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。老年人常出现听力下降和味觉减退，交流时应面对面、放慢语速、吐字清楚并减少环境噪声，必要时借助助听设备；饮食应在限盐等健康原则下兼顾色香味。A 错误：大声喊叫容易使声音失真、引起不适，不是恰当的沟通方式；C 错误：多放盐会加重高血压等慢病风险，不能靠口味重来解决味觉减退；D 错误：听不清是听觉功能下降所致，责怪其不专心既不准确，也伤害老人自尊。",
+      "tags": [
+        "老年生理",
+        "感觉功能",
+        "沟通技巧"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-01",
+      "chapterNo": 1,
+      "topic": "老年人生理与心理特点"
+    },
+    {
+      "id": "qb-v2-elder-care-01-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "78 岁的孙奶奶独居，近来常说自己“腿脚没劲、眼睛花、晚上睡不好”，还因老朋友去世而情绪低落，不愿参加社区活动。请结合老年人生理与心理特点，回答：（1）孙奶奶可能有哪些与年龄相关的生理变化？（2）她可能面临哪些心理困扰？（3）照护员和家属可采取哪些应对措施？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）生理变化（答出 3 点及以上即可）：皮肤变薄、弹性下降；视、听、味等感觉功能减退；肌肉力量下降、骨密度降低，平衡和反应能力减弱；心血管调节能力下降，起身过快易头晕；消化功能减弱、肠蠕动减慢，易便秘；睡眠变浅、易早醒；记忆力和反应速度有所下降等。\n（2）心理困扰：退休或独居带来的孤独感、失落感；亲友离世后的悲伤；身体功能下降带来的无力感和自尊心受挫；对疾病和照护依赖的焦虑；不愿参加活动可能与社会角色变化、自我评价降低有关。\n（3）应对措施：耐心倾听、理解并接纳其情绪，多陪伴、多鼓励，不指责、不贴标签；在保证安全的前提下鼓励其做力所能及的事，维持生活自理和掌控感；协助其与亲友、邻居、社区保持联系，邀请其参加适合的兴趣活动；居家做好防跌倒改造，提醒起身缓慢、夜间照明；鼓励规律作息、均衡饮食、适度活动；身体不适或情绪困扰持续时，及时陪同就医或寻求心理咨询等专业帮助；尊重老人的意愿和隐私，不强迫。\n评分要点：第（1）问 3 分，答出 3 点及以上生理变化得 3 分，答出 1 至 2 点得 1 至 2 分。第（2）问 2 分，答出孤独、悲伤、失落、焦虑等 2 点及以上得 2 分。第（3）问 5 分，倾听陪伴、鼓励自理、社会联系、安全防护、专业支持等方面，每答出 1 个合理要点得 1 分，最多 5 分；体现尊重意愿和隐私可计入。意思相近即可，共 10 分。",
+      "explanation": "本题以独居老人情境综合考查老年期生理与心理特点及照护应对。答题时应先识别与年龄相关的生理功能减退，如感觉、运动、消化、睡眠等方面的变化；再从角色改变、丧偶、独居等角度理解其孤独、悲伤和失落，而非简单归因于“性格固执”。照护措施要把安全防护（防跌倒、慢起身）、尊严维护（鼓励自理、倾听陪伴）和社会支持（联系亲友、参加活动）结合起来。常见错误是只罗列疾病名称、把情绪低落当作“想不开”而忽视，或一味包办代替，反而削弱老人的掌控感。",
+      "tags": [
+        "老年生理",
+        "老年心理",
+        "心理支持",
+        "防跌倒"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-01",
+      "chapterNo": 1,
+      "topic": "老年人生理与心理特点"
+    },
+    {
+      "id": "qb-v2-elder-care-01-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于老年人的心理特点及照护，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "老年人可能因退休、独居、亲友离世等产生孤独、失落等情绪，照护中应多倾听、多陪伴"
+        },
+        {
+          "id": "B",
+          "text": "老年人反应和记忆速度可能变慢，但其经验仍是宝贵资源，照护中宜多鼓励、少包办"
+        },
+        {
+          "id": "C",
+          "text": "老年人情绪低落、少言寡语都是“年纪大了的正常现象”，不需要关注和陪伴"
+        },
+        {
+          "id": "D",
+          "text": "老年人记忆力减退就完全丧失了学习能力，不应再参加任何活动"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。老年期心理受角色转变、社会交往减少、亲友离世等因素影响，容易出现孤独、失落、焦虑等情绪，倾听和陪伴是重要的心理支持，A 正确；老年人反应速度、记忆速度可能下降，但已有经验和理解能力仍可发挥，鼓励其参与、维护其自主感有利于心理健康，B 正确。C 错误：持续的情绪低落、少言寡语可能是抑郁等心理问题的信号，不能一概视为“正常老化”而忽视；D 错误：记忆减退不等于丧失学习能力，选择和安排难度适宜的活动有助于维持认知与社会参与。",
+      "tags": [
+        "老年心理",
+        "心理支持",
+        "尊严照护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-01",
+      "chapterNo": 1,
+      "topic": "老年人生理与心理特点"
+    },
+    {
+      "id": "qb-v2-elder-care-02-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "照护员协助老人进食时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让老人在平卧位下进食，既省力又安全"
+        },
+        {
+          "id": "B",
+          "text": "老人发生轻微呛咳时应继续喂食，帮助其尽快吃完"
+        },
+        {
+          "id": "C",
+          "text": "对能坐起的老人尽量采取坐位或半卧位，提醒其细嚼慢咽，一口量不要过大"
+        },
+        {
+          "id": "D",
+          "text": "饭菜越烫越能刺激食欲，宜趁热大口喂食"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。坐位或半卧位可利用重力帮助吞咽，减小误吸风险；细嚼慢咽、控制一口量也是预防呛咳的重要措施。A 错误：平卧位进食容易发生呛咳和误吸；B 错误：出现呛咳应先停止进食并观察，不能继续喂食；D 错误：食物过烫易造成烫伤，大口喂食也会增加噎呛风险。",
+      "tags": [
+        "饮食照护",
+        "协助进食",
+        "防误吸"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-02",
+      "chapterNo": 2,
+      "topic": "生活照护：饮食、清洁与排泄"
+    },
+    {
+      "id": "qb-v2-elder-care-02-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "李爷爷佩戴可摘义齿。关于义齿的清洁与保管，照护员的下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "夜间将义齿浸泡在沸水中消毒，第二天再佩戴"
+        },
+        {
+          "id": "B",
+          "text": "用硬毛牙刷蘸取牙膏，用力刷洗义齿表面"
+        },
+        {
+          "id": "C",
+          "text": "摘下义齿后随手放在床头柜上，保持干燥即可"
+        },
+        {
+          "id": "D",
+          "text": "饭后取下义齿，用软毛刷和清水轻轻刷洗干净，夜间取下后浸泡在冷水中，并注意清洁口腔黏膜"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。可摘义齿应饭后取下刷洗，使用软毛刷和清水即可；夜间取下后宜浸泡在冷水中，使义齿保持湿润、防止变形，同时让口腔黏膜得到休息，并做好口腔清洁。A 错误：用沸水浸泡易使义齿变形；B 错误：硬毛刷用力刷洗会磨损义齿表面；C 错误：义齿干燥放置容易变形，也不能保持清洁。",
+      "tags": [
+        "口腔清洁",
+        "义齿护理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-02",
+      "chapterNo": 2,
+      "topic": "生活照护：饮食、清洁与排泄"
+    },
+    {
+      "id": "qb-v2-elder-care-02-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "周奶奶因腿伤卧床休养，能坐起但上下床不方便，近来胃口较差，又因需要有人协助更换尿垫而感到难为情。请回答：（1）协助周奶奶进食时，应如何安排体位、食物和进食节奏？（2）为她做口腔清洁和皮肤清洁时应注意什么？（3）在排泄照护中，如何保护她的隐私和尊严？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）进食照护：进食前协助其洗手、排空膀胱，能坐起时取坐位或半卧位；根据健康状况和意愿准备软烂、易吞咽、温度适宜的食物；小口慢喂，确认咽下后再喂下一口；进食时保持专心，不催促、不边吃边逗笑；出现呛咳立即停止并观察，必要时报告；进食后清洁口腔，保持坐位或半卧位一段时间，避免立即平卧。\n（2）口腔与皮肤清洁：口腔清洁动作轻柔，能自理者鼓励自己刷牙，照护者协助；戴义齿者饭后取下刷洗，夜间浸泡于冷水中；观察口腔黏膜有无破损、溃疡。皮肤清洁时水温适宜，先试温，动作轻柔；注意清洁腋下、腹股沟、会阴等皮肤褶皱处；失禁后及时清洁、保持干燥，选择温和的清洁用品，避免用力搓擦；清洁时注意保暖和遮挡，防止受凉和跌倒。\n（3）隐私与尊严：更换尿垫、擦洗身体前先说明并征得同意；关好门窗或拉好隔帘，避免在他人面前暴露身体；只暴露需要清洁的部位，其余部位用被单遮盖；动作轻柔，不表现出嫌弃或抱怨；鼓励其在力所能及范围内参与，如自己整理衣物；及时更换潮湿的尿垫和衣裤，保持清爽舒适；对老人的难为情表示理解，给予安慰。\n评分要点：第（1）问 3 分：体位适宜（坐位或半卧位，1 分）、食物与节奏（小口慢喂、确认咽下，1 分）、呛咳等异常处理（停止并观察报告，1 分）。第（2）问 3 分：口腔清洁（软毛刷、义齿护理或黏膜观察，1 分）、皮肤清洁（水温、轻柔、褶皱处清洁，1 分）、失禁后及时清洁并保持干燥（1 分）。第（3）问 4 分：事先告知并征得同意（1 分）、遮挡和减少暴露（1 分）、尊重和鼓励参与（1 分）、及时更换并安抚情绪（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查饮食、清洁与排泄照护中的操作要点和尊严保护。进食的关键是体位、食物性状和进食节奏，核心目标是防呛咳、防误吸；口腔和皮肤清洁要轻柔，注意义齿护理与失禁后的及时处理；排泄照护最容易忽视隐私，应事先告知、注意遮挡、减少暴露，并以尊重的态度提供帮助。常见错误是只关注“清洁干净”而动作粗暴、当众暴露老人身体，或进食时催促、平卧喂食。",
+      "tags": [
+        "饮食照护",
+        "口腔清洁",
+        "皮肤清洁",
+        "排泄照护",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-02",
+      "chapterNo": 2,
+      "topic": "生活照护：饮食、清洁与排泄"
+    },
+    {
+      "id": "qb-v2-elder-care-02-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于老年人的饮食、清洁与排泄照护，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "协助进食宜取坐位或半卧位，一口量不宜过大，确认咽下后再喂下一口"
+        },
+        {
+          "id": "B",
+          "text": "老人发生尿失禁后，应先用热水用力搓洗会阴部皮肤，再用高温电吹风反复吹干"
+        },
+        {
+          "id": "C",
+          "text": "为老人清洁会阴部或更换尿垫时，应关好门窗、注意遮挡，保护其隐私"
+        },
+        {
+          "id": "D",
+          "text": "老人便秘时，可在其身体状况允许的情况下鼓励适量饮水、摄入富含膳食纤维的食物并适当活动，必要时报告医护人员"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。坐位或半卧位配合小口慢咽可降低呛咳、误吸风险，A 正确；清洁和更换尿垫时注意遮挡是维护老人隐私和尊严的基本要求，C 正确；适量饮水、膳食纤维和活动有助于改善便秘，但应量力而行，必要时请医护人员评估，D 正确。B 错误：热水用力搓洗和高温吹风会损伤老年人本就脆弱的皮肤，增加压疮和烫伤风险，正确做法是用温水轻柔清洁、轻轻拍干并做好皮肤保护。",
+      "tags": [
+        "饮食照护",
+        "皮肤清洁",
+        "排泄照护",
+        "隐私保护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-02",
+      "chapterNo": 2,
+      "topic": "生活照护：饮食、清洁与排泄"
+    },
+    {
+      "id": "qb-v2-elder-care-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "为长期卧床老人预防压疮，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "每天用热水用力按摩骨突部位，以促进血液循环"
+        },
+        {
+          "id": "B",
+          "text": "定时翻身，使骨突部位交替受压，并观察受压处皮肤的颜色和完整性"
+        },
+        {
+          "id": "C",
+          "text": "只要床单干净，就不需要翻身和观察皮肤"
+        },
+        {
+          "id": "D",
+          "text": "使用热水袋直接垫在受压部位，可以缓解不适"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。压疮预防的关键是定时翻身、分散压力，并观察骶尾部、足跟、髋部等骨突部位皮肤。A 错误：用力按摩已受压或发红的骨突部位可能加重组织损伤；C 错误：床单干净不能替代翻身减压和皮肤观察；D 错误：热水袋直接接触皮肤易造成烫伤，老年人感觉减退时风险更高。具体翻身间隔应按照护计划并根据老人皮肤状况调整。",
+      "tags": [
+        "压疮预防",
+        "翻身",
+        "皮肤观察"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-03",
+      "chapterNo": 3,
+      "topic": "压疮、跌倒与误吸预防"
+    },
+    {
+      "id": "qb-v2-elder-care-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "吴爷爷进食时突然剧烈咳嗽、面色发红，但还能发出声音。照护员正确的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即停止喂食，协助其身体稍前倾，鼓励其用力咳嗽将食物咳出，并密切观察；若呼吸困难加重，立即呼救并拨打急救电话"
+        },
+        {
+          "id": "B",
+          "text": "让老人立即平躺，继续喂食，帮助食物咽下去"
+        },
+        {
+          "id": "C",
+          "text": "让老人仰头大口喝水，把噎住的食物冲下去"
+        },
+        {
+          "id": "D",
+          "text": "不必处理，等老人自己咳完再继续吃"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。老人能发出声音、剧烈咳嗽，说明气道尚未完全梗阻，应立即停止进食，鼓励其有效咳嗽，同时保持陪伴和观察；若出现不能说话、不能咳嗽、呼吸困难加重等情况，应立即呼救并按急救预案处置。B 错误：平卧和继续喂食会加重误吸；C 错误：仰头喝水容易使液体误入气道；D 错误：必须停止进食并密切观察，不能放任不管。",
+      "tags": [
+        "误吸预防",
+        "进食安全",
+        "呛咳处理"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-03",
+      "chapterNo": 3,
+      "topic": "压疮、跌倒与误吸预防"
+    },
+    {
+      "id": "qb-v2-elder-care-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "新入住养老机构的赵爷爷 78 岁，行动缓慢，外出需借助轮椅，近期进食时偶有呛咳。请从压疮预防、跌倒预防和误吸预防三个方面，写出日常照护要点，并说明发现哪些异常应及时报告。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）压疮预防：定时协助翻身，一般可每 2 小时左右一次，具体按照护计划和皮肤情况调整；翻身后用软枕等支撑，避免骨突部位持续受压；保持床单清洁、干燥、平整，及时更换潮湿衣被；保持皮肤清洁，失禁后及时处理；每日观察骶尾部、足跟、髋部等受压处皮肤，发现发红、破损、水疱等及时报告；使用减压垫等辅具时按规范使用；在健康状况允许的情况下保证营养和水分摄入（需遵医嘱限制者除外）。\n（2）跌倒预防：保持通道畅通、地面干燥防滑，清除门槛和杂物；床边、走廊和卫生间保证照明，夜间留夜灯；卫生间、浴室安装扶手；轮椅转移前锁定刹车、收起踏板，轮椅靠近床边；起床、起身、站立时动作缓慢，先坐稳片刻再站起；穿合脚防滑的鞋，衣裤长度适宜；根据评估结果使用轮椅或助行器，不擅自让老人单独行走；夜间如厕有人协助。\n（3）误吸预防：进食时取坐位或半卧位，头稍前倾；选择软烂、黏稠度适宜的食物，避免过稀、过干或易散落的食物；小口慢喂，确认咽下后再喂下一口；进食时保持专心，不催促、不逗笑；呛咳时立即停止，观察并报告；进食后保持坐位或半卧位一段时间，不立即平卧；有吞咽困难者应请专业人员评估并遵指导调整饮食。\n（4）应及时报告的异常：皮肤发红、破损、水疱或疼痛；跌倒、坠床或行走时明显不稳；进食呛咳频繁、吞咽费力、声音改变；发热、精神萎靡、食欲明显下降、尿量减少等。发现异常应记录并报告，必要时协助就医。\n评分要点：第（1）问 2 分：定时翻身与支撑（1 分）、皮肤清洁干燥与观察报告（1 分）。第（2）问 3 分：环境防滑、照明与扶手（1 分）、轮椅与转移安全（1 分）、缓慢起身和辅具使用（1 分）。第（3）问 3 分：体位正确（1 分）、食物选择与小口慢喂（1 分）、呛咳处理和进食后体位（1 分）。第（4）问 2 分：答出皮肤异常和呛咳、跌倒等异常各 1 分。意思相近即可，共 10 分。",
+      "explanation": "本题以新入住老人为情境，综合考查压疮、跌倒和误吸三类常见风险的预防。压疮预防围绕“减压、皮肤保护、观察”，跌倒预防围绕“环境、器具、起身习惯和陪护”，误吸预防围绕“体位、食物性状、进食节奏和进食后体位”。答题时应突出“预防为主、及时报告”，既不能把危险动作当成措施，也不能用“多喝水冲一冲”“继续喂食”等错误方法处理呛咳。",
+      "tags": [
+        "压疮预防",
+        "跌倒预防",
+        "误吸预防",
+        "风险报告"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-03",
+      "chapterNo": 3,
+      "topic": "压疮、跌倒与误吸预防"
+    },
+    {
+      "id": "qb-v2-elder-care-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于老年人跌倒的预防，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "老人起床时动作越急越好，可以锻炼平衡反应能力"
+        },
+        {
+          "id": "B",
+          "text": "浴室地面应做防滑处理，马桶和淋浴区旁安装扶手，保持地面干燥"
+        },
+        {
+          "id": "C",
+          "text": "对服用降压药、镇静类药物后容易头晕的老人，应提醒其起床和起身时动作缓慢，夜间如厕有人陪同或使用夜灯"
+        },
+        {
+          "id": "D",
+          "text": "老人只要能走就不必使用助行器，使用助行器会让其产生依赖"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。浴室是跌倒高发场所，防滑地面、扶手和保持干燥能有效降低风险，B 正确；部分药物可能引起头晕、体位性低血压或步态不稳，起床起身应缓慢，夜间活动要有照明和陪伴，C 正确。A 错误：起床过急容易引起头晕而跌倒，应缓慢起身；D 错误：助行器是依据老人平衡和行走能力选择的辅助工具，合理使用有助于安全行走，不应把“用辅具”当成依赖。",
+      "tags": [
+        "跌倒预防",
+        "环境安全",
+        "辅具使用"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-03",
+      "chapterNo": 3,
+      "topic": "压疮、跌倒与误吸预防"
+    },
+    {
+      "id": "qb-v2-elder-care-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在失能老人的日常照护中，下列做法最能体现“维护尊严、鼓励自理”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "老人动作慢，照护员干脆把所有事情都替他做完"
+        },
+        {
+          "id": "B",
+          "text": "在公共区域当众为老人更换衣裤，方便照护员操作"
+        },
+        {
+          "id": "C",
+          "text": "老人自己吃饭洒了一桌，就不让他再自己吃"
+        },
+        {
+          "id": "D",
+          "text": "在保证安全的前提下，鼓励老人自己完成穿衣、刷牙等力所能及的事，必要时再给予协助"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。失能老人虽然部分功能受限，但仍保留一定的自理能力和被尊重的需要；鼓励其做力所能及的事，既维护尊严，也有助于延缓功能退化。A、C 看似“照顾周到”，实际剥夺了老人参与和练习的机会，易使其产生无用感；B 忽视隐私保护，会让老人感到难堪。照护中应做到“帮而不代、护而有度”。",
+      "tags": [
+        "失能照护",
+        "尊严照护",
+        "自理能力"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-04",
+      "chapterNo": 4,
+      "topic": "失能与失智照护"
+    },
+    {
+      "id": "qb-v2-elder-care-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "失智老人反复问照护员“我什么时候能回家”，情绪有些着急。照护员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "反复讲道理并拿出证件证明这里就是他的家，直到他不再问"
+        },
+        {
+          "id": "B",
+          "text": "直接告诉他“你已经糊涂了，别问了”"
+        },
+        {
+          "id": "C",
+          "text": "先安抚其情绪，用简短、一致的话耐心回应，理解其想家的感受，再视情况陪他散步或带他参加熟悉的活动转移注意"
+        },
+        {
+          "id": "D",
+          "text": "告诉他家人不要他了，让他不要再想回家"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。失智老人反复提问往往源于不安和记忆障碍，讲道理、纠正和责备都难以奏效，反而加重焦虑；应先接纳情绪、耐心回应，再通过陪伴和活动转移注意。A 错误：反复“证明”容易让老人困惑、产生抵触；B 和 D 用语不尊重，会伤害老人自尊，D 还会加重其被抛弃感和焦虑。",
+      "tags": [
+        "失智照护",
+        "沟通技巧",
+        "情绪安抚"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-04",
+      "chapterNo": 4,
+      "topic": "失能与失智照护"
+    },
+    {
+      "id": "qb-v2-elder-care-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "陈爷爷今年 82 岁，一侧肢体活动不便，穿衣、洗澡需要部分协助，近期又常忘记自己是否吃过饭，有时把东西藏起来。请回答：（1）照护中应如何兼顾他的自理能力和安全？（2）针对他忘事、藏东西等表现，可采取哪些照护措施？（3）照护者自身如何获得支持、避免身心耗竭？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）兼顾自理与安全：先评估其现有能力，保留并鼓励他能独立完成的部分，如用健侧手刷牙、进食；对穿衣、洗澡等给予适度协助，把动作分解、耐心等待，不催促、不包办；移除环境中的危险物品，地面防滑、照明充足，洗澡时使用防滑垫和扶手并有人陪伴，防止跌倒和烫伤；尊重其隐私，清洁和更换衣物时注意遮挡；根据能力和意愿调整协助程度，避免因“怕出事”而全部代劳。\n（2）忘事与藏东西：把一日三餐、服药等重要事项写在大字提示板上或设置提醒，固定作息和物品摆放位置；反复提问时耐心回答，不争辩、不指责；藏东西可能是寻找安全感的表现，不强行制止或当众揭穿，可提供安全可藏的物品，并保管好证件、药品等；收好危险物品，防止误食；观察是否有饥饿、如厕、疼痛、环境陌生等诱因；白天安排适度活动和社交，夜间保持环境安静、光线柔和；衣物和随身物品标注身份信息，做好防走失措施。\n（3）照护者支持：照护者应主动学习失智照护知识和沟通技巧；合理分工、轮流照护，保证休息；向家人、同事或专业机构求助，利用日间照料、临时托养、喘息服务等资源；关注自身情绪和身体状态，压力大时寻求心理咨询或同伴支持；遇到难以处理的行为问题及时向医护人员报告，不独自硬撑。\n评分要点：第（1）问 4 分：评估能力并鼓励自理（1 分）、适度协助不包办（1 分）、环境安全与防跌倒（1 分）、保护隐私和尊严（1 分）。第（2）问 4 分：提醒与规律作息（1 分）、耐心回应不争辩（1 分）、藏东西的安全应对（1 分）、防走失或危险物品管理（1 分）。第（3）问 2 分：合理分工与喘息服务（1 分）、学习技巧与寻求专业及心理支持（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查失能与失智照护中的功能维持、安全防护、行为应对和照护者支持。失能照护要避免“包办”和“放任”两个极端，在安全前提下保留老人的自理机会；失智老人的忘事、藏东西等行为背后往往有记忆障碍和安全感需求，应通过规律作息、提示、环境安全和耐心沟通来应对，而不是争辩、揭穿或责备；同时要关注照护者的身心负担，及时寻求支持和喘息服务。",
+      "tags": [
+        "失能照护",
+        "失智照护",
+        "安全防护",
+        "照护者支持"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-04",
+      "chapterNo": 4,
+      "topic": "失能与失智照护"
+    },
+    {
+      "id": "qb-v2-elder-care-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "在失智老人的照护中，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "老人出现猜疑、藏东西等行为时，应当众揭穿并严肃纠正，让其尽快改正"
+        },
+        {
+          "id": "B",
+          "text": "了解老人既往经历、性格特点和兴趣爱好，尽量保持生活环境与作息稳定，减少其不安"
+        },
+        {
+          "id": "C",
+          "text": "做好防走失、防跌倒、防误食等措施，并在其衣物或随身物品上标注身份与联系方式"
+        },
+        {
+          "id": "D",
+          "text": "照护者应学习沟通与应对技巧，主动寻求团队支持和喘息服务，避免身心耗竭"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。失智老人的行为与其经历、习惯和环境变化密切相关，稳定、熟悉的环境和作息有助于减少焦虑，B 正确；防走失、防跌倒、防误食和身份标识是失智照护的基本安全措施，C 正确；照护者长期承受压力，需要团队支持和喘息服务来维持照护质量，D 正确。A 错误：当众揭穿和严肃纠正会伤害老人自尊、加重猜疑和对立情绪，正确做法是先安抚、再了解其需求并转移注意。",
+      "tags": [
+        "失智照护",
+        "安全防护",
+        "照护者支持"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-04",
+      "chapterNo": 4,
+      "topic": "失能与失智照护"
+    },
+    {
+      "id": "qb-v2-elder-care-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "对患有高血压的老人进行日常照护，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提醒老人按医嘱规律服药，协助定期测量血压并记录，出现头晕、头痛等不适及时报告"
+        },
+        {
+          "id": "B",
+          "text": "血压降至正常后即可自行停药，不必再监测"
+        },
+        {
+          "id": "C",
+          "text": "饮食中多放盐、多放油，帮助老人增进食欲"
+        },
+        {
+          "id": "D",
+          "text": "老人血压偏高时，应鼓励其立即进行剧烈运动以帮助降压"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。高血压需要长期管理，照护员应提醒老人按医嘱规律用药、定期监测血压并记录，发现头晕、头痛、胸闷等不适应及时报告医护人员。B 错误：血压正常多为药物控制的结果，自行停药会导致血压反弹，任何用药调整都应咨询医生；C 错误：高盐高油饮食不利于血压控制；D 错误：剧烈运动可能增加心脑血管风险，运动应在医生或康复人员指导下量力而行。",
+      "tags": [
+        "慢病照护",
+        "高血压",
+        "用药安全"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-05",
+      "chapterNo": 5,
+      "topic": "常见慢病照护"
+    },
+    {
+      "id": "qb-v2-elder-care-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "患有冠心病的老人散步时突然感到胸骨后压榨样疼痛、出冷汗，照护员正确的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让老人继续慢走，说活动开了就不痛了"
+        },
+        {
+          "id": "B",
+          "text": "让老人用力做深呼吸，并扶其快速走回房间休息"
+        },
+        {
+          "id": "C",
+          "text": "给老人喝大量浓茶提神，再观察情况"
+        },
+        {
+          "id": "D",
+          "text": "立即停止活动，协助其原地坐位或半卧休息，保持安静，安抚情绪并立即呼叫医护人员或急救人员，按其急救预案处置"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。胸骨后压榨样疼痛伴出冷汗常提示心绞痛等心脏急症的可能，应立即停止活动、就地休息，减少心脏负担，同时呼叫医护人员或急救人员，不要随意外出或搬动。A 错误：继续活动会加重心肌缺血；B 错误：快速行走增加耗氧，用力深呼吸并不能缓解；C 错误：浓茶可兴奋心脏、加重负担，不能作为处理措施。是否用药应由医护人员或按老人既有急救方案执行，照护员不擅自给药。",
+      "tags": [
+        "慢病照护",
+        "冠心病",
+        "胸痛处置"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-05",
+      "chapterNo": 5,
+      "topic": "常见慢病照护"
+    },
+    {
+      "id": "qb-v2-elder-care-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "社区养老服务站负责照护几位患有高血压和糖尿病的老人。请回答：（1）日常用药提醒应注意什么？（2）血压、血糖监测与记录应怎么做？（3）老人出现哪些情况时应及时报告并协助就医？（4）生活方式方面可给出哪些建议？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）用药提醒：按医嘱按时提醒老人服药，不擅自停药、换药或改变用药方案；药物由专人妥善保管，分类清晰、标识清楚，防止误服、漏服；对记忆减退者使用分格药盒、服药提示单或闹钟提醒；老人服药后注意观察有无不适；外出或就诊时协助携带用药清单，交接给医护人员；发现老人自行改药、重复服药等情况及时报告并联系家属和医生。\n（2）监测与记录：根据医护人员的安排，在固定时间、采用正确方法协助测量血压、血糖；测量前让老人安静休息，保持体位正确；如实记录测量时间、数值和当时的症状，不随意涂改；发现数值异常或与平时差异明显时，复测并报告；定期整理记录，供复诊时医生参考；不自行根据数值调整用药。\n（3）应及时报告的情况：血压明显升高或降低并伴头痛、头晕、恶心、胸闷、胸痛、视物模糊、肢体无力、言语不清、意识改变等；血糖过低时出现心慌、出汗、手抖、饥饿、乏力甚至意识不清；血糖持续偏高伴口渴、多尿、乏力、恶心等；足部出现破损、红肿、溃疡；突发剧烈胸痛、呼吸困难、跌倒等。发现上述情况应让老人休息、保持安全，立即报告医护人员并协助就医或拨打急救电话，不擅自给药；若老人出现疑似低血糖表现且意识清楚、能够吞咽，可按医护人员指导协助其摄入含糖食物或饮品，意识不清时不要喂食，立即呼叫急救人员。\n（4）生活方式建议：饮食清淡、少盐少油，控制总热量，主食粗细搭配，多吃蔬菜，戒烟限酒；在医生或康复人员指导下规律、适量运动，量力而行，避免空腹运动和剧烈运动，运动时随身携带身份信息和必要物品；保持规律作息和良好情绪；注意足部保护，穿合适鞋袜，每天检查足部；定期复诊，按医生安排监测相关指标；注意保暖，预防呼吸道感染；保持大便通畅，避免用力排便。\n评分要点：第（1）问 3 分：按时服药、不擅自调整（1 分）、药物保管与提醒工具（1 分）、观察与交接报告（1 分）。第（2）问 2 分：测量方法规范、时间和记录准确（1 分）、异常复测并报告、不自行调药（1 分）。第（3）问 3 分：答出血压异常或胸痛等心脑血管表现（1 分）、低血糖表现（1 分）、高血糖或足部破损等表现（1 分）。第（4）问 2 分：饮食与运动（1 分）、足部护理与定期复诊（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查高血压、糖尿病等常见慢病的日常照护。核心是“按医嘱、勤监测、会观察、早报告”：照护员负责提醒服药、协助监测和记录、观察异常并协助就医，但不擅自调整药物；同时通过饮食、运动、足部护理等生活方式管理帮助老人稳定病情。常见错误是血压正常就自行停药、只测不记、发现低血糖或胸痛等急症时继续观察不报告，以及把“控制饮食”理解为完全不吃主食。",
+      "tags": [
+        "慢病照护",
+        "高血压",
+        "糖尿病",
+        "监测记录"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-05",
+      "chapterNo": 5,
+      "topic": "常见慢病照护"
+    },
+    {
+      "id": "qb-v2-elder-care-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于老年人常见慢病的日常照护，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提醒老人按医嘱规律用药，不擅自停药、换药或改变用药方案"
+        },
+        {
+          "id": "B",
+          "text": "高血压老人的饮食宜多盐多油，以补充体力"
+        },
+        {
+          "id": "C",
+          "text": "糖尿病患者只要没有不适，就不必控制饮食，也不必监测血糖"
+        },
+        {
+          "id": "D",
+          "text": "慢阻肺老人应注意保暖、避免受凉和烟雾刺激，并在专业人员指导下进行呼吸功能锻炼"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。慢病管理需要长期规范用药，照护员应提醒老人按医嘱服药，不能擅自调整，A 正确；慢阻肺老人应避免受凉、烟雾和粉尘刺激，在专业人员指导下进行呼吸训练，D 正确。B 错误：高盐高油饮食会加重高血压和心血管负担；C 错误：糖尿病即使没有明显不适也需要饮食管理和血糖监测，擅自放松容易导致血糖波动和并发症。",
+      "tags": [
+        "慢病照护",
+        "高血压",
+        "糖尿病",
+        "慢阻肺"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-05",
+      "chapterNo": 5,
+      "topic": "常见慢病照护"
+    },
+    {
+      "id": "qb-v2-elder-care-06-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "安宁疗护的核心理念是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "不惜一切代价延长老人的生命，即使增加其痛苦"
+        },
+        {
+          "id": "B",
+          "text": "放弃对老人的一切照护，任其自然发展"
+        },
+        {
+          "id": "C",
+          "text": "以老人为中心，控制不适症状、减轻痛苦，维护其尊严和生活质量"
+        },
+        {
+          "id": "D",
+          "text": "只关注身体疾病，不涉及心理支持和家属关怀"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。安宁疗护强调在生命末期以老人为中心，通过症状控制和舒适照护减轻痛苦，尊重其意愿和尊严，提高生命最后阶段的生活质量，并为家属提供支持。A 错误：不顾老人痛苦的过度医疗违背安宁疗护理念；B 错误：安宁疗护不是放弃照护，而是转变照护目标；D 错误：心理、社会和精神支持与身体照护同样重要。",
+      "tags": [
+        "安宁疗护",
+        "尊严照护"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-06",
+      "chapterNo": 6,
+      "topic": "安宁疗护与心理支持"
+    },
+    {
+      "id": "qb-v2-elder-care-06-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "临终老人反复对女儿说“我这辈子没什么遗憾，就是放心不下你”，说着说着流泪。照护员最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "劝老人“别想太多，想开一点”，并迅速转移话题"
+        },
+        {
+          "id": "B",
+          "text": "安静陪伴在旁，耐心倾听，接纳老人的情绪，不轻易打断或否定其感受，并在老人愿意时协助她与女儿交流"
+        },
+        {
+          "id": "C",
+          "text": "告诉老人“您一定会好起来的”，让老人不要再说这样的话"
+        },
+        {
+          "id": "D",
+          "text": "认为老人是在胡思乱想，请家属不要再来探望，以免情绪激动"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。临终老人表达牵挂和流泪，是在表达情感、寻求连接和安慰；照护员应给予安静陪伴和倾听，接纳其情绪，尊重其表达意愿，并根据老人的意愿协助家属陪伴和沟通。A 错误：简单劝解和转移话题会让老人感到不被理解；C 错误：虚假的保证不能缓解其对死亡的担忧，也可能损害信任；D 错误：隔离家属会加重孤独和遗憾，不利于心理支持。",
+      "tags": [
+        "安宁疗护",
+        "心理支持",
+        "倾听陪伴"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-06",
+      "chapterNo": 6,
+      "topic": "安宁疗护与心理支持"
+    },
+    {
+      "id": "qb-v2-elder-care-06-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "临终老人钱奶奶近几日食欲明显下降，常默默流泪，对家人说“不想拖累你们”。请回答：（1）照护员应如何与钱奶奶沟通并提供心理支持？（2）舒适照护可做哪些工作、注意什么？（3）如何支持家属并做好团队协作？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）沟通与心理支持：主动亲近、安静陪伴，用温和的语言和肢体接触表达关心；耐心倾听，允许老人表达悲伤、牵挂、恐惧等情绪，不劝其“别想太多”，不轻易否定其感受；尊重老人的意愿、信仰和知情选择，不强迫其谈论不愿意谈的话题；引导老人表达未了的心愿，在其愿意时协助其与家人、朋友沟通，提供力所能及的支持；关注其睡眠和情绪变化，发现严重焦虑、抑郁或疼痛等情况及时报告医护人员。\n（2）舒适照护：保持环境安静、整洁、温度适宜、光线柔和；协助选择舒适体位，定时轻柔翻身，使用软枕支撑；做好口腔清洁，嘴唇干燥时可用清水或润唇用品湿润；保持皮肤清洁干燥，及时更换潮湿衣被；根据老人意愿协助进食、饮水，不强迫进食，食欲明显下降时报告医护人员评估；协助排便、排尿，保护隐私；按医护人员的安排做好不适症状观察和报告，不擅自用药；尊重老人的生活习俗和隐私。\n（3）支持家属与团队协作：理解家属的悲伤、焦虑和疲惫，耐心解答其疑问，按医护人员安排告知老人情况，指导其与老人相处的技巧，鼓励家属多陪伴、表达关爱；允许家属参与照护，尊重家属意愿；必要时为家属提供心理疏导、哀伤支持或转介专业资源；照护员、医护人员、康复人员、社工和营养人员等应加强沟通、信息共享，共同制定和调整照护措施；照护员自身也要做好情绪调适，及时寻求同事和团队支持，避免耗竭。\n评分要点：第（1）问 4 分：陪伴倾听、接纳情绪（1 分）、不否定不劝解（1 分）、尊重意愿与信仰（1 分）、协助表达心愿与家人沟通（1 分）。第（2）问 4 分：环境与体位（1 分）、口腔与皮肤舒适（1 分）、按意愿进食饮水、不强迫（1 分）、观察报告、不擅自用药与保护隐私（1 分）。第（3）问 2 分：家属倾听与哀伤支持（1 分）、团队沟通协作与照护者自我调适（1 分）。意思相近即可，共 10 分。",
+      "explanation": "本题考查安宁疗护中的心理支持、舒适照护和家属支持。回答心理支持时，要体现“陪伴、倾听、接纳、尊重”，而不是用“别多想”“一定会好”去回避老人的真实感受；舒适照护要围绕环境、体位、口腔、皮肤和饮食意愿，强调“减轻不适、不做无谓的勉强”，并由医护人员负责症状的医学处理；家属同样需要关怀和哀伤支持，照护员则应在多学科团队中协作并关注自身情绪。",
+      "tags": [
+        "安宁疗护",
+        "心理支持",
+        "舒适照护",
+        "家属支持"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-06",
+      "chapterNo": 6,
+      "topic": "安宁疗护与心理支持"
+    },
+    {
+      "id": "qb-v2-elder-care-06-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于安宁疗护与心理支持，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "临终老人出现负面情绪时，应尽量劝其不要表达，以免影响其他老人"
+        },
+        {
+          "id": "B",
+          "text": "为了体现积极治疗，应反复向临终老人保证“一定能治好”"
+        },
+        {
+          "id": "C",
+          "text": "照护中应尊重老人的意愿和知情选择，在医护指导下做好舒适照护和症状观察"
+        },
+        {
+          "id": "D",
+          "text": "家属同样需要倾听、陪伴与哀伤支持，机构可为其提供心理疏导和照护指导"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。安宁疗护尊重老人的自主意愿和知情选择，照护员在医护指导下做好舒适照护、观察和报告，C 正确；家属承受着悲伤和照护压力，需要倾听、哀伤支持和照护指导，D 正确。A 错误：压抑老人的情绪表达会加重孤独和痛苦，应允许并接纳其表达；B 错误：反复保证“一定能治好”不符合安宁疗护真实、坦诚的沟通原则，也可能损害老人对团队的信任。",
+      "tags": [
+        "安宁疗护",
+        "心理支持",
+        "家属支持"
+      ],
+      "source": "原创",
+      "origin": "mapped-course",
+      "jobId": "job-nurse-community",
+      "jobTitle": "社区护士",
+      "courseId": "elder-care",
+      "courseTitle": "老年照护",
+      "pointId": "v2-elder-care-06",
+      "chapterNo": 6,
+      "topic": "安宁疗护与心理支持"
+    }
+  ]
+}

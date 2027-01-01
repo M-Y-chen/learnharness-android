@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-thermochem",
+  "topic": "反应热与热化学",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-thermochem-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "下列关于反应热和热化学方程式的说法正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "需要加热才能发生的反应一定是吸热反应"},
+        {"id": "B", "text": "放热反应中，反应物的总能量低于生成物的总能量"},
+        {"id": "C", "text": "热化学方程式中的化学计量数只能取整数"},
+        {"id": "D", "text": "同种物质在不同聚集状态下具有的能量不同，书写热化学方程式时应注明物质的聚集状态"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。同种物质在不同聚集状态下能量不同，例如 $\\mathrm{H_2O(g)}$ 与 $\\mathrm{H_2O(l)}$ 能量不同，反应热也不同，因此书写热化学方程式必须注明聚集状态，D 正确。反应是否需要加热取决于活化能，与反应吸热、放热无必然联系，如碳、氢气等燃烧需要加热引发，但都是放热反应，A 错误。放热反应中反应物的总能量高于生成物的总能量，B 错误。热化学方程式中的化学计量数表示物质的量，可以取分数，如 $\\mathrm{H_2(g)} + \\frac{1}{2}\\mathrm{O_2(g)} = \\mathrm{H_2O(l)}$，C 错误。",
+      "tags": ["反应热", "热化学方程式", "放热反应", "聚集状态"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-thermochem-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "已知：① $\\mathrm{C(s)} + \\mathrm{O_2(g)} = \\mathrm{CO_2(g)}$ $\\Delta H_1 = -393.5\\ \\mathrm{kJ\\cdot mol^{-1}}$；② $2\\mathrm{CO(g)} + \\mathrm{O_2(g)} = 2\\mathrm{CO_2(g)}$ $\\Delta H_2 = -566.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。则反应 $\\mathrm{C(s)} + \\frac{1}{2}\\mathrm{O_2(g)} = \\mathrm{CO(g)}$ 的 $\\Delta H$ 为（　　）",
+      "options": [
+        {"id": "A", "text": "$+110.5\\ \\mathrm{kJ\\cdot mol^{-1}}$"},
+        {"id": "B", "text": "$-283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$"},
+        {"id": "C", "text": "$-110.5\\ \\mathrm{kJ\\cdot mol^{-1}}$"},
+        {"id": "D", "text": "$-676.5\\ \\mathrm{kJ\\cdot mol^{-1}}$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。根据盖斯定律，目标反应可由 ① − $\\frac{1}{2}$② 得到。故 $\\Delta H = \\Delta H_1 - \\frac{1}{2}\\Delta H_2 = -393.5 - \\frac{1}{2} \\times (-566.0) = -393.5 + 283.0 = -110.5\\ \\mathrm{kJ\\cdot mol^{-1}}$，C 正确。B 项 $-283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$ 是 $\\frac{1}{2}$②（即 CO 燃烧生成 $\\mathrm{CO_2}$）的 $\\Delta H$；A 项符号错误；D 项误将 $\\Delta H_1$ 与 $\\frac{1}{2}\\Delta H_2$ 相加，错误。",
+      "tags": ["盖斯定律", "反应热计算", "热化学方程式"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-thermochem-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "请回答下列与反应热有关的问题：\n(1) 已知 1 mol $\\mathrm{CH_4(g)}$ 完全燃烧生成 $\\mathrm{CO_2(g)}$ 和 $\\mathrm{H_2O(l)}$ 放出 890.3 kJ 热量，写出该反应的热化学方程式。\n(2) 已知：① $\\mathrm{C(s)} + \\mathrm{O_2(g)} = \\mathrm{CO_2(g)}$ $\\Delta H_1 = -393.5\\ \\mathrm{kJ\\cdot mol^{-1}}$；② $\\mathrm{H_2(g)} + \\frac{1}{2}\\mathrm{O_2(g)} = \\mathrm{H_2O(l)}$ $\\Delta H_2 = -285.8\\ \\mathrm{kJ\\cdot mol^{-1}}$；③ $\\mathrm{CO(g)} + \\frac{1}{2}\\mathrm{O_2(g)} = \\mathrm{CO_2(g)}$ $\\Delta H_3 = -283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$；④ $\\mathrm{H_2O(g)} = \\mathrm{H_2O(l)}$ $\\Delta H_4 = -44.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。利用盖斯定律计算反应 $\\mathrm{C(s)} + \\mathrm{H_2O(g)} = \\mathrm{CO(g)} + \\mathrm{H_2(g)}$ 的 $\\Delta H$。\n(3) 在中和热测定实验中，若用铜质搅拌棒代替玻璃搅拌棒，测得的中和热数值会偏大还是偏小？说明理由。\n(4) 已知键能：$\\mathrm{H-H}$ 436 kJ/mol、$\\mathrm{Cl-Cl}$ 243 kJ/mol、$\\mathrm{H-Cl}$ 431 kJ/mol。计算反应 $\\mathrm{H_2(g)} + \\mathrm{Cl_2(g)} = 2\\mathrm{HCl(g)}$ 的 $\\Delta H$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) $\\mathrm{CH_4(g)} + 2\\mathrm{O_2(g)} = \\mathrm{CO_2(g)} + 2\\mathrm{H_2O(l)}$ $\\Delta H = -890.3\\ \\mathrm{kJ\\cdot mol^{-1}}$。\n(2) 目标反应可由 ① + ④ − ② − ③ 得到。$\\Delta H = \\Delta H_1 + \\Delta H_4 - \\Delta H_2 - \\Delta H_3 = (-393.5) + (-44.0) - (-285.8) - (-283.0) = +131.3\\ \\mathrm{kJ\\cdot mol^{-1}}$。\n(3) 偏小。铜的导热性好，用铜质搅拌棒会造成较多热量散失，使测得的温度差偏小，计算出的中和热数值偏小。\n(4) 反应热等于断裂旧键吸收的总能量与形成新键放出的总能量之差：$\\Delta H = [E(\\mathrm{H-H}) + E(\\mathrm{Cl-Cl})] - 2E(\\mathrm{H-Cl}) = (436 + 243 - 2 \\times 431)\\ \\mathrm{kJ\\cdot mol^{-1}} = -183\\ \\mathrm{kJ\\cdot mol^{-1}}$。\n评分要点：共 12 分。\n① 热化学方程式正确（3 分：化学计量数、聚集状态、$\\Delta H$ 数值与单位、正负号均正确；漏写或写错聚集状态扣 1 分，$\\Delta H$ 符号或单位错误扣 1 分）。\n② 正确说明目标反应与已知反应的关系（1 分，如 ① + ④ − ② − ③）；代入数据计算正确（1 分）；结果 $+131.3\\ \\mathrm{kJ\\cdot mol^{-1}}$（1 分，写成 131.3 kJ/mol 且标明吸热同样给分）。\n③ 判断“偏小”（1 分）；理由正确（2 分：答出铜导热性好、热量散失、温度差偏小，逻辑完整得 2 分，只答“铜导热”得 1 分）。\n④ 正确列出键能与反应热的关系式（1 分）；代入数据正确（1 分）；结果 $-183\\ \\mathrm{kJ\\cdot mol^{-1}}$（1 分，单位或负号错误不得分）。\n(2) 若用其他正确的盖斯定律组合方式且结果正确，同样给分；(4) 若用“反应物总键能 − 生成物总键能”计算且结果正确，同样给分。",
+      "explanation": "思路：(1) 1 mol $\\mathrm{CH_4}$ 完全燃烧生成液态水放出 890.3 kJ 热量，标明各物质聚集状态，$\\Delta H$ 为负值。(2) 先比较目标反应与已知反应，确定组合关系为 ① + ④ − ② − ③，再按盖斯定律对 $\\Delta H$ 进行同样运算。(3) 中和热测定中应尽量减少热量散失；铜导热性强，会使测得温度差偏小，结果偏小。(4) 断裂旧键吸热、形成新键放热，$\\Delta H =$ 反应物总键能 − 生成物总键能。\n易错点：热化学方程式漏写聚集状态或把 $\\mathrm{H_2O}$ 写成气态；$\\Delta H$ 漏写单位或符号；盖斯定律运算时反应方向与 $\\Delta H$ 符号对应错误；用键能计算时误用“生成物键能 − 反应物键能”或漏乘 HCl 的系数 2。",
+      "tags": ["热化学方程式", "盖斯定律", "中和热", "键能"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-thermochem-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于反应热的说法正确的是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "等质量的碳完全燃烧生成 $\\mathrm{CO_2(g)}$ 放出的热量比生成 $\\mathrm{CO(g)}$ 多"},
+        {"id": "B", "text": "放热反应中，反应物的总键能大于生成物的总键能"},
+        {"id": "C", "text": "已知 $\\mathrm{H_2(g)} + \\frac{1}{2}\\mathrm{O_2(g)} = \\mathrm{H_2O(l)}$ $\\Delta H = -285.8\\ \\mathrm{kJ\\cdot mol^{-1}}$，则 $2\\mathrm{H_2(g)} + \\mathrm{O_2(g)} = 2\\mathrm{H_2O(l)}$ $\\Delta H = -571.6\\ \\mathrm{kJ\\cdot mol^{-1}}$"},
+        {"id": "D", "text": "已知 $\\mathrm{H^+(aq)} + \\mathrm{OH^-(aq)} = \\mathrm{H_2O(l)}$ $\\Delta H = -57.3\\ \\mathrm{kJ\\cdot mol^{-1}}$，则含 0.5 mol $\\mathrm{H_2SO_4}$ 的稀溶液与足量 $\\mathrm{NaOH}$ 稀溶液反应，放出的热量为 57.3 kJ"}
+      ],
+      "answer": ["A", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 项碳完全燃烧生成 $\\mathrm{CO_2}$ 比不完全燃烧生成 CO 放热更多，且生成的 CO 还能继续燃烧放热，故等质量的碳完全燃烧放出的热量更多，A 正确。C 项热化学方程式的化学计量数扩大为原来的 2 倍，$\\Delta H$ 也扩大为原来的 2 倍，即 $-285.8 \\times 2 = -571.6\\ \\mathrm{kJ\\cdot mol^{-1}}$，C 正确。D 项 0.5 mol $\\mathrm{H_2SO_4}$ 在稀溶液中完全电离产生 1 mol $\\mathrm{H^+}$，与足量 $\\mathrm{NaOH}$ 反应生成 1 mol $\\mathrm{H_2O(l)}$，放出的热量为 $57.3\\ \\mathrm{kJ}$，D 正确。B 项反应热 $\\Delta H =$ 反应物总键能 − 生成物总键能，放热反应 $\\Delta H < 0$，说明反应物的总键能小于生成物的总键能，B 错误。",
+      "tags": ["燃烧热", "键能", "热化学方程式", "中和热"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-thermochem-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "已知下列热化学方程式：\n① $\\mathrm{CH_3OH(l)} + \\frac{3}{2}\\mathrm{O_2(g)} = \\mathrm{CO_2(g)} + 2\\mathrm{H_2O(l)}$ $\\Delta H_1 = -726.5\\ \\mathrm{kJ\\cdot mol^{-1}}$；\n② $\\mathrm{H_2(g)} + \\frac{1}{2}\\mathrm{O_2(g)} = \\mathrm{H_2O(l)}$ $\\Delta H_2 = -285.8\\ \\mathrm{kJ\\cdot mol^{-1}}$；\n③ $\\mathrm{CO(g)} + \\frac{1}{2}\\mathrm{O_2(g)} = \\mathrm{CO_2(g)}$ $\\Delta H_3 = -283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。\n则反应 $\\mathrm{CO(g)} + 2\\mathrm{H_2(g)} = \\mathrm{CH_3OH(l)}$ 的 $\\Delta H$ 为（　　）",
+      "options": [
+        {"id": "A", "text": "$+128.1\\ \\mathrm{kJ\\cdot mol^{-1}}$"},
+        {"id": "B", "text": "$-128.1\\ \\mathrm{kJ\\cdot mol^{-1}}$"},
+        {"id": "C", "text": "$-1581.1\\ \\mathrm{kJ\\cdot mol^{-1}}$"},
+        {"id": "D", "text": "$-437.9\\ \\mathrm{kJ\\cdot mol^{-1}}$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。根据盖斯定律，目标反应可由 ③ + 2×② − ① 得到：③ 为 CO 燃烧生成 $\\mathrm{CO_2}$，2×② 为 2 mol $\\mathrm{H_2}$ 燃烧生成 2 mol $\\mathrm{H_2O(l)}$，再减去 ①（即 $\\mathrm{CO_2}$ 与 2 mol $\\mathrm{H_2O(l)}$ 反应生成 $\\mathrm{CH_3OH(l)}$ 和 $\\mathrm{O_2}$），消去 $\\mathrm{CO_2}$、$\\mathrm{H_2O(l)}$ 和 $\\mathrm{O_2}$ 后即得 $\\mathrm{CO(g)} + 2\\mathrm{H_2(g)} = \\mathrm{CH_3OH(l)}$。故 $\\Delta H = \\Delta H_3 + 2\\Delta H_2 - \\Delta H_1 = (-283.0) + 2 \\times (-285.8) - (-726.5) = -128.1\\ \\mathrm{kJ\\cdot mol^{-1}}$，B 正确。A 项是符号处理错误；C 项是把三个方程式直接相加；D 项是组合关系或符号处理错误。",
+      "tags": ["盖斯定律", "反应热计算", "热化学方程式"],
+      "source": "原创"
+    }
+  ]
+}

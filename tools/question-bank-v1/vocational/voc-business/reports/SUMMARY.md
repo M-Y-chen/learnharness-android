@@ -1,0 +1,29 @@
+# 职业教育-财经商贸（voc-business）题库 v1 交接总结
+
+- **覆盖知识点**：4/4（借贷记账实务、营销组合策略、客户投诉处理、产品成本核算）
+- **题目数**：12（single 8 / multi 0 / short 4；basic 4 / standard 8 / challenge 0）
+- **校验**：0 error / 0 warning（`reports/VALIDATION.md`；共享校验器 PASS）
+- **独立验证**：已验证 4/4 点、12/12 题；硬伤 0 项、需修改 0 项；结论均为“通过”（验证者 V7，见证 `reports/verification/*.md`）
+- **修改闭环**：独立验证前，写手在收尾阶段对 5 题做了最终修订（bookkeeping-03、marketing-mix-03、complaint-02、complaint-03、costing-03）；负责人据此重新生成 `bank/voc-business.json` 与 `reports/VALIDATION.md`，并确认汇总与 points 逐字段一致。独立验证未发现答案错误、多解、歧义、超纲或解析矛盾，无需返修。
+- **文件清单**：
+  - `bank/points/voc-business-bookkeeping.json`
+  - `bank/points/voc-business-marketing-mix.json`
+  - `bank/points/voc-business-complaint.json`
+  - `bank/points/voc-business-costing.json`
+  - `bank/voc-business.json`（校验器生成的星系汇总）
+  - `reports/VALIDATION.md`
+  - `reports/verification/voc-business-bookkeeping.md`
+  - `reports/verification/voc-business-marketing-mix.md`
+  - `reports/verification/voc-business-complaint.md`
+  - `reports/verification/voc-business-costing.md`
+- **未解决问题**：无（无 `reports/ISSUES.md`）
+- **可选优化（非硬伤、不阻塞、未改动最终题面）**：
+  - `complaint-02` 正确项约 105 字、明显长于干扰项，且“两种方案”把“补偿券、补发赠品”并作一项；后续可平衡选项长度或调整表述；
+  - `marketing-02`、`complaint-01`、`complaint-02` 存在轻微“最长即正确”线索；
+  - 参考/评分可进一步强化：`complaint-03` 补充“权限内先提供补发、退款或补偿券等方案”；`marketing-03` 补充“明确预算与负责人”；`costing-03` 补充“错误口径每件约低 5.85 元”；`bookkeeping-03` 评分可加“至少写出一种具体原因”。
+- **口径与备注**：
+  - 写手 w-biz，独立验证者 v-biz；负责人负责样板/规范、结构校验、汇总与抽查。
+  - 按 `_shared` 默认口径每点 3 题：`01` single/basic、`02` single/standard、`03` short/standard；未追加多选/挑战题。
+  - 单选答案分布 A 2 / B 2 / C 2 / D 2；所有题目原创，无外部图片/链接/品牌/个人隐私。
+  - 关键计算已自检并独立复核：制造费用分配率 30 元/工时；costing-02 甲单位成本 166 元/件；costing-03 甲 240 元/件、乙 148 元/件，错误口径约 234.15 元/件（低估）；bookkeeping-03 借贷发生额合计各 200 000 元。
+  - 全部题目在本工作区范围内；未修改 `_shared/`、`points/` 或其他工作区。

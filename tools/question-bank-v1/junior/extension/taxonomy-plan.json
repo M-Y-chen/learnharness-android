@@ -1,0 +1,299 @@
+{
+  "version": "jext-1.0",
+  "stageId": "junior",
+  "generatedAt": "2027-01-01",
+  "title": "理阶初中全科题库分类（v1 扩展）",
+  "references": [
+    {
+      "name": "教育部关于印发义务教育课程方案和课程标准（2022年版）的通知",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2022-04/21/content_5686535.htm",
+      "note": "国家课程设置涵盖道德与法治、语文、数学、外语、历史、地理、科学、物理、化学、生物学、信息科技、体育与健康、艺术、劳动、综合实践活动；本扩展包据此覆盖初中阶段全科范围，并参考各地中考常见模块组织知识点。"
+    }
+  ],
+  "categories": [
+    {
+      "id": "jext-chinese",
+      "title": "语文",
+      "officialSubject": "语文",
+      "v1Cluster": null,
+      "positioning": "覆盖初中语文积累与运用、古诗文阅读、现代文阅读和写作四大板块，对应中考语文基础知识、阅读理解与表达能力的核心要求。",
+      "zhongkaoRefs": ["积累与运用", "古诗文阅读", "现代文阅读", "写作"],
+      "points": [
+        { "id": "jext-chinese-pronunciation", "title": "字音字形与书写规范" },
+        { "id": "jext-chinese-vocabulary", "title": "词语、成语与近义辨析" },
+        { "id": "jext-chinese-sentence", "title": "病句辨析与修改" },
+        { "id": "jext-chinese-punctuation-rhetoric", "title": "标点符号与修辞手法" },
+        { "id": "jext-chinese-literary-culture", "title": "文学文化常识与名著阅读" },
+        { "id": "jext-chinese-classics-recitation", "title": "古诗文默写与名句理解" },
+        { "id": "jext-chinese-classical-reading", "title": "文言实词、虚词与翻译" },
+        { "id": "jext-chinese-poetry-appreciation", "title": "古诗词鉴赏" },
+        { "id": "jext-chinese-narrative-reading", "title": "记叙文阅读" },
+        { "id": "jext-chinese-expository-reading", "title": "说明文与非连续性文本阅读" },
+        { "id": "jext-chinese-argumentative-reading", "title": "议论文阅读" },
+        { "id": "jext-chinese-writing", "title": "写作与语言综合运用" }
+      ]
+    },
+    {
+      "id": "jext-math",
+      "title": "数学",
+      "officialSubject": "数学",
+      "v1Cluster": "junior-math",
+      "positioning": "系统覆盖初中数学数与代数、图形与几何、统计与概率、综合与实践四条主线，强调运算、推理、建模与中考综合应用。",
+      "zhongkaoRefs": ["数与式", "方程与不等式", "函数", "图形与几何", "统计与概率", "综合与实践"],
+      "points": [
+        { "id": "jext-math-real-numbers", "title": "有理数与实数" },
+        { "id": "jext-math-integral-expressions", "title": "整式与因式分解" },
+        { "id": "jext-math-fractions-radicals", "title": "分式与二次根式" },
+        { "id": "jext-math-equations", "title": "方程与方程组" },
+        { "id": "jext-math-inequalities", "title": "不等式与不等式组" },
+        { "id": "jext-math-linear-functions", "title": "一次函数" },
+        { "id": "jext-math-inverse-proportion", "title": "反比例函数" },
+        { "id": "jext-math-quadratic-functions", "title": "二次函数" },
+        { "id": "jext-math-triangles-congruence", "title": "三角形与全等" },
+        { "id": "jext-math-pythagorean", "title": "勾股定理与直角三角形" },
+        { "id": "jext-math-similarity-trigonometry", "title": "相似三角形与锐角三角函数" },
+        { "id": "jext-math-quadrilaterals", "title": "四边形" },
+        { "id": "jext-math-circles", "title": "圆" },
+        { "id": "jext-math-transformations-views", "title": "图形变换与视图投影" },
+        { "id": "jext-math-statistics-probability", "title": "统计与概率" },
+        { "id": "jext-math-modeling", "title": "数学建模与综合应用" }
+      ]
+    },
+    {
+      "id": "jext-english",
+      "title": "英语",
+      "officialSubject": "外语（英语）",
+      "v1Cluster": null,
+      "positioning": "覆盖初中英语语音词汇、语法、听说交际、阅读理解和书面表达，对应中考英语基础语法、完形阅读与写作的核心题型。",
+      "zhongkaoRefs": ["语音与词汇", "语法与句型", "完形填空", "阅读理解", "情景交际", "书面表达"],
+      "points": [
+        { "id": "jext-english-phonetics-vocabulary", "title": "语音、词汇与拼读" },
+        { "id": "jext-english-nouns-pronouns", "title": "名词、代词与冠词" },
+        { "id": "jext-english-adjectives-adverbs", "title": "形容词、副词与介词" },
+        { "id": "jext-english-verb-tenses", "title": "动词时态与语态" },
+        { "id": "jext-english-modal-nonfinite", "title": "情态动词与非谓语动词" },
+        { "id": "jext-english-sentence-patterns", "title": "句子成分与基本句型" },
+        { "id": "jext-english-complex-sentences", "title": "并列句与复合句" },
+        { "id": "jext-english-cloze", "title": "完形填空" },
+        { "id": "jext-english-reading", "title": "阅读理解" },
+        { "id": "jext-english-dialogue", "title": "补全对话与情景交际" },
+        { "id": "jext-english-task-reading", "title": "任务型阅读与信息转换" },
+        { "id": "jext-english-writing", "title": "书面表达" }
+      ]
+    },
+    {
+      "id": "jext-morality",
+      "title": "道德与法治",
+      "officialSubject": "道德与法治",
+      "v1Cluster": null,
+      "positioning": "围绕初中道德与法治的成长、交往、法治、国情与世界五大主题，覆盖中考常见的价值判断、法律理解、材料分析与实践探究。",
+      "zhongkaoRefs": ["成长中的我", "我与他人和集体", "我与国家和社会", "法律与秩序", "国情与世界"],
+      "points": [
+        { "id": "jext-morality-growth", "title": "青春成长与自我认识" },
+        { "id": "jext-morality-relationships", "title": "友谊、师生与家庭交往" },
+        { "id": "jext-morality-life-emotions", "title": "生命教育与情绪管理" },
+        { "id": "jext-morality-collective-rules", "title": "集体生活、规则与社会秩序" },
+        { "id": "jext-morality-law-constitution", "title": "法律基础与宪法" },
+        { "id": "jext-morality-rights-obligations", "title": "公民权利与义务" },
+        { "id": "jext-morality-state-governance", "title": "国家机构与民主法治" },
+        { "id": "jext-morality-culture-ecology", "title": "文化自信与生态文明" },
+        { "id": "jext-morality-development-innovation", "title": "富强发展与创新驱动" },
+        { "id": "jext-morality-world-future", "title": "世界舞台与中国担当" }
+      ]
+    },
+    {
+      "id": "jext-history",
+      "title": "历史",
+      "officialSubject": "历史",
+      "v1Cluster": null,
+      "positioning": "按时间顺序覆盖中国古代史、中国近现代史、中华人民共和国史和世界史，突出时序定位、史料实证与因果分析等中考历史核心能力。",
+      "zhongkaoRefs": ["中国古代史", "中国近代史", "中国现代史", "世界古代史", "世界近代史", "世界现代史"],
+      "points": [
+        { "id": "jext-history-ancient-1", "title": "史前时期与夏商周" },
+        { "id": "jext-history-ancient-2", "title": "春秋战国与秦汉" },
+        { "id": "jext-history-ancient-3", "title": "三国两晋南北朝与隋唐" },
+        { "id": "jext-history-ancient-4", "title": "宋元明清" },
+        { "id": "jext-history-modern-1", "title": "列强侵略与近代化探索" },
+        { "id": "jext-history-modern-2", "title": "辛亥革命与新民主主义革命" },
+        { "id": "jext-history-modern-3", "title": "抗日战争与解放战争" },
+        { "id": "jext-history-prc-1", "title": "新中国成立与社会主义建设" },
+        { "id": "jext-history-prc-2", "title": "改革开放与中国特色社会主义" },
+        { "id": "jext-history-world-1", "title": "古代亚非欧文明与中古世界" },
+        { "id": "jext-history-world-2", "title": "走向近代、资本主义制度与工业革命" },
+        { "id": "jext-history-world-3", "title": "两次世界大战、冷战与当代世界" }
+      ]
+    },
+    {
+      "id": "jext-geography",
+      "title": "地理",
+      "officialSubject": "地理",
+      "v1Cluster": "junior-earth",
+      "positioning": "覆盖地球与地图、世界地理、中国地理和人地协调发展，训练区域认知、综合思维、地理实践力与读图分析能力。",
+      "zhongkaoRefs": ["地球与地图", "世界地理", "中国地理", "区域差异", "人地协调与地理实践"],
+      "points": [
+        { "id": "jext-geography-earth-map", "title": "地球与地图" },
+        { "id": "jext-geography-land-sea", "title": "陆地和海洋" },
+        { "id": "jext-geography-weather-climate", "title": "天气与气候" },
+        { "id": "jext-geography-world-regions", "title": "世界居民、大洲与地区" },
+        { "id": "jext-geography-china-territory", "title": "中国疆域、人口与民族" },
+        { "id": "jext-geography-china-terrain", "title": "中国地形、地势与气候" },
+        { "id": "jext-geography-china-rivers", "title": "中国河流、湖泊与自然灾害" },
+        { "id": "jext-geography-china-resources", "title": "中国自然资源与经济发展" },
+        { "id": "jext-geography-china-regions", "title": "中国区域差异与区域发展" },
+        { "id": "jext-geography-sustainability", "title": "人地协调与地理实践" }
+      ]
+    },
+    {
+      "id": "jext-physics",
+      "title": "物理",
+      "officialSubject": "物理",
+      "v1Cluster": "junior-physics",
+      "positioning": "覆盖初中物理力学、热学、光学、声学和电学核心内容，重视概念理解、实验探究、图像分析与中考综合计算。",
+      "zhongkaoRefs": ["力学", "声光热", "电学", "电与磁", "实验探究", "综合计算"],
+      "points": [
+        { "id": "jext-physics-motion", "title": "机械运动与参照物" },
+        { "id": "jext-physics-sound", "title": "声现象" },
+        { "id": "jext-physics-thermal", "title": "物态变化与内能" },
+        { "id": "jext-physics-optics", "title": "光现象与透镜" },
+        { "id": "jext-physics-mass-density", "title": "质量与密度" },
+        { "id": "jext-physics-force-motion", "title": "力、运动和力" },
+        { "id": "jext-physics-pressure-buoyancy", "title": "压强与浮力" },
+        { "id": "jext-physics-work-energy", "title": "功、机械能与简单机械" },
+        { "id": "jext-physics-circuits", "title": "电流、电路与电压电阻" },
+        { "id": "jext-physics-ohm-power", "title": "欧姆定律与电功率" },
+        { "id": "jext-physics-electromagnetism", "title": "电与磁、信息与能源" },
+        { "id": "jext-physics-experiments", "title": "物理实验与科学探究" }
+      ]
+    },
+    {
+      "id": "jext-chemistry",
+      "title": "化学",
+      "officialSubject": "化学",
+      "v1Cluster": "junior-chemistry",
+      "positioning": "覆盖初中化学物质构成、化学变化、常见物质、化学计算与实验探究，突出宏观辨识、微观理解、符号表征和证据推理。",
+      "zhongkaoRefs": ["物质构成的奥秘", "物质的化学变化", "身边的化学物质", "化学与社会发展", "化学计算与实验探究"],
+      "points": [
+        { "id": "jext-chemistry-matter-oxygen", "title": "物质的变化、空气与氧气" },
+        { "id": "jext-chemistry-particles-elements", "title": "分子、原子与元素" },
+        { "id": "jext-chemistry-water-solutions", "title": "水与溶液" },
+        { "id": "jext-chemistry-equations-mass", "title": "化学方程式与质量守恒" },
+        { "id": "jext-chemistry-carbon", "title": "碳和碳的氧化物" },
+        { "id": "jext-chemistry-metals", "title": "金属与金属材料" },
+        { "id": "jext-chemistry-acids-bases", "title": "常见的酸和碱" },
+        { "id": "jext-chemistry-salts", "title": "盐、化肥与酸碱盐综合" },
+        { "id": "jext-chemistry-life-materials", "title": "化学与生活、材料与能源" },
+        { "id": "jext-chemistry-experiments", "title": "化学实验、计算与探究" }
+      ]
+    },
+    {
+      "id": "jext-biology",
+      "title": "生物",
+      "officialSubject": "生物学",
+      "v1Cluster": "junior-biology",
+      "positioning": "覆盖细胞、生物体结构层次、绿色植物、人体生理、遗传进化、生态系统与生物技术，突出生命观念、科学思维和探究实践。",
+      "zhongkaoRefs": ["生物体的结构层次", "生物与环境", "植物的生活", "人体生理与健康", "遗传与进化", "生物技术"],
+      "points": [
+        { "id": "jext-biology-cells-levels", "title": "细胞与生物体结构层次" },
+        { "id": "jext-biology-ecosystems", "title": "生物与环境、生态系统" },
+        { "id": "jext-biology-plants", "title": "绿色植物的类群与生活" },
+        { "id": "jext-biology-photosynthesis-respiration", "title": "光合作用与呼吸作用" },
+        { "id": "jext-biology-human-nutrition-respiration", "title": "人体营养、呼吸与循环" },
+        { "id": "jext-biology-human-regulation", "title": "人体排泄、神经与激素调节" },
+        { "id": "jext-biology-reproduction-development", "title": "生殖、发育与青春期" },
+        { "id": "jext-biology-genetics-evolution", "title": "遗传、变异与生物进化" },
+        { "id": "jext-biology-microbes-biotech", "title": "微生物、生物技术与健康生活" },
+        { "id": "jext-biology-biodiversity", "title": "生物多样性、分类与保护" }
+      ]
+    },
+    {
+      "id": "jext-it",
+      "title": "信息科技",
+      "officialSubject": "信息科技",
+      "v1Cluster": "junior-tech",
+      "positioning": "覆盖数据编码、算法与程序、网络与安全、物联网与人工智能，强调计算思维、数字化学习与信息社会责任。",
+      "zhongkaoRefs": ["数据与编码", "算法与程序", "网络与安全", "物联网与人工智能", "信息社会责任"],
+      "points": [
+        { "id": "jext-it-data-encoding", "title": "数据、编码与数字表示" },
+        { "id": "jext-it-algorithm-flowchart", "title": "算法与流程图" },
+        { "id": "jext-it-programming-basics", "title": "变量、数据类型与顺序结构" },
+        { "id": "jext-it-control-structures", "title": "分支、循环与程序调试" },
+        { "id": "jext-it-data-structures", "title": "列表、字符串与模块化" },
+        { "id": "jext-it-network", "title": "互联网、IP 地址与网络协议" },
+        { "id": "jext-it-security", "title": "密码、加密与网络安全" },
+        { "id": "jext-it-intelligent-systems", "title": "物联网、人工智能与信息社会责任" }
+      ]
+    },
+    {
+      "id": "jext-science",
+      "title": "科学",
+      "officialSubject": "科学",
+      "v1Cluster": null,
+      "positioning": "面向初中科学探究与跨学科实践，覆盖问题提出、实验设计、测量误差、数据处理与工程实践，衔接物理、化学、生物和地理学习。",
+      "zhongkaoRefs": ["科学探究", "实验设计与安全", "数据处理与证据推理", "跨学科工程实践"],
+      "points": [
+        { "id": "jext-science-inquiry", "title": "科学探究与问题提出" },
+        { "id": "jext-science-measurement", "title": "测量、误差与实验规范" },
+        { "id": "jext-science-data", "title": "数据处理、图像与证据推理" },
+        { "id": "jext-science-engineering", "title": "跨学科实践与工程设计" }
+      ]
+    },
+    {
+      "id": "jext-pe",
+      "title": "体育与健康",
+      "officialSubject": "体育与健康",
+      "v1Cluster": null,
+      "positioning": "覆盖体能发展、运动技能、损伤预防与健康生活方式，帮助学生理解中考体育项目训练原则和终身体育所需的基础知识。",
+      "zhongkaoRefs": ["体能训练", "运动技能", "运动安全与急救", "健康生活方式"],
+      "points": [
+        { "id": "jext-pe-fitness", "title": "体能发展与运动负荷" },
+        { "id": "jext-pe-track-ball", "title": "田径与球类运动技能" },
+        { "id": "jext-pe-injury-health", "title": "运动损伤预防与急救" },
+        { "id": "jext-pe-healthy-life", "title": "健康生活方式与心理调适" }
+      ]
+    },
+    {
+      "id": "jext-art",
+      "title": "艺术",
+      "officialSubject": "艺术",
+      "v1Cluster": null,
+      "positioning": "融合音乐与美术的核心基础知识、欣赏方法与创意实践，强调审美感知、艺术表现和文化理解。",
+      "zhongkaoRefs": ["音乐基础", "音乐欣赏", "美术造型", "美术鉴赏", "创意实践"],
+      "points": [
+        { "id": "jext-art-music-theory", "title": "音乐基础与识谱" },
+        { "id": "jext-art-music-appreciation", "title": "中外音乐欣赏" },
+        { "id": "jext-art-visual-elements", "title": "美术造型、色彩与构图" },
+        { "id": "jext-art-chinese-art", "title": "中国画、书法与传统工艺" },
+        { "id": "jext-art-world-art", "title": "世界美术与设计鉴赏" },
+        { "id": "jext-art-creativity", "title": "艺术表现与创意实践" }
+      ]
+    },
+    {
+      "id": "jext-labor",
+      "title": "劳动",
+      "officialSubject": "劳动",
+      "v1Cluster": null,
+      "positioning": "覆盖日常生活劳动、生产劳动和服务性劳动，强调劳动安全、规范操作、劳动习惯与职业启蒙。",
+      "zhongkaoRefs": ["日常生活劳动", "生产劳动", "服务性劳动", "劳动安全与职业体验"],
+      "points": [
+        { "id": "jext-labor-daily-cooking", "title": "生活劳动与营养烹饪" },
+        { "id": "jext-labor-home-maintenance", "title": "家居整理与常见工具使用" },
+        { "id": "jext-labor-planting-craft", "title": "种植养护与手工制作" },
+        { "id": "jext-labor-service-career", "title": "服务性劳动与职业体验" }
+      ]
+    },
+    {
+      "id": "jext-practice",
+      "title": "综合实践",
+      "officialSubject": "综合实践活动",
+      "v1Cluster": null,
+      "positioning": "覆盖研究性学习与项目式实践的全过程，训练选题、调研、实施、表达与反思能力，可与其他学科知识综合运用。",
+      "zhongkaoRefs": ["选题与方案", "调研方法", "实施与安全", "成果展示与反思"],
+      "points": [
+        { "id": "jext-practice-topic-design", "title": "选题与方案设计" },
+        { "id": "jext-practice-research-methods", "title": "访谈、问卷与信息搜集" },
+        { "id": "jext-practice-implementation", "title": "实施、安全与团队协作" },
+        { "id": "jext-practice-presentation", "title": "成果表达、展示与反思" }
+      ]
+    }
+  ]
+}

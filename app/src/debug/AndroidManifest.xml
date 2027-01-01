@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 仅 debug 构建：真实语音引擎/Pro 代理的端到端自测入口（release APK 不含此 Activity）。 -->
+    <application>
+        <activity
+            android:name="com.mychen.learnharness.debug.VoiceDebugActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+</manifest>

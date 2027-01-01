@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "junior",
+  "categoryId": "jext-physics",
+  "categoryTitle": "物理",
+  "pointId": "jext-physics-pressure-buoyancy",
+  "topic": "压强与浮力",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-jext-physics-pressure-buoyancy-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "一个重为 $20\\ \\text{N}$、棱长为 $10\\ \\text{cm}$ 的正方体物块，平放在水平桌面中央。物块对桌面的压强为（ ）",
+      "options": [
+        { "id": "A", "text": "$200\\ \\text{Pa}$" },
+        { "id": "B", "text": "$2000\\ \\text{Pa}$" },
+        { "id": "C", "text": "$20\\ \\text{Pa}$" },
+        { "id": "D", "text": "$20000\\ \\text{Pa}$" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。物块静止在水平桌面上，对桌面的压力大小等于其重力，$F=G=20\\ \\text{N}$；受力面积为正方体一个面的面积，$S=(10\\ \\text{cm})^2=(0.1\\ \\text{m})^2=0.01\\ \\text{m}^2$。由 $p=\\frac{F}{S}$ 得 $p=\\frac{20\\ \\text{N}}{0.01\\ \\text{m}^2}=2000\\ \\text{Pa}$。选项 A 误把受力面积当成 $0.1\\ \\text{m}^2$；选项 C 忽略了受力面积，直接把压力数值当作压强；选项 D 是面积单位换算时数量级出错。",
+      "tags": ["压强计算", "固体压强", "受力面积"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-physics-pressure-buoyancy-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "把一个体积为 $200\\ \\text{cm}^3$、密度为 $0.8\\times10^3\\ \\text{kg/m}^3$ 的实心木块（不吸水）轻轻放入足够深的水中，木块静止时受到的浮力为（ ）（水的密度取 $1.0\\times10^3\\ \\text{kg/m}^3$，$g$ 取 $10\\ \\text{N/kg}$）",
+      "options": [
+        { "id": "A", "text": "$1.6\\ \\text{N}$" },
+        { "id": "B", "text": "$2.0\\ \\text{N}$" },
+        { "id": "C", "text": "$0.4\\ \\text{N}$" },
+        { "id": "D", "text": "$16\\ \\text{N}$" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。木块的质量 $m=\\rho V=0.8\\times10^3\\ \\text{kg/m}^3\\times200\\times10^{-6}\\ \\text{m}^3=0.16\\ \\text{kg}$，重力 $G=mg=0.16\\ \\text{kg}\\times10\\ \\text{N/kg}=1.6\\ \\text{N}$。木块的密度小于水的密度，静止时漂浮，由二力平衡得浮力 $F_{\\text{浮}}=G=1.6\\ \\text{N}$。选项 B 用 $F_{\\text{浮}}=\\rho_{\\text{水}}gV=1.0\\times10^3\\ \\text{kg/m}^3\\times10\\ \\text{N/kg}\\times200\\times10^{-6}\\ \\text{m}^3=2.0\\ \\text{N}$，这是木块被完全浸没时的浮力，而木块实际漂浮、只浸入部分体积；选项 C 是把 $2.0\\ \\text{N}$ 与 $1.6\\ \\text{N}$ 相减得到的错误结果；选项 D 是数量级错误。",
+      "tags": ["浮力", "物体浮沉条件", "漂浮"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-physics-pressure-buoyancy-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "一个底面积为 $200\\ \\text{cm}^2$、重为 $4\\ \\text{N}$ 的圆柱形容器（容器壁厚度不计）放在水平桌面上，容器内装有深 $20\\ \\text{cm}$ 的水。将一个体积为 $100\\ \\text{cm}^3$、重为 $0.8\\ \\text{N}$ 的不吸水木块轻轻放入水中，木块漂浮，水未溢出。水的密度取 $1.0\\times10^3\\ \\text{kg/m}^3$，$g$ 取 $10\\ \\text{N/kg}$。\n（1）求放入木块前，水对容器底部的压强和压力；\n（2）求放入木块前，容器对水平桌面的压强；\n（3）求放入木块后，容器对水平桌面的压强。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）$p_1=\\rho_{\\text{水}}gh_1=1.0\\times10^3\\ \\text{kg/m}^3\\times10\\ \\text{N/kg}\\times0.20\\ \\text{m}=2000\\ \\text{Pa}$。\n容器底面积 $S=200\\ \\text{cm}^2=0.02\\ \\text{m}^2$，水对容器底的压力 $F_1=p_1S=2000\\ \\text{Pa}\\times0.02\\ \\text{m}^2=40\\ \\text{N}$。\n（2）水的体积 $V_{\\text{水}}=Sh_1=0.02\\ \\text{m}^2\\times0.20\\ \\text{m}=4\\times10^{-3}\\ \\text{m}^3$，水的重力 $G_{\\text{水}}=\\rho_{\\text{水}}V_{\\text{水}}g=1.0\\times10^3\\ \\text{kg/m}^3\\times4\\times10^{-3}\\ \\text{m}^3\\times10\\ \\text{N/kg}=40\\ \\text{N}$。\n容器对桌面的压力 $F_2=G_{\\text{容}}+G_{\\text{水}}=4\\ \\text{N}+40\\ \\text{N}=44\\ \\text{N}$，压强 $p_2=\\frac{F_2}{S}=\\frac{44\\ \\text{N}}{0.02\\ \\text{m}^2}=2200\\ \\text{Pa}$。\n（3）木块漂浮，$F_{\\text{浮}}=G_{\\text{木}}=0.8\\ \\text{N}$，排开水的体积 $V_{\\text{排}}=\\frac{F_{\\text{浮}}}{\\rho_{\\text{水}}g}=\\frac{0.8\\ \\text{N}}{1.0\\times10^3\\ \\text{kg/m}^3\\times10\\ \\text{N/kg}}=8\\times10^{-5}\\ \\text{m}^3=80\\ \\text{cm}^3$。\n水面上升的高度 $\\Delta h=\\frac{V_{\\text{排}}}{S}=\\frac{80\\ \\text{cm}^3}{200\\ \\text{cm}^2}=0.4\\ \\text{cm}$，放入木块后水深 $h_2=20\\ \\text{cm}+0.4\\ \\text{cm}=20.4\\ \\text{cm}=0.204\\ \\text{m}$。\n此时水对容器底的压力 $F_{\\text{水}}'=\\rho_{\\text{水}}gh_2S=1.0\\times10^3\\ \\text{kg/m}^3\\times10\\ \\text{N/kg}\\times0.204\\ \\text{m}\\times0.02\\ \\text{m}^2=40.8\\ \\text{N}$。\n容器对桌面的压力 $F_3=G_{\\text{容}}+F_{\\text{水}}'=4\\ \\text{N}+40.8\\ \\text{N}=44.8\\ \\text{N}$，压强 $p_3=\\frac{F_3}{S}=\\frac{44.8\\ \\text{N}}{0.02\\ \\text{m}^2}=2240\\ \\text{Pa}$。\n（也可用整体法：桌面受到的压力等于容器重、水重与木块对水向下的作用力之和，即 $4\\ \\text{N}+40\\ \\text{N}+0.8\\ \\text{N}=44.8\\ \\text{N}$，同样得 $2240\\ \\text{Pa}$。）\n评分要点：①正确写出液体压强公式并算出 $2000\\ \\text{Pa}$，得 1 分；正确换算面积并算出水对容器底的压力 $40\\ \\text{N}$，得 1 分。②正确求出水的重力（或说明圆柱形容器中水对容器底的压力等于水的重力）为 $40\\ \\text{N}$，得 1 分；加上容器重 $4\\ \\text{N}$ 并由 $p=F/S$ 算出 $2200\\ \\text{Pa}$，得 1 分。③正确判断木块漂浮、$F_{\\text{浮}}=G_{\\text{木}}=0.8\\ \\text{N}$，得 1 分；求出排开水的体积 $80\\ \\text{cm}^3$ 或水面上升 $0.4\\ \\text{cm}$（或用整体法说明桌面增大的压力为 $0.8\\ \\text{N}$），得 2 分；算出 $2240\\ \\text{Pa}$，得 1 分。其他等价方法同样给分；数值正确但单位错误或漏写单位的酌情扣分。",
+      "explanation": "思路：先分清“水对容器底”的压强、压力与“容器对桌面”的压强、压力。前者先用 $p=\\rho gh$ 求压强，再用 $F=pS$ 求压力；后者用 $p=\\frac{F_{\\text{桌}}}{S}$，其中桌面受到的压力等于容器重、水重以及木块对水向下的作用力之和。放入漂浮木块后，木块对水向下的作用力大小等于木块重力 $0.8\\ \\text{N}$，也可先求水面上升量再求水对容器底的压力。易错点：把水的重力直接当作水对容器底的压力；计算容器对桌面压强时漏掉容器自重；忽略木块对水的压力，导致第（3）问仍得 $2200\\ \\text{Pa}$。",
+      "tags": ["压强与浮力综合", "液体压强", "漂浮", "整体法"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-physics-pressure-buoyancy-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于压强和浮力的应用，下列说法正确的是（多选）（ ）",
+      "options": [
+        { "id": "A", "text": "拦河坝设计成上窄下宽，是因为液体压强随深度的增加而增大" },
+        { "id": "B", "text": "潜水艇通过改变自身重力实现上浮和下沉" },
+        { "id": "C", "text": "同一物体浸没在水中后继续下潜（未触底），它受到的浮力不变" },
+        { "id": "D", "text": "飞机机翼上方空气流速小、压强大，因而获得向上的升力" }
+      ],
+      "answer": ["A", "B", "C"],
+      "reference": "",
+      "explanation": "正确答案：ABC。A 正确：由 $p=\\rho gh$ 可知，液体密度一定时，深度越大压强越大，所以拦河坝下部要做得更宽更厚。B 正确：潜水艇通过水舱充水或排水改变自身重力，当重力小于浮力时上浮，重力大于浮力时下潜，重力等于浮力时悬浮。C 正确：物体浸没后 $V_{\\text{排}}$ 等于物体体积且保持不变，液体密度也不变，由 $F_{\\text{浮}}=\\rho_{\\text{液}}gV_{\\text{排}}$ 可知浮力不变，与浸没深度无关。D 错误：机翼上方空气流速大、压强小，下方空气流速小、压强大，机翼上下表面受到的压力差形成向上的升力；选项把流速与压强的关系说反了。",
+      "tags": ["液体压强", "浮力应用", "流体压强与流速"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-jext-physics-pressure-buoyancy-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "一个底面积为 $100\\ \\text{cm}^2$、重为 $6\\ \\text{N}$ 的圆柱形容器放在水平桌面上，容器内装有深 $10\\ \\text{cm}$ 的水。用细线提着一个重为 $4\\ \\text{N}$、体积为 $200\\ \\text{cm}^3$ 的实心物块，使物块全部浸没在水中且不接触容器底和容器壁，手不与容器接触，水未溢出。水的密度取 $1.0\\times10^3\\ \\text{kg/m}^3$，$g$ 取 $10\\ \\text{N/kg}$，则物块全部浸没后容器对桌面的压强为（ ）",
+      "options": [
+        { "id": "A", "text": "$1600\\ \\text{Pa}$" },
+        { "id": "B", "text": "$2200\\ \\text{Pa}$" },
+        { "id": "C", "text": "$2000\\ \\text{Pa}$" },
+        { "id": "D", "text": "$1800\\ \\text{Pa}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。未放入物块时，容器内水的体积 $V_{\\text{水}}=Sh=100\\ \\text{cm}^2\\times10\\ \\text{cm}=1000\\ \\text{cm}^3=1.0\\times10^{-3}\\ \\text{m}^3$，水的重力 $G_{\\text{水}}=\\rho_{\\text{水}}V_{\\text{水}}g=1.0\\times10^3\\ \\text{kg/m}^3\\times1.0\\times10^{-3}\\ \\text{m}^3\\times10\\ \\text{N/kg}=10\\ \\text{N}$。物块全部浸没时，排开水的体积 $V_{\\text{排}}=V=200\\ \\text{cm}^3=2.0\\times10^{-4}\\ \\text{m}^3$，受到的浮力 $F_{\\text{浮}}=\\rho_{\\text{水}}gV_{\\text{排}}=1.0\\times10^3\\ \\text{kg/m}^3\\times10\\ \\text{N/kg}\\times2.0\\times10^{-4}\\ \\text{m}^3=2\\ \\text{N}$。物块受向下的重力 $4\\ \\text{N}$、向上的浮力 $2\\ \\text{N}$ 和细线的拉力，故细线拉力 $T=4\\ \\text{N}-2\\ \\text{N}=2\\ \\text{N}$，物块对水向下的作用力为 $2\\ \\text{N}$。把容器、水和物块看作一个整体，手对细线的拉力 $2\\ \\text{N}$ 竖直向上属于外力，桌面受到的压力 $F=G_{\\text{容}}+G_{\\text{水}}+G_{\\text{物}}-T=6\\ \\text{N}+10\\ \\text{N}+4\\ \\text{N}-2\\ \\text{N}=18\\ \\text{N}$（也可由容器重、水重和物块对水的压力求和：$6\\ \\text{N}+10\\ \\text{N}+2\\ \\text{N}=18\\ \\text{N}$）。容器对桌面的压强 $p=\\frac{F}{S}=\\frac{18\\ \\text{N}}{0.01\\ \\text{m}^2}=1800\\ \\text{Pa}$。选项 A 忽略了物块的影响；选项 B 在 $16\\ \\text{N}$ 的基础上把物块重力 $4\\ \\text{N}$ 和浮力 $2\\ \\text{N}$ 都计入桌面压力，共 $22\\ \\text{N}$；选项 C 在 $16\\ \\text{N}$ 的基础上把物块重力 $4\\ \\text{N}$ 全部计入，共 $20\\ \\text{N}$。",
+      "tags": ["压强与浮力综合", "受力分析", "容器对桌面压强", "整体法"],
+      "source": "原创"
+    }
+  ]
+}

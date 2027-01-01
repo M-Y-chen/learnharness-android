@@ -1,0 +1,2096 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-soft-backend-b",
+  "title": "后端开发工程师（Python）岗位笔试模拟卷（B卷）",
+  "jobId": "job-soft-backend",
+  "jobTitle": "后端开发工程师（Python）",
+  "familyId": "fam-software",
+  "familyTitle": "互联网与软件",
+  "directionId": "soft",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "将下列句子组成一段语意连贯的文字，排序最恰当的一项是（　）。\n①一旦发现异常，员工要拍照并上传系统，同时通知班组长。\n②这套流程让隐患从发现到处置都有据可查。\n③巡检前，员工先领取当天的检查清单。\n④随后，他按清单逐项检查设备运行状况。\n⑤检查完成后，他还要在系统中确认本次巡检记录。",
+      "options": [
+        {
+          "id": "A",
+          "text": "③④①⑤②"
+        },
+        {
+          "id": "B",
+          "text": "③①④⑤②"
+        },
+        {
+          "id": "C",
+          "text": "④③①⑤②"
+        },
+        {
+          "id": "D",
+          "text": "③④⑤①②"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。③以“巡检前”领清单开头，④用“随后”承接“按清单逐项检查”，①“一旦发现异常”发生在检查过程中，⑤“检查完成后”承接检查结束并作记录确认，②“这套流程”总括说明意义，放在末尾。B 项把“发现异常”放在“按清单检查”之前，时序不合；C 项开头“按清单检查”缺少领清单的前提；D 项把“检查完成后确认记录”放在“发现异常”之前，逻辑顺序不当。",
+      "tags": [
+        "语句排序",
+        "时间顺序",
+        "指代词"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-05",
+      "topic": "语句排序与语句衔接",
+      "prompt": "填入下面语段横线处最恰当的一项是（　）。\n在不少企业，新员工入职后最缺的往往不是培训课程，而是对“工作全貌”的了解。他们能记住自己的岗位职责，却不太清楚自己的产出会被谁使用、自己的失误会给哪个环节带来返工。在这样的状态下，即使流程文件写得再清楚，员工也容易把工作当成一堆等待完成的任务。______。因此，有的企业会让新员工在入职前几个月轮流到上下游岗位跟班，哪怕时间不长，也能帮助他们建立对整体流程的感知。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因此，流程文件越详细，员工的工作效率就越高"
+        },
+        {
+          "id": "B",
+          "text": "这说明，新员工培训应以岗位技能操作为核心"
+        },
+        {
+          "id": "C",
+          "text": "可见，新员工能否记住岗位职责并不重要"
+        },
+        {
+          "id": "D",
+          "text": "而理解了工作在整体流程中的位置，员工才更可能主动为上下游着想"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。空格前说员工不清楚自己的产出被谁使用、失误会影响哪个环节，空格后说企业安排新员工到上下游岗位跟班以建立对整体流程的感知，D 项“理解了工作在整体流程中的位置”正好承接前后，并引出“为上下游着想”。A 项与文段“流程文件写得再清楚也容易把工作当成任务”的语意相悖；B 项“以岗位技能操作为核心”与后文“到上下游岗位跟班”不对应；C 项“并不重要”过于绝对，也不符合文意。",
+      "tags": [
+        "语句衔接",
+        "上下文照应",
+        "话题一致"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-lang-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "某部门要告知全体员工下周五下午进行消防演练，要求各岗位提前安排好工作并按时参加。下列文种中最适合使用的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "请示"
+        },
+        {
+          "id": "B",
+          "text": "报告"
+        },
+        {
+          "id": "C",
+          "text": "通知"
+        },
+        {
+          "id": "D",
+          "text": "会议纪要"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。通知适用于发布、传达要求下级机关或有关单位、人员执行或周知的事项；告知全体员工演练安排并提出参加要求，应使用通知。A 项“请示”用于向上级请求指示或批准；B 项“报告”用于向上级汇报工作、反映情况；D 项“会议纪要”用于记载会议主要情况和议定事项，均不符合此处“告知并布置事项”的用途。",
+      "tags": [
+        "应用文",
+        "文种",
+        "通知"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-lang-06",
+      "topic": "应用文与职场表达",
+      "prompt": "小刘需要请同部门的小陈在当天下午下班前帮忙核对一份销售报表中的 20 个门店数据。下列沟通内容中，表达最清晰、最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "“在吗？有个表你帮我看一下。”"
+        },
+        {
+          "id": "B",
+          "text": "“小陈你好，我这边有一份销售报表，需要你帮忙核对 20 个门店的数据，今天下班前能给我反馈吗？表格和核对要点我已经整理好了，方便的话我现在发给你，有不清楚的地方随时沟通。”"
+        },
+        {
+          "id": "C",
+          "text": "“这份表很急，你赶紧帮我核对一下，具体哪里有问题你自己看。”"
+        },
+        {
+          "id": "D",
+          "text": "“麻烦你帮我看一下报表，谢谢。”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项交代了沟通对象、任务内容（核对 20 个门店数据）、完成时限（当天下午下班前）、所需资料和反馈方式，语气礼貌且便于对方执行。A、D 两项没有说明核对范围、标准和时限，对方难以判断要做什么、何时完成；C 项语气生硬，且“具体哪里有问题你自己看”没有给出核对要点，容易造成理解偏差和返工。",
+      "tags": [
+        "职场表达",
+        "沟通",
+        "任务布置"
+      ],
+      "source": "原创",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "某门店 3 月营业额为 48.6 万元，4 月营业额比 3 月增长 12.5%。4 月营业额约为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "53.5"
+        },
+        {
+          "id": "B",
+          "text": "54.7"
+        },
+        {
+          "id": "C",
+          "text": "55.8"
+        },
+        {
+          "id": "D",
+          "text": "57.2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。12.5% = 1/8，4 月营业额 = 48.6 × (1 + 1/8) = 48.6 + 6.075 = 54.675 ≈ 54.7（万元）。A 项 53.5 接近把 12.5% 误当作 10% 的结果（48.6 × 1.1 = 53.46）；C 项 55.8、D 项 57.2 均高于正确值，相当于把增长率误算为约 14.8% 和 17.7%，不符合题意。",
+      "tags": [
+        "百分数",
+        "估算",
+        "拆分"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "订单列表接口约定每页返回 50 条订单，页码从 1 开始，按订单创建时间倒序排列。某筛选条件下共有 1268 条订单，前端请求最后一页时，该页返回的订单条数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 条"
+        },
+        {
+          "id": "B",
+          "text": "26 条"
+        },
+        {
+          "id": "C",
+          "text": "18 条"
+        },
+        {
+          "id": "D",
+          "text": "68 条"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。1268 ÷ 50 = 25 余 18，因此共 26 页，前 25 页每页 50 条共 1250 条，最后一页返回 1268 - 1250 = 18 条。B 的 26 是总页数，不是最后一页的记录数；A 只适用于能被 50 整除的情况；D 的 68 来自错误的减法，均不正确。",
+      "tags": [
+        "后端开发",
+        "分页",
+        "接口计算"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "某系统创建订单时，需要在同一个数据库事务中先写订单主表，再写订单明细表。某次请求中订单主表写入成功，写明细表时发生数据库异常。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "记录明细异常后继续提交订单主表，保证主表数据不丢"
+        },
+        {
+          "id": "B",
+          "text": "忽略异常，向前端返回创建成功，由运维稍后处理"
+        },
+        {
+          "id": "C",
+          "text": "直接清空订单主表和明细表后重启数据库"
+        },
+        {
+          "id": "D",
+          "text": "回滚整个事务，记录错误日志，向前端返回创建失败并提示可重试，避免产生不完整的订单数据"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。订单主表与明细表属于同一业务操作，应保证原子性：明细写入失败时回滚整个事务，记录日志并明确告知调用方失败，避免出现“有订单无明细”的脏数据。A 只提交主表会破坏数据一致性；B 把失败包装成成功，掩盖问题；C 清空全表属于破坏性操作，会误删其他正常订单。",
+      "tags": [
+        "后端开发",
+        "数据库事务",
+        "异常处理",
+        "数据一致性"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "某订单查询接口按用户编号查询历史订单，数据量约 200 万行。监控显示该接口平均响应时间约 3 秒，排查发现 `orders` 表的 `user_id` 列没有索引，数据库执行时进行了全表扫描。下列改进措施最直接有效的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在 `orders(user_id)` 上建立索引，并用查询执行计划确认查询能够命中索引"
+        },
+        {
+          "id": "B",
+          "text": "把查询中的字段列表全部改成 `*`，减少 SQL 文本长度"
+        },
+        {
+          "id": "C",
+          "text": "只把前端请求超时时间从 5 秒调到 30 秒"
+        },
+        {
+          "id": "D",
+          "text": "把数据库服务器的时间与时区调整为一致"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。全表扫描是慢查询的直接原因，在 `user_id` 上建立索引并查看执行计划确认命中，能显著减少扫描的数据量。B 改成 `SELECT *` 反而会读取更多列，对性能无益；C 延长超时只是掩盖慢的问题，用户仍要等待，还可能拖垮服务；D 时区调整与查询性能无关。",
+      "tags": [
+        "后端开发",
+        "慢查询",
+        "索引",
+        "执行计划"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "用户完成支付后，客户端因网络抖动对同一订单重复调用两次“支付成功确认”接口。为避免重复扣款或重复入账，下列措施最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只在前端点击后禁用按钮，后端不需要额外处理"
+        },
+        {
+          "id": "B",
+          "text": "服务端以订单号作为幂等键，结合唯一约束或加锁保证同一订单只处理一次，重复请求直接返回已处理的结果"
+        },
+        {
+          "id": "C",
+          "text": "把接口超时时间调得很长，等待客户端不再重试"
+        },
+        {
+          "id": "D",
+          "text": "每次重复请求都重新扣款，事后再由人工核对退款"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。重复请求可能来自网络重试或被绕过的客户端，必须在服务端用订单号做幂等控制，借助唯一约束、状态判断或加锁确保同一订单只处理一次，重复请求返回已处理结果。A 前端禁用按钮挡不住网络重试和直接调用；C 延长超时不能防止重复提交；D 重复扣款再人工退款会造成资金风险，显然不可取。",
+      "tags": [
+        "后端开发",
+        "幂等",
+        "支付",
+        "并发控制"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "后端接口向运营后台返回订单创建时间 `2026-12-31T16:30:00Z`（末尾 `Z` 表示 UTC 时间）。前端如果直接截取字符串显示为“12-31 16:30”，会导致业务人员看到的时间比实际北京时间早 8 小时。按北京时间（东八区）换算，该订单的正确创建时间应为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2026-12-31 08:30"
+        },
+        {
+          "id": "B",
+          "text": "2026-12-31 16:30"
+        },
+        {
+          "id": "C",
+          "text": "2027-01-01 00:30"
+        },
+        {
+          "id": "D",
+          "text": "2027-01-01 08:30"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。UTC 时间加 8 小时得到北京时间：2026-12-31 16:30 加 8 小时为 2027-01-01 00:30，跨过了一天。A 是减去 8 小时，方向错误；B 未做时区换算，正是题面前端错误显示的结果；D 多加了一个 8 小时，也不正确。",
+      "tags": [
+        "后端开发",
+        "时区",
+        "接口联调",
+        "时间换算"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "某晚发布新版本后，监控显示下单接口错误率由 0.2% 升到 32%，日志中出现大量数据库连接超时。作为值班后端开发，下列处置顺序最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先花几个小时定位代码根因，确认根因后再决定是否处理线上故障"
+        },
+        {
+          "id": "B",
+          "text": "立即登录数据库服务器，手工修改配置并重启全部数据库实例"
+        },
+        {
+          "id": "C",
+          "text": "先关闭告警并继续观察，避免误报影响值班记录"
+        },
+        {
+          "id": "D",
+          "text": "先按预案回滚新版本或摘除异常实例，尽快恢复业务并保留日志等现场，再排查连接泄漏等根因"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。线上故障应先止损恢复业务，再定位根因：回滚可疑发布、摘除异常实例，同时保留日志和现场供分析。A 拖延处置会扩大影响；B 未经评估手工改配置、重启全部数据库实例风险很高，可能造成更大故障；C 关闭告警是掩盖问题，不可取。",
+      "tags": [
+        "后端开发",
+        "线上故障",
+        "回滚",
+        "应急处理"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-03",
+      "topic": "顺序、分支与循环结构",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`x = 10`\n`while x > 0:`\n`    x -= 3`\n`print(x)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`-2`"
+        },
+        {
+          "id": "B",
+          "text": "`1`"
+        },
+        {
+          "id": "C",
+          "text": "`0`"
+        },
+        {
+          "id": "D",
+          "text": "`-1`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`while` 每轮先判断条件再执行循环体：x 依次变为 7、4、1、-2。当 x 为 1 时仍满足 `1 > 0`，会再执行一次 `x -= 3` 得到 -2；此时 `-2 > 0` 不成立，循环结束，所以输出 -2。B 是第三轮结束时的值，此时条件仍为真，不能停止；C、D 对循环结束时机判断错误，每轮减 3 不会恰好停在 0 或 -1。",
+      "tags": [
+        "Python",
+        "while循环",
+        "条件判断"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "销售表 sales 中有如下 5 条记录（部门, 金额）：（技术部, 100）、（技术部, 200）、（市场部, 150）、（市场部, 50）、（市场部, 300）。执行 `SELECT dept, SUM(amount) FROM sales GROUP BY dept;` 后，查询结果中（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "有 2 行，分别为技术部 300、市场部 500。"
+        },
+        {
+          "id": "B",
+          "text": "有 5 行，每行显示一条原始记录的金额。"
+        },
+        {
+          "id": "C",
+          "text": "有 2 行，分别为技术部 300、市场部 300。"
+        },
+        {
+          "id": "D",
+          "text": "有 1 行，技术部与市场部合计为 800。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`GROUP BY dept` 把部门相同的记录分成一组，`SUM(amount)` 对每组的金额求和，因此结果每个部门一行：技术部 100+200=300，市场部 150+50+300=500，共 2 行。B 错误：使用聚合函数并按部门分组后，每组只返回一行汇总结果，不会逐条显示原始记录。C 错误：市场部应把三笔金额全部相加，漏加导致结果错误。D 错误：`GROUP BY dept` 会按部门分别汇总，不会把所有部门合并成一行。",
+      "tags": [
+        "SQL",
+        "GROUP BY",
+        "SUM",
+        "聚合"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某容器设置 `display: flex; justify-content: space-between;`，内部有 3 个宽度合计小于容器宽度的子项。关于排列效果，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 个子项排在主轴上，第一项靠容器起始端、最后一项靠结束端，相邻子项之间平均分配剩余空间。"
+        },
+        {
+          "id": "B",
+          "text": "3 个子项均匀分布，每个子项左右两侧的间隔都相等。"
+        },
+        {
+          "id": "C",
+          "text": "3 个子项靠容器起始端依次排列，剩余空间留在末尾。"
+        },
+        {
+          "id": "D",
+          "text": "3 个子项作为一个整体在主轴方向居中，彼此紧挨。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`justify-content: space-between` 会让第一个子项贴近主轴起始端、最后一个子项贴近结束端，剩余空间平均分配给相邻子项之间的间隙。B 描述的是 `space-around`（每个子项两侧间隔相等，两端间隔为中间的一半）；C 描述的是 `flex-start`；D 描述的是 `center`。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "justify-content",
+        "主轴对齐"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`t = (1, 2, 3)`\n`t2 = t + (4,)`\n`print(len(t2), t2[-1])`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`3 3`"
+        },
+        {
+          "id": "B",
+          "text": "`3 4`"
+        },
+        {
+          "id": "C",
+          "text": "`4 4`"
+        },
+        {
+          "id": "D",
+          "text": "`4 3`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`t + (4,)` 把元组 `t` 与只含一个元素 4 的元组拼接，得到新元组 `(1, 2, 3, 4)`，原元组 `t` 不变；`len(t2)` 为 4，`t2[-1]` 取最后一个元素得 4。A 误以为拼接结果仍为原元组的长度且末元素不变；B 只算出末元素为 4，却把长度仍当作 3；D 误把末元素取成了 3。",
+      "tags": [
+        "Python",
+        "元组",
+        "拼接",
+        "len"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-04",
+      "topic": "多表连接与子查询",
+      "prompt": "部门表 dept(dept_id, dept_name) 有 3 条记录：技术部（dept_id=1）、市场部（dept_id=2）、行政部（dept_id=3），部门名称互不相同。员工表 emp(emp_id, emp_name, dept_id) 有 3 条记录：小张（dept_id=1）、小李（dept_id=1）、小王（dept_id=2）。执行 `SELECT d.dept_name, COUNT(e.emp_id) AS cnt FROM dept d LEFT JOIN emp e ON d.dept_id = e.dept_id GROUP BY d.dept_name;` 后，查询结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "技术部 2、市场部 1（共 2 行）"
+        },
+        {
+          "id": "B",
+          "text": "技术部 2、市场部 1、行政部 NULL（共 3 行）"
+        },
+        {
+          "id": "C",
+          "text": "技术部 2、市场部 1、行政部 0（共 3 行）"
+        },
+        {
+          "id": "D",
+          "text": "技术部 2、市场部 1、行政部 1（共 3 行）"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`dept` 是左表，`LEFT JOIN` 会保留左表全部 3 个部门；技术部匹配到小张、小李 2 名员工，`COUNT(e.emp_id)` 得 2；市场部匹配到小王，得 1；行政部没有匹配员工，连接后 `e.emp_id` 为 NULL，`COUNT(e.emp_id)` 忽略 NULL，结果为 0。因此结果共 3 行。A 错误：漏掉了没有匹配员工的行政部，相当于内连接的结果；B 错误：`COUNT` 对没有非空值的组返回 0，而不是 NULL；D 错误：行政部没有匹配员工，只有 `COUNT(*)` 才会把左连接产生的那一行计为 1。",
+      "tags": [
+        "SQL",
+        "LEFT JOIN",
+        "COUNT",
+        "GROUP BY"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "prompt": "页面中有 `<p id=\"out\"></p>`，执行下列 JavaScript 代码后，页面上该段落显示的内容是（　）。\n`const nums = [1, 2, 3, 4];`\n`let sum = 0;`\n`for (const n of nums) {`\n`  if (n % 2 === 0) {`\n`    sum += n;`\n`  }`\n`}`\n`document.getElementById('out').textContent = sum;`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`4`"
+        },
+        {
+          "id": "B",
+          "text": "`10`"
+        },
+        {
+          "id": "C",
+          "text": "`6`"
+        },
+        {
+          "id": "D",
+          "text": "`2`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。循环遍历 `nums` 中的 1、2、3、4，`n % 2 === 0` 只对偶数成立，因此 `sum` 依次加上 2 和 4：0+2=2、2+4=6，循环结束后 `sum` 为 6；`textContent = sum` 把段落内容设为 6。A 只统计了最后一个偶数 4；B 把全部数字相加得到 10；D 只统计了第一个偶数 2。",
+      "tags": [
+        "JavaScript",
+        "循环",
+        "DOM",
+        "textContent"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-05",
+      "topic": "函数与模块",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`def calc(a, b=2):`\n`    return a * b + 1`\n`print(calc(3), calc(3, 4))`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`9 13`"
+        },
+        {
+          "id": "B",
+          "text": "`7 12`"
+        },
+        {
+          "id": "C",
+          "text": "`6 12`"
+        },
+        {
+          "id": "D",
+          "text": "`7 13`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`b=2` 是默认参数，调用 `calc(3)` 时没有传入 `b`，使用默认值 2，返回 3×2+1=7；调用 `calc(3, 4)` 时把 4 传给 `b`，返回 3×4+1=13，所以输出 `7 13`。A 误把第一次计算当成 `a * (b + 1)`，得到 9；B 漏掉了第二次计算中的“+1”，得到 12；C 两次都漏掉了“+1”，得到 `6 12`。",
+      "tags": [
+        "Python",
+        "函数",
+        "默认参数",
+        "return"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-05",
+      "topic": "数据增删改与事务",
+      "prompt": "账户表中 A 账户余额为 500 元、B 账户余额为 300 元。某事务执行转账：先从 A 账户转出 100 元到 B 账户，即先执行 `UPDATE accounts SET balance = balance - 100 WHERE id = 'A';`，再执行 `UPDATE accounts SET balance = balance + 100 WHERE id = 'B';`。在第一条语句执行成功、第二条语句执行前，数据库发生故障导致该事务回滚。此时（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "A 账户余额为 400 元，B 账户余额为 300 元，因为第一条语句已经执行成功。"
+        },
+        {
+          "id": "B",
+          "text": "A 账户余额为 500 元，B 账户余额为 400 元。"
+        },
+        {
+          "id": "C",
+          "text": "A 账户余额为 400 元，B 账户余额为 400 元。"
+        },
+        {
+          "id": "D",
+          "text": "A 账户余额为 500 元，B 账户余额为 300 元，整个事务的修改都被撤销。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。事务具有原子性，事务中尚未提交的修改在回滚时会被全部撤销。故障发生在事务提交前，第一条语句对 A 账户的扣减也被回滚，A、B 两个账户都恢复到事务开始前的 500 元和 300 元。A 错误：只看第一条语句已执行，忽略了回滚会撤销未提交的修改；B 错误：第二条语句尚未执行，B 不会被加款；C 错误：两条修改都不会保留。",
+      "tags": [
+        "SQL",
+        "事务",
+        "回滚",
+        "原子性"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-05",
+      "topic": "事件、表单与交互",
+      "prompt": "页面中有如下表单和脚本：\n`<form id=\"signup\">`\n`  <input id=\"email\" type=\"text\">`\n`  <button type=\"submit\">提交</button>`\n`</form>`\n`document.getElementById('signup').addEventListener('submit', function (e) {`\n`  const email = document.getElementById('email').value;`\n`  if (email.indexOf('@') === -1) {`\n`    e.preventDefault();`\n`    alert('邮箱格式不正确');`\n`  }`\n`});`\n用户在输入框中输入 `test` 后点击“提交”按钮。下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "表单会正常提交，不会弹出提示。"
+        },
+        {
+          "id": "B",
+          "text": "表单会正常提交，同时弹出“邮箱格式不正确”的提示。"
+        },
+        {
+          "id": "C",
+          "text": "不会弹出提示，表单也不会提交。"
+        },
+        {
+          "id": "D",
+          "text": "弹出“邮箱格式不正确”的提示，且表单提交被阻止。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。点击 `type=\"submit\"` 的按钮会触发表单的 `submit` 事件；脚本读取到输入值为 `test`，其中不含 `@`，`email.indexOf('@') === -1` 成立，于是执行 `e.preventDefault()` 阻止默认提交行为，并弹出“邮箱格式不正确”提示，因此 D 正确。A、C 错误：提示会弹出；B 错误：`preventDefault()` 已经阻止了表单提交。",
+      "tags": [
+        "JavaScript",
+        "表单",
+        "submit",
+        "preventDefault"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-06",
+      "topic": "面向对象基础与异常处理",
+      "prompt": "执行下列 Python 代码后，输出结果是（　）。\n`class Counter:`\n`    total = 0`\n`    def __init__(self):`\n`        self.count = 0`\n`    def add(self, n=1):`\n`        self.count += n`\n`        Counter.total += n`\n`c = Counter()`\n`c.add()`\n`c.add(3)`\n`print(c.count, Counter.total)`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`1 4`"
+        },
+        {
+          "id": "B",
+          "text": "`4 4`"
+        },
+        {
+          "id": "C",
+          "text": "`4 0`"
+        },
+        {
+          "id": "D",
+          "text": "`4 3`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`c = Counter()` 时 `__init__` 把实例属性 `count` 初始化为 0；`c.add()` 使用默认参数 `n=1`，实例属性 `count` 变为 1，类属性 `Counter.total` 也变为 1；`c.add(3)` 使 `count` 变为 4，`total` 变为 4，所以输出 `4 4`。A 误把 `self.count += n` 当成每次都重新赋值为 1；C 误以为类属性 `total` 不会被修改；D 漏算了 `c.add()` 对 `Counter.total` 的贡献。",
+      "tags": [
+        "Python",
+        "类",
+        "实例属性",
+        "类属性",
+        "方法"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-06",
+      "topic": "索引、视图与数据库设计基础",
+      "prompt": "某公司有一张员工表 employees(emp_id, name, dept_id, dept_name, dept_manager)，其中同一部门的 dept_name、dept_manager 在每条员工记录中重复保存。该表存在的主要问题是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "没有主键，因此无法向表中插入数据。"
+        },
+        {
+          "id": "B",
+          "text": "存在数据冗余，修改部门信息时可能需要更新多行，容易产生数据不一致。"
+        },
+        {
+          "id": "C",
+          "text": "一张表不能同时保存员工信息和部门信息，否则无法执行查询。"
+        },
+        {
+          "id": "D",
+          "text": "dept_manager 字段必须删除，否则表无法存储数据。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。同一部门的名称和负责人被重复保存了多份，属于数据冗余；当部门负责人变更时，需要修改该部门的所有员工记录，漏改就会造成同一部门信息不一致，这类问题称为更新异常。A 错误：是否缺少主键与能否插入数据无必然关系，本题主要问题是冗余；C 错误：一张表可以保存多类信息，只是把部门信息重复保存不符合良好的设计原则；D 错误：负责人信息并非必须删除，合理做法是把部门信息拆到单独的部门表中，通过 dept_id 关联。",
+      "tags": [
+        "数据库",
+        "数据冗余",
+        "表结构设计",
+        "规范化"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-06",
+      "topic": "浏览器调试与前端工程基础",
+      "prompt": "某项目把多个 JavaScript 模块拆分到不同文件中开发，上线前使用打包工具合并、压缩代码，并为静态资源文件名加上内容哈希。下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将代码拆分为多个模块只会减少代码总量，对可维护性没有帮助。"
+        },
+        {
+          "id": "B",
+          "text": "打包压缩可以减少请求次数和传输体积；为静态资源文件名加内容哈希，内容变化后文件名随之变化，可避免浏览器继续使用旧缓存。"
+        },
+        {
+          "id": "C",
+          "text": "给文件名加哈希是为了对源码加密，使浏览器无法读取。"
+        },
+        {
+          "id": "D",
+          "text": "前端项目只要在开发人员电脑上能双击打开 HTML 文件即可，不需要考虑资源路径和部署目录。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。合并压缩可以把多个文件减少为少量请求、缩小传输体积；文件名中的内容哈希由文件内容计算得出，内容更新后哈希变化，浏览器会把它当作新资源重新请求，从而避免旧缓存造成页面异常。A 错误：模块拆分便于分工、复用和维护，其价值不仅是代码量。C 错误：内容哈希用于缓存控制（也可作为完整性校验的一部分），不是加密，浏览器仍可直接读取。D 错误：上线后的页面要部署到服务器，资源路径、目录结构和缓存策略都会影响资源能否正确加载，不能只在本地双击测试。",
+      "tags": [
+        "前端工程",
+        "打包",
+        "压缩",
+        "内容哈希",
+        "缓存"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "后端团队使用 Git 协作开发并执行代码评审，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为了快速解决冲突，可以直接在 `main` 分支执行强制推送覆盖远程提交"
+        },
+        {
+          "id": "B",
+          "text": "开发功能应基于最新主分支拉出独立分支，提交前同步主分支变更并在本地解决冲突"
+        },
+        {
+          "id": "C",
+          "text": "提交前应自查代码并通过相关测试，提交说明写清改动目的和影响范围"
+        },
+        {
+          "id": "D",
+          "text": "合并前应经过同伴代码评审；涉及数据库结构变更的脚本须经评审并准备回滚方案"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。B 正确：基于最新主分支开发并及时同步，可减少冲突和集成风险；C 正确：提交前自测并写清提交说明，是基本的协作规范；D 正确：代码评审和数据库变更的回滚预案能降低合并与上线风险。A 错误：在 `main` 上强制推送会覆盖他人提交、破坏共享历史，是严重违规操作。",
+      "tags": [
+        "后端开发",
+        "Git协作",
+        "代码评审",
+        "发布"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "关于前后端接口联调与接口安全，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "接口文档应约定请求方法、路径、参数、返回字段、错误码和示例，并与后端实现保持一致"
+        },
+        {
+          "id": "B",
+          "text": "为便于外部测试人员联调，可以把生产数据库的账号和密码直接发给对方"
+        },
+        {
+          "id": "C",
+          "text": "用户列表接口可以把密码明文和完整身份证号一并返回，前端页面不展示即可"
+        },
+        {
+          "id": "D",
+          "text": "涉及用户敏感信息的接口应按最小必要原则返回字段，并在日志中对敏感信息脱敏"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 正确：接口文档写清方法、路径、参数、返回字段、错误码和示例并保持与实现一致，是联调顺利的基础。D 正确：敏感信息按最小必要返回并脱敏记录，能降低泄露风险。B 错误：把生产数据库账号密码发给外部人员属于严重凭据外泄；C 错误：前端“不展示”不等于数据安全，敏感字段一旦下发到浏览器就存在被截获的风险。",
+      "tags": [
+        "后端开发",
+        "接口联调",
+        "接口安全",
+        "最小必要"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "关于后端接口性能优化中的缓存使用，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为提升性能，可以把订单数据缓存后永久不设置过期时间，数据库更新时也不必处理缓存"
+        },
+        {
+          "id": "B",
+          "text": "库存、账户余额等数据实时性要求高，可以长时间缓存，等用户投诉再改"
+        },
+        {
+          "id": "C",
+          "text": "商品详情等读多写少的数据可设置合理过期时间以减轻数据库压力，并设计好缓存更新或失效策略"
+        },
+        {
+          "id": "D",
+          "text": "使用缓存前应确认数据一致性要求，对库存、余额等强一致场景要谨慎缓存，并与数据库更新做好配合"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 正确：读多写少的数据适合缓存，但应设置合理过期时间并处理好更新、失效，避免长期脏数据。D 正确：库存、余额等强一致数据不能盲目缓存，必须先评估一致性要求。A 错误：永久缓存且不处理更新会导致数据长期过期失真；B 错误：对实时性要求高的数据长时间缓存会造成超卖、余额错误等严重业务问题。",
+      "tags": [
+        "后端开发",
+        "缓存",
+        "性能优化",
+        "数据一致性"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "关于关系模型的基本概念与完整性约束，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关系模型要求每个属性都是不可再分的原子值，表中不允许出现嵌套表。"
+        },
+        {
+          "id": "B",
+          "text": "在未设置非空约束的情况下，外键的值可以为空，也可以取被参照表中已存在的主键值。"
+        },
+        {
+          "id": "C",
+          "text": "在关系模型中，同一个关系允许出现两行所有属性值都完全相同的元组，因为关系可以包含重复记录。"
+        },
+        {
+          "id": "D",
+          "text": "一张表的主键只能由单个字段组成，不能由多个字段组合而成。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 正确：关系模型要求属性具有原子性，每个分量不可再分，表中不能出现嵌套表，这是规范化的基本要求。B 正确：参照完整性允许外键为空（在未设置非空约束时），或取被参照表中已存在的主键值，不能引用不存在的主键。C 错误：关系是元组的集合，元组不能重复，同一关系中不允许出现两行所有属性值完全相同的记录。D 错误：主键可以由多个字段组合而成，即复合主键；例如选课表的（学号, 课程号）就是复合主键。",
+      "tags": [
+        "数据库",
+        "关系模型",
+        "完整性约束",
+        "主键",
+        "外键"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-02",
+      "topic": "运算符与表达式",
+      "prompt": "关于 Python 运算符的运算规则与优先级，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`15 // 4` 的结果是 `3`，`15 % 4` 的结果是 `3`。"
+        },
+        {
+          "id": "B",
+          "text": "表达式 `2 ** 3 ** 2` 的结果是 `64`。"
+        },
+        {
+          "id": "C",
+          "text": "表达式 `3 == 3.0` 的结果是 `True`，表达式 `'3' == 3` 的结果是 `False`。"
+        },
+        {
+          "id": "D",
+          "text": "逻辑运算符 `and` 的优先级高于 `or`，因此 `True or False and False` 的结果是 `True`。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：15 除以 4 商为 3、余数为 3，`//` 得 3，`%` 得 3。B 错误：幂运算 `**` 是右结合的，`2 ** 3 ** 2` 等价于 `2 ** (3 ** 2)`，即 `2 ** 9`，结果为 512，而不是按 `(2 ** 3) ** 2` 算出的 64。C 正确：`==` 比较数值是否相等，整数 3 与浮点数 3.0 的值相等，结果为 `True`；整数与字符串类型不同，`'3' == 3` 为 `False`。D 正确：`and` 的优先级高于 `or`，先算 `False and False` 得 `False`，再算 `True or False` 得 `True`。",
+      "tags": [
+        "Python",
+        "运算符",
+        "优先级",
+        "比较运算"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "prompt": "关于 CSS 选择器与盒模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "块级元素设置固定宽度后，`margin: 0 auto;` 可使其在父容器中水平居中（父容器内容宽度大于该元素总宽度时）。"
+        },
+        {
+          "id": "B",
+          "text": "为元素设置 `padding` 会增加内容区与边框之间的距离，但不会影响该元素在页面中占据的总尺寸。"
+        },
+        {
+          "id": "C",
+          "text": "`box-sizing: border-box;` 时，设置的 `width` 包含内容区、内边距和边框的宽度，但不包含外边距。"
+        },
+        {
+          "id": "D",
+          "text": "选择器 `#header .nav a` 表示选择 id 为 `header` 的元素内部 class 为 `nav` 的元素中的所有 `<a>` 元素。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：块级元素有固定宽度时，左右 `margin` 设为 `auto` 会把剩余空间平均分到两侧，使元素水平居中。C 正确：`border-box` 下 `width` 包含内容、内边距和边框，外边距始终在 `width` 之外。D 正确：`#header` 是 id 选择器，`.nav` 是类选择器，`a` 是元素选择器，空格表示后代关系。B 错误：`padding` 会把边框向外推开，通常会增大元素占据的尺寸；即使在 `border-box` 下总宽度固定，内容区也会因 `padding` 增大而缩小，因此不能说“不会影响总尺寸”。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "盒模型",
+        "margin",
+        "padding"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-03",
+      "topic": "聚合、分组与排序",
+      "prompt": "关于 SQL 聚合函数、`GROUP BY` 与 `ORDER BY`，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`WHERE` 子句可以直接对聚合函数的结果进行筛选，例如 `WHERE COUNT(*) > 3`。"
+        },
+        {
+          "id": "B",
+          "text": "使用 `GROUP BY` 后，`SELECT` 列表中非聚合的列通常必须出现在 `GROUP BY` 子句中。"
+        },
+        {
+          "id": "C",
+          "text": "`ORDER BY` 默认按升序排序，若要降序需使用 `DESC`；`ORDER BY` 通常写在 `GROUP BY` 和 `HAVING` 之后。"
+        },
+        {
+          "id": "D",
+          "text": "`COUNT(*)` 会忽略值为 NULL 的行，而 `COUNT(列名)` 会统计所有行。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 正确：按标准 SQL，使用 `GROUP BY` 后，`SELECT` 中出现的非聚合列应包含在 `GROUP BY` 子句中，否则分组后的取值不确定。C 正确：`ORDER BY` 默认升序，降序需加 `DESC`，其书写顺序通常在 `GROUP BY`、`HAVING` 之后。A 错误：`WHERE` 在分组前筛选原始行，不能使用聚合函数；对聚合结果筛选应使用 `HAVING`。D 错误：说法正好相反，`COUNT(*)` 统计行数、不忽略 NULL，`COUNT(列名)` 才会忽略该列为 NULL 的行。",
+      "tags": [
+        "SQL",
+        "聚合",
+        "GROUP BY",
+        "ORDER BY",
+        "HAVING"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "关于 Python 列表、元组和字符串的操作，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "列表和字符串都可以直接通过下标修改其中的元素，例如 `[1, 2][0] = 9` 和 `'ab'[0] = 'c'` 都能成功执行。"
+        },
+        {
+          "id": "B",
+          "text": "`len('Python')` 的结果是 6，`'Py' + 'thon'` 的结果是 `'Python'`。"
+        },
+        {
+          "id": "C",
+          "text": "使用列表的 `append` 方法可以向列表末尾追加一个元素，而 `extend` 方法可以一次追加多个元素。"
+        },
+        {
+          "id": "D",
+          "text": "执行 `nums = [3, 1, 2]` 和 `nums.sort()` 后，`nums` 变为 `[1, 2, 3]`，且 `sort()` 会直接修改原列表。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。B 正确：字符串 `'Python'` 共有 6 个字符，字符串相加表示拼接。C 正确：`append` 追加单个对象，`extend` 会把可迭代对象中的元素依次追加到末尾。D 正确：`sort()` 是列表的原地排序方法，调用后原列表顺序变为 `[1, 2, 3]`。A 错误：列表支持下标赋值，但字符串是不可变对象，执行 `'ab'[0] = 'c'` 会抛出 TypeError，不会修改成功。",
+      "tags": [
+        "Python",
+        "列表",
+        "字符串",
+        "append",
+        "sort"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "运营部门提出：为了做“精准营销”，需要后端开发导出用户表的全量数据（含姓名、手机号、收货地址、近期购买记录），文件通过邮件发给外部合作方。作为后端开发，请回答：\n(1) 在满足运营合理分析需求的前提下，你会先做哪些合规确认？（至少 2 点）\n(2) 如果确认需求可以支持，导出接口和数据文件应采取哪些安全措施？（至少 4 点）\n(3) 对不符合要求的部分，你会如何与运营沟通并给出替代方案？（至少 2 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 确认数据用途、必要性和最小必要字段范围；② 确认是否取得用户授权、是否符合公司数据管理制度和个人信息保护要求；③ 确认外部合作方的资质、数据接收方式、保存期限和销毁要求；④ 确认是否履行数据导出审批流程并明确责任人。\n(2) ① 字段最小化，只提供分析必需的字段，不导出无关敏感信息；② 对手机号、姓名、地址等敏感字段脱敏或假名化；③ 实施权限控制和审批留痕，仅授权人员可执行导出；④ 使用加密通道或受控的数据传输方式，不用普通邮件明文附件；⑤ 导出文件不放在公开目录，设置访问权限和有效期并及时删除；⑥ 记录导出审计日志，避免在日志中记录完整敏感信息。\n(3) ① 向运营说明数据安全与合规风险，不简单拒绝需求；② 建议改为提供脱敏明细、汇总聚合数据，或由数据团队在受控环境内产出分析结果；③ 如仍需对外提供，建议签署数据保密协议、限定使用范围和保存期限，并走审批流程；④ 明确告知通过普通邮件发送全量敏感数据不符合要求，提出可执行的替代交付方式。\n评分要点：第(1)问答出 2 点及以上合理合规确认得 2 分（每点 1 分）；第(2)问答出 4 点及以上安全措施得 4 分（每点 1 分）；第(3)问答出 2 点及以上合理沟通或替代方案得 4 分（每点 2 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查后端场景下的数据合规与导出安全。应坚持最小必要、授权与审批、脱敏、受控传输、权限与审计等原则，并通过替代方案平衡业务需求与合规要求。常见错误是直接以“不能做”拒绝，或只强调“前端不展示”“改个文件名”，却忽略明文导出、邮件外发和接收方管理的风险。",
+      "tags": [
+        "后端开发",
+        "数据导出",
+        "合规",
+        "安全",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "联调阶段，前端发现“订单详情”接口返回的 `amount` 为 `1200`，页面按“元”展示成 1200 元，而测试数据实际是 12 元；前端认为后端返回错误，后端认为字段文档里已写明单位是“分”。双方在群里争论。作为接口负责人，请回答：\n(1) 你会如何快速确认事实并推动问题解决？（至少 3 点）\n(2) 该问题暴露出接口协作中的哪些不足？（至少 2 点）\n(3) 请给出接口字段约定的改进措施。（至少 5 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 先核对数据库原始值、接口实际返回值和接口文档，确认 `amount` 的真实单位与字段定义；② 用具体例子（1200 分 = 12 元）在群里同步结论，对事不对人，先解除联调阻塞；③ 与前端、测试、产品确认统一的金额表示方案（统一用分或统一用元），明确由谁修改、何时完成；④ 修改后补充用例并回归验证，把结论写入接口文档和联调记录。\n(2) 接口文档缺少字段单位、类型和示例或更新不及时；联调前缺少字段核对；问题只靠群聊争论，缺少责任人、结论和记录；金额等易错字段没有统一约定。\n(3) ① 接口文档中每个字段写清名称、类型、单位、是否必填、取值范围和示例；② 金额等关键字段统一单位，并在字段名上体现或做固定约定（如以分为单位命名 `amount_cent`）；③ 接口变更走评审并及时通知前端、测试；④ 联调前增加字段核对清单，用真实样例数据自查；⑤ 补充自动化接口测试，校验字段类型、单位与示例值是否与文档一致。\n评分要点：第(1)问答出 3 点及以上合理做法得 3 分（每点 1 分）；第(2)问答出 2 点及以上不足得 2 分（每点 1 分）；第(3)问答出 5 点及以上改进措施得 5 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查接口协作中的事实核对与沟通。金额单位不一致是联调高频问题，应先核对数据与文档、给出明确示例，再推动统一方案并回归，最后从文档规范、字段命名、变更通知和自动化校验上预防。常见错误是纠结“谁对谁错”而迟迟不解决联调阻塞，或只口头约定单位却不写入文档与测试。",
+      "tags": [
+        "后端开发",
+        "接口联调",
+        "沟通协作",
+        "字段约定"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-soft-backend-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-soft-backend",
+      "topic": "岗位专项",
+      "prompt": "某后端小组近一个月出现三次线上问题：① 一条慢 SQL 拖垮数据库，导致订单查询大面积超时；② 线上报错后，因日志缺少请求标识，排查耗时 3 小时；③ 一次发布后发现严重缺陷，因没有回滚方案，只能紧急热修。团队决定做一次改进。请回答：\n(1) 针对慢 SQL，应从哪些方面建立预防和发现机制？（至少 3 点）\n(2) 针对日志与问题排查，应建立哪些规范？（至少 3 点）\n(3) 针对发布与回滚，应建立哪些流程或预案？（至少 2 点）\n(4) 如何确保这些改进措施真正落地，而不是停留在口头？（至少 2 点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 代码评审和上线前对新增 SQL 做执行计划检查，重点关注全表扫描、缺少索引和超大结果集；② 对高频查询字段合理建索引，避免在索引列上做函数运算或隐式类型转换；③ 上线后开启慢查询日志和数据库监控，对慢 SQL、慢查询数量设置告警并定期巡检；④ 对大表查询增加分页、字段裁剪等限制，必要时归档历史数据。\n(2) ① 统一日志格式，记录时间、服务名、请求标识、关键参数摘要、处理结果和错误原因；② 请求入口生成或透传请求标识，使其贯穿上下游调用并能在日志中检索；③ 明确日志级别，生产环境记录必要信息且不输出敏感数据（密码、完整身份证号等）；④ 异常日志保留必要上下文和堆栈，统一错误码，提供按请求标识、时间、关键字检索的日志平台。\n(3) ① 发布前完成代码评审、测试和变更检查，明确发布窗口与责任人；② 准备可执行的回滚方案，包括旧版本制品、数据库变更的回滚脚本和回滚触发条件；③ 采用灰度或分批发布，观察关键指标后再全量；④ 建立发布后验证清单和应急响应流程。\n(4) ① 把改进措施写成明确的任务清单，指定负责人和完成时间，并在例会跟踪；② 将评审检查项、日志规范、回滚预案纳入团队工作流程和上线检查单，作为发布前置条件；③ 定期抽查执行情况，统计慢 SQL、故障恢复时长等指标，复盘时检查是否闭环；④ 通过培训和案例分享让成员理解要求，对违反流程造成事故的情况明确责任。\n评分要点：第(1)问答出 3 点及以上得 3 分（每点 1 分）；第(2)问答出 3 点及以上得 3 分（每点 1 分）；第(3)问答出 2 点及以上得 2 分（每点 1 分）；第(4)问答出 2 点及以上得 2 分（每点 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查后端团队的线上稳定性改进。应从技术预防（执行计划、索引、慢查询告警）、可观测性（请求标识、统一日志规范）、变更管理（灰度、回滚预案）和机制保障（责任到人、检查单、抽查复盘）四方面作答。常见错误是措施空泛（如“加强意识”），或只提出工具方案而没有检查与跟踪落地；回滚预案要包含触发条件和数据变更回滚，而不只是“重新部署旧版本”。",
+      "tags": [
+        "后端开发",
+        "稳定性改进",
+        "慢SQL",
+        "日志规范",
+        "发布回滚"
+      ],
+      "source": "原创",
+      "jobId": "job-soft-backend"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-db-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-db-01",
+      "topic": "数据库基础与关系模型",
+      "prompt": "某公司数据库中有部门表 departments(dept_id, dept_name) 和员工表 employees(emp_id, name, dept_id)。其中每个部门有唯一的 dept_id，每名员工有唯一的 emp_id；每名员工只属于一个部门，一个部门可以有多名员工。请回答：\n（1）上述两张表在关系模型中分别称为什么？表中的一行和一列分别称为什么？\n（2）departments 表和 employees 表的主键分别应选哪个字段？\n（3）employees 表中的 dept_id 称为什么？它参照了哪张表的哪个字段？它的取值应遵循什么规则？\n（4）若删除某个仍有多名员工的部门记录，在启用参照完整性约束时，数据库通常会怎样处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）两张表分别对应关系模型中的两个关系；表中的一行称为元组（记录），一列称为属性（字段）。\n（2）departments 表的主键应选 `dept_id`；employees 表的主键应选 `emp_id`。\n（3）employees 表中的 `dept_id` 是外键，参照 departments 表的 `dept_id`（主键）。根据参照完整性，外键的取值只能为空（若业务允许），或等于被参照表中某个已存在的主键值；本题中每名员工都属于一个部门，因此该字段应取 departments 表中已存在的 dept_id，不能引用不存在的部门。\n（4）数据库通常会拒绝删除该部门记录（即限制删除），以保护参照完整性；也可以按事先定义的外键策略选择级联删除相关员工记录，或把相关员工记录的外键置空，具体取决于约束定义和业务规则，直接删除而不处理关联记录通常不被允许。\n评分要点：第(1)问答出关系、元组、属性得 2 分；第(2)问答对两个主键得 1 分；第(3)问答出外键、参照对象，并指出本题中 `dept_id` 不能为空、应取 departments 表中已存在的 `dept_id` 得 2 分；第(4)问答出默认拒绝删除或说明级联、置空等策略得 1 分。意思相近即可。",
+      "explanation": "本题考查关系模型的基本术语和完整性约束。关系对应表，元组对应行，属性对应列；主键唯一标识元组，不能为空；外键实现表间联系，并遵循参照完整性。常见错误是把主键与外键混淆，或认为可以随意删除被其他表引用的记录。",
+      "tags": [
+        "数据库",
+        "主键",
+        "外键",
+        "参照完整性",
+        "关系模型"
+      ],
+      "source": "原创",
+      "courseId": "soft-db",
+      "courseTitle": "数据库应用",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-prog-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-prog-04",
+      "topic": "列表、元组与字符串",
+      "prompt": "某待办程序用列表保存待办事项，用元组保存固定的星期名称。请回答：\n（1）列表和元组的主要区别是什么？\n（2）执行 `days = ('周一', '周二', '周三')` 后，若再执行 `days[0] = '星期日'`，会发生什么？为什么？\n（3）执行 `tasks = ['整理报表', '发送通知']` 后，依次执行 `tasks.append('归档')`、`tasks.remove('发送通知')`、`tasks.insert(0, '核对数据')`，最终 `tasks` 的内容是什么？\n（4）字符串 `s = 'hello'` 是不可变的，`s.upper()` 返回 `'HELLO'`。执行 `s.upper()` 后，`s` 本身是否改变？若要把转换结果保存下来应怎样写？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）列表是可变序列，创建后可以增删改元素；元组是不可变序列，创建后不能修改其中的元素，通常使用圆括号书写。\n（2）会抛出 TypeError，提示元组对象不支持元素赋值。因为元组不可变，不能通过下标修改元素；如需保存新内容，应创建一个新元组，例如 `days = ('星期日', '周二', '周三')`。\n（3）最终 `tasks` 的内容为 `['核对数据', '整理报表', '归档']`。过程：`append('归档')` 在末尾追加，得到 `['整理报表', '发送通知', '归档']`；`remove('发送通知')` 删除指定元素，得到 `['整理报表', '归档']`；`insert(0, '核对数据')` 在下标 0 处插入，得到最终结果。\n（4）`s` 本身不改变，仍然是 `'hello'`。因为字符串不可变，`upper()` 返回一个新的字符串而不修改原字符串；若要保存结果，可写 `s = s.upper()`，或赋给新变量 `s2 = s.upper()`。\n评分要点：第(1)问答出可变与不可变得 1 分；第(2)问答出报错（TypeError）及元组不可变得 2 分；第(3)问结果正确并说明三步操作得 2 分；第(4)问答出 `s` 不变、需用返回值重新赋值或另存得 1 分。意思相近即可。",
+      "explanation": "本题考查列表、元组与字符串的可变性和常用操作。列表支持 `append`、`remove`、`insert` 等原地修改操作；元组不可变，元素赋值会抛出 TypeError；字符串同样不可变，`upper()`、`replace()` 等方法返回新字符串，不会改变原变量。常见错误是把 `insert(0, x)` 的效果与追加混淆，或误以为 `s.upper()` 会直接修改 `s`。",
+      "tags": [
+        "Python",
+        "列表",
+        "元组",
+        "字符串",
+        "不可变"
+      ],
+      "source": "原创",
+      "courseId": "soft-prog",
+      "courseTitle": "程序设计基础（Python）",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-06",
+      "topic": "浏览器调试与前端工程基础",
+      "prompt": "某前端项目上线前，测试人员反馈：在浏览器中打开页面时，图片没有显示，控制台有一条 404 报错，同时点击按钮没有任何反应。请回答：\n（1）开发者工具中哪个面板可以查看这个 404 请求及请求的 URL、状态码？应如何根据它定位图片不显示的原因？\n（2）要排查“点击按钮没有反应”的脚本问题，可以如何利用控制台和断点调试？请写出至少两种做法。\n（3）项目由多人协作开发，代码放在版本控制仓库中，为什么要先创建分支再修改，修改后由同伴评审再合并？\n（4）上线前通常会对 CSS、JavaScript 做压缩合并，这样做有什么好处？为什么还需要保留源码和构建配置？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）使用开发者工具的“网络”（Network）面板，可以查看该请求的 URL、状态码、请求方法以及响应信息。404 表示服务器找不到请求的资源，可据此检查图片路径和文件名是否写错、文件是否已部署到对应目录、路径大小写是否与服务器一致等，修正后重新加载验证。\n（2）可先看“控制台”（Console）面板中的报错信息及提示的行号，判断是否是脚本语法错误、变量未定义或文件未加载；也可以在“源代码/调试器”（Sources）中找到按钮点击事件的代码，设置断点后单步执行，观察变量值和执行流程；还可在关键位置使用 `console.log()` 输出中间结果，检查事件是否绑定成功、元素是否取到等。\n（3）先创建分支可以把修改与主分支隔离，避免未完成的改动影响他人；修改完成后由同伴评审，有助于发现遗漏和缺陷、统一代码风格；确认无误后再合并，主分支保持稳定，提交历史也更清晰、便于追溯。\n（4）压缩合并可以减少请求次数、减少传输体积，缩短页面加载时间；保留源码和构建配置便于后续阅读、调试和维护，也能在新的环境中重新生成构建产物，保证发布可重复、可追溯。压缩后的文件可读性差，不应直接在其上修改业务逻辑。\n评分要点：第(1)问答出网络面板及 404 的含义与排查思路得 2 分；第(2)问答出控制台看报错、断点单步调试、`console.log()` 等至少两种做法得 2 分；第(3)问答出分支隔离与同伴评审的作用得 1 分；第(4)问答出压缩合并的好处及保留源码/构建配置的原因得 1 分。意思相近即可。",
+      "explanation": "本题考查浏览器调试与前端工程基础。网络面板用于查看请求与响应，404 通常表示资源路径错误或文件未部署；控制台与断点调试是定位 JavaScript 逻辑问题的常用手段；多人协作中通过分支隔离修改、同伴评审后合并，可以降低风险；压缩合并与内容哈希、缓存策略配合，是上线前的常见工程化措施。",
+      "tags": [
+        "前端调试",
+        "网络面板",
+        "断点调试",
+        "前端工程",
+        "版本控制"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-lang-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-lang-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-lang-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-lang-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-soft-backend-07",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-soft-backend-08",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-soft-backend-09",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-soft-backend-10",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-soft-backend-11",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-soft-backend-12",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-soft-prog-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-soft-db-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-soft-web-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-soft-prog-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-soft-db-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-soft-web-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-soft-prog-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-soft-db-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-soft-web-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-soft-prog-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-soft-db-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-soft-web-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-soft-backend-16",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-soft-backend-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-soft-backend-18",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-soft-db-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-soft-prog-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-soft-web-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-soft-db-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-soft-prog-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-soft-backend-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 确认数据用途、必要性和最小必要字段范围；② 确认是否取得用户授权、是否符合公司数据管理制度和个人信息保护要求；③ 确认外部合作方的资质、数据接收方式、保存期限和销毁要求；④ 确认是否履行数据导出审批流程并明确责任人。\n(2) ① 字段最小化，只提供分析必需的字段，不导出无关敏感信息；② 对手机号、姓名、地址等敏感字段脱敏或假名化；③ 实施权限控制和审批留痕，仅授权人员可执行导出；④ 使用加密通道或受控的数据传输方式，不用普通邮件明文附件；⑤ 导出文件不放在公开目录，设置访问权限和有效期并及时删除；⑥ 记录导出审计日志，避免在日志中记录完整敏感信息。\n(3) ① 向运营说明数据安全与合规风险，不简单拒绝需求；② 建议改为提供脱敏明细、汇总聚合数据，或由数据团队在受控环境内产出分析结果；③ 如仍需对外提供，建议签署数据保密协议、限定使用范围和保存期限，并走审批流程；④ 明确告知通过普通邮件发送全量敏感数据不符合要求，提出可执行的替代交付方式。\n评分要点：第(1)问答出 2 点及以上合理合规确认得 2 分（每点 1 分）；第(2)问答出 4 点及以上安全措施得 4 分（每点 1 分）；第(3)问答出 2 点及以上合理沟通或替代方案得 4 分（每点 2 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-soft-backend-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 先核对数据库原始值、接口实际返回值和接口文档，确认 `amount` 的真实单位与字段定义；② 用具体例子（1200 分 = 12 元）在群里同步结论，对事不对人，先解除联调阻塞；③ 与前端、测试、产品确认统一的金额表示方案（统一用分或统一用元），明确由谁修改、何时完成；④ 修改后补充用例并回归验证，把结论写入接口文档和联调记录。\n(2) 接口文档缺少字段单位、类型和示例或更新不及时；联调前缺少字段核对；问题只靠群聊争论，缺少责任人、结论和记录；金额等易错字段没有统一约定。\n(3) ① 接口文档中每个字段写清名称、类型、单位、是否必填、取值范围和示例；② 金额等关键字段统一单位，并在字段名上体现或做固定约定（如以分为单位命名 `amount_cent`）；③ 接口变更走评审并及时通知前端、测试；④ 联调前增加字段核对清单，用真实样例数据自查；⑤ 补充自动化接口测试，校验字段类型、单位与示例值是否与文档一致。\n评分要点：第(1)问答出 3 点及以上合理做法得 3 分（每点 1 分）；第(2)问答出 2 点及以上不足得 2 分（每点 1 分）；第(3)问答出 5 点及以上改进措施得 5 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-soft-backend-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 代码评审和上线前对新增 SQL 做执行计划检查，重点关注全表扫描、缺少索引和超大结果集；② 对高频查询字段合理建索引，避免在索引列上做函数运算或隐式类型转换；③ 上线后开启慢查询日志和数据库监控，对慢 SQL、慢查询数量设置告警并定期巡检；④ 对大表查询增加分页、字段裁剪等限制，必要时归档历史数据。\n(2) ① 统一日志格式，记录时间、服务名、请求标识、关键参数摘要、处理结果和错误原因；② 请求入口生成或透传请求标识，使其贯穿上下游调用并能在日志中检索；③ 明确日志级别，生产环境记录必要信息且不输出敏感数据（密码、完整身份证号等）；④ 异常日志保留必要上下文和堆栈，统一错误码，提供按请求标识、时间、关键字检索的日志平台。\n(3) ① 发布前完成代码评审、测试和变更检查，明确发布窗口与责任人；② 准备可执行的回滚方案，包括旧版本制品、数据库变更的回滚脚本和回滚触发条件；③ 采用灰度或分批发布，观察关键指标后再全量；④ 建立发布后验证清单和应急响应流程。\n(4) ① 把改进措施写成明确的任务清单，指定负责人和完成时间，并在例会跟踪；② 将评审检查项、日志规范、回滚预案纳入团队工作流程和上线检查单，作为发布前置条件；③ 定期抽查执行情况，统计慢 SQL、故障恢复时长等指标，复盘时检查是否闭环；④ 通过培训和案例分享让成员理解要求，对违反流程造成事故的情况明确责任。\n评分要点：第(1)问答出 3 点及以上得 3 分（每点 1 分）；第(2)问答出 3 点及以上得 3 分（每点 1 分）；第(3)问答出 2 点及以上得 2 分（每点 1 分）；第(4)问答出 2 点及以上得 2 分（每点 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-soft-db-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）两张表分别对应关系模型中的两个关系；表中的一行称为元组（记录），一列称为属性（字段）。\n（2）departments 表的主键应选 `dept_id`；employees 表的主键应选 `emp_id`。\n（3）employees 表中的 `dept_id` 是外键，参照 departments 表的 `dept_id`（主键）。根据参照完整性，外键的取值只能为空（若业务允许），或等于被参照表中某个已存在的主键值；本题中每名员工都属于一个部门，因此该字段应取 departments 表中已存在的 dept_id，不能引用不存在的部门。\n（4）数据库通常会拒绝删除该部门记录（即限制删除），以保护参照完整性；也可以按事先定义的外键策略选择级联删除相关员工记录，或把相关员工记录的外键置空，具体取决于约束定义和业务规则，直接删除而不处理关联记录通常不被允许。\n评分要点：第(1)问答出关系、元组、属性得 2 分；第(2)问答对两个主键得 1 分；第(3)问答出外键、参照对象，并指出本题中 `dept_id` 不能为空、应取 departments 表中已存在的 `dept_id` 得 2 分；第(4)问答出默认拒绝删除或说明级联、置空等策略得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-soft-prog-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）列表是可变序列，创建后可以增删改元素；元组是不可变序列，创建后不能修改其中的元素，通常使用圆括号书写。\n（2）会抛出 TypeError，提示元组对象不支持元素赋值。因为元组不可变，不能通过下标修改元素；如需保存新内容，应创建一个新元组，例如 `days = ('星期日', '周二', '周三')`。\n（3）最终 `tasks` 的内容为 `['核对数据', '整理报表', '归档']`。过程：`append('归档')` 在末尾追加，得到 `['整理报表', '发送通知', '归档']`；`remove('发送通知')` 删除指定元素，得到 `['整理报表', '归档']`；`insert(0, '核对数据')` 在下标 0 处插入，得到最终结果。\n（4）`s` 本身不改变，仍然是 `'hello'`。因为字符串不可变，`upper()` 返回一个新的字符串而不修改原字符串；若要保存结果，可写 `s = s.upper()`，或赋给新变量 `s2 = s.upper()`。\n评分要点：第(1)问答出可变与不可变得 1 分；第(2)问答出报错（TypeError）及元组不可变得 2 分；第(3)问结果正确并说明三步操作得 2 分；第(4)问答出 `s` 不变、需用返回值重新赋值或另存得 1 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-soft-web-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）使用开发者工具的“网络”（Network）面板，可以查看该请求的 URL、状态码、请求方法以及响应信息。404 表示服务器找不到请求的资源，可据此检查图片路径和文件名是否写错、文件是否已部署到对应目录、路径大小写是否与服务器一致等，修正后重新加载验证。\n（2）可先看“控制台”（Console）面板中的报错信息及提示的行号，判断是否是脚本语法错误、变量未定义或文件未加载；也可以在“源代码/调试器”（Sources）中找到按钮点击事件的代码，设置断点后单步执行，观察变量值和执行流程；还可在关键位置使用 `console.log()` 输出中间结果，检查事件是否绑定成功、元素是否取到等。\n（3）先创建分支可以把修改与主分支隔离，避免未完成的改动影响他人；修改完成后由同伴评审，有助于发现遗漏和缺陷、统一代码风格；确认无误后再合并，主分支保持稳定，提交历史也更清晰、便于追溯。\n（4）压缩合并可以减少请求次数、减少传输体积，缩短页面加载时间；保留源码和构建配置便于后续阅读、调试和维护，也能在新的环境中重新生成构建产物，保证发布可重复、可追溯。压缩后的文件可读性差，不应直接在其上修改业务逻辑。\n评分要点：第(1)问答出网络面板及 404 的含义与排查思路得 2 分；第(2)问答出控制台看报错、断点单步调试、`console.log()` 等至少两种做法得 2 分；第(3)问答出分支隔离与同伴评审的作用得 1 分；第(4)问答出压缩合并的好处及保留源码/构建配置的原因得 1 分。意思相近即可。"
+    }
+  ]
+}

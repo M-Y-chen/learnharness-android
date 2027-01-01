@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "data",
+  "directionTitle": "大数据技术",
+  "courseId": "data-python",
+  "courseTitle": "Python数据分析",
+  "pointId": "v2-data-python-03",
+  "topic": "Pandas数据读取与清洗",
+  "chapterNo": 3,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-data-python-03-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "某分析任务需要把 `orders.csv` 读入 Pandas 的 DataFrame，应使用的函数是（　）。",
+      "options": [
+        {"id": "A", "text": "`df.to_csv()`"},
+        {"id": "B", "text": "`pd.read_csv()`"},
+        {"id": "C", "text": "`pd.read_json()`"},
+        {"id": "D", "text": "`df.describe()`"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。`pd.read_csv()` 是 Pandas 读取逗号分隔文本文件并返回 DataFrame 的常用函数。A 的 `to_csv()` 用于把已有数据写出为 CSV 文件，方向相反；C 的 `read_json()` 用于读取 JSON 格式数据，不是读取 CSV；D 的 `describe()` 用于对数值列做描述性统计，不能读入文件。",
+      "tags": ["Pandas", "read_csv", "数据读取"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-python-03-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某订单表的同一订单号可能记录多条状态流水，现要按订单号去重并保留每个订单号的最后一条记录：\n`df = pd.DataFrame({'order_id': [101, 101, 102, 103], 'status': ['待支付', '已支付', '已支付', '已支付'], 'amount': [50, 50, 80, 60]})`\n`result = df.drop_duplicates(subset=['order_id'], keep='last')`\n执行后 `result` 的行数和 `amount` 列合计分别是（　）。",
+      "options": [
+        {"id": "A", "text": "`3 行，金额合计 190`"},
+        {"id": "B", "text": "`4 行，金额合计 240`"},
+        {"id": "C", "text": "`2 行，金额合计 140`"},
+        {"id": "D", "text": "`3 行，金额合计 240`"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。`drop_duplicates(subset=['order_id'], keep='last')` 只按订单号判断重复，并保留每个订单号最后出现的一条记录：两条 101 中保留第二条（已支付，50），102 和 103 各保留一条，所以共 3 行，金额合计为 50 + 80 + 60 = 190。B 没有去重，保留了全部 4 行，合计 50 + 50 + 80 + 60 = 240；C 相当于把重复的两条 101 都删掉，只剩 102、103 两行，合计 140；D 行数虽然正确，但合计时把被去掉的第一条 50 也加了进去。",
+      "tags": ["Pandas", "去重", "drop_duplicates", "数据清洗"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-python-03-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某电商运营拿到的订单明细 `orders.csv` 包含字段：`order_id`（订单号）、`order_date`（下单日期）、`city`（城市）、`amount`（金额）。用 Pandas 初步检查发现：① 有若干整行重复；② `city` 有少量空值；③ `amount` 中有带千位分隔符的文本，如 `'1,200'`；④ `order_date` 读入后是字符串。请回答：\n(1) 读取文件后，要查看前 5 行、查看各列数据类型与非空数量、统计各列缺失值数量，分别常用什么方法？\n(2) 对整行重复的记录，常用什么方法去除？\n(3) `city` 为空时，若不便猜测具体城市，可统一填为什么值？若某列缺失比例非常高，处理时应注意什么？\n(4) `amount` 是带逗号的文本，应如何清洗并转换为数值型？\n(5) `order_date` 转换为日期类型后，要按月份汇总销售额，可提取它的什么属性来得到月份？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 查看前 5 行用 `df.head()`；查看各列数据类型与非空数量用 `df.info()`；统计各列缺失值数量用 `df.isnull().sum()`（也可用 `df.isna().sum()`）。\n(2) 用 `df.drop_duplicates()` 去除完全重复的行；必要时可结合业务用 `subset` 指定判重列，并用 `keep` 指定保留哪一条。\n(3) 若不便判断具体城市，可统一填为 `'未知'`（或“其他”等明确的标记值），并在分析时单独说明；若某列缺失比例非常高，不宜简单填补或直接删除，应先核查采集环节、与业务确认该字段是否可用以及缺失是否具有业务含义，必要时在报告中说明数据局限，避免填补值造成结论偏差。\n(4) 先用字符串替换去掉千位逗号和首尾空格（如 `df['amount'].str.replace(',', '')`），再用 `astype(float)` 或 `pd.to_numeric()` 转为数值型；对转换失败的异常文本可用 `pd.to_numeric(..., errors='coerce')` 转为缺失值后再核查处理。\n(5) 用 `pd.to_datetime(df['order_date'])` 转为日期类型后，可通过 `.dt.month` 提取月份；按月份汇总时也可用 `.dt.to_period('M')` 生成月份周期列，再结合 `groupby` 聚合。\n评分要点：第(1)问答出 `head`、`info`、`isnull/isna` 得 2 分；第(2)问答出 `drop_duplicates` 得 1 分；第(3)问答出“未知/其他”等标记值得 1 分，答出缺失比例高时不宜简单填补或删除、需核查说明得 1 分，共 2 分；第(4)问答出去掉逗号并转为数值得 2 分；第(5)问答出 `to_datetime` 与 `.dt.month`（或 `to_period('M')`）得 1 分。意思相近即可。",
+      "explanation": "本题考查 Pandas 的数据读取、缺失值、重复值、类型转换与日期处理。`head()`、`info()`、`isnull().sum()` 是最常用的初步检查手段；`drop_duplicates()` 用于去重；缺失值要结合业务判断是填补、删除还是标注，缺失比例高时更应谨慎；带千位分隔符的金额必须先去掉逗号再转数值；日期列需先转成日期类型，才能用 `.dt` 访问器提取月份或生成月份周期。常见错误是直接对带逗号的文本做数值转换导致失败，以及未转换为日期类型就使用 `.dt` 属性。",
+      "tags": ["Pandas", "read_csv", "缺失值", "去重", "类型转换", "日期"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-python-03-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 Pandas 的数据读取与清洗，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`df.fillna(0)` 会用每一列的均值自动填补该列的缺失值"},
+        {"id": "B", "text": "用 `df.isna().sum()` 可以统计每一列的缺失值数量"},
+        {"id": "C", "text": "`df.drop_duplicates()` 默认按整行所有列判断重复，并保留第一次出现的记录"},
+        {"id": "D", "text": "用 `pd.read_csv()` 读取文件时，`'1,200'` 这类带千位分隔符的文本会自动转换为整数 1200"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：B、C。`df.isna().sum()` 对每一列统计缺失值 True 的个数，B 正确；`drop_duplicates()` 默认在所有列上判断整行是否重复，并保留首次出现的记录，C 正确。A 错误：`fillna(0)` 是用指定的常数 0 填补缺失值，不是用列均值；若要按列均值填补应先计算各列均值再传入。D 错误：带千位分隔符的文本默认不会被自动解析为整数，通常会被读成字符串，需要指定千位分隔符或先去掉逗号再转换为数值。",
+      "tags": ["Pandas", "缺失值", "fillna", "去重", "read_csv"],
+      "source": "原创"
+    }
+  ]
+}

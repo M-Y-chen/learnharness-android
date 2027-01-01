@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-energy",
+  "topic": "功、动能定理与机械能守恒",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-energy-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "一物体在水平面上移动了 $x=2.0\\ \\mathrm{m}$，在此过程中受到一个大小 $F=10\\ \\mathrm{N}$ 的恒力作用，该力与位移方向成 $60^\\circ$ 角。则该力在这段位移上做的功为（　　）",
+      "options": [
+        { "id": "A", "text": "$20\\ \\mathrm{J}$" },
+        { "id": "B", "text": "$17.3\\ \\mathrm{J}$" },
+        { "id": "C", "text": "$10\\ \\mathrm{J}$" },
+        { "id": "D", "text": "$0\\ \\mathrm{J}$" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。恒力做功 $W=Fx\\cos\\alpha$，其中 $\\alpha$ 为力与位移方向的夹角。代入得 $W=10\\times2.0\\times\\cos60^\\circ\\ \\mathrm{J}=10\\times2.0\\times0.5\\ \\mathrm{J}=10\\ \\mathrm{J}$，C 正确。A 项漏掉 $\\cos60^\\circ$，直接用 $Fx=20\\ \\mathrm{J}$；B 项误用 $\\sin60^\\circ$，得到 $Fx\\sin60^\\circ\\approx17.3\\ \\mathrm{J}$；D 项把 $60^\\circ$ 误当成 $90^\\circ$，认为该力不做功。",
+      "tags": ["功", "恒力做功", "力的夹角"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-energy-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "质量 $m=2.0\\ \\mathrm{kg}$ 的物块（可视为质点）从高 $h=5.0\\ \\mathrm{m}$ 的光滑斜面顶端由静止开始下滑，斜面底端与水平面平滑连接，不计空气阻力。物块滑上水平面后继续前进，在水平面上滑行 $x=10\\ \\mathrm{m}$ 后停下。取 $g=10\\ \\mathrm{m/s^2}$。则物块与水平面间的动摩擦因数为（　　）",
+      "options": [
+        { "id": "A", "text": "$0.25$" },
+        { "id": "B", "text": "$1.00$" },
+        { "id": "C", "text": "$2.00$" },
+        { "id": "D", "text": "$0.50$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。物块从斜面顶端滑下到在水平面上停下，斜面光滑，重力做功 $W_G=mgh$；水平面上滑动摩擦力做功 $W_f=-\\mu mgx$。由动能定理 $mgh-\\mu mgx=0$，得 $\\mu=\\frac{h}{x}=\\frac{5.0}{10}=0.50$，D 正确。A 项把重力势能少算一半，误列 $\\frac{1}{2}mgh=\\mu mgx$，得 $\\mu=0.25$；B 项误列 $mgh=\\frac{1}{2}\\mu mgx$（或计算时多乘 2），得 $\\mu=1.00$；C 项把 $h$ 与 $x$ 的关系写反，得 $\\mu=\\frac{x}{h}=2.00$。",
+      "tags": ["动能定理", "重力势能", "摩擦力做功", "多过程问题"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-energy-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "质量 $m=1.0\\ \\mathrm{kg}$ 的小物块（可视为质点）从高 $h=0.80\\ \\mathrm{m}$ 的光滑弧形轨道顶端由静止滑下，弧形轨道底端切线水平并与粗糙水平面平滑连接，不计空气阻力。物块滑上水平面后继续前进，在水平面上滑行 $x=2.0\\ \\mathrm{m}$ 后停下。取 $g=10\\ \\mathrm{m/s^2}$。求：\n（1）物块滑到弧形轨道底端时的速度大小；\n（2）物块在水平面上滑行时受到的滑动摩擦力大小；\n（3）物块在水平面上滑行 $1.0\\ \\mathrm{m}$ 时的速度大小（结果保留三位有效数字）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）弧形轨道光滑，物块下滑过程中只有重力做功，机械能守恒（或由动能定理 $mgh=\\frac{1}{2}mv_1^2$），得 $v_1=\\sqrt{2gh}=\\sqrt{2\\times10\\times0.80}\\ \\mathrm{m/s}=4.0\\ \\mathrm{m/s}$。\n（2）物块在水平面上从速度 $v_1$ 滑行 $x=2.0\\ \\mathrm{m}$ 后停下，设滑动摩擦力大小为 $f$，由动能定理 $-fx=0-\\frac{1}{2}mv_1^2$，得 $f=\\frac{mv_1^2}{2x}=\\frac{1.0\\times4.0^2}{2\\times2.0}\\ \\mathrm{N}=4.0\\ \\mathrm{N}$。\n（3）物块在水平面上滑行 $x_1=1.0\\ \\mathrm{m}$ 的过程中，由动能定理 $-fx_1=\\frac{1}{2}mv_2^2-\\frac{1}{2}mv_1^2$，得 $\\frac{1}{2}mv_2^2=\\frac{1}{2}mv_1^2-fx_1=\\frac{1}{2}\\times1.0\\times4.0^2\\ \\mathrm{J}-4.0\\times1.0\\ \\mathrm{J}=8.0\\ \\mathrm{J}-4.0\\ \\mathrm{J}=4.0\\ \\mathrm{J}$，所以 $v_2=\\sqrt{\\frac{2\\times4.0}{1.0}}\\ \\mathrm{m/s}=2\\sqrt{2}\\ \\mathrm{m/s}\\approx2.83\\ \\mathrm{m/s}$。\n评分要点：①正确判断弧形轨道光滑、重力做功与路径无关，求出 $v_1=4.0\\ \\mathrm{m/s}$（2 分）；②对水平面滑行过程正确列动能定理并求出 $f=4.0\\ \\mathrm{N}$（3 分）；③对滑行 $1.0\\ \\mathrm{m}$ 的过程正确列动能定理（2 分）；④求出 $v_2\\approx2.83\\ \\mathrm{m/s}$（1 分）。本题满分 8 分；第（2）问若先求加速度 $a=4.0\\ \\mathrm{m/s^2}$ 再由 $f=ma$ 求摩擦力，方法正确同样给分；第（3）问若用运动学公式 $v_2^2=v_1^2-2ax_1$ 求得同样结果，同样给分。",
+      "explanation": "思路：弧形轨道光滑，物块下滑过程机械能守恒，可求底端速度；水平面上摩擦力做负功，用动能定理可求摩擦力大小和滑行一段距离后的速度。易错点：误认为物块在弧形轨道上也受摩擦力；把 $mgh$ 写成 $\\frac{1}{2}mgh$；在水平面上求摩擦力时漏掉动能定理中的负号或把初、末动能写反；第（3）问忘记摩擦力在 $1.0\\ \\mathrm{m}$ 内做的功。",
+      "tags": ["动能定理", "机械能守恒", "摩擦力做功", "多过程问题"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-energy-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于功、动能和机械能，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "滑动摩擦力对物体一定做负功" },
+        { "id": "B", "text": "物体所受合外力为零时，其机械能一定守恒" },
+        { "id": "C", "text": "重力做正功时，物体的重力势能一定减少" },
+        { "id": "D", "text": "物体做匀速圆周运动时，合外力对物体做功为零，物体的动能保持不变" }
+      ],
+      "answer": ["C", "D"],
+      "reference": "",
+      "explanation": "正确答案：CD。重力做功与路径无关，重力做正功时重力势能减少，C 正确。做匀速圆周运动的物体，合外力提供向心力，方向始终与速度方向垂直，合外力不做功，由动能定理可知动能保持不变，D 正确。滑动摩擦力阻碍的是物体间的相对运动，对单个物体可以做正功，例如物块轻放在匀速运动的传送带上时，滑动摩擦力对物块做正功，A 错误。合外力为零时物体做匀速直线运动或保持静止，但机械能不一定守恒，例如物体在粗糙斜面上匀速下滑时，合外力为零，动能不变而重力势能减少，机械能减少，B 错误。",
+      "tags": ["功的正负", "动能定理", "机械能守恒", "摩擦力做功"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-energy-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "质量 $m=0.50\\ \\mathrm{kg}$ 的小球（可视为质点）从光滑弧形轨道上某处由静止滑下，弧形轨道底端与竖直平面内半径为 $R=0.40\\ \\mathrm{m}$ 的光滑圆形轨道平滑连接，小球沿轨道内侧运动。不计空气阻力，取 $g=10\\ \\mathrm{m/s^2}$。要使小球能通过圆形轨道的最高点，小球释放点距圆形轨道最低点的高度 $h$ 至少为（　　）",
+      "options": [
+        { "id": "A", "text": "$1.0\\ \\mathrm{m}$" },
+        { "id": "B", "text": "$0.80\\ \\mathrm{m}$" },
+        { "id": "C", "text": "$1.2\\ \\mathrm{m}$" },
+        { "id": "D", "text": "$0.40\\ \\mathrm{m}$" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。小球沿圆轨道内侧运动，通过最高点时受重力 $mg$ 和轨道指向圆心的弹力 $N$，由牛顿第二定律 $mg+N=m\\frac{v^2}{R}$。能通过最高点的临界条件是 $N=0$，此时 $mg=m\\frac{v^2}{R}$，得最高点最小速度 $v=\\sqrt{gR}=\\sqrt{10\\times0.40}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$。小球从释放点到最高点的过程中，轨道光滑，只有重力做功，机械能守恒：$mgh=mg\\cdot2R+\\frac{1}{2}mv^2$。代入临界速度得 $h=2R+\\frac{v^2}{2g}=2\\times0.40\\ \\mathrm{m}+\\frac{4.0}{2\\times10}\\ \\mathrm{m}=0.80\\ \\mathrm{m}+0.20\\ \\mathrm{m}=1.0\\ \\mathrm{m}$，A 正确。B 项只算到最高点的高度 $2R=0.80\\ \\mathrm{m}$，误认为最高点速度可以为零；C 项误取最高点速度 $v=\\sqrt{2gR}$，得 $h=3R=1.2\\ \\mathrm{m}$；D 项只取了半径 $R$ 对应的势能高度。",
+      "tags": ["机械能守恒", "竖直面圆周运动", "临界条件", "动能定理"],
+      "source": "原创"
+    }
+  ]
+}

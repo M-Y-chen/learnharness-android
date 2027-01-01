@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "soft",
+  "directionTitle": "软件技术",
+  "courseId": "soft-db",
+  "courseTitle": "数据库应用",
+  "pointId": "v2-soft-db-05",
+  "topic": "数据增删改与事务",
+  "chapterNo": 5,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-soft-db-05-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "某商品的价格需要从 20 元调整为 25 元，且只修改指定商品的那一行。在 SQL 中应使用的语句是（　）。",
+      "options": [
+        {"id": "A", "text": "`UPDATE`"},
+        {"id": "B", "text": "`INSERT`"},
+        {"id": "C", "text": "`DELETE`"},
+        {"id": "D", "text": "`CREATE`"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。`UPDATE` 用于修改表中已有数据，典型写法为 `UPDATE 表名 SET 列名 = 新值 WHERE 条件;`，本题用 `UPDATE ... SET price = 25 WHERE ...` 修改指定行。B 的 `INSERT` 用于新增行；C 的 `DELETE` 用于删除行；D 的 `CREATE` 用于创建表、索引等数据库对象，都不用于修改已有数据。",
+      "tags": ["SQL", "UPDATE", "数据修改"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-05-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "账户表中 A 账户余额为 500 元、B 账户余额为 300 元。某事务执行转账：先从 A 账户转出 100 元到 B 账户，即先执行 `UPDATE accounts SET balance = balance - 100 WHERE id = 'A';`，再执行 `UPDATE accounts SET balance = balance + 100 WHERE id = 'B';`。在第一条语句执行成功、第二条语句执行前，数据库发生故障导致该事务回滚。此时（　）。",
+      "options": [
+        {"id": "A", "text": "A 账户余额为 400 元，B 账户余额为 300 元，因为第一条语句已经执行成功。"},
+        {"id": "B", "text": "A 账户余额为 500 元，B 账户余额为 400 元。"},
+        {"id": "C", "text": "A 账户余额为 400 元，B 账户余额为 400 元。"},
+        {"id": "D", "text": "A 账户余额为 500 元，B 账户余额为 300 元，整个事务的修改都被撤销。"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。事务具有原子性，事务中尚未提交的修改在回滚时会被全部撤销。故障发生在事务提交前，第一条语句对 A 账户的扣减也被回滚，A、B 两个账户都恢复到事务开始前的 500 元和 300 元。A 错误：只看第一条语句已执行，忽略了回滚会撤销未提交的修改；B 错误：第二条语句尚未执行，B 不会被加款；C 错误：两条修改都不会保留。",
+      "tags": ["SQL", "事务", "回滚", "原子性"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-05-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "库存表 inventory(product_id, product_name, stock, status)，其中 product_id 为主键，status 取值为“在售”或“已下架”。请回答：\n（1）把 product_id 为 `'P01'` 的商品库存增加 10，写出 SQL 语句。\n（2）删除库存为 0 且状态为“已下架”的商品记录，写出 SQL 语句；执行前应先做什么来降低误删风险？\n（3）某事务需要把商品 A 的库存减 5，同时把商品 B 的库存加 5，要求两步要么都成功、要么都不生效。请写出应使用的关键事务语句（开启事务、提交、回滚）。\n（4）如果执行 `UPDATE` 时漏写 `WHERE` 子句，会发生什么？应如何避免？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）`UPDATE inventory SET stock = stock + 10 WHERE product_id = 'P01';`。\n（2）`DELETE FROM inventory WHERE stock = 0 AND status = '已下架';`。执行前应先用相同的 `WHERE` 条件执行 `SELECT`，确认将要删除的记录确实是目标数据（必要时先备份），再执行删除。\n（3）应使用事务控制语句。示例：`START TRANSACTION;`（或 `BEGIN;`）→ `UPDATE inventory SET stock = stock - 5 WHERE product_id = 'A';` → `UPDATE inventory SET stock = stock + 5 WHERE product_id = 'B';` → 两步都成功则执行 `COMMIT;`；若其中一步出错则执行 `ROLLBACK;`，撤销本事务中已做的修改。\n（4）漏写 `WHERE` 会修改表中所有行的库存，造成全表数据被误改。应确认更新条件、先在 `WHERE` 中写好并核对影响范围；可先用相同条件的 `SELECT` 查看将影响的行，执行时关注返回的影响行数，并在事务中操作，发现异常及时回滚。\n评分要点：第(1)问写出正确的 `UPDATE ... SET stock = stock + 10 WHERE ...` 得 1 分；第(2)问写出正确的 `DELETE` 条件并答出先 `SELECT` 核对得 2 分；第(3)问答出开启事务、`COMMIT` 与 `ROLLBACK` 的作用并写出两步更新得 2 分；第(4)问答出会更新全表及避免措施得 1 分。语句大小写、末尾分号不影响评分，等价写法同样给分。",
+      "explanation": "本题考查数据增删改的基本写法与事务控制。`UPDATE`、`DELETE` 的 `WHERE` 条件决定影响范围，漏写会作用于全表，因此执行前要先核对；事务通过 `COMMIT` 与 `ROLLBACK` 保证多条修改的原子性，发生错误时回滚到事务开始前的状态。",
+      "tags": ["SQL", "UPDATE", "DELETE", "事务", "COMMIT", "ROLLBACK"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-soft-db-05-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "某开发人员在一次数据维护操作后，对 `UPDATE`、`INSERT` 以及事务的提交与回滚提出了如下理解。其中正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "事务具有原子性：一个事务中的多条修改要么一起生效，要么在回滚时一起撤销，不会只保留其中一部分。"},
+        {"id": "B", "text": "只要事务中的某条语句执行成功，它的修改就已经永久生效，即使之后执行 `ROLLBACK` 也无法撤销。"},
+        {"id": "C", "text": "使用 `INSERT INTO 表名 VALUES (值1, 值2, ...)` 插入数据时，必须为表中的所有列都提供值，且不能通过指定列名的方式只插入部分列。"},
+        {"id": "D", "text": "使用 `DELETE` 或 `UPDATE` 时，先用 `SELECT` 按相同条件查询将要影响的行，确认无误后再执行，可以降低误操作风险。"}
+      ],
+      "answer": ["A", "D"],
+      "reference": "",
+      "explanation": "正确答案：A、D。A 正确：原子性是事务的基本特性，多条修改在回滚时整体撤销。D 正确：先用相同条件查询确认影响范围，是避免误删、误改的常用做法。B 错误：事务提交之前，修改并未永久生效；执行 `ROLLBACK` 会撤销该事务中尚未提交的修改。C 错误：`INSERT` 可以指定列名，只给部分列赋值，例如 `INSERT INTO 表名 (列1, 列2) VALUES (值1, 值2);`，未列出的列取默认值、自增值或 NULL（若允许）。",
+      "tags": ["SQL", "事务", "INSERT", "ROLLBACK", "数据操作"],
+      "source": "原创"
+    }
+  ]
+}

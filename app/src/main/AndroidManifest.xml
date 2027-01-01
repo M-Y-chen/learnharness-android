@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- 权限：INTERNET 用于用户自行配置的模型服务、可选账号同步与云端语音；RECORD_AUDIO 仅在用户主动点麦克风录制云端语音时使用。
-         录音只在内存中暂存并上传 DeepSeek 云端转写，不写磁盘、不记录日志；无存储、相册、位置等其他权限。 -->
+    <!-- 权限：INTERNET 用于用户自行配置的模型服务、可选账号同步、云端语音（自备 Key 直连 DeepSeek 或理阶 Pro 代理）与可选下载本地语音模型；
+         RECORD_AUDIO 仅在用户主动点麦克风且「语音输入」开关开启、有可用来源时使用。
+         录音只在内存中暂存：经自备 Key 直连 / 理阶 Pro 代理转写，或本地模型离线识别；不写音频文件、不记录日志；无存储、相册、位置等其他权限。 -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <!-- 复习提醒（本地通知）：Android 13+ 运行时通知权限；开机/时区/时间变化后重排本地闹钟；

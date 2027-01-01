@@ -72,8 +72,8 @@ import com.mychen.learnharness.ui.components.ReviewDateText
 import com.mychen.learnharness.ui.components.completedCountOn
 import com.mychen.learnharness.ui.components.dueDayText
 import com.mychen.learnharness.ui.components.lastReviewedText
+import com.mychen.learnharness.ui.components.markdownToReadableText
 import com.mychen.learnharness.ui.components.overdueTasksOf
-import com.mychen.learnharness.ui.components.plainText
 import com.mychen.learnharness.ui.components.reminderSummary
 import com.mychen.learnharness.ui.components.selectedDayLabel
 import com.mychen.learnharness.ui.components.snoozeActive
@@ -117,6 +117,12 @@ fun ReviewScreen(
     onEnrollSource: (sourceId: String) -> Boolean = { true },
     onRemoveItem: (itemId: String) -> Boolean = { true },
     onSetSuspended: (itemId: String, suspended: Boolean) -> Boolean = { _, _ -> true },
+    /** 复习测试模式：开启后显示「测试：全部立即到期」按钮与条目菜单「立即到期（测试）」；默认关闭保持兼容。 */
+    testMode: Boolean = false,
+    /** 测试模式：把所有未暂停条目设为今天到期并清 snooze，返回实际修改条数。 */
+    onForceAllDue: () -> Int = { 0 },
+    /** 测试模式：把单个未暂停条目设为今天到期并清 snooze，返回是否成功。 */
+    onForceDue: (String) -> Boolean = { false },
     onSnooze: (itemId: String, minutes: Int) -> Boolean = { _, _ -> true },
     onRemindTomorrow: (itemId: String) -> Boolean = { true },
     onSaveOverride: (itemId: String, override: Override?) -> Boolean = { _, _ -> true },
@@ -162,6 +168,7 @@ fun ReviewScreen(
     var overrideTarget by remember { mutableStateOf<ReviewItem?>(null) }
     var removeTarget by remember { mutableStateOf<ReviewItem?>(null) }
     var exportError by remember { mutableStateOf<String?>(null) }
+    var testForceResult by rememberSaveable { mutableStateOf<String?>(null) }
 
     // 通知点击应落在复习根页面（而非已恢复/停留的设置子页或弹窗）。openRequest 在
     // LearnHarnessApp 消费 open_review 时自增；这里响应式关闭所有覆层。
@@ -330,6 +337,23 @@ fun ReviewScreen(
                 }
             }
 
+            // ---------------- 复习测试模式（仅 testMode 开启且存在未暂停条目时显示） ----------------
+            if (testMode && allItems.any { !it.suspended }) {
+                item(key = "review_test_mode") {
+                    ReviewTestForceAllCard(
+                        result = testForceResult,
+                        onForceAll = {
+                            val changed = runCatching { onForceAllDue() }.getOrDefault(0)
+                            testForceResult = if (changed > 0) {
+                                "已将 $changed 条设为今天到期"
+                            } else {
+                                "没有需要修改的条目"
+                            }
+                        },
+                    )
+                }
+            }
+
             // ---------------- 今日统计 ----------------
             item(key = "stats") {
                 TodaySummaryCard(
@@ -432,6 +456,8 @@ fun ReviewScreen(
                         onToggleSuspend = { onSetSuspended(item.id, !item.suspended) },
                         onEditOverride = { overrideTarget = item },
                         onRemove = { removeTarget = item },
+                        testMode = testMode,
+                        onForceDue = onForceDue,
                     )
                 }
             }
@@ -483,6 +509,8 @@ fun ReviewScreen(
                     onToggleSuspend = { onSetSuspended(item.id, !item.suspended) },
                     onEditOverride = { overrideTarget = item },
                     onRemove = { removeTarget = item },
+                    testMode = testMode,
+                    onForceDue = onForceDue,
                 )
             }
 
@@ -680,6 +708,48 @@ private fun ReminderCard(
     }
 }
 
+/**
+ * 与 [com.mychen.learnharness.review.ReviewStore.forceDue] 的变更条件一致：
+ * 未暂停且（未到期或带 snooze）；已到期且无 snooze 时调用不会变更，不显示测试入口。
+ */
+private fun wouldChangeOnForceDue(item: ReviewItem, today: String): Boolean =
+    !item.suspended && (!item.isDue(today) || item.snoozeUntil != null)
+
+/** 复习测试模式顶部卡片：直接执行「全部立即到期」，并在按钮附近显示结果（无需额外确认）。 */
+@Composable
+private fun ReviewTestForceAllCard(
+    result: String?,
+    onForceAll: () -> Unit,
+) {
+    val colors = MaterialTheme.colorScheme
+    Surface(
+        modifier = Modifier.fillMaxWidth().testTag("review_test_mode_card"),
+        shape = RoundedCornerShape(12.dp),
+        color = colors.surfaceContainerLow,
+        border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
+    ) {
+        Column(modifier = Modifier.padding(12.dp)) {
+            LearnOutlinedButton(
+                onClick = onForceAll,
+                modifier = Modifier.fillMaxWidth().height(48.dp).testTag("review_test_force_all"),
+            ) {
+                Icon(LearnIcons.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(6.dp))
+                Text("测试：全部立即到期")
+            }
+            if (result != null) {
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    text = result,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.primary,
+                    modifier = Modifier.testTag("review_test_force_all_result"),
+                )
+            }
+        }
+    }
+}
+
 // ---------------------------------------------------------------------------
 // 任务卡片（选中日期列表）
 // ---------------------------------------------------------------------------
@@ -696,6 +766,8 @@ private fun ReviewTaskCard(
     onToggleSuspend: () -> Unit,
     onEditOverride: () -> Unit,
     onRemove: () -> Unit,
+    testMode: Boolean,
+    onForceDue: (String) -> Boolean,
 ) {
     val colors = MaterialTheme.colorScheme
     val extended = LocalLearnColors.current
@@ -741,6 +813,7 @@ private fun ReviewTaskCard(
                         color = colors.onSurfaceVariant,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.testTag("review_task_summary_${item.id}"),
                     )
                 }
                 Box {
@@ -752,6 +825,17 @@ private fun ReviewTaskCard(
                         modifier = Modifier.testTag("review_task_more_${item.id}"),
                     )
                     LearnDropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+                        if (testMode && wouldChangeOnForceDue(item, todayDate.toString())) {
+                            DropdownMenuItem(
+                                text = { Text("立即到期（测试）") },
+                                leadingIcon = { Icon(LearnIcons.Refresh, contentDescription = null) },
+                                onClick = {
+                                    menuOpen = false
+                                    onForceDue(item.id)
+                                },
+                                modifier = Modifier.testTag("review_force_due_${item.id}"),
+                            )
+                        }
                         DropdownMenuItem(
                             text = { Text("稍后 10 分钟") },
                             leadingIcon = { Icon(LearnIcons.Bell, contentDescription = null) },
@@ -871,6 +955,8 @@ private fun AllItemRow(
     onToggleSuspend: () -> Unit,
     onEditOverride: () -> Unit,
     onRemove: () -> Unit,
+    testMode: Boolean,
+    onForceDue: (String) -> Boolean,
 ) {
     val colors = MaterialTheme.colorScheme
     var menuOpen by remember { mutableStateOf(false) }
@@ -931,6 +1017,17 @@ private fun AllItemRow(
                     modifier = Modifier.testTag("review_all_more_${item.id}"),
                 )
                 LearnDropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+                    if (testMode && wouldChangeOnForceDue(item, todayDate.toString())) {
+                        DropdownMenuItem(
+                            text = { Text("立即到期（测试）") },
+                            leadingIcon = { Icon(LearnIcons.Refresh, contentDescription = null) },
+                            onClick = {
+                                menuOpen = false
+                                onForceDue(item.id)
+                            },
+                            modifier = Modifier.testTag("review_force_due_${item.id}"),
+                        )
+                    }
                     if (!item.suspended) {
                         DropdownMenuItem(
                             text = { Text("开始复习") },
@@ -984,7 +1081,8 @@ private fun UnenrolledSourceRow(
     val summary = buildString {
         val session = source.sessionTitle?.trim().orEmpty()
         if (session.isNotEmpty()) append("来自：$session")
-        val body = plainText(source.content)
+        // 单行摘要用轻量可读化，避免 `$...$` / `\frac` 源码漏出；真正的公式排版见要点正文与练习简介。
+        val body = markdownToReadableText(source.content)
         if (body.isNotEmpty()) {
             if (isNotEmpty()) append(" · ")
             append(body)
@@ -1016,6 +1114,7 @@ private fun UnenrolledSourceRow(
                     color = colors.onSurfaceVariant,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.testTag("review_source_summary_${source.id}"),
                 )
                 Text(
                     text = if (source.suppressed) "未入队 · 曾手动移除，可重新加入" else "未入队 · 不参与到期与提醒",
@@ -1171,7 +1270,8 @@ private fun ReviewInfoDialog(onDismiss: () -> Unit) {
 /** 条目摘要：优先来源标题，其次清洗后的正文；都没有时给兜底文案。 */
 private fun itemSummary(item: ReviewItem): String {
     val source = item.sourceTitle?.trim().orEmpty()
-    val body = plainText(item.content).take(80)
+    // 单行摘要无法承载 MarkdownText，先用轻量转换把常见 LaTeX 变为可读文本，避免 `$...$` / `\frac` 漏出。
+    val body = markdownToReadableText(item.content).take(80)
     return when {
         source.isNotEmpty() && body.isNotEmpty() -> "来自：$source · $body"
         source.isNotEmpty() -> "来自：$source"

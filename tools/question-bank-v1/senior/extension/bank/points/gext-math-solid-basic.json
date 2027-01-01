@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-math",
+  "categoryTitle": "数学",
+  "pointId": "gext-math-solid-basic",
+  "topic": "空间几何体与点线面关系",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-math-solid-basic-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "已知圆锥的底面半径为 $1$，高为 $3$，则该圆锥的体积为（　　）",
+      "options": [
+        {"id": "A", "text": "$\\pi$"},
+        {"id": "B", "text": "$3\\pi$"},
+        {"id": "C", "text": "$\\frac{\\pi}{3}$"},
+        {"id": "D", "text": "$2\\pi$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。圆锥的体积 $V=\\frac13\\pi r^2h=\\frac13\\times\\pi\\times1^2\\times3=\\pi$，选 A。B 项 $3\\pi$ 漏掉了公式中的 $\\frac13$；C 项 $\\frac{\\pi}{3}$ 是把 $r^2$ 误当成 $r$ 或漏乘高；D 项 $2\\pi$ 是计算错误。",
+      "tags": ["圆锥", "体积", "空间几何体"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-solid-basic-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "设 $m,n$ 是两条不同的直线，$\\alpha,\\beta$ 是两个不同的平面。下列命题中正确的是（　　）",
+      "options": [
+        {"id": "A", "text": "若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\parallel n$"},
+        {"id": "B", "text": "若 $m\\perp\\alpha$，$n\\perp\\alpha$，则 $m\\parallel n$"},
+        {"id": "C", "text": "若 $m\\parallel\\alpha$，$m\\parallel\\beta$，则 $\\alpha\\parallel\\beta$"},
+        {"id": "D", "text": "若 $\\alpha\\perp\\beta$，$m\\subset\\alpha$，则 $m\\perp\\beta$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。B 正确：垂直于同一个平面的两条直线平行，这是线面垂直的性质定理。A 错误：$m,n$ 都平行于 $\\alpha$ 时，它们可能相交、平行或异面，例如在平面 $\\alpha$ 上方与 $\\alpha$ 平行的一个平面内取两条相交直线，它们都与 $\\alpha$ 平行。C 错误：$\\alpha,\\beta$ 可能相交，例如取两个相交平面，再取一条与它们都平行的直线。D 错误：面面垂直时，一个平面内只有垂直于交线的直线才垂直于另一个平面，$m$ 也可能平行于交线。",
+      "tags": ["点线面位置关系", "线面平行", "线面垂直", "面面垂直"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-solid-basic-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的正方形，$PA\\perp$ 平面 $ABCD$，且 $PA=2$。\n（1）求证：$BD\\perp$ 平面 $PAC$；\n（2）求三棱锥 $P-ABD$ 的体积。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）证明见下；（2）$\\frac43$。\n（1）因为 $ABCD$ 是正方形，所以 $BD\\perp AC$。因为 $PA\\perp$ 平面 $ABCD$，$BD\\subset$ 平面 $ABCD$，所以 $PA\\perp BD$。又 $PA\\cap AC=A$，$PA,AC\\subset$ 平面 $PAC$，所以 $BD\\perp$ 平面 $PAC$。\n（2）三棱锥 $P-ABD$ 的底面 $\\triangle ABD$ 的面积为 $S_{\\triangle ABD}=\\frac12\\times AB\\times AD=\\frac12\\times2\\times2=2$。因为 $PA\\perp$ 平面 $ABCD$，所以 $PA$ 是三棱锥 $P-ABD$ 的高，$h=PA=2$。因此 $V_{P-ABD}=\\frac13S_{\\triangle ABD}\\cdot PA=\\frac13\\times2\\times2=\\frac43$。\n评分要点：①由正方形得 $BD\\perp AC$，得 2 分；②由 $PA\\perp$ 平面 $ABCD$ 得 $PA\\perp BD$，得 2 分；③说明 $PA\\cap AC=A$ 且两直线在平面 $PAC$ 内，得 1 分；④求出 $S_{\\triangle ABD}=2$，得 2 分；⑤说明 $PA$ 为高并求得体积 $\\frac43$，得 3 分。本题满分 10 分。",
+      "explanation": "思路：第（1）问用线面垂直的判定定理，需在平面 $PAC$ 内找到两条相交直线都与 $BD$ 垂直；第（2）问以 $\\triangle ABD$ 为底面，$PA$ 为高，用锥体体积公式。易错点：证明线面垂直时漏写“两条直线相交”或“直线在平面内”的条件；求体积时误把 $PB$ 或 $PD$ 当作高；把三棱锥体积公式漏掉 $\\frac13$。",
+      "tags": ["线面垂直", "判定定理", "三棱锥体积", "证明"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-solid-basic-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "设 $l,m$ 是两条不同的直线，$\\alpha,\\beta$ 是两个不同的平面。下列命题中，正确的有（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "若直线 $l$ 上有两个点到平面 $\\alpha$ 的距离相等，则 $l\\parallel\\alpha$"},
+        {"id": "B", "text": "若两个不同的平面都垂直于同一条直线，则这两个平面平行"},
+        {"id": "C", "text": "若平面 $\\alpha\\parallel$ 平面 $\\beta$，且直线 $l\\perp\\alpha$，则 $l\\perp\\beta$"},
+        {"id": "D", "text": "若直线 $l$ 与平面 $\\alpha$ 内的无数条直线都垂直，则 $l\\perp\\alpha$"}
+      ],
+      "answer": ["B", "C"],
+      "reference": "",
+      "explanation": "正确答案：BC。A 错误：若直线 $l$ 与平面 $\\alpha$ 相交，且交点是 $l$ 上两点所连线段的中点，则这两点到 $\\alpha$ 的距离相等，但 $l$ 与 $\\alpha$ 相交；$l\\subset\\alpha$ 时也满足距离均为 $0$，所以不一定平行。B 正确：两个不同平面都垂直于同一条直线，则它们平行。C 正确：由 $\\alpha\\parallel\\beta$，$l\\perp\\alpha$，根据线面垂直与面面平行的性质，得 $l\\perp\\beta$。D 错误：平面 $\\alpha$ 内与 $l$ 垂直的无数条直线可能互相平行，例如 $l\\subset\\alpha$ 时，$l$ 垂直于 $\\alpha$ 内与它垂直的无数条直线，但 $l$ 并不垂直于 $\\alpha$。",
+      "tags": ["点线面位置关系", "面面平行", "线面垂直", "反例"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-solid-basic-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "已知三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$AB\\perp BC$，$PA=AB=2$，$BC=2\\sqrt2$，则该三棱锥外接球的表面积为（　　）",
+      "options": [
+        {"id": "A", "text": "$8\\pi$"},
+        {"id": "B", "text": "$12\\pi$"},
+        {"id": "C", "text": "$16\\pi$"},
+        {"id": "D", "text": "$32\\pi$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。由 $PA\\perp$ 平面 $ABC$ 得 $PA\\perp AB$，$PA\\perp BC$；又 $AB\\perp BC$，所以可以以 $A$ 为一个顶点，将三棱锥补成以 $AB,BC,PA$ 为长、宽、高的长方体，其中 $AB=2$，$BC=2\\sqrt2$，$PA=2$，三棱锥的四个顶点都是该长方体的顶点。长方体的体对角线长为 $\\sqrt{2^2+(2\\sqrt2)^2+2^2}=\\sqrt{4+8+4}=4$，即外接球的直径 $2R=4$，所以 $R=2$，外接球表面积 $S=4\\pi R^2=16\\pi$，选 C。A 项 $8\\pi$、B 项 $12\\pi$、D 项 $32\\pi$ 均由把棱长或面对角线误当作外接球直径（或半径）、或模长计算错误所得；注意外接球直径是长方体的体对角线，而不是某一条棱长。",
+      "tags": ["外接球", "补形法", "长方体", "表面积"],
+      "source": "原创"
+    }
+  ]
+}

@@ -1,0 +1,2059 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-log-delivery-a",
+  "title": "配送主管助理岗位笔试模拟卷（A卷）",
+  "jobId": "job-log-delivery",
+  "jobTitle": "配送主管助理",
+  "familyId": "fam-logistics",
+  "familyTitle": "物流与供应链",
+  "directionId": "log",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-delivery-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "配送主管助理在早班作业开始前，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "等配送员到齐后由配送员自行决定当天线路和订单分配"
+        },
+        {
+          "id": "B",
+          "text": "只统计已到岗人数，订单量和到货情况等上班后再了解"
+        },
+        {
+          "id": "C",
+          "text": "核对当日订单量与配送区域、到货和库存情况、配送员出勤及车辆装备状态，合理安排分拣、装车和配送任务"
+        },
+        {
+          "id": "D",
+          "text": "为提高效率，取消班前交接，直接开始分拣和装车"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。班前准备要掌握订单、到货、人员、车辆装备等关键信息，并据此安排分拣、装车和配送，是站点当日有序运转的基础。A 项线路和订单应由站点统筹安排，不能完全由配送员各自决定；B 项不掌握订单量和到货情况，无法合理排班和分拣；D 项取消交接容易遗漏未完成订单、异常件和安全事项。",
+      "tags": [
+        "配送主管助理",
+        "班前准备",
+        "站点管理"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-delivery-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "关于配送站点的配送员排班，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为了绝对公平，所有人每天必须安排相同班次和相同线路，不考虑个人情况"
+        },
+        {
+          "id": "B",
+          "text": "订单多时尽量安排同一批人连续加班，不用轮换和休息"
+        },
+        {
+          "id": "C",
+          "text": "排班只需考虑配送员人数，不必参考订单量的时段分布"
+        },
+        {
+          "id": "D",
+          "text": "根据订单量预测和时段高峰合理配置班次与人数，兼顾区域差异、配送员休息和劳动强度，做到人岗匹配、相对公平"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。排班要以订单量和时段分布为依据，结合区域、线路和配送员情况合理配置，同时保障必要休息。A 项形式上的平均分配未必合理，会忽视线路难度和员工实际；B 项长期疲劳作业影响安全和服务质量，应控制连续加班并安排轮休；C 项不看时段分布，容易高峰运力不足、平峰人员闲置。",
+      "tags": [
+        "配送主管助理",
+        "人员排班",
+        "订单预测"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-delivery-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "配送站点进行订单分拣时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按配送区域或线路将订单商品分入对应格口或周转箱，同一订单集中放置、标识清楚，并核对订单信息"
+        },
+        {
+          "id": "B",
+          "text": "把所有订单的商品混放在一个大筐里，装车时再按记忆分配"
+        },
+        {
+          "id": "C",
+          "text": "先按商品品类分堆，不必区分订单和配送区域"
+        },
+        {
+          "id": "D",
+          "text": "分拣完成后无需复核，直接封箱装车"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。按配送区域或线路分拣、同一订单集中并清楚标识，便于复核和装车，减少串单、错分。B 项混放后凭记忆分配，极易错分漏发；C 项只按品类分堆，后续仍需二次分拣，效率和准确性都低；D 项分拣后复核是拦截错分漏分的关键环节，不能省略。",
+      "tags": [
+        "配送主管助理",
+        "订单分拣",
+        "分拣复核"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-delivery-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "配送站点将分拣好的订单装车时，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "所有包裹随意堆叠，先到先装，不必区分线路和送达顺序"
+        },
+        {
+          "id": "B",
+          "text": "按配送线路和送达顺序装车，先送达的货物靠外侧或后装，重货在下、轻货在上，易碎和生鲜品分开固定"
+        },
+        {
+          "id": "C",
+          "text": "为多装货，把重货压在生鲜和易碎品上，节省车厢空间"
+        },
+        {
+          "id": "D",
+          "text": "装车完成后无需与配送员核对，直接让配送员出发"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。按线路和送达顺序装车、先送后装或靠外侧，并做到重下轻上、易碎生鲜分开固定，可提高卸货效率、减少破损。A 项随意堆叠会导致翻找困难、压损和漏送；C 项重货压生鲜和易碎品会造成破损、污染；D 项装车交接应核对订单件数和线路，避免错装漏装。",
+      "tags": [
+        "配送主管助理",
+        "装车顺序",
+        "货物防护"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-delivery-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "配送员将包裹送达客户并完成签收后，配送主管助理应要求配送员（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要把包裹交给客户即可，无需在系统中操作"
+        },
+        {
+          "id": "B",
+          "text": "为节省时间，可先统一点击“已签收”，等回站点后再补传签收凭证"
+        },
+        {
+          "id": "C",
+          "text": "及时在系统中确认妥投、上传签收凭证，遇到拒收、代收或部分签收时如实注明原因和数量"
+        },
+        {
+          "id": "D",
+          "text": "客户不在时可由配送员自行签收并标注客户已收"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。及时确认妥投、上传签收凭证，并对拒收、代收、部分签收等异常如实注明，才能保证物流信息真实、可追溯。A 项未在系统中确认会影响时效统计和客户查询；B 项未送达先点签收属于虚假妥投，容易引发投诉；D 项客户不在时应联系客户并按约定放置、改约或退回，不能代签并标注客户已收。",
+      "tags": [
+        "配送主管助理",
+        "签收管理",
+        "妥投回传"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-log-delivery-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "关于配送员骑行配送车辆的道路交通安全，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为赶时效，可以闯红灯或逆行，只要没有车辆经过"
+        },
+        {
+          "id": "B",
+          "text": "骑行时可以不戴安全头盔，以便听清导航和客户电话"
+        },
+        {
+          "id": "C",
+          "text": "雨天路滑，应加速通过积水路段，减少在路上的时间"
+        },
+        {
+          "id": "D",
+          "text": "应正确佩戴安全头盔，遵守交通信号和通行规则，不逆行、不闯红灯、不超速，恶劣天气减速慢行"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。佩戴安全头盔、遵守交通信号和通行规则，是配送员人身安全的基本保障。A 项闯红灯、逆行违法且极易引发事故；B 项头盔是重要防护装备，不能以听导航为由不戴；C 项雨天积水路段加速易侧滑、涉水，应减速观察或绕行。",
+      "tags": [
+        "配送主管助理",
+        "配送安全",
+        "交通规则"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-01",
+      "topic": "仓库规划与储位管理",
+      "prompt": "某仓库在规划储位时，将出入库频率高、周转快的商品安排在靠近出入口和主通道的储位，将周转慢的商品安排在库区深处。这种做法体现的储位分配原则是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "周转率原则"
+        },
+        {
+          "id": "B",
+          "text": "先进先出原则"
+        },
+        {
+          "id": "C",
+          "text": "重量特性原则"
+        },
+        {
+          "id": "D",
+          "text": "关联性原则"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。周转率原则要求根据商品出入库频率和周转速度分配储位，把周转快、出入库频繁的商品放在靠近出入口和主通道的位置，以缩短搬运距离、提高作业效率。B 先进先出原则强调先入库的商品先出库；C 重量特性原则强调重货放在低层、轻货放在高层，保证货架稳定和作业安全；D 关联性原则强调将经常一起拣选或配套的商品安排在相邻储位，均与题干描述不符。",
+      "tags": [
+        "储位管理",
+        "周转率原则",
+        "仓库规划"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-01",
+      "topic": "物流概念与物流系统",
+      "prompt": "现代物流活动中，物品从供应地向接收地的实体流动过程，以及对运输、储存、装卸搬运、包装、流通加工、配送、信息处理等基本功能实施有机结合的活动，称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物流"
+        },
+        {
+          "id": "B",
+          "text": "商流"
+        },
+        {
+          "id": "C",
+          "text": "资金流"
+        },
+        {
+          "id": "D",
+          "text": "信息流"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。物流是物品从供应地向接收地的实体流动过程，并根据实际需要将运输、储存、装卸搬运、包装、流通加工、配送、信息处理等基本功能有机结合。B 商流主要解决商品所有权转移问题，不直接组织实物的空间和时间移动；C 资金流是伴随交易发生的资金支付与结算活动；D 信息流是物流相关信息的产生、传递和处理，均不是题干所描述的实体流动过程。",
+      "tags": [
+        "物流概念",
+        "商流",
+        "资金流"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "计算 998 × 37 的结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "36926"
+        },
+        {
+          "id": "B",
+          "text": "36962"
+        },
+        {
+          "id": "C",
+          "text": "35926"
+        },
+        {
+          "id": "D",
+          "text": "37074"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把 998 看作 1000 − 2，则 998 × 37 = 1000 × 37 − 2 × 37 = 37000 − 74 = 36926。B 项 36962 与正确结果相差 36，是减法计算出错得到的；C 项 35926 明显偏小，相当于把 998 误当作约 971；D 项 37074 是把 2 × 37 = 74 加到了 37000 上，没有减去，属于符号处理错误。",
+      "tags": [
+        "速算",
+        "凑整",
+        "乘法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-02",
+      "topic": "入库验收与保管",
+      "prompt": "货物到库后，仓库工作人员依据送货单、采购订单等，对货物的品名、规格、数量、包装和外观质量进行核对与检查，并办理接收手续，这一环节称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "出库复核"
+        },
+        {
+          "id": "B",
+          "text": "盘点"
+        },
+        {
+          "id": "C",
+          "text": "入库验收"
+        },
+        {
+          "id": "D",
+          "text": "流通加工"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。入库验收是货物到库后、正式入库前，依据合同、送货单和采购订单等对品名、规格、数量、包装、外观质量及随货单证进行核对检查，并办理接收手续的作业。A 出库复核是发货前核对出库商品；B 盘点是对在库商品进行数量清点和账实核对；D 流通加工是对商品进行分装、贴标等增值加工，均不是到货接收检查环节。",
+      "tags": [
+        "入库验收",
+        "仓储作业",
+        "验收内容"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-02",
+      "topic": "物流功能与作业流程",
+      "prompt": "在物流的基本功能中，通过储存保管调节生产与消费在时间上的矛盾、创造“时间效用”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "运输"
+        },
+        {
+          "id": "B",
+          "text": "装卸搬运"
+        },
+        {
+          "id": "C",
+          "text": "储存"
+        },
+        {
+          "id": "D",
+          "text": "流通加工"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。储存是指物品在仓库等场所的存放和保管，主要解决生产与消费在时间上的矛盾，使物品在需要的时间可用，创造时间效用。A 运输主要实现物品在空间上的位移，创造空间效用；B 装卸搬运是物品在节点内短距离的移动和装卸，为运输、储存等环节服务；D 流通加工是对物品进行分装、贴标、简单加工等增值作业，不主要通过存放来调节时间供求。",
+      "tags": [
+        "物流功能",
+        "储存",
+        "时间效用"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "prompt": "某部门男员工与女员工人数之比为 3∶5，该部门共有员工 40 人，则男员工有（　）人。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。男、女员工人数比为 3∶5，总份数为 3 + 5 = 8，每份对应 40 ÷ 8 = 5（人），男员工占 3 份，即 3 × 5 = 15（人）。A 项 8 是男、女员工的总份数，不是男员工人数；B 项 12 与按比例分配的结果不符；D 项 25 是女员工人数（5 × 5），不是男员工人数。",
+      "tags": [
+        "比例",
+        "份数",
+        "按比分配"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-03",
+      "topic": "库存控制与盘点",
+      "prompt": "在库存控制中，把库存商品按占用资金多少或重要程度分为 A、B、C 三类，对 A 类商品重点控制、对 C 类商品简化管理，这种库存管理方法称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先进先出法"
+        },
+        {
+          "id": "B",
+          "text": "ABC 分类法"
+        },
+        {
+          "id": "C",
+          "text": "经济订货批量法"
+        },
+        {
+          "id": "D",
+          "text": "定期盘点法"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。ABC 分类法根据库存商品占用资金的多少或对生产经营的重要程度，把商品分为 A、B、C 三类，A 类品种少、占用资金多，作为重点控制对象；B 类次之；C 类品种多、占用资金少，可简化管理。A 先进先出法是一种存货发出计价和批次管理方法；C 经济订货批量法用于确定使订货成本和储存成本之和较低的订货批量；D 定期盘点法是按固定周期清点库存的方法，均不是题目描述的 ABC 分类管理。",
+      "tags": [
+        "库存控制",
+        "ABC 分类法",
+        "库存管理"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-03",
+      "topic": "物流设施与设备",
+      "prompt": "由高层货架、巷道堆垛机、出入库输送系统和控制系统等组成，能够自动完成货物存取作业的仓储设施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "普通平房仓库"
+        },
+        {
+          "id": "B",
+          "text": "自动化立体仓库"
+        },
+        {
+          "id": "C",
+          "text": "保税仓库"
+        },
+        {
+          "id": "D",
+          "text": "露天堆场"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。自动化立体仓库利用高层货架存储货物，通过巷道堆垛机、出入库输送系统和控制系统等自动完成存取，能提高空间利用率和出入库效率。A 普通平房仓库以人工或普通叉车作业为主，不具备自动存取系统；C 保税仓库是经海关批准用于存放保税货物的仓库，按监管属性划分，与是否自动存取无关；D 露天堆场用于存放不怕日晒雨淋的大宗或重型货物，不属于自动化立体仓库。",
+      "tags": [
+        "物流设施",
+        "自动化立体仓库",
+        "仓储设备"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-warehouse-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-04",
+      "topic": "拣货、复核与出库",
+      "prompt": "仓库根据客户订单或出库单，从储位把指定品名、规格和数量的商品拣取出来，并集中到待发货区的作业称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "入库验收"
+        },
+        {
+          "id": "B",
+          "text": "上架存放"
+        },
+        {
+          "id": "C",
+          "text": "盘点"
+        },
+        {
+          "id": "D",
+          "text": "拣货"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。拣货（拣选）是依据订单或出库单，从储位拣取指定品名、规格和数量的商品，并集中到复核区或待发货区的作业，是出库作业的核心环节之一。A 入库验收是货物到库时的接收检查；B 上架存放是把经验收的商品放到指定储位；C 盘点是对在库商品进行清点和账实核对，均不是按订单拣取商品。",
+      "tags": [
+        "拣货",
+        "出库作业",
+        "仓储作业"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-log-basic-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-04",
+      "topic": "物流成本与绩效",
+      "prompt": "物流成本的“冰山学说”认为，企业财务报表中直接显现的运输费、仓储费等只是露出水面的一小部分，大量物流成本隐藏在水面以下。这一学说主要说明（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物流成本只有运输和仓储两项"
+        },
+        {
+          "id": "B",
+          "text": "物流成本都可以在财务报表中完整反映"
+        },
+        {
+          "id": "C",
+          "text": "降低物流成本只需压缩运输费用"
+        },
+        {
+          "id": "D",
+          "text": "企业实际发生的物流成本往往大于财务报表中可见的物流费用"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。冰山学说形象地说明，显现于财务报表的运输、仓储等费用只是物流成本的一部分，库存持有、订单处理、信息管理、物流管理等相关成本往往未被单独列示，实际物流成本高于账面可见部分。A 错误：物流成本还包括包装、装卸搬运、配送、信息和管理等费用；B 错误：许多物流成本分散或隐含在其他科目中，难以在报表中直接完整反映；C 错误：物流成本管理应看总成本，只压缩运输费用可能引起仓储或配送费用上升。",
+      "tags": [
+        "物流成本",
+        "冰山学说",
+        "成本构成"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-delivery-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "关于配送站点的班前准备与交接班，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "班前应核对当日订单量、配送区域、车辆与装备状况、人员出勤，明确重点客户和时效要求"
+        },
+        {
+          "id": "B",
+          "text": "交接班时应交接未完成订单、异常件、退换件、客户特殊要求及设备工具，并做好记录"
+        },
+        {
+          "id": "C",
+          "text": "前一班未处理完的异常件可以直接放在角落，由下一班自行发现处理"
+        },
+        {
+          "id": "D",
+          "text": "班前会只需点名，不必强调安全和服务要求"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项班前核对订单、区域、人员、车辆和时效要求，是合理排班和分拣的前提；B 项交接班时交接未完成订单、异常件、特殊要求和设备工具并记录，能保证服务连续、责任清晰。C 项异常件放在角落容易遗失、延误和推诿，应交接下来并明确处理责任；D 项班前会应提示安全、服务重点和当日异常，不能只是点名。",
+      "tags": [
+        "配送主管助理",
+        "班前准备",
+        "交接班"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-delivery-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "关于配送站点的订单分拣与复核，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "应按订单或配送波次分拣，把商品分入对应区域、格口或周转箱，标识清楚，防止串单"
+        },
+        {
+          "id": "B",
+          "text": "分拣时发现商品外包装破损或临期，可先按正常商品分拣发出，等客户反馈再处理"
+        },
+        {
+          "id": "C",
+          "text": "复核应核对订单号、客户信息、商品品名规格数量、包装状况以及备注和赠品等"
+        },
+        {
+          "id": "D",
+          "text": "对错分、漏分、破损等异常应做好记录、隔离和补救，避免问题件直接流出"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。A 项按订单或波次分区标识分拣，可防止串单；C 项复核订单号、客户、商品、包装及备注赠品，能拦截缺漏错；D 项对分拣异常记录、隔离和补救，可避免问题件直接送到客户手中。B 项破损、临期商品继续发出会引发投诉和退换，应在分拣环节拦截并按制度处理。",
+      "tags": [
+        "配送主管助理",
+        "分拣复核",
+        "异常件处理"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-delivery-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "关于配送员排班与人员管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为提高人均单量，可安排配送员连续工作 14 小时以上且不安排休息"
+        },
+        {
+          "id": "B",
+          "text": "排班应结合订单量的时段分布和区域差异，合理安排班次与轮休，保障配送员必要休息"
+        },
+        {
+          "id": "C",
+          "text": "应明确配送员的岗位职责、安全规范和服务标准，开展培训与考核，做到奖罚有据"
+        },
+        {
+          "id": "D",
+          "text": "客户催单时，应要求配送员闯红灯、逆行以缩短送达时间"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。B 项依据订单时段和区域差异排班并保障轮休，既满足运力需求，也保护员工健康；C 项明确职责、安全规范和服务标准并开展培训考核，是提升服务质量的基础。A 项长时间连续作业易疲劳，危害安全和健康；D 项闯红灯、逆行违法且危险，不得以客户催单为由违反交通规则。",
+      "tags": [
+        "配送主管助理",
+        "人员排班",
+        "安全规范"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-warehouse-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-01",
+      "topic": "仓库规划与储位管理",
+      "prompt": "关于仓库规划与储位管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "仓库总平面布置应把出入库频繁的作业区安排在靠近库门和主要通道的位置，减少搬运距离"
+        },
+        {
+          "id": "B",
+          "text": "储位编码应具有唯一性，并与库位图、仓储管理系统中的库位信息保持一致"
+        },
+        {
+          "id": "C",
+          "text": "为充分利用空间，重货应尽量放在高层货架，轻货放在底层"
+        },
+        {
+          "id": "D",
+          "text": "储位分配只需考虑商品体积，不必考虑商品特性、周转速度和拣货关联性"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。出入库频繁的作业区靠近库门和主通道，可缩短搬运距离、提高作业效率，A 正确；储位编码应唯一、规范，并与库位图和系统信息一致，避免错拣和找货困难，B 正确。C 错误：重货放高层会增加货架负荷和坠落风险，通常应重货低层、轻货高层；D 错误：储位分配还要考虑商品特性（温湿度、危险品隔离）、周转速度、拣货关联性、保质期和作业安全等，不能只看体积。",
+      "tags": [
+        "仓库规划",
+        "储位编码",
+        "储位分配"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-01",
+      "topic": "计算与估算技巧",
+      "prompt": "关于计算与估算技巧，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "计算 101 × 99 时，可转化为 (100 + 1) × (100 − 1) = 10000 − 1 = 9999。"
+        },
+        {
+          "id": "B",
+          "text": "计算 25 × 32 时，可把 32 拆成 4 × 8，先算 25 × 4 = 100，再乘 8 得 800。"
+        },
+        {
+          "id": "C",
+          "text": "在除法估算中，被除数估大、除数估小，所得的商一定比实际商小。"
+        },
+        {
+          "id": "D",
+          "text": "任何估算都必须把数据四舍五入到整数，否则无法进行估算。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A 项利用平方差公式，101 × 99 = (100 + 1)(100 − 1) = 10000 − 1 = 9999，正确；B 项利用 25 × 4 = 100 凑整，25 × 32 = 25 × 4 × 8 = 100 × 8 = 800，正确。C 项错误：被除数估大、除数估小，都会使商变大，所以估算的商应比实际商大，而不是小；D 项错误：估算可根据需要取整十、整百、整千或取中间值，并不限于四舍五入到整数。",
+      "tags": [
+        "平方差",
+        "凑整",
+        "估算方法"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-02",
+      "topic": "物流功能与作业流程",
+      "prompt": "关于物流基本功能与作业流程，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "运输主要实现物品的空间位移，储存主要调节物品在时间上的供求矛盾"
+        },
+        {
+          "id": "B",
+          "text": "装卸搬运可以脱离运输、储存等环节单独创造物品的使用价值，是物流中最主要的利润来源"
+        },
+        {
+          "id": "C",
+          "text": "配送通常包括备货、储存、分拣、配货、配装、配送运输和送达服务等作业"
+        },
+        {
+          "id": "D",
+          "text": "包装具有保护商品、便于储运和促进销售等作用，可分为运输包装和销售包装"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。运输解决物品的空间位移，储存调节时间上的供求矛盾，A 正确；配送是按客户要求进行的备货、分拣、配货、配装和送达等综合活动，C 正确；包装可以保护商品、方便储运、传递信息和促进销售，按作用可分为运输包装和销售包装，D 正确。B 错误：装卸搬运是连接运输、储存等环节的必要作业，通常不单独创造物品的使用价值，也不是物流中最主要的利润来源；脱离运输、储存等环节孤立看待装卸搬运也不符合物流系统整体性。",
+      "tags": [
+        "物流功能",
+        "配送",
+        "包装",
+        "装卸搬运"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-warehouse-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-03",
+      "topic": "库存控制与盘点",
+      "prompt": "关于库存控制与盘点，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "安全库存越多越好，可以完全消除缺货风险"
+        },
+        {
+          "id": "B",
+          "text": "适当的安全库存可以缓冲需求波动和到货延迟带来的缺货风险，但会增加库存持有成本"
+        },
+        {
+          "id": "C",
+          "text": "定期盘点有利于及时发现账实差异，循环盘点可对重点商品提高盘点频次"
+        },
+        {
+          "id": "D",
+          "text": "盘点只核对数量，不必核对商品的规格、批次和存放状态"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。安全库存用于吸收提前期内需求和到货时间的不确定性，能降低缺货风险，但库存增加会带来资金占用、仓储和保管成本，应合理确定，B 正确；定期盘点按固定周期全面清点，循环盘点则按计划分批轮盘，可对重点或高价值商品提高盘点频次，C 正确。A 错误：安全库存并非越多越好，过量会提高库存持有成本、增加积压和过期风险，且不能完全消除缺货；D 错误：盘点不仅要核对数量，还应核对品名、规格、批次、效期和存放状态，检查有无损坏、积压和异常。",
+      "tags": [
+        "库存控制",
+        "安全库存",
+        "盘点"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "关于行程、工程与利润问题，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一项工程，甲单独做需 6 天完成，乙单独做需 3 天完成，两人合作需要 9 天完成。"
+        },
+        {
+          "id": "B",
+          "text": "两车同时从相距 240 千米的两地相向而行，速度分别为 50 千米/时和 70 千米/时，2 小时后相遇。"
+        },
+        {
+          "id": "C",
+          "text": "某商品按进价提高 40% 定价，若按定价的八折出售，则售价仍高于进价。"
+        },
+        {
+          "id": "D",
+          "text": "甲、乙两人的速度之比为 3∶4，在相同时间内，甲、乙所走路程之比为 4∶3。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。B 项，两车速度和为 50 + 70 = 120（千米/时），相遇时间 = 240 ÷ 120 = 2（小时），正确；C 项，设进价为 1，定价为 1.4，八折售价为 1.4 × 0.8 = 1.12，高于进价，正确。A 项错误：合作效率为 1/6 + 1/3 = 1/2，合作需 2 天，不是 9 天；D 项错误：时间相同时，路程与速度成正比，甲、乙所走路程之比应为 3∶4，而不是 4∶3。",
+      "tags": [
+        "工程",
+        "相遇",
+        "利润",
+        "正比例"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-delivery-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "配送主管助理需要协助完成站点日常管理。请回答：\n(1) 简述配送站点从班前准备到当日配送结束的主要工作流程（至少写出五点）。\n(2) 班前会应重点强调哪些内容？（至少写出三点）\n(3) 当日配送结束后，助理应做好哪些收尾工作？（至少写出两点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 班前准备：核对订单量、到货与库存、人员出勤、车辆装备，安排分拣和排班；② 班前会：通报订单量、区域安排、时效要求、安全和服务注意事项；③ 分拣与复核：按区域或订单分拣、复核、封箱；④ 装车与发车：按线路和送达顺序装车，办理交接，配送员出发；⑤ 在途与异常管理：跟踪配送进度，处理延误、破损、拒收、改约等异常；⑥ 签收回传与回单交接：确认妥投、回收签收凭证；⑦ 班后总结与收尾：统计完成情况、整理异常件和退换件、检查设备、记录日报。\n(2) 班前会重点：当日订单量和重点区域、时效要求及重点客户；安全提醒（佩戴头盔、遵守交规、恶劣天气注意事项）；服务规范（礼貌用语、送货上门要求、签收规范）；异常件和客户特殊要求提示；前一日问题复盘和当日分工。\n(3) 收尾工作：① 统计当日订单完成、超时、异常和投诉情况，填写日报；② 清理和交接未完成订单、退换件、拒收件和异常件，登记原因；③ 检查车辆、保温箱、扫码设备等，充电归位；④ 整理客户反馈和异常记录，向主管汇报，并与次日班次交接未完成事项。\n评分要点：第(1)问每答出一点合理流程环节得 1 分，至少五点得 5 分；第(2)问每答出一点合理班前会内容得 1 分，至少三点得 3 分；第(3)问每答出一点合理收尾工作得 1 分，至少两点得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查配送主管助理对站点全流程的组织与收尾能力。站点日常管理要抓“班前准备—分拣装车—配送跟踪—签收回单—班后收尾”的闭环，班前会重在明确目标、分工和安全服务要求，收尾重在数据统计、异常交接和设备整理。常见错误是只关注发车、忽略签收回传和班后交接，或班前会流于形式、不强调安全与服务。",
+      "tags": [
+        "配送主管助理",
+        "站点流程",
+        "班前会",
+        "日常管理"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-delivery-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "某配送站点某日订单共 800 单，分两个波次：上午 320 单（9:00—13:00），下午 480 单（14:00—19:00）。每名配送员上午最多配送 40 单，下午最多配送 45 单。请回答：\n(1) 仅按配送能力计算，上午、下午分别至少需要多少名配送员？若每名配送员全天工作，当日至少应安排多少人？\n(2) 若下午只有 9 名配送员能出勤，按每人最多 45 单计算，配送能力缺口是多少单？可采取哪些补救措施？（至少写出两点）\n(3) 排班时应遵循哪些原则？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 上午：320÷40=8（名）；下午：480÷45=10.67，向上取整为 11 名；每名配送员全天工作，需满足两个波次的最大需求，当日至少安排 11 名。\n(2) 9 名配送员下午最多配送 9×45=405 单；缺口=480-405=75 单。补救措施：① 调派机动人员或临时配送员，至少 2 名（2×45=90 单）可补足缺口；② 安排部分配送员延长工作时段或加班，按规定支付报酬并保障休息；③ 与客户协商，将部分非急单改约到次日或更晚时段，优先保障时效敏感订单；④ 优化线路、合并顺路订单，提高人均效率；⑤ 必要时协调其他站点支援。\n(3) 原则：① 以订单量预测和时段分布为依据，保障高峰运力；② 兼顾配送员休息、劳动强度和安全，控制连续工作时长；③ 结合区域、线路和配送员技能、熟悉程度合理分配，做到人岗匹配；④ 公平轮班和轮休，兼顾员工合理需求；⑤ 预留机动运力，应对请假和突发情况；⑥ 提前公布排班并保持沟通，便于调整。\n评分要点：第(1)问上午 8 名得 1 分，下午 11 名得 2 分，当日至少 11 名得 1 分，共 4 分；第(2)问缺口 75 单得 1 分，答出至少两点合理补救措施得 2 分，共 3 分；第(3)问每答出一点合理原则得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查配送主管助理按波次订单量测算运力、安排排班的能力。上下午订单不均衡时，全天人数要满足最高波次需求，上午多余人力可安排分拣、复核或轮休；下午缺勤时要算清能力缺口，再通过机动人员、加班、改约、优化线路等方式弥补。常见错误是按全天平均单量计算而忽略波峰、计算人数不向上取整，或只发现缺口不给出补救措施。",
+      "tags": [
+        "配送主管助理",
+        "排班计算",
+        "运力测算",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-log-delivery-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-log-delivery",
+      "topic": "岗位专项",
+      "prompt": "某日早班分拣复核时，配送主管助理发现：A 区域格口多出 2 件商品，B 区域某订单少 2 件；多出的 2 件中，有 1 件是需冷藏的酸奶，且已在常温区放置约 20 分钟。请回答：\n(1) 现场应如何处置？（至少写出四点）\n(2) 分析造成错分、漏分的可能原因（至少写出三点）。\n(3) 提出减少分拣差错的改进措施（至少写出三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 暂停该批订单封箱和发车，隔离冷藏酸奶，检查其温度状态和包装，按制度评估是否可继续配送，不能确定时不得发出；② 核对分拣单、订单和实物，查明 A 区域多出的 2 件是否属于 B 区域订单；③ 将正确的 2 件补入 B 区域订单，A 区域多出的商品归位或重新分拣，复核无误后再封箱；④ 记录差错和冷链暴露情况并报告主管，必要时与客户沟通补送或换货；⑤ 追踪同批其他订单，排查是否存在其他串单、漏单。\n(2) 原因：分拣时未仔细核对订单号和区域；商品外观相似或包装接近，容易拿错；格口标识不清或格口已满导致混放；分拣人员赶时间、疲劳或培训不足；订单波次多、人工分拣负荷大；复核环节流于形式；冷链商品未按要求分区或及时放入冷藏设备。\n(3) 措施：① 优化格口布局和标识，按区域、线路清晰编码，格口满时及时清理；② 推行扫码分拣或电子标签辅助，系统校验订单与商品；③ 加强分拣、复核培训和责任分工，落实分拣与复核双人核对；④ 生鲜冷藏商品设置专门分拣区和保温设备，缩短常温暴露时间并规定时限；⑤ 记录差错并分析原因，纳入绩效考核，针对高发环节改进；⑥ 合理排班、控制作业节奏，避免赶工。\n评分要点：第(1)问每答出一点合理处置措施得 1 分，至少四点得 4 分；第(2)问每答出一点合理原因得 1 分，至少三点得 3 分；第(3)问每答出一点合理改进措施得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查配送主管助理处置分拣差错和冷链商品暴露风险的能力。发现错分漏分时先暂停、核对、纠正，再复核封箱；涉及冷藏商品还要检查温度状态和暴露时长，不能继续配送时按制度处理。改进要从格口标识、扫码校验、双人复核、冷链分区和绩效考核入手。常见错误是直接把酸奶放回冷柜继续发出而不评估，或只补货不查同批串单。",
+      "tags": [
+        "配送主管助理",
+        "分拣差错",
+        "冷链异常",
+        "改进"
+      ],
+      "source": "原创",
+      "jobId": "job-log-delivery"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-warehouse-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-warehouse-01",
+      "topic": "仓库规划与储位管理",
+      "prompt": "某仓库新到一批日用品，需要安排储位并进行储位编码。请回答：\n(1) 常用的储位分配原则有哪些？至少写出四项。\n(2) 储位编码应满足哪些基本要求？至少写出三点。\n(3) 说明为什么要把周转快的商品放在靠近出入口的储位；对保质期商品安排储位时还应注意什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 常用储位分配原则：先进先出原则；周转率原则（出入库频率高的商品靠近出入口）；重量特性原则（重货低层、轻货高层）；关联性原则（经常一起拣选或配套的商品相邻存放）；同一性与分类集中原则（同类商品集中存放、便于管理）；产品特性原则（按温湿度、防潮、防串味、危险品隔离等要求安排）；弹性原则（预留调整空间）；便于盘点原则等（答出四项即可）。\n(2) 储位编码要求：唯一性，每个储位对应唯一编码；层次性和系统性，能反映库区、巷道、货架、层、列等位置关系；简洁直观、便于作业人员识别和记忆；可扩展，便于新增储位和调整；与库位图、货架标识和仓储管理系统保持一致，便于扫描和查询（答出三点即可）。\n(3) 周转快的商品放在靠近出入口的储位，可以缩短拣货和搬运距离，减少通道往返和拥堵，提高出入库效率、降低搬运成本。保质期商品应按先进先出原则安排储位，较早入库或临近保质期的商品放在靠近拣货口、便于先取出的位置，并做好批次和效期标识，定期检查、设置临期预警，防止积压过期。\n评分要点：第(1)问答出四项原则得 3 分（每项 0.75 分，答满四项即可）；第(2)问答出三点要求得 3 分（每点 1 分）；第(3)问答出缩短搬运距离、提高效率等理由得 2 分，答出先进先出、效期标识、定期检查等保质期管理要求得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查储位分配原则、储位编码要求和储位安排。储位分配要兼顾周转速度、商品重量与特性、拣货关联性和先进先出；储位编码要唯一、层次清晰、便于识别并与系统一致。周转快的商品靠近出入口可缩短搬运距离、提高效率；保质期商品则要按先进先出和近效期先出安排，做好批次标识和临期检查。常见错误是只按空间大小安排储位，忽视商品特性、周转率和效期管理。",
+      "tags": [
+        "储位管理",
+        "储位编码",
+        "先进先出"
+      ],
+      "source": "原创",
+      "courseId": "log-warehouse",
+      "courseTitle": "仓储与配送",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "请解答下列问题，写出必要的计算过程。\n(1) 甲、乙两地相距 180 千米，一辆客车从甲地出发，以 60 千米/时的速度驶向乙地；同时，一辆货车从乙地出发，以 40 千米/时的速度驶向甲地。两车经过多少小时相遇？\n(2) 一项工程，甲队单独做 15 天完成，乙队单独做 10 天完成。两队合作多少天可以完成？\n(3) 某商品进价为 80 元，标价为 120 元，商家按标价的七五折出售。每件商品盈利多少元？利润率是多少？（利润率按“盈利 ÷ 进价”计算）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 两车相向而行，速度和为 60 + 40 = 100（千米/时），相遇时间 = 180 ÷ 100 = 1.8（小时）。\n(2) 把工程总量看作 1，甲队每天完成 1/15，乙队每天完成 1/10，合作效率 = 1/15 + 1/10 = 2/30 + 3/30 = 5/30 = 1/6，合作时间 = 1 ÷ 1/6 = 6（天）。\n(3) 售价 = 120 × 0.75 = 90（元），每件盈利 = 90 − 80 = 10（元），利润率 = 10 ÷ 80 × 100% = 12.5%。\n评分要点：第(1)问答出速度和 100 千米/时、1.8 小时，得 2 分；第(2)问答出效率和 1/6、6 天，得 3 分（列式 2 分、结果 1 分）；第(3)问答出售价 90 元、盈利 10 元、利润率 12.5%，得 3 分（每项 1 分）。意思相近即可。",
+      "explanation": "本题考查行程、工程、利润三类基本数量关系。相遇问题用“路程和 ÷ 速度和”；工程问题把总量设为 1，合作效率等于各队效率之和；利润问题要先根据折扣算出实际售价，再用“售价 − 进价”得盈利，并注意利润率以进价为基数。",
+      "tags": [
+        "相遇问题",
+        "工程问题",
+        "利润问题"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-log-basic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-log-basic-06",
+      "topic": "物流信息技术与智慧物流",
+      "prompt": "请说明物流信息技术在物流管理中的主要作用，并列举四种常见的物流信息技术（可从下列技术中选择）。请从条码、射频识别（RFID）、全球定位系统（GPS）、电子数据交换（EDI）、仓储管理系统（WMS）和运输管理系统（TMS）中任选两种，分别说明其在物流中的具体应用；再说明智慧物流的主要特征（至少两点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要作用：提高物流信息采集、传递和处理的效率和准确性；实现货物、车辆和订单状态的跟踪与可视化管理；支持库存管理、订单处理、路径优化和调度决策；减少人工录入和单证差错，降低物流成本；促进上下游企业信息共享和协同，提高响应速度和服务水平。\n(2) 常见物流信息技术：条码技术、射频识别（RFID）、全球定位系统（GPS）、地理信息系统（GIS）、电子数据交换（EDI）、仓储管理系统（WMS）、运输管理系统（TMS）、物联网和大数据技术等（答出四种即可）。\n(3) 应用示例：条码用于商品标识、出入库扫描和库存盘点，提高数据采集速度和准确性；RFID 用于整托盘或整箱商品的批量识别、库存盘点和货物追踪；GPS 用于运输车辆定位、在途跟踪和到达时间预估；EDI 用于与客户、供应商和承运人自动交换订单、发货通知和对账单；WMS 用于库位管理、出入库、拣货和盘点作业；TMS 用于运输计划、车辆调度、运费核算和运输跟踪（任选两种，说明具体应用即可）。\n(4) 智慧物流的主要特征：以物联网、大数据、人工智能、云计算等技术为支撑，实现物流过程的全面感知和互联互通；通过数据分析和智能算法进行需求预测、路径优化、智能调度和库存优化；作业自动化和智能装备广泛应用，减少人工干预；强调全链条协同、全程可视和快速响应；能够持续学习和优化。答出两点即可。\n评分要点：第(1)问答出两点作用得 2 分；第(2)问答出四种技术得 2 分（每种 0.5 分）；第(3)问两种技术的具体应用各 2 分，共 4 分；第(4)问答出两点特征得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查物流信息技术的作用、常见技术及其应用和智慧物流的特征。物流信息技术贯穿信息采集、传输、处理和决策全过程：条码和 RFID 解决“识别与采集”，GPS/GIS 解决“定位与空间分析”，EDI 解决“企业间单证交换”，WMS 和 TMS 分别支撑仓储与运输作业管理；智慧物流则是在此基础上，通过物联网、大数据和人工智能实现感知、分析和优化决策。常见错误是把 GPS 与 RFID 的用途混淆，或把智慧物流仅理解为购买自动化设备，忽视数据感知、分析和协同优化。",
+      "tags": [
+        "物流信息技术",
+        "条码",
+        "RFID",
+        "GPS",
+        "WMS",
+        "智慧物流"
+      ],
+      "source": "原创",
+      "courseId": "log-basic",
+      "courseTitle": "物流基础",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-log-delivery-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-log-delivery-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-log-delivery-03",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-log-delivery-04",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-log-delivery-05",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-log-delivery-06",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-log-warehouse-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-log-basic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-career-quant-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-log-warehouse-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-log-basic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-career-quant-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-log-warehouse-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-log-basic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-log-warehouse-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-log-basic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-log-delivery-13",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-log-delivery-14",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-log-delivery-15",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-log-warehouse-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-career-quant-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-log-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-log-warehouse-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-career-quant-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-log-delivery-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 班前准备：核对订单量、到货与库存、人员出勤、车辆装备，安排分拣和排班；② 班前会：通报订单量、区域安排、时效要求、安全和服务注意事项；③ 分拣与复核：按区域或订单分拣、复核、封箱；④ 装车与发车：按线路和送达顺序装车，办理交接，配送员出发；⑤ 在途与异常管理：跟踪配送进度，处理延误、破损、拒收、改约等异常；⑥ 签收回传与回单交接：确认妥投、回收签收凭证；⑦ 班后总结与收尾：统计完成情况、整理异常件和退换件、检查设备、记录日报。\n(2) 班前会重点：当日订单量和重点区域、时效要求及重点客户；安全提醒（佩戴头盔、遵守交规、恶劣天气注意事项）；服务规范（礼貌用语、送货上门要求、签收规范）；异常件和客户特殊要求提示；前一日问题复盘和当日分工。\n(3) 收尾工作：① 统计当日订单完成、超时、异常和投诉情况，填写日报；② 清理和交接未完成订单、退换件、拒收件和异常件，登记原因；③ 检查车辆、保温箱、扫码设备等，充电归位；④ 整理客户反馈和异常记录，向主管汇报，并与次日班次交接未完成事项。\n评分要点：第(1)问每答出一点合理流程环节得 1 分，至少五点得 5 分；第(2)问每答出一点合理班前会内容得 1 分，至少三点得 3 分；第(3)问每答出一点合理收尾工作得 1 分，至少两点得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-log-delivery-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 上午：320÷40=8（名）；下午：480÷45=10.67，向上取整为 11 名；每名配送员全天工作，需满足两个波次的最大需求，当日至少安排 11 名。\n(2) 9 名配送员下午最多配送 9×45=405 单；缺口=480-405=75 单。补救措施：① 调派机动人员或临时配送员，至少 2 名（2×45=90 单）可补足缺口；② 安排部分配送员延长工作时段或加班，按规定支付报酬并保障休息；③ 与客户协商，将部分非急单改约到次日或更晚时段，优先保障时效敏感订单；④ 优化线路、合并顺路订单，提高人均效率；⑤ 必要时协调其他站点支援。\n(3) 原则：① 以订单量预测和时段分布为依据，保障高峰运力；② 兼顾配送员休息、劳动强度和安全，控制连续工作时长；③ 结合区域、线路和配送员技能、熟悉程度合理分配，做到人岗匹配；④ 公平轮班和轮休，兼顾员工合理需求；⑤ 预留机动运力，应对请假和突发情况；⑥ 提前公布排班并保持沟通，便于调整。\n评分要点：第(1)问上午 8 名得 1 分，下午 11 名得 2 分，当日至少 11 名得 1 分，共 4 分；第(2)问缺口 75 单得 1 分，答出至少两点合理补救措施得 2 分，共 3 分；第(3)问每答出一点合理原则得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-log-delivery-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 暂停该批订单封箱和发车，隔离冷藏酸奶，检查其温度状态和包装，按制度评估是否可继续配送，不能确定时不得发出；② 核对分拣单、订单和实物，查明 A 区域多出的 2 件是否属于 B 区域订单；③ 将正确的 2 件补入 B 区域订单，A 区域多出的商品归位或重新分拣，复核无误后再封箱；④ 记录差错和冷链暴露情况并报告主管，必要时与客户沟通补送或换货；⑤ 追踪同批其他订单，排查是否存在其他串单、漏单。\n(2) 原因：分拣时未仔细核对订单号和区域；商品外观相似或包装接近，容易拿错；格口标识不清或格口已满导致混放；分拣人员赶时间、疲劳或培训不足；订单波次多、人工分拣负荷大；复核环节流于形式；冷链商品未按要求分区或及时放入冷藏设备。\n(3) 措施：① 优化格口布局和标识，按区域、线路清晰编码，格口满时及时清理；② 推行扫码分拣或电子标签辅助，系统校验订单与商品；③ 加强分拣、复核培训和责任分工，落实分拣与复核双人核对；④ 生鲜冷藏商品设置专门分拣区和保温设备，缩短常温暴露时间并规定时限；⑤ 记录差错并分析原因，纳入绩效考核，针对高发环节改进；⑥ 合理排班、控制作业节奏，避免赶工。\n评分要点：第(1)问每答出一点合理处置措施得 1 分，至少四点得 4 分；第(2)问每答出一点合理原因得 1 分，至少三点得 3 分；第(3)问每答出一点合理改进措施得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-log-warehouse-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 常用储位分配原则：先进先出原则；周转率原则（出入库频率高的商品靠近出入口）；重量特性原则（重货低层、轻货高层）；关联性原则（经常一起拣选或配套的商品相邻存放）；同一性与分类集中原则（同类商品集中存放、便于管理）；产品特性原则（按温湿度、防潮、防串味、危险品隔离等要求安排）；弹性原则（预留调整空间）；便于盘点原则等（答出四项即可）。\n(2) 储位编码要求：唯一性，每个储位对应唯一编码；层次性和系统性，能反映库区、巷道、货架、层、列等位置关系；简洁直观、便于作业人员识别和记忆；可扩展，便于新增储位和调整；与库位图、货架标识和仓储管理系统保持一致，便于扫描和查询（答出三点即可）。\n(3) 周转快的商品放在靠近出入口的储位，可以缩短拣货和搬运距离，减少通道往返和拥堵，提高出入库效率、降低搬运成本。保质期商品应按先进先出原则安排储位，较早入库或临近保质期的商品放在靠近拣货口、便于先取出的位置，并做好批次和效期标识，定期检查、设置临期预警，防止积压过期。\n评分要点：第(1)问答出四项原则得 3 分（每项 0.75 分，答满四项即可）；第(2)问答出三点要求得 3 分（每点 1 分）；第(3)问答出缩短搬运距离、提高效率等理由得 2 分，答出先进先出、效期标识、定期检查等保质期管理要求得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-career-quant-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 两车相向而行，速度和为 60 + 40 = 100（千米/时），相遇时间 = 180 ÷ 100 = 1.8（小时）。\n(2) 把工程总量看作 1，甲队每天完成 1/15，乙队每天完成 1/10，合作效率 = 1/15 + 1/10 = 2/30 + 3/30 = 5/30 = 1/6，合作时间 = 1 ÷ 1/6 = 6（天）。\n(3) 售价 = 120 × 0.75 = 90（元），每件盈利 = 90 − 80 = 10（元），利润率 = 10 ÷ 80 × 100% = 12.5%。\n评分要点：第(1)问答出速度和 100 千米/时、1.8 小时，得 2 分；第(2)问答出效率和 1/6、6 天，得 3 分（列式 2 分、结果 1 分）；第(3)问答出售价 90 元、盈利 10 元、利润率 12.5%，得 3 分（每项 1 分）。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-log-basic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要作用：提高物流信息采集、传递和处理的效率和准确性；实现货物、车辆和订单状态的跟踪与可视化管理；支持库存管理、订单处理、路径优化和调度决策；减少人工录入和单证差错，降低物流成本；促进上下游企业信息共享和协同，提高响应速度和服务水平。\n(2) 常见物流信息技术：条码技术、射频识别（RFID）、全球定位系统（GPS）、地理信息系统（GIS）、电子数据交换（EDI）、仓储管理系统（WMS）、运输管理系统（TMS）、物联网和大数据技术等（答出四种即可）。\n(3) 应用示例：条码用于商品标识、出入库扫描和库存盘点，提高数据采集速度和准确性；RFID 用于整托盘或整箱商品的批量识别、库存盘点和货物追踪；GPS 用于运输车辆定位、在途跟踪和到达时间预估；EDI 用于与客户、供应商和承运人自动交换订单、发货通知和对账单；WMS 用于库位管理、出入库、拣货和盘点作业；TMS 用于运输计划、车辆调度、运费核算和运输跟踪（任选两种，说明具体应用即可）。\n(4) 智慧物流的主要特征：以物联网、大数据、人工智能、云计算等技术为支撑，实现物流过程的全面感知和互联互通；通过数据分析和智能算法进行需求预测、路径优化、智能调度和库存优化；作业自动化和智能装备广泛应用，减少人工干预；强调全链条协同、全程可视和快速响应；能够持续学习和优化。答出两点即可。\n评分要点：第(1)问答出两点作用得 2 分；第(2)问答出四种技术得 2 分（每种 0.5 分）；第(3)问两种技术的具体应用各 2 分，共 4 分；第(4)问答出两点特征得 2 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

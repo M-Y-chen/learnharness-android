@@ -81,7 +81,7 @@ class ReviewNavigationTest {
 
     private fun waitForMap() {
         composeRule.waitUntil(timeoutMillis = 20_000) {
-            composeRule.onAllNodesWithTag("map_summary").fetchSemanticsNodes().isNotEmpty() ||
+            composeRule.onAllNodesWithTag("map_cloud_canvas").fetchSemanticsNodes().isNotEmpty() ||
                 composeRule.onAllNodesWithTag("map_empty_start").fetchSemanticsNodes().isNotEmpty()
         }
         composeRule.waitForIdle()
@@ -207,8 +207,10 @@ class ReviewNavigationTest {
         // 云图：测试数据为空时显示空状态。
         clickPrimary("primary_tab_map")
         waitForMap()
-        // 1.9.4：有种子内容库时，无学习记录也显示预置知识星系的灰色骨架（不再空态）。
-        composeRule.onNodeWithTag("map_summary").assertExists()
+        // 1.9.5：有种子内容库时，无学习记录也显示预置知识星系的统一星图（不再空态）；
+        // 已掌握/学习中都是 0 时顶部计数行隐藏（不显示未开始与总数）。
+        composeRule.onNodeWithTag("map_cloud_canvas").assertExists()
+        composeRule.onNodeWithTag("map_summary").assertDoesNotExist()
         composeRule.onNodeWithTag("map_empty_start").assertDoesNotExist()
         composeRule.onNodeWithTag("primary_tab_map").assertIsDisplayed()
 

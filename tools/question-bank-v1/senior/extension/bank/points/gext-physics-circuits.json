@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-circuits",
+  "topic": "恒定电流与电路分析",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-circuits-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于电流、电阻和电阻率，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "由 $R=\\frac{U}{I}$ 可知，导体的电阻与导体两端电压成正比，与通过的电流成反比" },
+        { "id": "B", "text": "导体的电阻由导体本身的性质（材料、长度、横截面积及温度等）决定，与两端电压和电流无关" },
+        { "id": "C", "text": "电流是矢量，其方向就是自由电荷定向移动的方向" },
+        { "id": "D", "text": "导体的电阻率与导体的长度和横截面积有关" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。导体的电阻由导体本身的材料、长度、横截面积以及温度等决定，$R=\\frac{U}{I}$ 只是电阻的定义式（测量式），电阻与电压、电流无关，B 正确、A 错误。电流是标量，规定正电荷定向移动的方向为电流方向，C 错误。电阻率是导体材料本身的属性，与导体的长度和横截面积无关，D 错误。",
+      "tags": ["电流", "电阻", "电阻率", "欧姆定律"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-circuits-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "电源电动势 $E=12\\ \\mathrm{V}$、内阻 $r=1.0\\ \\Omega$。外电路由阻值分别为 $R_1=6.0\\ \\Omega$ 和 $R_2=3.0\\ \\Omega$ 的两个电阻并联组成。则路端电压为（　　）",
+      "options": [
+        { "id": "A", "text": "$8.0\\ \\mathrm{V}$" },
+        { "id": "B", "text": "$9.0\\ \\mathrm{V}$" },
+        { "id": "C", "text": "$12\\ \\mathrm{V}$" },
+        { "id": "D", "text": "$4.0\\ \\mathrm{V}$" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。两电阻并联后的等效电阻 $R=\\frac{R_1R_2}{R_1+R_2}=\\frac{6.0\\times3.0}{6.0+3.0}\\ \\Omega=2.0\\ \\Omega$。由闭合电路欧姆定律，干路电流 $I=\\frac{E}{R+r}=\\frac{12}{2.0+1.0}\\ \\mathrm{A}=4.0\\ \\mathrm{A}$，路端电压 $U=IR=4.0\\times2.0\\ \\mathrm{V}=8.0\\ \\mathrm{V}$，A 正确。B 项只把 $R_2=3.0\\ \\Omega$ 当作外电阻（或并联电阻算错），得 $I=3.0\\ \\mathrm{A}$、$U=9.0\\ \\mathrm{V}$；C 项忽略电源内阻，误认为路端电压等于电动势；D 项求的是电源内电压 $Ir=4.0\\ \\mathrm{V}$，不是路端电压。",
+      "tags": ["闭合电路欧姆定律", "并联电路", "路端电压", "内阻"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-circuits-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "电源电动势 $E=12\\ \\mathrm{V}$、内阻 $r=0.50\\ \\Omega$。定值电阻 $R_1=6.0\\ \\Omega$ 和 $R_2=3.0\\ \\Omega$ 并联后，再与 $R_3=1.5\\ \\Omega$ 串联，接入电源。导线电阻不计。求：\n（1）电路中的总电流 $I$；\n（2）路端电压 $U$；\n（3）通过 $R_2$ 的电流 $I_2$ 及 $R_2$ 消耗的电功率 $P_2$；\n（4）电源的输出功率 $P_{出}$ 和电源的效率 $\\eta$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）$R_1$、$R_2$ 并联的等效电阻 $R_{12}=\\frac{R_1R_2}{R_1+R_2}=\\frac{6.0\\times3.0}{6.0+3.0}\\ \\Omega=2.0\\ \\Omega$，外电路总电阻 $R=R_{12}+R_3=2.0\\ \\Omega+1.5\\ \\Omega=3.5\\ \\Omega$。由闭合电路欧姆定律 $I=\\frac{E}{R+r}=\\frac{12}{3.5+0.50}\\ \\mathrm{A}=3.0\\ \\mathrm{A}$。\n（2）路端电压 $U=E-Ir=12\\ \\mathrm{V}-3.0\\times0.50\\ \\mathrm{V}=10.5\\ \\mathrm{V}$（或 $U=IR=3.0\\times3.5\\ \\mathrm{V}=10.5\\ \\mathrm{V}$）。\n（3）并联部分电压 $U_{12}=IR_{12}=3.0\\times2.0\\ \\mathrm{V}=6.0\\ \\mathrm{V}$，通过 $R_2$ 的电流 $I_2=\\frac{U_{12}}{R_2}=\\frac{6.0}{3.0}\\ \\mathrm{A}=2.0\\ \\mathrm{A}$，$R_2$ 消耗的电功率 $P_2=U_{12}I_2=6.0\\times2.0\\ \\mathrm{W}=12\\ \\mathrm{W}$。\n（4）电源输出功率 $P_{出}=UI=10.5\\times3.0\\ \\mathrm{W}=31.5\\ \\mathrm{W}$，电源总功率 $P_{总}=EI=12\\times3.0\\ \\mathrm{W}=36\\ \\mathrm{W}$，效率 $\\eta=\\frac{P_{出}}{P_{总}}\\times100\\%=\\frac{31.5}{36}\\times100\\%=87.5\\%$。\n评分要点：①正确求出并联电阻 $R_{12}=2.0\\ \\Omega$、外电阻 $R=3.5\\ \\Omega$ 和总电流 $I=3.0\\ \\mathrm{A}$（2 分）；②求出路端电压 $U=10.5\\ \\mathrm{V}$（2 分）；③求出 $I_2=2.0\\ \\mathrm{A}$、$P_2=12\\ \\mathrm{W}$（2 分）；④求出 $P_{出}=31.5\\ \\mathrm{W}$、$\\eta=87.5\\%$（2 分）。本题满分 8 分。第（3）问也可先由并联分流关系求 $I_2$；第（4）问若用 $P_{出}=I^2R$ 求输出功率同样给分。",
+      "explanation": "思路：先把并联部分等效为一个电阻，再与串联电阻合并求出外电路总电阻；由闭合电路欧姆定律求总电流和路端电压；并联部分电压相等，据此求支路电流和功率；最后由 $P_{出}=UI$、$\\eta=\\frac{P_{出}}{EI}$ 求输出功率和效率。易错点：把并联电阻算成两电阻之和；路端电压误用 $E-Ir$ 时把内阻漏掉；求 $R_2$ 的电流时误用总电流；电源效率误用 $\\frac{P_{出}}{P_{总}}$ 之外的错误比值。",
+      "tags": ["闭合电路欧姆定律", "串并联电路", "电功率", "电源效率"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-circuits-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于恒定电流和闭合电路，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "对给定的电源，其他条件不变，外电路电阻增大时，路端电压一定增大" },
+        { "id": "B", "text": "电源的电动势在数值上等于外电路断开时电源两极间的电压" },
+        { "id": "C", "text": "电源的输出功率越大，电源的效率一定越高" },
+        { "id": "D", "text": "在纯电阻电路中，电阻两端的电压越大，电阻消耗的电功率一定越小" }
+      ],
+      "answer": ["A", "B"],
+      "reference": "",
+      "explanation": "正确答案：AB。对给定的电源，电动势 $E$ 和内阻 $r$ 一定，外电路电阻 $R$ 增大时，由 $I=\\frac{E}{R+r}$ 可知干路电流减小，由 $U=E-Ir$ 可知路端电压增大，A 正确。外电路断开时电流为零，内电压为零，电源两极间的电压等于电动势，B 正确。电源效率 $\\eta=\\frac{R}{R+r}\\times100\\%$，输出功率 $P_{出}=I^2R$ 在 $R=r$ 时最大，此时 $\\eta=50\\%$；当 $R>r$ 时，$R$ 增大，输出功率减小而效率增大，因此输出功率大时效率不一定高，C 错误。在纯电阻电路中 $P=\\frac{U^2}{R}$，对同一电阻，电压越大，电功率越大，D 错误。",
+      "tags": ["闭合电路欧姆定律", "路端电压", "电源效率", "电功率"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-circuits-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "电源电动势 $E=12\\ \\mathrm{V}$、内阻 $r=0.50\\ \\Omega$，通过理想电流表与一台电动机串联。电动机线圈电阻 $R_M=0.50\\ \\Omega$，电动机正常运转时电流表示数为 $I=2.0\\ \\mathrm{A}$。该电动机用轻绳竖直匀速提升质量 $m=1.0\\ \\mathrm{kg}$ 的重物，不计绳重、摩擦和空气阻力，取 $g=10\\ \\mathrm{m/s^2}$。则重物匀速上升的速度大小为（　　）",
+      "options": [
+        { "id": "A", "text": "$2.2\\ \\mathrm{m/s}$" },
+        { "id": "B", "text": "$2.4\\ \\mathrm{m/s}$" },
+        { "id": "C", "text": "$0.20\\ \\mathrm{m/s}$" },
+        { "id": "D", "text": "$2.0\\ \\mathrm{m/s}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。电动机正常运转，属于非纯电阻元件，不能用 $U=IR_M$ 求其两端电压。电源总功率 $P_{总}=EI=12\\times2.0\\ \\mathrm{W}=24\\ \\mathrm{W}$，电源内阻消耗功率 $P_r=I^2r=2.0^2\\times0.50\\ \\mathrm{W}=2.0\\ \\mathrm{W}$，电动机输入功率 $P_M=P_{总}-P_r=22\\ \\mathrm{W}$（或电动机两端电压 $U_M=E-Ir=11\\ \\mathrm{V}$，$P_M=U_MI=22\\ \\mathrm{W}$）。电动机线圈发热功率 $P_{热}=I^2R_M=2.0^2\\times0.50\\ \\mathrm{W}=2.0\\ \\mathrm{W}$，电动机输出机械功率 $P_{出}=P_M-P_{热}=22\\ \\mathrm{W}-2.0\\ \\mathrm{W}=20\\ \\mathrm{W}$。重物匀速上升时，$P_{出}=mgv$，得 $v=\\frac{P_{出}}{mg}=\\frac{20}{1.0\\times10}\\ \\mathrm{m/s}=2.0\\ \\mathrm{m/s}$，D 正确。A 项把电动机输入功率 $22\\ \\mathrm{W}$ 当作机械功率，得 $2.2\\ \\mathrm{m/s}$；B 项把电源总功率 $24\\ \\mathrm{W}$ 当作机械功率，得 $2.4\\ \\mathrm{m/s}$；C 项把线圈发热功率 $2.0\\ \\mathrm{W}$ 当作机械功率，得 $0.20\\ \\mathrm{m/s}$。",
+      "tags": ["非纯电阻电路", "电动机", "电功率", "能量守恒"],
+      "source": "原创"
+    }
+  ]
+}

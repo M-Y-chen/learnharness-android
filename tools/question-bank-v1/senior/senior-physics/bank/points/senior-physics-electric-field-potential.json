@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "senior",
+  "clusterId": "senior-physics",
+  "pointId": "senior-physics-electric-field-potential",
+  "topic": "电场与电势",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-senior-physics-electric-field-potential-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于电场强度和电势，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "电场强度是矢量，其方向与正电荷在该点所受电场力的方向相同" },
+        { "id": "B", "text": "电场强度是矢量，其方向与负电荷在该点所受电场力的方向相同" },
+        { "id": "C", "text": "电势是矢量，其方向与电场强度的方向相同" },
+        { "id": "D", "text": "沿着电场线的方向，电势逐渐升高" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。电场强度是矢量，定义式为 $E=\\frac{F}{q}$，其方向规定为正电荷在该点所受电场力的方向。电势是标量，其正负表示相对零电势点的高低，没有方向；沿着电场线的方向电势逐渐降低。B 把电场强度的方向说成与负电荷所受电场力方向相同，实际上应与负电荷所受电场力方向相反；C 把电势误当成矢量；D 把电势沿电场线的变化趋势说反了。",
+      "tags": ["电场强度", "电势", "电场线"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-senior-physics-electric-field-potential-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "在方向水平向右的匀强电场中，电场强度大小 $E=500\\ \\mathrm{V/m}$。$A$、$B$ 两点间的距离为 $0.20\\ \\mathrm{m}$，两点连线与电场方向成 $60^\\circ$ 角，且 $B$ 点在 $A$ 点的右侧。定义 $U_{AB}=\\varphi_A-\\varphi_B$，则 $U_{AB}$ 等于（　　）",
+      "options": [
+        { "id": "A", "text": "$100\\ \\mathrm{V}$" },
+        { "id": "B", "text": "$50\\sqrt{3}\\ \\mathrm{V}$" },
+        { "id": "C", "text": "$-50\\ \\mathrm{V}$" },
+        { "id": "D", "text": "$50\\ \\mathrm{V}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。匀强电场中 $U=Ed$ 的 $d$ 是沿电场方向的距离，即两点连线在电场方向上的投影。$AB$ 沿电场方向的投影 $d=0.20\\cos 60^\\circ\\ \\mathrm{m}=0.10\\ \\mathrm{m}$，所以 $U_{AB}=Ed=500\\times0.10\\ \\mathrm{V}=50\\ \\mathrm{V}$。电场方向水平向右，沿电场线方向电势降低，且 $B$ 在 $A$ 右侧，因此 $\\varphi_A>\\varphi_B$，$U_{AB}=\\varphi_A-\\varphi_B=50\\ \\mathrm{V}>0$。A 直接把 $AB$ 的长度 $0.20\\ \\mathrm{m}$ 当作沿场强方向的距离，得到 $100\\ \\mathrm{V}$；B 误用垂直分量 $0.20\\sin 60^\\circ$，得到 $50\\sqrt{3}\\ \\mathrm{V}$；C 把电势差的正负号弄反了。",
+      "tags": ["匀强电场", "电势差", "U=Ed"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-senior-physics-electric-field-potential-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "在方向水平向右的匀强电场中，电场强度大小 $E=2.0\\times10^{2}\\ \\mathrm{V/m}$。$A$、$B$ 两点在同一条电场线上，相距 $d=0.30\\ \\mathrm{m}$，且 $B$ 点在 $A$ 点的右侧。已知 $A$ 点电势 $\\varphi_A=100\\ \\mathrm{V}$，定义 $U_{AB}=\\varphi_A-\\varphi_B$。求：\n（1）$B$ 点电势 $\\varphi_B$ 及电势差 $U_{AB}$；\n（2）将电荷量 $q=+2.0\\times10^{-9}\\ \\mathrm{C}$ 的试探电荷从 $A$ 点移到 $B$ 点，求电场力做的功 $W_{AB}$，并判断该电荷的电势能如何变化；\n（3）若该试探电荷从 $A$ 点出发，沿另一条曲线路径到达 $B$ 点，电场力做的功与沿直线 $AB$ 移动时相比是否相同？请说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）$A$、$B$ 在同一条电场线上，且 $B$ 在 $A$ 右侧，即从 $A$ 到 $B$ 沿电场方向移动。沿电场线方向电势降低，所以 $U_{AB}=Ed=2.0\\times10^{2}\\times0.30\\ \\mathrm{V}=60\\ \\mathrm{V}$。由 $U_{AB}=\\varphi_A-\\varphi_B$ 得 $\\varphi_B=\\varphi_A-U_{AB}=100\\ \\mathrm{V}-60\\ \\mathrm{V}=40\\ \\mathrm{V}$。\n（2）$W_{AB}=qU_{AB}=2.0\\times10^{-9}\\times60\\ \\mathrm{J}=1.2\\times10^{-7}\\ \\mathrm{J}$。电场力做正功，该试探电荷的电势能减少 $1.2\\times10^{-7}\\ \\mathrm{J}$。\n（3）相同。电场力做功只与起点、终点位置有关，与路径无关；由 $W_{AB}=qU_{AB}$ 可知，只要电荷量和 $A$、$B$ 间电势差不变，沿其他曲线路径移动时电场力做的功仍为 $1.2\\times10^{-7}\\ \\mathrm{J}$。\n\n评分要点：①正确判断沿电场线方向电势降低，求出 $U_{AB}=60\\ \\mathrm{V}$（2 分）；②正确求出 $\\varphi_B=40\\ \\mathrm{V}$，区分电势与电势差（1 分）；③正确使用 $W=qU$ 求出 $1.2\\times10^{-7}\\ \\mathrm{J}$ 并写出单位（2 分）；④判断电场力做正功、电势能减少 $1.2\\times10^{-7}\\ \\mathrm{J}$（1 分）；⑤说明电场力做功与路径无关，沿其他路径做功相同（2 分）。本题满分 8 分。",
+      "explanation": "主要思路：在匀强电场中先用 $U=Ed$ 求电势差，注意 $d$ 是沿电场方向的距离；再由 $U_{AB}=\\varphi_A-\\varphi_B$ 求 $B$ 点电势；电场力做功 $W_{AB}=qU_{AB}$，电场力做正功时电势能减少；电场力做功与路径无关，只由起点、终点决定。易错点：把电势差 $U_{AB}$ 误当成 $B$ 点电势，或把 $\\varphi_B$ 算成 $\\varphi_A+U_{AB}=160\\ \\mathrm{V}$；忽略沿电场线方向电势降低；把 $W=qU$ 中的电势差与场强混淆；误认为沿曲线路径移动时电场力做功不同；把“电场力做正功”误判为电势能增加。",
+      "tags": ["匀强电场", "电势差", "电场力做功", "电势能"],
+      "source": "原创"
+    }
+  ]
+}

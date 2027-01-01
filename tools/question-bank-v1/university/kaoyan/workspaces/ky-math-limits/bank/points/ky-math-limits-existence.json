@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-math-limits",
+  "clusterTitle": "考研数学·极限专项强化",
+  "pointId": "ky-math-limits-existence",
+  "topic": "极限存在性证明与综合应用",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-math-limits-existence-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "极限 $\\lim_{x\\to0}\\frac{\\sin x}{\\sqrt{1-\\cos x}}$（ ）",
+      "options": [
+        {"id": "A", "text": "不存在，因为左极限为 $-\\sqrt2$、右极限为 $\\sqrt2$"},
+        {"id": "B", "text": "等于 $\\sqrt2$"},
+        {"id": "C", "text": "等于 $-\\sqrt2$"},
+        {"id": "D", "text": "等于 $0$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。当 $x\\to0$ 时，$1-\\cos x=2\\sin^2\\frac x2$，故 $\\sqrt{1-\\cos x}=\\sqrt2\\left|\\sin\\frac x2\\right|\\sim\\frac{|x|}{\\sqrt2}$。于是 $\\frac{\\sin x}{\\sqrt{1-\\cos x}}\\sim\\frac{x}{|x|/\\sqrt2}=\\sqrt2\\frac{x}{|x|}$。当 $x\\to0^+$ 时极限为 $\\sqrt2$；当 $x\\to0^-$ 时极限为 $-\\sqrt2$。左右极限都存在但不相等，故双侧极限不存在，A 正确。B、C 只分别取了右极限与左极限；D 忽略了分母是 $|x|$ 的一阶无穷小，误把比值判为 0。",
+      "tags": ["左右极限", "极限存在性", "等价无穷小", "三角极限"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-existence-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "设函数 $f(x)$ 在 $x=0$ 处可导，且 $f(0)=0$，$f'(0)=2$。则 $\\lim_{x\\to0}\\frac{f(x^2)+f(2x)}{x}$ 等于（ ）",
+      "options": [
+        {"id": "A", "text": "$2$"},
+        {"id": "B", "text": "$4$"},
+        {"id": "C", "text": "$6$"},
+        {"id": "D", "text": "$8$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。由导数定义，$f(u)=f(0)+f'(0)u+o(u)=2u+o(u)$（$u\\to0$）。因此 $f(x^2)=2x^2+o(x^2)$，$f(2x)=4x+o(x)$，故 $\\frac{f(x^2)+f(2x)}{x}=4+2x+\\frac{o(x)}{x}\\to4$。也可分别计算：$\\lim_{x\\to0}\\frac{f(2x)}{x}=2\\lim_{x\\to0}\\frac{f(2x)}{2x}=2f'(0)=4$，$\\lim_{x\\to0}\\frac{f(x^2)}{x}=\\lim_{x\\to0}x\\cdot\\frac{f(x^2)}{x^2}=0\\cdot2=0$，合计为 4。A 项 2 只取了 $f'(0)$ 的数值，漏掉了 $f(2x)$ 的链式系数与 $f(x^2)$ 的贡献；C、D 项把 $f(2x)$ 的系数或 $f(x^2)$ 的阶数算错，分别多加 2 或 4。",
+      "tags": ["导数定义", "无穷小阶", "极限运算", "复合函数"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-existence-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "设函数 $f:\\mathbb{R}\\to\\mathbb{R}$ 满足：对任意 $x,y\\in\\mathbb{R}$，有 $f(x+y)=f(x)+f(y)$，且 $f$ 在 $x=0$ 处连续。请回答：\n（1）求 $f(0)$，并证明 $f(-x)=-f(x)$；\n（2）证明：对任意有理数 $r$，$f(r)=r f(1)$；\n（3）证明：存在常数 $k$，使 $f(x)=kx$ 对一切实数 $x$ 成立，并说明 $k=f(1)$；\n（4）若进一步有 $f(2)=6$，求 $k$，并计算 $\\lim_{x\\to0}\\frac{f(x)}{x}$ 与 $f(\\sqrt2)$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）令 $x=y=0$，得 $f(0)=f(0)+f(0)$，故 $f(0)=0$。令 $y=-x$，得 $f(0)=f(x)+f(-x)$，所以 $f(-x)=-f(x)$。\n（2）先对正整数 $n$ 证明 $f(nx)=n f(x)$：$n=1$ 时显然成立；若 $f(nx)=n f(x)$，则 $f((n+1)x)=f(nx)+f(x)=(n+1)f(x)$，由数学归纳法知对一切正整数 $n$ 成立。对负整数，由（1）可得 $f(-nx)=-n f(x)$。对任意有理数 $r=\\frac mn$（$m\\in\\mathbb{Z}$，$n\\in\\mathbb{N}^*$），有 $f\\left(n\\cdot\\frac mn\\right)=f(m)=m f(1)$，即 $n f\\left(\\frac mn\\right)=m f(1)$，故 $f\\left(\\frac mn\\right)=\\frac mn f(1)=r f(1)$。所以对任意有理数 $r$，$f(r)=r f(1)$。\n（3）先证 $f$ 在 $\\mathbb{R}$ 上连续：对任意 $x_0\\in\\mathbb{R}$ 及 $h\\ne0$，$f(x_0+h)-f(x_0)=f(h)$；由 $f$ 在 $0$ 处连续知 $\\lim_{h\\to0}f(h)=f(0)=0$，故 $f$ 在 $x_0$ 处连续。令 $k=f(1)$。对任意实数 $x$，取有理数列 $\\{r_n\\}$ 使 $r_n\\to x$；由（2）$f(r_n)=r_n k$，再由 $f$ 在 $x$ 处连续，得 $f(x)=\\lim_{n\\to\\infty}f(r_n)=\\lim_{n\\to\\infty}r_n k=kx$。因此存在常数 $k=f(1)$，使 $f(x)=kx$ 对一切实数 $x$ 成立。\n（4）由 $f(2)=2k=6$ 得 $k=3$，故 $f(x)=3x$。于是 $\\lim_{x\\to0}\\frac{f(x)}{x}=\\lim_{x\\to0}\\frac{3x}{x}=3$，$f(\\sqrt2)=3\\sqrt2$。\n评分要点：\n① 正确得 $f(0)=0$，并用 $y=-x$ 推出 $f(-x)=-f(x)$（2 分）；\n② 证明 $f(nx)=n f(x)$ 与有理数情形 $f(r)=r f(1)$（3 分；只证整数未处理有理数扣分）；\n③ 由 $x=0$ 处连续推出在任意 $x_0$ 处连续，并用有理数列逼近证明 $f(x)=kx$（4 分；只由“连续+线性”直接断言 $f(x)=kx$ 而无逼近论证扣分）；\n④ 由 $f(2)=6$ 得 $k=3$，计算极限 3 与 $f(\\sqrt2)=3\\sqrt2$（3 分）。\n部分分：各问按步骤给分；第（2）问只对正整数证明可给部分分；第（3）问若用 $\\varepsilon-\\delta$ 语言或“有理数稠密性”说明同样给分；第（4）问结论正确但过程不完整酌情扣分。\n等价表述：求 $f(0)$ 时令 $x=y=0$ 或 $x=0,y=0$ 均可；有理数逼近可写成“存在有理数列 $r_n\\to x$”或“对任意 $\\varepsilon>0$ 取有理数 $r$ 使 $|x-r|<\\delta$”；$f(\\sqrt2)$ 写成 $3\\sqrt2$ 或 $\\sqrt{18}$ 均可。",
+      "explanation": "本题考查连续条件下的函数方程极限。核心步骤是：由 $f(x+y)=f(x)+f(y)$ 得 $f(0)=0$、$f(-x)=-f(x)$ 与整数/有理数齐次性；再由 $x=0$ 处连续推出处处连续，借助有理数稠密性得到线性 $f(x)=kx$；最后由 $f(2)=6$ 定出 $k=3$。常见错误：只证明 $f(r)=r f(1)$ 对整数或有理数成立就断言对所有实数成立，忽略连续性；直接假设 $f(x)=kx$ 而未证明；忘记由 $x=0$ 处连续可推出处处连续；由 $f(2)=6$ 误得 $k=6$ 或 $k=2$。",
+      "tags": ["函数方程", "连续性", "线性函数", "有理数稠密性", "极限"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-existence-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "下列关于极限存在性、连续与可导的命题中，正确的有（多选）（ ）",
+      "options": [
+        {"id": "A", "text": "若 $f(x)$ 在 $x_0$ 处连续，而 $g(x)$ 在 $x_0$ 处不连续，则 $f(x)+g(x)$ 在 $x_0$ 处一定不连续。"},
+        {"id": "B", "text": "若 $\\lim_{x\\to x_0^-}f(x)$ 与 $\\lim_{x\\to x_0^+}f(x)$ 都存在且相等，则 $\\lim_{x\\to x_0}f(x)$ 存在。"},
+        {"id": "C", "text": "若 $f(x)$ 在 $[a,b]$ 上连续，且 $f(a)=f(b)$，则由罗尔定理可知存在 $\\xi\\in(a,b)$，使 $f'(\\xi)=0$。"},
+        {"id": "D", "text": "若 $f(x)$ 在 $x_0$ 处可导，则 $f(x)$ 在 $x_0$ 处连续，且 $\\lim_{x\\to x_0}\\frac{f(x)-f(x_0)}{x-x_0}=f'(x_0)$。"}
+      ],
+      "answer": ["A", "B", "D"],
+      "reference": "",
+      "explanation": "正确答案：A、B、D。A 项正确：若 $f+g$ 在 $x_0$ 处连续，又 $f$ 在 $x_0$ 处连续，则 $g=(f+g)-f$ 在 $x_0$ 处也连续，与 $g$ 不连续矛盾。B 项正确：左右极限都存在且相等，是双侧极限存在的充分必要条件。D 项正确：这是导数的定义，且可导必连续。C 项错误：罗尔定理还需要 $f$ 在 $(a,b)$ 内可导这一条件，仅有连续性不能保证存在 $f'(\\xi)=0$。例如 $f(x)=|x-\\frac12|$ 在 $[0,1]$ 上连续，且 $f(0)=f(1)=\\frac12$，但在 $(0,\\frac12)$ 与 $(\\frac12,1)$ 内 $f'(x)$ 分别为 $-1$ 与 $1$，在 $x=\\frac12$ 处不可导，故不存在 $\\xi\\in(0,1)$ 使 $f'(\\xi)=0$。",
+      "tags": ["左右极限", "连续性", "可导性", "罗尔定理", "反例"],
+      "source": "原创"
+    }
+  ]
+}

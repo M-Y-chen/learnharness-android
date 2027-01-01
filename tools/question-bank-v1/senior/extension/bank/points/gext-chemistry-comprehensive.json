@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-chemistry",
+  "categoryTitle": "化学",
+  "pointId": "gext-chemistry-comprehensive",
+  "topic": "化学计算与综合应用",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-chemistry-comprehensive-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "设 $N_A$ 为阿伏加德罗常数的值。下列物质中含氧原子数最多的是（　　）",
+      "options": [
+        {"id": "A", "text": "0.1 mol $\\mathrm{H_2O}$"},
+        {"id": "B", "text": "0.1 mol $\\mathrm{CO_2}$"},
+        {"id": "C", "text": "0.2 mol $\\mathrm{O_2}$"},
+        {"id": "D", "text": "0.1 mol $\\mathrm{CH_3COOH}$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。0.1 mol H2O 含 0.1 mol O 原子；0.1 mol CO2 含 0.2 mol O 原子；0.2 mol O2 含 0.4 mol O 原子；0.1 mol CH3COOH 含 0.2 mol O 原子。含氧原子数最多的是 0.2 mol O2，即 0.4N_A 个氧原子，C 正确。",
+      "tags": ["物质的量", "阿伏加德罗常数", "原子数", "基础计算"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-comprehensive-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "将 2.7 g 铝粉投入 200 mL 1.0 mol/L 盐酸中，充分反应后，标准状况下产生 $\\mathrm{H_2}$ 的体积为（　　）（相对原子质量：Al 27）",
+      "options": [
+        {"id": "A", "text": "1.12 L"},
+        {"id": "B", "text": "3.36 L"},
+        {"id": "C", "text": "4.48 L"},
+        {"id": "D", "text": "2.24 L"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。n(Al) = 2.7 g ÷ 27 g/mol = 0.10 mol，n(HCl) = 1.0 mol/L × 0.200 L = 0.20 mol。反应为 2Al + 6HCl = 2AlCl3 + 3H2↑，0.10 mol Al 完全反应需 0.30 mol HCl，HCl 不足，应按 HCl 计算。由 2HCl ~ H2 得 n(H2) = 0.20 mol ÷ 2 = 0.10 mol，标准状况下 V(H2) = 0.10 mol × 22.4 L/mol = 2.24 L，D 正确。若误认为铝完全反应（HCl 足量），会得到 3.36 L（B 项）；按 0.05 mol H2 计算会得到 1.12 L（A 项）；C 项 4.48 L 对应 0.20 mol H2，不符合 HCl 的物质的量。",
+      "tags": ["铝与盐酸", "过量判断", "气体摩尔体积", "化学方程式计算"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-comprehensive-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "实验室用胆矾（$\\mathrm{CuSO_4\\cdot 5H_2O}$）配制硫酸铜溶液：称取 25.0 g 胆矾，加入适量蒸馏水溶解后，配成 500 mL 溶液。可能用到的相对原子质量：H 1 O 16 S 32 Fe 56 Cu 64 Ba 137。请回答：\n(1) 25.0 g 胆矾的物质的量及所配溶液中 $\\mathrm{CuSO_4}$ 的物质的量浓度。\n(2) 取所配溶液 50.0 mL，加入足量铁粉，充分反应后过滤，析出铜的质量。\n(3) 另取所配溶液 50.0 mL，加入足量 $\\mathrm{BaCl_2}$ 溶液，充分反应后过滤、洗涤、干燥，得到沉淀的质量。\n(4) 若将 25.0 g 胆矾加热至完全失去结晶水，所得固体的质量。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) $n(\\mathrm{CuSO_4\\cdot 5H_2O}) = 25.0\\ \\mathrm{g} \\div 250\\ \\mathrm{g/mol} = 0.100\\ \\mathrm{mol}$；$c(\\mathrm{CuSO_4}) = 0.100\\ \\mathrm{mol} \\div 0.500\\ \\mathrm{L} = 0.200\\ \\mathrm{mol/L}$。\n(2) 50.0 mL 溶液中 $n(\\mathrm{CuSO_4}) = 0.200\\ \\mathrm{mol/L} \\times 0.0500\\ \\mathrm{L} = 0.0100\\ \\mathrm{mol}$；由 $\\mathrm{Fe + CuSO_4 = FeSO_4 + Cu}$ 得 $n(\\mathrm{Cu}) = 0.0100\\ \\mathrm{mol}$，$m(\\mathrm{Cu}) = 0.0100\\ \\mathrm{mol} \\times 64\\ \\mathrm{g/mol} = 0.640\\ \\mathrm{g}$。\n(3) 50.0 mL 溶液中 $n(\\mathrm{SO_4^{2-}}) = 0.0100\\ \\mathrm{mol}$；由 $\\mathrm{Ba^{2+} + SO_4^{2-} = BaSO_4}\\downarrow$ 得 $n(\\mathrm{BaSO_4}) = 0.0100\\ \\mathrm{mol}$，$m(\\mathrm{BaSO_4}) = 0.0100\\ \\mathrm{mol} \\times 233\\ \\mathrm{g/mol} = 2.33\\ \\mathrm{g}$。\n(4) $\\mathrm{CuSO_4\\cdot 5H_2O} \\xrightarrow{\\Delta} \\mathrm{CuSO_4 + 5H_2O}\\uparrow$；失去结晶水后 $n(\\mathrm{CuSO_4}) = 0.100\\ \\mathrm{mol}$，$m(\\mathrm{CuSO_4}) = 0.100\\ \\mathrm{mol} \\times 160\\ \\mathrm{g/mol} = 16.0\\ \\mathrm{g}$。\n评分要点：共 12 分。\n① 胆矾的物质的量 1 分（0.100 mol）；CuSO4 的物质的量浓度 2 分（数值 0.200 mol/L，公式与单位正确）。\n② 50.0 mL 溶液中 CuSO4 的物质的量 1 分；正确写出反应关系或化学方程式 1 分；铜的质量 1 分（0.640 g）。\n③ 硫酸根的物质的量 1 分；沉淀的物质的量或化学式关系 1 分；BaSO4 的质量 1 分（2.33 g）。\n④ 失去结晶水的化学方程式或关系式 1 分；CuSO4 的物质的量 1 分；固体质量 1 分（16.0 g）。\n评分口径说明：结果写成 0.64 g、2.33 g、16.0 g 等合理有效数字均可；第(2)问用铜元素守恒直接列式同样给分；第(3)问只写出 2.33 g 而未写关系式扣 1 分；第(4)问答“无水硫酸铜”并给出 16.0 g 亦可。",
+      "explanation": "思路：胆矾的摩尔质量为 250 g/mol，25.0 g 为 0.100 mol，配成 500 mL 溶液后浓度为 0.200 mol/L；取 50.0 mL 含 CuSO4 0.0100 mol，与铁反应析出 0.0100 mol Cu；与 BaCl2 反应生成 0.0100 mol BaSO4；加热失去结晶水后得到 0.100 mol CuSO4。易错点：计算 CuSO4 的物质的量浓度时忘记除以溶液体积 0.500 L；把 CuSO4·5H2O 的摩尔质量算成 160 g/mol；BaSO4 的摩尔质量用错；加热失去结晶水时误用 CuSO4·5H2O 的质量直接计算。",
+      "tags": ["胆矾", "物质的量浓度", "化学方程式计算", "沉淀计算", "结晶水"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-comprehensive-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "设 $N_A$ 为阿伏加德罗常数的值。下列说法正确的是（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "标准状况下，22.4 L 己烷所含分子数为 $N_A$"},
+        {"id": "B", "text": "常温常压下，14 g 乙烯和丙烯的混合物中含碳原子数为 $N_A$"},
+        {"id": "C", "text": "1 L 0.1 mol/L $\\mathrm{Na_2SO_4}$ 溶液中含 $\\mathrm{Na^+}$ 数为 $0.1N_A$"},
+        {"id": "D", "text": "1 mol 铁与足量氯气完全反应，转移电子数为 $3N_A$"}
+      ],
+      "answer": ["B", "D"],
+      "reference": "",
+      "explanation": "正确答案：BD。标准状况下己烷为液体，22.4 L 己烷不是 1 mol 气体，所含分子数不是 N_A，A 错误；乙烯和丙烯的分子式分别为 C2H4、C3H6，最简式均为 CH2，14 g 混合物中含 1 mol CH2 单元，即含 1 mol 碳原子，碳原子数为 N_A，B 正确；1 L 0.1 mol/L Na2SO4 溶液中 Na2SO4 为 0.1 mol，含 Na+ 0.2 mol，Na+ 数为 0.2N_A，C 错误；铁与足量氯气反应生成 FeCl3，1 mol Fe 失去 3 mol 电子，转移电子数为 3N_A，D 正确。",
+      "tags": ["阿伏加德罗常数", "气体摩尔体积", "混合物计算", "电子转移", "溶液浓度"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-chemistry-comprehensive-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "将 10.2 g 镁铝合金溶于足量稀盐酸，收集到标准状况下 11.2 L 氢气；向所得溶液中加入足量 $\\mathrm{NaOH}$ 溶液，过滤、洗涤、灼烧至恒重，得到固体 8.0 g。下列说法正确的是（　　）（相对原子质量：H 1 O 16 Mg 24 Al 27）",
+      "options": [
+        {"id": "A", "text": "合金中镁、铝的物质的量之比为 1:1"},
+        {"id": "B", "text": "合金与足量盐酸反应时，转移电子的物质的量为 0.5 mol"},
+        {"id": "C", "text": "若将等质量的该合金与足量 $\\mathrm{NaOH}$ 溶液反应，标准状况下产生 $\\mathrm{H_2}$ 的体积为 11.2 L"},
+        {"id": "D", "text": "若向所得溶液中加入足量氨水，过滤、洗涤、灼烧至恒重，所得固体质量为 8.0 g"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。由题意，加入足量 NaOH 溶液后，Mg2+ 生成 Mg(OH)2 沉淀，Al3+ 转化为可溶的 AlO2^-；过滤、洗涤、灼烧至恒重，Mg(OH)2 分解为 MgO，故 8.0 g 固体为 MgO。n(MgO) = 8.0 g ÷ 40 g/mol = 0.20 mol，由镁元素守恒得 n(Mg) = 0.20 mol，m(Mg) = 0.20 mol × 24 g/mol = 4.8 g；则 m(Al) = 10.2 g - 4.8 g = 5.4 g，n(Al) = 5.4 g ÷ 27 g/mol = 0.20 mol，所以 n(Mg):n(Al) = 1:1，A 正确。合金与盐酸反应时，Mg 生成 Mg2+、Al 生成 Al3+，转移电子 0.20×2 + 0.20×3 = 1.0 mol（也可由 0.5 mol H2 得 1.0 mol 电子），B 错误。等质量合金与足量 NaOH 溶液反应时，只有 Al 反应：2Al + 2NaOH + 2H2O = 2NaAlO2 + 3H2↑，0.20 mol Al 生成 0.30 mol H2，标准状况下体积为 0.30 mol × 22.4 L/mol = 6.72 L，C 错误。若加入足量氨水，Mg2+、Al3+ 均生成氢氧化物沉淀，灼烧后得到 MgO 和 Al2O3 的混合物，质量为 0.20 mol × 40 g/mol + 0.10 mol × 102 g/mol = 8.0 g + 10.2 g = 18.2 g，D 错误。",
+      "tags": ["镁铝合金", "化学计算", "电子转移", "氢氧化铝两性", "混合物计算"],
+      "source": "原创"
+    }
+  ]
+}

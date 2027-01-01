@@ -1,0 +1,2072 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-data-ops-a",
+  "title": "数据运营专员岗位笔试模拟卷（A卷）",
+  "jobId": "job-data-ops",
+  "jobTitle": "数据运营专员",
+  "familyId": "fam-data",
+  "familyTitle": "数据与人工智能",
+  "directionId": "data",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-ops-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员在搭建运营指标体系时，需要区分结果指标和过程指标。下列指标中，通常属于过程指标（先行指标）的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "月度成交金额"
+        },
+        {
+          "id": "B",
+          "text": "季度净利润"
+        },
+        {
+          "id": "C",
+          "text": "活动页面点击率"
+        },
+        {
+          "id": "D",
+          "text": "年度复购客户数"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。过程指标反映用户行为或运营动作的中间状态，如点击率、加购率、转化率、核销率等，往往能提前反映结果指标的变化趋势。A 月度成交金额、B 季度净利润、D 年度复购客户数都是对经营结果的衡量，属于结果指标，不是过程指标。",
+      "tags": [
+        "数据运营",
+        "指标体系",
+        "过程指标"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-ops-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某店铺当日支付金额 96000 元，支付订单 1200 单，访客 40000 人。按“客单价 = 支付金额 ÷ 支付订单数”，该店当日客单价为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.4 元"
+        },
+        {
+          "id": "B",
+          "text": "24 元"
+        },
+        {
+          "id": "C",
+          "text": "1200 元"
+        },
+        {
+          "id": "D",
+          "text": "80 元"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。客单价 = 支付金额 ÷ 支付订单数 = 96000 ÷ 1200 = 80 元。A 的 2.4 元是 96000 ÷ 40000，把访客数当成了订单数；B 的 24 元来自错误的除法或小数点错位；C 的 1200 元是订单数本身，不是客单价。",
+      "tags": [
+        "数据运营",
+        "客单价",
+        "运营指标"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-ops-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员想从订单表中统计各渠道的支付订单数，下列 SQL 子句最直接实现“按渠道分组统计”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`GROUP BY`"
+        },
+        {
+          "id": "B",
+          "text": "`ORDER BY`"
+        },
+        {
+          "id": "C",
+          "text": "`WHERE`"
+        },
+        {
+          "id": "D",
+          "text": "`LIMIT`"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`GROUP BY` 用于把记录按指定列分组，再配合 `COUNT` 等聚合函数即可统计各渠道的订单数。B 的 `ORDER BY` 只对结果排序，不改变分组；C 的 `WHERE` 在分组前筛选行；D 的 `LIMIT` 限制返回行数，都不能实现按渠道分组统计。",
+      "tags": [
+        "数据运营",
+        "SQL",
+        "分组统计"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-ops-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员拿到一份包含“订单号、客户编号、下单日期、金额”的明细表，共 2 万行，需要按“下单日期”汇总每日订单数和金额。下列做法最直接高效的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "逐行手工相加，汇总每天的数据"
+        },
+        {
+          "id": "B",
+          "text": "在电子表格中使用数据透视表，把下单日期放入行区域，订单号和金额分别做计数与求和"
+        },
+        {
+          "id": "C",
+          "text": "删除重复的下单日期后按金额排序"
+        },
+        {
+          "id": "D",
+          "text": "把金额列全部改成文本格式后再汇总"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。明细表按日期汇总属于典型的分类汇总需求，使用数据透视表把日期放入行区域，再对订单号计数、对金额求和，既快捷又便于核对和更新。A 两万行逐行手算耗时且易错；C 删除重复日期会丢失订单记录，排序也不能汇总；D 金额改成文本后通常无法正确求和。",
+      "tags": [
+        "数据运营",
+        "电子表格",
+        "数据透视表",
+        "汇总分析"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-ops-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "一场店铺促销活动结束后，数据运营专员需要向运营团队做活动复盘。下列对“复盘”目的的理解最准确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只统计活动期间的销售额，证明活动办得成功"
+        },
+        {
+          "id": "B",
+          "text": "把活动期间所有数据都做成图表，越详细越好"
+        },
+        {
+          "id": "C",
+          "text": "对照目标检视结果，分析差异原因，总结经验并形成可执行的改进措施"
+        },
+        {
+          "id": "D",
+          "text": "重点说明预算花得合理，避免被追问效果"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。复盘的目的是拿结果与目标对照，找出达成或未达成的真实原因，沉淀可复用经验，并形成后续可执行的改进动作。A 只挑销售额且预设“成功”，容易报喜不报忧；B 堆砌图表不等于分析；D 把复盘变成解释预算，偏离了改进业务的目的。",
+      "tags": [
+        "数据运营",
+        "活动复盘",
+        "复盘目的"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-data-ops-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员导出订单明细后，发现部分订单的支付金额为空、个别金额为负数。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接删除所有空值和负数记录，不再说明"
+        },
+        {
+          "id": "B",
+          "text": "把所有空值填成 0，负数取绝对值"
+        },
+        {
+          "id": "C",
+          "text": "只保留金额大于 0 的记录，其他数据直接丢弃"
+        },
+        {
+          "id": "D",
+          "text": "先核对源系统与业务规则，确认空值、负数是未支付、退款冲正还是异常，按统一规则处理并在报告中说明"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。金额为空可能是未支付或字段缺失，负数可能是退款、冲正或录入错误，必须先核对源系统和业务规则，判断性质后再按统一口径处理，并在报告中说明处理方式，保证结果可解释、可复算。A、C 直接删除会漏掉退款/冲正或未支付订单，导致金额失真；B 把负数取绝对值会凭空放大销售额，空值填 0 也可能掩盖未支付与缺失的区别。",
+      "tags": [
+        "数据运营",
+        "数据质量",
+        "异常值",
+        "口径"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "prompt": "在经营分析指标体系中，下列指标通常属于反映最终经营结果的“结果指标”的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "本月销售额"
+        },
+        {
+          "id": "B",
+          "text": "本月网站访问量"
+        },
+        {
+          "id": "C",
+          "text": "本月广告曝光次数"
+        },
+        {
+          "id": "D",
+          "text": "本月新增线索数"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。销售额是客户完成购买后形成的最终经营成果，属于结果指标（滞后指标）。B 的访问量、C 的广告曝光次数、D 的新增线索数都发生在交易之前，更多属于过程指标或先行指标，用来观察获客与转化的前端情况，本身不等于最终经营结果。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "结果指标"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-01",
+      "topic": "Python环境与数据结构复习",
+      "prompt": "在 Python 中，以“键—值”对形式保存数据、并可通过键查找对应值的内置数据结构是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "字典（dict）"
+        },
+        {
+          "id": "B",
+          "text": "列表（list）"
+        },
+        {
+          "id": "C",
+          "text": "元组（tuple）"
+        },
+        {
+          "id": "D",
+          "text": "集合（set）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。字典由键值对组成，通过唯一的键可以查找对应的值，键不能重复。B 的列表是按位置索引的有序序列，元素可以修改和增删；C 的元组是有序但不可变的序列，不能按键查找值；D 的集合用于保存不重复的元素，元素无序，也不采用键值对形式。",
+      "tags": [
+        "Python",
+        "数据结构",
+        "字典"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-01",
+      "topic": "选品与商品规划",
+      "prompt": "在网店的商品结构中，价格相对较低、受众较广，主要用于吸引新顾客进店并带动其他商品销售的商品，通常被称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "引流款"
+        },
+        {
+          "id": "B",
+          "text": "利润款"
+        },
+        {
+          "id": "C",
+          "text": "形象款"
+        },
+        {
+          "id": "D",
+          "text": "定制款"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。引流款的核心任务是吸引顾客进店、提升店铺访问和关联销售，通常价格相对亲民、受众较广。B 利润款主要承担贡献利润的任务，通常有较好的毛利空间；C 形象款更多用于展示品牌品质和形象，价格和定位往往较高；D 定制款强调按消费者个性化需求制作，与“吸引客流”的商品角色不是同一分类角度。",
+      "tags": [
+        "网店运营",
+        "选品",
+        "商品结构"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-02",
+      "topic": "数据清洗与异常值处理",
+      "prompt": "数据清洗时发现表中存在若干完全重复的记录，下列处理方式最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接保留所有重复记录，不做任何处理"
+        },
+        {
+          "id": "B",
+          "text": "不做核实，直接删除所有包含空值的行"
+        },
+        {
+          "id": "C",
+          "text": "核实重复原因后去重，只保留一条有效记录"
+        },
+        {
+          "id": "D",
+          "text": "把重复记录的数值相加后合并成一条记录"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。发现完全重复的记录时，应先核实是否由重复导出、重复录入等原因造成，确认后去重并只保留一条有效记录（必要时按业务保留最新或最完整的一条），同时记录处理规则。A 保留重复记录会让汇总结果被重复计算；B 与重复问题无关，而且缺失值不一定都要删除；D 把重复记录相加等于人为放大数值，会造成严重偏差。",
+      "tags": [
+        "数据分析",
+        "数据清洗",
+        "去重"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-02",
+      "topic": "NumPy数组与向量化计算",
+      "prompt": "在 NumPy 中执行 `a = np.array([1, 2, 3, 4])` 后，`a.shape` 的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`(1, 4)`"
+        },
+        {
+          "id": "B",
+          "text": "`[4]`"
+        },
+        {
+          "id": "C",
+          "text": "`(4,)`"
+        },
+        {
+          "id": "D",
+          "text": "`4`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。`np.array([1, 2, 3, 4])` 创建的是一维数组，长度为 4，`shape` 以元组形式返回各维度的长度，因此是 `(4,)`。A 是二维数组（1 行 4 列）的形状，多写了一个维度；B 使用了列表而不是元组，不是 `shape` 的返回形式；D 只给出了元素个数，缺少表示维度的元组结构，元素个数应由 `a.size` 得到。",
+      "tags": [
+        "NumPy",
+        "数组",
+        "shape"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-02",
+      "topic": "商品上架与详情页",
+      "prompt": "网店商品标题中准确写入商品名称、规格、核心属性等关键词，主要是为了（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接提高商品售价"
+        },
+        {
+          "id": "B",
+          "text": "替代商品详情页的全部内容"
+        },
+        {
+          "id": "C",
+          "text": "帮助消费者识别商品，并便于消费者通过关键词搜索到该商品"
+        },
+        {
+          "id": "D",
+          "text": "保证商品一定成为热销爆款"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。商品标题是消费者识别商品和搜索商品的重要入口，准确写入商品名称、规格和核心属性，有利于消费者快速判断商品是否符合需求，也有利于商品被关键词检索到。A 错误：标题不能直接决定售价；B 错误：标题只能概括核心信息，容量、材质、使用方法、售后等仍需详情页说明，不能替代详情页；D 错误：成为热销商品受需求、价格、竞争、推广、服务等多种因素影响，标题规范不能保证一定成为爆款。",
+      "tags": [
+        "网店运营",
+        "商品上架",
+        "商品标题"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "prompt": "某 5 家门店某日的订单量从小到大依次为：5、7、8、12、20。这组数据的中位数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10.4"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。中位数是把数据从小到大排列后位于中间位置的数。这组数据共有 5 个数，已经从小到大排好，第 3 个数是 8，因此中位数为 8。A 的 6 不是这组数据的中间值；C 的 9 没有对应计算依据；D 的 10.4 是平均数，即 (5 + 7 + 8 + 12 + 20) ÷ 5 = 52 ÷ 5 = 10.4，注意不要把它当成中位数。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "中位数"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-03",
+      "topic": "Pandas数据读取与清洗",
+      "prompt": "某分析任务需要把 `orders.csv` 读入 Pandas 的 DataFrame，应使用的函数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.to_csv()`"
+        },
+        {
+          "id": "B",
+          "text": "`pd.read_csv()`"
+        },
+        {
+          "id": "C",
+          "text": "`pd.read_json()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.describe()`"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。`pd.read_csv()` 是 Pandas 读取逗号分隔文本文件并返回 DataFrame 的常用函数。A 的 `to_csv()` 用于把已有数据写出为 CSV 文件，方向相反；C 的 `read_json()` 用于读取 JSON 格式数据，不是读取 CSV；D 的 `describe()` 用于对数值列做描述性统计，不能读入文件。",
+      "tags": [
+        "Pandas",
+        "read_csv",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "网店流量中，消费者在平台内输入关键词主动查找商品，商家未为此点击额外付费而获得的访问，通常属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "付费推广流量"
+        },
+        {
+          "id": "B",
+          "text": "自然搜索流量"
+        },
+        {
+          "id": "C",
+          "text": "私域流量"
+        },
+        {
+          "id": "D",
+          "text": "线下门店流量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。消费者通过输入关键词主动搜索并访问商品或店铺，商家没有为这次点击额外支付推广费用，属于自然搜索流量。A 付费推广流量是商家通过付费广告获得的曝光和点击；C 私域流量是企业通过自有社群、会员体系等可自主触达的用户资源；D 线下门店流量来自实体门店的到店顾客，不属于网店线上流量。",
+      "tags": [
+        "网店运营",
+        "店铺流量",
+        "自然搜索流量"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-viz-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-04",
+      "topic": "图表选择与可视化规范",
+      "prompt": "要展示某班 40 名学生身高在 150—160、160—170、170—180、180—190 等区间的人数分布，最合适的图表是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "饼图"
+        },
+        {
+          "id": "B",
+          "text": "折线图"
+        },
+        {
+          "id": "C",
+          "text": "散点图"
+        },
+        {
+          "id": "D",
+          "text": "直方图"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。直方图用连续相邻的矩形表示各数值区间内数据的频数，适合展示连续型数据在不同区间上的人数分布。A 的饼图用于展示各类别占整体的比例；B 的折线图主要用于展示指标随时间变化的趋势；C 的散点图用于观察两个变量之间的对应关系，三者都不能直观呈现身高区间的人数分布。",
+      "tags": [
+        "数据分析",
+        "可视化",
+        "直方图",
+        "图表选择"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-data-python-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-04",
+      "topic": "Pandas分组聚合与透视",
+      "prompt": "在 Pandas 中，要按 `city` 列把销售数据分组并计算每组的销售额均值，下列写法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "`df.groupby('amount')['city'].mean()`"
+        },
+        {
+          "id": "B",
+          "text": "`df.groupby('city')['amount'].sum()`"
+        },
+        {
+          "id": "C",
+          "text": "`df.groupby('city')['amount'].count()`"
+        },
+        {
+          "id": "D",
+          "text": "`df.groupby('city')['amount'].mean()`"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。`groupby('city')` 按城市分组，`['amount']` 选出要聚合的销售额列，`.mean()` 计算每组的均值，写法完整正确。A 把分组键和聚合列弄反了，按金额分组去求城市的均值没有业务意义且通常无法计算；B 虽然按城市分组正确，但 `sum()` 求的是合计而不是均值；C 的 `count()` 统计的是每组非空记录数，也不是均值。",
+      "tags": [
+        "Pandas",
+        "groupby",
+        "均值"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-ecom-ops-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-04",
+      "topic": "客服与售后",
+      "prompt": "下列做法中，符合网店客服基本服务规范的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对消费者的咨询长时间不回复，等有空时再统一处理"
+        },
+        {
+          "id": "B",
+          "text": "为提高成交率，向消费者承诺无法兑现的赠品和发货时间"
+        },
+        {
+          "id": "C",
+          "text": "与消费者发生分歧时使用讽刺、挖苦的语言"
+        },
+        {
+          "id": "D",
+          "text": "及时回应咨询，如实说明商品信息、价格、优惠条件和售后规则"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。网店客服应及时回应消费者咨询，如实说明商品信息、价格、优惠条件和售后规则，帮助消费者准确了解商品和服务，这是基本服务规范。A 错误：长时间不回复会降低消费者体验，可能导致客户流失和投诉；B 错误：承诺无法兑现的赠品和发货时间，会损害消费者信任并引发售后纠纷；C 错误：使用讽刺、挖苦语言违背服务礼仪，容易激化矛盾。",
+      "tags": [
+        "网店运营",
+        "客服",
+        "服务规范"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员参与制定店铺运营指标口径，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "同一指标在不同报表中可以有不同定义，只要数字差不多即可"
+        },
+        {
+          "id": "B",
+          "text": "为每个核心指标形成口径说明，明确业务含义、计算公式、统计范围、时间粒度和数据来源"
+        },
+        {
+          "id": "C",
+          "text": "指标口径变更时及时通知使用方，更新文档并在报表中标注版本或生效时间"
+        },
+        {
+          "id": "D",
+          "text": "为避免争议，报表中不展示任何指标定义和统计说明"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。指标口径应文档化，明确含义、公式、统计范围、时间粒度和数据来源；口径变化时要通知使用方、更新文档并标注生效版本，避免各部门各算各的。A 同一指标定义不同会直接导致报表“打架”，不能以“数字差不多”含糊处理；D 隐藏定义只会让使用方更难理解和信任数据。",
+      "tags": [
+        "数据运营",
+        "指标口径",
+        "指标字典",
+        "协作"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员对一场店铺促销活动进行复盘，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只选取活动期间增长最好的一天代表整体效果"
+        },
+        {
+          "id": "B",
+          "text": "对照活动目标，评估销售额、订单量、客单价、转化率、退款率、利润等结果与过程指标"
+        },
+        {
+          "id": "C",
+          "text": "结合活动前基线、同期自然波动和渠道流量变化，区分活动增量与整体大盘变化"
+        },
+        {
+          "id": "D",
+          "text": "总结可复用的经验与未达预期的原因，形成明确的后续行动项、责任人和完成时间"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。活动复盘应对照目标看结果与过程指标，结合活动前基线和整体大盘波动识别真实增量，并把经验与不足转成有责任人、有完成时间的行动项。A 只挑增长最好的一天，属于选择性取样，会高估活动效果，不能代表整体。",
+      "tags": [
+        "数据运营",
+        "活动复盘",
+        "增量分析",
+        "闭环"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员在整理活动数据时，发现部分记录存在重复、缺失和明显异常。下列处理做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先明确业务规则和数据口径，判断重复、缺失、异常值产生的原因，再按规则清洗并记录处理方式和影响"
+        },
+        {
+          "id": "B",
+          "text": "为赶报告进度，直接把所有异常值改成 0，不向业务方说明"
+        },
+        {
+          "id": "C",
+          "text": "把与预期不符的数据全部删除，只保留支持活动效果好的记录"
+        },
+        {
+          "id": "D",
+          "text": "对关键指标做交叉核对（如明细汇总与报表总数、支付金额与订单量），发现差异及时追溯源系统"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。数据清洗应先理解业务规则和口径，判断重复、缺失、异常的原因，再按规则处理并记录处理方式与影响；关键指标还应做交叉核对，发现差异追溯源系统。B 把异常值一律改 0 会扭曲结果且不透明；C 按预期选择性删数据属于数据造假，会得出错误结论。",
+      "tags": [
+        "数据运营",
+        "数据质量",
+        "异常值",
+        "交叉核对"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "prompt": "关于数据分析流程与指标体系建设，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分析前先明确业务问题和指标口径，有助于避免“数据很多但结论与决策无关”"
+        },
+        {
+          "id": "B",
+          "text": "同一指标在不同报表中口径不一致，会导致数据无法对比，甚至得出矛盾结论"
+        },
+        {
+          "id": "C",
+          "text": "指标体系中的指标越多越好，把所有能采集到的数据都做成指标，就能保证分析有效"
+        },
+        {
+          "id": "D",
+          "text": "指标一旦设定就不应再调整，即使业务目标发生变化也要保持不变"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。先明确业务问题和口径，才能让数据和分析服务于决策，A 正确；同一指标口径不一致会让不同报表的数据无法对比，甚至互相矛盾，B 正确。C 错误：指标并非越多越好，堆砌指标会分散重点、增加维护和解释成本，关键是选择与目标相关的核心指标；D 错误：指标应随业务目标、统计范围和数据条件的变化进行评审和调整，僵化不变会脱离实际。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "数据口径",
+        "指标设计"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-01",
+      "topic": "选品与商品规划",
+      "prompt": "关于网店选品与商品规划，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "选品不仅要看市场需求，还要评估供应稳定性、利润空间、售后风险和合规要求"
+        },
+        {
+          "id": "B",
+          "text": "合理的商品结构通常包括引流款、利润款和形象款等，不同角色承担不同的经营任务"
+        },
+        {
+          "id": "C",
+          "text": "只要某类商品近期热度高，就应立即大批量采购，不必考虑供应能力和资金状况"
+        },
+        {
+          "id": "D",
+          "text": "商品定价越高，利润一定越高，因此选品应只追求高售价"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。选品是综合判断，既要看市场需求，也要看供应稳定性、利润空间、售后风险和合规要求，A 正确；合理的商品结构通常由引流款、利润款、形象款等共同组成，各自承担吸引客流、贡献利润、塑造形象等不同任务，B 正确。C 错误：热度高不等于一定能卖好，大批量采购不考虑供应、资金和库存风险，容易造成积压和亏损；D 错误：利润等于售价减去成本费用，高售价可能带来销量下降、竞争加剧或退货增加，利润未必更高，选品不能只追求高售价。",
+      "tags": [
+        "网店运营",
+        "选品",
+        "商品规划",
+        "商品结构"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-02",
+      "topic": "NumPy数组与向量化计算",
+      "prompt": "关于 NumPy 数组与向量化计算，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两个形状相同的数组相加时，对应位置的元素逐个相加"
+        },
+        {
+          "id": "B",
+          "text": "`np.mean(arr, axis=0)` 返回每一行的平均值，结果长度等于行数"
+        },
+        {
+          "id": "C",
+          "text": "对数组执行 `arr * 2` 会得到一个新数组，其中每个元素都乘以 2，不需要显式编写逐元素的 Python 循环"
+        },
+        {
+          "id": "D",
+          "text": "二维数组 `arr` 的 `arr.sum(axis=1)` 结果长度等于 `arr` 的行数"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。形状相同的数组做加法时按元素逐一相加，A 正确；`arr * 2` 是向量化的元素级运算，返回每个元素乘以 2 的新数组，C 正确；`arr.sum(axis=1)` 把每一行沿列方向聚合，结果长度等于行数，D 正确。B 错误：`axis=0` 是沿行方向把多行聚合，返回的是每一列的平均值，结果长度等于列数；若要对每一行求平均应使用 `axis=1`。",
+      "tags": [
+        "NumPy",
+        "向量化",
+        "axis",
+        "聚合"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-03",
+      "topic": "描述性统计与对比分析",
+      "prompt": "关于描述性统计与对比分析，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两组数据的平均数相同，说明两组数据的分布和波动情况一定相同"
+        },
+        {
+          "id": "B",
+          "text": "中位数不受极端值影响，当数据中存在明显极端值时，用中位数描述一般水平往往更稳健"
+        },
+        {
+          "id": "C",
+          "text": "比较两组数据的差异时，除了看平均数，还应结合标准差、极差、样本量等，避免只凭单一指标下结论"
+        },
+        {
+          "id": "D",
+          "text": "标准差越大，说明数据越集中，平均数越有代表性"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。中位数只由排序后的中间位置决定，极端值大小变化通常不会改变中位数，因此在有极端值时更稳健，B 正确；对比分析不能只看平均数，还要看离散程度、样本量等，C 正确。A 错误：平均数相同只说明中心位置相同，两组数据的波动和分布可能差异很大；D 错误：标准差越大表示数据越分散，平均数对个体的代表性通常越弱，而不是越集中、越有代表性。",
+      "tags": [
+        "数据分析",
+        "描述性统计",
+        "中位数",
+        "标准差",
+        "对比分析"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "关于店铺流量与推广，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "付费推广投入越多，店铺的自然流量和成交额就一定越高"
+        },
+        {
+          "id": "B",
+          "text": "店铺流量可按来源分为自然搜索、付费推广、内容与社交、直接访问等，不同来源的转化特征可能不同"
+        },
+        {
+          "id": "C",
+          "text": "评估推广效果应结合流量规模、转化率、客单价、投入产出比等指标，而不是只看点击量"
+        },
+        {
+          "id": "D",
+          "text": "为提高点击率，推广图片和标题可以夸大商品功效或隐瞒使用限制"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。店铺流量可以按来源划分为自然搜索、付费推广、内容与社交、直接访问等，不同来源的用户意图和转化特征往往不同，B 正确；评估推广效果应综合流量规模、转化率、客单价和投入产出比等指标，不能只看点击量，C 正确。A 错误：付费推广投入与成交额并非简单的正比关系，若人群不精准、页面承接差或商品竞争力不足，增加投入未必带来成交增长，甚至可能亏损；D 错误：夸大功效、隐瞒使用限制可能误导消费者，构成虚假或引人误解的宣传，属于违规行为。",
+      "tags": [
+        "网店运营",
+        "流量来源",
+        "推广评估",
+        "广告合规"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某店铺 6 月 18 日运营日报显示：支付金额较 6 月 17 日下降 25%，支付订单数下降 20%，访客数下降 3%。业务负责人要求数据运营专员在当天上午给出初步分析。请回答：\n(1) 接到任务后，你会按什么顺序排查？至少写出 4 个步骤。\n(2) 需要从哪些维度拆解数据？至少写出 3 个维度或指标。\n(3) 向业务负责人汇报时，应包含哪些内容？至少写出 3 项。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①先核对数据完整性、统计口径和数据更新时间，排除取数延迟或统计错误；②看整体趋势、近期活动节奏和大盘变化，判断是否为普遍波动；③按渠道、新老客、品类、地区、价格带等拆分，定位下降来源；④拆解访客—转化—客单价—退款等环节，确认主要缺口；⑤排查活动结束、库存不足、价格调整、支付故障或系统异常等外部因素；⑥形成初步结论、待验证项与下一步动作。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(2) 渠道流量、访客到支付的转化率、客单价、支付订单结构、退款、品类或单品、新老客、地区、活动节奏、支付失败或系统异常等。（答出 3 个及以上合理维度得 3 分，每少 1 个扣 1 分）\n(3) 先给初步结论及影响程度；说明依据的数据、口径和主要拆解结果；列出尚不能确定、需要进一步验证的原因；给出建议动作、责任人与时间安排；说明对当日及后续经营的潜在影响。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查数据运营日报异常波动的排查思路与汇报。支付金额跌幅大于订单数、订单数跌幅又大于访客数，说明问题可能集中在转化、客单价、退款或支付环节，不能只看流量。合理的做法是先排除取数问题，再按维度和漏斗拆解，最后给出有理有据的初步判断。常见错误是看到下降就归因“流量不行”或“市场不好”，或未核对口径就把结论直接报给业务。",
+      "tags": [
+        "数据运营",
+        "异常分析",
+        "日报监控",
+        "汇报"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "某店铺于 6 月 16 日至 18 日开展“会员日”活动，共 3 天。活动期间支付金额 216 万元，支付订单 7200 单，退款金额 12 万元；活动优惠成本 16 万元，推广费用 14 万元。活动前 7 天日均支付金额为 48 万元，活动前 7 天平均客单价为 280 元。请回答（要求写出计算过程，百分比保留一位小数）：\n(1) 活动期间日均支付金额和客单价分别是多少？\n(2) 以活动前 7 天日均支付金额为基线，活动 3 天的增量支付金额和增量投入产出比（增量 ROI = 增量支付金额 ÷（优惠成本 + 推广费用））分别是多少？\n(3) 活动期间退款率为多少？活动后净支付金额为多少？\n(4) 活动客单价比活动前提升多少？除上述指标外，复盘还应关注哪些指标？至少写出 2 项并说明其意义。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 日均支付金额 = 216 ÷ 3 = 72（万元）；客单价 = 2160000 ÷ 7200 = 300（元）。\n(2) 活动前 3 天基线支付金额 = 48 × 3 = 144（万元）；增量支付金额 = 216 - 144 = 72（万元）；增量投入 = 16 + 14 = 30（万元）；增量 ROI = 72 ÷ 30 = 2.4。\n(3) 退款率 = 12 ÷ 216 × 100% ≈ 5.6%；净支付金额 = 216 - 12 = 204（万元）。\n(4) 客单价提升幅度 =（300 - 280）÷ 280 × 100% ≈ 7.1%。复盘还应关注：访客数与支付转化率（判断增长来自流量还是转化）、新客数及新客占比（判断拉新效果）、优惠券领取率与核销率（判断优惠是否有效触达）、毛利或利润率（判断让利后是否真正增收增利）、活动后销售回落情况与复购（判断是否透支需求）等。答出 2 项及以上并说明意义即可。\n评分要点：第(1)问 72 万元、300 元各 1 分，共 2 分；第(2)问增量支付金额 72 万元得 1 分、增量 ROI 2.4 得 1 分、正确列出基线 144 万元得 1 分，共 3 分；第(3)问退款率 5.6%、净支付金额 204 万元各 1 分，共 2 分；第(4)问客单价提升 7.1% 得 1 分，另写出 2 项指标并说明意义得 2 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查活动复盘中的增量评估与指标计算。计算增量时要用活动实际值减去“如果不办活动”的基线值，不能把活动期间的全部销售额都算作活动贡献；增量 ROI 的分母应为活动带来的额外投入（优惠成本与推广费用）。常见错误是直接用 216 ÷ 30 计算 ROI、忘记减基线，或把退款率的分母误用为订单数；复盘若只看销售额，容易忽略流量结构、利润和活动后回落。",
+      "tags": [
+        "数据运营",
+        "活动复盘",
+        "增量ROI",
+        "退款率",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-data-ops-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-data-ops",
+      "topic": "岗位专项",
+      "prompt": "数据运营专员在月度会上发现：日报、渠道报表和会员报表中的“新客数”差异很大。经了解：日报按“注册即算新客”，渠道报表按“首次下单且已支付”，会员报表按“首次成为付费会员”，且渠道归因周期有的按 7 天、有的按 30 天。请回答：\n(1) 造成“新客数”不一致的主要原因有哪些？至少写出 3 点。\n(2) 应如何统一“新客数”的口径？至少写出 4 点。\n(3) 口径统一后，如何确保各部门按新口径使用？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 各报表对新客的定义不同（注册、首次下单支付、首次付费会员）；统计时间范围与时间粒度不同；渠道归因口径和归因窗口不同（7 天、30 天）；去重规则不同（按账号、手机号还是设备）；数据来源与更新时间不同；统计对象范围不同（是否含退款、是否含特定渠道）。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 与业务方一起明确“新客”的业务含义和使用场景，确定统一的认定标准（如首次完成支付的新客）；明确归因规则与归因窗口、统计时间粒度和去重键；形成书面指标口径说明并纳入指标字典；指定唯一权威数据源，明确更新频率；对历史数据说明是否需要回溯；如确有不同场景需求，应分指标命名（如“注册新客”“首单新客”“付费会员新客”）而不是共用同一名称。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 发布口径文档并组织宣导，明确生效时间；更新各报表与取数模板，标注指标定义或版本；设置数据责任人，口径变更走评审和通知流程；对关键报表做一致性核对和抽查；收集使用反馈，定期复盘并维护指标字典。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查指标口径治理。同一名称在不同报表中对应不同定义、归因和去重规则，是运营数据“打架”的常见原因；解决之道不是强行统一成一个数字，而是明确业务含义、建立指标字典、区分不同场景指标名称，并通过文档、流程和核对机制落地。常见错误是直接指定“以某个报表为准”却不说明定义，或只改一次数据而不建立口径管理和变更通知机制。",
+      "tags": [
+        "数据运营",
+        "指标口径",
+        "指标字典",
+        "跨部门协作"
+      ],
+      "source": "原创",
+      "jobId": "job-data-ops"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-viz-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-viz-01",
+      "topic": "数据分析流程与指标体系",
+      "prompt": "某连锁健身门店拟搭建经营分析指标体系，初步收集到以下数据：到店人次、办卡人数、续卡人数、私教课购买人次、会员卡收入、私教课收入、租金、员工薪酬。管理层希望回答三个问题：① 本月整体收入是多少、由哪些业务贡献；② 新客获取和会员续费情况如何；③ 门店是否盈利。已知本月会员卡收入 32 万元、私教课收入 18 万元、租金 12 万元、员工薪酬 20 万元。请回答：\n(1) 在拿到这些数据后、正式计算指标前，还需要完成哪些主要环节？（至少写出 3 个）\n(2) 针对问题①，可设计哪两个一级指标？分别如何计算？请给出本月数值。\n(3) 针对问题②，可设计哪两个指标？写出计算公式并说明分子、分母；若现有数据缺少分母，请指出需要补充什么数据。\n(4) 针对问题③，可设计哪个指标？写出计算公式并计算本月数值；若只看到“收入 50 万元”，能否判断门店盈利？为什么？\n(5) 设计经营分析指标时应遵循哪些原则？（至少写出两点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 拿到数据后、计算指标前，通常还需要：细化业务问题和指标定义、统一统计口径（时间范围、金额单位、是否含税等）；核对数据来源与采集范围，检查数据质量（缺失、重复、异常、格式和单位不一致）；必要时补充口径所需的数据（如新客到店人数、到期应续卡会员数）；把数据整理成适合分析的明细表或汇总表。答出其中 3 个主要环节即可。\n(2) 可设计“总收入”和“收入结构（各业务收入占比）”。总收入 = 会员卡收入 + 私教课收入 = 32 + 18 = 50 万元；收入结构中，会员卡收入占比 = 32 ÷ 50 × 100% = 64%，私教课收入占比 = 18 ÷ 50 × 100% = 36%。\n(3) 新客获取可设计“新客办卡率（到店办卡率）”= 办卡人数 ÷ 到店人次（或到店新客数）× 100%；若希望聚焦新客，现有数据只有到店人次，需要补充“到店新客数”才能准确计算新客转化。会员续费可设计“会员续费率”= 续卡人数 ÷ 本期到期应续卡会员数 × 100%；现有数据缺少到期应续卡会员数，需要补充，若用其他分母（如上月有效会员数）须注明口径。\n(4) 可设计“利润（盈利情况）”指标：利润 = 收入 − 成本费用 = 会员卡收入 + 私教课收入 − 租金 − 员工薪酬 = 32 + 18 − 12 − 20 = 18 万元。不能仅凭“收入 50 万元”判断门店盈利，因为盈利取决于收入与成本费用的差额：收入高但成本更高时仍可能亏损；而且题目只列出租金和员工薪酬两项成本，实际还可能有其他费用，需要完整口径才能判断。\n(5) 指标设计应遵循：与业务目标相关、能回答具体问题；定义和统计口径清晰、可计算、可复现；数据可获取且质量可控；便于纵向（时间）和横向（门店/区域）比较；数量适度、避免堆砌；关注指标是否容易被操纵或误导等。答出任意两点即可。\n评分要点：第(1)问答出任意 3 个环节得 2 分；第(2)问总收入公式及数值正确得 0.5 分、收入结构计算正确得 0.5 分，共 1 分；第(3)问两个指标及公式各 1 分，共 2 分（指出需补充的数据也会计入对应得分）；第(4)问利润公式与 18 万元计算正确得 1 分，答出不能仅凭收入判断盈利及理由得 1 分，共 2 分；第(5)问答出任意两点得 1 分。意思相近即可。",
+      "explanation": "本题考查指标体系设计与指标计算。指标计算前要先明确口径并检查数据质量；总收入为 32 + 18 = 50 万元，收入结构为会员卡 64%、私教课 36%；新客获取和续费指标要清楚分子、分母，缺少分母数据时不能生造结论；利润 = 50 − 12 − 20 = 18 万元，但仅看收入无法判断盈利，必须结合成本费用；指标体系应服务业务目标、口径统一、可获取可比较。常见错误是只用收入判断盈利、把“到店人次”直接当作“新客数”，以及指标定义不写清分母导致口径不可比。",
+      "tags": [
+        "数据分析",
+        "指标体系",
+        "占比",
+        "利润",
+        "指标设计"
+      ],
+      "source": "原创",
+      "courseId": "data-viz",
+      "courseTitle": "数据可视化与报表",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "某网店近 30 天的访客数为 20000 人，其中自然搜索流量 8000 人、付费推广流量 6000 人、内容与社交流量 4000 人、直接访问 2000 人；成交客户数为 800 人，客单价为 120 元。请回答：（1）计算该店近 30 天的转化率、销售额和付费流量占比；（2）若付费推广的投入产出比低于预期，运营人员应如何排查和优化（至少三点）；（3）为什么不能只看流量规模而忽视流量质量和转化？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）转化率 = 成交客户数 ÷ 访客数 × 100% = 800 ÷ 20000 × 100% = 4%；销售额 = 成交客户数 × 客单价 = 800 × 120 = 96000 元；付费流量占比 = 付费推广流量 ÷ 总访客数 × 100% = 6000 ÷ 20000 × 100% = 30%。四类流量合计 8000 + 6000 + 4000 + 2000 = 20000 人，与访客数一致。（2）排查与优化：检查推广设置和目标人群是否精准，是否推给了与商品需求不匹配的用户；分析点击率、点击成本、落地页和详情页承接情况，找出是“点得少”“点进来不买”还是“买了后退”的问题；比较不同关键词、素材、时段和渠道的投入产出，削减低效投放、把预算转向高转化来源；核对商品价格、库存、评价和竞品情况，避免商品本身或页面问题拖累转化；优化推广素材和标题，确保真实合规，不夸大宣传；设置合理预算和监测指标，小步测试后再放量。答出三点即可。（3）原因：流量规模只反映“来了多少人”，不反映这些人的需求和购买意愿；如果流量不精准，访客虽多但转化率低，销售额未必增加，还可能浪费推广费用；不同来源流量的成本、转化率和长期价值不同，应结合转化率、客单价、投入产出比、复购和退款等指标综合评价流量质量，才能判断流量是否真正带来有效成交。评分要点：第（1）问每个结果正确得 1 分，共 3 分（列式正确但结果错误可酌情给 0.5 分）；第（2）问答出三点得 3 分；第（3）问答出流量精准度、成本与转化、综合指标等要点得 3 分；条理清晰、结合数据得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查店铺流量结构、转化指标和推广优化。题目给出的四类流量合计为 20000 人，恰好等于访客数；转化率应以访客数为分母，计算得 4%；销售额等于成交客户数乘客单价；付费流量占比为 30%。当付费推广投入产出不理想时，应从人群精准度、点击成本、页面承接、商品竞争力和投放结构等方面排查，不能只归因于“流量不够”。常见错误是把浏览量或点击数当作转化率分母、用访客数直接乘客单价而漏掉转化率，或只追求流量规模忽视流量质量。",
+      "tags": [
+        "网店运营",
+        "流量结构",
+        "转化率",
+        "推广优化"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-data-python-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-data-python-06",
+      "topic": "数据分析流程与业务指标",
+      "prompt": "某线上课程平台 2026 年 4 月运营数据如下：月初付费学员 2 000 人，月末付费学员 2 500 人；本月新增付费学员 800 人，本月流失付费学员 300 人；4 月平台访问用户 40 000 人，其中完成试听 8 000 人，完成试听后付费 2 400 人。另知 3 月完成试听 7 500 人、试听后付费 1 800 人。请回答：\n(1) 数据分析的一般流程包括哪些主要环节？（至少写出 4 个）\n(2) 计算 4 月付费学员的净增人数与净增长率（以月初付费学员数为基数）。\n(3) 计算 4 月试听转化率（付费人数 ÷ 完成试听人数 × 100%）。\n(4) 计算 3 月试听转化率，并说明 4 月试听转化率比 3 月提高了多少个百分点。\n(5) 除付费学员数外，再提出两个可用于评估平台运营效果的指标，并说明其含义或计算方式。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 一般流程包括：明确业务问题与分析目标 → 明确指标口径并收集数据 → 数据清洗与整理 → 数据分析与指标计算 → 可视化展示与解读 → 形成结论与行动建议。（答出其中 4 个主要环节即可）\n(2) 净增人数 = 本月新增 − 本月流失 = 800 − 300 = 500 人，也等于月末 2 500 − 月初 2 000 = 500 人。净增长率 = 净增人数 ÷ 月初付费学员数 × 100% = 500 ÷ 2 000 × 100% = 25%。\n(3) 4 月试听转化率 = 2 400 ÷ 8 000 × 100% = 30%。\n(4) 3 月试听转化率 = 1 800 ÷ 7 500 × 100% = 24%。4 月为 30%，所以 4 月比 3 月提高了 30% − 24% = 6 个百分点。\n(5) 可提出的指标例如：续费率 = 本期续费学员数 ÷ 本期到期应续费学员数 × 100%，衡量老学员的留存情况；客单价 = 付费总额 ÷ 付费人数，衡量每位付费学员的平均付费金额；完课率 = 完成全部课程的人数 ÷ 报名人数 × 100%，衡量课程交付效果；退款率 = 退款订单数 ÷ 支付订单数 × 100%，衡量课程与服务的满意度。答出任意两个并说明含义或公式即可。\n评分要点：第(1)问写出 4 个环节得 2 分；第(2)问净增 500 人得 1 分、净增长率 25% 得 1 分，共 2 分；第(3)问 30% 得 1 分；第(4)问 3 月转化率 24% 得 1 分、提高 6 个百分点得 1 分，共 2 分；第(5)问每个指标 0.5 分，共 1 分。意思相近即可，注意区分“百分点”与“百分比”。",
+      "explanation": "本题考查数据分析流程与常见业务指标的计算。净增人数是新增与流失的差额，也等于期末与期初的差额，净增长率以期初 2 000 人为基数得 25%；4 月试听转化率为 2 400 ÷ 8 000 = 30%，3 月为 1 800 ÷ 7 500 = 24%，两者之差应表述为 6 个百分点。评估运营效果不能只看付费学员数，还应结合续费率、客单价、完课率、退款率等指标，全面反映获客、留存与交付质量。常见错误是把两个百分数直接相减后说成“提高了 6%”，或把净增人数算成 800 人而忽略流失。",
+      "tags": [
+        "数据分析",
+        "分析流程",
+        "转化率",
+        "净增长率",
+        "业务指标"
+      ],
+      "source": "原创",
+      "courseId": "data-python",
+      "courseTitle": "Python数据分析",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-data-ops-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-data-ops-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-data-ops-03",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-data-ops-04",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-data-ops-05",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-data-ops-06",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-data-viz-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-data-python-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-ecom-ops-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-data-viz-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-data-python-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-ecom-ops-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-data-viz-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-data-python-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-ecom-ops-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-data-viz-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-data-python-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-ecom-ops-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-data-ops-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-data-ops-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-data-ops-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-data-viz-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-ecom-ops-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-data-python-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-data-viz-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-ecom-ops-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-data-ops-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①先核对数据完整性、统计口径和数据更新时间，排除取数延迟或统计错误；②看整体趋势、近期活动节奏和大盘变化，判断是否为普遍波动；③按渠道、新老客、品类、地区、价格带等拆分，定位下降来源；④拆解访客—转化—客单价—退款等环节，确认主要缺口；⑤排查活动结束、库存不足、价格调整、支付故障或系统异常等外部因素；⑥形成初步结论、待验证项与下一步动作。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(2) 渠道流量、访客到支付的转化率、客单价、支付订单结构、退款、品类或单品、新老客、地区、活动节奏、支付失败或系统异常等。（答出 3 个及以上合理维度得 3 分，每少 1 个扣 1 分）\n(3) 先给初步结论及影响程度；说明依据的数据、口径和主要拆解结果；列出尚不能确定、需要进一步验证的原因；给出建议动作、责任人与时间安排；说明对当日及后续经营的潜在影响。（答出 3 项及以上得 3 分，每少 1 项扣 1 分）\n评分要点：第(1)问 4 分；第(2)问 3 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-data-ops-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 日均支付金额 = 216 ÷ 3 = 72（万元）；客单价 = 2160000 ÷ 7200 = 300（元）。\n(2) 活动前 3 天基线支付金额 = 48 × 3 = 144（万元）；增量支付金额 = 216 - 144 = 72（万元）；增量投入 = 16 + 14 = 30（万元）；增量 ROI = 72 ÷ 30 = 2.4。\n(3) 退款率 = 12 ÷ 216 × 100% ≈ 5.6%；净支付金额 = 216 - 12 = 204（万元）。\n(4) 客单价提升幅度 =（300 - 280）÷ 280 × 100% ≈ 7.1%。复盘还应关注：访客数与支付转化率（判断增长来自流量还是转化）、新客数及新客占比（判断拉新效果）、优惠券领取率与核销率（判断优惠是否有效触达）、毛利或利润率（判断让利后是否真正增收增利）、活动后销售回落情况与复购（判断是否透支需求）等。答出 2 项及以上并说明意义即可。\n评分要点：第(1)问 72 万元、300 元各 1 分，共 2 分；第(2)问增量支付金额 72 万元得 1 分、增量 ROI 2.4 得 1 分、正确列出基线 144 万元得 1 分，共 3 分；第(3)问退款率 5.6%、净支付金额 204 万元各 1 分，共 2 分；第(4)问客单价提升 7.1% 得 1 分，另写出 2 项指标并说明意义得 2 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-data-ops-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 各报表对新客的定义不同（注册、首次下单支付、首次付费会员）；统计时间范围与时间粒度不同；渠道归因口径和归因窗口不同（7 天、30 天）；去重规则不同（按账号、手机号还是设备）；数据来源与更新时间不同；统计对象范围不同（是否含退款、是否含特定渠道）。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 与业务方一起明确“新客”的业务含义和使用场景，确定统一的认定标准（如首次完成支付的新客）；明确归因规则与归因窗口、统计时间粒度和去重键；形成书面指标口径说明并纳入指标字典；指定唯一权威数据源，明确更新频率；对历史数据说明是否需要回溯；如确有不同场景需求，应分指标命名（如“注册新客”“首单新客”“付费会员新客”）而不是共用同一名称。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 发布口径文档并组织宣导，明确生效时间；更新各报表与取数模板，标注指标定义或版本；设置数据责任人，口径变更走评审和通知流程；对关键报表做一致性核对和抽查；收集使用反馈，定期复盘并维护指标字典。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-data-viz-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 拿到数据后、计算指标前，通常还需要：细化业务问题和指标定义、统一统计口径（时间范围、金额单位、是否含税等）；核对数据来源与采集范围，检查数据质量（缺失、重复、异常、格式和单位不一致）；必要时补充口径所需的数据（如新客到店人数、到期应续卡会员数）；把数据整理成适合分析的明细表或汇总表。答出其中 3 个主要环节即可。\n(2) 可设计“总收入”和“收入结构（各业务收入占比）”。总收入 = 会员卡收入 + 私教课收入 = 32 + 18 = 50 万元；收入结构中，会员卡收入占比 = 32 ÷ 50 × 100% = 64%，私教课收入占比 = 18 ÷ 50 × 100% = 36%。\n(3) 新客获取可设计“新客办卡率（到店办卡率）”= 办卡人数 ÷ 到店人次（或到店新客数）× 100%；若希望聚焦新客，现有数据只有到店人次，需要补充“到店新客数”才能准确计算新客转化。会员续费可设计“会员续费率”= 续卡人数 ÷ 本期到期应续卡会员数 × 100%；现有数据缺少到期应续卡会员数，需要补充，若用其他分母（如上月有效会员数）须注明口径。\n(4) 可设计“利润（盈利情况）”指标：利润 = 收入 − 成本费用 = 会员卡收入 + 私教课收入 − 租金 − 员工薪酬 = 32 + 18 − 12 − 20 = 18 万元。不能仅凭“收入 50 万元”判断门店盈利，因为盈利取决于收入与成本费用的差额：收入高但成本更高时仍可能亏损；而且题目只列出租金和员工薪酬两项成本，实际还可能有其他费用，需要完整口径才能判断。\n(5) 指标设计应遵循：与业务目标相关、能回答具体问题；定义和统计口径清晰、可计算、可复现；数据可获取且质量可控；便于纵向（时间）和横向（门店/区域）比较；数量适度、避免堆砌；关注指标是否容易被操纵或误导等。答出任意两点即可。\n评分要点：第(1)问答出任意 3 个环节得 2 分；第(2)问总收入公式及数值正确得 0.5 分、收入结构计算正确得 0.5 分，共 1 分；第(3)问两个指标及公式各 1 分，共 2 分（指出需补充的数据也会计入对应得分）；第(4)问利润公式与 18 万元计算正确得 1 分，答出不能仅凭收入判断盈利及理由得 1 分，共 2 分；第(5)问答出任意两点得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-ecom-ops-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）转化率 = 成交客户数 ÷ 访客数 × 100% = 800 ÷ 20000 × 100% = 4%；销售额 = 成交客户数 × 客单价 = 800 × 120 = 96000 元；付费流量占比 = 付费推广流量 ÷ 总访客数 × 100% = 6000 ÷ 20000 × 100% = 30%。四类流量合计 8000 + 6000 + 4000 + 2000 = 20000 人，与访客数一致。（2）排查与优化：检查推广设置和目标人群是否精准，是否推给了与商品需求不匹配的用户；分析点击率、点击成本、落地页和详情页承接情况，找出是“点得少”“点进来不买”还是“买了后退”的问题；比较不同关键词、素材、时段和渠道的投入产出，削减低效投放、把预算转向高转化来源；核对商品价格、库存、评价和竞品情况，避免商品本身或页面问题拖累转化；优化推广素材和标题，确保真实合规，不夸大宣传；设置合理预算和监测指标，小步测试后再放量。答出三点即可。（3）原因：流量规模只反映“来了多少人”，不反映这些人的需求和购买意愿；如果流量不精准，访客虽多但转化率低，销售额未必增加，还可能浪费推广费用；不同来源流量的成本、转化率和长期价值不同，应结合转化率、客单价、投入产出比、复购和退款等指标综合评价流量质量，才能判断流量是否真正带来有效成交。评分要点：第（1）问每个结果正确得 1 分，共 3 分（列式正确但结果错误可酌情给 0.5 分）；第（2）问答出三点得 3 分；第（3）问答出流量精准度、成本与转化、综合指标等要点得 3 分；条理清晰、结合数据得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-data-python-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 一般流程包括：明确业务问题与分析目标 → 明确指标口径并收集数据 → 数据清洗与整理 → 数据分析与指标计算 → 可视化展示与解读 → 形成结论与行动建议。（答出其中 4 个主要环节即可）\n(2) 净增人数 = 本月新增 − 本月流失 = 800 − 300 = 500 人，也等于月末 2 500 − 月初 2 000 = 500 人。净增长率 = 净增人数 ÷ 月初付费学员数 × 100% = 500 ÷ 2 000 × 100% = 25%。\n(3) 4 月试听转化率 = 2 400 ÷ 8 000 × 100% = 30%。\n(4) 3 月试听转化率 = 1 800 ÷ 7 500 × 100% = 24%。4 月为 30%，所以 4 月比 3 月提高了 30% − 24% = 6 个百分点。\n(5) 可提出的指标例如：续费率 = 本期续费学员数 ÷ 本期到期应续费学员数 × 100%，衡量老学员的留存情况；客单价 = 付费总额 ÷ 付费人数，衡量每位付费学员的平均付费金额；完课率 = 完成全部课程的人数 ÷ 报名人数 × 100%，衡量课程交付效果；退款率 = 退款订单数 ÷ 支付订单数 × 100%，衡量课程与服务的满意度。答出任意两个并说明含义或公式即可。\n评分要点：第(1)问写出 4 个环节得 2 分；第(2)问净增 500 人得 1 分、净增长率 25% 得 1 分，共 2 分；第(3)问 30% 得 1 分；第(4)问 3 月转化率 24% 得 1 分、提高 6 个百分点得 1 分，共 2 分；第(5)问每个指标 0.5 分，共 1 分。意思相近即可，注意区分“百分点”与“百分比”。"
+    }
+  ]
+}

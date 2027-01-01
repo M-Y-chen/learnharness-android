@@ -1,0 +1,2071 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-net-helpdesk-b",
+  "title": "IT技术支持工程师岗位笔试模拟卷（B卷）",
+  "jobId": "job-net-helpdesk",
+  "jobTitle": "IT技术支持工程师",
+  "familyId": "fam-network",
+  "familyTitle": "网络与安全",
+  "directionId": "net",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某月 IT 服务台共关闭工单 600 单，总处理时长为 240 小时，其中 480 单在承诺时限内关闭。按“平均处理时长 = 总处理时长 ÷ 关闭工单数”“SLA 达标率 = 按时限关闭工单数 ÷ 关闭工单数 × 100%”计算，下列结论正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "平均处理时长 40 分钟，SLA 达标率 80%"
+        },
+        {
+          "id": "B",
+          "text": "平均处理时长 24 分钟，SLA 达标率 90%"
+        },
+        {
+          "id": "C",
+          "text": "平均处理时长 40 分钟，SLA 达标率 90%"
+        },
+        {
+          "id": "D",
+          "text": "平均处理时长 24 分钟，SLA 达标率 80%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。240 小时 = 14400 分钟，平均处理时长 = 14400 ÷ 600 = 24 分钟；SLA 达标率 = 480 ÷ 600 × 100% = 80%。A、C 的 40 分钟是把 240 ÷ 600 = 0.4 小时误当成 40 分钟（或单位换算错误）所致；B 的 90% 没有依据，按时限关闭 540 单才对应 90%。",
+      "tags": [
+        "IT支持",
+        "工单统计",
+        "SLA",
+        "平均处理时长"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某员工工位的有线电脑无法联网。工程师检查发现：电脑网卡正常，网线插好后网口指示灯不亮；同一排其他工位网络正常。下列排查步骤最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "检查该工位网线、水晶头、墙面信息插座和对应交换机端口，必要时更换网线或跳线测试"
+        },
+        {
+          "id": "B",
+          "text": "立即重启公司核心交换机"
+        },
+        {
+          "id": "C",
+          "text": "直接为该电脑手动配置一个固定的公网 IP 地址"
+        },
+        {
+          "id": "D",
+          "text": "重新安装浏览器并清理缓存"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。网口指示灯不亮通常说明物理链路没有建立，而同排其他工位正常，应重点检查该工位网线、水晶头、墙面插座和对应交换机端口，可用更换网线或跳线的方式验证。B 重启核心交换机会影响全公司网络，范围过大；C 在链路未通时手动配置公网地址可能造成地址冲突，且不解决物理层问题；D 重装浏览器解决不了网口指示灯不亮的链路层问题。",
+      "tags": [
+        "IT支持",
+        "有线网络",
+        "物理链路",
+        "故障排查"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某公司会议室近期无线网络频繁卡顿、掉线，开会人数较多时更明显；相邻办公区无线使用正常。IT 支持工程师首先应重点检查的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "会议室电脑的办公软件是否需要升级"
+        },
+        {
+          "id": "B",
+          "text": "会议室无线接入点的覆盖、信道干扰、接入人数与负载情况，必要时调整位置、信道或增加接入点"
+        },
+        {
+          "id": "C",
+          "text": "全公司所有有线交换机的配置"
+        },
+        {
+          "id": "D",
+          "text": "会议室内有线网口的速率限制策略"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。会议室人多时无线明显变差、相邻区域正常，说明问题更可能与会议室无线接入点的覆盖、信道干扰、并发接入人数和负载有关，应现场测试信号与干扰情况，再通过调整位置、信道或增补接入点解决。A 办公软件升级与无线卡顿无关；D 有线网口限速难以解释手机和电脑同时出现无线掉线；C 把范围扩大到全部有线交换机，既不聚焦也容易引入新的风险。",
+      "tags": [
+        "IT支持",
+        "无线网络",
+        "容量",
+        "故障排查"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某部门员工反映无法打开部门共享文件夹，提示“没有权限”，同部门其他同事可以正常访问；该员工刚调整过岗位。IT 支持工程师最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把共享文件夹设置为所有人可读写，方便大家使用"
+        },
+        {
+          "id": "B",
+          "text": "让员工借用同部门同事的账号访问"
+        },
+        {
+          "id": "C",
+          "text": "先核实其新岗位是否需要该文件夹权限及是否经过审批，再按最小权限调整账号所属组或共享权限，并验证、记录"
+        },
+        {
+          "id": "D",
+          "text": "把该员工账号加入系统管理员组，便于访问所有共享资源"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。共享文件夹访问受限时，应先核实岗位需要和审批依据，再按最小权限调整账号所属组或共享权限，调整后验证并记录。A 开放所有人可读写会扩大数据泄露和误删风险；B 借用他人账号使操作无法追溯到本人，也违反账号管理要求；D 把账号加入管理员组属于过度授权，会带来更大的安全风险。",
+      "tags": [
+        "IT支持",
+        "共享权限",
+        "最小权限",
+        "账号管理"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "员工反映：给客户发送带附件的邮件总是被退回，提示附件超过大小限制；发普通文字邮件正常。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让员工改用个人邮箱把附件发给客户，绕开公司邮箱限制"
+        },
+        {
+          "id": "B",
+          "text": "把附件拆成多个压缩包后一次性发送，不做其他确认"
+        },
+        {
+          "id": "C",
+          "text": "直接把附件删除后重发文字邮件，不再确认客户是否收到"
+        },
+        {
+          "id": "D",
+          "text": "确认附件大小与收发双方限制，采用压缩、分批发送或经批准的受控共享方式传递，并确认客户能正常接收"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。附件超限时应先确认实际大小和双方邮件系统限制，再选择压缩、分批发送或经单位批准的受控共享方式，并确认对方能够接收。A 改用个人邮箱可能违反单位数据与保密规定，也不利于留存和追溯；B 拆分后一次性发送仍可能因总数超限被退回，且未确认对方限制；C 删除附件并不能让客户收到所需文件，也没有解决附件超限问题。",
+      "tags": [
+        "IT支持",
+        "邮箱",
+        "附件超限",
+        "用户支持"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某员工电脑突然弹出“文件已被加密，请支付费用解锁”的窗口，桌面文件图标异常，且电脑仍连着公司办公网。IT 支持工程师接到报修后首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即断开该电脑的网络连接（有线拔线或关闭无线），防止扩散，同时上报并按应急预案处置，保留现场和日志"
+        },
+        {
+          "id": "B",
+          "text": "立即重启电脑并继续使用，观察是否恢复正常"
+        },
+        {
+          "id": "C",
+          "text": "让员工自己重装系统，不告知其他同事"
+        },
+        {
+          "id": "D",
+          "text": "在办公群里询问其他同事是否也收到相同弹窗"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。出现勒索信息说明终端很可能已感染恶意程序，首要动作是隔离网络、防止横向扩散，同时上报并按应急预案处置，保留现场和日志供分析。B 重启后继续使用可能扩大加密范围；C 自行重装而不报告，可能漏掉同源感染和证据；D 在办公群扩散消息容易引发恐慌，且不能替代隔离和上报。",
+      "tags": [
+        "IT支持",
+        "终端安全",
+        "勒索软件",
+        "应急响应"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "某早期共享式以太网使用集线器连接多台主机，主机采用 CSMA/CD 机制发送数据。下列关于其发送过程的描述中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机发送前先监听信道，信道空闲时开始发送；发送过程中继续检测冲突，检测到冲突后停止发送并等待随机时间后重试"
+        },
+        {
+          "id": "B",
+          "text": "主机随时可以发送，即使信道上已有其他主机在发送，也不会产生冲突"
+        },
+        {
+          "id": "C",
+          "text": "主机检测到冲突后立即停止发送，并在固定时间后重试，不需要随机退避"
+        },
+        {
+          "id": "D",
+          "text": "CSMA/CD 依靠交换机端口隔离冲突域，因此集线器网络中不会发生冲突"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。共享式以太网中所有主机处于同一个冲突域，CSMA/CD 的工作过程可概括为“先听后发、边发边听、冲突停发、随机重发”：发送前监听信道，空闲时发送；发送期间检测冲突，一旦检测到冲突就停止发送、发出阻塞信号，并等待随机长度的退避时间后重试，A 正确。B 错误：共享信道上同时发送会产生冲突；C 错误：冲突后需要随机退避而不是固定时间重试，固定时间容易让多台主机再次同时发送；D 错误：集线器不隔离冲突域，交换机端口才隔离冲突域，且集线器网络中仍会发生冲突。",
+      "tags": [
+        "CSMA/CD",
+        "以太网",
+        "冲突域"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-03",
+      "topic": "加密、数字签名与证书基础",
+      "prompt": "某公司员工向审批系统提交电子报销单，系统使用员工的私钥对报销单摘要进行签名，接收方使用该员工的公钥验证签名。该机制主要能够保证（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "报销单内容未被篡改，并且可以确认签名来自该员工，员工不能否认"
+        },
+        {
+          "id": "B",
+          "text": "报销单内容被加密，除该员工外任何人都无法查看"
+        },
+        {
+          "id": "C",
+          "text": "报销单在网络中传输的速度更快"
+        },
+        {
+          "id": "D",
+          "text": "员工的私钥会被自动备份，不会丢失"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。数字签名通常先对消息计算摘要，再用签名者的私钥对摘要进行签名处理；接收方用签名者的公钥验证签名。若验证通过，说明消息内容与签名时一致、未被篡改，并且签名只能用对应私钥生成，因此可实现身份认证和不可否认性，A 正确。B 错误：数字签名主要解决完整性、身份认证和不可否认性，不提供加密保护，任何人都可能看到报销单内容；C 错误：签名与验签需要额外计算，不会使传输更快；D 错误：签名机制不负责自动备份私钥，私钥需要员工或系统自行妥善保管。",
+      "tags": [
+        "数字签名",
+        "私钥",
+        "公钥",
+        "不可否认性"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-03",
+      "topic": "页面布局与响应式基础",
+      "prompt": "某容器设置 `display: flex; justify-content: space-between;`，内部有 3 个宽度合计小于容器宽度的子项。关于排列效果，下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 个子项排在主轴上，第一项靠容器起始端、最后一项靠结束端，相邻子项之间平均分配剩余空间。"
+        },
+        {
+          "id": "B",
+          "text": "3 个子项均匀分布，每个子项左右两侧的间隔都相等。"
+        },
+        {
+          "id": "C",
+          "text": "3 个子项靠容器起始端依次排列，剩余空间留在末尾。"
+        },
+        {
+          "id": "D",
+          "text": "3 个子项作为一个整体在主轴方向居中，彼此紧挨。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。`justify-content: space-between` 会让第一个子项贴近主轴起始端、最后一个子项贴近结束端，剩余空间平均分配给相邻子项之间的间隙。B 描述的是 `space-around`（每个子项两侧间隔相等，两端间隔为中间的一半）；C 描述的是 `flex-start`；D 描述的是 `center`。",
+      "tags": [
+        "CSS",
+        "Flex",
+        "justify-content",
+        "主轴对齐"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某企业要把 192.168.10.0/24 划分成 4 个大小相等的子网，每个子网可用的主机地址数量相同。划分后每个子网的子网掩码和可用主机地址数分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "255.255.255.128，126"
+        },
+        {
+          "id": "B",
+          "text": "255.255.255.192，64"
+        },
+        {
+          "id": "C",
+          "text": "255.255.255.192，62"
+        },
+        {
+          "id": "D",
+          "text": "255.255.255.240，14"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。把 /24 划分成 4 个等长子网，需要从主机号中借 2 位作为子网号，前缀变为 /26，对应子网掩码 255.255.255.192。每个子网共有 2 的 6 次方即 64 个地址，扣除网络地址和广播地址后，可用主机地址为 62 个。A 的 /25 只能划分出 2 个子网；B 把 64 个地址全部当成可用主机地址，没有扣除网络地址和广播地址；D 的 /28 每个子网只有 14 个可用地址，不符合划分 4 个等长子网的要求。",
+      "tags": [
+        "子网划分",
+        "子网掩码",
+        "IPv4"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-04",
+      "topic": "Web常见攻击与防护",
+      "prompt": "某网站登录接口把用户输入的用户名和密码直接拼接成 SQL 语句，攻击者输入特殊构造的内容后绕过了登录验证。该漏洞及防护措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "跨站脚本攻击，应对输出进行 HTML 转义"
+        },
+        {
+          "id": "B",
+          "text": "跨站请求伪造，应增加随机令牌"
+        },
+        {
+          "id": "C",
+          "text": "SQL 注入，应使用参数化查询（预编译语句）并对输入进行校验"
+        },
+        {
+          "id": "D",
+          "text": "文件上传漏洞，应限制上传文件的类型和大小"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。登录接口把用户输入直接拼接进 SQL 语句，攻击者可以构造特殊输入改变原语句的逻辑，从而绕过验证，这属于 SQL 注入。防护的核心是使用参数化查询或预编译语句，使用户输入作为数据处理而不是当作 SQL 代码执行，同时配合输入校验、最小权限数据库账号等措施，C 正确。A 跨站脚本攻击针对浏览器端脚本执行；B 跨站请求伪造是借用用户已登录的身份发起非预期请求；D 文件上传漏洞与上传功能相关，均不符合本题“拼接 SQL 语句绕过登录”的描述。",
+      "tags": [
+        "SQL 注入",
+        "参数化查询",
+        "Web 防护"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-04",
+      "topic": "JavaScript基础语法与DOM",
+      "prompt": "页面中有 `<p id=\"out\"></p>`，执行下列 JavaScript 代码后，页面上该段落显示的内容是（　）。\n`const nums = [1, 2, 3, 4];`\n`let sum = 0;`\n`for (const n of nums) {`\n`  if (n % 2 === 0) {`\n`    sum += n;`\n`  }`\n`}`\n`document.getElementById('out').textContent = sum;`",
+      "options": [
+        {
+          "id": "A",
+          "text": "`4`"
+        },
+        {
+          "id": "B",
+          "text": "`10`"
+        },
+        {
+          "id": "C",
+          "text": "`6`"
+        },
+        {
+          "id": "D",
+          "text": "`2`"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。循环遍历 `nums` 中的 1、2、3、4，`n % 2 === 0` 只对偶数成立，因此 `sum` 依次加上 2 和 4：0+2=2、2+4=6，循环结束后 `sum` 为 6；`textContent = sum` 把段落内容设为 6。A 只统计了最后一个偶数 4；B 把全部数字相加得到 10；D 只统计了第一个偶数 2。",
+      "tags": [
+        "JavaScript",
+        "循环",
+        "DOM",
+        "textContent"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-05",
+      "topic": "传输层TCP与UDP",
+      "prompt": "TCP 建立连接采用三次握手。某次连接中，客户端选择的初始序号为 1000，服务端选择的初始序号为 5000，客户端发送的第一个 SYN 报文不携带数据。服务端回复的 SYN+ACK 报文中，确认号字段的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "5000"
+        },
+        {
+          "id": "B",
+          "text": "5001"
+        },
+        {
+          "id": "C",
+          "text": "1000"
+        },
+        {
+          "id": "D",
+          "text": "1001"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。SYN 报文虽然不携带数据，但要占用一个序号。客户端初始序号为 1000，服务端收到后应确认序号 1000 加 1，即确认号为 1001，表示已收到客户端的 SYN 并期待下一个字节序号为 1001。A 5000 是服务端自己的初始序号；B 5001 是客户端收到服务端 SYN+ACK 后应回复的确认号，不是服务端此时给出的确认号；C 1000 没有把 SYN 占用的一个序号计算在内。",
+      "tags": [
+        "TCP",
+        "三次握手",
+        "序号"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-05",
+      "topic": "无线与终端安全",
+      "prompt": "某员工在咖啡厅连接免费无线网络后登录公司邮箱，随后怀疑账号被窃听。下列关于该风险与防护的说法中，最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主要风险是手机电池耗电加快，关闭蓝牙即可解决"
+        },
+        {
+          "id": "B",
+          "text": "主要风险是无线信号弱，靠近热点即可解决"
+        },
+        {
+          "id": "C",
+          "text": "公共无线网络只会影响上网速度，不会影响账号安全，无需处理"
+        },
+        {
+          "id": "D",
+          "text": "公共无线网络可能被伪造热点或遭到窃听，应避免直接处理敏感业务，必要时使用可信 VPN 并启用多因素认证"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。公共无线网络环境中，攻击者可能搭建名称相似的伪造热点，或对无线流量进行窃听，员工登录邮箱等敏感操作可能泄露账号口令或会话信息；应尽量避免在公共网络处理敏感业务，必须使用时通过可信 VPN 加密传输，并为账号启用多因素认证，D 正确。A、B 把问题归为电池或信号，与账号被窃听的风险无关；C 错误：公共无线网络的风险不仅是速度，还包括窃听、会话劫持和伪造热点等账号安全风险。",
+      "tags": [
+        "公共无线网络",
+        "中间人攻击",
+        "VPN",
+        "多因素认证"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-05",
+      "topic": "事件、表单与交互",
+      "prompt": "页面中有如下表单和脚本：\n`<form id=\"signup\">`\n`  <input id=\"email\" type=\"text\">`\n`  <button type=\"submit\">提交</button>`\n`</form>`\n`document.getElementById('signup').addEventListener('submit', function (e) {`\n`  const email = document.getElementById('email').value;`\n`  if (email.indexOf('@') === -1) {`\n`    e.preventDefault();`\n`    alert('邮箱格式不正确');`\n`  }`\n`});`\n用户在输入框中输入 `test` 后点击“提交”按钮。下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "表单会正常提交，不会弹出提示。"
+        },
+        {
+          "id": "B",
+          "text": "表单会正常提交，同时弹出“邮箱格式不正确”的提示。"
+        },
+        {
+          "id": "C",
+          "text": "不会弹出提示，表单也不会提交。"
+        },
+        {
+          "id": "D",
+          "text": "弹出“邮箱格式不正确”的提示，且表单提交被阻止。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。点击 `type=\"submit\"` 的按钮会触发表单的 `submit` 事件；脚本读取到输入值为 `test`，其中不含 `@`，`email.indexOf('@') === -1` 成立，于是执行 `e.preventDefault()` 阻止默认提交行为，并弹出“邮箱格式不正确”提示，因此 D 正确。A、C 错误：提示会弹出；B 错误：`preventDefault()` 已经阻止了表单提交。",
+      "tags": [
+        "JavaScript",
+        "表单",
+        "submit",
+        "preventDefault"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-06",
+      "topic": "应用层协议与常见网络服务",
+      "prompt": "某新接入办公网的主机设置为自动获取 IP 地址，开机后通过 DHCP 获取配置。下列关于该过程的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机启动后首先以单播方式发送 DHCP Discover 报文，因为此时它已经知道 DHCP 服务器的地址"
+        },
+        {
+          "id": "B",
+          "text": "若主机与 DHCP 服务器不在同一网段，可由 DHCP 中继代理转发 DHCP 报文"
+        },
+        {
+          "id": "C",
+          "text": "DHCP 服务器只分配 IP 地址，不提供子网掩码和默认网关等参数"
+        },
+        {
+          "id": "D",
+          "text": "主机获得 IP 地址后该地址永久归其使用，不再需要续租"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。当主机与 DHCP 服务器位于不同网段时，可在网关或三层设备上配置 DHCP 中继，将 DHCP 报文转发给服务器，B 正确。A 错误：主机刚启动时没有 IP 地址，也不知道 DHCP 服务器地址，DHCP Discover 以广播方式发送；C 错误：DHCP 除 IP 地址外，还可以分配子网掩码、默认网关、DNS 服务器地址等参数；D 错误：DHCP 分配的地址通常有租约期限，客户端需要在租期到期前续租，并非永久占有。",
+      "tags": [
+        "DHCP",
+        "中继",
+        "租约"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-06",
+      "topic": "安全运维、日志与应急响应",
+      "prompt": "某次安全事件调查中，管理员发现服务器、防火墙和终端日志的时间不一致，给攻击路径还原带来困难。为改善该问题，最合适的措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关闭部分设备的日志功能，以减少时间差异"
+        },
+        {
+          "id": "B",
+          "text": "为网络设备、服务器和终端配置统一的时钟源，使日志时间保持一致"
+        },
+        {
+          "id": "C",
+          "text": "只保留一台设备的日志，其他设备不再记录"
+        },
+        {
+          "id": "D",
+          "text": "改为人工记录关键操作时间，不再使用系统日志"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。日志时间不一致会影响事件关联分析，应让网络设备、服务器和终端使用统一的时钟源（如配置网络时间同步），使各设备日志的时间基准一致，便于按时间顺序还原攻击过程，B 正确。A 错误：关闭日志会损失审计和溯源信息，不能解决时间不一致问题；C 错误：只保留一台设备的日志无法形成完整的证据链；D 错误：人工记录效率低、易出错且难以覆盖大量设备，不能用它替代系统日志的时间同步。",
+      "tags": [
+        "日志",
+        "时间同步",
+        "溯源"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-06",
+      "topic": "浏览器调试与前端工程基础",
+      "prompt": "某项目把多个 JavaScript 模块拆分到不同文件中开发，上线前使用打包工具合并、压缩代码，并为静态资源文件名加上内容哈希。下列说法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将代码拆分为多个模块只会减少代码总量，对可维护性没有帮助。"
+        },
+        {
+          "id": "B",
+          "text": "打包压缩可以减少请求次数和传输体积；为静态资源文件名加内容哈希，内容变化后文件名随之变化，可避免浏览器继续使用旧缓存。"
+        },
+        {
+          "id": "C",
+          "text": "给文件名加哈希是为了对源码加密，使浏览器无法读取。"
+        },
+        {
+          "id": "D",
+          "text": "前端项目只要在开发人员电脑上能双击打开 HTML 文件即可，不需要考虑资源路径和部署目录。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。合并压缩可以把多个文件减少为少量请求、缩小传输体积；文件名中的内容哈希由文件内容计算得出，内容更新后哈希变化，浏览器会把它当作新资源重新请求，从而避免旧缓存造成页面异常。A 错误：模块拆分便于分工、复用和维护，其价值不仅是代码量。C 错误：内容哈希用于缓存控制（也可作为完整性校验的一部分），不是加密，浏览器仍可直接读取。D 错误：上线后的页面要部署到服务器，资源路径、目录结构和缓存策略都会影响资源能否正确加载，不能只在本地双击测试。",
+      "tags": [
+        "前端工程",
+        "打包",
+        "压缩",
+        "内容哈希",
+        "缓存"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "关于 IT 支持服务中的沟通与投诉处理，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先倾听并复述用户的诉求与影响，表达理解，再说明处理方案和预计时间"
+        },
+        {
+          "id": "B",
+          "text": "处理进展有变化时主动告知用户；无法立即解决时说明原因、替代方案和下一次反馈时间"
+        },
+        {
+          "id": "C",
+          "text": "用户投诉时先解释“这是其他部门的问题”，把责任推给他人"
+        },
+        {
+          "id": "D",
+          "text": "只要问题最终解决，过程中是否告知用户、是否回访都不重要"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。沟通时先倾听、复述诉求并表达理解，再说明方案和时间；进展变化要主动告知，无法立即解决时给出原因、替代方案和下次反馈时间，能有效降低用户焦虑。C 把责任推给其他部门，既不能解决问题也损害信任；D 只看最终结果而忽视过程告知和回访，容易造成用户反复催问和满意度下降。",
+      "tags": [
+        "IT支持",
+        "服务礼仪",
+        "投诉处理",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "IT 支持工程师管理办公电脑、外设和常用软件，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "建立设备台账，记录资产编号、使用人、配置、领用归还和维修情况"
+        },
+        {
+          "id": "B",
+          "text": "员工要求安装来源不明的破解软件时，可直接安装并关闭防病毒软件"
+        },
+        {
+          "id": "C",
+          "text": "软件安装前确认来源合规、授权有效，并按岗位需要最小化安装"
+        },
+        {
+          "id": "D",
+          "text": "设备借用和归还时双方核对配置与外观并登记；员工离职时按流程回收并检查"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。设备台账、领用归还登记和离职回收能保证资产清晰、责任明确；软件安装应确认来源与授权、按岗位最小化安装。B 安装来源不明的破解软件并关闭防病毒软件，会引入恶意程序和法律风险，应拒绝并说明合规要求、提供合规替代方案。",
+      "tags": [
+        "IT支持",
+        "资产管理",
+        "软件安装",
+        "合规"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某部门一个月内多次报修同一类网络故障，IT 支持团队决定改进，下列做法合理的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将所有报修统一回复“已处理”，不再统计分析"
+        },
+        {
+          "id": "B",
+          "text": "汇总工单与故障现象，分析根因（如网线老化、端口故障、无线覆盖不足），制定针对性整改措施"
+        },
+        {
+          "id": "C",
+          "text": "把常见故障处理方法和预防措施整理进知识库，对用户做必要提示，并跟踪整改效果"
+        },
+        {
+          "id": "D",
+          "text": "为减少工单数量，关闭报修电话和工单入口"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。同类故障反复出现，应通过工单统计和现场分析找根因，采取更换老化线缆、修复端口、优化无线覆盖等整改措施，并把处理方法和预防提示沉淀到知识库、跟踪效果，才能减少复发。A 只回复“已处理”不分析，问题会继续发生；D 关闭报修入口只是掩盖问题，可能导致员工无法及时报障，影响更大。",
+      "tags": [
+        "IT支持",
+        "重复故障",
+        "知识库",
+        "持续改进"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-01",
+      "topic": "网络安全基础与常见威胁",
+      "prompt": "关于网络安全基础与常见威胁，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "最小权限原则要求只授予用户完成工作所必需的权限，并定期复核权限"
+        },
+        {
+          "id": "B",
+          "text": "对重要数据进行定期备份，并把备份与源数据分开存放，有助于在勒索软件等事件后恢复业务"
+        },
+        {
+          "id": "C",
+          "text": "只要安装了防病毒软件，就可以不再更新操作系统和应用软件的安全补丁"
+        },
+        {
+          "id": "D",
+          "text": "使用生日、姓名拼音等容易记忆的信息作为口令，只要定期更换就很安全"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。最小权限原则可以减少误操作和权限滥用造成的风险，A 正确；定期备份并异地或离线保存，可在数据被破坏或被勒索加密后恢复业务，B 正确。C 错误：防病毒软件不能代替安全补丁，系统和应用漏洞仍需及时修复，二者作用不同；D 错误：生日、姓名拼音等信息容易被猜测或通过社会工程学获取，即使定期更换也容易受到口令猜测攻击，口令应足够长且不易猜测，不应使用这类弱口令。",
+      "tags": [
+        "最小权限",
+        "数据备份",
+        "安全补丁",
+        "口令安全"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-02",
+      "topic": "物理层与传输介质",
+      "prompt": "关于物理层与传输介质，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物理层负责在传输介质上透明地传输比特流，并对接口的机械、电气、功能和规程特性作出规定"
+        },
+        {
+          "id": "B",
+          "text": "提高数据传输速率后，信号在介质中的衰减和外界噪声干扰就会完全消失"
+        },
+        {
+          "id": "C",
+          "text": "光纤不受电磁干扰影响、传输损耗低，适合作为楼宇之间的主干传输介质"
+        },
+        {
+          "id": "D",
+          "text": "无线信号在传播过程中可能受到墙体遮挡和多径效应影响，部署前应进行覆盖测试"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。物理层为数据传输提供物理连接，规定接口的机械、电气、功能和规程特性，并透明地传输比特流，A 正确；光纤以光信号传输，不受电磁干扰且损耗低，适合长距离主干，C 正确；无线信号易受墙体遮挡、反射和多径效应影响，部署无线网络前应做现场覆盖勘测，D 正确。B 错误：提高速率不能消除介质衰减和噪声，速率越高对信道质量的要求往往越高。",
+      "tags": [
+        "物理层",
+        "传输介质",
+        "光纤",
+        "无线信号"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-02",
+      "topic": "CSS选择器与盒模型",
+      "prompt": "关于 CSS 选择器与盒模型，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "块级元素设置固定宽度后，`margin: 0 auto;` 可使其在父容器中水平居中（父容器内容宽度大于该元素总宽度时）。"
+        },
+        {
+          "id": "B",
+          "text": "为元素设置 `padding` 会增加内容区与边框之间的距离，但不会影响该元素在页面中占据的总尺寸。"
+        },
+        {
+          "id": "C",
+          "text": "`box-sizing: border-box;` 时，设置的 `width` 包含内容区、内边距和边框的宽度，但不包含外边距。"
+        },
+        {
+          "id": "D",
+          "text": "选择器 `#header .nav a` 表示选择 id 为 `header` 的元素内部 class 为 `nav` 的元素中的所有 `<a>` 元素。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。A 正确：块级元素有固定宽度时，左右 `margin` 设为 `auto` 会把剩余空间平均分到两侧，使元素水平居中。C 正确：`border-box` 下 `width` 包含内容、内边距和边框，外边距始终在 `width` 之外。D 正确：`#header` 是 id 选择器，`.nav` 是类选择器，`a` 是元素选择器，空格表示后代关系。B 错误：`padding` 会把边框向外推开，通常会增大元素占据的尺寸；即使在 `border-box` 下总宽度固定，内容区也会因 `padding` 增大而缩小，因此不能说“不会影响总尺寸”。",
+      "tags": [
+        "CSS",
+        "选择器",
+        "盒模型",
+        "margin",
+        "padding"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-03",
+      "topic": "加密、数字签名与证书基础",
+      "prompt": "关于加密、数字签名与数字证书，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "非对称加密算法中，通信双方必须使用相同的密钥进行加密和解密"
+        },
+        {
+          "id": "B",
+          "text": "数字签名通常先对消息计算摘要，再用签名者的私钥对摘要进行签名处理"
+        },
+        {
+          "id": "C",
+          "text": "数字证书由可信的证书颁发机构签发，用于把公钥与证书持有者的身份绑定"
+        },
+        {
+          "id": "D",
+          "text": "哈希（摘要）算法可以用于解密被加密的文件，恢复原始内容"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。数字签名一般先对消息计算哈希摘要，再用签名者私钥对摘要签名，接收方用公钥验证，B 正确；数字证书由可信的证书颁发机构签发，把公钥与持有者身份绑定，C 正确。A 错误：非对称加密使用一对公钥和私钥，加密和解密使用的密钥不同，通信双方使用相同密钥的是对称加密；D 错误：哈希算法是单向的，只能由消息计算摘要，不能由摘要恢复原始内容，也不能用于解密被加密的文件。",
+      "tags": [
+        "非对称加密",
+        "数字签名",
+        "数字证书",
+        "哈希"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "关于 IPv4 地址与子网划分，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "子网掩码 255.255.255.192 对应的网络前缀长度是 /25"
+        },
+        {
+          "id": "B",
+          "text": "192.168.1.0/26 子网的可用主机地址范围是 192.168.1.1～192.168.1.62"
+        },
+        {
+          "id": "C",
+          "text": "把 10.0.0.0/24 划分为 4 个等长的 /26 子网后，每个子网有 62 个可用主机地址"
+        },
+        {
+          "id": "D",
+          "text": "主机判断目的主机是否与本机在同一网段时，可把目的 IP 地址与本机子网掩码按位与，再与本机网络地址比较"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。255.255.255.192 的二进制中有 26 个连续的 1，对应 /26，因此 A 错误。192.168.1.0/26 的地址块大小为 64，网络地址为 192.168.1.0，广播地址为 192.168.1.63，可用主机地址为 192.168.1.1～192.168.1.62，B 正确；10.0.0.0/24 划分成 4 个 /26 子网后，每个子网 64 个地址、扣除网络地址和广播地址后可用 62 个，C 正确；主机把目的 IP 地址与自己的子网掩码按位与，再与本机网络地址比较，结果相同说明目的主机在同一网段，D 正确。",
+      "tags": [
+        "IPv4",
+        "子网划分",
+        "子网掩码",
+        "网络地址"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "员工李先生的一台办公电脑连续三次报修都未彻底解决，第四次报修时情绪激动，在电话中表示“你们 IT 根本不负责任，我要投诉”。作为接听的 IT 支持工程师，请回答：\n(1) 你会如何安抚和回应李先生？至少写出 3 点。\n(2) 接下来应如何推动问题解决？至少写出 4 点。\n(3) 事后应如何复盘和改进，避免类似投诉？至少写出 3 点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 先倾听不打断，让用户把问题和不满说完；复述其故障现象和经历，表达理解并致歉，不推诿、不争辩；说明会立即接手跟进，给出预计反馈时间；询问当前是否有影响工作的紧急需求，先提供临时替代方案。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 调阅前三次工单和维修记录，核对是否同一故障、是否真正修复；安排有经验的工程师或升级二线，现场或远程复现问题并做完整检测；确认根因后修复，并验证稳定性；更换过配件或重装过系统的，检查数据与配置是否恢复；处理完毕后向用户说明原因、处理结果和预防措施；工单中完整记录并跟进回访。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(3) 复盘前三次为何未彻底解决：是否只做临时处理、是否缺少根因分析、是否未回访；检查工单记录和交接是否完整；建立同类故障的检查清单与升级标准；对多次报修工单设置提醒和复核；把处理经验纳入知识库，并对相关工程师做案例分享；回访用户满意度并确认问题闭环。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查 IT 支持岗位的投诉处理与根因改进。面对多次报修未解决的用户，先处理情绪、再调阅历史工单、升级处理并回访；事后要从“是否只做了临时处理”“工单与交接是否完整”“是否缺少多次报修预警”等角度复盘。常见错误是与用户争辩或急于解释，或仅把本次修好而不追查前三次为何失败，导致同类投诉再次发生。",
+      "tags": [
+        "IT支持",
+        "投诉处理",
+        "根因分析",
+        "服务改进"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某月 IT 服务台工单统计如下：紧急工单 20 单，全部在 15 分钟内响应；一般工单 300 单，其中 288 单在 2 小时内响应；咨询类工单 180 单，全部在 4 小时内响应。下月预计一般工单增加 20%，紧急和咨询类工单数量不变。已知 1 名工程师每月按 20 个工作日、每天处理 8 单计算。请回答：\n(1) 该月整体响应达标率是多少？\n(2) 该月一般工单的响应达标率是多少？\n(3) 下月预计工单总量是多少？\n(4) 若下月全部工单由 IT 支持工程师处理，至少需要安排多少名工程师？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 该月工单总量 = 20 + 300 + 180 = 500（单）；达标工单数 = 20 + 288 + 180 = 488（单）；整体响应达标率 = 488 ÷ 500 × 100% = 97.6%。\n(2) 一般工单响应达标率 = 288 ÷ 300 × 100% = 96%。\n(3) 下月一般工单 = 300 ×（1 + 20%）= 360（单）；下月工单总量 = 20 + 360 + 180 = 560（单）。\n(4) 每名工程师每月处理量 = 20 × 8 = 160（单）；所需人数 = 560 ÷ 160 = 3.5，向上取整为 4 名。\n评分要点：第(1)问列式与结果 97.6% 正确得 2 分；第(2)问 96% 正确得 2 分；第(3)问 560 单正确得 3 分（列式 2 分、结果 1 分）；第(4)问 4 名正确得 3 分（列式 2 分、向上取整 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查 IT 服务台的工单统计与人力测算。整体达标率应按各类达标工单合计除以全部工单，不是把各类达标率简单平均；下月工单量要按一般工单增长 20% 单独计算；人力需求出现小数时应向上取整。常见错误是把 97.6% 算成各类达标率的平均值，或把 3.5 人直接取 3 人，导致人力不足。",
+      "tags": [
+        "IT支持",
+        "SLA",
+        "工单统计",
+        "人力测算"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-helpdesk-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-helpdesk",
+      "topic": "岗位专项",
+      "prompt": "某公司 IT 支持工作近期出现以下问题：①同一类“打印机脱机”问题反复发生，每次都要从头排查；②工单只记录“已解决”，没有现象、原因和处理过程；③员工满意度调查得分下降，反映“响应慢、说不清进展”；④办公电脑和借用设备台账不清楚。请回答：\n(1) 分析上述问题可能的原因，至少写出 3 点。\n(2) 针对问题提出改进措施，至少写出 4 点。\n(3) 如何衡量改进是否有效？至少写出 3 个指标或检查方法。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 缺少常见故障的标准处理流程和知识库；工单记录要求不明确，工程师只求关单不重视过程信息；服务进度反馈机制缺失，用户不知道处理到哪一步；设备资产台账和领用登记制度不健全；缺少工单复盘和预防性维护，重复故障得不到根治。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 梳理高频故障，建立标准排查步骤、检查清单和知识库；明确工单必填项（现象、影响、原因、处理过程、结果）并做抽查；建立响应与进展反馈规范，设置超时提醒和升级机制；建立设备台账和借用归还登记，定期盘点；对重复故障做根因分析和预防性维护；把用户满意度纳入团队考核并定期回访。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 工单记录完整率、工单及时响应率与 SLA 达标率；同类故障重复报修次数是否下降；平均处理时长和一次解决率；用户满意度回访得分；资产台账与实物盘点一致率；知识库被使用和更新的频次等。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查 IT 支持团队的服务质量改进。问题分别指向知识沉淀、工单规范、进度沟通和资产管理，改进措施应配套到流程、模板、提醒机制和考核指标上。常见错误是把问题归结为“人手不够”或“用户不会用”，或只提出培训口号，却没有说明如何衡量改进效果。",
+      "tags": [
+        "IT支持",
+        "服务改进",
+        "工单质量",
+        "知识库"
+      ],
+      "source": "原创",
+      "jobId": "job-net-helpdesk"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-01",
+      "topic": "网络安全基础与常见威胁",
+      "prompt": "某企业近期出现三类安全事件：\n① 财务人员点击陌生邮件中的“发票”附件后，电脑出现异常外联；\n② 公司网站在高峰时段收到大量来自不同来源的访问请求，正常用户无法打开网页；\n③ 员工在公共无线网络登录公司系统后，账号疑似被窃听。\n请回答：\n(1) 分别指出三类事件对应的主要威胁类型。\n(2) 针对每一类事件，各写出两条防护或处置措施。\n(3) 分别说明三类事件主要影响了信息安全基本目标中的哪一项（可多选）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 恶意软件（如木马、勒索软件等）攻击，并伴随钓鱼邮件或社会工程学诱导；② 拒绝服务攻击（分布式拒绝服务攻击）；③ 中间人攻击或无线窃听（公共无线网络被监听、伪造热点等）。\n(2) ① 不随意打开陌生邮件附件和链接，先核实发件人；部署邮件过滤、终端防病毒和入侵检测措施；及时更新补丁；对重要数据定期备份并限制账号权限；发现异常外联后及时断网隔离、查杀并保留日志。② 部署流量清洗、限速或防火墙等防护措施，配置流量监测和告警；通过增加带宽、负载均衡、内容分发等方式提高业务承载能力；制定拒绝服务攻击应急预案，发生时及时启用清洗或切换服务并保留证据。③ 不在公共无线网络直接处理敏感业务，必须使用时通过可信 VPN 加密传输；检查网站是否启用 HTTPS；为账号启用多因素认证，避免在公共设备保存口令；发现账号异常时及时修改口令并检查登录记录。\n(3) ① 主要影响机密性和完整性（恶意软件可能窃取或篡改数据，若为勒索软件还会影响可用性）；② 主要影响可用性；③ 主要影响机密性。\n评分要点：第(1)问三类威胁判断正确得 2 分（每类 1 分，答出两类得 1 分）；第(2)问每类事件答出两条合理措施得 3 分（每类 1 分）；第(3)问答出对应安全目标得 1 分。意思相近即可。",
+      "explanation": "本题考查常见网络安全威胁及防护思路。陌生附件可能携带恶意软件，属于钓鱼和社会工程学诱导；大量请求耗尽资源是拒绝服务攻击的典型表现；公共无线网络可能被窃听或伪造热点，属于中间人风险；应分别从终端防护、可用性保障、加密与认证等角度采取措施。分析影响时要结合机密性、完整性和可用性，避免把拒绝服务攻击归为“数据被篡改”或把钓鱼只当作“病毒”。",
+      "tags": [
+        "网络安全",
+        "恶意软件",
+        "钓鱼",
+        "拒绝服务",
+        "中间人攻击"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某小型企业使用 192.168.50.0/24 地址段，需要为 4 个部门各划分一个独立子网。各部门需要的可用主机地址数（不含网关）为：设计部 50 台、财务部 25 台、销售部 20 台、行政部 10 台；每个子网还需预留 1 个网关地址。现按设计部、财务部、销售部、行政部的顺序，从 192.168.50.0 开始由低地址向高地址连续分配，每个部门使用能满足需求的最小地址块。请回答：\n(1) 计算设计部、财务部、销售部、行政部分别需要多少位主机号，写出各子网的网络地址、子网掩码、可用主机地址范围和广播地址。\n(2) 说明为什么设计部不能使用 /27 的地址块。\n(3) 全部划分完成后，下一个未分配的地址是多少？还剩多少个连续地址？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 每个子网要容纳“部门主机数 + 1 个网关地址”。设计部需要 51 个地址，最小的地址块为 64，主机号需 6 位，对应 /26：网络地址 192.168.50.0，子网掩码 255.255.255.192，可用主机地址范围 192.168.50.1～192.168.50.62，广播地址 192.168.50.63。财务部需要 26 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.64，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.65～192.168.50.94，广播地址 192.168.50.95。销售部需要 21 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.96，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.97～192.168.50.126，广播地址 192.168.50.127。行政部需要 11 个地址，最小地址块为 16，主机号需 4 位，对应 /28：网络地址 192.168.50.128，子网掩码 255.255.255.240，可用主机地址范围 192.168.50.129～192.168.50.142，广播地址 192.168.50.143。\n(2) /27 的地址块共有 32 个地址，扣除网络地址和广播地址后只有 30 个可用主机地址，小于设计部所需的 51 个地址（50 台主机加 1 个网关），因此不能满足要求，必须使用 /26 的地址块。\n(3) 行政部子网使用到 192.168.50.143，下一个未分配的地址是 192.168.50.144，剩余 192.168.50.144～192.168.50.255，共 112 个连续地址。\n评分要点：第(1)问四个子网的网络地址、掩码、可用范围和广播地址各 1 分，共 4 分（每答对一个子网的完整信息得 1 分）；第(2)问答出 /27 只有 30 个可用地址、不足 51 个得 1 分；第(3)问答出下一个地址 192.168.50.144 和剩余 112 个地址得 1 分。意思相近即可。",
+      "explanation": "本题考查变长子网掩码划分。先按“主机数 + 网关地址”确定每个部门所需地址数，再选择不小于该数的最小 2 的幂作为地址块大小，从低地址连续分配，避免地址重叠。设计部需要 51 个地址，/27 只有 30 个可用地址，必须用 /26；财务部和销售部用 /27，行政部用 /28。常见错误是忘记给网关预留地址、混淆网络地址与可用地址范围，或广播地址计算错误。",
+      "tags": [
+        "IPv4",
+        "子网划分",
+        "VLSM",
+        "子网掩码"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-soft-web-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-soft-web-06",
+      "topic": "浏览器调试与前端工程基础",
+      "prompt": "某前端项目上线前，测试人员反馈：在浏览器中打开页面时，图片没有显示，控制台有一条 404 报错，同时点击按钮没有任何反应。请回答：\n（1）开发者工具中哪个面板可以查看这个 404 请求及请求的 URL、状态码？应如何根据它定位图片不显示的原因？\n（2）要排查“点击按钮没有反应”的脚本问题，可以如何利用控制台和断点调试？请写出至少两种做法。\n（3）项目由多人协作开发，代码放在版本控制仓库中，为什么要先创建分支再修改，修改后由同伴评审再合并？\n（4）上线前通常会对 CSS、JavaScript 做压缩合并，这样做有什么好处？为什么还需要保留源码和构建配置？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）使用开发者工具的“网络”（Network）面板，可以查看该请求的 URL、状态码、请求方法以及响应信息。404 表示服务器找不到请求的资源，可据此检查图片路径和文件名是否写错、文件是否已部署到对应目录、路径大小写是否与服务器一致等，修正后重新加载验证。\n（2）可先看“控制台”（Console）面板中的报错信息及提示的行号，判断是否是脚本语法错误、变量未定义或文件未加载；也可以在“源代码/调试器”（Sources）中找到按钮点击事件的代码，设置断点后单步执行，观察变量值和执行流程；还可在关键位置使用 `console.log()` 输出中间结果，检查事件是否绑定成功、元素是否取到等。\n（3）先创建分支可以把修改与主分支隔离，避免未完成的改动影响他人；修改完成后由同伴评审，有助于发现遗漏和缺陷、统一代码风格；确认无误后再合并，主分支保持稳定，提交历史也更清晰、便于追溯。\n（4）压缩合并可以减少请求次数、减少传输体积，缩短页面加载时间；保留源码和构建配置便于后续阅读、调试和维护，也能在新的环境中重新生成构建产物，保证发布可重复、可追溯。压缩后的文件可读性差，不应直接在其上修改业务逻辑。\n评分要点：第(1)问答出网络面板及 404 的含义与排查思路得 2 分；第(2)问答出控制台看报错、断点单步调试、`console.log()` 等至少两种做法得 2 分；第(3)问答出分支隔离与同伴评审的作用得 1 分；第(4)问答出压缩合并的好处及保留源码/构建配置的原因得 1 分。意思相近即可。",
+      "explanation": "本题考查浏览器调试与前端工程基础。网络面板用于查看请求与响应，404 通常表示资源路径错误或文件未部署；控制台与断点调试是定位 JavaScript 逻辑问题的常用手段；多人协作中通过分支隔离修改、同伴评审后合并，可以降低风险；压缩合并与内容哈希、缓存策略配合，是上线前的常见工程化措施。",
+      "tags": [
+        "前端调试",
+        "网络面板",
+        "断点调试",
+        "前端工程",
+        "版本控制"
+      ],
+      "source": "原创",
+      "courseId": "soft-web",
+      "courseTitle": "Web前端开发",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-net-helpdesk-07",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-net-helpdesk-08",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-net-helpdesk-09",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-net-helpdesk-10",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-net-helpdesk-11",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-net-helpdesk-12",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-net-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-net-sec-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-soft-web-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-net-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-net-sec-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-soft-web-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-net-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-net-sec-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-soft-web-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-net-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-net-sec-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-soft-web-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-net-helpdesk-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-net-helpdesk-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-net-helpdesk-18",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-net-sec-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-net-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-soft-web-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-net-sec-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-net-basic-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-net-helpdesk-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 先倾听不打断，让用户把问题和不满说完；复述其故障现象和经历，表达理解并致歉，不推诿、不争辩；说明会立即接手跟进，给出预计反馈时间；询问当前是否有影响工作的紧急需求，先提供临时替代方案。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 调阅前三次工单和维修记录，核对是否同一故障、是否真正修复；安排有经验的工程师或升级二线，现场或远程复现问题并做完整检测；确认根因后修复，并验证稳定性；更换过配件或重装过系统的，检查数据与配置是否恢复；处理完毕后向用户说明原因、处理结果和预防措施；工单中完整记录并跟进回访。（答出 4 个及以上合理步骤得 4 分，每少 1 步扣 1 分）\n(3) 复盘前三次为何未彻底解决：是否只做临时处理、是否缺少根因分析、是否未回访；检查工单记录和交接是否完整；建立同类故障的检查清单与升级标准；对多次报修工单设置提醒和复核；把处理经验纳入知识库，并对相关工程师做案例分享；回访用户满意度并确认问题闭环。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-net-helpdesk-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 该月工单总量 = 20 + 300 + 180 = 500（单）；达标工单数 = 20 + 288 + 180 = 488（单）；整体响应达标率 = 488 ÷ 500 × 100% = 97.6%。\n(2) 一般工单响应达标率 = 288 ÷ 300 × 100% = 96%。\n(3) 下月一般工单 = 300 ×（1 + 20%）= 360（单）；下月工单总量 = 20 + 360 + 180 = 560（单）。\n(4) 每名工程师每月处理量 = 20 × 8 = 160（单）；所需人数 = 560 ÷ 160 = 3.5，向上取整为 4 名。\n评分要点：第(1)问列式与结果 97.6% 正确得 2 分；第(2)问 96% 正确得 2 分；第(3)问 560 单正确得 3 分（列式 2 分、结果 1 分）；第(4)问 4 名正确得 3 分（列式 2 分、向上取整 1 分）。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-net-helpdesk-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 缺少常见故障的标准处理流程和知识库；工单记录要求不明确，工程师只求关单不重视过程信息；服务进度反馈机制缺失，用户不知道处理到哪一步；设备资产台账和领用登记制度不健全；缺少工单复盘和预防性维护，重复故障得不到根治。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n(2) 梳理高频故障，建立标准排查步骤、检查清单和知识库；明确工单必填项（现象、影响、原因、处理过程、结果）并做抽查；建立响应与进展反馈规范，设置超时提醒和升级机制；建立设备台账和借用归还登记，定期盘点；对重复故障做根因分析和预防性维护；把用户满意度纳入团队考核并定期回访。（答出 4 点及以上得 4 分，每少 1 点扣 1 分）\n(3) 工单记录完整率、工单及时响应率与 SLA 达标率；同类故障重复报修次数是否下降；平均处理时长和一次解决率；用户满意度回访得分；资产台账与实物盘点一致率；知识库被使用和更新的频次等。（答出 3 点及以上得 3 分，每少 1 点扣 1 分）\n评分要点：第(1)问 3 分；第(2)问 4 分；第(3)问 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-net-sec-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ① 恶意软件（如木马、勒索软件等）攻击，并伴随钓鱼邮件或社会工程学诱导；② 拒绝服务攻击（分布式拒绝服务攻击）；③ 中间人攻击或无线窃听（公共无线网络被监听、伪造热点等）。\n(2) ① 不随意打开陌生邮件附件和链接，先核实发件人；部署邮件过滤、终端防病毒和入侵检测措施；及时更新补丁；对重要数据定期备份并限制账号权限；发现异常外联后及时断网隔离、查杀并保留日志。② 部署流量清洗、限速或防火墙等防护措施，配置流量监测和告警；通过增加带宽、负载均衡、内容分发等方式提高业务承载能力；制定拒绝服务攻击应急预案，发生时及时启用清洗或切换服务并保留证据。③ 不在公共无线网络直接处理敏感业务，必须使用时通过可信 VPN 加密传输；检查网站是否启用 HTTPS；为账号启用多因素认证，避免在公共设备保存口令；发现账号异常时及时修改口令并检查登录记录。\n(3) ① 主要影响机密性和完整性（恶意软件可能窃取或篡改数据，若为勒索软件还会影响可用性）；② 主要影响可用性；③ 主要影响机密性。\n评分要点：第(1)问三类威胁判断正确得 2 分（每类 1 分，答出两类得 1 分）；第(2)问每类事件答出两条合理措施得 3 分（每类 1 分）；第(3)问答出对应安全目标得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-net-basic-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 每个子网要容纳“部门主机数 + 1 个网关地址”。设计部需要 51 个地址，最小的地址块为 64，主机号需 6 位，对应 /26：网络地址 192.168.50.0，子网掩码 255.255.255.192，可用主机地址范围 192.168.50.1～192.168.50.62，广播地址 192.168.50.63。财务部需要 26 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.64，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.65～192.168.50.94，广播地址 192.168.50.95。销售部需要 21 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.96，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.97～192.168.50.126，广播地址 192.168.50.127。行政部需要 11 个地址，最小地址块为 16，主机号需 4 位，对应 /28：网络地址 192.168.50.128，子网掩码 255.255.255.240，可用主机地址范围 192.168.50.129～192.168.50.142，广播地址 192.168.50.143。\n(2) /27 的地址块共有 32 个地址，扣除网络地址和广播地址后只有 30 个可用主机地址，小于设计部所需的 51 个地址（50 台主机加 1 个网关），因此不能满足要求，必须使用 /26 的地址块。\n(3) 行政部子网使用到 192.168.50.143，下一个未分配的地址是 192.168.50.144，剩余 192.168.50.144～192.168.50.255，共 112 个连续地址。\n评分要点：第(1)问四个子网的网络地址、掩码、可用范围和广播地址各 1 分，共 4 分（每答对一个子网的完整信息得 1 分）；第(2)问答出 /27 只有 30 个可用地址、不足 51 个得 1 分；第(3)问答出下一个地址 192.168.50.144 和剩余 112 个地址得 1 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-soft-web-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）使用开发者工具的“网络”（Network）面板，可以查看该请求的 URL、状态码、请求方法以及响应信息。404 表示服务器找不到请求的资源，可据此检查图片路径和文件名是否写错、文件是否已部署到对应目录、路径大小写是否与服务器一致等，修正后重新加载验证。\n（2）可先看“控制台”（Console）面板中的报错信息及提示的行号，判断是否是脚本语法错误、变量未定义或文件未加载；也可以在“源代码/调试器”（Sources）中找到按钮点击事件的代码，设置断点后单步执行，观察变量值和执行流程；还可在关键位置使用 `console.log()` 输出中间结果，检查事件是否绑定成功、元素是否取到等。\n（3）先创建分支可以把修改与主分支隔离，避免未完成的改动影响他人；修改完成后由同伴评审，有助于发现遗漏和缺陷、统一代码风格；确认无误后再合并，主分支保持稳定，提交历史也更清晰、便于追溯。\n（4）压缩合并可以减少请求次数、减少传输体积，缩短页面加载时间；保留源码和构建配置便于后续阅读、调试和维护，也能在新的环境中重新生成构建产物，保证发布可重复、可追溯。压缩后的文件可读性差，不应直接在其上修改业务逻辑。\n评分要点：第(1)问答出网络面板及 404 的含义与排查思路得 2 分；第(2)问答出控制台看报错、断点单步调试、`console.log()` 等至少两种做法得 2 分；第(3)问答出分支隔离与同伴评审的作用得 1 分；第(4)问答出压缩合并的好处及保留源码/构建配置的原因得 1 分。意思相近即可。"
+    }
+  ]
+}

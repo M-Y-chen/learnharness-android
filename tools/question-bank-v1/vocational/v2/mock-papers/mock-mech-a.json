@@ -1,0 +1,2026 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "v2-mock-1.0",
+  "paperId": "mock-mech-a",
+  "title": "机电一体化技术专业企业笔试模拟卷（A卷）",
+  "directionId": "mech",
+  "directionTitle": "机电一体化技术",
+  "category": "机械制造与智能制造",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选，第二、三、四部分为专业能力题。请在答题前先浏览全卷，合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-02",
+      "topic": "病句与歧义辨析",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "下列句子中，表意明确、没有歧义的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小王和小李的朋友一起去参加了培训。"
+        },
+        {
+          "id": "B",
+          "text": "他背着总经理和财务主管把一笔款项转到了另一个账户。"
+        },
+        {
+          "id": "C",
+          "text": "昨天下午，三个公司的技术骨干参加了座谈。"
+        },
+        {
+          "id": "D",
+          "text": "为了保证数据准确，项目组对每一项统计结果都做了交叉复核。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项主语、对象和动作都明确。A 项“小王和小李的朋友”既可理解为“小王”和“小李的朋友”两个人，也可理解为“小王和小李共同的朋友”一个人；B 项“背着总经理和财务主管”既可理解为背着两位领导，也可理解为背着总经理、与财务主管一起；C 项“三个公司的技术骨干”既可指三家公司的技术骨干，也可指一家公司的三名技术骨干，均存在歧义。",
+      "tags": [
+        "歧义",
+        "表意明确",
+        "结构层次"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-02",
+      "topic": "比例、百分数与平均数",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "某车间甲组有 12 人，人均日产量 45 件；乙组有 8 人，人均日产量 55 件。该车间人均日产量为（　）件。",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。车间人均日产量 = 总产量 ÷ 总人数 = (12 × 45 + 8 × 55) ÷ (12 + 8) = (540 + 440) ÷ 20 = 980 ÷ 20 = 49（件）。A 项 50 是把两组人均产量直接相加再除以 2 得到的简单平均，忽略了人数差异；B 项 48、C 项 51 均与加权计算结果不符。",
+      "tags": [
+        "加权平均数",
+        "平均数",
+        "易错点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-03",
+      "topic": "片段阅读与主旨概括",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "在团队协作中，不少管理者认为，只要把任务分配清楚、把流程规定细致，协作效率自然就会提高。然而，实际工作中，任务边界往往无法事先划得那么清楚，突发情况也需要成员临时补位。如果每个人都只盯着自己“分内”的事，流程越细，交接环节反而越多，问题越容易被搁置。真正高效的协作，除了清晰的制度，还需要成员在共同目标下主动沟通、互相补位。\n这段文字意在强调（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "高效协作既需要清晰制度，也需要成员主动沟通、互相补位"
+        },
+        {
+          "id": "B",
+          "text": "流程规定越细致，团队协作效率越低"
+        },
+        {
+          "id": "C",
+          "text": "任务分配不清是协作效率低下的根本原因"
+        },
+        {
+          "id": "D",
+          "text": "管理者应尽量减少制度对成员的约束"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。文段先提出“只要规定清楚效率就会提高”的看法，再用“然而”转折，指出任务边界难以完全划清、只守分内事会使问题被搁置，最后用“真正高效的协作……还需要……”给出结论，强调制度之外主动沟通与补位的重要性。B 项把“只盯着分内事、流程越细”这一条件下的结果扩大为普遍结论，表述绝对；C 项“根本原因”文中未提及；D 项“减少制度约束”并非文意，文段肯定“清晰的制度”的作用。",
+      "tags": [
+        "主旨概括",
+        "转折关系",
+        "对策"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-lang-04-02",
+      "sourceBank": "v2",
+      "pointId": "v2-career-lang-04",
+      "topic": "细节判断与词句理解",
+      "courseId": "career-lang",
+      "courseTitle": "言语理解与表达",
+      "prompt": "近年来，一些制造企业重新重视“师徒制”。与过去单纯由老师傅带徒弟不同，新的师徒制往往配合岗位技能清单和阶段考核：徒弟每掌握一项技能，都要在清单上记录并由师傅签字确认；到了约定节点，再由车间组织实操考核。这样做的目的，是让经验传承有据可查，也避免徒弟只学到师傅的“拿手活”，却对岗位所需的整体流程一知半解。不过，推行中也有企业把签字确认变成走过场，考核只看工时、不看操作规范，结果清单填得满满当当，徒弟的实际能力却没有同步提高。有管理者因此认为，师徒制的关键不在形式，而在于是否真正围绕岗位能力来设计和检验。\n文中“走过场”一词在文中的意思是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "师傅在车间里来回巡视，检查生产情况"
+        },
+        {
+          "id": "B",
+          "text": "企业按约定节点组织严格的实操考核"
+        },
+        {
+          "id": "C",
+          "text": "签字确认等环节流于形式，没有真正起到检验作用"
+        },
+        {
+          "id": "D",
+          "text": "师傅把岗位所需的整体流程详细讲解给徒弟"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“走过场”本义是比喻敷衍了事、做做样子，文中说“把签字确认变成走过场，考核只看工时、不看操作规范”，结果是清单填满而徒弟能力没有提高，可见其指相关环节流于形式、未真正起作用，C 项正确。A 项按字面理解为“经过场地”；B 项与“只看工时、不看操作规范”的敷衍情形相反；D 项是文段希望达到的效果而非“走过场”的意思。",
+      "tags": [
+        "词句理解",
+        "语境义",
+        "词语含义"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-01",
+      "topic": "制图基本知识与投影",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "在机械图样中，用来表示机件可见轮廓线的线型是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "粗实线"
+        },
+        {
+          "id": "B",
+          "text": "细实线"
+        },
+        {
+          "id": "C",
+          "text": "虚线"
+        },
+        {
+          "id": "D",
+          "text": "细点画线"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。粗实线用于表示机件的可见轮廓线和可见过渡线。B 的细实线用于尺寸线、尺寸界线、剖面线、指引线等；C 的虚线用于表示不可见轮廓线；D 的细点画线用于表示轴线、对称中心线和分度圆等。B、C、D 的用途均与“可见轮廓线”不符。",
+      "tags": [
+        "机械制图",
+        "线型",
+        "基本知识"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-01",
+      "topic": "平面连杆机构与凸轮机构",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "在铰链四杆机构中，若两连架杆中一个能整周转动、另一个只能在小于 180° 的范围内摆动，则该机构称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "曲柄摇杆机构"
+        },
+        {
+          "id": "B",
+          "text": "双曲柄机构"
+        },
+        {
+          "id": "C",
+          "text": "双摇杆机构"
+        },
+        {
+          "id": "D",
+          "text": "导杆机构"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。铰链四杆机构中，能整周转动的连架杆称为曲柄，只能在一定角度范围内摆动的连架杆称为摇杆。一个连架杆为曲柄、另一个为摇杆时，即为曲柄摇杆机构。B 的双曲柄机构两个连架杆都能整周转动；C 的双摇杆机构两个连架杆都只能摆动；D 的导杆机构含有移动副，不属于铰链四杆机构。",
+      "tags": [
+        "机械基础",
+        "铰链四杆机构",
+        "曲柄摇杆机构"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-01-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "在传感器的组成中，敏感元件的作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接感受被测量，并输出与被测量有确定关系的物理量"
+        },
+        {
+          "id": "B",
+          "text": "将敏感元件输出的物理量转换为电参量"
+        },
+        {
+          "id": "C",
+          "text": "对电信号进行放大和滤波处理"
+        },
+        {
+          "id": "D",
+          "text": "直接显示测量结果"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。敏感元件直接感受被测量，并输出与被测量有确定关系的物理量；B 是转换元件的作用，即把敏感元件的输出转换为电参量或电信号；C 是转换电路（信号调理电路）的作用；D 是显示仪表或显示单元的作用。",
+      "tags": [
+        "传感器",
+        "敏感元件",
+        "转换元件",
+        "组成"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-02",
+      "topic": "三视图与组合体",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "在机械图样中，主视图、俯视图和左视图的投射方向依次是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "由前向后、由左向右、由上向下"
+        },
+        {
+          "id": "B",
+          "text": "由上向下、由前向后、由左向右"
+        },
+        {
+          "id": "C",
+          "text": "由前向后、由上向下、由左向右"
+        },
+        {
+          "id": "D",
+          "text": "由左向右、由上向下、由前向后"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。主视图是由前向后投射所得到的视图，俯视图是由上向下投射所得到的视图，左视图是由左向右投射所得到的视图。A 把俯视图和左视图的投射方向对调；B 把主视图和俯视图的投射方向对调；D 把主视图和左视图的投射方向对调。",
+      "tags": [
+        "机械制图",
+        "三视图",
+        "投射方向"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "普通 V 带传动中，带与带轮之间的传动依靠（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轮齿啮合"
+        },
+        {
+          "id": "B",
+          "text": "液压力"
+        },
+        {
+          "id": "C",
+          "text": "摩擦力"
+        },
+        {
+          "id": "D",
+          "text": "磁力"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。普通 V 带传动属于摩擦传动，依靠带与带轮轮槽两侧面之间产生的摩擦力传递运动和动力。A 的轮齿啮合是同步带传动和链传动的传动方式；B 的液压力用于液压传动；D 的磁力用于磁力传动，均不符合普通 V 带传动的原理。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "V带",
+        "摩擦力"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-02-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-02",
+      "topic": "位置、位移与接近检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "在自动化设备中，能非接触检测金属物体是否接近、常用于机床限位和计数的传感器是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电偶"
+        },
+        {
+          "id": "B",
+          "text": "光栅尺"
+        },
+        {
+          "id": "C",
+          "text": "电感式接近开关"
+        },
+        {
+          "id": "D",
+          "text": "压电式传感器"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。电感式接近开关利用金属物体接近时引起线圈电感量或涡流变化来输出开关信号，可非接触检测金属物体，常用于机床限位、定位和计数。A 的热电偶用于测量温度；B 的光栅尺用于测量直线位移；D 的压电式传感器多用于测量力、压力、加速度等，均不符合“检测金属物体接近”的要求。",
+      "tags": [
+        "传感器",
+        "接近开关",
+        "电感式",
+        "限位检测"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-03",
+      "topic": "剖视图与断面图",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "用剖切平面剖开机件后，仅画出剖切平面与机件接触部分的断面形状，而不画剖切平面后方可见轮廓的图，称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "剖视图"
+        },
+        {
+          "id": "B",
+          "text": "断面图"
+        },
+        {
+          "id": "C",
+          "text": "局部放大图"
+        },
+        {
+          "id": "D",
+          "text": "斜视图"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。断面图只画出剖切平面与机件接触部分的断面形状，不画剖切平面后方的可见轮廓。剖视图则既要画出剖切平面与机件接触部分的断面形状，还要画出剖切平面后方机件的可见轮廓，因此 A 不符合题意；C 的局部放大图用于把细小结构放大表达，D 的斜视图用于表达倾斜结构的实形，均与题意无关。",
+      "tags": [
+        "机械制图",
+        "断面图",
+        "剖视图"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-03",
+      "topic": "齿轮传动与轮系",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "一对渐开线直齿圆柱齿轮正确啮合的条件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "两轮的齿数相等"
+        },
+        {
+          "id": "B",
+          "text": "两轮的模数和压力角分别相等"
+        },
+        {
+          "id": "C",
+          "text": "两轮的分度圆直径相等"
+        },
+        {
+          "id": "D",
+          "text": "两轮的齿宽相等"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。一对渐开线直齿圆柱齿轮正确啮合的条件是两轮的模数相等、压力角相等，即 m1 = m2、α1 = α2，这样两轮的基圆齿距相等，才能保证相邻齿廓连续啮合。A、C、D 都不是正确啮合条件：齿数、分度圆直径和齿宽可以根据传动比、中心距和承载要求分别选取，不必相等。",
+      "tags": [
+        "机械基础",
+        "齿轮传动",
+        "正确啮合条件",
+        "模数"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-03-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "下列传感器中，利用热电效应测量温度的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电阻"
+        },
+        {
+          "id": "B",
+          "text": "热电偶"
+        },
+        {
+          "id": "C",
+          "text": "热敏电阻"
+        },
+        {
+          "id": "D",
+          "text": "双金属温度计"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。热电偶由两种不同的金属导体组成闭合回路，当两端温度不同时产生热电势，利用热电效应测量温度。A 的热电阻和 C 的热敏电阻都是利用电阻值随温度变化的特性测温；D 的双金属温度计利用两种金属热膨胀系数不同而产生弯曲变形来指示温度，均不属于热电效应。",
+      "tags": [
+        "传感器",
+        "温度检测",
+        "热电偶",
+        "热电效应"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-04",
+      "topic": "零件图与尺寸标注",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "一张完整的零件图通常不包含（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一组表达零件形状和结构的视图"
+        },
+        {
+          "id": "B",
+          "text": "完整、合理标注的尺寸"
+        },
+        {
+          "id": "C",
+          "text": "表面粗糙度、尺寸公差等技术要求"
+        },
+        {
+          "id": "D",
+          "text": "机器或部件的装配关系、零件序号和明细栏"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。一张完整的零件图通常包括一组视图、完整的尺寸、技术要求和标题栏，其中技术要求包括表面粗糙度、尺寸公差、形位公差、热处理和表面处理等。机器或部件的装配关系、零件序号和明细栏是装配图的内容，不属于零件图，因此 D 符合题意；A、B、C 都是零件图的组成部分。",
+      "tags": [
+        "机械制图",
+        "零件图",
+        "视图",
+        "技术要求"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "在机械传动中，主要承受弯矩而不传递转矩的轴称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "转轴"
+        },
+        {
+          "id": "B",
+          "text": "传动轴"
+        },
+        {
+          "id": "C",
+          "text": "曲轴"
+        },
+        {
+          "id": "D",
+          "text": "心轴"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。按承载情况，轴可分为心轴、传动轴和转轴：A 的转轴既承受弯矩又传递转矩；B 的传动轴主要传递转矩，不承受或只承受很小的弯矩；C 的曲轴是将回转运动与往复直线运动相互转换的专用轴；D 的心轴只承受弯矩而不传递转矩。因此只承受弯矩的轴为心轴，D 正确。",
+      "tags": [
+        "机械基础",
+        "轴",
+        "心轴",
+        "承载分类"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-04-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-04",
+      "topic": "光电检测与视觉检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "下列光电器件中，利用光生伏特效应将光能直接转换为电能的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "光敏电阻"
+        },
+        {
+          "id": "B",
+          "text": "光电倍增管"
+        },
+        {
+          "id": "C",
+          "text": "发光二极管"
+        },
+        {
+          "id": "D",
+          "text": "硅光电池"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。硅光电池利用光生伏特效应，在光照下直接在 PN 结两端产生电势差，把光能转换为电能，D 正确。A 的光敏电阻利用光电导效应，光照使电阻值减小；B 的光电倍增管利用光电发射和二次电子倍增，需要外接高压电源；C 的发光二极管是电致发光器件，把电能转换为光能，方向相反。",
+      "tags": [
+        "传感器",
+        "光电检测",
+        "光生伏特效应",
+        "光电池"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-05",
+      "topic": "公差配合与表面粗糙度",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "表示零件表面粗糙度最常用的参数是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "轮廓算术平均偏差 Ra"
+        },
+        {
+          "id": "B",
+          "text": "基本尺寸"
+        },
+        {
+          "id": "C",
+          "text": "标准公差"
+        },
+        {
+          "id": "D",
+          "text": "配合公差"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。表面粗糙度是反映零件表面微观几何形状误差的参数，最常用的评定参数是轮廓算术平均偏差 Ra，Ra 值越小表示表面越光滑。B 的基本尺寸是确定极限尺寸的基准尺寸；C 的标准公差是确定公差带大小的数值；D 的配合公差是组成配合的孔、轴公差之和。B、C、D 均不是表面粗糙度参数。",
+      "tags": [
+        "机械制图",
+        "表面粗糙度",
+        "Ra"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-05",
+      "topic": "螺纹连接与联轴器",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "普通螺纹的牙型角为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "60°"
+        },
+        {
+          "id": "B",
+          "text": "55°"
+        },
+        {
+          "id": "C",
+          "text": "30°"
+        },
+        {
+          "id": "D",
+          "text": "45°"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。普通螺纹是米制三角形螺纹，牙型角为 60°，常用于连接。B 的 55° 是管螺纹的牙型角；C 的 30° 是梯形螺纹的牙型角，梯形螺纹主要用于传动；D 的 45° 不是普通螺纹的牙型角。",
+      "tags": [
+        "机械基础",
+        "螺纹",
+        "普通螺纹",
+        "牙型角"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-05-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-05",
+      "topic": "信号调理与接口电路",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "将传感器输出的微弱模拟信号进行放大、滤波等处理，使其适合后续采集和传输的电路称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "信号调理电路"
+        },
+        {
+          "id": "B",
+          "text": "功率放大电路"
+        },
+        {
+          "id": "C",
+          "text": "逻辑控制电路"
+        },
+        {
+          "id": "D",
+          "text": "整流电路"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。信号调理电路用于对传感器输出的微弱信号进行放大、滤波、隔离、电平平移和量程转换等处理，使信号满足后续 A/D 转换、传输和显示的要求。B 的功率放大电路用于驱动电动机、电磁阀等执行元件；C 的逻辑控制电路用于实现逻辑运算和控制；D 的整流电路用于把交流电转换为直流电。",
+      "tags": [
+        "传感器",
+        "信号调理",
+        "放大",
+        "滤波"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-drawing-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-06",
+      "topic": "装配图与CAD绘图基础",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "在装配图中，两个零件以接触面相互接触时，其接触面处应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "画两条粗实线"
+        },
+        {
+          "id": "B",
+          "text": "画一条细实线"
+        },
+        {
+          "id": "C",
+          "text": "只画一条轮廓线"
+        },
+        {
+          "id": "D",
+          "text": "不画轮廓线，用中心线代替"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。装配图中相邻两个零件的接触面或配合面只画一条轮廓线，表示两表面相互贴合；只有两表面不接触、存在间隙时，才画两条轮廓线。A 画成两条粗实线会误表示两表面间有间隙；B 用细实线不能正确表达接触轮廓；D 用中心线代替轮廓线不符合装配图画法规定。",
+      "tags": [
+        "机械制图",
+        "装配图",
+        "接触面"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-base-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-06",
+      "topic": "液压与气压传动基础",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "液压系统中，将机械能转换为液压能的元件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "液压缸"
+        },
+        {
+          "id": "B",
+          "text": "液压马达"
+        },
+        {
+          "id": "C",
+          "text": "液压泵"
+        },
+        {
+          "id": "D",
+          "text": "溢流阀"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。液压泵是液压系统的动力元件，由电动机带动，将输入的机械能转换为油液的压力能和流量，输出压力油。A 的液压缸和 B 的液压马达属于执行元件，将液压能转换为机械能；D 的溢流阀属于控制元件，用于调压、溢流或过载保护。",
+      "tags": [
+        "机械基础",
+        "液压传动",
+        "液压泵",
+        "动力元件"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-mech-sensor-06-01",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-06",
+      "topic": "自动化检测系统与抗干扰",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "在自动化检测系统中，将传感器输出的模拟信号转换为数字信号以便计算机处理的部件是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传感器"
+        },
+        {
+          "id": "B",
+          "text": "执行器"
+        },
+        {
+          "id": "C",
+          "text": "A/D 转换器"
+        },
+        {
+          "id": "D",
+          "text": "显示器"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。A/D 转换器（模数转换器）将传感器和信号调理电路输出的模拟电压或电流信号转换为数字量，供计算机、PLC 等数字设备处理。A 的传感器负责把被测量转换为电信号；B 的执行器根据控制信号完成动作；D 的显示器用于显示测量或控制结果。A、B、D 均不是模数转换部件。",
+      "tags": [
+        "传感器",
+        "自动化检测",
+        "A/D转换",
+        "数据采集"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-01",
+      "topic": "制图基本知识与投影",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于机械制图的基本规定与正投影法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "A0 幅面的图纸面积为 1 m²"
+        },
+        {
+          "id": "B",
+          "text": "正投影法的投射线相互平行，且垂直于投影面"
+        },
+        {
+          "id": "C",
+          "text": "图样中表示机件不可见轮廓线的线型是细点画线"
+        },
+        {
+          "id": "D",
+          "text": "图样上标注比例 1:2，表示图形线性尺寸是实物对应尺寸的 2 倍"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。A0 幅面的图纸面积为 1 m²，A1、A2 等幅面的面积依次为前一号幅面的一半，A 正确；正投影法属于平行投影法，投射线相互平行且垂直于投影面，B 正确。C 错误：不可见轮廓线用虚线表示，细点画线用于轴线、对称中心线等；D 错误：比例 1:2 是缩小比例，图形线性尺寸是实物对应尺寸的 1/2，而不是 2 倍。",
+      "tags": [
+        "机械制图",
+        "图幅",
+        "正投影",
+        "比例"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-01-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-01",
+      "topic": "传感器基础与信号转换",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "关于传感器基础与信号转换，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "传感器通常需要把温度、压力、位移等非电量转换为电量，以便放大、传输和处理"
+        },
+        {
+          "id": "B",
+          "text": "灵敏度越高，传感器对输入变化的响应越灵敏，但选型时还需综合考虑量程和稳定性"
+        },
+        {
+          "id": "C",
+          "text": "迟滞是指传感器正、反行程输出特性曲线重合的程度，迟滞越大说明重合越好"
+        },
+        {
+          "id": "D",
+          "text": "线性度用最大非线性误差与满量程输出之比表示，线性度数值越大说明线性越好"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。传感器的基本任务是把温度、压力、位移等非电量转换为便于测量、放大、传输和处理的电信号，A 正确；灵敏度越高，传感器对输入变化越敏感，但选型时不能只看灵敏度，还要综合考虑量程、线性度、稳定性和环境适应性，B 正确。C 错误：迟滞是传感器正、反行程输出特性曲线不重合的最大差值，迟滞越小说明正反行程输出越接近，而不是越大越好。D 错误：线性度数值越大，说明最大非线性误差占满量程输出的比例越大，线性越差。",
+      "tags": [
+        "传感器",
+        "信号转换",
+        "灵敏度",
+        "迟滞",
+        "线性度"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-02-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某输送线需要在带传动和链传动之间选型。关于这两种传动的特点，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "带传动具有过载打滑的特性，可对电动机和其他零件起到过载保护作用"
+        },
+        {
+          "id": "B",
+          "text": "链传动属于摩擦传动，其平均传动比不准确"
+        },
+        {
+          "id": "C",
+          "text": "V 带两侧面与轮槽侧面接触，靠楔形槽面产生的摩擦力传递动力"
+        },
+        {
+          "id": "D",
+          "text": "带传动通常需要张紧装置，张紧力过小会打滑，过大则降低带和轴承寿命"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。带传动过载时带与带轮打滑，可起到过载保护作用，A 正确；普通 V 带的工作面是两侧面，与轮槽两侧面接触，靠楔形槽面产生的摩擦力传递动力，C 正确；带传动需要张紧，张紧力过小会引起打滑，过大则使带和轴承受力增大、寿命降低，D 正确。B 错误：链传动属于啮合传动，平均传动比准确，只是瞬时链速和瞬时传动比存在波动。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "链传动",
+        "张紧"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-03",
+      "topic": "剖视图与断面图",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于剖视图与断面图的画法，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "金属材料的剖面线应画成与水平方向成 45° 的粗实线"
+        },
+        {
+          "id": "B",
+          "text": "同一机件在各剖视图上的剖面线方向、间隔应保持一致"
+        },
+        {
+          "id": "C",
+          "text": "半剖视图以对称中心线为界，一半画成剖视图，一半画成视图，适用于内外形状都对称的机件"
+        },
+        {
+          "id": "D",
+          "text": "剖切平面后方的可见轮廓线不必画出"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。同一机件在各剖视图上的剖面线方向、间隔应一致，B 正确；半剖视图适用于内、外形状都对称或基本对称的机件，以对称中心线为界，一半画剖视、一半画视图，C 正确。A 错误：剖面线用细实线绘制，不是粗实线；D 错误：剖视图必须画出剖切平面后方的可见轮廓线，只有不可见轮廓线才一般省略不画。",
+      "tags": [
+        "机械制图",
+        "剖视图",
+        "剖面线",
+        "半剖视图"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-sensor-03-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-sensor-03",
+      "topic": "温度、压力与流量检测",
+      "courseId": "mech-sensor",
+      "courseTitle": "传感器与检测技术",
+      "prompt": "关于温度、压力与流量检测，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "热电偶测温时不需要冷端温度补偿，直接读取热电势即可得到被测温度"
+        },
+        {
+          "id": "B",
+          "text": "热电阻测温通常采用三线制接法，以减小连接导线电阻对测量结果的影响"
+        },
+        {
+          "id": "C",
+          "text": "弹簧管压力表指示的是表压，若表压为 0.4 MPa、当地大气压约为 0.1 MPa，则绝对压力约为 0.5 MPa"
+        },
+        {
+          "id": "D",
+          "text": "电磁流量计可以测量气体流量"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。热电阻测温通常采用三线制接法，使连接导线电阻分别接入电桥的两个臂，从而减小导线电阻及其温度变化对测量结果的影响，B 正确；弹簧管压力表指示的是表压，绝对压力 = 表压 + 当地大气压 = 0.4 MPa + 0.1 MPa = 0.5 MPa，C 正确。A 错误：热电偶的热电势取决于热端与冷端的温度差，必须进行冷端温度补偿（或保持冷端恒温、使用补偿导线和补偿电路）才能得到被测温度。D 错误：电磁流量计要求被测介质导电，气体通常不导电，不能用于测量气体流量。",
+      "tags": [
+        "传感器",
+        "热电偶",
+        "热电阻",
+        "表压",
+        "电磁流量计"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-04-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "关于轴、键连接与滚动轴承，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "心轴既承受弯矩又传递转矩，是减速器中最常见的轴"
+        },
+        {
+          "id": "B",
+          "text": "普通平键连接中，键的侧面是工作面，靠挤压传递转矩"
+        },
+        {
+          "id": "C",
+          "text": "滚动轴承一般由外圈、内圈、滚动体和保持架组成"
+        },
+        {
+          "id": "D",
+          "text": "轴上零件轴向固定常采用轴肩、套筒、圆螺母、轴端挡圈等方式"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。普通平键连接中键的侧面为工作面，靠侧面挤压传递转矩，B 正确；滚动轴承一般由外圈、内圈、滚动体和保持架组成，C 正确；轴上零件轴向固定常采用轴肩、套筒、圆螺母、轴端挡圈、弹性挡圈等方式，D 正确。A 错误：心轴只承受弯矩而不传递转矩，既承受弯矩又传递转矩的是转轴。",
+      "tags": [
+        "机械基础",
+        "轴",
+        "平键",
+        "滚动轴承",
+        "轴向固定"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-05-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-05",
+      "topic": "公差配合与表面粗糙度",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "关于尺寸公差、配合与表面粗糙度，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "尺寸公差是允许尺寸的变动量，等于最大极限尺寸与最小极限尺寸之差"
+        },
+        {
+          "id": "B",
+          "text": "基本偏差确定公差带的大小，标准公差确定公差带的位置"
+        },
+        {
+          "id": "C",
+          "text": "表面粗糙度参数 Ra 的数值越大，表示零件表面越光滑"
+        },
+        {
+          "id": "D",
+          "text": "过盈配合中，孔的公差带完全位于轴的公差带之下，装配后轴与孔之间产生过盈"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、D。尺寸公差是允许尺寸的变动量，等于最大极限尺寸与最小极限尺寸之差，A 正确；过盈配合中孔的公差带完全位于轴的公差带之下，孔的尺寸小于轴的尺寸，装配后产生过盈，D 正确。B 错误：基本偏差确定公差带的位置，标准公差确定公差带的大小，二者作用说反了；C 错误：Ra 值越大表示表面越粗糙，Ra 值越小表面才越光滑。",
+      "tags": [
+        "机械制图",
+        "尺寸公差",
+        "配合",
+        "表面粗糙度"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-06-04",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-06",
+      "topic": "液压与气压传动基础",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某自动化设备同时采用液压传动和气压传动。关于这两种传动方式，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "液压传动对油温不敏感，低温下油液黏度仍能保持恒定"
+        },
+        {
+          "id": "B",
+          "text": "气压传动的工作压力通常比液压传动高，输出力更大"
+        },
+        {
+          "id": "C",
+          "text": "液压系统中，节流阀通过改变节流口通流面积来调节流量，从而控制执行元件的速度"
+        },
+        {
+          "id": "D",
+          "text": "液压缸是液压系统的执行元件，将液压能转换为机械能，实现直线往复运动"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C、D。节流阀通过改变节流口的通流面积来改变通过的流量，从而调节执行元件的运动速度，C 正确；液压缸属于执行元件，把液压能转换为机械能，实现直线往复运动或摆动，D 正确。A 错误：液压油的黏度随温度变化明显，油温升高黏度下降、泄漏增大，油温过低黏度增大、吸油困难，液压传动对油温较敏感。B 错误：气压传动的工作压力通常远低于液压传动，输出力较小，但动作速度快、介质来源方便。",
+      "tags": [
+        "机械基础",
+        "液压传动",
+        "气压传动",
+        "节流阀",
+        "液压缸"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-01-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-01",
+      "topic": "制图基本知识与投影",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "正投影法有哪些基本性质？请分别说明其含义，并指出机械图样中粗实线、虚线和细点画线各用于表示什么。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 真实性：当线段或平面平行于投影面时，其正投影反映线段的实长或平面的实形。\n(2) 积聚性：当线段或平面垂直于投影面时，其正投影积聚为一个点或一条直线。\n(3) 类似性：当线段或平面倾斜于投影面时，其正投影为缩短的线段或缩小的类似形。\n(4) 粗实线用于表示机件的可见轮廓线和可见过渡线；虚线用于表示不可见轮廓线和不可见过渡线；细点画线用于表示轴线、对称中心线和分度圆等。\n评分要点：答出真实性、积聚性、类似性三种性质各得 1 分，共 3 分；三种性质的含义基本正确各得 1 分，共 3 分；三种线型用途答对得 3 分（每种 1 分），答出粗实线为可见轮廓线、虚线为不可见轮廓线、细点画线为轴线或对称中心线即可；语言表述完整、条理清楚得 1 分。意思相近即可。",
+      "explanation": "本题考查正投影的基本性质和常用线型。正投影的三种性质对应线段或平面与投影面的三种位置关系：平行、垂直和倾斜。常见错误是把倾斜平面的投影误认为实形，或把虚线与细点画线的用途混淆。粗实线、虚线和细点画线是图样中最常用的线型，应根据所表达要素的可见性和用途正确选用。",
+      "tags": [
+        "机械制图",
+        "正投影",
+        "线型",
+        "基本知识"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-02-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-02",
+      "topic": "带传动与链传动",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某输送线需要用电机通过传动装置驱动远端滚筒，两轴中心距较大。现有两个方案：方案一采用 V 带传动，方案二采用滚子链传动。请回答：\n(1) 带传动和链传动分别依靠什么方式传递运动和动力？\n(2) 与带传动相比，链传动有哪些主要优点和缺点？各写出两点。\n(3) 为什么带传动不宜用于要求传动比精确的场合？\n(4) 链传动安装与维护时应注意哪些事项？写出两点。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 带传动一般依靠带与带轮之间的摩擦力传递运动和动力，同步带传动则依靠带齿与轮齿的啮合；链传动依靠链轮轮齿与链节的啮合传递运动和动力。\n(2) 链传动的优点：无弹性滑动，平均传动比准确；传动效率较高；中心距适应范围较大；承载能力较高；在选用合适链条并保证润滑时，能在高温、油污、潮湿等较恶劣环境中工作。链传动的缺点：瞬时链速和瞬时传动比不均匀，存在冲击和噪声；需要良好的润滑和维护；磨损后链节伸长，容易发生脱链；不宜用于高速、急速反转的场合；安装精度要求较高，制造成本较高。\n(3) 带传动工作时存在弹性滑动，且过载时会打滑，因此瞬时传动比和平均传动比都不能保持准确，不宜用于要求传动比精确的场合。\n(4) 两链轮轴线应平行，两链轮应位于同一平面内；中心距和链条张紧度应适当，过松易脱链，过紧会加剧磨损；应保持良好润滑并定期检查链节磨损和伸长情况；应安装防护罩，严禁在运转中触摸链条或拆装防护罩；避免频繁过载启动和冲击，磨损严重时及时更换。\n评分要点：第(1)问答出带传动靠摩擦力、链传动靠啮合各得 1 分，共 2 分；第(2)问链传动优点答出两点得 2 分、缺点答出两点得 2 分，共 4 分；第(3)问答出弹性滑动和过载打滑得 2 分；第(4)问答出两条合理注意事项得 2 分，其中涉及安全防护的表述合理即可。意思相近即可。",
+      "explanation": "本题考查带传动与链传动的原理、特点及安装维护。带传动靠摩擦力工作，具有过载打滑保护和缓冲吸振的优点，但弹性滑动使传动比不准确；链传动靠啮合工作，平均传动比准确、承载能力较高，但瞬时链速有波动、需要润滑和防护。比较两种方案时应结合中心距、传动比精度、承载能力和工作环境。常见错误是把链传动误认为摩擦传动，或忽略带传动弹性滑动对传动比的影响；安装维护中要注意张紧适度、润滑良好并加装防护罩，运转中不得触摸链条。",
+      "tags": [
+        "机械基础",
+        "带传动",
+        "链传动",
+        "张紧",
+        "防护"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-03-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-03",
+      "topic": "剖视图与断面图",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "请说明剖视图与断面图的主要区别，并回答：\n(1) 全剖视图、半剖视图和局部剖视图分别适用于什么场合？\n(2) 画剖面线有哪些基本要求（写出三点）？\n(3) 机件上的肋板、实心轴和紧固件按纵向剖切时，剖面线应如何画？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n剖视图与断面图的主要区别：剖视图不仅要画出剖切平面与机件接触部分的断面形状，还要画出剖切平面后方机件的可见轮廓；断面图只画出剖切平面与机件接触部分的断面形状，不画剖切平面后方的可见轮廓。\n(1) 全剖视图适用于外形简单、内部结构复杂且不对称的机件；半剖视图适用于内、外形状都对称或基本对称的机件，以对称中心线为界，一半画成视图、一半画成剖视图；局部剖视图适用于只需表达局部内部结构，或不对称机件需要同时表达内外形状的场合，用波浪线分界。\n(2) 剖面线用细实线绘制，一般与主要轮廓线或剖面区域的对称线成 45° 角，间隔均匀；同一机件在各剖视图上的剖面线方向、间隔应保持一致；相邻两零件的剖面线方向应相反，或方向相同而间隔不等；剖面区域很窄时可用涂黑或简化画法。\n(3) 肋板、轮辐、实心轴、螺栓和螺母等紧固件按纵向剖切时，不画剖面线，并用粗实线将它们与相邻部分分开；若按横向剖切，则仍应画出剖面线。\n评分要点：答出剖视图与断面图的区别得 2 分；三种剖视图的适用场合各 1 分，共 3 分；剖面线画法答出细实线、45°、方向间隔一致、相邻件区分等任意三点得 2 分；答出肋板、实心轴和紧固件纵向剖切不画剖面线得 2 分，答出其中部分得 1 分；条理清楚得 1 分。意思相近即可。",
+      "explanation": "本题考查剖视图与断面图的区别及剖视图的画法规定。剖视图是在断面图基础上再画出剖切平面后方的可见轮廓，因此能同时表达内部结构和后方外形；断面图则只用于表达断面形状。全剖、半剖和局部剖的选择主要取决于机件内外形状的复杂程度和对称性。剖面线用细实线，同一机件方向、间隔一致，相邻不同零件应加以区分。肋板、实心轴和标准紧固件纵向剖切时不画剖面线，是避免把实心结构误表达为空心的常用规定。",
+      "tags": [
+        "机械制图",
+        "剖视图",
+        "断面图",
+        "剖面线"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-04-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-04",
+      "topic": "轴、键与轴承",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某减速器输入轴同时承受弯矩和转矩，轴上装有齿轮（轮毂长 60 mm）和滚动轴承。请回答：\n(1) 该轴属于哪类轴？为什么？\n(2) 普通平键连接的工作原理是什么？其主要失效形式是什么？\n(3) 滚动轴承由哪四部分组成？\n(4) 滚动轴承代号 6208 中，类型代号和内径代号分别表示什么？其内径是多少毫米？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 该轴既承受弯矩又传递转矩，属于转轴。心轴只承受弯矩而不传递转矩，传动轴主要传递转矩而不承受或只承受很小的弯曲作用，均不符合题意。\n(2) 普通平键连接靠键的侧面与轴槽、轮毂槽的侧面相互挤压来传递转矩，键的侧面是工作面。其主要失效形式是较弱零件（通常是轮毂或键）的工作面被压溃；对于导向平键和滑键，主要失效形式是工作面磨损。\n(3) 滚动轴承一般由外圈、内圈、滚动体和保持架四部分组成。外圈与轴承座孔配合，内圈与轴颈配合，滚动体在内外圈滚道之间滚动，保持架使滚动体均匀分布。\n(4) 类型代号“6”表示深沟球轴承；内径代号“08”表示内径为 8 × 5 = 40 mm（内径代号为 04 及以上时，内径 = 代号 × 5 mm）；代号中的“2”（即 02）为尺寸系列代号。\n评分要点：第(1)问判断为转轴并说明既承受弯矩又传递转矩得 2 分；第(2)问答出靠侧面挤压传递转矩得 1 分、答出压溃或工作面磨损得 1 分，共 2 分；第(3)问答出外圈、内圈、滚动体、保持架得 3 分；第(4)问答出深沟球轴承得 1 分、内径 40 mm 得 2 分，共 3 分。意思相近即可。",
+      "explanation": "本题考查轴的分类、平键连接和滚动轴承的基础知识。转轴同时承受弯矩和转矩，是减速器中最常见的轴；心轴只受弯矩，传动轴主要传转矩。普通平键靠侧面挤压传转矩，主要失效是工作面压溃，导向平键和滑键则主要是磨损。滚动轴承由外圈、内圈、滚动体和保持架组成。轴承代号 6208 中，6 为深沟球轴承，08 表示内径 40 mm。常见错误是把心轴和转轴混淆，或把平键的上下表面当作工作面，以及把内径代号直接当作毫米数。",
+      "tags": [
+        "机械基础",
+        "轴",
+        "平键",
+        "滚动轴承",
+        "轴承代号"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-drawing-05-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-drawing-05",
+      "topic": "公差配合与表面粗糙度",
+      "courseId": "mech-drawing",
+      "courseTitle": "机械制图与CAD",
+      "prompt": "加工一对孔轴配合，基本尺寸为 60 mm。孔的尺寸为 φ60，上偏差 +0.030 mm、下偏差 0；轴的尺寸为 φ60，上偏差 −0.011 mm、下偏差 −0.030 mm。请回答：\n(1) 分别计算孔和轴的最大、最小极限尺寸；\n(2) 判断该配合属于哪类配合，并计算最大间隙、最小间隙和配合公差；\n(3) 若图纸规定配合表面的表面粗糙度 Ra 上限值为 1.6 μm，非配合表面为 Ra 6.3 μm，哪个表面更光滑？为什么配合表面通常要求更小的 Ra 值？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 孔的最大极限尺寸 = 60 + 0.030 = 60.030 mm，最小极限尺寸 = 60 + 0 = 60.000 mm；轴的最大极限尺寸 = 60 − 0.011 = 59.989 mm，最小极限尺寸 = 60 − 0.030 = 59.970 mm。\n(2) 孔的最小极限尺寸 60.000 mm 大于轴的最大极限尺寸 59.989 mm，孔的公差带完全位于轴的公差带之上，因此该配合为间隙配合。最大间隙 = 孔的最大极限尺寸 − 轴的最小极限尺寸 = 60.030 − 59.970 = 0.060 mm；最小间隙 = 孔的最小极限尺寸 − 轴的最大极限尺寸 = 60.000 − 59.989 = 0.011 mm；配合公差 = 最大间隙 − 最小间隙 = 0.060 − 0.011 = 0.049 mm，也等于孔公差 0.030 mm 与轴公差 0.019 mm 之和。\n(3) Ra 1.6 μm 的表面比 Ra 6.3 μm 的表面更光滑，因为 Ra 值越小，表面轮廓算术平均偏差越小，表面越平整。配合表面要求较小的 Ra 值，是为了减小摩擦和磨损、保证配合的接触精度和密封性，并使实际间隙或过盈量接近设计值；非配合表面可适当放宽粗糙度要求以降低加工成本。\n评分要点：第(1)问四个极限尺寸各 0.5 分，共 2 分；第(2)问判断配合性质得 1 分，最大间隙、最小间隙各 1 分，配合公差 1 分，共 4 分；第(3)问答出 Ra 越小表面越光滑得 1 分，答出配合表面要求更小 Ra 的两点理由得 3 分。意思相近即可。",
+      "explanation": "本题考查极限尺寸、配合性质与表面粗糙度。孔、轴公差带的相对位置决定配合性质：孔的公差带在轴公差带之上为间隙配合，反之为过盈配合，相互交叠为过渡配合。计算最大间隙用孔的最大极限尺寸减轴的最小极限尺寸，计算最小间隙用孔的最小极限尺寸减轴的最大极限尺寸。表面粗糙度 Ra 越小，表面越光滑；配合表面通常要求更小的 Ra，以保证配合质量和密封性。常见错误是把最大、最小间隙的极限尺寸对应关系弄反，或认为 Ra 值越大表面越光滑。",
+      "tags": [
+        "机械制图",
+        "公差配合",
+        "极限尺寸",
+        "表面粗糙度"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-mech-base-06-03",
+      "sourceBank": "v2",
+      "pointId": "v2-mech-base-06",
+      "topic": "液压与气压传动基础",
+      "courseId": "mech-base",
+      "courseTitle": "机械基础",
+      "prompt": "某自动化生产线采用液压与气压传动。请回答：\n(1) 除工作介质外，液压系统由哪四类元件组成？各举一例。\n(2) 与气压传动相比，液压传动有哪些主要优点和缺点？各写出两点。\n(3) 液压系统中，溢流阀和换向阀分别起什么作用？\n(4) 液压系统运行时，为什么要保持液压油清洁、油温适当？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 动力元件，如液压泵；执行元件，如液压缸或液压马达；控制元件，如溢流阀、换向阀、节流阀；辅助元件，如油箱、过滤器、管路、压力表。\n(2) 液压传动的优点：单位体积输出力大、功率密度高；传动平稳，易实现无级调速和自动化控制；易实现过载保护；液压元件标准化、系列化程度高。液压传动的缺点：油液容易泄漏，压力损失较大，效率相对较低；对油温和污染敏感；不宜用于远距离传动；制造和维护要求较高。\n(3) 溢流阀在系统中起定压（调压）和溢流作用，或在系统过载时开启起安全保护作用；换向阀用于控制油液的流动方向，从而控制执行元件的启动、停止和运动方向。\n(4) 保持油液清洁可防止污染物进入系统，避免阀芯卡滞、节流孔堵塞以及泵、马达和密封件磨损，保证系统正常工作；保持油温适当，是因为油温过高会使油液黏度下降、泄漏增大、效率降低，并加速油液氧化和密封老化；油温过低则会使油液黏度增大、吸油困难、压力损失增加。\n评分要点：第(1)问四类元件各 1 分，共 4 分；第(2)问优点两点得 1 分、缺点两点得 1 分，共 2 分；第(3)问溢流阀作用得 1 分、换向阀作用得 1 分，共 2 分；第(4)问保持油液清洁的原因得 1 分、保持油温适当的原因得 1 分，共 2 分。意思相近即可。",
+      "explanation": "本题考查液压系统的组成、液压传动与气压传动的特点，以及液压元件的功用和油液维护。液压系统由动力元件、执行元件、控制元件和辅助元件组成，工作介质为液压油。液压传动输出力大、运动平稳，但对温度、污染和泄漏敏感；气压传动介质为空气，来源方便、动作迅速，但工作压力较低、速度控制精度较差。溢流阀用于调压、溢流和安全保护，换向阀用于改变油液流动方向。保持油液清洁和油温适当是保证系统可靠运行、延长元件寿命的基本要求。",
+      "tags": [
+        "机械基础",
+        "液压传动",
+        "气压传动",
+        "溢流阀",
+        "换向阀"
+      ],
+      "source": "原创"
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-lang-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-lang-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-lang-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-v2-mech-drawing-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-v2-mech-base-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-v2-mech-sensor-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-v2-mech-drawing-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-v2-mech-base-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-v2-mech-sensor-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-mech-drawing-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-mech-base-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-mech-sensor-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-mech-drawing-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-mech-base-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-mech-sensor-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-mech-drawing-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-mech-base-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-mech-sensor-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-mech-drawing-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-mech-base-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-mech-sensor-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-v2-mech-drawing-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-v2-mech-sensor-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-v2-mech-base-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-mech-drawing-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-mech-sensor-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-mech-base-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-mech-drawing-05-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-mech-base-06-04",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-v2-mech-drawing-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 真实性：当线段或平面平行于投影面时，其正投影反映线段的实长或平面的实形。\n(2) 积聚性：当线段或平面垂直于投影面时，其正投影积聚为一个点或一条直线。\n(3) 类似性：当线段或平面倾斜于投影面时，其正投影为缩短的线段或缩小的类似形。\n(4) 粗实线用于表示机件的可见轮廓线和可见过渡线；虚线用于表示不可见轮廓线和不可见过渡线；细点画线用于表示轴线、对称中心线和分度圆等。\n评分要点：答出真实性、积聚性、类似性三种性质各得 1 分，共 3 分；三种性质的含义基本正确各得 1 分，共 3 分；三种线型用途答对得 3 分（每种 1 分），答出粗实线为可见轮廓线、虚线为不可见轮廓线、细点画线为轴线或对称中心线即可；语言表述完整、条理清楚得 1 分。意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-v2-mech-base-02-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 带传动一般依靠带与带轮之间的摩擦力传递运动和动力，同步带传动则依靠带齿与轮齿的啮合；链传动依靠链轮轮齿与链节的啮合传递运动和动力。\n(2) 链传动的优点：无弹性滑动，平均传动比准确；传动效率较高；中心距适应范围较大；承载能力较高；在选用合适链条并保证润滑时，能在高温、油污、潮湿等较恶劣环境中工作。链传动的缺点：瞬时链速和瞬时传动比不均匀，存在冲击和噪声；需要良好的润滑和维护；磨损后链节伸长，容易发生脱链；不宜用于高速、急速反转的场合；安装精度要求较高，制造成本较高。\n(3) 带传动工作时存在弹性滑动，且过载时会打滑，因此瞬时传动比和平均传动比都不能保持准确，不宜用于要求传动比精确的场合。\n(4) 两链轮轴线应平行，两链轮应位于同一平面内；中心距和链条张紧度应适当，过松易脱链，过紧会加剧磨损；应保持良好润滑并定期检查链节磨损和伸长情况；应安装防护罩，严禁在运转中触摸链条或拆装防护罩；避免频繁过载启动和冲击，磨损严重时及时更换。\n评分要点：第(1)问答出带传动靠摩擦力、链传动靠啮合各得 1 分，共 2 分；第(2)问链传动优点答出两点得 2 分、缺点答出两点得 2 分，共 4 分；第(3)问答出弹性滑动和过载打滑得 2 分；第(4)问答出两条合理注意事项得 2 分，其中涉及安全防护的表述合理即可。意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-v2-mech-drawing-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n剖视图与断面图的主要区别：剖视图不仅要画出剖切平面与机件接触部分的断面形状，还要画出剖切平面后方机件的可见轮廓；断面图只画出剖切平面与机件接触部分的断面形状，不画剖切平面后方的可见轮廓。\n(1) 全剖视图适用于外形简单、内部结构复杂且不对称的机件；半剖视图适用于内、外形状都对称或基本对称的机件，以对称中心线为界，一半画成视图、一半画成剖视图；局部剖视图适用于只需表达局部内部结构，或不对称机件需要同时表达内外形状的场合，用波浪线分界。\n(2) 剖面线用细实线绘制，一般与主要轮廓线或剖面区域的对称线成 45° 角，间隔均匀；同一机件在各剖视图上的剖面线方向、间隔应保持一致；相邻两零件的剖面线方向应相反，或方向相同而间隔不等；剖面区域很窄时可用涂黑或简化画法。\n(3) 肋板、轮辐、实心轴、螺栓和螺母等紧固件按纵向剖切时，不画剖面线，并用粗实线将它们与相邻部分分开；若按横向剖切，则仍应画出剖面线。\n评分要点：答出剖视图与断面图的区别得 2 分；三种剖视图的适用场合各 1 分，共 3 分；剖面线画法答出细实线、45°、方向间隔一致、相邻件区分等任意三点得 2 分；答出肋板、实心轴和紧固件纵向剖切不画剖面线得 2 分，答出其中部分得 1 分；条理清楚得 1 分。意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-mech-base-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 该轴既承受弯矩又传递转矩，属于转轴。心轴只承受弯矩而不传递转矩，传动轴主要传递转矩而不承受或只承受很小的弯曲作用，均不符合题意。\n(2) 普通平键连接靠键的侧面与轴槽、轮毂槽的侧面相互挤压来传递转矩，键的侧面是工作面。其主要失效形式是较弱零件（通常是轮毂或键）的工作面被压溃；对于导向平键和滑键，主要失效形式是工作面磨损。\n(3) 滚动轴承一般由外圈、内圈、滚动体和保持架四部分组成。外圈与轴承座孔配合，内圈与轴颈配合，滚动体在内外圈滚道之间滚动，保持架使滚动体均匀分布。\n(4) 类型代号“6”表示深沟球轴承；内径代号“08”表示内径为 8 × 5 = 40 mm（内径代号为 04 及以上时，内径 = 代号 × 5 mm）；代号中的“2”（即 02）为尺寸系列代号。\n评分要点：第(1)问判断为转轴并说明既承受弯矩又传递转矩得 2 分；第(2)问答出靠侧面挤压传递转矩得 1 分、答出压溃或工作面磨损得 1 分，共 2 分；第(3)问答出外圈、内圈、滚动体、保持架得 3 分；第(4)问答出深沟球轴承得 1 分、内径 40 mm 得 2 分，共 3 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-mech-drawing-05-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 孔的最大极限尺寸 = 60 + 0.030 = 60.030 mm，最小极限尺寸 = 60 + 0 = 60.000 mm；轴的最大极限尺寸 = 60 − 0.011 = 59.989 mm，最小极限尺寸 = 60 − 0.030 = 59.970 mm。\n(2) 孔的最小极限尺寸 60.000 mm 大于轴的最大极限尺寸 59.989 mm，孔的公差带完全位于轴的公差带之上，因此该配合为间隙配合。最大间隙 = 孔的最大极限尺寸 − 轴的最小极限尺寸 = 60.030 − 59.970 = 0.060 mm；最小间隙 = 孔的最小极限尺寸 − 轴的最大极限尺寸 = 60.000 − 59.989 = 0.011 mm；配合公差 = 最大间隙 − 最小间隙 = 0.060 − 0.011 = 0.049 mm，也等于孔公差 0.030 mm 与轴公差 0.019 mm 之和。\n(3) Ra 1.6 μm 的表面比 Ra 6.3 μm 的表面更光滑，因为 Ra 值越小，表面轮廓算术平均偏差越小，表面越平整。配合表面要求较小的 Ra 值，是为了减小摩擦和磨损、保证配合的接触精度和密封性，并使实际间隙或过盈量接近设计值；非配合表面可适当放宽粗糙度要求以降低加工成本。\n评分要点：第(1)问四个极限尺寸各 0.5 分，共 2 分；第(2)问判断配合性质得 1 分，最大间隙、最小间隙各 1 分，配合公差 1 分，共 4 分；第(3)问答出 Ra 越小表面越光滑得 1 分，答出配合表面要求更小 Ra 的两点理由得 3 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-mech-base-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 动力元件，如液压泵；执行元件，如液压缸或液压马达；控制元件，如溢流阀、换向阀、节流阀；辅助元件，如油箱、过滤器、管路、压力表。\n(2) 液压传动的优点：单位体积输出力大、功率密度高；传动平稳，易实现无级调速和自动化控制；易实现过载保护；液压元件标准化、系列化程度高。液压传动的缺点：油液容易泄漏，压力损失较大，效率相对较低；对油温和污染敏感；不宜用于远距离传动；制造和维护要求较高。\n(3) 溢流阀在系统中起定压（调压）和溢流作用，或在系统过载时开启起安全保护作用；换向阀用于控制油液的流动方向，从而控制执行元件的启动、停止和运动方向。\n(4) 保持油液清洁可防止污染物进入系统，避免阀芯卡滞、节流孔堵塞以及泵、马达和密封件磨损，保证系统正常工作；保持油温适当，是因为油温过高会使油液黏度下降、泄漏增大、效率降低，并加速油液氧化和密封老化；油温过低则会使油液黏度增大、吸油困难、压力损失增加。\n评分要点：第(1)问四类元件各 1 分，共 4 分；第(2)问优点两点得 1 分、缺点两点得 1 分，共 2 分；第(3)问溢流阀作用得 1 分、换向阀作用得 1 分，共 2 分；第(4)问保持油液清洁的原因得 1 分、保持油温适当的原因得 1 分，共 2 分。意思相近即可。"
+    }
+  ]
+}

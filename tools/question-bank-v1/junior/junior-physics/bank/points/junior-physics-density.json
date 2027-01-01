@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1",
+  "stageId": "junior",
+  "clusterId": "junior-physics",
+  "pointId": "junior-physics-density",
+  "topic": "密度与物质鉴别",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-junior-physics-density-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于密度，下列说法正确的是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "同种物质组成的物体，质量越大，它的密度越大"
+        },
+        {
+          "id": "B",
+          "text": "密度是物质的一种特性，同种物质状态不变时，密度一般不随质量和体积改变"
+        },
+        {
+          "id": "C",
+          "text": "把一块铁切去一半后，剩余铁块的密度变为原来的一半"
+        },
+        {
+          "id": "D",
+          "text": "水的密度约为 $1.0\\times 10^3\\ \\mathrm{kg/m^3}$，也就是 $1.0\\times 10^3\\ \\mathrm{g/cm^3}$"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。密度是物质的一种特性，同种物质在状态不变时，密度一般不随质量和体积改变；改变质量或体积，密度并不随之成比例变化。A、C 都把密度当成与质量有关的量：同种物质密度不变，铁块切去一半后质量、体积同比例减小，质量与体积的比值不变，密度也不变。D 单位换算错误，$1\\ \\mathrm{g/cm^3} = 1.0\\times 10^3\\ \\mathrm{kg/m^3}$，所以水的密度约为 $1.0\\ \\mathrm{g/cm^3}$，而不是 $1.0\\times 10^3\\ \\mathrm{g/cm^3}$。",
+      "tags": [
+        "密度",
+        "密度的特性",
+        "密度单位换算"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-junior-physics-density-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "某同学用天平测得一金属块的质量为 $54\\ \\mathrm{g}$，用量筒和排水法测得它的体积为 $20\\ \\mathrm{cm^3}$。已知铝的密度约为 $2.7\\times 10^3\\ \\mathrm{kg/m^3}$，铁的密度约为 $7.9\\times 10^3\\ \\mathrm{kg/m^3}$。该金属块的密度以及它可能对应的物质是：",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2.7\\times 10^3\\ \\mathrm{kg/m^3}$，可能是铁"
+        },
+        {
+          "id": "B",
+          "text": "$0.37\\times 10^3\\ \\mathrm{kg/m^3}$，可能是铝"
+        },
+        {
+          "id": "C",
+          "text": "$2.7\\times 10^3\\ \\mathrm{kg/m^3}$，可能是铝"
+        },
+        {
+          "id": "D",
+          "text": "$2.7\\ \\mathrm{kg/m^3}$，可能是铝"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。该金属块的密度 $\\rho = \\frac{m}{V} = \\frac{54\\ \\mathrm{g}}{20\\ \\mathrm{cm^3}} = 2.7\\ \\mathrm{g/cm^3}$。因为 $1\\ \\mathrm{g/cm^3} = 1.0\\times 10^3\\ \\mathrm{kg/m^3}$，所以 $\\rho = 2.7\\times 10^3\\ \\mathrm{kg/m^3}$；这一数值与铝的密度相符，与铁的密度 $7.9\\times 10^3\\ \\mathrm{kg/m^3}$ 不符，因此可能是铝。A 的密度数值正确，但把物质判断成了密度更大的铁；B 把质量和体积的位置颠倒，算成了 $20/54$；D 漏掉了从 $\\mathrm{g/cm^3}$ 到 $\\mathrm{kg/m^3}$ 的换算，$2.7\\ \\mathrm{g/cm^3}$ 应等于 $2.7\\times 10^3\\ \\mathrm{kg/m^3}$，而不是 $2.7\\ \\mathrm{kg/m^3}$。",
+      "tags": [
+        "密度计算",
+        "密度单位换算",
+        "物质鉴别",
+        "排水法"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-junior-physics-density-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "小明要测量一块形状不规则、不吸水的小石块的密度，实验器材有天平（含砝码）、量筒、水和细线。他先用天平测得石块的质量为 $27\\ \\mathrm{g}$，再用量筒和排水法测得石块的体积为 $10\\ \\mathrm{cm^3}$。请回答：\n（1）写出石块密度的计算过程，结果用 $\\mathrm{kg/m^3}$ 表示；\n（2）若小明误将石块先放入量筒测体积，取出后直接放在天平上测质量（石块表面沾有水），则测得的质量比真实值偏大还是偏小？由此算出的密度比真实值偏大还是偏小？请简要说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）石块密度 $\\rho = \\frac{m}{V} = \\frac{27\\ \\mathrm{g}}{10\\ \\mathrm{cm^3}} = 2.7\\ \\mathrm{g/cm^3}$。因为 $1\\ \\mathrm{g/cm^3} = 1.0\\times 10^3\\ \\mathrm{kg/m^3}$，所以 $\\rho = 2.7\\times 10^3\\ \\mathrm{kg/m^3}$（即 $2700\\ \\mathrm{kg/m^3}$）。也可用国际单位计算：$m = 0.027\\ \\mathrm{kg}$，$V = 1.0\\times 10^{-5}\\ \\mathrm{m^3}$，$\\rho = \\frac{m}{V} = 2.7\\times 10^3\\ \\mathrm{kg/m^3}$。（2）测得的质量比真实值偏大，算出的密度也比真实值偏大。因为先测体积后，石块表面沾有水，再测质量时把附着水的质量也计入，使质量测量值偏大；而体积已正确测出，根据 $\\rho = \\frac{m}{V}$，质量偏大、体积不变，算出的密度偏大。\n评分要点：①第（1）问写出密度公式 $\\rho = \\frac{m}{V}$（或“密度等于质量除以体积”）；②正确代入 $27\\ \\mathrm{g}$、$10\\ \\mathrm{cm^3}$，算出 $2.7\\ \\mathrm{g/cm^3}$；③正确换算为 $2.7\\times 10^3\\ \\mathrm{kg/m^3}$（写 $2700\\ \\mathrm{kg/m^3}$ 同样给分；直接用国际单位计算且结果正确也得分）；④第（2）问准确判断“质量偏大”“密度偏大”，并说明沾水使质量偏大、体积测量不受影响、由公式可知密度偏大。等价表述：如“石块带水”“附着水的质量被计入”“质量测量值偏大”等均可；只写“偏大”而没有理由的，酌情扣分。",
+      "explanation": "测固体密度的基本思路是先用天平测质量，再用量筒和排水法测体积，最后用 $\\rho = \\frac{m}{V}$ 计算。石块不吸水、形状不规则，适合用排水法测体积。本题中 $\\rho = \\frac{27\\ \\mathrm{g}}{10\\ \\mathrm{cm^3}} = 2.7\\ \\mathrm{g/cm^3}$，再由 $1\\ \\mathrm{g/cm^3} = 1.0\\times 10^3\\ \\mathrm{kg/m^3}$ 换算得 $2.7\\times 10^3\\ \\mathrm{kg/m^3}$。易错点：单位换算方向记反，或忽略“先测体积再测质量”会使石块沾水、质量偏大，从而导致密度结果偏大。",
+      "tags": [
+        "测量固体密度",
+        "排水法",
+        "密度计算",
+        "误差分析"
+      ],
+      "source": "原创"
+    }
+  ]
+}

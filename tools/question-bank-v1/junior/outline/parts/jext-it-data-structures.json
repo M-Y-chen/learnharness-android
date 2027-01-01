@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "outlineVersion": "jext-fine-1.0",
+  "anchorId": "jext-it-data-structures",
+  "anchorTitle": "列表、字符串与模块化",
+  "points": [
+    {
+      "id": "jfine-it-data-structures-01",
+      "title": "列表的创建、索引与遍历",
+      "grades": ["八年级"],
+      "domain": "算法与程序",
+      "difficulty": "basic",
+      "summary": "能创建列表，用 0 起始的正负索引访问元素，并用 for 循环遍历列表中的每个元素。",
+      "keyPoints": [
+        "列表用方括号表示，元素之间用逗号分隔，元素类型可以不同。",
+        "列表索引从 0 开始，负索引从末尾计数，-1 表示最后一个元素。",
+        "for 循环遍历列表时，循环变量依次取每个元素，而不是元素的下标。"
+      ],
+      "examFocus": "常给出列表和索引或遍历代码求输出，关键是明确正负索引对应的元素，并区分遍历元素与遍历下标。",
+      "commonMistakes": [
+        "认为列表索引从 1 开始，把访问第一个元素写成 a[1]。",
+        "把负索引 -1 当作第一个元素，或访问越过列表长度而报错。"
+      ],
+      "aliases": ["列表索引", "列表遍历", "列表创建"]
+    },
+    {
+      "id": "jfine-it-data-structures-02",
+      "title": "列表常用方法与函数",
+      "grades": ["八年级"],
+      "domain": "算法与程序",
+      "difficulty": "standard",
+      "summary": "掌握 append、insert、remove、pop 等列表方法和 len、sum 等函数，能区分修改原列表与返回新值的操作。",
+      "keyPoints": [
+        "append 在末尾追加元素，insert 在指定位置插入，remove 按值删除第一个匹配的元素。",
+        "pop 删除并返回指定位置的元素，不写位置时默认删除最后一个元素。",
+        "len 返回元素个数，sum 求数值元素之和；append 等方法直接修改原列表，返回值常为 None。"
+      ],
+      "examFocus": "常给出连续操作列表的代码求最终列表，关键是按顺序模拟每一步，注意按值删除还是按位置删除。",
+      "commonMistakes": [
+        "混淆 remove 与 pop，误以为 remove 按索引删除元素。",
+        "把 append 的返回值当作列表赋给变量，导致变量变成 None。"
+      ],
+      "aliases": ["列表方法", "append与pop", "列表操作"]
+    },
+    {
+      "id": "jfine-it-data-structures-03",
+      "title": "字符串索引、切片与不可变性",
+      "grades": ["八年级"],
+      "domain": "算法与程序",
+      "difficulty": "standard",
+      "summary": "能按 0 起始索引访问字符串，用切片截取子串，并理解字符串不可变、方法返回新字符串的特点。",
+      "keyPoints": [
+        "字符串索引与列表类似，位置从 0 开始，负索引从末尾计数。",
+        "切片 s[start:stop:step] 取从 start 到 stop 之前的字符，遵循“含头不含尾”。",
+        "字符串不可修改，s[0]=\"A\" 会出错；upper、replace 等方法返回新字符串而不改变原串。"
+      ],
+      "examFocus": "常给出切片表达式和字符串方法调用求结果，关键是画好位置标号，确定起止下标，并确认结果赋给了哪个变量。",
+      "commonMistakes": [
+        "把切片 a[1:3] 当作取下标 1 到 3 的三个字符，多取一个。",
+        "以为调用 s.replace 后原字符串 s 已被修改，忽略需要重新赋值。"
+      ],
+      "aliases": ["字符串切片", "字符串索引", "字符串不可变"]
+    },
+    {
+      "id": "jfine-it-data-structures-04",
+      "title": "字符串常用方法与文本处理",
+      "grades": ["八年级"],
+      "domain": "算法与程序",
+      "difficulty": "standard",
+      "summary": "掌握 upper、lower、strip、replace、split、startswith 等字符串方法的用途，能推演文本处理的结果。",
+      "keyPoints": [
+        "upper 与 lower 转换大小写，strip 去掉首尾空白，replace 替换指定子串。",
+        "split 按分隔符把字符串拆成列表，startswith 判断字符串是否以指定内容开头。",
+        "字符串方法不改变原字符串，处理结果需要接收或输出才能生效。"
+      ],
+      "examFocus": "常结合用户输入或简单文本处理求输出，关键是按调用顺序一步步写出每步得到的字符串或列表。",
+      "commonMistakes": [
+        "把 split 的结果当作字符串继续切片，忽略它返回的是列表。",
+        "把 strip 理解为删除字符串中的所有空格，忽略它只去掉首尾空白。"
+      ],
+      "aliases": ["字符串方法", "split与replace", "文本处理"]
+    },
+    {
+      "id": "jfine-it-data-structures-05",
+      "title": "函数的定义、参数与返回值",
+      "grades": ["八年级", "九年级"],
+      "domain": "算法与程序",
+      "difficulty": "standard",
+      "summary": "能读懂并编写带参数和返回值的函数，理解实参与形参的对应关系，按调用顺序推演程序输出。",
+      "keyPoints": [
+        "用 def 定义函数，函数体需要缩进，调用时实参按位置依次传给形参。",
+        "return 把结果返回给调用处并结束函数，没有 return 的函数返回 None。",
+        "函数只有在被调用时才执行，调用处用返回值继续参与后续计算。"
+      ],
+      "examFocus": "常给出函数定义和多次调用求输出，关键是先代入实参算出返回值，再回到调用处按顺序推演后续语句。",
+      "commonMistakes": [
+        "认为执行到 def 时函数体就会运行，忽略函数需被调用才执行。",
+        "把 return 当成 print，误以为函数调用处会直接显示结果。"
+      ],
+      "aliases": ["函数定义", "参数与返回值", "def与return"]
+    },
+    {
+      "id": "jfine-it-data-structures-06",
+      "title": "模块化与代码复用",
+      "grades": ["九年级"],
+      "domain": "算法与程序",
+      "difficulty": "challenge",
+      "summary": "理解用函数和模块把程序分解、实现复用的意义，能用 import 调用标准库并改进程序结构。",
+      "keyPoints": [
+        "模块化把功能封装成函数或模块，减少重复代码，便于复用、维护、测试和分工协作。",
+        "用 import 可引入标准库模块并使用其中的函数，如 import math 后调用 math.sqrt。",
+        "改进程序时，可把重复逻辑提取为函数，需求变化时只需调整一处并检查所有调用。"
+      ],
+      "examFocus": "常给出重复代码或带函数的程序，要求说明模块化的好处、把重复部分改写为函数或分析修改后的输出。",
+      "commonMistakes": [
+        "把重复代码复制多份而不封装为函数，修改时容易漏改其中一处。",
+        "修改函数中的条件后忘记检查各调用处，导致结果与预期不符。"
+      ],
+      "aliases": ["模块化", "import", "代码复用"]
+    }
+  ]
+}

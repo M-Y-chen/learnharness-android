@@ -1,0 +1,2066 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-nurse-clinical-b",
+  "title": "临床护士岗位笔试模拟卷（B卷）",
+  "jobId": "job-nurse-clinical",
+  "jobTitle": "临床护士",
+  "familyId": "fam-health",
+  "familyTitle": "健康照护与养老服务",
+  "directionId": "nurse",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "临床护士巡视病房时发现患者心律不齐，两名护士同时测量 1 分钟，测得心率为 108 次/分、脉率为 84 次/分。该患者的脉搏短绌为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 次/分"
+        },
+        {
+          "id": "B",
+          "text": "96 次/分"
+        },
+        {
+          "id": "C",
+          "text": "192 次/分"
+        },
+        {
+          "id": "D",
+          "text": "12 次/分"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。脉搏短绌是指同一时间内脉率少于心率，其数值为心率与脉率之差：108－84＝24（次/分）。B 项是两数的平均值，C 项是两数之和，D 项与心率减脉率的计算关系不符。",
+      "tags": [
+        "临床护士",
+        "脉搏短绌",
+        "生命体征"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "护士巡视时发现患者输液部位肿胀、疼痛，局部皮肤发红、皮温升高，回血不畅。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续输液并加快滴速，以冲开血管"
+        },
+        {
+          "id": "B",
+          "text": "立即停止该部位输液，评估局部情况，报告医生，按医嘱处理并观察，做好记录和交接"
+        },
+        {
+          "id": "C",
+          "text": "局部按摩揉搓以促进药液吸收，继续观察"
+        },
+        {
+          "id": "D",
+          "text": "调慢滴速后继续输液，待输完再处理"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。输液部位出现肿胀、疼痛、发红、皮温升高和回血不畅，提示可能发生药液外渗或静脉炎，应立即停止该部位输液，评估局部情况，报告医生，按医嘱处理并观察，并做好记录和交接。A 项加快输液会加重局部损伤；C 项按摩揉搓可能加重组织损伤或促使药液扩散；D 项继续输液会延误处理。",
+      "tags": [
+        "临床护士",
+        "输液观察",
+        "外渗与静脉炎"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "患者如厕时跌倒，护士赶到时患者意识清楚，诉髋部疼痛、无法站立。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即搀扶患者站起，慢慢走回病床休息"
+        },
+        {
+          "id": "B",
+          "text": "让患者自行活动一下，看能否走路再决定是否报告"
+        },
+        {
+          "id": "C",
+          "text": "就地评估意识、疼痛和肢体活动，嘱患者不要随意活动，立即通知医生并协助进一步检查，做好记录和上报"
+        },
+        {
+          "id": "D",
+          "text": "先将患者背回病床，再通知医生查看"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。患者跌倒后诉髋部疼痛、不能站立，可能合并骨折或软组织损伤，应先就地评估意识、疼痛和肢体活动，嘱其不要随意活动，立即通知医生并协助检查，同时如实记录和上报。A、D 项强行搀扶或搬动可能加重损伤；B 项让患者自行试走存在二次伤害风险。",
+      "tags": [
+        "临床护士",
+        "跌倒",
+        "应急处置"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "一位患者因等待检查时间较长，在护士站大声抱怨，情绪激动。护士的下列应对最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "向患者说明检查安排不是护士能决定的，请其自行找检查科室"
+        },
+        {
+          "id": "B",
+          "text": "请患者先回病房等待，不予回应，以免影响其他患者"
+        },
+        {
+          "id": "C",
+          "text": "告诉患者其他人都能等，要求其不要大声说话"
+        },
+        {
+          "id": "D",
+          "text": "先倾听并表达理解，核对检查安排，解释原因和预计等待时间，必要时联系相关科室协调并报告护士长"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。面对患者抱怨，应先倾听、表达理解，再核实检查安排，说明原因和预计时间，必要时帮助协调并向上级报告，既回应患者诉求又维护病区秩序。A 项推诿、B 项不回应、C 项指责患者都会激化矛盾，不能解决实际问题。",
+      "tags": [
+        "临床护士",
+        "护患沟通",
+        "投诉处理"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "患者即将出院，临床护士进行出院指导。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "核对出院带药及用法，用通俗语言讲解用药、饮食、活动、复诊和异常就医时机，并确认患者或家属能复述要点"
+        },
+        {
+          "id": "B",
+          "text": "为节省时间，只给患者发一张出院说明单，不作任何解释"
+        },
+        {
+          "id": "C",
+          "text": "告诉患者出院后症状加重也不必复诊，可自行观察"
+        },
+        {
+          "id": "D",
+          "text": "出院指导属于口头交代，不必在护理记录中体现"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。出院指导应结合患者病情和医嘱，讲解用药、饮食、活动、复诊及异常情况处理，并用复述等方式确认患者和家属掌握，同时做好记录。B 项只发材料不解释难以保证理解；C 项延误就医时机；D 项出院指导落实情况应记录，便于随访和连续性护理。",
+      "tags": [
+        "临床护士",
+        "出院指导",
+        "健康教育"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "患者留置导尿管，护士巡视时发现引流袋内尿液突然减少，患者主诉下腹胀痛。护士首先应（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即拔除导尿管，让患者自行排尿"
+        },
+        {
+          "id": "B",
+          "text": "检查导尿管有无受压、扭曲、脱落，观察膀胱充盈情况，报告医生并协助处理"
+        },
+        {
+          "id": "C",
+          "text": "嘱患者大量饮水，等待尿液自然增多"
+        },
+        {
+          "id": "D",
+          "text": "用力按摩下腹部，促进尿液排出"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。留置导尿管患者尿液突然减少并伴下腹胀痛，应首先检查导尿管是否受压、扭曲、脱出或堵塞，观察膀胱充盈情况，报告医生并协助处理，同时做好记录。A 项自行拔管可能造成损伤；C 项等待会延误处理；D 项用力按摩下腹部可能加重不适或造成损伤，不应作为首选。",
+      "tags": [
+        "临床护士",
+        "留置导尿管",
+        "管路观察"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-03",
+      "topic": "无菌技术、消毒隔离与感染控制",
+      "prompt": "护士为一位患者进行护理操作，预计可能接触到患者的血液、体液。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "按标准预防要求，根据暴露风险选择手套、口罩、护目镜等防护用品，操作后规范处理用物并做好手卫生"
+        },
+        {
+          "id": "B",
+          "text": "只要患者外观看起来健康，就不需要采取任何防护措施"
+        },
+        {
+          "id": "C",
+          "text": "戴手套可以代替手卫生，脱手套后不必再洗手"
+        },
+        {
+          "id": "D",
+          "text": "为方便操作，可将使用过的针头直接放入病室生活垃圾桶"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。标准预防认为所有患者的血液、体液、分泌物、排泄物等均可能含有病原体，护士应根据操作中可能发生的暴露风险选择手套、口罩、护目镜或防护面屏等，操作后正确脱摘防护用品、处理用物并做好手卫生。B 错误：不能以“看起来健康”判断是否具有传染性；C 错误：戴手套不能代替手卫生，脱手套后仍应洗手或手消毒；D 错误：使用过的针头属于损伤性医疗废物，应放入利器盒，不能丢入生活垃圾桶。",
+      "tags": [
+        "标准预防",
+        "感染控制",
+        "职业防护"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-internal-03",
+      "topic": "消化系统疾病护理",
+      "prompt": "患者，男，45岁，有消化性溃疡病史。今晨突然呕出咖啡色液体约 200 mL，并解柏油样便。护士首先应做的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即协助患者取平卧位、头偏向一侧，保持呼吸道通畅，并迅速报告医生"
+        },
+        {
+          "id": "B",
+          "text": "立即给予腹部热水袋热敷"
+        },
+        {
+          "id": "C",
+          "text": "鼓励患者进食温热、粗糙的食物以补充能量"
+        },
+        {
+          "id": "D",
+          "text": "让患者下床活动，观察病情变化"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。患者有溃疡病史，呕咖啡色液体并解柏油样便，提示上消化道出血。护士首先应保持患者呼吸道通畅，取平卧位并头偏向一侧，防止呕血时误吸，同时立即报告医生，监测生命体征、建立静脉通路等抢救准备遵医嘱进行。B 错误：腹部热敷可能扩张血管、加重出血，不宜使用；C 错误：活动性出血期应暂禁食，不能进食温热、粗糙食物，以免加重出血；D 错误：患者应绝对卧床休息，下床活动可能加重出血或引起晕厥。",
+      "tags": [
+        "消化系统",
+        "上消化道出血",
+        "急救护理"
+      ],
+      "source": "原创",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-surgical-03",
+      "topic": "普外科疾病护理",
+      "prompt": "患者，男，25岁，起初感脐周疼痛，数小时后腹痛转移并固定于右下腹，伴恶心、呕吐、发热。护士考虑最可能的疾病是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "急性阑尾炎"
+        },
+        {
+          "id": "B",
+          "text": "急性胃炎"
+        },
+        {
+          "id": "C",
+          "text": "急性胆囊炎"
+        },
+        {
+          "id": "D",
+          "text": "急性胰腺炎"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。转移性右下腹痛是急性阑尾炎的典型表现：疼痛起初多位于上腹部或脐周，数小时后转移并固定于右下腹，常伴恶心、呕吐、发热，查体可有右下腹压痛、反跳痛和肌紧张。B 急性胃炎多表现为上腹部疼痛、恶心呕吐，无转移性右下腹痛；C 急性胆囊炎疼痛多位于右上腹，可向右肩背部放射，常在进食油腻后发作；D 急性胰腺炎多表现为上腹部持续性剧痛，可向腰背部放射，常伴恶心呕吐，均不符合题干特点。",
+      "tags": [
+        "普外科",
+        "急性阑尾炎",
+        "转移性右下腹痛"
+      ],
+      "source": "原创",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-04",
+      "topic": "给药技术基础",
+      "prompt": "护士向患者讲解口服药物的服用时间，下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对胃黏膜刺激性较强的药物宜在空腹时服用"
+        },
+        {
+          "id": "B",
+          "text": "口服药物均可用浓茶送服，以促进吸收"
+        },
+        {
+          "id": "C",
+          "text": "催眠药宜在睡前服用"
+        },
+        {
+          "id": "D",
+          "text": "所有口服药物都应在饭前服用"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。催眠药一般宜在睡前服用，以帮助入睡；具体服用时间仍应遵医嘱并参照药品说明书。A 错误：对胃黏膜刺激性较强的药物一般宜饭后服用，以减少对胃的刺激；B 错误：口服药一般用温开水送服，浓茶中的成分可能与药物结合而影响吸收；D 错误：不同药物的服用时间不同，不能一律饭前服用，应按医嘱和说明书执行。",
+      "tags": [
+        "给药技术",
+        "口服给药",
+        "用药指导"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-internal-04",
+      "topic": "内分泌与代谢疾病护理",
+      "prompt": "糖尿病患者在院外出现心悸、出汗、手抖、乏力，意识清楚。此时最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即让患者注射胰岛素"
+        },
+        {
+          "id": "B",
+          "text": "让患者继续活动，观察症状是否自行缓解"
+        },
+        {
+          "id": "C",
+          "text": "立即让患者口服含糖食物或饮料，并监测血糖、及时联系医护人员"
+        },
+        {
+          "id": "D",
+          "text": "让患者大量饮用白开水后卧床休息"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。心悸、出汗、手抖、乏力是低血糖的常见表现。患者意识清楚时，应立即让其口服含糖食物或含糖饮料（如糖水、果汁等），并尽快监测血糖、联系医护人员进一步处理；症状缓解后仍需查明原因、配合医护人员调整后续方案。A 错误：低血糖时注射胰岛素会进一步降低血糖，十分危险；B 错误：继续活动会增加能量消耗，加重低血糖；D 错误：单纯大量饮水不能升高血糖。若患者意识不清，则不可强行喂食，应保持呼吸道通畅并立即呼叫急救。",
+      "tags": [
+        "内分泌",
+        "糖尿病",
+        "低血糖"
+      ],
+      "source": "原创",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-surgical-04",
+      "topic": "骨科疾病与牵引护理",
+      "prompt": "患者行下肢牵引治疗，主诉患肢疼痛、麻木，护士观察到足趾发绀、皮温下降。首先应考虑（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "牵引针眼感染"
+        },
+        {
+          "id": "B",
+          "text": "低钙血症"
+        },
+        {
+          "id": "C",
+          "text": "血液循环障碍"
+        },
+        {
+          "id": "D",
+          "text": "肌肉萎缩"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。牵引患者出现患肢疼痛、麻木，足趾发绀、皮温下降，提示可能存在牵引带过紧、体位不当、石膏或敷料压迫等导致的血液循环障碍，应立即报告医生，协助检查牵引装置和肢体受压情况，并观察末梢血运、感觉和运动。A 牵引针眼感染主要表现为针眼红肿、渗液、发热等；B 低钙血症多表现为口周或手足麻木、抽搐等；D 肌肉萎缩是长期制动后的慢性改变，均不符合题干表现。",
+      "tags": [
+        "骨科",
+        "牵引护理",
+        "血液循环观察"
+      ],
+      "source": "原创",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-05",
+      "topic": "卧位、搬运与压力性损伤预防",
+      "prompt": "患者，男，72岁，长期卧床。护士交接班时发现其骶尾部有一处皮肤完整、呈指压不变白的红斑，局部有疼痛感。该表现属于压力性损伤的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 期"
+        },
+        {
+          "id": "B",
+          "text": "3 期"
+        },
+        {
+          "id": "C",
+          "text": "4 期"
+        },
+        {
+          "id": "D",
+          "text": "1 期"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。1 期压力性损伤表现为局部皮肤完整，出现指压不变白的红斑，常伴有疼痛、温度或硬度改变，题干描述符合 1 期。A 2 期已有部分皮层缺失，可表现为浅表开放性溃疡或完整/破损的水疱；B 3 期为全层皮肤缺失，可见皮下脂肪；C 4 期为全层皮肤和组织缺失，可累及肌肉、骨骼等。因此 A、B、C 均不符合“皮肤完整、指压不变白红斑”的特点。",
+      "tags": [
+        "压力性损伤",
+        "分期",
+        "皮肤评估"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-internal-05",
+      "topic": "泌尿与神经系统疾病护理",
+      "prompt": "患者，男，28岁，有癫痫病史。在病房突然发作，表现为意识丧失、四肢抽搐、口吐白沫。护士此时最恰当的处理是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即强行按住患者四肢，制止抽搐"
+        },
+        {
+          "id": "B",
+          "text": "立即撬开患者口腔，塞入毛巾或压舌板，防止咬伤舌头"
+        },
+        {
+          "id": "C",
+          "text": "立即喂水并给予口服药物"
+        },
+        {
+          "id": "D",
+          "text": "让患者就地平卧、头偏向一侧，移开周围危险物品，保持呼吸道通畅，并观察记录发作情况"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。癫痫发作时，护士应就地保护患者，使其平卧、头偏向一侧，解开衣领，移开周围危险物品，保持呼吸道通畅，观察发作持续时间、抽搐部位和意识恢复情况，并及时报告医生。A 错误：强行按压肢体可能导致骨折或软组织损伤；B 错误：不可强行撬开口腔塞入物品，以免造成牙齿损伤、异物误吸或施救者受伤；C 错误：发作时意识不清，喂水喂药易导致误吸，不能进行。",
+      "tags": [
+        "神经系统",
+        "癫痫",
+        "发作护理"
+      ],
+      "source": "原创",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-surgical-05",
+      "topic": "泌尿外科护理",
+      "prompt": "护士对泌尿系结石患者进行健康指导，下列正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "尽量少饮水，以减少排尿时的不适"
+        },
+        {
+          "id": "B",
+          "text": "长期卧床休息，避免任何活动"
+        },
+        {
+          "id": "C",
+          "text": "多吃高草酸、高嘌呤食物，促进结石排出"
+        },
+        {
+          "id": "D",
+          "text": "无禁忌证时保证充足饮水，适当运动，按结石成分调整饮食，并定期复查"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。泌尿系结石患者无禁忌证时宜保证充足饮水，增加尿量，有助于冲刷尿路、预防结石形成和复发；适当运动有助于结石排出和体质改善；同时应根据结石成分调整饮食（如草酸钙结石患者限制高草酸食物等），并定期复查。A 错误：饮水过少会浓缩尿液，促进结石形成；B 错误：长期卧床不利于结石排出，适当活动有益；C 错误：高草酸、高嘌呤食物可能促进相应成分结石形成，应限制而非多吃。",
+      "tags": [
+        "泌尿外科",
+        "泌尿系结石",
+        "健康指导"
+      ],
+      "source": "原创",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-06",
+      "topic": "营养、排泄与标本采集",
+      "prompt": "护士指导一位疑似尿路感染的女患者留取清洁中段尿标本做细菌培养。下列指导正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "留取任意时段的前段尿即可，不需要清洁外阴"
+        },
+        {
+          "id": "B",
+          "text": "清洁外阴后留取中段尿于无菌容器中，并及时送检"
+        },
+        {
+          "id": "C",
+          "text": "留取后放置到次日再送检"
+        },
+        {
+          "id": "D",
+          "text": "留取时可将前段尿一并留入无菌容器，以增加标本量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。留取清洁中段尿细菌培养标本时，应先清洁外阴，弃去前段尿，将中段尿留入无菌容器，避免污染，并按要求及时送检，B 正确。A 错误：前段尿易受外阴部细菌污染，不能反映膀胱内尿液情况；C 错误：标本放置过久会导致细菌繁殖或死亡，影响培养结果，应及时送检；D 错误：前段尿易受尿道口和外阴细菌污染，应弃去前段尿后再留取中段尿。",
+      "tags": [
+        "标本采集",
+        "尿标本",
+        "中段尿"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-internal-06",
+      "topic": "血液系统疾病护理与化疗护理",
+      "prompt": "患者因白血病接受化疗，复查血常规提示白细胞明显降低。下列护理措施正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "鼓励患者多去人员密集的公共场所活动"
+        },
+        {
+          "id": "B",
+          "text": "做好保护性隔离，减少探视，注意手卫生，指导患者佩戴口罩"
+        },
+        {
+          "id": "C",
+          "text": "出现发热时自行服用退热药，不必报告医生"
+        },
+        {
+          "id": "D",
+          "text": "多进食生冷食物，以补充维生素"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。化疗后白细胞明显降低，患者免疫力低下，易发生感染。应做好保护性隔离，保持病室清洁通风，减少探视，医护人员和探视者注意手卫生、必要时戴口罩，指导患者戴口罩、避免去人员密集场所，并注意口腔、皮肤、会阴护理及体温监测。A 错误：人员密集场所感染风险高；C 错误：化疗后发热可能提示感染，应及时报告医生，不能自行服用退热药掩盖病情；D 错误：生冷食物可能携带病原体，应选择清洁、熟透、易消化的食物。",
+      "tags": [
+        "血液系统",
+        "化疗护理",
+        "骨髓抑制",
+        "感染预防"
+      ],
+      "source": "原创",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-surgical-06",
+      "topic": "急危重症与急救护理",
+      "prompt": "患者被热水烫伤前臂，局部皮肤红肿、疼痛，并出现水疱。现场处理正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即在创面上涂抹牙膏、酱油等"
+        },
+        {
+          "id": "B",
+          "text": "迅速脱离热源，用清洁流动冷水持续冲洗降温，保护创面、避免弄破水疱，覆盖清洁敷料并尽快就医"
+        },
+        {
+          "id": "C",
+          "text": "立即用冰块直接敷在创面上"
+        },
+        {
+          "id": "D",
+          "text": "立即用针头刺破水疱，再涂抹药膏"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。烫伤后应迅速脱离热源，用清洁流动冷水持续冲洗创面降温，减轻热力对组织的进一步损伤；不要弄破水疱，可用清洁敷料或干净布单覆盖创面，并尽快就医。A 错误：牙膏、酱油等会污染创面、影响医生判断，还可能增加感染风险；C 错误：冰块直接接触创面可造成冻伤并加重组织损伤，不宜使用；D 错误：自行刺破水疱容易引起感染，也不应随意涂药。",
+      "tags": [
+        "急救护理",
+        "烫伤",
+        "现场处理"
+      ],
+      "source": "原创",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "临床护士在病区处理使用后的物品，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用后的针头应徒手回套针帽后丢入黄色医疗废物袋"
+        },
+        {
+          "id": "B",
+          "text": "无菌包打开后，未用完的无菌物品可放回原无菌包内继续使用"
+        },
+        {
+          "id": "C",
+          "text": "使用后的针头、安瓿等损伤性废物应放入专用锐器盒，不得混入生活垃圾"
+        },
+        {
+          "id": "D",
+          "text": "接触患者血液、体液时根据情况采取手套、隔离衣等防护措施，脱去手套后仍应进行手卫生"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。损伤性废物应放入专用锐器盒；接触血液、体液时应根据暴露风险做好防护，脱手套后仍应洗手或手消毒。A 项徒手回套针帽易发生锐器伤，且针头应放入锐器盒而非黄色医疗废物袋；B 项已取出的无菌物品或已打开的无菌包内物品不能放回原包继续使用，应按污染处理。",
+      "tags": [
+        "临床护士",
+        "医疗废物",
+        "职业防护"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "关于临床护理中的标本采集与送检，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "采集前核对患者信息和检验项目，按要求做好空腹、时间等准备，并向患者说明配合方法"
+        },
+        {
+          "id": "B",
+          "text": "采集后按标本性质正确放置和及时送检，需抗凝的标本按规范轻轻混匀"
+        },
+        {
+          "id": "C",
+          "text": "所有血标本均应采集后放入冰箱冷冻保存，待次日集中送检"
+        },
+        {
+          "id": "D",
+          "text": "患者正在输液时，可直接从输液侧肢体抽取血标本，以免再次穿刺"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。标本采集前应核对患者和项目、做好相应准备，采集后按要求保存和及时送检，抗凝标本轻柔混匀。C 项不同标本保存条件不同，不能一律冷冻或延迟送检；D 项从输液侧肢体抽血可能受输液稀释影响结果，应选择合适部位并避免在输液侧采血。",
+      "tags": [
+        "临床护士",
+        "标本采集",
+        "检验配合"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "临床护士值班时发现患者发生给药差错，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即停止该药物的继续给药，评估患者情况，立即报告医生并配合处理"
+        },
+        {
+          "id": "B",
+          "text": "为避免影响科室考核，可先自行观察，确认无不适后再决定是否上报"
+        },
+        {
+          "id": "C",
+          "text": "保留相关药液、安瓿和给药记录等，便于后续核对"
+        },
+        {
+          "id": "D",
+          "text": "如实记录事件经过和处理措施，按规定上报，并参与原因分析与改进"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。发生给药差错后应首先保障患者安全，停止继续给药、评估并报告医生，保留相关物品和记录，如实记录、上报并参与改进。B 项隐瞒不报会延误患者观察和系统改进，不符合不良事件管理要求。",
+      "tags": [
+        "临床护士",
+        "给药差错",
+        "不良事件"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-internal-01",
+      "topic": "呼吸系统疾病护理",
+      "prompt": "关于呼吸系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "支气管哮喘患者应尽量避免接触已知过敏原，保持病室空气清新，避免刺激性气体"
+        },
+        {
+          "id": "B",
+          "text": "肺结核患者咳嗽时应掩住口鼻，痰液按要求消毒处理，病室注意通风"
+        },
+        {
+          "id": "C",
+          "text": "对呼吸困难的患者，均应让其取平卧位休息，并尽量减少一切活动"
+        },
+        {
+          "id": "D",
+          "text": "慢性阻塞性肺疾病患者出现烦躁、嗜睡、呼吸浅慢时，应立即给予高流量、高浓度吸氧"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。支气管哮喘常由过敏原或刺激物诱发，避免接触过敏原和刺激性气体有助于减少发作，A 正确；肺结核经呼吸道传播，咳嗽时掩住口鼻、规范处理痰液并保持病室通风，可减少传播，B 正确。C 错误：呼吸困难患者一般取半坐卧位或端坐位，以利于膈肌下降和肺扩张，平卧位反而可能加重呼吸困难；D 错误：慢性阻塞性肺疾病患者出现烦躁、嗜睡、呼吸浅慢，可能提示二氧化碳潴留和肺性脑病，应立即报告医生并配合处理，不宜自行给予高流量、高浓度吸氧，以免加重呼吸抑制。",
+      "tags": [
+        "呼吸系统",
+        "支气管哮喘",
+        "肺结核",
+        "氧疗安全"
+      ],
+      "source": "原创",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-02",
+      "topic": "生命体征与健康评估",
+      "prompt": "关于生命体征测量与健康评估，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "患者刚进食过热饮品时，不宜立即测量口腔温度，应间隔一段时间后再测"
+        },
+        {
+          "id": "B",
+          "text": "患者刚做完剧烈运动，护士应立即测量脉搏，以节省时间"
+        },
+        {
+          "id": "C",
+          "text": "测量血压时，袖带应与心脏处于同一水平，松紧以能插入一指为宜"
+        },
+        {
+          "id": "D",
+          "text": "测量呼吸时，可保持诊脉姿势，不特意告知患者，避免其有意改变呼吸频率"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。进食冷热饮、吸烟等会影响口腔温度，应间隔约 30 分钟后再测，A 正确；测血压时肱动脉应与心脏同高，袖带松紧以能插入一指为宜，C 正确；测呼吸时保持诊脉姿势、不特意告知患者，可避免其因紧张或有意识地控制呼吸而影响结果，D 正确。B 错误：剧烈运动后应让患者安静休息约 20～30 分钟再测脉搏，否则脉搏和心率会偏快，不能反映安静状态下的真实数值。",
+      "tags": [
+        "生命体征",
+        "体温测量",
+        "血压测量",
+        "呼吸测量"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-surgical-02",
+      "topic": "外科感染与损伤护理",
+      "prompt": "关于外科感染与损伤护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "局部感染患者可抬高患肢、适当休息，观察局部红、肿、热、痛的范围及有无发热等全身表现"
+        },
+        {
+          "id": "B",
+          "text": "伤口出现脓性分泌物、红肿加重、发热时，可自行挤压排脓并继续观察"
+        },
+        {
+          "id": "C",
+          "text": "破伤风患者的病室应保持安静、避光，护理操作尽量集中，减少声光刺激"
+        },
+        {
+          "id": "D",
+          "text": "护理开放性损伤患者时，应执行标准预防，规范处理污染敷料和锐器，做好手卫生"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。局部感染时抬高患肢、适当休息有助于减轻肿胀和疼痛，观察红肿热痛范围及全身表现可判断病情变化，A 正确；破伤风患者对声光刺激敏感，安静、避光、集中操作可减少抽搐诱发，C 正确；接触开放性伤口和污染敷料时应执行标准预防，正确使用防护用品、规范处理医疗废物并做好手卫生，D 正确。B 错误：伤口化脓、红肿加重伴发热提示感染加重，不能自行挤压排脓，以免感染扩散或引起菌血症，应及时报告医生处理。",
+      "tags": [
+        "外科感染",
+        "损伤护理",
+        "标准预防",
+        "感染观察"
+      ],
+      "source": "原创",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-internal-03",
+      "topic": "消化系统疾病护理",
+      "prompt": "关于消化系统疾病护理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上消化道出血患者应鼓励进食热烫、粗糙的食物，以促进恢复"
+        },
+        {
+          "id": "B",
+          "text": "消化性溃疡患者应规律进食、少量多餐，避免辛辣刺激、过冷过热食物及烟酒、浓茶、咖啡"
+        },
+        {
+          "id": "C",
+          "text": "肝硬化患者应避免进食粗糙、坚硬、带刺的食物，以防食管胃底静脉曲张破裂出血"
+        },
+        {
+          "id": "D",
+          "text": "肝硬化伴大量腹水的患者应取平卧位休息，并尽量减少测量体重和腹围"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。消化性溃疡患者应养成规律进食、少量多餐的习惯，避免辛辣刺激、过冷过热、浓茶咖啡、烟酒等，以减少胃酸刺激和黏膜损伤，B 正确；肝硬化患者存在食管胃底静脉曲张，粗糙、坚硬、带刺食物可能划破曲张静脉引起大出血，C 正确。A 错误：上消化道出血活动期应暂禁食，恢复饮食后也应从温凉、清淡流质逐步过渡，不能进食热烫、粗糙食物；D 错误：大量腹水患者宜取半卧位以减轻呼吸困难，同时应每日测量体重和腹围，评估腹水消长。",
+      "tags": [
+        "消化系统",
+        "消化性溃疡",
+        "肝硬化",
+        "饮食护理"
+      ],
+      "source": "原创",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-04",
+      "topic": "给药技术基础",
+      "prompt": "关于给药核对、用药观察与过敏史询问，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为节省时间，可将不同患者的药物放在同一个药杯内一起发放"
+        },
+        {
+          "id": "B",
+          "text": "发药前应核对患者身份，至少使用两种身份标识，如姓名和住院号"
+        },
+        {
+          "id": "C",
+          "text": "给药后应观察药物疗效和不良反应，出现异常及时报告并记录"
+        },
+        {
+          "id": "D",
+          "text": "对易发生过敏反应的药物，给药前应询问过敏史，并按医嘱做好相应准备"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。发药前使用姓名、住院号或腕带等至少两种身份标识核对，可避免给错患者，B 正确；给药后应观察疗效和不良反应，发现异常及时报告并记录，C 正确；对易致敏药物，给药前应详细询问过敏史，并按医嘱做好相应准备和观察，D 正确。A 错误：不同患者的药物必须分开摆放、分别核对和发放，混放容易导致给药错误和交叉污染。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "用药观察"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "患者夜间病情变化，值班护士忙于处置，直到次日晨交班时才补写夜间护理记录。请回答：\n（1）这种做法存在什么问题？\n（2）护理记录书写应遵循哪些要求？（至少写出两点）\n（3）交接班应重点做好哪些工作？（至少写出两点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 问题：护理记录未在病情变化和处理后及时书写，事后凭回忆补记容易造成记录不完整、不准确，不能真实反映病情变化和处置经过，也不利于连续观察和交接。\n(2) 记录要求：① 及时记录，病情变化、抢救和特殊处理时应随时记录，不能提前书写或事后凭回忆随意补写；因抢救等特殊情况未能及时记录的，应按规范在抢救结束后及时据实补记并注明；② 客观、真实、准确、完整、简明，使用规范医学术语，避免主观臆断；③ 记录护理措施及效果，签全名并注明时间；④ 书写错误按规范更正，不得涂改、覆盖或使用涂改液。\n(3) 交接班：① 重点交接危重、新入、手术、病情变化、特殊治疗和待办事项；② 采用口头交班与书面记录相结合，重点患者进行床旁交接；③ 交接双方核对患者情况和记录，确认无误并签名，发现遗漏及时核实补全。\n评分要点：第(1)问指出记录不及时、事后补记影响真实完整，得 2 分；第(2)问答出至少两点，每点 2 分，共 4 分；第(3)问答出至少两点，每点 2 分，共 4 分。各点意思相近即可，合计 10 分。",
+      "explanation": "本题考查护理文书书写规范与交接班制度的落实。护理记录的价值在于及时、真实地反映病情变化和护理过程，事后凭回忆补写容易失真，即使因抢救需要补记，也应按规范及时、据实并注明；交接班则是保证护理连续、防范遗漏的关键环节。常见错误是把护理记录当作“事后总结”，或认为口头交班即可、不重视书面核对与签名。",
+      "tags": [
+        "临床护士",
+        "护理记录",
+        "交接班",
+        "护理质量"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "某患者 24 小时内静脉输液 1500 mL、饮水 800 mL、进食流质 300 mL；尿量 1400 mL、引流液 250 mL、呕吐物 100 mL，其余不显性失水不计入。请计算并回答：\n（1）该患者 24 小时总入量是多少毫升？\n（2）按题干所列项目，24 小时显性出量是多少毫升？\n（3）总入量与显性出量的差值是多少？护士应如何理解和记录这一结果？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 总入量＝1500＋800＋300＝2600（mL）。\n(2) 显性出量＝尿量＋引流液＋呕吐物＝1400＋250＋100＝1750（mL）。\n(3) 差值＝2600－1750＝850（mL），即总入量比显性出量多 850 mL。护士应准确记录出入量，结合患者病情观察有无水肿、气促、体重增加等表现，并将结果报告医生评估；同时注意题干未计入不显性失水，不能仅凭显性出量判断整体液体平衡。\n评分要点：第(1)问列式正确、结果 2600 mL，得 3 分；第(2)问列式正确、结果 1750 mL，得 3 分；第(3)问差值 850 mL 得 2 分，能说明记录观察要点或不能忽略不显性失水得 2 分，共 4 分。结果须带单位，计算过程完整；意思相近即可，合计 10 分。",
+      "explanation": "本题考查临床护士出入液量的计算与记录分析。计算时先按项目分别求和：入量为输液、饮水、流质之和，显性出量为尿量、引流液、呕吐物之和，再求差值。关键在于理解仅凭总入量与显性出量的差值不能判断整体液体平衡，还要考虑不显性失水，并结合症状体征报告医生。常见错误是漏算项目、单位丢失，或把差值直接当作正平衡而忽略不显性失水。",
+      "tags": [
+        "临床护士",
+        "出入液量",
+        "护理记录",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-nurse-clinical-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-nurse-clinical",
+      "topic": "岗位专项",
+      "prompt": "某病区近一个月发生 3 起住院患者跌倒事件，护士长组织护理质量改进。请回答：\n（1）可从哪些方面分析跌倒原因？（至少写出三点）\n（2）可采取哪些预防和改进措施？（至少写出四点）\n（3）可用哪些指标评价改进效果？（至少写出三点）",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 原因分析：① 患者因素，如高龄、行动不便、视力下降、认知障碍、服用影响平衡的药物、怕麻烦不愿求助等；② 护士因素，如跌倒风险评估不及时或未动态复评、巡视不到位、宣教不落实、交接班遗漏；③ 环境与设施因素，如地面湿滑、照明不足、通道障碍、床栏或呼叫器使用不便、鞋袜不合适；④ 管理与流程因素，如评估制度、陪护管理、不良事件上报和分析机制不健全。\n(2) 改进措施：① 入院时完成跌倒风险评估，并在病情变化、用药调整、转科后及时复评，高危患者床头标识并重点交接；② 保持病室地面干燥、通道畅通、夜间照明良好，床栏、呼叫器、常用物品置于可及处；③ 对患者和家属进行防跌倒宣教，指导穿防滑鞋、起床时先坐起片刻再下床，必要时使用助行器并有专人陪护；④ 加强巡视，尤其在夜间、如厕和起床时，及时回应呼叫；⑤ 规范约束具、轮椅和平车使用，落实交接班和不良事件上报，定期分析整改。\n(3) 评价指标：跌倒发生率、跌倒风险评估落实率和及时复评率、高危患者标识和交接落实率、患者及家属防跌倒知识知晓率、环境隐患整改率、跌倒上报及时率等。\n评分要点：第(1)问答出至少三点，每点 1 分，共 3 分；第(2)问答出至少四点，每点 1 分，共 4 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，原因、措施和指标应相互对应，合计 10 分。",
+      "explanation": "本题考查临床护士参与护理质量改进的思路。跌倒事件应从患者、护士、环境设施和管理流程多维度查找原因，再针对原因制定可操作的预防措施，并用发生率和过程指标评价效果，形成“评估—预防—监测—改进”的闭环。常见错误是只归因于患者“不小心”，措施停留在口头提醒，或没有可衡量的评价指标。",
+      "tags": [
+        "临床护士",
+        "跌倒预防",
+        "质量改进",
+        "患者安全"
+      ],
+      "source": "原创",
+      "jobId": "job-nurse-clinical"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-internal-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-internal-01",
+      "topic": "呼吸系统疾病护理",
+      "prompt": "患者，男，58岁，确诊肺结核，痰涂片阳性，目前有咳嗽、低热、乏力、食欲下降。请回答：\n（1）肺结核主要通过什么途径传播？护士应采取哪些呼吸道隔离措施？\n（2）患者咳嗽、咳痰时应注意什么？痰液应如何处理？\n（3）在休息、营养和用药方面应给予哪些健康指导？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）肺结核主要通过呼吸道飞沫（飞沫核）传播，患者咳嗽、打喷嚏、大声说话时可将结核分枝杆菌排至空气中。隔离措施：①将患者安置在通风良好的单人间，条件不允许时做好床位隔离和通风；②进入病室时按规范佩戴医用防护口罩，必要时穿隔离衣、戴手套；③减少探视，限制无关人员进入，患者外出检查时佩戴口罩；④病室定时通风，物表、地面按规范清洁消毒；⑤做好手卫生，患者使用过的物品按规范处理。\n（2）咳嗽礼仪与痰液处理：咳嗽、打喷嚏时用纸巾或肘部掩住口鼻，不随地吐痰；痰液应吐入带盖的专用容器或纸巾中，按医嘱和医院规定进行消毒处理，纸巾丢入医疗废物容器；操作后做好手卫生；观察痰的量、颜色、性状，记录并及时送检。\n（3）健康指导：①休息与活动：急性期或症状明显时以休息为主，保证充足睡眠，病情好转后逐渐增加活动，避免劳累；②营养：给予高热量、高蛋白、高维生素、易消化的食物，少量多餐，保证水分摄入，改善营养状况；③用药：遵医嘱规律、全程、按时服药，不可自行停药、减量或漏服；观察药物不良反应，如出现胃肠道不适、肝功能异常、视力改变、关节痛等及时报告；④定期复查痰液、胸部影像等，按医嘱随访；⑤遵守咳嗽礼仪，保持居室通风，不随地吐痰，保护家人和他人；⑥保持乐观情绪，戒烟限酒。\n评分要点：第（1）问答出呼吸道传播及 3 点隔离措施得 2 分；第（2）问答出咳嗽礼仪、痰液带盖容器或消毒处理、及时送检得 2 分；第（3）问答出休息、营养、规律全程用药中的 2 点得 2 分，意思相近即可。",
+      "explanation": "本题考查肺结核的传播途径、呼吸道隔离和健康指导。肺结核经呼吸道飞沫传播，因此管理传染源、切断传播途径和保护易感人群是护理重点：病室通风、规范佩戴口罩、减少探视、做好咳嗽礼仪和痰液消毒。患者常有低热、乏力、食欲下降等消耗表现，应保证休息和营养；抗结核治疗强调规律、全程、按时，护士要重点做好用药依从性教育和不良反应观察。常见错误是认为肺结核只需接触隔离、痰液可随意吐入马桶或垃圾桶、症状好转就自行停药。",
+      "tags": [
+        "呼吸系统",
+        "肺结核",
+        "呼吸道隔离",
+        "健康指导"
+      ],
+      "source": "原创",
+      "courseId": "nurse-internal",
+      "courseTitle": "内科护理",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-basic-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-basic-04",
+      "topic": "给药技术基础",
+      "prompt": "护士为一位新入院患者执行口服给药，并准备进行用药指导。请回答：\n（1）安全给药应遵循哪些基本原则？\n（2）发药前发现医嘱字迹不清、剂量或用法有疑问时，护士应如何处理？\n（3）发药时患者提出“这个药我以前吃了过敏”，护士应如何处理？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）安全给药原则：①按医嘱给药，不擅自更改药物、剂量、用法或停药；②严格执行查对制度，做到操作前、操作中、操作后查，核对床号、姓名、药名、浓度、剂量、用法和时间；③核对患者身份，至少使用两种身份标识（如姓名和住院号或腕带），并检查药品质量、有效期、包装是否完整、有无变质；④安全、正确地给药，掌握给药途径和方法，口服药指导患者用温开水送服，缓释片、肠溶片等一般应整片吞服，不可随意掰开或研碎；⑤给药后密切观察疗效和不良反应，发现异常及时报告并记录；⑥做好用药解释与健康教育，尊重患者知情权，保护隐私。\n（2）发现医嘱字迹不清或有疑问时，护士不得凭猜测执行，应暂停给药，及时向开具医嘱的医生核实，必要时与药师沟通，确认无误后再执行，并做好记录。\n（3）患者提出既往过敏史时，应立即暂停给药，再次核对医嘱和患者过敏史，报告医生和药师，由医生评估是否调整医嘱；在病历、腕带等处做好过敏标识和交接，并对患者进行宣教，不可自行换药或让患者“先试试”。\n评分要点：第（1）问答出 4 点原则，每点 1 分，共 4 分，意思相近即可；第（2）问答出暂停、核实、确认后执行得 1 分；第（3）问答出暂停给药、核对过敏史、报告医生并标识记录得 1 分。",
+      "explanation": "本题考查安全给药原则、疑问医嘱和过敏史的处理。给药安全的关键是按医嘱、严查对、核对身份、检查药品、正确给药和观察反应；对字迹不清或有疑问的医嘱，绝不能凭猜测执行，而应暂停并核实；患者主动提出过敏史时，应视为重要安全信息，立即暂停给药并报告，不应抱有侥幸心理让其“试服”。常见错误是只核对床号、凭记忆给药、发现疑问仍先执行以及忽视患者既往过敏史。",
+      "tags": [
+        "给药技术",
+        "用药安全",
+        "查对制度",
+        "过敏史"
+      ],
+      "source": "原创",
+      "courseId": "nurse-basic",
+      "courseTitle": "基础护理技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-nurse-surgical-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-nurse-surgical-06",
+      "topic": "急危重症与急救护理",
+      "prompt": "患者，男，40岁，工作时从高处坠落，意识清楚，右小腿开放性伤口出血较多，局部畸形，可见骨折端外露。请回答：\n（1）现场急救应遵循哪些原则？\n（2）针对出血、伤口和骨折，现场应如何处理？\n（3）搬运和转运途中应注意什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）现场急救原则：①先确认现场环境安全，做好自身防护，迅速呼叫急救电话；②评估伤员意识、呼吸、脉搏和出血情况，优先处理危及生命的问题；③先救命后治伤，先重后轻，先急后缓；④操作迅速、准确、轻柔，尽量减少搬动和二次损伤；⑤注意保暖，保护隐私，给予心理安慰。\n（2）出血、伤口和骨折处理：①出血：立即用清洁敷料或干净布料直接压迫伤口止血，必要时加压包扎；不要随意用泥土、香灰等敷伤口；如出血不止或为喷射状出血，应持续加压并尽快送医，必要时按急救规范使用止血带并记录时间；②伤口：伤口表面可见异物可轻轻清除，外露的骨折端不可回纳伤口内，不要随意探查伤口；用无菌或清洁敷料覆盖、包扎；③骨折：就地固定，可用夹板或硬物固定患肢，固定范围应超过骨折上下关节，固定前用软物衬垫，动作轻柔，不随意复位畸形；④尽早送医进行清创、止血、固定等进一步处理。\n（3）搬运和转运：①搬运前先固定骨折和脊柱，疑似脊柱损伤时保持头、颈、躯干和下肢在同一轴线上，使用硬板担架，避免扭曲、弯折；②搬运时动作协调、平稳，避免拖拽和颠簸；③转运途中保持呼吸道通畅，观察意识、呼吸、脉搏、血压、面色、伤口敷料有无渗血、患肢末梢循环；④注意保暖，配合急救人员做好进一步处理；⑤做好记录和交接，及时向接诊医院说明受伤经过和现场处理情况。\n评分要点：第（1）问答出环境安全、呼叫急救、先救命后治伤中的 3 点得 2 分；第（2）问答出直接压迫止血、覆盖伤口、就地固定、外露骨折端不回纳中的 3 点得 2 分；第（3）问答出脊柱轴线固定、硬板担架、转运观察中的 2 点得 2 分。",
+      "explanation": "本题考查高处坠落伤员的现场急救。现场急救首先要确保环境和自身安全，迅速呼救，按先救命后治伤、先重后轻的顺序处理。开放性伤口出血首选直接压迫止血，外露骨折端不能回纳，骨折应就地固定、不随意复位。高处坠落要警惕脊柱损伤，搬运时应保持轴线稳定、使用硬板担架。转运途中要持续观察生命体征、出血和末梢循环，做好保暖和交接。常见错误是只关注伤口而忽视环境和脊柱保护、强行复位畸形、用泥土香灰敷伤口以及搬运时扭曲身体。",
+      "tags": [
+        "急救护理",
+        "创伤",
+        "止血包扎",
+        "搬运"
+      ],
+      "source": "原创",
+      "courseId": "nurse-surgical",
+      "courseTitle": "外科护理",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-nurse-clinical-07",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-nurse-clinical-08",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-nurse-clinical-09",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-nurse-clinical-10",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-nurse-clinical-11",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-nurse-clinical-12",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-nurse-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-nurse-internal-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-nurse-surgical-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-nurse-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-nurse-internal-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-nurse-surgical-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-nurse-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-nurse-internal-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-nurse-surgical-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-nurse-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-nurse-internal-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-nurse-surgical-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-nurse-clinical-16",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-nurse-clinical-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-nurse-clinical-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-nurse-internal-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-nurse-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-nurse-surgical-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-nurse-internal-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-nurse-basic-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-nurse-clinical-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 问题：护理记录未在病情变化和处理后及时书写，事后凭回忆补记容易造成记录不完整、不准确，不能真实反映病情变化和处置经过，也不利于连续观察和交接。\n(2) 记录要求：① 及时记录，病情变化、抢救和特殊处理时应随时记录，不能提前书写或事后凭回忆随意补写；因抢救等特殊情况未能及时记录的，应按规范在抢救结束后及时据实补记并注明；② 客观、真实、准确、完整、简明，使用规范医学术语，避免主观臆断；③ 记录护理措施及效果，签全名并注明时间；④ 书写错误按规范更正，不得涂改、覆盖或使用涂改液。\n(3) 交接班：① 重点交接危重、新入、手术、病情变化、特殊治疗和待办事项；② 采用口头交班与书面记录相结合，重点患者进行床旁交接；③ 交接双方核对患者情况和记录，确认无误并签名，发现遗漏及时核实补全。\n评分要点：第(1)问指出记录不及时、事后补记影响真实完整，得 2 分；第(2)问答出至少两点，每点 2 分，共 4 分；第(3)问答出至少两点，每点 2 分，共 4 分。各点意思相近即可，合计 10 分。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-nurse-clinical-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 总入量＝1500＋800＋300＝2600（mL）。\n(2) 显性出量＝尿量＋引流液＋呕吐物＝1400＋250＋100＝1750（mL）。\n(3) 差值＝2600－1750＝850（mL），即总入量比显性出量多 850 mL。护士应准确记录出入量，结合患者病情观察有无水肿、气促、体重增加等表现，并将结果报告医生评估；同时注意题干未计入不显性失水，不能仅凭显性出量判断整体液体平衡。\n评分要点：第(1)问列式正确、结果 2600 mL，得 3 分；第(2)问列式正确、结果 1750 mL，得 3 分；第(3)问差值 850 mL 得 2 分，能说明记录观察要点或不能忽略不显性失水得 2 分，共 4 分。结果须带单位，计算过程完整；意思相近即可，合计 10 分。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-nurse-clinical-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 原因分析：① 患者因素，如高龄、行动不便、视力下降、认知障碍、服用影响平衡的药物、怕麻烦不愿求助等；② 护士因素，如跌倒风险评估不及时或未动态复评、巡视不到位、宣教不落实、交接班遗漏；③ 环境与设施因素，如地面湿滑、照明不足、通道障碍、床栏或呼叫器使用不便、鞋袜不合适；④ 管理与流程因素，如评估制度、陪护管理、不良事件上报和分析机制不健全。\n(2) 改进措施：① 入院时完成跌倒风险评估，并在病情变化、用药调整、转科后及时复评，高危患者床头标识并重点交接；② 保持病室地面干燥、通道畅通、夜间照明良好，床栏、呼叫器、常用物品置于可及处；③ 对患者和家属进行防跌倒宣教，指导穿防滑鞋、起床时先坐起片刻再下床，必要时使用助行器并有专人陪护；④ 加强巡视，尤其在夜间、如厕和起床时，及时回应呼叫；⑤ 规范约束具、轮椅和平车使用，落实交接班和不良事件上报，定期分析整改。\n(3) 评价指标：跌倒发生率、跌倒风险评估落实率和及时复评率、高危患者标识和交接落实率、患者及家属防跌倒知识知晓率、环境隐患整改率、跌倒上报及时率等。\n评分要点：第(1)问答出至少三点，每点 1 分，共 3 分；第(2)问答出至少四点，每点 1 分，共 4 分；第(3)问答出至少三点，每点 1 分，共 3 分。各点意思相近即可，原因、措施和指标应相互对应，合计 10 分。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-nurse-internal-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）肺结核主要通过呼吸道飞沫（飞沫核）传播，患者咳嗽、打喷嚏、大声说话时可将结核分枝杆菌排至空气中。隔离措施：①将患者安置在通风良好的单人间，条件不允许时做好床位隔离和通风；②进入病室时按规范佩戴医用防护口罩，必要时穿隔离衣、戴手套；③减少探视，限制无关人员进入，患者外出检查时佩戴口罩；④病室定时通风，物表、地面按规范清洁消毒；⑤做好手卫生，患者使用过的物品按规范处理。\n（2）咳嗽礼仪与痰液处理：咳嗽、打喷嚏时用纸巾或肘部掩住口鼻，不随地吐痰；痰液应吐入带盖的专用容器或纸巾中，按医嘱和医院规定进行消毒处理，纸巾丢入医疗废物容器；操作后做好手卫生；观察痰的量、颜色、性状，记录并及时送检。\n（3）健康指导：①休息与活动：急性期或症状明显时以休息为主，保证充足睡眠，病情好转后逐渐增加活动，避免劳累；②营养：给予高热量、高蛋白、高维生素、易消化的食物，少量多餐，保证水分摄入，改善营养状况；③用药：遵医嘱规律、全程、按时服药，不可自行停药、减量或漏服；观察药物不良反应，如出现胃肠道不适、肝功能异常、视力改变、关节痛等及时报告；④定期复查痰液、胸部影像等，按医嘱随访；⑤遵守咳嗽礼仪，保持居室通风，不随地吐痰，保护家人和他人；⑥保持乐观情绪，戒烟限酒。\n评分要点：第（1）问答出呼吸道传播及 3 点隔离措施得 2 分；第（2）问答出咳嗽礼仪、痰液带盖容器或消毒处理、及时送检得 2 分；第（3）问答出休息、营养、规律全程用药中的 2 点得 2 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-nurse-basic-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）安全给药原则：①按医嘱给药，不擅自更改药物、剂量、用法或停药；②严格执行查对制度，做到操作前、操作中、操作后查，核对床号、姓名、药名、浓度、剂量、用法和时间；③核对患者身份，至少使用两种身份标识（如姓名和住院号或腕带），并检查药品质量、有效期、包装是否完整、有无变质；④安全、正确地给药，掌握给药途径和方法，口服药指导患者用温开水送服，缓释片、肠溶片等一般应整片吞服，不可随意掰开或研碎；⑤给药后密切观察疗效和不良反应，发现异常及时报告并记录；⑥做好用药解释与健康教育，尊重患者知情权，保护隐私。\n（2）发现医嘱字迹不清或有疑问时，护士不得凭猜测执行，应暂停给药，及时向开具医嘱的医生核实，必要时与药师沟通，确认无误后再执行，并做好记录。\n（3）患者提出既往过敏史时，应立即暂停给药，再次核对医嘱和患者过敏史，报告医生和药师，由医生评估是否调整医嘱；在病历、腕带等处做好过敏标识和交接，并对患者进行宣教，不可自行换药或让患者“先试试”。\n评分要点：第（1）问答出 4 点原则，每点 1 分，共 4 分，意思相近即可；第（2）问答出暂停、核实、确认后执行得 1 分；第（3）问答出暂停给药、核对过敏史、报告医生并标识记录得 1 分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-nurse-surgical-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）现场急救原则：①先确认现场环境安全，做好自身防护，迅速呼叫急救电话；②评估伤员意识、呼吸、脉搏和出血情况，优先处理危及生命的问题；③先救命后治伤，先重后轻，先急后缓；④操作迅速、准确、轻柔，尽量减少搬动和二次损伤；⑤注意保暖，保护隐私，给予心理安慰。\n（2）出血、伤口和骨折处理：①出血：立即用清洁敷料或干净布料直接压迫伤口止血，必要时加压包扎；不要随意用泥土、香灰等敷伤口；如出血不止或为喷射状出血，应持续加压并尽快送医，必要时按急救规范使用止血带并记录时间；②伤口：伤口表面可见异物可轻轻清除，外露的骨折端不可回纳伤口内，不要随意探查伤口；用无菌或清洁敷料覆盖、包扎；③骨折：就地固定，可用夹板或硬物固定患肢，固定范围应超过骨折上下关节，固定前用软物衬垫，动作轻柔，不随意复位畸形；④尽早送医进行清创、止血、固定等进一步处理。\n（3）搬运和转运：①搬运前先固定骨折和脊柱，疑似脊柱损伤时保持头、颈、躯干和下肢在同一轴线上，使用硬板担架，避免扭曲、弯折；②搬运时动作协调、平稳，避免拖拽和颠簸；③转运途中保持呼吸道通畅，观察意识、呼吸、脉搏、血压、面色、伤口敷料有无渗血、患肢末梢循环；④注意保暖，配合急救人员做好进一步处理；⑤做好记录和交接，及时向接诊医院说明受伤经过和现场处理情况。\n评分要点：第（1）问答出环境安全、呼叫急救、先救命后治伤中的 3 点得 2 分；第（2）问答出直接压迫止血、覆盖伤口、就地固定、外露骨折端不回纳中的 3 点得 2 分；第（3）问答出脊柱轴线固定、硬板担架、转运观察中的 2 点得 2 分。"
+    }
+  ]
+}

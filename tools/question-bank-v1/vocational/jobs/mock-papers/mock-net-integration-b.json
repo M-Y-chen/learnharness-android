@@ -1,0 +1,2066 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-net-integration-b",
+  "title": "系统集成工程师岗位笔试模拟卷（B卷）",
+  "jobId": "job-net-integration",
+  "jobTitle": "系统集成工程师",
+  "familyId": "fam-network",
+  "familyTitle": "网络与安全",
+  "directionId": "net",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-01-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n2，3，5，8，12，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。相邻两项之差依次为 1、2、3、4，构成连续自然数数列，所以下一项与 12 的差应为 5，括号处为 12 + 5 = 17。B 项 16 相当于只加了 4；C 项 18 相当于加了 6；D 项 15 相当于加了 3，均不符合差值规律。",
+      "tags": [
+        "数字推理",
+        "差数列",
+        "二级差"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-01-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-01",
+      "topic": "数字推理与数列规律",
+      "prompt": "观察下列数列的规律，括号处应填入的数是（　）。\n4，3，5，6，6，9，（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。该数列为间隔组合数列：奇数项 4、5、6、（7）依次加 1，偶数项 3、6、9 依次加 3。括号处是第 7 项，属于奇数项，因此为 6 + 1 = 7。D 项 12 是按偶数项规律继续加 3 得到的，位置不对；A 项 6、C 项 8 均不符合奇数项每次加 1 的规律。",
+      "tags": [
+        "数字推理",
+        "间隔组合",
+        "奇偶项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 1
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-02-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "工作丰富化是指通过增加工作任务本身的挑战性、自主性和完整性，使员工在工作中获得更多的成长与成就感。根据上述定义，下列属于工作丰富化的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "给员工增加同类型的重复性任务，以增加其工作量"
+        },
+        {
+          "id": "B",
+          "text": "提高员工的基本工资，以改善其待遇"
+        },
+        {
+          "id": "C",
+          "text": "允许一名客服专员独立负责从问题受理、方案制定到跟踪回访的全过程，并授权其在权限内自行决定处理方式"
+        },
+        {
+          "id": "D",
+          "text": "在员工工位旁安装监控设备，记录其每日工作时长"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 项中客服专员独立负责“受理—方案—回访”的完整过程，工作具有完整性和自主性，并承担更多责任，符合工作丰富化的定义。A 项只是增加同类型重复任务的数量，属于工作扩大化，没有增加挑战性和自主性；B 项是薪酬调整，D 项是监督控制，都没有丰富工作内容本身。",
+      "tags": [
+        "定义判断",
+        "工作丰富化",
+        "关键要件"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-02-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-02",
+      "topic": "定义判断",
+      "prompt": "确认偏误是指人们倾向于寻找、解释和记忆那些支持自己已有观点的信息，而忽视或贬低与之相悖的信息。根据上述定义，下列属于确认偏误的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "小赵购买手机前主动比较了多个品牌的参数和用户评价，最终选择了性价比最高的一款"
+        },
+        {
+          "id": "B",
+          "text": "小王在讨论中改变了自己的看法，因为他发现同事提供的数据更完整"
+        },
+        {
+          "id": "C",
+          "text": "小刘对新菜品的做法不太确定，于是先少量试做，请同事品尝后再决定是否推广"
+        },
+        {
+          "id": "D",
+          "text": "小陈认定某供应商质量可靠，此后只收集该供应商按时交货的记录，对延迟交货的情况则认为是偶发事件、不予重视"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。D 项中，小陈已有“该供应商质量可靠”的观点，只收集支持这一观点的按时交货记录，而把相反证据解释为偶发并忽视，符合确认偏误的定义。A 项是主动比较不同信息后作选择，B 项是依据更完整的数据改变看法，C 项是通过小范围试做收集反馈作判断，都不符合“只找支持自己观点的信息、忽视相悖信息”的特征。",
+      "tags": [
+        "定义判断",
+        "确认偏误",
+        "对比选项"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 2
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "下列选项中，与“果断∶优柔寡断”的逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "勤奋∶废寝忘食"
+        },
+        {
+          "id": "B",
+          "text": "勇敢∶胆小如鼠"
+        },
+        {
+          "id": "C",
+          "text": "聪明∶足智多谋"
+        },
+        {
+          "id": "D",
+          "text": "大方∶慷慨解囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。“果断”与“优柔寡断”是反义关系，且前者为褒义、后者为贬义。“勇敢”与“胆小如鼠”也是反义关系，且前者褒义、后者贬义，关系最相似。A 项“废寝忘食”形容专心努力，与“勤奋”是近义关系；C 项“足智多谋”形容善于谋划，与“聪明”是近义关系；D 项“慷慨解囊”指大方地拿出钱财帮助别人，与“大方”是近义关系。",
+      "tags": [
+        "类比推理",
+        "反义关系",
+        "感情色彩"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-03",
+      "topic": "类比推理",
+      "prompt": "演员∶剧本∶角色\n下列选项中，与上述三词逻辑关系最相似的一项是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "厨师∶菜谱∶菜肴"
+        },
+        {
+          "id": "B",
+          "text": "学生∶课本∶考试"
+        },
+        {
+          "id": "C",
+          "text": "司机∶道路∶车辆"
+        },
+        {
+          "id": "D",
+          "text": "画家∶画布∶颜料"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。演员依据剧本塑造角色，剧本是演员工作的依据，角色是其呈现的成果。厨师依据菜谱制作菜肴，菜谱是依据、菜肴是成果，关系一致。B 项学生依据课本学习以应对考试，考试是检验方式而非其依据课本呈现的成果，关系不够贴切；C 项司机在道路上驾驶车辆，道路是场所、车辆是工具，不是“依据—成果”关系；D 项画家在画布上使用颜料，画布和颜料是材料与工具，不是依据和成果。",
+      "tags": [
+        "类比推理",
+        "三词类比",
+        "依据与成果"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 3
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "已知“如果下雨，那么地面会湿”。现在观察到地面没有湿，由此可以推出（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "一定下雨了"
+        },
+        {
+          "id": "B",
+          "text": "地面一定会湿"
+        },
+        {
+          "id": "C",
+          "text": "无法判断是否下雨"
+        },
+        {
+          "id": "D",
+          "text": "没有下雨"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。“如果下雨，那么地面会湿”可表示为“下雨 → 地面湿”，其逆否命题为“地面不湿 → 没有下雨”，二者等价。现在地面没有湿，即否定了后件，可以推出否定前件，即没有下雨。A 项与结论相反；B 项与已知“地面没有湿”矛盾；C 项错误，由否后可以推出否前，并非无法判断。",
+      "tags": [
+        "必然性推理",
+        "假言命题",
+        "逆否命题"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-04",
+      "topic": "逻辑判断：必然性推理",
+      "prompt": "某公司规定：只有通过安全培训，才能进入车间操作设备。以下哪项如果为真，最能说明有人违反了该规定？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "小张通过了安全培训，但没有进入车间操作设备"
+        },
+        {
+          "id": "B",
+          "text": "小李没有通过安全培训，也没有进入车间操作设备"
+        },
+        {
+          "id": "C",
+          "text": "小王没有通过安全培训，却进入车间操作设备"
+        },
+        {
+          "id": "D",
+          "text": "小赵通过了安全培训，并进入车间操作设备"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。“只有通过安全培训，才能进入车间操作设备”表示“进入车间操作设备 → 通过安全培训”，即通过安全培训是进入车间操作设备的必要条件。违反该规定的情形是“进入车间操作设备但没有通过安全培训”，C 项正好符合。A 项通过培训但未操作，不违反规定；B 项既未培训也未操作，不违反；D 项既通过培训又操作，符合规定。",
+      "tags": [
+        "必然性推理",
+        "必要条件",
+        "违反规定"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 4
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "某楼层共有 48 个信息点，采购时按每点 50 m 备料（已含端接长度），另加 10% 的损耗余量。至少应准备多少米双绞线？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "2160 m"
+        },
+        {
+          "id": "B",
+          "text": "2400 m"
+        },
+        {
+          "id": "C",
+          "text": "2640 m"
+        },
+        {
+          "id": "D",
+          "text": "2904 m"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。计算：48×50＝2400 m，加 10% 余量后为 2400×1.1＝2640 m。A 按每点 45 m 且未加余量，基数不对；B 未计入 10% 的损耗余量；D 在加过余量后又重复乘 1.1，多算了一次余量。",
+      "tags": [
+        "系统集成工程师",
+        "线缆用量",
+        "工程计算"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "某机柜内一台电源分配单元（PDU）额定功率为 5000 W，按不超过额定功率 80% 的安全负载率使用；单台服务器满载功耗为 800 W。该 PDU 最多可接入多少台服务器？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 台"
+        },
+        {
+          "id": "B",
+          "text": "6 台"
+        },
+        {
+          "id": "C",
+          "text": "7 台"
+        },
+        {
+          "id": "D",
+          "text": "5 台"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。安全负载上限＝5000×80%＝4000 W；4000÷800＝5 台，即最多 5 台。A 的 4 台偏保守，未用足安全余量；B 的 6 台需 4800 W，超过 4000 W 的安全上限；C 的 7 台需 5600 W，超过 PDU 额定功率，绝对不允许。",
+      "tags": [
+        "系统集成工程师",
+        "机柜供电",
+        "负载计算"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "某项目需部署 4 块 8 TB 硬盘组成 RAID 5，用于存放业务数据。该阵列的可用存储容量约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 TB"
+        },
+        {
+          "id": "B",
+          "text": "32 TB"
+        },
+        {
+          "id": "C",
+          "text": "16 TB"
+        },
+        {
+          "id": "D",
+          "text": "8 TB"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。RAID 5 的有效容量为（磁盘数－1）×单盘容量＝(4－1)×8＝24 TB，其中 1 块盘的容量用于存放校验信息。B 的 32 TB 是未计校验的裸容量；C 的 16 TB 相当于 RAID 10 的可用容量，不是 RAID 5；D 的 8 TB 只相当于单盘容量。",
+      "tags": [
+        "系统集成工程师",
+        "存储容量",
+        "RAID"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "集成实施中，新上架的一台服务器配置 IP 地址 192.168.20.10/24、网关 192.168.20.1，同网段其他服务器访问正常，但这台服务器无法访问其他网段。工程师首先应检查的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "服务器硬盘是否有坏道"
+        },
+        {
+          "id": "B",
+          "text": "服务器 IP、掩码、网关配置以及所连交换机端口的 VLAN 划分是否与规划一致，并测试到网关的连通性"
+        },
+        {
+          "id": "C",
+          "text": "是否需要重装操作系统"
+        },
+        {
+          "id": "D",
+          "text": "是否应把服务器地址直接改成公网地址"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。同网段其他服务器正常，说明网关和上层网络基本可用；故障可能在新服务器的地址、掩码、网关配置或接入端口 VLAN 不匹配，应先核对配置并测试到网关的连通性。A 硬盘故障通常影响系统启动和读写，不会只表现为跨网段不通；C 重装系统成本高且未定位；D 改公网地址解决不了 VLAN 或网关配置问题，还破坏地址规划。",
+      "tags": [
+        "系统集成工程师",
+        "联调排障",
+        "IP 配置"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "某项目验收前需验证核心网络设备的双链路冗余能力。下列测试方案最符合规范的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在工作日业务高峰时段直接拔掉主链路，观察用户是否报障"
+        },
+        {
+          "id": "B",
+          "text": "只查看设备和链路的指示灯，不做实际切换"
+        },
+        {
+          "id": "C",
+          "text": "在批准的测试窗口内按方案断开主链路，验证流量切换、业务恢复时间与回切情况，记录结果后恢复原状"
+        },
+        {
+          "id": "D",
+          "text": "同时切断主用和备用链路，观察网络是否完全中断"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。冗余测试要在受控窗口按方案实施，验证故障切换、业务恢复时间和回切是否正常，并记录结果、恢复现场，既证明可靠性又控制业务影响。A 在高峰无预案拔链，可能造成大范围中断；B 只看指示灯无法证明切换与业务恢复；D 同时切断主备链路会人为造成整体中断，不属于验证冗余的合理方案。",
+      "tags": [
+        "系统集成工程师",
+        "冗余测试",
+        "验收测试"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "设备到货验收时，系统集成工程师发现一台交换机外包装破损、机箱有变形。下列处置最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先上架使用，有问题以后再说"
+        },
+        {
+          "id": "B",
+          "text": "自行拆机维修后再安装"
+        },
+        {
+          "id": "C",
+          "text": "拍照后直接丢弃，当作未到货处理"
+        },
+        {
+          "id": "D",
+          "text": "暂停上架，拍照记录并通知采购和供应商按流程更换或索赔，在到货异常台账中登记"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。到货验收发现外观和包装异常，应保留证据，暂停安装，及时通知采购与供应商按合同流程处理，并登记异常台账，避免责任不清和带病设备入网。A 带病上架可能导致运行中断和保修争议；B 自行拆修可能破坏保修条件，也不符合供应商责任流程；C 直接丢弃会掩盖事实并造成资产损失。",
+      "tags": [
+        "系统集成工程师",
+        "到货异常",
+        "设备验收"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-03",
+      "topic": "数据链路层与以太网",
+      "prompt": "某早期共享式以太网使用集线器连接多台主机，主机采用 CSMA/CD 机制发送数据。下列关于其发送过程的描述中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机发送前先监听信道，信道空闲时开始发送；发送过程中继续检测冲突，检测到冲突后停止发送并等待随机时间后重试"
+        },
+        {
+          "id": "B",
+          "text": "主机随时可以发送，即使信道上已有其他主机在发送，也不会产生冲突"
+        },
+        {
+          "id": "C",
+          "text": "主机检测到冲突后立即停止发送，并在固定时间后重试，不需要随机退避"
+        },
+        {
+          "id": "D",
+          "text": "CSMA/CD 依靠交换机端口隔离冲突域，因此集线器网络中不会发生冲突"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。共享式以太网中所有主机处于同一个冲突域，CSMA/CD 的工作过程可概括为“先听后发、边发边听、冲突停发、随机重发”：发送前监听信道，空闲时发送；发送期间检测冲突，一旦检测到冲突就停止发送、发出阻塞信号，并等待随机长度的退避时间后重试，A 正确。B 错误：共享信道上同时发送会产生冲突；C 错误：冲突后需要随机退避而不是固定时间重试，固定时间容易让多台主机再次同时发送；D 错误：集线器不隔离冲突域，交换机端口才隔离冲突域，且集线器网络中仍会发生冲突。",
+      "tags": [
+        "CSMA/CD",
+        "以太网",
+        "冲突域"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-03",
+      "topic": "静态路由与默认路由",
+      "prompt": "路由器收到目的地址为 10.1.2.3 的 IP 分组，其路由表中存在以下可达且优先级相同的匹配项：10.0.0.0/8、10.1.0.0/16、10.1.2.0/24 和默认路由 0.0.0.0/0。路由器应选择（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "10.1.2.0/24，因为它是匹配该目的地址的最长前缀路由"
+        },
+        {
+          "id": "B",
+          "text": "10.1.0.0/16，因为它是第一个匹配的汇总路由"
+        },
+        {
+          "id": "C",
+          "text": "10.0.0.0/8，因为它的地址范围最大、优先级最高"
+        },
+        {
+          "id": "D",
+          "text": "0.0.0.0/0，因为默认路由可以匹配所有目的地址，优先级最高"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。10.1.2.3 同时落在 10.0.0.0/8、10.1.0.0/16、10.1.2.0/24 和默认路由 0.0.0.0/0 的范围内。路由器采用最长前缀匹配原则，在都匹配的路由中选择前缀最长的一条，即 10.1.2.0/24，A 正确。B、C 的前缀分别只有 16 位和 8 位，不如 /24 具体；D 错误：默认路由虽然能匹配所有目的地址，但前缀长度为 0，只在没有更具体匹配路由时才使用，优先级并不高于明细路由。",
+      "tags": [
+        "最长前缀匹配",
+        "路由查找",
+        "默认路由"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-03",
+      "topic": "加密、数字签名与证书基础",
+      "prompt": "某公司员工向审批系统提交电子报销单，系统使用员工的私钥对报销单摘要进行签名，接收方使用该员工的公钥验证签名。该机制主要能够保证（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "报销单内容未被篡改，并且可以确认签名来自该员工，员工不能否认"
+        },
+        {
+          "id": "B",
+          "text": "报销单内容被加密，除该员工外任何人都无法查看"
+        },
+        {
+          "id": "C",
+          "text": "报销单在网络中传输的速度更快"
+        },
+        {
+          "id": "D",
+          "text": "员工的私钥会被自动备份，不会丢失"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。数字签名通常先对消息计算摘要，再用签名者的私钥对摘要进行签名处理；接收方用签名者的公钥验证签名。若验证通过，说明消息内容与签名时一致、未被篡改，并且签名只能用对应私钥生成，因此可实现身份认证和不可否认性，A 正确。B 错误：数字签名主要解决完整性、身份认证和不可否认性，不提供加密保护，任何人都可能看到报销单内容；C 错误：签名与验签需要额外计算，不会使传输更快；D 错误：签名机制不负责自动备份私钥，私钥需要员工或系统自行妥善保管。",
+      "tags": [
+        "数字签名",
+        "私钥",
+        "公钥",
+        "不可否认性"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某企业要把 192.168.10.0/24 划分成 4 个大小相等的子网，每个子网可用的主机地址数量相同。划分后每个子网的子网掩码和可用主机地址数分别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "255.255.255.128，126"
+        },
+        {
+          "id": "B",
+          "text": "255.255.255.192，64"
+        },
+        {
+          "id": "C",
+          "text": "255.255.255.192，62"
+        },
+        {
+          "id": "D",
+          "text": "255.255.255.240，14"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。把 /24 划分成 4 个等长子网，需要从主机号中借 2 位作为子网号，前缀变为 /26，对应子网掩码 255.255.255.192。每个子网共有 2 的 6 次方即 64 个地址，扣除网络地址和广播地址后，可用主机地址为 62 个。A 的 /25 只能划分出 2 个子网；B 把 64 个地址全部当成可用主机地址，没有扣除网络地址和广播地址；D 的 /28 每个子网只有 14 个可用地址，不符合划分 4 个等长子网的要求。",
+      "tags": [
+        "子网划分",
+        "子网掩码",
+        "IPv4"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-04",
+      "topic": "动态路由基础（RIP/OSPF）",
+      "prompt": "RIP 使用距离矢量算法，为防止路由环路采用了多种机制。下列关于 RIP 的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "RIP 允许的最大跳数为 16，超过 16 跳的网络仍可通过"
+        },
+        {
+          "id": "B",
+          "text": "RIP 是链路状态协议，每台路由器都会向全网泛洪链路状态信息"
+        },
+        {
+          "id": "C",
+          "text": "RIP 通过水平分割、毒性逆转和触发更新等机制减少路由环路的影响，最大有效跳数为 15，16 跳视为不可达"
+        },
+        {
+          "id": "D",
+          "text": "OSPF 以跳数作为唯一度量值，因此总是选择经过路由器数量最少的路径"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。RIP 是距离矢量协议，通过水平分割、毒性逆转、触发更新以及最大跳数限制等机制减少路由环路的影响；最大有效跳数为 15，16 跳视为不可达，C 正确。A 错误：RIP 最大有效跳数是 15，达到 16 跳即视为不可达，不存在“超过 16 跳仍可通过”；B 错误：RIP 是距离矢量协议，向相邻路由器通告路由信息，不是泛洪链路状态信息的链路状态协议；D 错误：OSPF 是链路状态协议，常用基于带宽计算的链路开销作为度量值，不以跳数作为唯一度量值。",
+      "tags": [
+        "RIP",
+        "路由环路",
+        "距离矢量"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-04",
+      "topic": "Web常见攻击与防护",
+      "prompt": "某网站登录接口把用户输入的用户名和密码直接拼接成 SQL 语句，攻击者输入特殊构造的内容后绕过了登录验证。该漏洞及防护措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "跨站脚本攻击，应对输出进行 HTML 转义"
+        },
+        {
+          "id": "B",
+          "text": "跨站请求伪造，应增加随机令牌"
+        },
+        {
+          "id": "C",
+          "text": "SQL 注入，应使用参数化查询（预编译语句）并对输入进行校验"
+        },
+        {
+          "id": "D",
+          "text": "文件上传漏洞，应限制上传文件的类型和大小"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。登录接口把用户输入直接拼接进 SQL 语句，攻击者可以构造特殊输入改变原语句的逻辑，从而绕过验证，这属于 SQL 注入。防护的核心是使用参数化查询或预编译语句，使用户输入作为数据处理而不是当作 SQL 代码执行，同时配合输入校验、最小权限数据库账号等措施，C 正确。A 跨站脚本攻击针对浏览器端脚本执行；B 跨站请求伪造是借用用户已登录的身份发起非预期请求；D 文件上传漏洞与上传功能相关，均不符合本题“拼接 SQL 语句绕过登录”的描述。",
+      "tags": [
+        "SQL 注入",
+        "参数化查询",
+        "Web 防护"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-05",
+      "topic": "传输层TCP与UDP",
+      "prompt": "TCP 建立连接采用三次握手。某次连接中，客户端选择的初始序号为 1000，服务端选择的初始序号为 5000，客户端发送的第一个 SYN 报文不携带数据。服务端回复的 SYN+ACK 报文中，确认号字段的值是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "5000"
+        },
+        {
+          "id": "B",
+          "text": "5001"
+        },
+        {
+          "id": "C",
+          "text": "1000"
+        },
+        {
+          "id": "D",
+          "text": "1001"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。SYN 报文虽然不携带数据，但要占用一个序号。客户端初始序号为 1000，服务端收到后应确认序号 1000 加 1，即确认号为 1001，表示已收到客户端的 SYN 并期待下一个字节序号为 1001。A 5000 是服务端自己的初始序号；B 5001 是客户端收到服务端 SYN+ACK 后应回复的确认号，不是服务端此时给出的确认号；C 1000 没有把 SYN 占用的一个序号计算在内。",
+      "tags": [
+        "TCP",
+        "三次握手",
+        "序号"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-05",
+      "topic": "访问控制列表ACL",
+      "prompt": "某接口入方向应用了一条 ACL，规则按顺序为：①拒绝源地址 192.168.1.10；②允许源地址 192.168.1.0/24；③允许所有源地址。主机 192.168.1.10 发出的报文到达该接口时，处理结果是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "允许，因为该地址属于 192.168.1.0/24，会命中第②条规则"
+        },
+        {
+          "id": "B",
+          "text": "拒绝，因为 ACL 默认拒绝所有流量，前三条规则不生效"
+        },
+        {
+          "id": "C",
+          "text": "允许，因为最后一条规则允许所有源地址"
+        },
+        {
+          "id": "D",
+          "text": "拒绝，因为 ACL 按顺序自上而下匹配，该地址先命中第①条拒绝规则"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。ACL 规则按配置顺序自上而下逐条匹配，报文一旦命中某条规则就按该规则处理，不再继续向下匹配。192.168.1.10 先命中第①条拒绝规则，因此被拒绝，D 正确。A 错误：虽然该地址属于 192.168.1.0/24，但第②条在第①条之后，不会被执行；B 错误：ACL 末尾通常有隐式拒绝所有流量，但本题中报文已经明确命中第①条，不是因为默认拒绝而被拒绝；C 错误：第③条位于第①条之后，报文不会继续匹配到它。",
+      "tags": [
+        "ACL",
+        "规则顺序",
+        "匹配"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-05",
+      "topic": "无线与终端安全",
+      "prompt": "某员工在咖啡厅连接免费无线网络后登录公司邮箱，随后怀疑账号被窃听。下列关于该风险与防护的说法中，最合理的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主要风险是手机电池耗电加快，关闭蓝牙即可解决"
+        },
+        {
+          "id": "B",
+          "text": "主要风险是无线信号弱，靠近热点即可解决"
+        },
+        {
+          "id": "C",
+          "text": "公共无线网络只会影响上网速度，不会影响账号安全，无需处理"
+        },
+        {
+          "id": "D",
+          "text": "公共无线网络可能被伪造热点或遭到窃听，应避免直接处理敏感业务，必要时使用可信 VPN 并启用多因素认证"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。公共无线网络环境中，攻击者可能搭建名称相似的伪造热点，或对无线流量进行窃听，员工登录邮箱等敏感操作可能泄露账号口令或会话信息；应尽量避免在公共网络处理敏感业务，必须使用时通过可信 VPN 加密传输，并为账号启用多因素认证，D 正确。A、B 把问题归为电池或信号，与账号被窃听的风险无关；C 错误：公共无线网络的风险不仅是速度，还包括窃听、会话劫持和伪造热点等账号安全风险。",
+      "tags": [
+        "公共无线网络",
+        "中间人攻击",
+        "VPN",
+        "多因素认证"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-06",
+      "topic": "应用层协议与常见网络服务",
+      "prompt": "某新接入办公网的主机设置为自动获取 IP 地址，开机后通过 DHCP 获取配置。下列关于该过程的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主机启动后首先以单播方式发送 DHCP Discover 报文，因为此时它已经知道 DHCP 服务器的地址"
+        },
+        {
+          "id": "B",
+          "text": "若主机与 DHCP 服务器不在同一网段，可由 DHCP 中继代理转发 DHCP 报文"
+        },
+        {
+          "id": "C",
+          "text": "DHCP 服务器只分配 IP 地址，不提供子网掩码和默认网关等参数"
+        },
+        {
+          "id": "D",
+          "text": "主机获得 IP 地址后该地址永久归其使用，不再需要续租"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。当主机与 DHCP 服务器位于不同网段时，可在网关或三层设备上配置 DHCP 中继，将 DHCP 报文转发给服务器，B 正确。A 错误：主机刚启动时没有 IP 地址，也不知道 DHCP 服务器地址，DHCP Discover 以广播方式发送；C 错误：DHCP 除 IP 地址外，还可以分配子网掩码、默认网关、DNS 服务器地址等参数；D 错误：DHCP 分配的地址通常有租约期限，客户端需要在租期到期前续租，并非永久占有。",
+      "tags": [
+        "DHCP",
+        "中继",
+        "租约"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-06",
+      "topic": "NAT与网络互联配置",
+      "prompt": "某企业内网使用 192.168.1.0/24，出口路由器启用源 NAT，让内网主机访问互联网。下列关于该场景的说法中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "互联网上的主机可以直接主动访问内网 192.168.1.10 上的 Web 服务，不需要额外配置"
+        },
+        {
+          "id": "B",
+          "text": "内网主机访问互联网时，出口设备会把源 IP 地址（以及端口）转换为公网地址，并在返回流量到达时转换回来"
+        },
+        {
+          "id": "C",
+          "text": "启用源 NAT 后，内网主机发往互联网的报文源 IP 地址仍然是 192.168.1.10"
+        },
+        {
+          "id": "D",
+          "text": "静态 NAT 只能实现多对多的动态地址转换，不能为内网服务器固定映射公网地址"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。启用源 NAT（常见为 NAPT）后，内网主机访问互联网时，出口设备把报文的源 IP 地址（以及源端口）转换为公网地址和端口，并记录转换表项；互联网主机的返回流量到达时，再根据表项把目的地址和端口转换回内网主机的地址和端口，B 正确。A 错误：私有地址不能直接在互联网上路由，外部主机主动访问内网服务需要配置目的 NAT（端口映射或静态映射）等，不能默认直接访问；C 错误：转换后发往互联网的报文源 IP 地址已变为公网地址，而不是 192.168.1.10；D 错误：静态 NAT 通常是一对一的固定映射，正适合为内网服务器发布固定的公网地址，多对多动态转换属于动态 NAT 或 NAPT 的范畴。",
+      "tags": [
+        "源 NAT",
+        "NAPT",
+        "地址转换"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-06",
+      "topic": "安全运维、日志与应急响应",
+      "prompt": "某次安全事件调查中，管理员发现服务器、防火墙和终端日志的时间不一致，给攻击路径还原带来困难。为改善该问题，最合适的措施是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "关闭部分设备的日志功能，以减少时间差异"
+        },
+        {
+          "id": "B",
+          "text": "为网络设备、服务器和终端配置统一的时钟源，使日志时间保持一致"
+        },
+        {
+          "id": "C",
+          "text": "只保留一台设备的日志，其他设备不再记录"
+        },
+        {
+          "id": "D",
+          "text": "改为人工记录关键操作时间，不再使用系统日志"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。日志时间不一致会影响事件关联分析，应让网络设备、服务器和终端使用统一的时钟源（如配置网络时间同步），使各设备日志的时间基准一致，便于按时间顺序还原攻击过程，B 正确。A 错误：关闭日志会损失审计和溯源信息，不能解决时间不一致问题；C 错误：只保留一台设备的日志无法形成完整的证据链；D 错误：人工记录效率低、易出错且难以覆盖大量设备，不能用它替代系统日志的时间同步。",
+      "tags": [
+        "日志",
+        "时间同步",
+        "溯源"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "系统集成项目竣工交付时，通常应提交的资料有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "仅提供设备采购发票即可"
+        },
+        {
+          "id": "B",
+          "text": "施工人员的个人聊天记录和私人笔记"
+        },
+        {
+          "id": "C",
+          "text": "竣工图、综合布线测试报告和关键设备配置基线"
+        },
+        {
+          "id": "D",
+          "text": "设备清单与序列号、验收报告以及操作维护手册或资料移交记录"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。竣工交付应提供能支撑运维和验收的资料：竣工图、测试报告、配置基线，以及设备清单、验收报告和操作维护资料。A 发票属于财务凭证，不能替代技术交付资料；B 个人聊天记录和私人笔记既不正式，也可能涉及隐私，不应作为交付物。",
+      "tags": [
+        "系统集成工程师",
+        "竣工交付",
+        "资料移交"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "系统集成项目实施过程中需要与客户、装修和强电施工等多方协作，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "施工前参加或组织协调会，明确施工界面、时间窗口、停送电安排和安全责任"
+        },
+        {
+          "id": "B",
+          "text": "隐蔽工程封闭前邀请客户或监理确认，并留存影像和验收记录"
+        },
+        {
+          "id": "C",
+          "text": "未经许可可自行改动强电配电和消防设施，以方便布线"
+        },
+        {
+          "id": "D",
+          "text": "在客户现场无需佩戴安全防护用品，按个人习惯作业即可"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。多方交叉施工必须提前明确界面、窗口和安全责任，隐蔽工程要经确认并留痕。C 擅自改动强电配电和消防设施涉及用电与消防安全，必须由具备资质的人员按审批实施，集成人员不得擅自操作；D 不佩戴防护用品违反现场安全要求。",
+      "tags": [
+        "系统集成工程师",
+        "多方协作",
+        "安全责任"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "系统集成项目现场实施与验收中，符合安全与合规要求的做法有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "进场前完成安全交底与必要培训，遵守机房和施工现场管理制度"
+        },
+        {
+          "id": "B",
+          "text": "为调试方便，可将客户业务数据复制到个人设备带离现场"
+        },
+        {
+          "id": "C",
+          "text": "涉及客户数据和系统的调试按最小权限操作，离场前清理临时账号与调试文件"
+        },
+        {
+          "id": "D",
+          "text": "对实施中的变更保留记录，验收前完成配置备份与风险交底"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。现场实施要遵守安全制度，接触客户数据和系统时坚持最小权限、及时清理临时账号和文件，变更留痕并做好备份与风险交底。B 将客户业务数据复制到个人设备带离现场，存在数据泄露风险，也不符合客户数据管理要求。",
+      "tags": [
+        "系统集成工程师",
+        "现场安全",
+        "数据合规"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-01",
+      "topic": "交换机基础与VLAN",
+      "prompt": "关于交换机基础与 VLAN，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "VLAN 可以在逻辑上把一台物理交换机划分成多个广播域，减少广播帧的影响范围"
+        },
+        {
+          "id": "B",
+          "text": "Access 端口通常只属于一个 VLAN，用于连接终端主机，收发该 VLAN 的帧一般不带 VLAN 标签"
+        },
+        {
+          "id": "C",
+          "text": "在同一台二层交换机上，属于不同 VLAN 的主机默认可以直接通信"
+        },
+        {
+          "id": "D",
+          "text": "VLAN 是三层技术，划分后交换机会自动为各 VLAN 分配 IP 地址并实现 VLAN 间路由"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。VLAN 在二层把物理网络逻辑划分为多个广播域，使广播帧只在同一 VLAN 内泛洪，A 正确；Access 端口用于连接终端主机，通常只属于一个 VLAN，收发帧一般不带 VLAN 标签，B 正确。C 错误：同一台交换机上不同 VLAN 的主机二层隔离，默认不能直接通信，需要三层设备转发；D 错误：VLAN 是二层技术，不会自动为各 VLAN 分配 IP 地址；VLAN 间通信需要额外配置路由器或三层交换机。",
+      "tags": [
+        "VLAN",
+        "Access 端口",
+        "广播域",
+        "三层转发"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-02",
+      "topic": "物理层与传输介质",
+      "prompt": "关于物理层与传输介质，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "物理层负责在传输介质上透明地传输比特流，并对接口的机械、电气、功能和规程特性作出规定"
+        },
+        {
+          "id": "B",
+          "text": "提高数据传输速率后，信号在介质中的衰减和外界噪声干扰就会完全消失"
+        },
+        {
+          "id": "C",
+          "text": "光纤不受电磁干扰影响、传输损耗低，适合作为楼宇之间的主干传输介质"
+        },
+        {
+          "id": "D",
+          "text": "无线信号在传播过程中可能受到墙体遮挡和多径效应影响，部署前应进行覆盖测试"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。物理层为数据传输提供物理连接，规定接口的机械、电气、功能和规程特性，并透明地传输比特流，A 正确；光纤以光信号传输，不受电磁干扰且损耗低，适合长距离主干，C 正确；无线信号易受墙体遮挡、反射和多径效应影响，部署无线网络前应做现场覆盖勘测，D 正确。B 错误：提高速率不能消除介质衰减和噪声，速率越高对信道质量的要求往往越高。",
+      "tags": [
+        "物理层",
+        "传输介质",
+        "光纤",
+        "无线信号"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-02",
+      "topic": "防火墙与访问控制",
+      "prompt": "关于防火墙与访问控制，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "防火墙安全策略通常遵循“默认拒绝、按需放行”的原则，以减少不必要的暴露面"
+        },
+        {
+          "id": "B",
+          "text": "互联网访问 DMZ 中 Web 服务时，为方便排错，应放行所有端口并关闭日志记录"
+        },
+        {
+          "id": "C",
+          "text": "防火墙规则应明确源地址、目的地址、协议、端口、动作和生效方向等要素，规则应尽量具体"
+        },
+        {
+          "id": "D",
+          "text": "防火墙可以按安全区域实施访问控制，但不能替代终端补丁、强口令等措施，需要多层防护"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。默认拒绝、按需放行能减少开放的服务和端口，降低攻击面，A 正确；防火墙规则应明确源、目的、协议、端口、动作和方向等要素，尽量具体，C 正确；防火墙只是边界防护手段，终端补丁、强口令、最小权限和备份等措施同样必要，D 正确。B 错误：为方便排错而放行所有端口并关闭日志会显著扩大攻击面，还会使攻击行为无法追溯；应对 Web 服务只开放必要端口，并保留日志记录。",
+      "tags": [
+        "防火墙",
+        "默认拒绝",
+        "安全策略",
+        "多层防护"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-03",
+      "topic": "静态路由与默认路由",
+      "prompt": "关于静态路由与默认路由，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "默认路由的子网掩码是 255.255.255.255，只能匹配一个主机地址"
+        },
+        {
+          "id": "B",
+          "text": "静态路由由管理员手工配置，当网络拓扑发生变化时可能需要手工调整"
+        },
+        {
+          "id": "C",
+          "text": "当路由表中存在多条可匹配目的地址的路由时，路由器通常选择前缀最长的那一条"
+        },
+        {
+          "id": "D",
+          "text": "默认路由能够匹配任意目的地址，因此路由器会优先选择默认路由，而不是更具体的明细路由"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。静态路由由管理员根据网络规划手工配置，拓扑变化后若未及时调整，可能导致转发路径错误或流量中断，B 正确；路由查找采用最长前缀匹配，匹配目的地址的多条路由中前缀最长者优先，C 正确。A 错误：默认路由的目的网络和掩码都是 0.0.0.0（即 0.0.0.0/0），掩码 255.255.255.255 对应的是主机路由；D 错误：默认路由前缀长度为 0，是最不具体的路由，只有没有更具体的匹配路由时才会被选中，不会优先于明细路由。",
+      "tags": [
+        "静态路由",
+        "默认路由",
+        "最长前缀匹配"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "关于 IPv4 地址与子网划分，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "子网掩码 255.255.255.192 对应的网络前缀长度是 /25"
+        },
+        {
+          "id": "B",
+          "text": "192.168.1.0/26 子网的可用主机地址范围是 192.168.1.1～192.168.1.62"
+        },
+        {
+          "id": "C",
+          "text": "把 10.0.0.0/24 划分为 4 个等长的 /26 子网后，每个子网有 62 个可用主机地址"
+        },
+        {
+          "id": "D",
+          "text": "主机判断目的主机是否与本机在同一网段时，可把目的 IP 地址与本机子网掩码按位与，再与本机网络地址比较"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。255.255.255.192 的二进制中有 26 个连续的 1，对应 /26，因此 A 错误。192.168.1.0/26 的地址块大小为 64，网络地址为 192.168.1.0，广播地址为 192.168.1.63，可用主机地址为 192.168.1.1～192.168.1.62，B 正确；10.0.0.0/24 划分成 4 个 /26 子网后，每个子网 64 个地址、扣除网络地址和广播地址后可用 62 个，C 正确；主机把目的 IP 地址与自己的子网掩码按位与，再与本机网络地址比较，结果相同说明目的主机在同一网段，D 正确。",
+      "tags": [
+        "IPv4",
+        "子网划分",
+        "子网掩码",
+        "网络地址"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "某集成项目竣工验收时，客户发现部分信息点标签不清晰、测试记录缺少若干项，要求整改后再签收。作为系统集成工程师，请回答：\n(1) 回应客户并确认问题时，至少应做到哪三点；\n(2) 整改与复测安排至少应包括哪三点；\n(3) 与客户约定验收标准和签收条件时，至少应明确哪两点；\n(4) 为避免后续项目出现同类问题，至少应总结哪两点改进。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 回应确认：先致谢并认可客户提出的问题，不推诿；与客户逐项核对问题信息点的位置、标签和测试记录缺项，形成书面问题清单；明确整改责任人和完成时限，并说明整改期间的使用注意事项。\n(2) 整改复测：补齐或更换标签，做到与竣工图、端口台账一致；按规范重新测试缺项链路并留存记录；对整改后的信息点进行复核，必要时邀请客户或监理见证；整改完成后提交复测结果并约定复查时间。\n(3) 验收标准与签收：对照合同、方案和规范明确验收项目、测试指标与资料清单；约定问题全部闭环、资料齐全并经双方确认后签收，明确遗留问题的处理期限。\n(4) 改进：将标签规范与测试记录完整性纳入施工过程检查清单和自检环节，隐蔽工程和测试记录随施工同步完成；加强施工人员培训和交底，交付前组织内部预验收与资料预审。\n评分要点：第(1)问每答出一点得 1 分，共 3 分；第(2)问每答出一点得 1 分，共 3 分；第(3)问每答出一点得 1 分，共 2 分；第(4)问每答出一点得 1 分，共 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查集成工程师在验收争议中的服务沟通与整改闭环能力。面对客户异议，应先确认问题、书面清单化，再安排整改复测，用明确的验收标准和签收条件收口，并从过程检查与预验收角度改进。常见错误是辩解“不影响使用”、口头承诺而不留清单，或只整改不更新竣工资料。",
+      "tags": [
+        "系统集成工程师",
+        "交付验收",
+        "服务沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "某项目综合布线共 120 个信息点，每点水平缆线平均长度约 40 m。采购时按每点 45 m 计算，并另加 10% 的损耗余量；线缆按 305 m/箱包装。请回答：\n(1) 按上述条件共需准备多少米线缆？\n(2) 按 305 m/箱包装，至少需采购多少箱（不足一箱按一箱计）？\n(3) 若施工中每点实际长度按 48 m 计算（同样加 10% 损耗余量、按 305 m/箱包装），至少需采购多少箱？\n(4) 若改用 500 m/箱的包装，按第(1)问的用量，至少需采购多少箱？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 120×45＝5400 m；加 10% 损耗余量后为 5400×1.1＝5940 m。\n(2) 5940÷305≈19.48，不足一箱按一箱计，至少需 20 箱。\n(3) 120×48＝5760 m；加 10% 余量后为 5760×1.1＝6336 m；6336÷305≈20.77，至少需 21 箱。\n(4) 5940÷500＝11.88，至少需 12 箱。\n评分要点：第(1)问算出 5940 m 得 2 分；第(2)问算出 20 箱得 3 分；第(3)问算出 21 箱（含 6336 m 的计算过程）得 3 分；第(4)问算出 12 箱得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查集成工程师在布线工程中的材料用量与包装箱数核算。要点是先按单点长度乘点数、再加损耗余量，最后按包装规格向上取整；余量只在长度上计算一次，取整时不能四舍五入。常见错误是忘记加 10% 余量、对箱数向下取整，或把 10% 余量在已经加过的基数上重复计算。",
+      "tags": [
+        "系统集成工程师",
+        "材料核算",
+        "工程计算"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-net-integration-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-net-integration",
+      "topic": "岗位专项",
+      "prompt": "某集成项目交付后出现以下问题：布线标签脱落、配置文档与实际不符、客户培训不足、验收资料签字不全。请回答：\n(1) 分析上述问题至少三点可能原因；\n(2) 针对上述问题，提出至少三点整改与补救措施；\n(3) 为在后续项目中避免同类问题，至少提出四点质量检查或交付清单要求。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 原因：过程质量控制不到位，标识与测试未随施工同步完成；变更管理缺失，现场调整配置后未更新文档；交付计划中没有把培训和验收资料纳入关键节点；人员责任不清、缺少内部预验收与检查清单。\n(2) 整改补救：重新核对并补贴标签，确保与竣工图、端口台账一致；对照现场逐项核对配置并更新配置文档与竣工资料；补充客户培训并留存培训记录与答疑；补签验收资料，说明补签原因并完善归档。\n(3) 质量与交付清单：开工前明确标签规范、文档模板和验收资料清单；实施中执行自检、互检和专检，隐蔽工程和测试记录随施工同步确认；变更必须走书面记录并同步更新图纸和配置；交付前组织内部预验收，逐项核对设备、配置、文档、培训和签字；设置交付责任人和资料归档清单，完成后由客户确认。\n评分要点：第(1)问每答出一点可能原因得 1 分，共 3 分；第(2)问每答出一点整改或补救措施得 1 分，共 3 分；第(3)问每答出一点质量检查或交付清单要求得 1 分，共 4 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查集成工程师的交付质量意识与复盘改进能力，把标签、文档、培训和验收签字视为交付质量的一部分，而不是“施工结束就完事”。常见错误是只补救表面问题、不查过程原因，或改进措施只写“加强培训”，没有形成可执行的检查清单和预验收机制。",
+      "tags": [
+        "系统集成工程师",
+        "项目复盘",
+        "交付质量"
+      ],
+      "source": "原创",
+      "jobId": "job-net-integration"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-route-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-route-01",
+      "topic": "交换机基础与VLAN",
+      "prompt": "某公司市场部和财务部各使用交换机上的不同端口，管理员划分了 VLAN 10（市场部）和 VLAN 20（财务部），并计划把两台交换机连接起来，使两个部门在两台交换机上都能接入。请回答：\n(1) 说明 VLAN 的作用，以及划分 VLAN 后广播域发生了什么变化。\n(2) 写出 Access 端口和 Trunk 端口的主要区别。\n(3) 市场部与财务部的主机要相互通信，需要什么设备或功能？\n(4) 连接两台交换机的端口应如何配置？应注意什么？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) VLAN 是在物理局域网上划分出的逻辑广播域，可把不同部门或不同业务的主机分隔开。划分 VLAN 后，原本由一台交换机连接的一个广播域被划分为多个广播域，广播帧只在所属 VLAN 内泛洪，从而减少广播风暴的影响范围，并提高安全性和管理灵活性。\n(2) Access 端口通常只属于一个 VLAN，用于连接终端主机，收发该 VLAN 的帧时一般不带 VLAN 标签；Trunk 端口可以承载多个 VLAN 的流量，通常用于交换机之间的链路，通过 VLAN 标签区分不同 VLAN 的帧。\n(3) 市场部与财务部属于不同 VLAN，二层不能直接互通，需要路由器或三层交换机提供三层路由功能，并在两个 VLAN 之间转发数据；同时需要为两个 VLAN 分配不同网段的主机地址。\n(4) 连接两台交换机的端口应配置为 Trunk 端口，并允许 VLAN 10 和 VLAN 20 通过；两端的封装协议、允许通过的 VLAN 列表以及本征 VLAN 等配置应保持一致，避免某些 VLAN 的流量被丢弃或错误转发。\n评分要点：第(1)问答出 VLAN 是逻辑广播域、划分后广播域被分隔得 2 分（只答“隔离”未说明广播域得 1 分）；第(2)问答出 Access 单 VLAN 无标签、Trunk 多 VLAN 带标签的对比得 2 分；第(3)问答出需要路由器或三层交换机得 1 分；第(4)问答出两端配置为 Trunk 并允许相应 VLAN 通过得 1 分。意思相近即可。",
+      "explanation": "本题考查 VLAN、Access/Trunk 端口以及跨 VLAN 通信。VLAN 把物理网络划分为多个逻辑广播域，同一 VLAN 内二层互通，不同 VLAN 之间默认隔离；Access 端口连接终端，通常只属于一个 VLAN；Trunk 端口连接交换机，通过标签区分多个 VLAN 的帧；跨 VLAN 通信需要三层设备。回答时注意区分“同一 VLAN 内的二层转发”和“不同 VLAN 间的三层转发”。",
+      "tags": [
+        "VLAN",
+        "Access 端口",
+        "Trunk 端口",
+        "广播域",
+        "三层转发"
+      ],
+      "source": "原创",
+      "courseId": "net-route",
+      "courseTitle": "路由与交换技术",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-basic-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-basic-04",
+      "topic": "IP地址与子网划分",
+      "prompt": "某小型企业使用 192.168.50.0/24 地址段，需要为 4 个部门各划分一个独立子网。各部门需要的可用主机地址数（不含网关）为：设计部 50 台、财务部 25 台、销售部 20 台、行政部 10 台；每个子网还需预留 1 个网关地址。现按设计部、财务部、销售部、行政部的顺序，从 192.168.50.0 开始由低地址向高地址连续分配，每个部门使用能满足需求的最小地址块。请回答：\n(1) 计算设计部、财务部、销售部、行政部分别需要多少位主机号，写出各子网的网络地址、子网掩码、可用主机地址范围和广播地址。\n(2) 说明为什么设计部不能使用 /27 的地址块。\n(3) 全部划分完成后，下一个未分配的地址是多少？还剩多少个连续地址？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 每个子网要容纳“部门主机数 + 1 个网关地址”。设计部需要 51 个地址，最小的地址块为 64，主机号需 6 位，对应 /26：网络地址 192.168.50.0，子网掩码 255.255.255.192，可用主机地址范围 192.168.50.1～192.168.50.62，广播地址 192.168.50.63。财务部需要 26 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.64，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.65～192.168.50.94，广播地址 192.168.50.95。销售部需要 21 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.96，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.97～192.168.50.126，广播地址 192.168.50.127。行政部需要 11 个地址，最小地址块为 16，主机号需 4 位，对应 /28：网络地址 192.168.50.128，子网掩码 255.255.255.240，可用主机地址范围 192.168.50.129～192.168.50.142，广播地址 192.168.50.143。\n(2) /27 的地址块共有 32 个地址，扣除网络地址和广播地址后只有 30 个可用主机地址，小于设计部所需的 51 个地址（50 台主机加 1 个网关），因此不能满足要求，必须使用 /26 的地址块。\n(3) 行政部子网使用到 192.168.50.143，下一个未分配的地址是 192.168.50.144，剩余 192.168.50.144～192.168.50.255，共 112 个连续地址。\n评分要点：第(1)问四个子网的网络地址、掩码、可用范围和广播地址各 1 分，共 4 分（每答对一个子网的完整信息得 1 分）；第(2)问答出 /27 只有 30 个可用地址、不足 51 个得 1 分；第(3)问答出下一个地址 192.168.50.144 和剩余 112 个地址得 1 分。意思相近即可。",
+      "explanation": "本题考查变长子网掩码划分。先按“主机数 + 网关地址”确定每个部门所需地址数，再选择不小于该数的最小 2 的幂作为地址块大小，从低地址连续分配，避免地址重叠。设计部需要 51 个地址，/27 只有 30 个可用地址，必须用 /26；财务部和销售部用 /27，行政部用 /28。常见错误是忘记给网关预留地址、混淆网络地址与可用地址范围，或广播地址计算错误。",
+      "tags": [
+        "IPv4",
+        "子网划分",
+        "VLSM",
+        "子网掩码"
+      ],
+      "source": "原创",
+      "courseId": "net-basic",
+      "courseTitle": "计算机网络基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-net-sec-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-net-sec-06",
+      "topic": "安全运维、日志与应急响应",
+      "prompt": "某公司安全监控发现一台办公电脑持续向外部陌生地址发送大量数据，疑似感染恶意程序。请回答：\n(1) 按应急响应的基本流程，写出处置该事件的主要步骤。\n(2) 说明日志在事件处置和溯源中的作用，以及日常应如何做好日志管理（至少写出两点）。\n(3) 事件处置结束后，应如何改进安全运维工作（至少写出三点）？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 应急响应可按以下步骤进行：① 准备：明确应急组织、联系人、工具和预案；② 检测与确认：根据监控告警和日志确认异常行为，判断事件类型和影响范围；③ 遏制：在不破坏证据的前提下，将受影响主机断网隔离，必要时限制相关账号或网段，防止影响扩大；④ 分析与根除：保留日志、样本和现场数据，分析恶意程序来源和入侵路径，清除恶意程序、修复漏洞、重置相关口令；⑤ 恢复：确认主机和业务安全后恢复网络与业务，并加强监控；⑥ 总结改进：复盘事件原因、处置效果和暴露的问题，更新预案和防护措施。\n(2) 日志的作用：记录设备、系统和安全设备的运行与访问行为，可用于发现异常、还原事件时间线、定位攻击来源和影响范围、保留证据以及满足审计要求。日常日志管理应做到：开启必要的日志记录，避免只记录少量事件；确保各设备时间同步，便于关联分析；集中收集和妥善保存日志，防止日志被本地攻击者删除或篡改；合理设置保存期限和访问权限；定期分析日志并对异常告警进行处置。\n(3) 改进措施示例：为操作系统和应用及时安装安全补丁；加强终端防病毒和异常外联监测；定期备份重要数据并验证可恢复性；遵循最小权限原则，清理不必要的账号和权限；对员工开展安全意识培训，提醒不要打开陌生附件和链接；完善日志留存、集中审计和告警规则；定期开展应急演练，并根据复盘结果更新预案。\n评分要点：第(1)问答出检测确认、遏制隔离、分析根除、恢复、总结改进等主要步骤得 2 分（答出四个及以上得 2 分，三个得 1 分）；第(2)问答出日志在溯源取证或异常发现中的作用得 1 分，答出时间同步、集中保存、防篡改或权限管理等两点得 1 分；第(3)问答出三点及以上合理改进措施得 2 分（两点得 1 分）。意思相近即可。",
+      "explanation": "本题考查安全事件应急响应流程与日志管理。处置疑似恶意程序感染事件时，应先确认事件，再隔离遏制、保留证据、分析根除、恢复业务并总结改进；日志是发现异常和追溯攻击的重要依据，应保证时间同步、集中收集、防篡改和合理留存；事后要从补丁、备份、权限、终端防护、培训和演练等方面完善日常运维。注意不要用“直接格式化重装”代替取证分析，也不要在未确认安全前贸然恢复网络。",
+      "tags": [
+        "应急响应",
+        "日志管理",
+        "安全运维",
+        "事件处置",
+        "溯源"
+      ],
+      "source": "原创",
+      "courseId": "net-sec",
+      "courseTitle": "网络安全技术",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-01-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-02-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-logic-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-logic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-logic-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-logic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-net-integration-07",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-net-integration-08",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-net-integration-09",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-net-integration-10",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-net-integration-11",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-net-integration-12",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-net-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-net-route-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-net-sec-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-net-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-net-route-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-net-sec-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-net-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-net-route-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-net-sec-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-net-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-net-route-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-net-sec-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-net-integration-16",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-net-integration-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-net-integration-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-net-route-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-net-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-net-sec-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-net-route-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-net-basic-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-net-integration-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 回应确认：先致谢并认可客户提出的问题，不推诿；与客户逐项核对问题信息点的位置、标签和测试记录缺项，形成书面问题清单；明确整改责任人和完成时限，并说明整改期间的使用注意事项。\n(2) 整改复测：补齐或更换标签，做到与竣工图、端口台账一致；按规范重新测试缺项链路并留存记录；对整改后的信息点进行复核，必要时邀请客户或监理见证；整改完成后提交复测结果并约定复查时间。\n(3) 验收标准与签收：对照合同、方案和规范明确验收项目、测试指标与资料清单；约定问题全部闭环、资料齐全并经双方确认后签收，明确遗留问题的处理期限。\n(4) 改进：将标签规范与测试记录完整性纳入施工过程检查清单和自检环节，隐蔽工程和测试记录随施工同步完成；加强施工人员培训和交底，交付前组织内部预验收与资料预审。\n评分要点：第(1)问每答出一点得 1 分，共 3 分；第(2)问每答出一点得 1 分，共 3 分；第(3)问每答出一点得 1 分，共 2 分；第(4)问每答出一点得 1 分，共 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-net-integration-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 120×45＝5400 m；加 10% 损耗余量后为 5400×1.1＝5940 m。\n(2) 5940÷305≈19.48，不足一箱按一箱计，至少需 20 箱。\n(3) 120×48＝5760 m；加 10% 余量后为 5760×1.1＝6336 m；6336÷305≈20.77，至少需 21 箱。\n(4) 5940÷500＝11.88，至少需 12 箱。\n评分要点：第(1)问算出 5940 m 得 2 分；第(2)问算出 20 箱得 3 分；第(3)问算出 21 箱（含 6336 m 的计算过程）得 3 分；第(4)问算出 12 箱得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-net-integration-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 原因：过程质量控制不到位，标识与测试未随施工同步完成；变更管理缺失，现场调整配置后未更新文档；交付计划中没有把培训和验收资料纳入关键节点；人员责任不清、缺少内部预验收与检查清单。\n(2) 整改补救：重新核对并补贴标签，确保与竣工图、端口台账一致；对照现场逐项核对配置并更新配置文档与竣工资料；补充客户培训并留存培训记录与答疑；补签验收资料，说明补签原因并完善归档。\n(3) 质量与交付清单：开工前明确标签规范、文档模板和验收资料清单；实施中执行自检、互检和专检，隐蔽工程和测试记录随施工同步确认；变更必须走书面记录并同步更新图纸和配置；交付前组织内部预验收，逐项核对设备、配置、文档、培训和签字；设置交付责任人和资料归档清单，完成后由客户确认。\n评分要点：第(1)问每答出一点可能原因得 1 分，共 3 分；第(2)问每答出一点整改或补救措施得 1 分，共 3 分；第(3)问每答出一点质量检查或交付清单要求得 1 分，共 4 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-net-route-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) VLAN 是在物理局域网上划分出的逻辑广播域，可把不同部门或不同业务的主机分隔开。划分 VLAN 后，原本由一台交换机连接的一个广播域被划分为多个广播域，广播帧只在所属 VLAN 内泛洪，从而减少广播风暴的影响范围，并提高安全性和管理灵活性。\n(2) Access 端口通常只属于一个 VLAN，用于连接终端主机，收发该 VLAN 的帧时一般不带 VLAN 标签；Trunk 端口可以承载多个 VLAN 的流量，通常用于交换机之间的链路，通过 VLAN 标签区分不同 VLAN 的帧。\n(3) 市场部与财务部属于不同 VLAN，二层不能直接互通，需要路由器或三层交换机提供三层路由功能，并在两个 VLAN 之间转发数据；同时需要为两个 VLAN 分配不同网段的主机地址。\n(4) 连接两台交换机的端口应配置为 Trunk 端口，并允许 VLAN 10 和 VLAN 20 通过；两端的封装协议、允许通过的 VLAN 列表以及本征 VLAN 等配置应保持一致，避免某些 VLAN 的流量被丢弃或错误转发。\n评分要点：第(1)问答出 VLAN 是逻辑广播域、划分后广播域被分隔得 2 分（只答“隔离”未说明广播域得 1 分）；第(2)问答出 Access 单 VLAN 无标签、Trunk 多 VLAN 带标签的对比得 2 分；第(3)问答出需要路由器或三层交换机得 1 分；第(4)问答出两端配置为 Trunk 并允许相应 VLAN 通过得 1 分。意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-net-basic-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 每个子网要容纳“部门主机数 + 1 个网关地址”。设计部需要 51 个地址，最小的地址块为 64，主机号需 6 位，对应 /26：网络地址 192.168.50.0，子网掩码 255.255.255.192，可用主机地址范围 192.168.50.1～192.168.50.62，广播地址 192.168.50.63。财务部需要 26 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.64，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.65～192.168.50.94，广播地址 192.168.50.95。销售部需要 21 个地址，最小地址块为 32，主机号需 5 位，对应 /27：网络地址 192.168.50.96，子网掩码 255.255.255.224，可用主机地址范围 192.168.50.97～192.168.50.126，广播地址 192.168.50.127。行政部需要 11 个地址，最小地址块为 16，主机号需 4 位，对应 /28：网络地址 192.168.50.128，子网掩码 255.255.255.240，可用主机地址范围 192.168.50.129～192.168.50.142，广播地址 192.168.50.143。\n(2) /27 的地址块共有 32 个地址，扣除网络地址和广播地址后只有 30 个可用主机地址，小于设计部所需的 51 个地址（50 台主机加 1 个网关），因此不能满足要求，必须使用 /26 的地址块。\n(3) 行政部子网使用到 192.168.50.143，下一个未分配的地址是 192.168.50.144，剩余 192.168.50.144～192.168.50.255，共 112 个连续地址。\n评分要点：第(1)问四个子网的网络地址、掩码、可用范围和广播地址各 1 分，共 4 分（每答对一个子网的完整信息得 1 分）；第(2)问答出 /27 只有 30 个可用地址、不足 51 个得 1 分；第(3)问答出下一个地址 192.168.50.144 和剩余 112 个地址得 1 分。意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-net-sec-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 应急响应可按以下步骤进行：① 准备：明确应急组织、联系人、工具和预案；② 检测与确认：根据监控告警和日志确认异常行为，判断事件类型和影响范围；③ 遏制：在不破坏证据的前提下，将受影响主机断网隔离，必要时限制相关账号或网段，防止影响扩大；④ 分析与根除：保留日志、样本和现场数据，分析恶意程序来源和入侵路径，清除恶意程序、修复漏洞、重置相关口令；⑤ 恢复：确认主机和业务安全后恢复网络与业务，并加强监控；⑥ 总结改进：复盘事件原因、处置效果和暴露的问题，更新预案和防护措施。\n(2) 日志的作用：记录设备、系统和安全设备的运行与访问行为，可用于发现异常、还原事件时间线、定位攻击来源和影响范围、保留证据以及满足审计要求。日常日志管理应做到：开启必要的日志记录，避免只记录少量事件；确保各设备时间同步，便于关联分析；集中收集和妥善保存日志，防止日志被本地攻击者删除或篡改；合理设置保存期限和访问权限；定期分析日志并对异常告警进行处置。\n(3) 改进措施示例：为操作系统和应用及时安装安全补丁；加强终端防病毒和异常外联监测；定期备份重要数据并验证可恢复性；遵循最小权限原则，清理不必要的账号和权限；对员工开展安全意识培训，提醒不要打开陌生附件和链接；完善日志留存、集中审计和告警规则；定期开展应急演练，并根据复盘结果更新预案。\n评分要点：第(1)问答出检测确认、遏制隔离、分析根除、恢复、总结改进等主要步骤得 2 分（答出四个及以上得 2 分，三个得 1 分）；第(2)问答出日志在溯源取证或异常发现中的作用得 1 分，答出时间同步、集中保存、防篡改或权限管理等两点得 1 分；第(3)问答出三点及以上合理改进措施得 2 分（两点得 1 分）。意思相近即可。"
+    }
+  ]
+}

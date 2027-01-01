@@ -1,0 +1,2077 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-ecom-live-b",
+  "title": "直播运营专员岗位笔试模拟卷（B卷）",
+  "jobId": "job-ecom-live",
+  "jobTitle": "直播运营专员",
+  "familyId": "fam-commerce",
+  "familyTitle": "商贸与电商",
+  "directionId": "ecom",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "某场直播观看人次 120000，成交订单 2400 单，客单价 86 元，直播时长 4 小时。该场直播的千次观看成交金额（成交金额 ÷ 观看人次 × 1000）为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2064 元"
+        },
+        {
+          "id": "B",
+          "text": "172 元"
+        },
+        {
+          "id": "C",
+          "text": "206400 元"
+        },
+        {
+          "id": "D",
+          "text": "1720 元"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。成交金额 = 2400 × 86 = 206400 元；千次观看成交金额 = 206400 ÷ 120000 × 1000 = 1720 元。C 项 206400 元是成交金额本身，没有除以观看人次；B 项 172 元是按每百次观看计算；A 项 2064 元量级错误，正确结果应按 206400 ÷ 120000 × 1000 = 1720 元计算。",
+      "tags": [
+        "直播运营专员",
+        "直播数据",
+        "千次观看成交金额"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "某场直播观看人次比上一场增长 50%，但成交转化率明显下降、观众平均停留时长缩短。运营专员复盘时首先应重点查看（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "流量来源结构、开场承接情况以及前几分钟的停留与互动数据，判断新进流量是否精准、主播和商品是否接得住"
+        },
+        {
+          "id": "B",
+          "text": "直接认定观众多就一定好，不必分析转化下降"
+        },
+        {
+          "id": "C",
+          "text": "立刻加倍追加投流预算，把人气继续推高"
+        },
+        {
+          "id": "D",
+          "text": "把转化下降归因于“观众运气不好”，不做排查"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。观看人次增长但转化下降、停留缩短，往往是流量精准度或开场承接出了问题，应先拆解流量来源和前期停留互动数据。B、D 项回避问题，无法找到原因；C 项在承接能力未改善前继续加投，可能放大无效流量和成本。",
+      "tags": [
+        "直播运营专员",
+        "直播复盘",
+        "流量分析"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "主播介绍一款小家电时，弹幕集中询问“和另一款有什么区别”“能不能再便宜点”。下列场控配合最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让主播忽略弹幕，按脚本把剩余商品念完"
+        },
+        {
+          "id": "B",
+          "text": "快速整理两款商品的差异卖点和当前可用的优惠信息提示主播，同时提醒不承诺规则之外的折扣"
+        },
+        {
+          "id": "C",
+          "text": "私下联系观众，承诺“加私人账号下单更便宜”"
+        },
+        {
+          "id": "D",
+          "text": "让主播回复“两款都一样，随便买”"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。场控应及时汇总高频问题并提供准确信息，帮助主播针对性解答，同时守住价格与承诺边界。A 项忽视观众疑问会降低互动和转化；C 项引导私下交易、承诺规则外折扣，存在资金与合规风险；D 项回答与事实不符，容易误导消费者并引发售后。",
+      "tags": [
+        "直播运营专员",
+        "场控",
+        "弹幕互动"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "直播前 2 小时，运营专员发现主推商品库存只剩 30 件，而脚本按 500 件备货设计。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "照常直播，不告知主播和观众，等卖超再说"
+        },
+        {
+          "id": "B",
+          "text": "先把链接库存改成 500 件，等订单产生后再解释没货"
+        },
+        {
+          "id": "C",
+          "text": "立即与主播、供应链确认可售库存和补货时间，调整排品顺序与上架数量，并在直播中如实说明发货安排"
+        },
+        {
+          "id": "D",
+          "text": "取消整场直播且不做任何说明"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。库存与脚本不匹配时，应尽快确认可售数量和补货时间，调整排品与上架节奏，并向观众如实说明发货安排。A 项隐瞒库存风险，容易造成超卖和延迟发货；B 项虚标库存会产生无法履约的订单；D 项直接取消且不说明，会影响观众体验和店铺信誉。",
+      "tags": [
+        "直播运营专员",
+        "库存管理",
+        "排品调整"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "一场直播结束后，运营专员希望提升顾客复购。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "导出所有观众的手机号，安排人员频繁电话推销"
+        },
+        {
+          "id": "B",
+          "text": "在直播间反复刷屏“明天还来”，不做其他维护"
+        },
+        {
+          "id": "C",
+          "text": "不再维护这些观众，等顾客自己回来"
+        },
+        {
+          "id": "D",
+          "text": "经用户同意后，通过店铺会员、订阅或社群等渠道，按需推送新品、售后与会员权益信息，并尊重退订意愿"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。复购运营应在用户同意和最小必要的前提下，通过会员、订阅或社群等渠道提供有价值的信息，并尊重退订选择。A 项未经同意导出手机号并高频推销，存在隐私与骚扰风险；B 项刷屏不能建立持续价值；C 项缺少维护，难以形成复购。",
+      "tags": [
+        "直播运营专员",
+        "复购运营",
+        "用户触达"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "直播中画面突然卡顿并中断，观众在评论区询问情况。下列处理最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "场控立即排查设备与网络、切换备用设备或网络，通过已预告的渠道告知观众恢复时间，恢复后说明情况并继续直播"
+        },
+        {
+          "id": "B",
+          "text": "直接关播，不再向观众作任何说明"
+        },
+        {
+          "id": "C",
+          "text": "让主播不停抱怨设备问题，等待自行恢复"
+        },
+        {
+          "id": "D",
+          "text": "播放提前录好的其他商品视频，冒充正在直播"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。直播中断时应快速排查并启用备用方案，同时及时告知观众，恢复后说明情况，减少流失和猜测。B 项不说明直接关播会损害信任；C 项持续抱怨影响直播间氛围且无助于恢复；D 项用录播冒充直播，既误导观众，也不符合直播规范。",
+      "tags": [
+        "直播运营专员",
+        "直播事故",
+        "应急处理"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-marketing-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-marketing-03",
+      "topic": "短视频营销",
+      "prompt": "某品牌投放一条短视频，获得播放量 200000 次，其中点赞 6000 次、评论 1200 次、分享 800 次，商品链接点击 5000 次，成交订单 400 单。若按“互动率 =（点赞数 + 评论数 + 分享数）÷ 播放量 × 100%”计算，该视频的互动率约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "4%"
+        },
+        {
+          "id": "B",
+          "text": "0.6%"
+        },
+        {
+          "id": "C",
+          "text": "2.5%"
+        },
+        {
+          "id": "D",
+          "text": "0.2%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。互动总量 = 6000 + 1200 + 800 = 8000 次，互动率 = 8000 ÷ 200000 × 100% = 4%。B 0.6% 只计算了评论数占播放量的比例（1200 ÷ 200000）；C 2.5% 是商品链接点击数占播放量的比例（5000 ÷ 200000）；D 0.2% 是成交订单数占播放量的比例（400 ÷ 200000），三者都不是题目定义的互动率。",
+      "tags": [
+        "网络营销",
+        "短视频营销",
+        "互动率",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-marketing",
+      "courseTitle": "网络营销与直播",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "某网店开展推广活动，投入广告费用 2500 元，带来点击 5000 次，成交订单 200 单，客单价为 75 元。若按“投入产出比 = 成交金额 ÷ 广告费用”计算，该次推广的投入产出比为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "6∶1"
+        },
+        {
+          "id": "B",
+          "text": "3∶1"
+        },
+        {
+          "id": "C",
+          "text": "2∶1"
+        },
+        {
+          "id": "D",
+          "text": "约 0.17∶1"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。成交金额 = 200 × 75 = 15000 元，投入产出比 = 15000 ÷ 2500 = 6，即 6∶1，表示每投入 1 元广告费带来 6 元成交金额。B 3∶1 是用成交金额除以点击量（15000 ÷ 5000 = 3），算的是每次点击带来的成交金额，不是投入产出比；C 2∶1 是用点击量除以广告费用（5000 ÷ 2500 = 2）；D 约 0.17∶1 是把广告费用除以成交金额（2500 ÷ 15000 ≈ 0.17），分子分母倒置。",
+      "tags": [
+        "网店运营",
+        "流量推广",
+        "投入产出比",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-03",
+      "topic": "电子支付与结算",
+      "prompt": "某网店一笔订单商品金额为 200 元，买家通过某电子支付方式完成支付。支付服务协议约定，该笔交易按交易金额的 0.6% 收取支付服务费。不考虑退款和其他费用，该笔交易商户实际结算金额为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "198.8 元"
+        },
+        {
+          "id": "B",
+          "text": "199.4 元"
+        },
+        {
+          "id": "C",
+          "text": "200 元"
+        },
+        {
+          "id": "D",
+          "text": "201.2 元"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。支付服务费 = 200 × 0.6% = 1.2 元，商户实际结算金额 = 200 - 1.2 = 198.8 元。B 把 0.6% 误当成 0.6 元，只扣除了 0.6 元；C 漏扣支付服务费，把交易金额直接当作结算金额；D 把支付服务费加到交易金额上，方向错误。",
+      "tags": [
+        "电子商务",
+        "电子支付",
+        "结算",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-marketing-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-marketing-04",
+      "topic": "直播电商流程与话术",
+      "prompt": "在某场农产品直播中，主播介绍一款新上架的杂粮礼盒。下列话术或做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "这款杂粮能降血糖、治便秘，坚持吃一个月保证见效"
+        },
+        {
+          "id": "B",
+          "text": "今天全网最低价，只有我这里有，别家都是假的"
+        },
+        {
+          "id": "C",
+          "text": "这款礼盒含三种杂粮，每袋净含量和产地都标在包装上，适合作为早餐杂粮搭配；大家可以根据家中人数选择规格，下单前请查看配料表和保质期，有疑问可以在评论区问我"
+        },
+        {
+          "id": "D",
+          "text": "别问那么多，库存只有 10 件，马上抢，过期不候"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。C 如实说明商品组成、净含量、产地、适用场景和选购提示，提醒消费者查看配料表与保质期，并邀请提问，信息真实、尊重消费者知情权，也符合直播互动要求。A 错误：普通杂粮礼盒宣称能降血糖、治便秘并保证见效，属于虚假或引人误解的功效宣传；B 错误：“全网最低价”属于绝对化、难以证实的表述，“别家都是假的”还可能贬低竞争对手；D 错误：以“库存只有 10 件”制造紧迫感、拒绝解答疑问，若库存信息不实还涉嫌虚假宣传，也不是良好的直播话术。",
+      "tags": [
+        "网络营销",
+        "直播电商",
+        "话术",
+        "广告合规"
+      ],
+      "source": "原创",
+      "courseId": "ecom-marketing",
+      "courseTitle": "网络营销与直播",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-04",
+      "topic": "客服与售后",
+      "prompt": "消费者收到商品后发现存在与页面描述不符的瑕疵，要求退货。客服处理时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接拒绝，告知消费者“已拆封一律不退”"
+        },
+        {
+          "id": "B",
+          "text": "要求消费者自行联系生产厂家，店铺不再处理"
+        },
+        {
+          "id": "C",
+          "text": "先致歉并核实订单与问题凭证，按规则给出退换货、补发或补偿等处理方案，说明处理时限并持续跟进"
+        },
+        {
+          "id": "D",
+          "text": "不核实具体情况，先要求消费者删除差评，再决定是否处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。商品存在与描述不符的瑕疵，属于售后问题；客服应先致歉、核实订单和问题凭证，再按规则提供退换货、补发或补偿等方案，并说明处理时限、持续跟进，形成服务闭环。A 错误：以“已拆封一律不退”一刀切拒绝，忽视了商品存在瑕疵的实际情况；B 错误：店铺作为销售方应先行处理消费者的售后诉求，不能把责任直接推给生产厂家；D 错误：以删除差评作为处理前提，不是正当的售后处理方式，也不应把评价与售后捆绑。",
+      "tags": [
+        "网店运营",
+        "客服",
+        "售后处理",
+        "商品瑕疵"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-04",
+      "topic": "电子商务物流",
+      "prompt": "某网店当月发出包裹 2000 件，平均每件物流费用为 6 元，其中快递费 4.5 元、包装材料费 1 元、仓储及操作分摊 0.5 元。若通过优化包装，使每件包装材料费降低 20%，其他费用不变，则该网店当月包装材料费将减少（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 元"
+        },
+        {
+          "id": "B",
+          "text": "200 元"
+        },
+        {
+          "id": "C",
+          "text": "400 元"
+        },
+        {
+          "id": "D",
+          "text": "800 元"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。每件包装材料费降低额 = 1 × 20% = 0.2 元，当月包装材料费减少额 = 2000 × 0.2 = 400 元。A 对应把降低比例误算为 5%（2000 × 1 × 5% = 100 元）；B 对应把降低比例误算为 10%（2000 × 1 × 10% = 200 元）；D 对应把降低比例误算为 40%（2000 × 1 × 40% = 800 元）。",
+      "tags": [
+        "电子商务",
+        "电子商务物流",
+        "物流成本",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-marketing-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-marketing-05",
+      "topic": "社交媒体与私域运营",
+      "prompt": "某烘焙店建立会员群后，群内每天多次发送促销广告，很多成员选择屏蔽或退群。下列改进做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续提高群发频率，并限制成员退群"
+        },
+        {
+          "id": "B",
+          "text": "不做内容规划，每天给所有成员群发相同的广告"
+        },
+        {
+          "id": "C",
+          "text": "把群成员手机号导出后提供给其他商家用于合作推广"
+        },
+        {
+          "id": "D",
+          "text": "明确群定位和入群规则，按成员需求提供有价值的内容与适度互动，控制促销频率，尊重成员退群和拒收信息的选择，并通过会员权益和活动提升复购"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。会员群出现屏蔽和退群，说明群内内容价值不足、促销过频；应明确群定位和规则，提供与会员需求相关的内容和服务，控制促销频率，尊重成员退出和拒收选择，并通过会员权益和活动提升复购，D 是正向改进。A 错误：提高群发频率、限制退群只会加剧反感，也限制成员的选择；B 错误：不做规划、无差别群发，难以满足不同成员需求；C 错误：未经成员同意把手机号提供给其他商家，可能侵犯个人信息权益，属于违规行为。",
+      "tags": [
+        "网络营销",
+        "私域运营",
+        "社群运营",
+        "个人信息保护"
+      ],
+      "source": "原创",
+      "courseId": "ecom-marketing",
+      "courseTitle": "网络营销与直播",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-05",
+      "topic": "数据分析与运营复盘",
+      "prompt": "某网店 10 月销售额为 48000 元，11 月销售额为 60000 元。该店 11 月销售额的环比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "80%"
+        },
+        {
+          "id": "C",
+          "text": "125%"
+        },
+        {
+          "id": "D",
+          "text": "25%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。环比增长率 =（本期数 - 上期数）÷ 上期数 × 100% =（60000 - 48000）÷ 48000 × 100% = 25%。A 20% 是用增长额除以本期（11 月）销售额（12000 ÷ 60000），分母用错；B 80% 是用 10 月销售额除以 11 月销售额（48000 ÷ 60000）；C 125% 是用 11 月销售额除以 10 月销售额（60000 ÷ 48000），得到的是本期为上期的 125%，没有减去 1，不是增长率。",
+      "tags": [
+        "网店运营",
+        "数据分析",
+        "增长率",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-05",
+      "topic": "电子商务法律法规与消费者权益",
+      "prompt": "某消费者网购一件普通服装，签收后第 3 天想申请退货。服装完好、吊牌未剪、不影响二次销售，也不属于法定除外商品。下列说法符合网络购物消费者权益保护原则的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "商家可以以“已发货概不退货”为由直接拒绝"
+        },
+        {
+          "id": "B",
+          "text": "消费者必须证明服装存在质量问题，才能申请退货"
+        },
+        {
+          "id": "C",
+          "text": "消费者想退就退，任何商品都可以无理由退货，且不需要承担任何运费"
+        },
+        {
+          "id": "D",
+          "text": "该服装不属于法定除外商品且商品完好的，消费者可按网络购物退货规则在期限内申请无理由退货，运费承担按约定或规则处理"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。普通服装不属于法定除外商品，商品完好、不影响二次销售且在期限内，消费者可以依据网络购物无理由退货规则申请退货；退回商品的运费承担应按照法律规定、双方约定或平台规则处理，D 表述准确。A 错误：以“已发货概不退货”等格式条款排除消费者依法享有的退货权利，不具有合理性；B 错误：无理由退货并不以商品存在质量问题为前提，质量问题属于另一类售后情形；C 错误：并非任何商品都可以无理由退货，法律规定的不宜退货商品除外，且运费承担不能一概而论。",
+      "tags": [
+        "电子商务",
+        "消费者权益",
+        "无理由退货"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-marketing-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-marketing-06",
+      "topic": "营销效果数据与合规",
+      "prompt": "某次营销活动投入 8000 元，带来成交金额 32000 元，其中发生退款 2000 元。若按扣除退款后的净成交金额计算，本次活动的投入产出比为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3.75"
+        },
+        {
+          "id": "C",
+          "text": "0.25"
+        },
+        {
+          "id": "D",
+          "text": "约 0.27"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。净成交金额 = 32000 - 2000 = 30000 元，投入产出比 = 30000 ÷ 8000 = 3.75。A 4 是用成交金额 32000 直接除以投入 8000，没有扣除退款；C 0.25 是用退款金额除以投入（2000 ÷ 8000），并非投入产出比；D 约 0.27 是把投入除以净成交金额（8000 ÷ 30000 ≈ 0.27），分子分母倒置。",
+      "tags": [
+        "网络营销",
+        "营销效果",
+        "投入产出比",
+        "退款",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-marketing",
+      "courseTitle": "网络营销与直播",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-06",
+      "topic": "店铺活动与会员运营",
+      "prompt": "某网店开展“满 200 减 30，满 300 减 50”的促销活动。一名会员购买了标价合计 280 元的商品，并有一张 10 元店铺无门槛优惠券，活动规则允许优惠券与满减同享，按先计算满减、再减优惠券的顺序结算。该会员实际需支付（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "230 元"
+        },
+        {
+          "id": "B",
+          "text": "240 元"
+        },
+        {
+          "id": "C",
+          "text": "250 元"
+        },
+        {
+          "id": "D",
+          "text": "270 元"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。280 元达到“满 200 减 30”档，未达到“满 300 减 50”档，因此先减 30 元，剩 250 元；再减 10 元无门槛优惠券，实付 250 - 10 = 240 元。A 230 元是误按“满 300 减 50”计算（280 - 50 = 230）；C 250 元只减了满减，漏减 10 元优惠券；D 270 元只减了 10 元优惠券，漏减“满 200 减 30”。",
+      "tags": [
+        "网店运营",
+        "店铺活动",
+        "满减",
+        "计算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-06",
+      "topic": "电子商务安全与数据合规",
+      "prompt": "某电商企业准备利用历史订单中的消费者手机号开展短信营销。从数据合规角度看，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "把历史订单中的手机号全部导出，不区分消费者是否同意，统一群发营销短信"
+        },
+        {
+          "id": "B",
+          "text": "先明确营销目的、信息范围和适用人群，只处理已获得授权且在授权范围内的信息，提供便捷的退订方式，并做好权限控制和操作记录"
+        },
+        {
+          "id": "C",
+          "text": "为扩大触达范围，把手机号转交给合作商家，由合作商家自行联系消费者"
+        },
+        {
+          "id": "D",
+          "text": "只要消费者曾经下过单，就可以将其信息无限期用于任何营销活动"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。利用消费者手机号开展短信营销，应明确目的和范围，只在已获得授权的范围内处理信息，提供退订方式，并通过权限控制和操作记录保障数据安全，B 符合数据合规原则。A 错误：未区分消费者是否同意，直接全量导出并群发，超出授权和必要范围；C 错误：未经消费者同意将手机号提供给第三方，可能造成信息泄露和滥用；D 错误：消费者下单并不等于同意将信息无限期用于任何营销，处理目的和范围仍应受授权约束。",
+      "tags": [
+        "电子商务",
+        "数据合规",
+        "个人信息保护",
+        "短信营销"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "直播中下列做法符合合规要求的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "宣传商品功效、材质、规格、产地等信息有依据，与实物和页面一致"
+        },
+        {
+          "id": "B",
+          "text": "使用“全国第一”“销量冠军”等无从验证的表述"
+        },
+        {
+          "id": "C",
+          "text": "为冲销量，安排人员刷单、虚构交易和好评"
+        },
+        {
+          "id": "D",
+          "text": "明示抽奖、赠品、限量活动的规则、数量与发放方式，不诱导观众私下转账或脱离平台交易"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。合规宣传要求商品信息有依据且与实物一致，活动规则清晰，并坚持在平台内交易。B 项“全国第一”“销量冠军”无法验证，属于绝对化或虚假排名宣称；C 项刷单、虚构交易和好评属于违规行为，会扭曲数据并误导消费者。",
+      "tags": [
+        "直播运营专员",
+        "直播合规",
+        "活动规则"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "直播运营在进行选品和排品时，应考虑的因素有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只看佣金高低，不管商品质量和售后能力"
+        },
+        {
+          "id": "B",
+          "text": "把高客单价商品集中在最后几秒快速讲完，越快越好"
+        },
+        {
+          "id": "C",
+          "text": "商品质量、店铺口碑、库存与供应链稳定性、售后保障能力"
+        },
+        {
+          "id": "D",
+          "text": "目标人群需求与价格带搭配，安排引流、主推、利润等不同角色商品，控制讲解节奏"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。选品排品要兼顾商品质量、库存供应链、售后能力，以及目标人群需求和价格带搭配，并让不同角色的商品形成节奏。A 项只看佣金而忽视质量和售后，容易引发退货和投诉；B 项高客单价商品需要充分讲解和信任铺垫，压缩到最后几秒难以转化。",
+      "tags": [
+        "直播运营专员",
+        "选品",
+        "排品"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "直播结束后，直播运营专员应做的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "与客服同步直播中的特殊承诺（如赠品、发货时间、优惠使用条件），确保售后口径一致"
+        },
+        {
+          "id": "B",
+          "text": "跟进未付款订单和异常订单，核对系统与直播间的价格、库存、优惠设置"
+        },
+        {
+          "id": "C",
+          "text": "直播结束后立即解散售后群，不再处理相关咨询"
+        },
+        {
+          "id": "D",
+          "text": "把直播数据只保存在个人电脑，不向团队共享"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。直播结束后要与客服同步承诺口径，跟进未付款和异常订单，核对价格、库存和优惠设置，并共享数据用于复盘。C 项关闭售后通道会让承诺无法兑现，引发投诉；D 项数据不共享，团队无法复盘和改进。",
+      "tags": [
+        "直播运营专员",
+        "播后收尾",
+        "跨部门协同"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-01",
+      "topic": "选品与商品规划",
+      "prompt": "关于网店选品与商品规划，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "选品不仅要看市场需求，还要评估供应稳定性、利润空间、售后风险和合规要求"
+        },
+        {
+          "id": "B",
+          "text": "合理的商品结构通常包括引流款、利润款和形象款等，不同角色承担不同的经营任务"
+        },
+        {
+          "id": "C",
+          "text": "只要某类商品近期热度高，就应立即大批量采购，不必考虑供应能力和资金状况"
+        },
+        {
+          "id": "D",
+          "text": "商品定价越高，利润一定越高，因此选品应只追求高售价"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。选品是综合判断，既要看市场需求，也要看供应稳定性、利润空间、售后风险和合规要求，A 正确；合理的商品结构通常由引流款、利润款、形象款等共同组成，各自承担吸引客流、贡献利润、塑造形象等不同任务，B 正确。C 错误：热度高不等于一定能卖好，大批量采购不考虑供应、资金和库存风险，容易造成积压和亏损；D 错误：利润等于售价减去成本费用，高售价可能带来销量下降、竞争加剧或退货增加，利润未必更高，选品不能只追求高售价。",
+      "tags": [
+        "网店运营",
+        "选品",
+        "商品规划",
+        "商品结构"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-marketing-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-marketing-02",
+      "topic": "内容营销与文案",
+      "prompt": "关于内容营销与文案撰写，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "内容营销应先明确目标用户和传播目标，再选择内容主题、形式和发布渠道"
+        },
+        {
+          "id": "B",
+          "text": "文案中使用的绝对化、无法证实的夸张表述越多，可信度越高，转化效果一定越好"
+        },
+        {
+          "id": "C",
+          "text": "较好的文案通常有清晰结构：吸引注意、说明卖点或利益点、提供依据或场景、引导行动"
+        },
+        {
+          "id": "D",
+          "text": "内容应真实准确，涉及商品功效、价格和优惠条件等重要信息时，不得虚假或引人误解"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。内容营销应先明确目标用户和传播目标，再决定内容主题、形式和渠道，A 正确；较好的文案通常有清晰结构，从吸引注意到说明卖点、提供依据或场景，再到引导行动，C 正确；内容应真实准确，涉及功效、价格和优惠条件时不得虚假或引人误解，D 正确。B 错误：绝对化、无法证实的夸张表述不会提升可信度，反而容易令消费者怀疑，甚至构成虚假宣传；转化效果受内容价值、信任、渠道匹配和商品本身等多种因素影响，不是夸张越多越好。",
+      "tags": [
+        "网络营销",
+        "内容营销",
+        "文案结构",
+        "广告合规"
+      ],
+      "source": "原创",
+      "courseId": "ecom-marketing",
+      "courseTitle": "网络营销与直播",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-02",
+      "topic": "电子商务平台与交易流程",
+      "prompt": "关于电子商务平台与交易流程，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "平台交易中的订单状态、支付记录、物流信息和售后记录，是买卖双方核对履约情况和处理纠纷的重要依据"
+        },
+        {
+          "id": "B",
+          "text": "第三方平台只提供商品信息展示，不参与交易规则制定、信用评价或纠纷处理"
+        },
+        {
+          "id": "C",
+          "text": "消费者下单前应核对商品规格、价格、配送范围、售后条件等关键信息，再决定是否购买"
+        },
+        {
+          "id": "D",
+          "text": "平台内经营者应如实描述商品和服务，按约定履行发货、配送和售后义务"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。订单、支付、物流和售后记录能够还原交易过程，是核对履约和解决纠纷的重要依据，A 正确；消费者下单前核对商品规格、价格、配送范围和售后条件，可以减少误解和纠纷，C 正确；平台内经营者应如实描述并履行发货、配送和售后义务，D 正确。B 错误：第三方平台通常不仅提供信息展示，还会制定交易规则、提供信用评价或售后保障，并在纠纷中协助处理，不能简单理解为只做展示。",
+      "tags": [
+        "电子商务",
+        "平台",
+        "交易流程",
+        "履约"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-03",
+      "topic": "店铺流量与推广",
+      "prompt": "关于店铺流量与推广，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "付费推广投入越多，店铺的自然流量和成交额就一定越高"
+        },
+        {
+          "id": "B",
+          "text": "店铺流量可按来源分为自然搜索、付费推广、内容与社交、直接访问等，不同来源的转化特征可能不同"
+        },
+        {
+          "id": "C",
+          "text": "评估推广效果应结合流量规模、转化率、客单价、投入产出比等指标，而不是只看点击量"
+        },
+        {
+          "id": "D",
+          "text": "为提高点击率，推广图片和标题可以夸大商品功效或隐瞒使用限制"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。店铺流量可以按来源划分为自然搜索、付费推广、内容与社交、直接访问等，不同来源的用户意图和转化特征往往不同，B 正确；评估推广效果应综合流量规模、转化率、客单价和投入产出比等指标，不能只看点击量，C 正确。A 错误：付费推广投入与成交额并非简单的正比关系，若人群不精准、页面承接差或商品竞争力不足，增加投入未必带来成交增长，甚至可能亏损；D 错误：夸大功效、隐瞒使用限制可能误导消费者，构成虚假或引人误解的宣传，属于违规行为。",
+      "tags": [
+        "网店运营",
+        "流量来源",
+        "推广评估",
+        "广告合规"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-marketing-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-marketing-04",
+      "topic": "直播电商流程与话术",
+      "prompt": "关于直播电商流程与话术，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "主播在直播中可以使用“全网最低”“保证治愈”等说法，只要自己相信就可以"
+        },
+        {
+          "id": "B",
+          "text": "直播前应做好选品、脚本、场景、人员分工和合规审核等准备"
+        },
+        {
+          "id": "C",
+          "text": "直播话术应围绕用户需求与使用场景，如实介绍商品信息、价格、优惠条件和售后规则"
+        },
+        {
+          "id": "D",
+          "text": "直播结束后应做好订单履约、退换货和售后，并用观看、互动、成交等数据复盘"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。直播前应完成选品、脚本、场景、人员分工和合规审核等准备，B 正确；直播话术应围绕用户需求和使用场景，如实介绍商品信息、价格、优惠条件和售后规则，C 正确；直播结束后要做好订单履约、退换货和售后，并用观看、互动、成交等数据复盘，D 正确。A 错误：是否违法或误导不取决于主播是否“相信”，使用“全网最低”“保证治愈”等绝对化或虚假功效表述，可能构成虚假宣传，甚至造成消费者健康风险，必须避免。",
+      "tags": [
+        "网络营销",
+        "直播电商",
+        "播前准备",
+        "履约售后"
+      ],
+      "source": "原创",
+      "courseId": "ecom-marketing",
+      "courseTitle": "网络营销与直播",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "某场直播中，主播出现以下表述和做法：①“这款面霜三天美白、七天淡纹，比医美还管用”；②“全网最低价，买贵退十倍差价”；③“还剩最后 3 单”（实际库存 200 件）；④引导观众“加我私人账号转账，跳过平台下单更便宜”。请回答：（1）指出上述做法分别存在哪些问题（至少四点）；（2）直播运营应如何规范主播话术与直播间管理（至少四点）；（3）说明合规宣传与平台内交易对消费者和店铺的意义（至少两点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①普通化妆品宣称“三天美白、七天淡纹、比医美还管用”，夸大功效、缺乏依据，可能构成虚假宣传；②“全网最低价，买贵退十倍差价”属于无依据的绝对化价格承诺，难以兑现；③实际库存 200 件却称“只剩最后 3 单”，属于虚构库存、制造虚假紧迫感；④引导私下转账、跳过平台交易，脱离平台保障，存在资金安全和售后无法追溯的风险。\n（2）①建立直播话术审核和合规清单，禁用绝对化用语、无依据的功效和价格承诺；②开播前核对商品资质、功效依据、价格、库存和优惠规则，确保讲解与实物一致；③主播上岗前进行合规培训，场控在直播中及时提醒和纠正不当表述；④库存、限量和抽奖信息以真实数据为准，不虚构抢购氛围；⑤坚持平台内下单和支付，不引导私下交易；⑥发现问题及时停播整改、留存记录并上报。\n（3）①对消费者而言，真实信息和平台内交易能保障知情权、资金安全与售后维权，减少被误导和受骗风险；②对店铺而言，合规宣传与平台内交易能降低处罚、投诉和纠纷风险，积累信任和口碑，促进长期复购。\n评分要点：第（1）问每指出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查直播运营专员对直播宣传和交易合规的把握。夸大功效、绝对化价格承诺、虚构库存和引导私下交易是直播带货的高发风险点，运营需要从事前审核、事中提醒到事后处理形成约束。常见错误是认为主播口头表述不代表店铺，或为成交默许虚构库存和私下交易。",
+      "tags": [
+        "直播运营专员",
+        "直播合规",
+        "宣传规范",
+        "平台交易"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "直播开始 10 分钟后，直播间突然出现大量“链接打不开”“价格不对”的弹幕，同时在线人数快速下降；主播一时慌乱，开始重复念稿。请回答：（1）场控和主播应立即采取哪些措施（至少四点）；（2）事后应如何排查原因并改进（至少三点）；（3）如何在脚本中为常见异常预留应对方案（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①场控立即核查商品链接、价格、优惠设置和库存，确认问题范围并联系技术或运营支持；②主播保持镇定，向观众说明正在核查，请观众稍等，避免继续机械念稿；③能当场修正的立即修正，并请观众重新进入链接或刷新；④无法立即恢复的，先引导观众了解其他正常商品或关注直播间，减少流失；⑤记录问题出现的时间、表现和影响，必要时上报负责人决定是否改期或补偿；⑥恢复后向观众说明原因和处理结果。\n（2）①复盘直播前的商品链接、价格与优惠测试是否到位，是否存在设置遗漏或时间错配；②检查直播设备、网络、后台系统和账号状态，确认是否技术故障；③核对运营、场控、主播之间的信息同步是否及时、分工是否清晰；④把异常类型、原因和处理方式归档，更新上线检查清单和应急预案。\n（3）①在脚本中设置开播前检查清单，逐项确认链接、价格、库存、优惠和网络；②为链接异常、价格错误、库存不足、设备中断、弹幕负面集中等场景准备应对话术和处置流程；③明确主播、场控、运营各自的职责与上报路径；④预设恢复后的说明口径和补偿方案，避免临场随意承诺。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查直播运营专员在现场异常中的应急分工与复盘能力。出现链接和价格问题时，要先止损、如实告知、快速修复，再引导流量并记录复盘；脚本中应预留常见异常的处置方案。常见错误是主播继续念稿、场控只等待技术恢复，或事后只归因于“系统问题”而不检查上线前测试和分工。",
+      "tags": [
+        "直播运营专员",
+        "直播异常",
+        "应急处理",
+        "脚本预案"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-ecom-live-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-ecom-live",
+      "topic": "岗位专项",
+      "prompt": "某直播间复盘发现：新客占比较高但复购率偏低；直播结束后观众很少再回来；部分顾客反映发货慢、赠品没有收到。请回答：（1）分析复购率低可能的原因（至少三点）；（2）设计提升复购的运营措施（至少四点）；（3）如何衡量复购运营的效果（至少三点，写出具体指标或方法）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）①直播以低价引流为主，商品本身缺乏持续需求和竞争力；②直播结束后缺少会员、社群或订阅等持续触达，顾客与直播间连接弱；③发货慢、赠品缺失等履约问题影响信任和满意度；④商品质量、使用体验或售后处理未达预期；⑤缺少针对老客的专属权益、内容和关怀，复购激励不足。\n（2）①做好履约保障，核对库存和发货时效，确保赠品和承诺兑现；②引导顾客加入会员、订阅或社群，按需提供新品、使用技巧、售后和会员权益内容；③设计合理的老客权益和复购活动，如会员积分、专属优惠、组合购，规则清晰、不弄虚作假；④根据购买记录和偏好做分层运营，提供个性化推荐；⑤通过直播预告、专场内容和服务回访保持触达，尊重顾客退订意愿；⑥收集复购顾客和流失顾客的反馈，持续改进商品与服务。\n（3）①复购率、复购顾客数及其占比变化；②会员新增数、会员活跃度和会员复购贡献；③顾客生命周期价值、客单价和购买频次；④售后满意度、发货时效、赠品履约率等履约指标；⑤通过回访、问卷或流失原因分析验证措施效果。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查直播运营专员从复购与履约问题出发进行原因分析、方案设计和效果衡量的能力。复购低既可能是商品与触达问题，也可能是发货、赠品等履约承诺没有兑现；提升复购需要先修复信任，再做会员和内容运营。常见错误是把复购简单理解为多发优惠券，忽视履约、商品和用户同意等前提。",
+      "tags": [
+        "直播运营专员",
+        "复购运营",
+        "会员运营",
+        "效果衡量"
+      ],
+      "source": "原创",
+      "jobId": "job-ecom-live"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-ops-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-ops-01",
+      "topic": "选品与商品规划",
+      "prompt": "某网店主营办公文具，计划新增一款便携折叠台灯。运营人员收集到以下信息：目标顾客以学生和居家办公人群为主；同类商品竞争较激烈，主流价格集中在 40～80 元；该款台灯进货价为 35 元，预计售价为 69 元；供应商起订量为 500 件，补货周期约 15 天；商品需电池供电，运输中破损率约 2%。请回答：（1）从选品角度分析该商品的主要机会与风险；（2）提出两条控制风险的建议；（3）若要判断是否引入，还应补充收集哪些信息（至少两项）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）机会：目标顾客较明确，学生和居家办公人群存在桌面照明需求；预计售价 69 元处于同类主流价格带 40～80 元附近，有一定市场接受基础；进价 35 元、售价 69 元，表面毛利空间约 34 元（尚未扣除平台佣金、物流、推广等费用），具备一定盈利可能。风险：同类竞争激烈，若产品卖点不突出，容易陷入价格战；起订量 500 件、补货周期约 15 天，若销量不及预期，可能造成库存积压和资金占用；需电池供电且运输破损率约 2%，可能增加包装、补发和售后成本；售价相对进价较高，需要足够卖点支撑，否则消费者可能转向更低价替代品。（2）控制风险建议：先小批量试销或与供应商协商降低首批起订量，根据试销数据再决定补货；优化包装和运输方式，明确破损包赔和售后处理流程；突出产品差异化卖点（如折叠便携、续航、照明效果等，以实际商品为准），避免单纯价格竞争；把平台费、快递费、推广费和退货成本计入后核算利润，再确定定价和目标销量；关注竞品评价与价格变化，设置库存预警。答出两条即可。（3）补充信息：同类竞品的销量、评价痛点、卖点和促销方式；目标顾客对价格、功能、外观的偏好及可接受价格区间；平台佣金、支付手续费、物流和包装成本；预计退货率及破损后的补发、退款成本；供应商质量、交期和售后保障；自身资金和仓储能力。答出两项即可。评分要点：第（1）问机会和风险各答出两点得 4 分（每点 1 分）；第（2）问答出两条建议得 2 分；第（3）问答出两项信息得 2 分；分析具体、条理清晰得 2 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查选品中的机会与风险分析。选品不能只看售价与进价的表面差额，还要把平台费、物流费、包装费、推广费和退货破损成本纳入测算；同时要评估竞争程度、供应起订量、补货周期和库存风险。该台灯目标人群明确、售价处于主流价格带，但竞争激烈、起订量较大且存在运输破损风险，因此适合先试销验证、再逐步放量。常见错误是把毛利当作利润、只看需求不看供应和售后风险，或忽略补充收集竞品和成本信息。",
+      "tags": [
+        "网店运营",
+        "选品",
+        "风险控制",
+        "利润测算"
+      ],
+      "source": "原创",
+      "courseId": "ecom-ops",
+      "courseTitle": "网店运营",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-marketing-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-marketing-04",
+      "topic": "直播电商流程与话术",
+      "prompt": "某家居清洁用品品牌准备开展一场“厨房清洁专场”直播，目标用户是注重性价比的年轻家庭。请回答：（1）列出直播前、直播中、直播后各应完成的主要工作（每个阶段至少两项）；（2）为主播介绍一款厨房清洁剂设计话术要点（至少四点）；（3）直播中哪些宣传说法应避免，为什么。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）直播前：明确直播目标和主题，确定目标用户和主推商品；做好选品排品、价格与优惠设置；准备直播脚本、话术和合规审核；布置直播间场景、灯光、设备，安排主播、助播和场控分工；通过预热内容、社群或店铺公告等方式引流。直播中：按节奏开场留人、讲品和演示；与观众互动答疑，回应商品使用问题和售后咨询；如实说明价格、优惠规则和适用条件；引导观众下单，并监控在线人数、互动和成交数据，及时调整节奏；提醒理性消费。直播后：安排发货、订单跟踪和退换货售后；整理观看、互动、成交、退款等数据并复盘；剪辑回放或精彩片段用于后续传播；总结问题并改进下一场直播。（2）话术要点：从用户厨房油污、清洁费时等痛点切入；说明产品适用场景和适用材质（如不锈钢、瓷砖、玻璃等，以实际说明为准）；介绍主要成分、使用方法、用量和作用时间；通过真实演示展示清洁效果和局限性；说明价格、优惠条件、赠品和活动期限；提示安全注意事项，如避免接触眼睛、不同材质先小范围试用、远离儿童等；说明售后和退换货规则；用清晰、适度的行动引导，不制造虚假紧迫感。答出四点即可。（3）应避免的说法：宣称普通清洁剂能治疗疾病、杀菌率 100%、绝对无毒无害等无法证实或夸大的功效；使用“最好”“第一”“全网最低价”等绝对化、难以证实的表述；虚构原价、虚假折扣或谎称库存紧张；贬低竞争对手或虚假对比；诱导消费者私下交易、脱离平台保障；使用未经证实的“专家推荐”“权威认证”。原因：这些说法可能构成虚假或引人误解的宣传，侵害消费者知情权，误导购买决策，并带来合规风险和售后纠纷。评分要点：第（1）问每个阶段答出两项得 1 分，共 3 分；第（2）问答出四点得 3 分；第（3）问答出三类应避免的说法得 2 分、说明原因得 1 分，共 3 分；条理清晰、结合目标用户得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查直播电商的全流程准备、话术设计和宣传合规。直播前要完成选品、脚本、场景、人员和合规审核；直播中要讲品、演示、互动答疑并如实说明优惠与使用注意事项；直播后要做好履约售后和数据复盘。厨房清洁剂的话术应围绕年轻家庭的油污清洁痛点，说明适用材质、使用方法、效果和局限，并提示安全事项；应避免疾病治疗、绝对化、虚假折扣、贬低竞品、诱导私下交易等说法，这些都可能误导消费者并带来合规风险。常见错误是把直播视为“开播即卖货”，忽视播前审核和播后履约，或用夸张、绝对化的语言刺激成交。",
+      "tags": [
+        "网络营销",
+        "直播电商",
+        "直播流程",
+        "话术",
+        "广告合规"
+      ],
+      "source": "原创",
+      "courseId": "ecom-marketing",
+      "courseTitle": "网络营销与直播",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-ecom-basic-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-ecom-basic-06",
+      "topic": "电子商务安全与数据合规",
+      "prompt": "某网店客服人员接到自称“平台客服”的电话，对方要求其提供消费者订单信息、手机号和短信验证码，以“核查异常订单”。同时，运营人员计划把包含消费者姓名、电话和收货地址的订单表格发到外部共享群，方便合作方“快速对接”。请回答：（1）上述两类做法分别存在哪些安全与合规风险；（2）电商企业可以从哪些方面加强数据安全与合规管理（至少四点）；（3）客服人员遇到此类索要信息的要求，应采取哪些应对措施。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）第一类做法：自称平台客服者以“核查异常订单”为由索要订单信息、手机号和验证码，可能是冒充客服的诈骗；一旦提供，可能导致消费者信息泄露、账号被盗或资金损失。第二类做法：把含姓名、电话、地址的订单表格发到外部共享群，超出必要范围向无关人员提供个人信息，可能造成信息泄露、被二次转卖或滥用，违背个人信息收集使用的最小必要和授权原则，也可能引发消费者投诉和法律责任。（2）加强数据安全与合规管理的方面：明确数据收集、使用、共享的目的、范围和审批流程，坚持合法、正当、必要和诚信原则；对消费者信息进行分类分级，按岗位设置最小必要权限，避免无关人员查看和导出；采取加密、脱敏、访问控制、操作日志等措施保护数据；与员工、合作方签订保密和数据保护要求，禁止擅自对外提供或转交；开展员工安全与合规培训，防范冒充客服、钓鱼链接等诈骗；制定数据安全事件应急预案，发现泄露及时补救、记录并按规定报告。答出四点即可。（3）客服应对措施：不向对方透露订单信息、手机号和验证码，不点击对方发来的不明链接；通过官方渠道核验对方身份和事项；及时向店铺负责人或平台安全负责人报告并保留通话、聊天记录；如已误提供信息，立即通知消费者并采取改密、账户保护、止付等补救措施。评分要点：第（1）问两类风险各答出两点得 3 分（答出冒充客服诈骗、信息泄露、超出必要范围提供信息等要点即可）；第（2）问答出四点得 4 分；第（3）问答出三点得 2 分；整体表述条理清晰得 1 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查电子商务安全与数据合规。冒充平台客服索要订单信息、手机号和验证码，是典型的网络诈骗手法，可能导致消费者信息泄露和资金损失；把订单表格发到外部共享群，则涉及超出必要范围向无关人员提供个人信息，违背告知同意和最小必要原则。企业应从目的与范围管理、权限控制、加密脱敏、合作方管理、员工培训和应急响应等方面加强数据安全；客服人员应拒绝透露敏感信息、核验对方身份、及时报告，并在误提供信息时立即采取补救措施。常见错误是轻信“平台客服”身份，或为了“方便对接”随意共享消费者信息。",
+      "tags": [
+        "电子商务",
+        "电子商务安全",
+        "数据合规",
+        "冒充客服"
+      ],
+      "source": "原创",
+      "courseId": "ecom-basic",
+      "courseTitle": "电子商务基础",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-ecom-live-07",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-ecom-live-08",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-ecom-live-09",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-ecom-live-10",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-ecom-live-11",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-ecom-live-12",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-ecom-marketing-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-ecom-ops-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-ecom-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-ecom-marketing-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-ecom-ops-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-ecom-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-ecom-marketing-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-ecom-ops-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-ecom-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-ecom-marketing-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-ecom-ops-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-ecom-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-ecom-live-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-ecom-live-17",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-ecom-live-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-ecom-ops-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-ecom-marketing-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-ecom-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-ecom-ops-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-ecom-marketing-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-ecom-live-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①普通化妆品宣称“三天美白、七天淡纹、比医美还管用”，夸大功效、缺乏依据，可能构成虚假宣传；②“全网最低价，买贵退十倍差价”属于无依据的绝对化价格承诺，难以兑现；③实际库存 200 件却称“只剩最后 3 单”，属于虚构库存、制造虚假紧迫感；④引导私下转账、跳过平台交易，脱离平台保障，存在资金安全和售后无法追溯的风险。\n（2）①建立直播话术审核和合规清单，禁用绝对化用语、无依据的功效和价格承诺；②开播前核对商品资质、功效依据、价格、库存和优惠规则，确保讲解与实物一致；③主播上岗前进行合规培训，场控在直播中及时提醒和纠正不当表述；④库存、限量和抽奖信息以真实数据为准，不虚构抢购氛围；⑤坚持平台内下单和支付，不引导私下交易；⑥发现问题及时停播整改、留存记录并上报。\n（3）①对消费者而言，真实信息和平台内交易能保障知情权、资金安全与售后维权，减少被误导和受骗风险；②对店铺而言，合规宣传与平台内交易能降低处罚、投诉和纠纷风险，积累信任和口碑，促进长期复购。\n评分要点：第（1）问每指出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-ecom-live-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①场控立即核查商品链接、价格、优惠设置和库存，确认问题范围并联系技术或运营支持；②主播保持镇定，向观众说明正在核查，请观众稍等，避免继续机械念稿；③能当场修正的立即修正，并请观众重新进入链接或刷新；④无法立即恢复的，先引导观众了解其他正常商品或关注直播间，减少流失；⑤记录问题出现的时间、表现和影响，必要时上报负责人决定是否改期或补偿；⑥恢复后向观众说明原因和处理结果。\n（2）①复盘直播前的商品链接、价格与优惠测试是否到位，是否存在设置遗漏或时间错配；②检查直播设备、网络、后台系统和账号状态，确认是否技术故障；③核对运营、场控、主播之间的信息同步是否及时、分工是否清晰；④把异常类型、原因和处理方式归档，更新上线检查清单和应急预案。\n（3）①在脚本中设置开播前检查清单，逐项确认链接、价格、库存、优惠和网络；②为链接异常、价格错误、库存不足、设备中断、弹幕负面集中等场景准备应对话术和处置流程；③明确主播、场控、运营各自的职责与上报路径；④预设恢复后的说明口径和补偿方案，避免临场随意承诺。\n评分要点：第（1）问每答出一点得 1 分，本问最高 4 分；第（2）问每答出一点得 1 分，本问最高 3 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-ecom-live-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n（1）①直播以低价引流为主，商品本身缺乏持续需求和竞争力；②直播结束后缺少会员、社群或订阅等持续触达，顾客与直播间连接弱；③发货慢、赠品缺失等履约问题影响信任和满意度；④商品质量、使用体验或售后处理未达预期；⑤缺少针对老客的专属权益、内容和关怀，复购激励不足。\n（2）①做好履约保障，核对库存和发货时效，确保赠品和承诺兑现；②引导顾客加入会员、订阅或社群，按需提供新品、使用技巧、售后和会员权益内容；③设计合理的老客权益和复购活动，如会员积分、专属优惠、组合购，规则清晰、不弄虚作假；④根据购买记录和偏好做分层运营，提供个性化推荐；⑤通过直播预告、专场内容和服务回访保持触达，尊重顾客退订意愿；⑥收集复购顾客和流失顾客的反馈，持续改进商品与服务。\n（3）①复购率、复购顾客数及其占比变化；②会员新增数、会员活跃度和会员复购贡献；③顾客生命周期价值、客单价和购买频次；④售后满意度、发货时效、赠品履约率等履约指标；⑤通过回访、问卷或流失原因分析验证措施效果。\n评分要点：第（1）问每答出一点得 1 分，本问最高 3 分；第（2）问每答出一点得 1 分，本问最高 4 分；第（3）问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-ecom-ops-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）机会：目标顾客较明确，学生和居家办公人群存在桌面照明需求；预计售价 69 元处于同类主流价格带 40～80 元附近，有一定市场接受基础；进价 35 元、售价 69 元，表面毛利空间约 34 元（尚未扣除平台佣金、物流、推广等费用），具备一定盈利可能。风险：同类竞争激烈，若产品卖点不突出，容易陷入价格战；起订量 500 件、补货周期约 15 天，若销量不及预期，可能造成库存积压和资金占用；需电池供电且运输破损率约 2%，可能增加包装、补发和售后成本；售价相对进价较高，需要足够卖点支撑，否则消费者可能转向更低价替代品。（2）控制风险建议：先小批量试销或与供应商协商降低首批起订量，根据试销数据再决定补货；优化包装和运输方式，明确破损包赔和售后处理流程；突出产品差异化卖点（如折叠便携、续航、照明效果等，以实际商品为准），避免单纯价格竞争；把平台费、快递费、推广费和退货成本计入后核算利润，再确定定价和目标销量；关注竞品评价与价格变化，设置库存预警。答出两条即可。（3）补充信息：同类竞品的销量、评价痛点、卖点和促销方式；目标顾客对价格、功能、外观的偏好及可接受价格区间；平台佣金、支付手续费、物流和包装成本；预计退货率及破损后的补发、退款成本；供应商质量、交期和售后保障；自身资金和仓储能力。答出两项即可。评分要点：第（1）问机会和风险各答出两点得 4 分（每点 1 分）；第（2）问答出两条建议得 2 分；第（3）问答出两项信息得 2 分；分析具体、条理清晰得 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-ecom-marketing-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）直播前：明确直播目标和主题，确定目标用户和主推商品；做好选品排品、价格与优惠设置；准备直播脚本、话术和合规审核；布置直播间场景、灯光、设备，安排主播、助播和场控分工；通过预热内容、社群或店铺公告等方式引流。直播中：按节奏开场留人、讲品和演示；与观众互动答疑，回应商品使用问题和售后咨询；如实说明价格、优惠规则和适用条件；引导观众下单，并监控在线人数、互动和成交数据，及时调整节奏；提醒理性消费。直播后：安排发货、订单跟踪和退换货售后；整理观看、互动、成交、退款等数据并复盘；剪辑回放或精彩片段用于后续传播；总结问题并改进下一场直播。（2）话术要点：从用户厨房油污、清洁费时等痛点切入；说明产品适用场景和适用材质（如不锈钢、瓷砖、玻璃等，以实际说明为准）；介绍主要成分、使用方法、用量和作用时间；通过真实演示展示清洁效果和局限性；说明价格、优惠条件、赠品和活动期限；提示安全注意事项，如避免接触眼睛、不同材质先小范围试用、远离儿童等；说明售后和退换货规则；用清晰、适度的行动引导，不制造虚假紧迫感。答出四点即可。（3）应避免的说法：宣称普通清洁剂能治疗疾病、杀菌率 100%、绝对无毒无害等无法证实或夸大的功效；使用“最好”“第一”“全网最低价”等绝对化、难以证实的表述；虚构原价、虚假折扣或谎称库存紧张；贬低竞争对手或虚假对比；诱导消费者私下交易、脱离平台保障；使用未经证实的“专家推荐”“权威认证”。原因：这些说法可能构成虚假或引人误解的宣传，侵害消费者知情权，误导购买决策，并带来合规风险和售后纠纷。评分要点：第（1）问每个阶段答出两项得 1 分，共 3 分；第（2）问答出四点得 3 分；第（3）问答出三类应避免的说法得 2 分、说明原因得 1 分，共 3 分；条理清晰、结合目标用户得 1 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-ecom-basic-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：（1）第一类做法：自称平台客服者以“核查异常订单”为由索要订单信息、手机号和验证码，可能是冒充客服的诈骗；一旦提供，可能导致消费者信息泄露、账号被盗或资金损失。第二类做法：把含姓名、电话、地址的订单表格发到外部共享群，超出必要范围向无关人员提供个人信息，可能造成信息泄露、被二次转卖或滥用，违背个人信息收集使用的最小必要和授权原则，也可能引发消费者投诉和法律责任。（2）加强数据安全与合规管理的方面：明确数据收集、使用、共享的目的、范围和审批流程，坚持合法、正当、必要和诚信原则；对消费者信息进行分类分级，按岗位设置最小必要权限，避免无关人员查看和导出；采取加密、脱敏、访问控制、操作日志等措施保护数据；与员工、合作方签订保密和数据保护要求，禁止擅自对外提供或转交；开展员工安全与合规培训，防范冒充客服、钓鱼链接等诈骗；制定数据安全事件应急预案，发现泄露及时补救、记录并按规定报告。答出四点即可。（3）客服应对措施：不向对方透露订单信息、手机号和验证码，不点击对方发来的不明链接；通过官方渠道核验对方身份和事项；及时向店铺负责人或平台安全负责人报告并保留通话、聊天记录；如已误提供信息，立即通知消费者并采取改密、账户保护、止付等补救措施。评分要点：第（1）问两类风险各答出两点得 3 分（答出冒充客服诈骗、信息泄露、超出必要范围提供信息等要点即可）；第（2）问答出四点得 4 分；第（3）问答出三点得 2 分；整体表述条理清晰得 1 分。合计 10 分，意思相近即可。"
+    }
+  ]
+}

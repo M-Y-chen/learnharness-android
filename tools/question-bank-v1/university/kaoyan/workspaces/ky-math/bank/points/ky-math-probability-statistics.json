@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-math",
+  "clusterTitle": "考研数学（数学一/二/三）",
+  "pointId": "ky-math-probability-statistics",
+  "topic": "概率论与数理统计",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-math-probability-statistics-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "（数学一、数学三）某厂甲、乙两条生产线生产同一种零件，产量分别占总产量的 60% 和 40%，甲、乙生产线的次品率分别为 2% 和 5%。从该厂产品中任取一件，发现是次品，则该次品来自甲生产线的概率为（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{3}{250}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{4}{125}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{5}{8}$"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。设 $A$ 表示“产品来自甲生产线”，$B$ 表示“产品来自乙生产线”，$D$ 表示“产品是次品”。则 $P(A)=0.6$，$P(B)=0.4$，$P(D\\mid A)=0.02$，$P(D\\mid B)=0.05$。由全概率公式，$$P(D)=P(A)P(D\\mid A)+P(B)P(D\\mid B)=0.6\\times0.02+0.4\\times0.05=0.012+0.020=0.032=\\frac{4}{125}.$$ 由贝叶斯公式，$$P(A\\mid D)=\\frac{P(A)P(D\\mid A)}{P(D)}=\\frac{0.012}{0.032}=\\frac{3}{8}.$$ A 项 $\\frac{3}{250}=0.012$ 只是联合概率 $P(A\\cap D)$，没有除以 $P(D)$；B 项 $\\frac{4}{125}$ 是 $P(D)$，不是条件概率；D 项 $\\frac{5}{8}$ 是 $P(B\\mid D)$，把两条生产线弄反了。",
+      "tags": [
+        "条件概率",
+        "全概率公式",
+        "贝叶斯公式",
+        "次品问题"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-probability-statistics-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "（数学一、数学三）设随机变量 $X$ 与 $Y$ 相互独立，且都服从参数为 $1$ 的指数分布，则 $P(X+Y>2)=$（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2e^{-2}$"
+        },
+        {
+          "id": "B",
+          "text": "$3e^{-2}$"
+        },
+        {
+          "id": "C",
+          "text": "$e^{-2}$"
+        },
+        {
+          "id": "D",
+          "text": "$1-3e^{-2}$"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。参数为 $1$ 的指数分布密度为 $f(t)=e^{-t}$（$t>0$）。由独立性，$X+Y$ 的密度可由卷积求得：$$f_{X+Y}(z)=\\int_0^ze^{-x}e^{-(z-x)}\\,dx=ze^{-z}\\quad(z>0).$$ 于是 $$P(X+Y>2)=\\int_2^{+\\infty}ze^{-z}\\,dz=\\left[-(z+1)e^{-z}\\right]_2^{+\\infty}=3e^{-2}.$$ 也可直接对区域 $x>0$、$y>0$、$x+y>2$ 积分：$$P(X+Y>2)=\\int_0^2e^{-x}\\left(\\int_{2-x}^{+\\infty}e^{-y}\\,dy\\right)dx+\\int_2^{+\\infty}e^{-x}\\,dx=2e^{-2}+e^{-2}=3e^{-2}.$$ A、C 项是把和分布的密度或积分系数算错（例如忽略卷积产生的因子 $z$，或把 $X+Y$ 误当作参数为 $1$ 的指数分布）；D 项是求成了 $P(X+Y\\le2)=1-3e^{-2}$，属于对立事件处理错误。",
+      "tags": [
+        "指数分布",
+        "独立性",
+        "卷积",
+        "随机变量函数的分布"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-probability-statistics-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "（数学一、数学三）设总体 $X$ 的概率密度为 $f(x;\\theta)=\\theta x^{\\theta-1}$（$0<x<1$），在其他点处 $f(x;\\theta)=0$，其中 $\\theta>0$ 为未知参数。$X_1,X_2,\\dots,X_n$（$n\\ge2$）是来自该总体的简单随机样本。\n（1）求 $\\theta$ 的矩估计量 $\\hat\\theta_M$；\n（2）求 $\\theta$ 的最大似然估计量 $\\hat\\theta_L$；\n（3）判断 $\\hat\\theta_L$ 是否为 $\\theta$ 的无偏估计；若否，给出一个无偏估计量。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）总体均值\n$$E(X)=\\int_0^1x\\cdot\\theta x^{\\theta-1}\\,dx=\\theta\\int_0^1x^{\\theta}\\,dx=\\frac{\\theta}{\\theta+1}.$$\n令总体均值等于样本均值 $\\bar X=\\frac1n\\sum_{i=1}^nX_i$，即 $\\frac{\\theta}{\\theta+1}=\\bar X$，解得\n$$\\hat\\theta_M=\\frac{\\bar X}{1-\\bar X}.$$\n（2）样本取值在 $(0,1)$ 内时，似然函数为\n$$L(\\theta)=\\prod_{i=1}^n\\theta X_i^{\\theta-1}=\\theta^n\\left(\\prod_{i=1}^nX_i\\right)^{\\theta-1},$$\n对数似然函数为\n$$\\ln L(\\theta)=n\\ln\\theta+(\\theta-1)\\sum_{i=1}^n\\ln X_i.$$\n令\n$$\\frac{d}{d\\theta}\\ln L(\\theta)=\\frac{n}{\\theta}+\\sum_{i=1}^n\\ln X_i=0,$$\n解得 $\\hat\\theta_L=-\\frac{n}{\\sum_{i=1}^n\\ln X_i}$。又 $\\frac{d^2}{d\\theta^2}\\ln L(\\theta)=-\\frac{n}{\\theta^2}<0$，且因 $0<X_i<1$ 有 $\\sum_{i=1}^n\\ln X_i<0$，故驻点为正，确为最大值点，所以 $\\hat\\theta_L=-\\frac{n}{\\sum_{i=1}^n\\ln X_i}$。\n（3）令 $U_i=-\\ln X_i$。对 $u>0$，\n$$P(U_i>u)=P(X_i<e^{-u})=\\int_0^{e^{-u}}\\theta x^{\\theta-1}\\,dx=e^{-\\theta u},$$\n所以 $U_i$ 服从参数为 $\\theta$ 的指数分布，且 $U_1,\\dots,U_n$ 相互独立。于是 $S=\\sum_{i=1}^nU_i=-\\sum_{i=1}^n\\ln X_i$ 的密度为\n$$f_S(s)=\\frac{\\theta^ns^{n-1}e^{-\\theta s}}{(n-1)!}\\quad(s>0).$$\n因此当 $n\\ge2$ 时\n$$E\\left(\\frac1S\\right)=\\int_0^{+\\infty}\\frac1s\\cdot\\frac{\\theta^ns^{n-1}e^{-\\theta s}}{(n-1)!}\\,ds=\\frac{\\theta^n}{(n-1)!}\\int_0^{+\\infty}s^{n-2}e^{-\\theta s}\\,ds=\\frac{\\theta^n}{(n-1)!}\\cdot\\frac{(n-2)!}{\\theta^{n-1}}=\\frac{\\theta}{n-1}.$$\n所以\n$$E(\\hat\\theta_L)=E\\left(\\frac{n}{S}\\right)=\\frac{n\\theta}{n-1}\\ne\\theta,$$\n故 $\\hat\\theta_L$ 不是 $\\theta$ 的无偏估计（其期望大于 $\\theta$）。取\n$$\\tilde\\theta=\\frac{n-1}{n}\\hat\\theta_L=-\\frac{n-1}{\\sum_{i=1}^n\\ln X_i},$$\n则 $E(\\tilde\\theta)=\\frac{n-1}{n}\\cdot\\frac{n\\theta}{n-1}=\\theta$，故 $\\tilde\\theta$ 是 $\\theta$ 的无偏估计。\n评分要点：\n① 正确求出 $E(X)=\\frac{\\theta}{\\theta+1}$，并令其等于样本均值解出矩估计量 $\\hat\\theta_M=\\frac{\\bar X}{1-\\bar X}$（3 分）；\n② 写出似然函数与对数似然函数，求导得到 $\\hat\\theta_L=-\\frac{n}{\\sum\\ln X_i}$，并说明其为最大值点（4 分；漏写 $n$ 或负号、未说明最大性酌情扣分）；\n③ 推出 $-\\ln X_i$ 服从参数为 $\\theta$ 的指数分布，进而求出 $S$ 的分布并计算 $E(1/S)=\\frac{\\theta}{n-1}$，判断 $\\hat\\theta_L$ 有偏，并给出无偏估计量 $\\tilde\\theta=\\frac{n-1}{n}\\hat\\theta_L=-\\frac{n-1}{\\sum\\ln X_i}$（5 分；直接断言有偏而无期望计算最多得部分分）。\n等价表述：矩估计量写成 $\\frac{\\bar X}{1-\\bar X}$ 的其他等价形式均可；无偏估计量写成 $-\\frac{n-1}{\\sum\\ln X_i}$ 或 $\\frac{n-1}{n}\\hat\\theta_L$ 均可；求 $S$ 的分布时用卷积或指数分布的可加性均可；本题要求 $n\\ge2$，$n=1$ 时 $E(1/S)$ 不存在。",
+      "explanation": "主要思路：矩估计用总体矩等于样本矩，本题只需一阶矩；最大似然估计先写似然函数，取对数后求导；判断无偏性需先求出估计量的期望，本题关键是发现 $-\\ln X_i$ 服从指数分布，从而 $S=-\\sum\\ln X_i$ 的密度可求，并算出 $E(1/S)$。易错点：① 把矩估计量与最大似然估计量混为一谈，或解 $E(X)=\\bar X$ 时代数出错；② 最大似然求导时漏掉因子 $n$ 或负号，得到 $-\\frac{1}{\\sum\\ln X_i}$ 等错误结果；③ 误以为最大似然估计一定无偏；④ 把 $E(1/S)$ 直接写成 $1/E(S)$（这是错误的，因为 $1/s$ 不是线性函数）；⑤ 忽略 $n\\ge2$ 的条件。",
+      "tags": [
+        "参数估计",
+        "矩估计",
+        "最大似然估计",
+        "无偏性",
+        "指数分布"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-probability-statistics-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "（数学一、数学三）设随机变量 $X$ 与 $Y$ 的方差均存在且不为零，则下列结论中正确的是（多选）",
+      "options": [
+        {
+          "id": "A",
+          "text": "若 $X$ 与 $Y$ 不相关，则 $X$ 与 $Y$ 相互独立。"
+        },
+        {
+          "id": "B",
+          "text": "若 $X$ 与 $Y$ 相互独立，则 $X$ 与 $Y$ 不相关。"
+        },
+        {
+          "id": "C",
+          "text": "若 $D(X+Y)=D(X)+D(Y)$，则 $X$ 与 $Y$ 不相关。"
+        },
+        {
+          "id": "D",
+          "text": "若 $D(X+Y)=D(X)+D(Y)$，则 $X$ 与 $Y$ 相互独立。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。由方差公式 $$D(X+Y)=D(X)+D(Y)+2\\mathrm{Cov}(X,Y),$$ 且 $\\mathrm{Cov}(X,Y)=\\rho_{XY}\\sqrt{D(X)D(Y)}$，可知 $D(X+Y)=D(X)+D(Y)$ 当且仅当 $\\mathrm{Cov}(X,Y)=0$，即 $X$ 与 $Y$ 不相关，故 C 正确。若 $X$ 与 $Y$ 相互独立，则 $\\mathrm{Cov}(X,Y)=0$，所以 B 正确。A、D 都错误：不相关（或等价地 $D(X+Y)=D(X)+D(Y)$）只说明没有线性相关关系，不能推出相互独立。反例：设 $X$ 服从 $(-1,1)$ 上的均匀分布，$Y=X^2$，则 $E(X)=0$，$E(XY)=E(X^3)=0$，故 $\\mathrm{Cov}(X,Y)=0$，从而 $D(X+Y)=D(X)+D(Y)$ 成立；但 $X$ 与 $Y$ 不独立：$$P\\left(X>\\frac12,\\ Y>\\frac12\\right)=P\\left(X>\\frac{1}{\\sqrt2}\\right)=\\frac12\\left(1-\\frac{1}{\\sqrt2}\\right),$$ 而 $$P\\left(X>\\frac12\\right)P\\left(Y>\\frac12\\right)=\\frac14\\left(1-\\frac{1}{\\sqrt2}\\right),$$ 两者不相等，故 A、D 均不成立。",
+      "tags": [
+        "协方差",
+        "相关系数",
+        "独立性",
+        "方差"
+      ],
+      "source": "原创"
+    }
+  ]
+}

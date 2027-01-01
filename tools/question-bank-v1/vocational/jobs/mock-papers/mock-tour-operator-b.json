@@ -1,0 +1,2065 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-tour-operator-b",
+  "title": "旅行社计调员岗位笔试模拟卷（B卷）",
+  "jobId": "job-tour-operator",
+  "jobTitle": "旅行社计调员",
+  "familyId": "fam-tourism",
+  "familyTitle": "旅游与酒店服务",
+  "directionId": "tour",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "某旅行社设计一条两日游线路，按人均核算成本如下：交通 160 元、住宿 150 元、餐费 80 元、门票 60 元、导游服务费 20 元、保险 10 元。旅行社按总成本加成 15% 确定报价，则该线路每人的报价为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "480 元"
+        },
+        {
+          "id": "B",
+          "text": "528 元"
+        },
+        {
+          "id": "C",
+          "text": "540 元"
+        },
+        {
+          "id": "D",
+          "text": "552 元"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。人均总成本为 160+150+80+60+20+10=480 元，按成本加成 15%，每人报价为 480×(1+15%)=552 元。A 项是未加成的成本价；B 项只加成了 10%；C 项加成比例与题干的 15% 不符。",
+      "tags": [
+        "旅行社计调员",
+        "报价核算",
+        "成本加成"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "团队抵达目的地前，计调员接到酒店通知：因内部排房失误，原订的 12 间双人间只能提供 9 间。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先核实团队人数与用房需求，要求酒店优先解决缺口；同时联系备选酒店，比较距离、标准、价格和可订房量，报告负责人确定方案后第一时间通知导游并向游客做好解释，保留沟通与费用凭证"
+        },
+        {
+          "id": "B",
+          "text": "让导游到酒店后自行处理，计调不再跟进"
+        },
+        {
+          "id": "C",
+          "text": "直接取消该酒店全部用房，让游客自行寻找住宿"
+        },
+        {
+          "id": "D",
+          "text": "要求酒店把游客安排到无资质的民宿，不必考虑住宿标准和安全"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。酒店用房不足属于重大接待异常，计调应先核实用房需求、要求酒店优先补足，同时联系备选酒店并比较距离、标准、价格和可订房量，报告负责人确定方案后及时通知导游、向游客解释并保留凭证。B 项把问题推给导游；C 项直接取消全部用房，风险更大；D 项安排无资质民宿，既降低标准又存在安全风险。",
+      "tags": [
+        "旅行社计调员",
+        "酒店超售",
+        "资源异常"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "某团含司机、导游共 35 人，安排团队午餐。餐厅按 10 人一桌安排，每桌按 10 人标准收费，餐标为 30 元/人，不足一桌按一桌计。该团午餐餐费应为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,050 元"
+        },
+        {
+          "id": "B",
+          "text": "1,200 元"
+        },
+        {
+          "id": "C",
+          "text": "1,350 元"
+        },
+        {
+          "id": "D",
+          "text": "1,500 元"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。35 人按 10 人一桌安排，需要 4 桌（其中最后一桌 5 人，不足一桌按一桌计），每桌按 10 人标准收费，餐费为 4×10×30=1,200 元。A 项按 35 人实计 1,050 元，未执行按桌计费规则；C 项误按 45 人计费，得 1,350 元；D 项误按 5 桌计费，得 1,500 元。",
+      "tags": [
+        "旅行社计调员",
+        "团餐核算",
+        "按桌计费"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "游客报名时提出有严重食物过敏，并携带行动不便的老人同行。计调员在安排团队时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "口头提醒导游即可，不必与餐厅和酒店确认"
+        },
+        {
+          "id": "B",
+          "text": "让游客自行解决饮食和出行，旅行社不介入"
+        },
+        {
+          "id": "C",
+          "text": "在游客名单和接待计划中标注过敏原、饮食禁忌和行动不便情况，提前与餐厅、酒店、景区、车队确认能否满足并记录答复；无法满足的如实告知游客并协商替代方案，提醒导游全程关注，同时告知游客自备必要药品并确认保险信息"
+        },
+        {
+          "id": "D",
+          "text": "为省事把特殊需求从接待计划中删去，以免引起其他游客不满"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。对食物过敏、行动不便等特殊需求，计调应在名单和接待计划中标注，提前与餐厅、酒店、景区和车队确认能否满足并记录答复，无法满足的如实告知并协商，提醒导游关注，同时确认保险信息。A 项仅口头提醒，落实不到位；B 项让游客自行解决，未尽服务义务；D 项删去特殊需求，可能造成严重后果。",
+      "tags": [
+        "旅行社计调员",
+        "特殊需求",
+        "过敏与无障碍"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "某团原订 10 间双人间住 2 晚，游客提出全部升级为舒适型房间，每间每晚需补差价 120 元；另有一名游客要求单独住一间，单房差为每晚 180 元，共 2 晚。升级差价按 10 间计，单人入住不另行增加房间。该团需补收的费用总额是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,400 元"
+        },
+        {
+          "id": "B",
+          "text": "2,580 元"
+        },
+        {
+          "id": "C",
+          "text": "2,940 元"
+        },
+        {
+          "id": "D",
+          "text": "2,760 元"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。升级补差为 10×120×2=2,400 元，单房差为 180×2=360 元，合计 2,400+360=2,760 元。A 项漏计单房差；B 项只算了一晚单房差；C 项多算了一晚单房差，均不正确。",
+      "tags": [
+        "旅行社计调员",
+        "补差核算",
+        "单房差"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "团队结束后，导游交回结算单、票据和一份行程变更说明。计调员核对时发现，其中一项景点变更是途中临时决定的，没有游客签字确认。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先向导游了解变更原因、经过以及是否有旅行社授权或游客同意的证据，核对合同与公司规定，必要时向游客核实，按权限报告负责人后再办理结算；对手续不全的部分暂缓结算并补齐材料"
+        },
+        {
+          "id": "B",
+          "text": "只要导游说“游客都同意”，就直接全额结算，不必补材料"
+        },
+        {
+          "id": "C",
+          "text": "直接要求导游个人承担全部变更费用，不向负责人报告"
+        },
+        {
+          "id": "D",
+          "text": "把变更说明销毁，按原合同金额结算"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。结算审核应坚持凭证和授权依据：先了解变更原因、经过和是否有旅行社授权或游客同意证据，核对合同与公司规定，必要时向游客核实，按权限报告负责人；手续不全的部分暂缓结算并补材料。B 项仅凭导游口头说明就结算，风险高；C 项直接让导游承担全部费用，未经核实和审批；D 项销毁变更说明，属于掩盖问题。",
+      "tags": [
+        "旅行社计调员",
+        "变更单",
+        "结算审核"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-03",
+      "topic": "导游讲解技巧",
+      "prompt": "导游小周在带团前了解到，团内既有对历史很感兴趣的退休教师，也有第一次出远门的中学生。他据此制定了不同的讲解方案，为不同游客确定了讲解的重点和深度。小周的做法主要体现了导游讲解的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "针对性原则"
+        },
+        {
+          "id": "B",
+          "text": "客观真实性原则"
+        },
+        {
+          "id": "C",
+          "text": "灵活性原则"
+        },
+        {
+          "id": "D",
+          "text": "趣味性原则"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。针对性原则要求导游从游客的实际情况出发，根据游客的年龄、职业、兴趣和知识背景等确定讲解内容与深度，做到因人而异、有的放矢。B 客观真实性原则强调讲解内容要有依据、不编造；C 灵活性原则强调根据游览中的临时变化随机调整；D 趣味性原则强调讲解生动有趣。题干的关键是导游事先针对不同游客制定了不同方案，故选 A。",
+      "tags": [
+        "导游讲解原则",
+        "针对性",
+        "因人施讲"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-03",
+      "topic": "旅游合同与违约责任",
+      "prompt": "某旅游团原定前往一处山区景点，出发前当地突发强降雨并发布地质灾害气象风险预警，前往景区的道路存在安全隐患。旅行社与游客协商后决定取消该景点，改游附近的室内博物馆，并相应退还费用差额。下列关于该情形的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因不可抗力等不可归责于双方的原因导致合同不能按原计划履行的，旅行社与旅游者可以协商变更合同；协商不成的，可以依法解除合同并合理处理相关费用"
+        },
+        {
+          "id": "B",
+          "text": "旅行社应当坚持按原行程游览，游客不得要求变更"
+        },
+        {
+          "id": "C",
+          "text": "行程变更属于旅行社违约，无论何种原因旅行社都应全额赔偿游客全部团费"
+        },
+        {
+          "id": "D",
+          "text": "游客只能自行放弃行程，已交费用一律不予退还"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。强降雨和地质灾害预警属于不可抗力或不可归责于双方的原因，导致原定行程存在安全风险时，双方可以协商变更合同；协商不成的，可以依法解除合同，并按照法律规定和合同约定合理处理费用。B 错误：安全风险面前不能机械坚持原行程；C 错误：因不可抗力导致变更的，旅行社依法可以部分或全部免除责任，并非一律全额赔偿；D 错误：解除合同后费用应按实际支出和法律规定合理处理，并非一律不退。",
+      "tags": [
+        "旅游合同",
+        "不可抗力",
+        "合同变更",
+        "合同解除"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-03",
+      "topic": "中国民族民俗",
+      "prompt": "导游带团到傣族村寨体验泼水节。部分游客想随意进入村民家中拍照，还有人准备把水泼向正在举行仪式的老人。作为导游，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提前向游客说明泼水节的习俗和礼仪，提醒尊重当地风俗，进入民居或拍摄他人前先征得同意，不向老人和仪式参与者随意泼水"
+        },
+        {
+          "id": "B",
+          "text": "为了活跃气氛，鼓励游客随意泼水、进入民居拍照"
+        },
+        {
+          "id": "C",
+          "text": "告诉游客只要付费就可以不受限制地参与和拍摄"
+        },
+        {
+          "id": "D",
+          "text": "禁止游客参与任何活动，要求大家留在车上"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。体验民族节庆时，导游应提前介绍当地习俗和礼仪，引导游客尊重民族风俗和居民生活，进入民居、拍摄他人前先征得同意，泼水也要注意对象和方式，A 正确。B 鼓励随意泼水和进入民居拍照，容易冒犯当地居民；C 把付费当作突破礼仪和隐私的理由，是错误的；D 完全禁止参与，既影响体验也没有做到合理引导。",
+      "tags": [
+        "民族民俗",
+        "泼水节",
+        "文明旅游",
+        "尊重风俗"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-04",
+      "topic": "游览、餐饮与住宿服务",
+      "prompt": "某团在一家餐厅用午餐，游客中有两位对海鲜过敏。团队到达餐厅后，地陪小陈发现当天的团队餐中有一道菜含虾。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让过敏游客自己挑去虾再吃其他菜"
+        },
+        {
+          "id": "B",
+          "text": "认为团队餐已提前订好，不必变动，照常上菜"
+        },
+        {
+          "id": "C",
+          "text": "提前向餐厅说明游客的过敏情况，请餐厅调整或另做不含过敏原的菜品，并提醒游客注意饮食安全"
+        },
+        {
+          "id": "D",
+          "text": "让过敏游客到旁边自行解决用餐，导游带其他游客用餐"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。游客有过敏等特殊饮食需求时，导游应提前告知餐厅，请餐厅调整菜品或另行准备，并提醒游客注意食品安全，必要时协助游客另行就餐。A 仅挑去虾并不能保证菜品不含过敏原；B 明知游客过敏仍照常上菜，存在明显安全风险；D 把过敏游客排除在团队用餐之外，做法生硬，也没有积极帮助解决问题。",
+      "tags": [
+        "餐饮服务",
+        "特殊饮食需求",
+        "食品安全"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-04",
+      "topic": "旅游安全与突发事件法规",
+      "prompt": "某旅行社组织游客前往一处山地景区，出发前气象部门发布暴雨预警，景区部分路段存在落石风险。旅行社工作人员认为行程已售出，仍按原计划发团，也未向游客作安全提示。对该做法的判断，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要游客签字同意，旅行社就可以不采取任何安全措施"
+        },
+        {
+          "id": "B",
+          "text": "天气变化属于不可抗力，旅行社无需履行安全提示和风险防范义务"
+        },
+        {
+          "id": "C",
+          "text": "旅行社应当关注气象和景区安全信息，及时评估风险，向旅游者作出真实说明和明确警示；必要时调整或取消高风险行程，并做好应急处置准备"
+        },
+        {
+          "id": "D",
+          "text": "安全提示只是导游的个人行为，与旅行社无关"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。旅行社应当关注目的地气象、交通和景区安全信息，对可能危及游客安全的情形作出真实说明和明确警示，必要时调整或取消高风险行程，并做好应急预案。A 错误：游客签字不能免除旅行社法定的安全保障义务；B 错误：即使属于不可抗力，旅行社仍应履行提示、警示、救助和减损义务；D 错误：安全保障是旅行社的法定义务，不只是导游个人行为。",
+      "tags": [
+        "旅游安全",
+        "安全警示",
+        "旅行社义务",
+        "风险防范"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-04",
+      "topic": "中国宗教文化",
+      "prompt": "导游带团参观一座佛教寺院，游客看到山门内第一重殿中供奉着笑容可掬的弥勒像，两侧为四大天王像。这重殿宇通常是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "大雄宝殿"
+        },
+        {
+          "id": "B",
+          "text": "藏经阁"
+        },
+        {
+          "id": "C",
+          "text": "天王殿"
+        },
+        {
+          "id": "D",
+          "text": "方丈室"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。佛教寺院中，山门后的第一重殿通常是天王殿，正中供奉弥勒菩萨，两侧供奉四大天王，背面常供韦驮。A 大雄宝殿是寺院的主体建筑，供奉佛像；B 藏经阁用于收藏经书；D 方丈室是住持居住和接待的地方。",
+      "tags": [
+        "佛教寺院",
+        "天王殿",
+        "宗教建筑"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-05",
+      "topic": "游客个别要求与投诉处理",
+      "prompt": "游客老李在行程中途提出要离团去探望亲戚，不再参加后续游览，并打算第二天自行到下一站与团队会合。导游小吴的下列做法中，最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接同意，不必询问原因和去向"
+        },
+        {
+          "id": "B",
+          "text": "以团队必须统一行动为由，拒绝其任何离团请求"
+        },
+        {
+          "id": "C",
+          "text": "让老李把行李交给导游后自行离开，不必办理任何手续"
+        },
+        {
+          "id": "D",
+          "text": "了解离团原因和去向，说明离团期间的安全注意事项及相关费用按合同约定处理，请其签署离团确认并保持联系，同时向旅行社报告"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。游客中途离团，导游应了解原因和去向，说明安全注意事项和费用处理方式，办理离团确认手续，保持联系并向旅行社报告，以便掌握团队情况。A 不询问原因、不办手续，游客安全和后续服务都缺乏保障；B 对合理诉求一概拒绝，过于生硬；C 不办理手续也不提醒安全，一旦发生问题难以厘清责任。",
+      "tags": [
+        "个别要求",
+        "中途离团",
+        "安全提示"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-05",
+      "topic": "旅游资源保护与文明旅游",
+      "prompt": "某热门景区在节假日游客量接近最大承载量，入口处出现长时间排队和拥挤，部分游客翻越护栏进入未开放区域拍照。景区管理方和带团导游的下列做法中，最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续售票并放行游客，以增加景区收入"
+        },
+        {
+          "id": "B",
+          "text": "对翻越护栏的游客不予理会，避免发生冲突"
+        },
+        {
+          "id": "C",
+          "text": "关闭景区全部区域，禁止任何游客进入"
+        },
+        {
+          "id": "D",
+          "text": "景区应及时采取分流、限流等措施，必要时暂停售票并发布提示；导游应劝阻游客翻越护栏，说明未开放区域的安全风险，并引导团队有序游览"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。景区接近最大承载量时，应及时采取分流、限流、暂停售票等措施，保障游览安全和资源环境；导游应劝阻游客进入未开放区域，说明安全风险并引导团队有序游览，D 正确。A 无视承载量和安全风险继续放行；B 对翻越护栏行为不劝阻，可能引发安全事故；C 一律关闭全部区域，措施过当，也不符合合理管理的要求。",
+      "tags": [
+        "景区承载量",
+        "旅游资源保护",
+        "文明旅游",
+        "安全提示"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-05",
+      "topic": "中国建筑与园林",
+      "prompt": "某江南私家园林面积不大，造园者一方面在园内高处建亭，让游客登亭时能望见园外的远山与古塔，把它们纳入园中景致；另一方面用高墙遮挡园外杂乱的民居，使园内景观不受干扰。该园林运用的主要造园手法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对景与框景"
+        },
+        {
+          "id": "B",
+          "text": "夹景与漏景"
+        },
+        {
+          "id": "C",
+          "text": "添景与对景"
+        },
+        {
+          "id": "D",
+          "text": "借景与障景"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。把园外的远山、古塔组织到园内视野中，属于借景；用高墙遮挡园外杂乱民居、避免一览无余，属于障景。A 对景是在视线相对位置设置景物，框景是用门、窗、洞门等框取景色；B 夹景是两侧景物夹峙形成视线通道，漏景是透过漏窗、花墙等看到若隐若现的景物；C 添景是在近处添置前景以丰富层次。",
+      "tags": [
+        "古典园林",
+        "借景",
+        "障景",
+        "造园手法"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-06",
+      "topic": "旅游事故与应急处置",
+      "prompt": "某团在景区游览时，一位老年游客突然面色苍白、头晕并坐在路边。导游小郑赶到后，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即把老人搀扶起来继续游览，以免耽误团队行程"
+        },
+        {
+          "id": "B",
+          "text": "让老人就地休息并了解其不适情况，不随意搬动或喂药；情况严重时立即拨打急救电话，安排人员陪同就医，同时报告旅行社并照看其他游客"
+        },
+        {
+          "id": "C",
+          "text": "给老人服用自己随身携带的止痛药，等其症状缓解后再说"
+        },
+        {
+          "id": "D",
+          "text": "让全团游客围住老人，由游客自行判断病情并决定是否送医"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。游客突发不适时，应让其就地休息、了解情况，不随意搬动或擅自喂药；情况严重时及时拨打急救电话并安排陪同就医，同时报告旅行社、照看其他游客，B 正确。A 强行让老人继续游览可能加重不适；C 导游擅自给游客用药存在风险；D 让游客围观和自行判断病情，既不专业也可能延误救治。",
+      "tags": [
+        "突发疾病",
+        "应急处置",
+        "安全第一"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-06",
+      "topic": "旅游投诉与纠纷处理",
+      "prompt": "某游客认为旅行社安排的酒店标准与合同约定不符，在与旅行社交涉未果后，准备进一步依法维权。下列关于其维权方式的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "游客可以直接扣留旅行社的车辆和导游作为“抵押”"
+        },
+        {
+          "id": "B",
+          "text": "游客可以依法向旅游投诉处理机构投诉，也可以根据合同约定申请仲裁或者向人民法院提起诉讼，并注意保存合同、行程单、发票、照片和沟通记录等证据"
+        },
+        {
+          "id": "C",
+          "text": "游客只要在社交平台发布不实言论，就能立即获得赔偿"
+        },
+        {
+          "id": "D",
+          "text": "游客与旅行社的纠纷只能由旅游投诉处理机构处理，不能通过其他途径解决"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。发生旅游纠纷，旅游者可以依法通过协商、调解、依据仲裁协议申请仲裁或者向人民法院提起诉讼等途径解决，并应注意保存合同、行程单、发票、照片、聊天记录等证据，B 正确。A 错误：扣留车辆、限制他人人身自由属于违法行为；C 错误：发布不实言论可能构成侵权，不能作为索赔依据；D 错误：旅游投诉处理机构的调解并非唯一途径，调解不成或不愿调解的，可以依法申请仲裁或提起诉讼。",
+      "tags": [
+        "旅游纠纷",
+        "维权途径",
+        "证据",
+        "旅游投诉"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-06",
+      "topic": "中国饮食、茶文化与非遗",
+      "prompt": "导游带团到茶馆品茶，茶艺师介绍所泡的茶汤色金黄、滋味醇厚回甘，加工工艺属于“半发酵”。按加工工艺和发酵程度划分，这种茶属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "绿茶"
+        },
+        {
+          "id": "B",
+          "text": "乌龙茶（青茶）"
+        },
+        {
+          "id": "C",
+          "text": "红茶"
+        },
+        {
+          "id": "D",
+          "text": "黑茶"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。我国茶叶按加工工艺和发酵程度一般分为绿茶、白茶、黄茶、青茶（乌龙茶）、红茶、黑茶六大类，其中乌龙茶属于半发酵茶，B 正确。绿茶是不发酵茶，红茶是全发酵茶，黑茶是后发酵茶，均与“半发酵”不符。",
+      "tags": [
+        "茶文化",
+        "茶叶分类",
+        "乌龙茶"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "团队出发后，计调员的跟踪协调工作包括（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "保持与导游、地接社和供应商的联络，掌握团队行程动态和接待质量"
+        },
+        {
+          "id": "B",
+          "text": "导游报告异常后，让导游自行决定，计调不必跟进或记录"
+        },
+        {
+          "id": "C",
+          "text": "游客对行程提出异议时，计调直接答应游客所有赔偿要求以平息事态"
+        },
+        {
+          "id": "D",
+          "text": "遇交通延误、天气变化、资源接待异常等情况，及时核实信息、按预案和权限协调处置，并向负责人报告、做好记录"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。团队出发后，计调要保持与导游、地接社和供应商的联络，掌握行程动态和接待质量；遇异常及时核实、按预案和权限协调，并报告负责人、做好记录。B 项对异常不跟进、不记录，后台失控；C 项未经核实和授权就答应全部赔偿要求，超出权限并可能损害旅行社合法权益。",
+      "tags": [
+        "旅行社计调员",
+        "团队跟踪",
+        "异常处理"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "关于计调员的合同、单证与结算管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为操作方便，可以把团款转入个人账户，月底再统一交给公司"
+        },
+        {
+          "id": "B",
+          "text": "供应商提出不开发票可给更低价格时，计调可以接受，只要总价便宜"
+        },
+        {
+          "id": "C",
+          "text": "团队结束后，计调应核对行程单、变更单、游客签字确认、供应商签单和发票等，按合同约定和审批流程办理结算"
+        },
+        {
+          "id": "D",
+          "text": "与供应商签订协议时，应明确服务标准、价格、结算周期、变更取消规则、安全责任和违约责任"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。团队结束后应按合同和审批流程，核对行程单、变更单、游客确认、供应商签单和发票后结算；与供应商的协议应明确服务标准、价格、结算周期、变更取消规则、安全责任和违约责任。A 项团款进个人账户，资金脱离监管；B 项为低价接受不开发票，存在财务和税务风险。",
+      "tags": [
+        "旅行社计调员",
+        "结算管理",
+        "合同合规"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "计调员在编制行程单、安排文化体验项目时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "行程单和宣传资料中对景点历史文化的介绍准确、有依据，民间传说标明为传说，不把传说写成史实"
+        },
+        {
+          "id": "B",
+          "text": "安排民俗、宗教场所参观时，提醒游客尊重当地风俗和礼仪，交代注意事项，不安排低俗或强制消费项目"
+        },
+        {
+          "id": "C",
+          "text": "为吸引游客，可以编造“独家秘闻”“千年未解之谜”等未经证实的内容"
+        },
+        {
+          "id": "D",
+          "text": "游客报名时只需关心价格，文化背景和当地禁忌不必提前告知"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。行程单和宣传资料对历史文化的介绍应准确、有依据，传说应标明为传说；安排民俗、宗教场所参观要提醒游客尊重当地风俗礼仪，不安排低俗或强制消费项目。C 项编造未经证实的内容属于虚假宣传；D 项不告知文化背景和当地禁忌，容易引发失礼和冲突。",
+      "tags": [
+        "旅行社计调员",
+        "行程单",
+        "文化尊重"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-01",
+      "topic": "旅游法与旅游者权益",
+      "prompt": "根据我国旅游法律的基本原则，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "旅游者有权知悉旅游产品和服务的真实情况，经营者不得作虚假宣传"
+        },
+        {
+          "id": "B",
+          "text": "旅游者的人格尊严、民族风俗习惯和宗教信仰应当受到尊重，经营者不得歧视、侮辱旅游者"
+        },
+        {
+          "id": "C",
+          "text": "旅行社可以未经旅游者同意，擅自将包价旅游合同中的接待业务转委托给其他旅行社，旅游者不得提出异议"
+        },
+        {
+          "id": "D",
+          "text": "旅游者在旅游活动中受到人身、财产损害的，只能自行承担全部后果，无权依法请求赔偿"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。旅游者依法享有知情权，经营者应如实提供信息，A 正确；旅游者的人格尊严、民族风俗习惯和宗教信仰受法律保护，经营者不得歧视、侮辱，B 正确。C 错误：旅行社将包价旅游合同中的接待业务委托给其他旅行社，应当经旅游者同意，并对委托业务承担责任；D 错误：旅游者因旅游经营者违约或侵权受到损害的，有权依法请求赔偿。",
+      "tags": [
+        "旅游者权益",
+        "知情权",
+        "受尊重权",
+        "依法求偿"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-02",
+      "topic": "团队接待流程",
+      "prompt": "关于团队接待流程，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "地陪在接站前应核对接待计划、确认航班或车次动态，并与司机确认接站时间和地点"
+        },
+        {
+          "id": "B",
+          "text": "团队入住酒店后，导游即可让游客自由活动，不必再核对日程和次日安排"
+        },
+        {
+          "id": "C",
+          "text": "接到团队后，导游应致欢迎辞，并做好首次沿途导游，介绍本地概况和入住酒店注意事项"
+        },
+        {
+          "id": "D",
+          "text": "团队离店前，导游应协助游客办理退房、清点行李与人数，并提前落实叫早、用餐和出发时间"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。接站前核对计划、确认交通动态并与司机对接，是保证接站顺利的基础，A 正确；接到团队后致欢迎辞、开展首次沿途导游，有助于游客了解目的地和入住安排，C 正确；离店前协助退房、清点行李人数并落实叫早、用餐和出发时间，属于送站前的必要工作，D 正确。B 错误：入住后导游仍应核对日程、明确次日集合安排并提醒注意事项，不能放任不管。",
+      "tags": [
+        "团队接待",
+        "接站",
+        "送站",
+        "服务流程"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-02",
+      "topic": "中国历史文化",
+      "prompt": "关于中国历史文化，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "甲骨文是商朝时期的文字，主要刻写在龟甲和兽骨上，是研究商朝历史的重要资料"
+        },
+        {
+          "id": "B",
+          "text": "“三皇五帝”的事迹均有确凿的文献和考古证据，讲解时可以作为信史向游客介绍"
+        },
+        {
+          "id": "C",
+          "text": "科举制度创立于隋朝，在唐朝得到发展，至清末被废除"
+        },
+        {
+          "id": "D",
+          "text": "《史记》是司马迁撰写的纪传体通史，记载了从传说中的黄帝到汉武帝时期的历史"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。甲骨文是商朝刻在龟甲、兽骨上的文字，是研究商朝历史的重要资料，A 正确；科举制创立于隋朝、发展于唐朝、废除于清末，C 正确；《史记》是司马迁所著纪传体通史，记事上起传说中的黄帝，下至汉武帝时期，D 正确。B 错误：“三皇五帝”属于远古传说，不同古籍记载不一，不能视为均有确凿证据的信史。",
+      "tags": [
+        "甲骨文",
+        "科举制",
+        "史记",
+        "中国历史文化"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-03",
+      "topic": "旅游合同与违约责任",
+      "prompt": "关于旅游合同与违约责任，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "旅行社因未达到约定人数不能出团时，可以无需提前通知旅游者，直接取消行程且不承担任何责任"
+        },
+        {
+          "id": "B",
+          "text": "因不可抗力等不可归责于双方的原因导致合同不能履行的，应当根据不可抗力的影响，部分或者全部免除责任，但法律另有规定的除外"
+        },
+        {
+          "id": "C",
+          "text": "旅行社擅自变更行程、减少游览项目或者降低服务标准的，应当依法承担违约责任；旅游者可以要求其采取补救措施或者赔偿损失"
+        },
+        {
+          "id": "D",
+          "text": "旅游者在行程结束前解除合同的，旅行社一律不退还任何费用"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。不可抗力导致合同不能履行的，应根据其影响部分或全部免除责任，B 正确；旅行社擅自变更行程、减少项目或降低服务标准的，应依法承担违约责任，旅游者可以要求补救或赔偿，C 正确。A 错误：因未达到约定人数不能出团的，旅行社应依法提前通知旅游者，协商处理，不能不作通知、不承担责任；D 错误：旅游者解除合同的，旅行社应在扣除必要的费用后，将余款退还旅游者，并非一律不退。",
+      "tags": [
+        "旅游合同",
+        "违约责任",
+        "不可抗力",
+        "合同解除"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-04",
+      "topic": "游览、餐饮与住宿服务",
+      "prompt": "关于游览、餐饮与住宿服务，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "游客在景点自由活动时，导游可以离开景区处理其他事务，不必约定集合时间和地点"
+        },
+        {
+          "id": "B",
+          "text": "团队用餐前，导游应提前核实用餐时间、人数、餐标以及游客的特殊饮食需求，并提醒餐厅做好安排"
+        },
+        {
+          "id": "C",
+          "text": "游客入住酒店后，导游应介绍酒店主要设施和注意事项，提醒游客妥善保管贵重物品，并落实叫早时间"
+        },
+        {
+          "id": "D",
+          "text": "游览过程中，导游应留意游客的身体状况和队伍情况，做好安全提示与人数清点，防止游客走失"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。用餐前核实用餐信息并照顾特殊饮食需求，是餐饮服务的基本要求，B 正确；入住后介绍酒店设施与注意事项、提醒保管贵重物品并落实叫早，是住宿服务的应有内容，C 正确；游览中关注游客身体状况、及时清点人数和做好安全提示，有助于防止走失和意外，D 正确。A 错误：游客自由活动时，导游必须约定集合时间和地点，并做好安全提醒，不能擅自离岗。",
+      "tags": [
+        "游览服务",
+        "餐饮服务",
+        "住宿服务",
+        "安全提示"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "某团游览途中，因部分景点调整，几名游客对更换后的景点不满，拒绝上车，现场协调困难，导游向计调员求助。请回答：\n(1) 计调员应立即了解和核实哪些情况（至少三点）；\n(2) 应如何协助导游处置（至少四点）；\n(3) 事后应如何复盘改进（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①变更原因、是否经过授权和游客同意，有无书面确认；②游客的具体诉求、情绪状态和人数，是否影响安全和后续行程；③当前时间、位置、天气、车辆和后续安排，评估滞留风险；④合同约定和公司可给出的处理口径。\n(2) ①提醒导游先确保游客安全和现场秩序，避免冲突升级，必要时联系景区或警方协助；②通过电话或游客代表沟通，耐心倾听、说明情况、表达歉意，提出可行方案；③按权限给出恢复部分原安排、调整顺序或按合同处理费用等方案，不擅自承诺赔偿；④向负责人报告并按指示处理，保留沟通记录；⑤通知后续餐厅、酒店、景区调整时间，防止连锁影响。\n(3) ①复盘变更决策是否及时、信息传递是否清楚、游客同意手续是否完善；②检查线路设计是否留有缓冲、备选方案是否充分；③完善变更沟通话术和授权流程，加强导游培训；④将游客反馈分类归档，作为线路优化和供应商评估依据。\n评分要点：第(1)问每答出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查计调员在团队现场出现游客不满、拒绝上车等情况时的后台支援、授权边界和复盘能力。处置要把游客安全和现场秩序放在前面，同时通过沟通和合理方案化解矛盾。常见错误是让导游“自己搞定”、擅自答应赔偿，或事后不追溯变更手续和流程问题。",
+      "tags": [
+        "旅行社计调员",
+        "现场协调",
+        "游客不满"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "计调员小周在处理团款和游客资料时遇到以下情况：\n①一家供应商提出“不开发票、把团款转入个人账户”可以再便宜一些；\n②为方便联系，小周准备把含游客身份证号、手机号的名单发到公开社交群；\n③某车队报价明显低于市场价，但无法提供运营资质证明。\n请回答：\n(1) 分别指出上述做法或安排存在的问题（至少三点）；\n(2) 计调员应如何处理和规范操作（至少四点）；\n(3) 规范合同、资金和游客信息管理对旅行社经营的意义（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①不开发票、转入个人账户，资金脱离公司监管，存在财务、税务和廉洁风险，也给游客维权留下隐患；②在公开群发布游客身份证号、手机号，超出业务必要范围，容易造成个人信息泄露和滥用；③选用无运营资质的车队，难以保障车辆和司机安全，发生事故时责任和理赔风险大。\n(2) ①拒绝个人账户收款和不开发票的要求，团款通过对公渠道收取并按规定开具票据；②与有资质的供应商签订书面合同，明确服务标准、价格、结算、安全责任和违约责任；③游客信息按最小必要收集，限授权人员使用，不发送到公开群或私人账号，传递时做好去标识化或加密，用后妥善保管；④对明显低于市场价的资源保持警惕，核验资质和接待能力，按公司采购与审批流程办理；⑤发现违规情形及时向负责人报告，必要时调整或终止合作，并做好记录。\n(3) ①保障团款安全，防止财务漏洞和利益输送，维护旅行社合法权益；②明确各方责任，减少服务纠纷和事故风险，保障游客人身财产安全；③保护游客个人信息，避免泄露和投诉，维护企业信誉；④规范经营有助于提升服务质量、通过检查并实现持续经营。\n评分要点：第(1)问每指出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查计调员对团款管理、游客个人信息保护和供应商资质审核的合规意识。低价、便利不能成为绕过公司制度和安全底线的理由。常见错误是认为“便宜就好”“发群里方便联系”，忽视资金安全、信息泄露和无资质接待的风险。",
+      "tags": [
+        "旅行社计调员",
+        "合规管理",
+        "个人信息保护"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-operator-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-operator",
+      "topic": "岗位专项",
+      "prompt": "某旅行社近三个月的团队复盘发现：同一线路多次出现游客投诉餐标与宣传不符、住宿临时更换、导游漏接游客和变更未留确认单等问题。请回答：\n(1) 应从哪些方面分析原因（至少四点）；\n(2) 提出针对性改进措施（至少三点）；\n(3) 如何跟踪验证改进效果（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①产品设计与宣传是否一致，报价单和行程单是否写清餐标、住宿标准及包含项目；②供应商选择和合同是否规范，接待能力与履约情况；③预订、确认、变更和交接流程是否闭环，信息传递是否及时；④导游培训、出团交底和现场执行是否到位；⑤投诉和异常记录是否完整、是否做原因分析；⑥旺季资源紧张、成本控制是否影响服务标准。\n(2) ①统一产品宣传与合同口径，完善行程单和报价单，明确餐标、住宿、退改等事项；②严格供应商准入、评估和退出机制，重要资源准备备选并签订书面协议；③建立预订、确认、变更、交接闭环，变更必须取得游客确认并留痕；④加强导游岗前培训和出团交底，明确接站、集合和变更处理要求；⑤设立质量抽检和投诉快速响应机制，责任到人、限期整改；⑥在成本可控前提下合理定价，避免压价导致服务缩水。\n(3) ①跟踪同类投诉数量、处理时长和游客满意度变化；②抽查合同、确认单、变更单和导游交底记录是否齐全；③对供应商履约质量定期评价，对比整改前后指标；④开展回访和复盘，形成问题清单并逐项销号验证。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查计调员从重复出现的问题中查找流程、供应商、交接和成本管控原因，并提出可执行的改进和验证措施。复盘不能停留在“加强管理”，而要落到行程单、合同、变更单和交底记录等具体环节。常见错误是只处理个别投诉、不追溯流程漏洞，或改进措施没有责任人和验证指标。",
+      "tags": [
+        "旅行社计调员",
+        "质量改进",
+        "复盘"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-operator"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-01",
+      "topic": "旅游法与旅游者权益",
+      "prompt": "请简述旅游者在旅游活动中依法享有的主要权利，并说明旅游者应履行的主要义务。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要权利：知悉旅游产品和服务真实情况的知情权；自主选择旅游产品和服务的权利；获得质量保障、价格合理等公平交易的权利；因旅游经营者违约或侵权受到损害时依法求偿的权利；人格尊严、民族风俗习惯和宗教信仰受到尊重的权利；人身、财产安全受到保障的权利；对旅游经营者提出批评、建议和投诉举报的监督权；个人信息依法受到保护的权利；老年人、未成年人、残疾人等特殊群体依法享有的便利和保障。\n(2) 主要义务：遵守法律法规、公共秩序和社会公德；尊重当地的风俗习惯、文化传统和宗教信仰；爱护旅游资源，保护生态环境，遵守文明旅游行为规范；如实告知与旅游活动相关的个人健康信息，遵守安全警示规定；配合旅行社、导游和有关部门的安全防范与应急处置措施；遵守合同约定，不擅自离团、不从事违法活动；因自身过错造成损失的，依法承担相应责任。\n评分要点：权利答出“知情、自主选择、公平交易、依法求偿、受尊重、安全保障、监督投诉”中 5 项以上得 3 分；义务答出“守法守序、尊重风俗、爱护资源环境、如实告知健康信息、配合安全措施、遵守合同”中 4 项以上得 3 分。意思相近即可，共 6 分。",
+      "explanation": "本题考查旅游者的权利与义务。旅游者权利可围绕“知情—选择—公平交易—安全保障—求偿—受尊重—监督”记忆；义务则强调文明旅游、如实告知、配合安全和遵守合同。常见错误是只答权利而忽略义务，或把旅游者义务理解为“一切风险自行承担”。",
+      "tags": [
+        "旅游者权利",
+        "旅游者义务",
+        "旅游法"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-04",
+      "topic": "游览、餐饮与住宿服务",
+      "prompt": "地陪小周带团入住酒店并安排团队用餐。请简述他在“入住酒店”和“团队用餐”两个环节应做好的主要服务工作。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 入住酒店环节：提前核对团队用房数量、房型和入住时间；到达后协助办理入住手续，合理分房、发放房卡；介绍酒店主要设施、安全通道、贵重物品保管和注意事项；提醒游客遵守酒店规定、注意人身和财物安全；落实叫早时间，与领队或全陪商定查房安排；离店前协助退房、清点行李与人数，处理遗留物品。\n(2) 团队用餐环节：提前与餐厅核实用餐时间、人数、餐标和特殊饮食需求；到达后引导游客入座，介绍当地特色菜品和用餐注意事项；巡视用餐情况，协调上菜速度、菜品质量和服务问题；提醒游客注意饮食卫生，不劝酒、不酗酒；尊重游客的饮食习惯和禁忌，不强制消费或诱导另行付费；按约定完成用餐结算手续。\n评分要点：入住环节答出“提前确认用房、协助入住分房、介绍酒店设施与注意事项、落实叫早、离店退房”中 4 项以上得 3 分；用餐环节答出“提前核实餐标人数和特殊需求、引导入座、巡视协调、提醒食品安全、不强制消费”中 4 项以上得 3 分。意思相近即可，共 6 分。",
+      "explanation": "本题考查团队住宿与餐饮服务。住宿服务的关键是“提前核实、分房有序、提醒安全、离店清点”；餐饮服务的关键是“提前对接、照顾差异、巡视协调、注意食品安全和不强制消费”。常见错误是把用餐安排完全交给餐厅而不再巡视，或忽视游客的过敏、宗教饮食等特殊需求。",
+      "tags": [
+        "住宿服务",
+        "餐饮服务",
+        "团队接待"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-06",
+      "topic": "中国饮食、茶文化与非遗",
+      "prompt": "请简述中国茶的六大基本类别及其主要加工特点，并说明导游带团品茶或观看茶艺表演时应注意的礼仪和文明旅游要求。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 六大茶类及加工特点：绿茶，不发酵，主要经杀青、揉捻、干燥等工序；白茶，微发酵，主要经萎凋、干燥；黄茶，轻发酵，关键工序是闷黄；青茶（乌龙茶），半发酵，经做青、炒青、揉捻、烘焙等工序；红茶，全发酵，经萎凋、揉捻、发酵、干燥；黑茶，后发酵，常经渥堆等工序。\n(2) 礼仪与文明要求：提前了解当地饮茶习俗和茶馆规定，并向游客作简要介绍；尊重茶艺师和当地居民，观看表演时保持安静，不随意触碰茶具、茶叶；接茶、奉茶注意礼节，如双手递接、先宾后主、斟茶不宜过满等；引导游客文明品茶，不喧哗、不浪费、不酗酒；购物和消费应自愿，不强制消费、不诱导高价茶叶；尊重传统制茶技艺等非物质文化遗产及其传承人；讲解茶文化时区分传说与史实，不编造历史。\n评分要点：六大茶类答全得 3 分，少 1—2 类得 2 分；加工特点答出“不发酵、微发酵、轻发酵、半发酵、全发酵、后发酵”中 4 类以上得 1.5 分；礼仪和文明要求答出“事先了解、尊重茶艺师与习俗、文明品茶、自愿消费、尊重非遗、区分传说与史实”中 4 点以上得 1.5 分。意思相近即可，共 6 分。",
+      "explanation": "本题考查茶叶分类和茶文化旅游服务。六大茶类的划分依据主要是加工工艺和发酵程度，而不是产地或颜色名称；品茶和茶艺体验中，导游应做到事先了解、尊重茶俗、文明参与、理性消费。常见错误是把乌龙茶与红茶混淆、把黑茶的后发酵说成不发酵，以及忽视自愿消费和尊重传承人的要求。",
+      "tags": [
+        "茶文化",
+        "茶叶分类",
+        "茶艺礼仪",
+        "非遗"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-tour-operator-07",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-tour-operator-08",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-tour-operator-09",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-tour-operator-10",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-tour-operator-11",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-tour-operator-12",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-tour-guide-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-tour-policy-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-tour-culture-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-tour-guide-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-tour-policy-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-tour-culture-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-tour-guide-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-tour-policy-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-tour-culture-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-tour-guide-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-tour-policy-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-tour-culture-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-tour-operator-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-tour-operator-17",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-tour-operator-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-tour-policy-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-tour-guide-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-tour-culture-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-tour-policy-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-tour-guide-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-tour-operator-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①变更原因、是否经过授权和游客同意，有无书面确认；②游客的具体诉求、情绪状态和人数，是否影响安全和后续行程；③当前时间、位置、天气、车辆和后续安排，评估滞留风险；④合同约定和公司可给出的处理口径。\n(2) ①提醒导游先确保游客安全和现场秩序，避免冲突升级，必要时联系景区或警方协助；②通过电话或游客代表沟通，耐心倾听、说明情况、表达歉意，提出可行方案；③按权限给出恢复部分原安排、调整顺序或按合同处理费用等方案，不擅自承诺赔偿；④向负责人报告并按指示处理，保留沟通记录；⑤通知后续餐厅、酒店、景区调整时间，防止连锁影响。\n(3) ①复盘变更决策是否及时、信息传递是否清楚、游客同意手续是否完善；②检查线路设计是否留有缓冲、备选方案是否充分；③完善变更沟通话术和授权流程，加强导游培训；④将游客反馈分类归档，作为线路优化和供应商评估依据。\n评分要点：第(1)问每答出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-tour-operator-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①不开发票、转入个人账户，资金脱离公司监管，存在财务、税务和廉洁风险，也给游客维权留下隐患；②在公开群发布游客身份证号、手机号，超出业务必要范围，容易造成个人信息泄露和滥用；③选用无运营资质的车队，难以保障车辆和司机安全，发生事故时责任和理赔风险大。\n(2) ①拒绝个人账户收款和不开发票的要求，团款通过对公渠道收取并按规定开具票据；②与有资质的供应商签订书面合同，明确服务标准、价格、结算、安全责任和违约责任；③游客信息按最小必要收集，限授权人员使用，不发送到公开群或私人账号，传递时做好去标识化或加密，用后妥善保管；④对明显低于市场价的资源保持警惕，核验资质和接待能力，按公司采购与审批流程办理；⑤发现违规情形及时向负责人报告，必要时调整或终止合作，并做好记录。\n(3) ①保障团款安全，防止财务漏洞和利益输送，维护旅行社合法权益；②明确各方责任，减少服务纠纷和事故风险，保障游客人身财产安全；③保护游客个人信息，避免泄露和投诉，维护企业信誉；④规范经营有助于提升服务质量、通过检查并实现持续经营。\n评分要点：第(1)问每指出一点得 1 分，本问最高 3 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-tour-operator-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①产品设计与宣传是否一致，报价单和行程单是否写清餐标、住宿标准及包含项目；②供应商选择和合同是否规范，接待能力与履约情况；③预订、确认、变更和交接流程是否闭环，信息传递是否及时；④导游培训、出团交底和现场执行是否到位；⑤投诉和异常记录是否完整、是否做原因分析；⑥旺季资源紧张、成本控制是否影响服务标准。\n(2) ①统一产品宣传与合同口径，完善行程单和报价单，明确餐标、住宿、退改等事项；②严格供应商准入、评估和退出机制，重要资源准备备选并签订书面协议；③建立预订、确认、变更、交接闭环，变更必须取得游客确认并留痕；④加强导游岗前培训和出团交底，明确接站、集合和变更处理要求；⑤设立质量抽检和投诉快速响应机制，责任到人、限期整改；⑥在成本可控前提下合理定价，避免压价导致服务缩水。\n(3) ①跟踪同类投诉数量、处理时长和游客满意度变化；②抽查合同、确认单、变更单和导游交底记录是否齐全；③对供应商履约质量定期评价，对比整改前后指标；④开展回访和复盘，形成问题清单并逐项销号验证。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-tour-policy-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 主要权利：知悉旅游产品和服务真实情况的知情权；自主选择旅游产品和服务的权利；获得质量保障、价格合理等公平交易的权利；因旅游经营者违约或侵权受到损害时依法求偿的权利；人格尊严、民族风俗习惯和宗教信仰受到尊重的权利；人身、财产安全受到保障的权利；对旅游经营者提出批评、建议和投诉举报的监督权；个人信息依法受到保护的权利；老年人、未成年人、残疾人等特殊群体依法享有的便利和保障。\n(2) 主要义务：遵守法律法规、公共秩序和社会公德；尊重当地的风俗习惯、文化传统和宗教信仰；爱护旅游资源，保护生态环境，遵守文明旅游行为规范；如实告知与旅游活动相关的个人健康信息，遵守安全警示规定；配合旅行社、导游和有关部门的安全防范与应急处置措施；遵守合同约定，不擅自离团、不从事违法活动；因自身过错造成损失的，依法承担相应责任。\n评分要点：权利答出“知情、自主选择、公平交易、依法求偿、受尊重、安全保障、监督投诉”中 5 项以上得 3 分；义务答出“守法守序、尊重风俗、爱护资源环境、如实告知健康信息、配合安全措施、遵守合同”中 4 项以上得 3 分。意思相近即可，共 6 分。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-tour-guide-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 入住酒店环节：提前核对团队用房数量、房型和入住时间；到达后协助办理入住手续，合理分房、发放房卡；介绍酒店主要设施、安全通道、贵重物品保管和注意事项；提醒游客遵守酒店规定、注意人身和财物安全；落实叫早时间，与领队或全陪商定查房安排；离店前协助退房、清点行李与人数，处理遗留物品。\n(2) 团队用餐环节：提前与餐厅核实用餐时间、人数、餐标和特殊饮食需求；到达后引导游客入座，介绍当地特色菜品和用餐注意事项；巡视用餐情况，协调上菜速度、菜品质量和服务问题；提醒游客注意饮食卫生，不劝酒、不酗酒；尊重游客的饮食习惯和禁忌，不强制消费或诱导另行付费；按约定完成用餐结算手续。\n评分要点：入住环节答出“提前确认用房、协助入住分房、介绍酒店设施与注意事项、落实叫早、离店退房”中 4 项以上得 3 分；用餐环节答出“提前核实餐标人数和特殊需求、引导入座、巡视协调、提醒食品安全、不强制消费”中 4 项以上得 3 分。意思相近即可，共 6 分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-tour-culture-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 六大茶类及加工特点：绿茶，不发酵，主要经杀青、揉捻、干燥等工序；白茶，微发酵，主要经萎凋、干燥；黄茶，轻发酵，关键工序是闷黄；青茶（乌龙茶），半发酵，经做青、炒青、揉捻、烘焙等工序；红茶，全发酵，经萎凋、揉捻、发酵、干燥；黑茶，后发酵，常经渥堆等工序。\n(2) 礼仪与文明要求：提前了解当地饮茶习俗和茶馆规定，并向游客作简要介绍；尊重茶艺师和当地居民，观看表演时保持安静，不随意触碰茶具、茶叶；接茶、奉茶注意礼节，如双手递接、先宾后主、斟茶不宜过满等；引导游客文明品茶，不喧哗、不浪费、不酗酒；购物和消费应自愿，不强制消费、不诱导高价茶叶；尊重传统制茶技艺等非物质文化遗产及其传承人；讲解茶文化时区分传说与史实，不编造历史。\n评分要点：六大茶类答全得 3 分，少 1—2 类得 2 分；加工特点答出“不发酵、微发酵、轻发酵、半发酵、全发酵、后发酵”中 4 类以上得 1.5 分；礼仪和文明要求答出“事先了解、尊重茶艺师与习俗、文明品茶、自愿消费、尊重非遗、区分传说与史实”中 4 点以上得 1.5 分。意思相近即可，共 6 分。"
+    }
+  ]
+}

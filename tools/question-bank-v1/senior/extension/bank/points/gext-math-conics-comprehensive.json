@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-math",
+  "categoryTitle": "数学",
+  "pointId": "gext-math-conics-comprehensive",
+  "topic": "直线与圆锥曲线综合",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-math-conics-comprehensive-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "直线 $y=x+1$ 与椭圆 $C:\\frac{x^2}{4}+y^2=1$ 的公共点个数为（　　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2$"
+        },
+        {
+          "id": "B",
+          "text": "$1$"
+        },
+        {
+          "id": "C",
+          "text": "$0$"
+        },
+        {
+          "id": "D",
+          "text": "$3$"
+        }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。将 $y=x+1$ 代入 $\\frac{x^2}{4}+y^2=1$，得 $\\frac{x^2}{4}+(x+1)^2=1$，整理得 $5x^2+8x=0$，即 $x(5x+8)=0$，解得 $x=0$ 或 $x=-\\frac{8}{5}$，有两个不同的实根，分别对应直线上的两个点，故公共点有 $2$ 个，选 A。直线虽然经过椭圆上的点 $(0,1)$，但该处的切线为 $y=1$，与直线 $y=x+1$ 斜率不同，所以不是相切。B 项误判为相切；C 项误判为相离；D 项超出了直线与椭圆至多有两个公共点的可能。",
+      "tags": ["直线与椭圆", "位置关系", "公共点个数"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-conics-comprehensive-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "已知直线 $y=x+m$ 与椭圆 $C:\\frac{x^2}{4}+y^2=1$ 有两个不同的公共点，则 $m$ 的取值范围是（　　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$(-2,2)$"
+        },
+        {
+          "id": "B",
+          "text": "$(-\\sqrt{5},\\sqrt{5})$"
+        },
+        {
+          "id": "C",
+          "text": "$[-\\sqrt{5},\\sqrt{5}]$"
+        },
+        {
+          "id": "D",
+          "text": "$(-\\infty,-\\sqrt{5})\\cup(\\sqrt{5},+\\infty)$"
+        }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。联立 $y=x+m$ 与 $\\frac{x^2}{4}+y^2=1$，得 $\\frac{x^2}{4}+(x+m)^2=1$，整理得 $5x^2+8mx+4m^2-4=0$。直线与椭圆有两个不同公共点，等价于该方程有两个不同实根，即判别式 $\\Delta=(8m)^2-4\\times5\\times(4m^2-4)=80-16m^2>0$，解得 $m^2<5$，即 $-\\sqrt{5}<m<\\sqrt{5}$，选 B。A 项把长半轴长 $2$ 误当作 $m$ 的界，范围偏小；C 项包含了 $m=\\pm\\sqrt{5}$ 时的相切情形；D 项是直线与椭圆相离时 $m$ 的范围。",
+      "tags": ["直线与椭圆", "判别式", "参数范围"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-conics-comprehensive-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知椭圆 $C:\\frac{x^2}{4}+y^2=1$，过点 $P(1,\\frac{1}{2})$ 的直线 $l$ 与椭圆 $C$ 交于 $A,B$ 两点，且 $P$ 为弦 $AB$ 的中点。\n(1) 求直线 $l$ 的方程；\n(2) 求弦长 $|AB|$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 设 $A(x_1,y_1),B(x_2,y_2)$。因为 $A,B$ 在椭圆上，所以 $\\frac{x_1^2}{4}+y_1^2=1$，$\\frac{x_2^2}{4}+y_2^2=1$。两式相减得 $\\frac{(x_1-x_2)(x_1+x_2)}{4}+(y_1-y_2)(y_1+y_2)=0$。由 $P(1,\\frac{1}{2})$ 为 $AB$ 的中点，得 $x_1+x_2=2$，$y_1+y_2=1$，代入得 $\\frac{2(x_1-x_2)}{4}+(y_1-y_2)=0$，即 $\\frac{y_1-y_2}{x_1-x_2}=-\\frac{1}{2}$。所以直线 $l$ 的斜率为 $-\\frac{1}{2}$，方程为 $y-\\frac{1}{2}=-\\frac{1}{2}(x-1)$，即 $x+2y-2=0$。\n(2) 联立 $\\begin{cases}x+2y-2=0,\\\\ \\frac{x^2}{4}+y^2=1,\\end{cases}$ 消去 $y$ 得 $x^2-2x=0$，解得 $x=0$ 或 $x=2$。当 $x=0$ 时 $y=1$；当 $x=2$ 时 $y=0$。即 $A(0,1),B(2,0)$（或互换），故 $|AB|=\\sqrt{(2-0)^2+(0-1)^2}=\\sqrt{5}$。\n评分要点：(1) 设点坐标并列两个椭圆方程（2 分）；作差并代入中点坐标，求出斜率 $-\\frac{1}{2}$（3 分）；写出直线方程 $x+2y-2=0$（2 分）。(2) 联立求得两个交点（2 分）；求出弦长 $\\sqrt{5}$（1 分）。若把中点坐标 $x_1+x_2=2x_P$、$y_1+y_2=2y_P$ 代错，相应步骤不得分；等价方法（如设 $A(1+t,\\frac{1}{2}+kt)$、$B(1-t,\\frac{1}{2}-kt)$ 代入椭圆求解）按步骤给分。",
+      "explanation": "思路：中点弦问题常用“点差法”：设两端点坐标，代入椭圆方程作差，利用中点坐标表示出斜率；求出直线后与椭圆联立，求得交点再算弦长。易错点：把 $x_1+x_2=2x_P$ 与 $y_1+y_2=2y_P$ 代错，或忽略中点弦所在直线必须与椭圆确有两个交点。",
+      "tags": ["中点弦", "点差法", "弦长", "直线与椭圆"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-conics-comprehensive-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "已知直线 $l:y=x-1$ 与双曲线 $C:x^2-\\frac{y^2}{2}=1$ 交于 $A,B$ 两点，$O$ 为坐标原点，记弦 $AB$ 的中点为 $M$，则下列结论正确的是（　　）（多选）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$|AB|=4\\sqrt{2}$"
+        },
+        {
+          "id": "B",
+          "text": "弦 $AB$ 的中点坐标为 $(-1,-2)$"
+        },
+        {
+          "id": "C",
+          "text": "$\\triangle OAB$ 的面积为 $2$"
+        },
+        {
+          "id": "D",
+          "text": "直线 $OM$ 的斜率为 $-2$"
+        }
+      ],
+      "answer": ["A", "B", "C"],
+      "reference": "",
+      "explanation": "正确答案：ABC。联立 $y=x-1$ 与 $x^2-\\frac{y^2}{2}=1$，得 $x^2-\\frac{(x-1)^2}{2}=1$，整理得 $x^2+2x-3=0$，解得 $x=1$ 或 $x=-3$。对应交点为 $A(1,0)$，$B(-3,-4)$。于是 $|AB|=\\sqrt{(1+3)^2+(0+4)^2}=\\sqrt{32}=4\\sqrt{2}$，A 正确；中点 $M(\\frac{1-3}{2},\\frac{0-4}{2})=(-1,-2)$，B 正确；$\\triangle OAB$ 的面积 $S=\\frac{1}{2}|x_Ay_B-x_By_A|=\\frac{1}{2}|1\\times(-4)-(-3)\\times0|=2$，C 正确；直线 $OM$ 的斜率 $k_{OM}=\\frac{-2}{-1}=2$，D 错误。D 项把双曲线中点弦的斜率关系 $k_{AB}\\cdot k_{OM}=\\frac{b^2}{a^2}=2$ 误记为椭圆情形的负值。",
+      "tags": ["直线与双曲线", "弦长", "中点", "面积"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-conics-comprehensive-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "已知直线 $l:y=kx+1$ 经过椭圆 $C:\\frac{x^2}{4}+y^2=1$ 上的点 $P(0,1)$，且与椭圆交于另一点 $Q$，$O$ 为坐标原点。若 $\\vec{OP}\\cdot\\vec{OQ}<0$，则 $k$ 的取值范围是（　　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$(-\\frac{1}{2},\\frac{1}{2})$"
+        },
+        {
+          "id": "B",
+          "text": "$(-\\infty,-\\frac{1}{2}]\\cup[\\frac{1}{2},+\\infty)$"
+        },
+        {
+          "id": "C",
+          "text": "$(-\\infty,-\\frac{1}{2})\\cup(\\frac{1}{2},+\\infty)$"
+        },
+        {
+          "id": "D",
+          "text": "$(-\\infty,-2)\\cup(2,+\\infty)$"
+        }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。点 $P(0,1)$ 满足 $\\frac{0^2}{4}+1^2=1$，在椭圆上。联立 $y=kx+1$ 与 $\\frac{x^2}{4}+y^2=1$，得 $x^2+4(kx+1)^2=4$，即 $(4k^2+1)x^2+8kx=0$。$x=0$ 对应点 $P$，故另一交点 $Q$ 的横坐标 $x_Q=-\\frac{8k}{4k^2+1}$，纵坐标 $y_Q=kx_Q+1=\\frac{1-4k^2}{4k^2+1}$。由 $\\vec{OP}=(0,1)$，$\\vec{OQ}=(x_Q,y_Q)$，得 $\\vec{OP}\\cdot\\vec{OQ}=y_Q<0$，即 $1-4k^2<0$，解得 $k<-\\frac{1}{2}$ 或 $k>\\frac{1}{2}$。此时 $k\\ne0$，$x_Q\\ne0$，$Q$ 与 $P$ 不重合，且 $y_Q\\ne0$，端点 $k=\\pm\\frac{1}{2}$ 不能取，故 $k$ 的取值范围是 $(-\\infty,-\\frac{1}{2})\\cup(\\frac{1}{2},+\\infty)$，选 C。A 项把不等号方向弄反；B 项包含了 $k=\\pm\\frac{1}{2}$ 时 $\\vec{OP}\\cdot\\vec{OQ}=0$ 的端点；D 项是解不等式时把 $4k^2$ 误算成 $\\frac{k^2}{4}$ 所得。",
+      "tags": ["直线与椭圆", "向量数量积", "参数范围", "端点检验"],
+      "source": "原创"
+    }
+  ]
+}

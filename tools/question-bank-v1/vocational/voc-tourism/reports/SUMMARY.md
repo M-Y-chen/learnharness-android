@@ -1,0 +1,30 @@
+# 职业教育-旅游服务（voc-tourism）题库 v1 交接总结
+
+- **覆盖知识点**：4/4（前台入住登记、导游景点讲解、客房清洁整理、游客走失处理）
+- **题目数**：12（single 8 / multi 0 / short 4；basic 4 / standard 8 / challenge 0）
+- **校验**：0 error / 0 warning（`reports/VALIDATION.md`；共享校验器 PASS，最终版生成于负责人最后一次小修之后）
+- **独立验证**：已验证 4/4 点、12/12 题；首轮硬伤 0 项；最终结论均为“通过”（验证者 V6，见证 `reports/verification/*.md`）
+- **修改闭环**：
+  - 负责人采纳验证者的安全表述建议，对 `voc-tourism-lost-guest` 做最终小修：`01` 解析不再把报警说成绝对靠后的步骤，补充老人、儿童或健康有风险者应及时求助或提前报警；`03` 参考答案、评分要点、解析同步补充“通常超时后报警、高风险情形更及时求助/提前报警、必要时联系医疗救援”。
+  - 第二轮复核发现：`lost-guest-03` 第(2)问新增得分点后分项合计 5 分，但标注仍为 4 分（全题 11 vs 10）。负责人按“保留全题 10 分”方案改为“超时报警”或“高风险及时/提前求助”二者取 1 分（均答出仍得 1 分），重新生成汇总与校验报告；第三轮复核确认 2+4+4=10 分，结论更新为“通过”，硬伤闭环。
+  - 其余 3 个知识点未改动；汇总与 points 已再次核对一致。
+- **文件清单**：
+  - `bank/points/voc-tourism-check-in.json`
+  - `bank/points/voc-tourism-guiding.json`
+  - `bank/points/voc-tourism-housekeeping.json`
+  - `bank/points/voc-tourism-lost-guest.json`
+  - `bank/voc-tourism.json`（校验器生成的星系汇总）
+  - `reports/VALIDATION.md`
+  - `reports/verification/voc-tourism-check-in.md`
+  - `reports/verification/voc-tourism-guiding.md`
+  - `reports/verification/voc-tourism-housekeeping.md`
+  - `reports/verification/voc-tourism-lost-guest.md`
+- **未解决问题**：无（无 `reports/ISSUES.md`）
+- **可选优化（非硬伤、不阻塞、未改动最终题面）**：
+  - `check-in-02`、`housekeeping-02`、`guiding-02`、`lost-guest-01` 的正确项篇幅偏长，后续润色可平衡选项长度，减少“最长即正确”线索；
+  - `check-in-03`、`lost-guest-03`、`housekeeping-03`、`guiding-03` 的评分细则可进一步细化（如“2～3 个得 2～3 分”的具体对应、收尾工作范围等）；
+  - 四个简答满分分别为 8、6、10、10 分，如需统一分值口径可另行归一。
+- **口径与备注**：
+  - 写手 w-tourism，独立验证者 v-tourism；负责人负责样板/规范、结构校验、汇总、小修与抽查。
+  - 按 `_shared` 默认口径每点 3 题：`01` single/basic、`02` single/standard、`03` short/standard；未追加多选/挑战题。
+  - 单选答案分布 A 2 / B 2 / C 2 / D 2；所有题目原创，无外部图片/链接/真实品牌/个人隐私；安全与应急表述审慎，危险做法只出现在被否定的干扰项中。

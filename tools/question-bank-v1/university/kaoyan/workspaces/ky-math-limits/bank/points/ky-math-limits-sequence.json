@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-math-limits",
+  "clusterTitle": "考研数学·极限专项强化",
+  "pointId": "ky-math-limits-sequence",
+  "topic": "数列极限：夹逼、单调有界与递推",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-math-limits-sequence-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "数列 $x_n=\\sum_{k=1}^{n}\\frac{1}{\\sqrt{n^2+k}}$ 的极限为（ ）",
+      "options": [
+        {"id": "A", "text": "$1$"},
+        {"id": "B", "text": "$2$"},
+        {"id": "C", "text": "$\\frac12$"},
+        {"id": "D", "text": "$0$"}
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。对每个 $k=1,2,\\cdots,n$，有 $\\sqrt{n^2+1}\\le\\sqrt{n^2+k}\\le\\sqrt{n^2+n}$，因此 $\\frac{1}{\\sqrt{n^2+n}}\\le\\frac{1}{\\sqrt{n^2+k}}\\le\\frac{1}{\\sqrt{n^2+1}}$，累加得 $\\frac{n}{\\sqrt{n^2+n}}\\le x_n\\le\\frac{n}{\\sqrt{n^2+1}}$。又 $\\lim_{n\\to\\infty}\\frac{n}{\\sqrt{n^2+n}}=\\lim_{n\\to\\infty}\\frac{1}{\\sqrt{1+1/n}}=1$，$\\lim_{n\\to\\infty}\\frac{n}{\\sqrt{n^2+1}}=\\lim_{n\\to\\infty}\\frac{1}{\\sqrt{1+1/n^2}}=1$，由夹逼准则得 $\\lim_{n\\to\\infty}x_n=1$，A 正确。粗略地把每项看作 $1/n$ 时，$n$ 项之和为 1，B、C、D 的 $2$、$\\frac12$、$0$ 均与上下界的极限 1 不符。",
+      "tags": ["夹逼准则", "数列极限", "n项和"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-sequence-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "设数列 $\\{x_n\\}$ 满足 $x_1=1$，$x_{n+1}=\\frac12\\left(x_n+\\frac{3}{x_n}\\right)$（$n\\ge1$）。下列结论正确的是（ ）",
+      "options": [
+        {"id": "A", "text": "$\\lim_{n\\to\\infty}x_n=3$，且 $\\{x_n\\}$ 单调递增"},
+        {"id": "B", "text": "$\\lim_{n\\to\\infty}x_n=\\sqrt3$，且 $\\{x_n\\}$ 从第一项起单调递减"},
+        {"id": "C", "text": "$\\lim_{n\\to\\infty}x_n=\\sqrt3$，且 $\\{x_n\\}$ 从第二项起单调递减"},
+        {"id": "D", "text": "$\\lim_{n\\to\\infty}x_n=\\frac32$，且 $\\{x_n\\}$ 单调递增"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。若极限 $L>0$ 存在，则 $L=\\frac12\\left(L+\\frac3L\\right)$，即 $L^2=3$，故 $L=\\sqrt3$。计算前几项：$x_1=1$，$x_2=\\frac12(1+3)=2$，$x_3=\\frac12\\left(2+\\frac32\\right)=\\frac74=1.75$，可见 $x_1<x_2$，数列不是从第一项起递减，B 错。当 $n\\ge2$ 时，$x_2=2>\\sqrt3$；由均值不等式 $x_{n+1}=\\frac12\\left(x_n+\\frac3{x_n}\\right)\\ge\\sqrt3$，可归纳得 $x_n\\ge\\sqrt3$（$n\\ge2$）。于是 $x_{n+1}-x_n=\\frac{3-x_n^2}{2x_n}\\le0$，故从第二项起单调递减；又其有下界 $\\sqrt3$，由单调有界准则知极限存在且为 $\\sqrt3$，C 正确。A 的极限 3、D 的极限 $\\frac32$ 都是由错误的方程或数值猜测得到的；A 还误判单调性。",
+      "tags": ["递推数列", "单调有界准则", "不动点", "均值不等式"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-sequence-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "设数列 $\\{a_n\\}$ 满足 $a_1=1$，$a_{n+1}=\\frac{a_n+2}{a_n+1}$（$n=1,2,\\cdots$）。请回答：\n（1）用数学归纳法证明：$1\\le a_n\\le\\frac32$ 对一切正整数 $n$ 成立；\n（2）证明：$|a_{n+1}-\\sqrt2|\\le\\frac14|a_n-\\sqrt2|$，并由此证明 $\\{a_n\\}$ 收敛且 $\\lim_{n\\to\\infty}a_n=\\sqrt2$；\n（3）判断数列 $\\{a_n\\}$ 是否单调，并说明理由；\n（4）利用（2）中的估计式，判断取 $n\\ge6$ 能否保证 $|a_n-\\sqrt2|<10^{-3}$，并说明实际满足该不等式的 $n$ 是否可能更小。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）$n=1$ 时 $a_1=1$，显然 $1\\le a_1\\le\\frac32$。假设 $1\\le a_n\\le\\frac32$，则\n$$a_{n+1}-1=\\frac{a_n+2}{a_n+1}-1=\\frac{1}{a_n+1}>0,$$\n$$a_{n+1}-\\frac32=\\frac{a_n+2}{a_n+1}-\\frac32=\\frac{2a_n+4-3a_n-3}{2(a_n+1)}=\\frac{1-a_n}{2(a_n+1)}\\le0,$$\n故 $1\\le a_{n+1}\\le\\frac32$。由数学归纳法，对一切正整数 $n$ 都有 $1\\le a_n\\le\\frac32$。\n（2）由 $\\frac{a_n+2}{a_n+1}=1+\\frac{1}{a_n+1}$，同理 $\\frac{\\sqrt2+2}{\\sqrt2+1}=1+\\frac{1}{\\sqrt2+1}$，故\n$$|a_{n+1}-\\sqrt2|=\\left|\\frac{1}{a_n+1}-\\frac{1}{\\sqrt2+1}\\right|=\\frac{|a_n-\\sqrt2|}{(a_n+1)(\\sqrt2+1)}.$$\n由（1）$a_n\\ge1$，所以 $(a_n+1)(\\sqrt2+1)\\ge2(\\sqrt2+1)>4$，从而 $|a_{n+1}-\\sqrt2|\\le\\frac14|a_n-\\sqrt2|$。反复应用得\n$$|a_n-\\sqrt2|\\le\\left(\\frac14\\right)^{n-1}|a_1-\\sqrt2|=\\left(\\frac14\\right)^{n-1}(\\sqrt2-1).$$\n因为 $\\left(\\frac14\\right)^{n-1}\\to0$，由夹逼准则（或极限定义）得 $\\lim_{n\\to\\infty}a_n=\\sqrt2$，故 $\\{a_n\\}$ 收敛。\n（3）数列不单调。$a_1=1$，$a_2=\\frac{1+2}{1+1}=\\frac32$，$a_3=\\frac{\\frac32+2}{\\frac32+1}=\\frac75=1.4$，所以 $a_1<a_2$ 而 $a_2>a_3$，数列先增后减（之后在 $\\sqrt2$ 两侧摆动），不是单调数列。\n（4）由（2）的估计式，$n=6$ 时\n$$|a_6-\\sqrt2|\\le\\left(\\frac14\\right)^5(\\sqrt2-1)=\\frac{\\sqrt2-1}{1024}\\approx0.0004045<10^{-3},$$\n故取 $n\\ge6$ 能保证 $|a_n-\\sqrt2|<10^{-3}$。实际计算 $a_5\\approx1.413793$，$|a_5-\\sqrt2|\\approx0.000420<10^{-3}$，故实际 $n=5$ 已满足；估计式给出的是充分条件，不是必要条件。\n评分要点：\n① 正确完成归纳基础与归纳步骤，得到 $1\\le a_n\\le\\frac32$（3 分；只验证有限项或代数变形错误酌情扣分）；\n② 正确推出压缩关系 $|a_{n+1}-\\sqrt2|\\le\\frac14|a_n-\\sqrt2|$，并迭代结合夹逼得 $\\lim a_n=\\sqrt2$（4 分；仅由不动点方程 $L=\\frac{L+2}{L+1}$ 求出 $\\sqrt2$ 而未证明收敛，最多给 1 分）；\n③ 正确判断不单调，并用 $a_1<a_2$、$a_2>a_3$ 说明（2 分）；\n④ 正确利用估计式说明 $n\\ge6$ 足够，并指出实际 $n=5$ 已满足（3 分；只算出 $n=6$ 未说明实际可更小可给部分分）。\n部分分：第（1）问按归纳基础、归纳步骤分步给分；第（2）问压缩不等式正确但极限论证不完整可给部分分；第（3）问仅答“不单调”而无反例可给部分分；第（4）问用数值计算说明实际 $n=5$ 同样给分。\n等价表述：压缩关系也可写成 $|a_{n+1}-\\sqrt2|=\\frac{|a_n-\\sqrt2|}{(a_n+1)(\\sqrt2+1)}\\le\\frac{|a_n-\\sqrt2|}{4}$；极限也可用“由 $|a_n-\\sqrt2|\\to0$”直接说明；第（4）问若用对数估计说明 $n\\ge6$ 同样给分。",
+      "explanation": "本题考查递推数列的有界性、压缩关系与收敛性。直接由不动点方程只能得到“若收敛，极限为 $\\sqrt2$”，不能代替收敛性证明；本题通过归纳证明 $1\\le a_n\\le\\frac32$，再把递推式写成 $1+\\frac{1}{a_n+1}$ 得到压缩关系，由 $|a_n-\\sqrt2|\\le(\\frac14)^{n-1}(\\sqrt2-1)\\to0$ 证明收敛。该数列不是单调数列（$a_1<a_2>a_3$），故不能直接套用单调有界准则。常见错误：求出不动点后直接宣布极限为 $\\sqrt2$；忽略初值检验而误判单调；在压缩估计中忘记说明 $a_n\\ge1$ 从而分母大于 4；第（4）问把估计式给出的 $n\\ge6$ 误当作实际最小 $n$。",
+      "tags": ["递推数列", "压缩思想", "不动点", "数列收敛", "夹逼准则"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-sequence-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "下列关于数列极限的命题中，正确的有（多选）（ ）",
+      "options": [
+        {"id": "A", "text": "若 $x_n\\le y_n\\le z_n$（$n$ 充分大），且 $\\lim_{n\\to\\infty}x_n=\\lim_{n\\to\\infty}z_n=A$，则 $\\lim_{n\\to\\infty}y_n=A$。"},
+        {"id": "B", "text": "若数列 $\\{x_n\\}$ 单调递增且有上界，则 $\\{x_n\\}$ 收敛；反之，若 $\\{x_n\\}$ 收敛，则它一定单调且有界。"},
+        {"id": "C", "text": "若 $\\lim_{n\\to\\infty}x_n=A$，则对任意子列 $\\{x_{n_k}\\}$，都有 $\\lim_{k\\to\\infty}x_{n_k}=A$。"},
+        {"id": "D", "text": "若数列 $\\{x_n\\}$ 发散，则 $\\{x_n\\}$ 一定无界。"}
+      ],
+      "answer": ["A", "C"],
+      "reference": "",
+      "explanation": "正确答案：A、C。A 项是夹逼准则，正确。C 项正确：收敛数列的任意子列都收敛于同一极限，这是收敛数列的子列性质。B 项错误：前半句“单调递增且有上界则收敛”是单调有界准则，正确；但“若收敛则一定单调且有界”不成立，例如 $x_n=\\frac{(-1)^n}{n}$ 收敛于 0，却有正有负、不单调。D 项错误：发散不一定无界，例如 $x_n=(-1)^n$ 有界但发散；“发散则一定无界”是把“无界必发散”的逆命题误当作真命题。",
+      "tags": ["夹逼准则", "单调有界准则", "子列", "有界与收敛"],
+      "source": "原创"
+    }
+  ]
+}

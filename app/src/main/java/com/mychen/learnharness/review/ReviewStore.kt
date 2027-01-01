@@ -327,6 +327,52 @@ class ReviewStore(
         return commit(current.copy(items = current.items + (itemId to updated)))
     }
 
+    /**
+     * 复习测试加速：「立即到期」单个条目（只改到期日/清 snooze，不改 FSRS 记忆字段/历史/掌握度）。
+     *
+     *  - 条目不存在或已暂停 → false，不改数据；
+     *  - 已到期（`isDue(today)`，含逾期）且无 snooze → true，不写盘、不更新 updatedAt（已是「立即到期」）；
+     *  - 其余情况（未到期，或已到期但有 snooze，无论 snooze 是否到点）→ dueDay = 本地今天、
+     *    fsrs.due = 今天本地 00:00，清空 snoozeUntil，更新 updatedAt（逾期且有 snooze 的也归一到今天）；
+     *  - stability/difficulty/state/reps/last_review/lapses/history 等其余字段原样保留，之后 [rate] 仍按真实 FSRS 重新排期；
+     *  - 通过 [commit] 原子落盘并更新 [state]；写入失败返回 false（内存状态不变）。
+     */
+    @Synchronized
+    fun forceDue(itemId: String, nowMs: Long = clock()): Boolean {
+        val current = currentState()
+        val item = current.items[itemId] ?: return false
+        if (item.suspended) return false
+        val updated = forceDueItem(item, safeStudyDay(nowMs), nowMs) ?: return true
+        return commit(current.copy(items = current.items + (itemId to updated)))
+    }
+
+    /**
+     * 复习测试加速：「全部立即到期」。
+     *
+     * 对所有未暂停条目应用与 [forceDue] 相同的规则：未到期的改为本地今天到期并清 snooze，
+     * 已到期但有 snooze 的也归一到今天并清 snooze；已到期且无 snooze 的跳过
+     * （不写盘、不 bump updatedAt）；暂停条目完全不动。有变更时只做一次 [commit]；
+     * 返回实际修改的条目数。
+     * 返回 0 表示没有需要修改的条目，或唯一一次写入失败（失败时内存状态不变）。
+     * 不修改 settings / sessions / suppressedIds / reconcileInitialized 等其余状态；重复调用幂等。
+     */
+    @Synchronized
+    fun forceAllDue(nowMs: Long = clock()): Int {
+        val current = currentState()
+        val today = safeStudyDay(nowMs)
+        val items = current.items.toMutableMap()
+        var changed = 0
+        for ((id, item) in current.items) {
+            if (item.suspended) continue
+            val updated = forceDueItem(item, today, nowMs) ?: continue
+            items[id] = updated
+            changed++
+        }
+        if (changed == 0) return 0
+        if (!commit(current.copy(items = items))) return 0
+        return changed
+    }
+
     // -----------------------------------------------------------------------
     // 设置 / overrides
     // -----------------------------------------------------------------------
@@ -572,6 +618,24 @@ class ReviewStore(
     // -----------------------------------------------------------------------
     // 内部实现
     // -----------------------------------------------------------------------
+
+    /**
+     * [forceDue] / [forceAllDue] 的单条规则；返回 null 表示无需变更（已到期且无 snooze）或已暂停。
+     * 需要变更时统一写入 due/dueDay = 今天、清空 snoozeUntil、bump updatedAt；
+     * 绝不触碰 FSRS 记忆字段/history。
+     */
+    private fun forceDueItem(item: ReviewItem, today: String, nowMs: Long): ReviewItem? {
+        if (item.suspended) return null
+        if (item.isDue(today) && item.snoozeUntil == null) return null
+        return item.copy(
+            fsrs = item.fsrs.copy(
+                due = Fsrs.localMidnight(today),
+                dueDay = today,
+            ),
+            snoozeUntil = null,
+            updatedAt = ReviewTime.bump(item.updatedAt, nowMs),
+        )
+    }
 
     private fun commit(next: ReviewState): Boolean {
         val ok = runCatching {

@@ -1,0 +1,31 @@
+# 职业教育-机械制造（voc-mechanical）题库 v1 交接总结
+
+- **覆盖知识点**：4/4（三视图识读、常用金属材料、公差配合与检测、车削加工基础）
+- **题目数**：12（single 8 / multi 0 / short 4；basic 4 / standard 8 / challenge 0）
+- **校验**：0 error / 0 warning（`reports/VALIDATION.md`；共享校验器 PASS，最终版在负责人小修后重新生成）
+- **独立验证**：已验证 4/4 点、12/12 题；首轮硬伤 0 项；最终结论均为“通过”（验证者 V4，见证 `reports/verification/*.md`）
+- **修改闭环**：
+  - 负责人采纳验证者建议，对 5 题做最终小修：`tolerance-03` 题干去掉“滑动配合的”这一术语提示（改为“某孔与轴”）；`tolerance-02` 解析对 C 的错因表述更精确；`three-view-02` 解析修正 B、D 干扰项的数值错因；`three-view-03` 题干补“孔位于前表面内部，不穿出零件的上、下、左、右表面”；`metals-02` 解析改用“选项 A 中：…”避免误读。
+  - 验证者 V4 复核确认 5 处修改准确、答案仍唯一、解析一致，结论维持“通过”；`turning` 未改动；汇总与 points 已重新生成并核对一致。
+- **文件清单**：
+  - `bank/points/voc-mechanical-three-view.json`
+  - `bank/points/voc-mechanical-metals.json`
+  - `bank/points/voc-mechanical-tolerance.json`
+  - `bank/points/voc-mechanical-turning.json`
+  - `bank/voc-mechanical.json`（校验器生成的星系汇总）
+  - `reports/VALIDATION.md`
+  - `reports/verification/voc-mechanical-three-view.md`
+  - `reports/verification/voc-mechanical-metals.md`
+  - `reports/verification/voc-mechanical-tolerance.md`
+  - `reports/verification/voc-mechanical-turning.md`
+- **未解决问题**：无（无 `reports/ISSUES.md`）
+- **可选优化（非硬伤、不阻塞、未改动最终题面）**：
+  - `metals-02` 与 `metals-03` 的①②③情境复用（同点内复现，不构成题内泄露）；
+  - `tolerance-03` 第(4)问评分可再明确“测量力、读数误差、工件形状误差等合理因素亦可得分”；
+  - `turning-03` 解析末句“清扫机床、给导轨加注润滑油”可视为日常保养提示，评分可补充“中心架、跟刀架、切断、沟槽等合理等价答案”；
+  - 多条正确项篇幅偏长，后续可平衡选项长度。
+- **口径与备注**：
+  - 写手 w-mech，独立验证者 v-mech；负责人负责样板/规范、结构校验、汇总、小修与抽查。
+  - 按 `_shared` 默认口径每点 3 题：`01` single/basic、`02` single/standard、`03` short/standard；未追加多选/挑战题。
+  - 单选答案分布 A 2 / B 2 / C 2 / D 2；所有题目原创，无图片依赖、无外部链接/品牌/个人隐私。
+  - 关键计算经双人独立核算：tolerance-02 合格范围 44.985～45.030 mm（A）；tolerance-03 孔 50.000～50.025 mm、轴 49.970～49.990 mm，间隙配合，最大间隙 0.055 mm、最小间隙 0.010 mm；three-view-02 左视图宽 40 mm、高 30 mm（C）；three-view-03 左视图外轮廓 45 mm×35 mm，俯/左视图圆孔为虚线。

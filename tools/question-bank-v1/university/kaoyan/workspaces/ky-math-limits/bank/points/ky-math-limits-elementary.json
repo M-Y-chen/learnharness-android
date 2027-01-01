@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-kaoyan",
+  "stageId": "university",
+  "clusterId": "ky-math-limits",
+  "clusterTitle": "考研数学·极限专项强化",
+  "pointId": "ky-math-limits-elementary",
+  "topic": "极限计算：等价无穷小、有理化与因式分解",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-ky-math-limits-elementary-01",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "求极限 $\\lim_{x\\to2}\\frac{x^2-4}{\\sqrt{x+2}-2}$ 等于（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0$"
+        },
+        {
+          "id": "B",
+          "text": "$4$"
+        },
+        {
+          "id": "C",
+          "text": "$16$"
+        },
+        {
+          "id": "D",
+          "text": "$8$"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。$x\\to2$ 时分子 $x^2-4\\to0$、分母 $\\sqrt{x+2}-2\\to0$，属 $0/0$ 型。对分母有理化：$$\\frac{x^2-4}{\\sqrt{x+2}-2}=\\frac{(x^2-4)(\\sqrt{x+2}+2)}{(x+2)-4}=\\frac{(x-2)(x+2)(\\sqrt{x+2}+2)}{x-2}=(x+2)(\\sqrt{x+2}+2).$$ 当 $x\\to2$ 时，$x+2\\to4$，$\\sqrt{x+2}+2\\to4$，故极限为 $4\\times4=16$。A 项 $0$ 是由 $0/0$ 直接误判；B 项 $4$ 只算出因式 $x+2\\to4$；D 项 $8$ 是有理化后只保留了部分因式（如把 $\\sqrt{x+2}+2$ 误取为 $2$）所得。",
+      "tags": [
+        "函数极限",
+        "有理化",
+        "因式分解",
+        "0/0型"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-elementary-02",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "求极限 $\\lim_{x\\to0}\\frac{\\sqrt{1+\\tan x}-\\sqrt{1+\\sin x}}{x^3}$ 等于（ ）",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac14$"
+        },
+        {
+          "id": "B",
+          "text": "$\\frac12$"
+        },
+        {
+          "id": "C",
+          "text": "$\\frac18$"
+        },
+        {
+          "id": "D",
+          "text": "$0$"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。$x\\to0$ 时分子、分母均趋于 0，且分子为两个根式之差，先有理化：$$\\frac{\\sqrt{1+\\tan x}-\\sqrt{1+\\sin x}}{x^3}=\\frac{\\tan x-\\sin x}{x^3\\left(\\sqrt{1+\\tan x}+\\sqrt{1+\\sin x}\\right)}.$$ 当 $x\\to0$ 时，$\\sqrt{1+\\tan x}+\\sqrt{1+\\sin x}\\to2$；又 $\\tan x-\\sin x=\\tan x(1-\\cos x)$，且 $\\tan x\\sim x$、$1-\\cos x\\sim\\frac{x^2}{2}$，故 $\\tan x-\\sin x\\sim\\frac{x^3}{2}$。因此原极限 $=\\frac{1/2}{2}=\\frac14$。B 项 $\\frac12$ 漏掉了有理化后分母的因子 2；C 项 $\\frac18$ 是系数计算错误；D 项 $0$ 误以为分子是更高阶无穷小。",
+      "tags": [
+        "等价无穷小",
+        "有理化",
+        "0/0型",
+        "三角极限"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-elementary-03",
+      "kind": "short",
+      "difficulty": "challenge",
+      "prompt": "设函数 $$f(x)=\\begin{cases}\\frac{1}{x}-\\frac{1}{e^x-1},&x<0,\\\\ 0,&x=0,\\\\ \\frac{\\sqrt{1+x}-\\sqrt{1-x}}{x},&0<x<1.\\end{cases}$$ 求 $f(x)$ 在 $x=0$ 处的左极限与右极限，并判断 $\\lim_{x\\to0}f(x)$ 是否存在。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）左极限：当 $x<0$ 时，$x\\to0^-$。先通分：\n$$\\frac1x-\\frac1{e^x-1}=\\frac{e^x-1-x}{x(e^x-1)}.$$\n由泰勒展开 $e^x=1+x+\\frac{x^2}{2}+o(x^2)$，得 $e^x-1-x=\\frac{x^2}{2}+o(x^2)$，$e^x-1=x+o(x)$，所以\n$$\\lim_{x\\to0^-}\\left(\\frac1x-\\frac1{e^x-1}\\right)=\\lim_{x\\to0^-}\\frac{\\frac{x^2}{2}+o(x^2)}{x^2(1+o(1))}=\\frac12.$$\n（也可由 $\\frac{1}{e^x-1}=\\frac1x-\\frac12+\\frac{x}{12}+o(x)$ 直接得到左极限为 $\\frac12$。）\n（2）右极限：当 $0<x<1$ 时，$x\\to0^+$，对分子有理化：\n$$\\frac{\\sqrt{1+x}-\\sqrt{1-x}}{x}=\\frac{(1+x)-(1-x)}{x(\\sqrt{1+x}+\\sqrt{1-x})}=\\frac{2}{\\sqrt{1+x}+\\sqrt{1-x}}.$$\n当 $x\\to0^+$ 时，分母趋于 $2$，故右极限为 $1$。\n（3）因为左极限 $\\frac12$ 与右极限 $1$ 都存在但不相等，所以 $\\lim_{x\\to0}f(x)$ 不存在（$f(0)=0$ 不影响极限存在性）。\n评分要点：\n① 左极限：正确通分或利用 $e^x$ 的展开，得到 $\\frac12$（4 分；只写结果无过程最多得 1 分）；\n② 右极限：正确有理化并求得 $1$（3 分；只写结果无过程最多得 1 分）；\n③ 比较左右极限并正确判断极限不存在（3 分；若左右极限算错但结论与之一致，酌情给 1 分）。\n等价表述：左极限用 $\\frac{1}{e^x-1}$ 的展开或洛必达法则得到 $\\frac12$ 同样正确；右极限也可用等价无穷小 $\\sqrt{1+x}-1\\sim\\frac x2$、$\\sqrt{1-x}-1\\sim-\\frac x2$ 或直接有理化；结论写“左右极限不相等，故极限不存在”即可。",
+      "explanation": "主要思路：分段函数在分界点处必须分别求左、右极限再比较；左支是 $\\infty-\\infty$ 型，通分后化为 $0/0$ 型并用 $e^x$ 的泰勒展开；右支是 $0/0$ 型，用分子有理化或等价无穷小。易错点：① 对左支直接写成 $\\infty-\\infty$ 无法判断，必须通分或展开；② 在左支展开 $e^x$ 时遗漏 $x^2/2$ 项，会误得 0 或无穷大；③ 右支有理化时忘记乘共轭式，或漏掉分子中的因子 2；④ 忘记比较左右极限，或把 $f(0)=0$ 与极限存在混为一谈。",
+      "tags": [
+        "左右极限",
+        "分段函数",
+        "∞-∞型",
+        "有理化",
+        "泰勒展开"
+      ],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-ky-math-limits-elementary-04",
+      "kind": "multi",
+      "difficulty": "challenge",
+      "prompt": "下列关于极限计算与等价无穷小的叙述中，正确的有（多选）",
+      "options": [
+        {
+          "id": "A",
+          "text": "当 $x\\to0$ 时 $\\sin x\\sim x$，所以 $\\lim_{x\\to0}\\frac{\\sin x-x}{x^3}$ 中可将 $\\sin x$ 直接替换为 $x$，得到极限为 $0$。"
+        },
+        {
+          "id": "B",
+          "text": "若 $\\lim_{x\\to0}\\frac{f(x)}{x}=A$，则 $\\lim_{x\\to0}\\frac{f(x)}{\\sin x}=A$。"
+        },
+        {
+          "id": "C",
+          "text": "当 $x\\to0$ 时，$\\sqrt{1+x}-1\\sim\\frac{x}{2}$。"
+        },
+        {
+          "id": "D",
+          "text": "若 $\\lim_{x\\to0^+}f(x)$ 与 $\\lim_{x\\to0^-}f(x)$ 都存在但不相等，则 $\\lim_{x\\to0}f(x)$ 不存在。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。A 错误：等价无穷小代换一般只适用于乘除因子，不能对加减项中的 $\\sin x$ 直接替换；事实上 $\\sin x-x\\sim-\\frac{x^3}{6}$，故 $\\lim_{x\\to0}\\frac{\\sin x-x}{x^3}=-\\frac16\\ne0$。B 正确：$\\frac{f(x)}{\\sin x}=\\frac{f(x)}{x}\\cdot\\frac{x}{\\sin x}\\to A\\cdot1=A$。C 正确：由有理化 $\\sqrt{1+x}-1=\\frac{x}{\\sqrt{1+x}+1}\\sim\\frac{x}{2}$。D 正确：函数在 $x=0$ 处极限存在的充要条件是左、右极限都存在且相等；二者不相等时极限不存在。",
+      "tags": [
+        "等价无穷小",
+        "左右极限",
+        "极限存在",
+        "有理化"
+      ],
+      "source": "原创"
+    }
+  ]
+}

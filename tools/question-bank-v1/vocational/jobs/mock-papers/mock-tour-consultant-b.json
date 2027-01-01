@@ -1,0 +1,2051 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-tour-consultant-b",
+  "title": "旅游顾问岗位笔试模拟卷（B卷）",
+  "jobId": "job-tour-consultant",
+  "jobTitle": "旅游顾问",
+  "familyId": "fam-tourism",
+  "familyTitle": "旅游与酒店服务",
+  "directionId": "tour",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某公司发现，参加内部培训次数最多的员工，年度绩效评分也最高。有人据此认为，参加内部培训能提高员工绩效。以下哪项如果为真，最能削弱上述结论？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "绩效评分高的员工往往被公司优先安排参加更多培训"
+        },
+        {
+          "id": "B",
+          "text": "内部培训的部分课程内容与员工日常工作关系不大"
+        },
+        {
+          "id": "C",
+          "text": "一些员工认为内部培训的形式比较单一"
+        },
+        {
+          "id": "D",
+          "text": "该公司去年的整体绩效较前年有所提升"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。题干由“培训次数多与绩效高同时出现”推出“培训提高绩效”，属于由相关推断因果。A 项指出绩效高的员工本来就更可能被安排参加培训，即可能是“绩效高导致培训多”，而非“培训多导致绩效高”，属于因果倒置，最能削弱结论。B 项“部分课程关系不大”只涉及部分课程，削弱力度有限；C 项只谈培训形式，未涉及培训与绩效的关系；D 项只说明整体绩效变化，与培训的作用无直接关联。",
+      "tags": [
+        "可能性推理",
+        "因果倒置",
+        "削弱"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-05",
+      "topic": "逻辑判断：可能性推理",
+      "prompt": "某企业将客服团队改为“小组制”后，客户投诉率明显下降。管理层认为，是小组制提高了客服人员的责任心，从而降低了投诉率。以下哪项如果为真，最能支持管理层的观点？（　）",
+      "options": [
+        {
+          "id": "A",
+          "text": "改为小组制后，客服人员的平均工资有所提高"
+        },
+        {
+          "id": "B",
+          "text": "部分客户表示，投诉处理速度比过去更快"
+        },
+        {
+          "id": "C",
+          "text": "该企业的其他部门也计划试行小组制"
+        },
+        {
+          "id": "D",
+          "text": "实行小组制期间，企业的产品、价格和售后政策均未明显变化，而客服人员主动跟进客户的次数明显增加"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。题干认为小组制通过“提高责任心”降低投诉率。D 项一方面排除了产品、价格、售后政策等可能同时影响投诉率的其他因素，另一方面说明客服主动跟进次数增加，提供了“责任心提高”的具体证据，从排除他因和补充机制两方面支持结论。A 项工资提高与责任心、投诉率下降之间没有直接联系；B 项投诉处理速度加快是结果表现，不能说明是小组制提高了责任心；C 项其他部门计划试行，与本题结论是否成立无关。",
+      "tags": [
+        "可能性推理",
+        "加强",
+        "排除他因",
+        "机制"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 5
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-logic-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "小周负责整理客户的售后回访记录，发现其中包含客户的住址和联系电话。同事想让他把这份记录发到自己手机，便于下班后联系客户。小周最恰当的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接把记录拍照发给同事，方便其工作"
+        },
+        {
+          "id": "B",
+          "text": "把记录发到部门群里，供大家随时查看"
+        },
+        {
+          "id": "C",
+          "text": "说明记录涉及客户个人信息，如确因工作需要，应通过公司规定的渠道和权限获取"
+        },
+        {
+          "id": "D",
+          "text": "拒绝并删除全部回访记录，不再处理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。客户住址和联系电话属于个人信息，工作中应遵循最小必要和授权访问原则。C 项既说明了信息敏感性，又给出了通过公司规定渠道和权限获取的正规途径，兼顾了客户信息保护和工作需要。A、B 两项未经授权扩散客户个人信息，存在泄露风险；D 项删除全部记录会影响正常业务和记录留存，做法不当。",
+      "tags": [
+        "职业素养",
+        "客户信息保护",
+        "合规"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-logic-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-logic-06",
+      "topic": "职业素养、企业文化与常识判断",
+      "prompt": "某企业推行“首问负责制”：客户咨询或办理业务时，第一位接待的员工即为首问责任人；属于本人职责范围的应及时办理，不属于本人职责范围的，应负责引导至对应岗位并确认有人接手。下列做法最符合“首问负责制”要求的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "客户询问不属于自己职责的事项时，直接告知“这事不归我管”，请客户自行咨询其他部门"
+        },
+        {
+          "id": "B",
+          "text": "接到客户咨询后，先了解需求，属于自己职责的及时办理；不属于自己职责的，引导至对应岗位并确认有人接手"
+        },
+        {
+          "id": "C",
+          "text": "为避免出错，把所有客户都转给主管处理"
+        },
+        {
+          "id": "D",
+          "text": "只登记客户姓名和电话，承诺“会有人联系”，但不跟进是否有人接手"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。B 项完整落实了首问负责制的要求：先了解需求，属于本人职责的及时办理，不属于的负责引导并确认有人接手，形成闭环。A 项“这事不归我管”是典型的推诿，与首问负责制相违背；C 项把所有客户都转给主管，没有尽到首问责任人的办理和引导职责；D 项只登记不跟进，无法确认客户的问题是否被接手，也没有形成闭环。",
+      "tags": [
+        "企业文化",
+        "首问负责制",
+        "服务意识"
+      ],
+      "source": "原创",
+      "courseId": "career-logic",
+      "courseTitle": "判断推理与职业素养",
+      "chapterNo": 6
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-communication-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "在职场沟通中，为了确认自己是否准确理解了对方的意思，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对方刚说几句就打断，直接给出自己的结论"
+        },
+        {
+          "id": "B",
+          "text": "只记住对方最后一句，其余内容不必关注"
+        },
+        {
+          "id": "C",
+          "text": "用自己的话复述对方的主要意思，并请对方确认"
+        },
+        {
+          "id": "D",
+          "text": "不管对方说什么，都按自己原来的理解去执行"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。倾听时通过复述确认，可以核对双方对信息的理解是否一致，C 正确。A 打断对方会妨碍完整接收信息；B 只记最后一句容易遗漏关键内容；D 不核对理解就执行，容易造成偏差。",
+      "tags": [
+        "倾听",
+        "复述确认",
+        "有效沟通"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-communication-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-communication",
+      "topic": "职场沟通与团队协作",
+      "prompt": "小李负责的一项工作可能无法按原定时间完成。他准备向主管汇报，下列做法中最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只告诉主管“可能来不及”，具体原因和打算等主管追问再说"
+        },
+        {
+          "id": "B",
+          "text": "先隐瞒风险，等自己把问题全部解决后再汇报"
+        },
+        {
+          "id": "C",
+          "text": "在部门群里公开指责造成延误的同事，请大家评理"
+        },
+        {
+          "id": "D",
+          "text": "说明目前进度、延误风险和主要原因，提出可选的处理建议，请主管决策"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。向上汇报应说明现状、问题和建议方案，便于主管及时决策，D 正确。A 只提出问题而不给原因和建议，信息不完整；B 隐瞒风险会耽误处理时机；C 在群里公开指责同事不利于解决问题，也违背协作和尊重原则。",
+      "tags": [
+        "向上汇报",
+        "沟通协作"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某门店 2026 年 6 月销售额为 120 万元，2025 年 6 月销售额为 100 万元。该门店 2026 年 6 月销售额的同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "120%"
+        },
+        {
+          "id": "C",
+          "text": "16.7%"
+        },
+        {
+          "id": "D",
+          "text": "83.3%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期 − 基期）÷ 基期 × 100%，所以同比增长率 =（120 − 100）÷ 100 × 100% = 20%，A 正确。B 是本期与基期的比值（120 ÷ 100 = 120%），不是增长率；C 误用本期作分母（20 ÷ 120 ≈ 16.7%）；D 计算的是基期与本期之比（100 ÷ 120 ≈ 83.3%），均错误。",
+      "tags": [
+        "增长率",
+        "同比"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "sourceBank": "extension",
+      "origin": "general",
+      "pointId": "ext-career-data-reasoning",
+      "topic": "资料分析与逻辑判断",
+      "prompt": "某单位 2025 年职工总数为 400 人，其中参加培训的有 120 人；2026 年职工总数为 500 人，其中参加培训的有 180 人。与 2025 年相比，2026 年参加培训人员占职工总数的比重（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "上升 12 个百分点"
+        },
+        {
+          "id": "B",
+          "text": "上升 20 个百分点"
+        },
+        {
+          "id": "C",
+          "text": "下降 6 个百分点"
+        },
+        {
+          "id": "D",
+          "text": "上升 6 个百分点"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年比重为 120 ÷ 400 = 30%，2026 年比重为 180 ÷ 500 = 36%，36% − 30% = 6 个百分点，即上升 6 个百分点，D 正确。A 错在把两年都按 2026 年总人数 500 人作分母，得到 180 ÷ 500 − 120 ÷ 500 = 12 个百分点；B 错在把比重的相对增幅（36% − 30%）÷ 30% = 20% 当作百分点；C 方向判断错误。",
+      "tags": [
+        "比重",
+        "百分点"
+      ],
+      "source": "原创"
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "一对夫妻带一名 8 岁儿童报名某 5 日游。成人价 2,980 元/人，儿童不占床价 2,080 元/人；如儿童占床，需另补全程单房差 900 元。若儿童选择占床，三人总价是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8,040 元"
+        },
+        {
+          "id": "B",
+          "text": "8,940 元"
+        },
+        {
+          "id": "C",
+          "text": "9,040 元"
+        },
+        {
+          "id": "D",
+          "text": "9,840 元"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。两位成人费用为 2×2,980=5,960 元，儿童不占床价为 2,080 元，占床需补单房差 900 元，三人总价为 5,960+2,080+900=8,940 元。A 项 8,040 元是儿童不占床时的总价；C 项把单房差误按 1,000 元计算，得 9,040 元；D 项把儿童按成人价计算再加单房差，得 9,840 元。",
+      "tags": [
+        "旅游顾问",
+        "儿童占床",
+        "报价核算"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "一位客户表示预算有限，同行有两位老人，希望行程不要太赶。旅游顾问的下列推荐最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "推荐高价豪华线路，并称“越贵越好”"
+        },
+        {
+          "id": "B",
+          "text": "推荐每天安排多个远距离景点、早出晚归的线路"
+        },
+        {
+          "id": "C",
+          "text": "先确认老人身体状况、出行时间和预算，推荐节奏舒缓、交通和住宿便利、附近有医疗条件的线路，如实说明费用包含、自费项目和保险情况，提醒老人携带常用药物和必要证件，必要时建议家属陪同"
+        },
+        {
+          "id": "D",
+          "text": "推荐含有较多徒步和探险项目的线路，认为老人“多锻炼更好”"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。推荐线路前应先确认老人身体状况、出行时间和预算，再匹配节奏舒缓、交通住宿便利、附近有医疗条件的线路，如实说明费用和保险情况，提醒携带常用药物和证件，必要时建议家属陪同。A 项不考虑预算和需求；B 项行程过满、早出晚归，不适合老人；D 项高强度徒步探险，超出老人身体承受能力。",
+      "tags": [
+        "旅游顾问",
+        "老年出游",
+        "需求分析"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "客户在签约前提出：把行程中的两处购物点从合同和行程单中删去，口头承诺“到了当地不会强制消费”，并要求旅游顾问不要告知同行老人，以免老人反对。旅游顾问的下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "同意删除购物点，反正游客到了当地会知道"
+        },
+        {
+          "id": "B",
+          "text": "按客户要求不告知老人，合同只写“纯玩”字样"
+        },
+        {
+          "id": "C",
+          "text": "先答应下来，等出发后再由导游解释"
+        },
+        {
+          "id": "D",
+          "text": "说明购物安排属于合同应如实载明的内容，不能删去或隐瞒；耐心向客户解释购物点和自费项目的安排，请客户与家人充分沟通后自主决定是否签约，不配合做虚假说明或隐瞒"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。购物和自费安排是合同应如实载明的重要内容，不能应客户要求删除或向同行老人隐瞒；顾问应解释清楚，请客户与家人沟通后自主决定是否签约。A、C 两项先删去或先答应，出发后仍会引发纠纷；B 项合同写“纯玩”与实际不符，属于虚假说明，也侵犯老人的知情权。",
+      "tags": [
+        "旅游顾问",
+        "购物安排",
+        "如实告知"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "客户在出发前 1 天发现身份证遗失，无法按原计划乘坐飞机出行，焦急地询问能否改期。旅游顾问的下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "先安抚客户，了解证件补办和临时身份证明的办理途径及时间，同时向计调、交通和供应商核实改期或变更的可能性与费用；按合同和公司流程协助办理改期、换人等手续，无法按时出行的如实说明，不擅自承诺无损改期"
+        },
+        {
+          "id": "B",
+          "text": "直接让客户退团，不协助处理"
+        },
+        {
+          "id": "C",
+          "text": "告诉客户“肯定能上飞机”，让客户先到机场再说"
+        },
+        {
+          "id": "D",
+          "text": "让客户自行联系航空公司，旅游顾问不再跟进"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。客户临行前证件遗失，顾问应先安抚，了解补办证件或临时身份证明的途径与时间，同时向计调、交通和供应商核实改期、换人的可行性与费用，按合同和公司流程协助办理，无法按时出行的如实说明，不擅自承诺无损改期。B 项直接让客户退团，未考虑改期等替代方案；C 项轻率保证“肯定能上飞机”，可能耽误客户行程；D 项推给客户自行联系航空公司，服务缺位。",
+      "tags": [
+        "旅游顾问",
+        "证件遗失",
+        "改期处理"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "客户报名后、出发前一周提出：想把原定两位成人中的一位换成自己的妹妹，并询问能否把住宿升级为高一级房型。旅游顾问的下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接答应换人和升级，不必核实任何条件"
+        },
+        {
+          "id": "B",
+          "text": "核实行程中交通、住宿、门票、保险等对出行人实名和变更的要求，向供应商确认可否更换及可能产生的费用；说明升级房型的差价、可订情况和费用承担，按合同和公司流程办理变更手续并留存书面确认后再答复客户"
+        },
+        {
+          "id": "C",
+          "text": "让客户自行联系导游和酒店办理，旅游顾问不参与"
+        },
+        {
+          "id": "D",
+          "text": "为省事告诉客户既不能换人也不能升级，不做核实"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。签约后变更出行人或升级住宿，顾问应先核实交通、住宿、门票、保险等对实名和变更的要求，向供应商确认可行性与费用，说明升级差价和费用承担，按合同和公司流程办理并留存书面确认。A 项未经核实直接答应，后续可能无法兑现；C 项把变更推给导游和酒店，服务缺位；D 项不做核实就拒绝，未尽力协助客户。",
+      "tags": [
+        "旅游顾问",
+        "出行人变更",
+        "住宿升级"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "客户想为家中老人安排一条以古建筑和民俗体验为主的文化线路，希望讲解有文化味。旅游顾问在介绍线路时，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为吸引客户，把当地所有民间传说都介绍为“真实历史”"
+        },
+        {
+          "id": "B",
+          "text": "强调“去的人少、没人知道”，不介绍景区开放和接待条件"
+        },
+        {
+          "id": "C",
+          "text": "结合老人兴趣推荐正规、节奏适中的文化景点和民俗体验，介绍时说明历史背景与民间传说的区别，提醒尊重当地风俗和宗教礼仪、文明参观，并如实告知游览强度、无障碍设施和接待条件"
+        },
+        {
+          "id": "D",
+          "text": "推荐安排游客随意进入当地居民家中拍摄、参与民俗活动的项目"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。文化线路推荐应结合老人兴趣，选择正规、节奏适中的景点和民俗体验，介绍时区分历史背景与民间传说，提醒尊重当地风俗和宗教礼仪、文明参观，并如实告知游览强度、无障碍设施和接待条件。A 项把传说当史实，属于不实介绍；B 项不说明开放和接待条件，容易造成出行不便；D 项安排随意进入居民家中拍摄，侵犯居民隐私且不尊重当地习俗。",
+      "tags": [
+        "旅游顾问",
+        "文化线路",
+        "传说与史实"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-03",
+      "topic": "导游讲解技巧",
+      "prompt": "导游小周在带团前了解到，团内既有对历史很感兴趣的退休教师，也有第一次出远门的中学生。他据此制定了不同的讲解方案，为不同游客确定了讲解的重点和深度。小周的做法主要体现了导游讲解的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "针对性原则"
+        },
+        {
+          "id": "B",
+          "text": "客观真实性原则"
+        },
+        {
+          "id": "C",
+          "text": "灵活性原则"
+        },
+        {
+          "id": "D",
+          "text": "趣味性原则"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。针对性原则要求导游从游客的实际情况出发，根据游客的年龄、职业、兴趣和知识背景等确定讲解内容与深度，做到因人而异、有的放矢。B 客观真实性原则强调讲解内容要有依据、不编造；C 灵活性原则强调根据游览中的临时变化随机调整；D 趣味性原则强调讲解生动有趣。题干的关键是导游事先针对不同游客制定了不同方案，故选 A。",
+      "tags": [
+        "导游讲解原则",
+        "针对性",
+        "因人施讲"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-03",
+      "topic": "中国民族民俗",
+      "prompt": "导游带团到傣族村寨体验泼水节。部分游客想随意进入村民家中拍照，还有人准备把水泼向正在举行仪式的老人。作为导游，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提前向游客说明泼水节的习俗和礼仪，提醒尊重当地风俗，进入民居或拍摄他人前先征得同意，不向老人和仪式参与者随意泼水"
+        },
+        {
+          "id": "B",
+          "text": "为了活跃气氛，鼓励游客随意泼水、进入民居拍照"
+        },
+        {
+          "id": "C",
+          "text": "告诉游客只要付费就可以不受限制地参与和拍摄"
+        },
+        {
+          "id": "D",
+          "text": "禁止游客参与任何活动，要求大家留在车上"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。体验民族节庆时，导游应提前介绍当地习俗和礼仪，引导游客尊重民族风俗和居民生活，进入民居、拍摄他人前先征得同意，泼水也要注意对象和方式，A 正确。B 鼓励随意泼水和进入民居拍照，容易冒犯当地居民；C 把付费当作突破礼仪和隐私的理由，是错误的；D 完全禁止参与，既影响体验也没有做到合理引导。",
+      "tags": [
+        "民族民俗",
+        "泼水节",
+        "文明旅游",
+        "尊重风俗"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-03",
+      "topic": "旅游合同与违约责任",
+      "prompt": "某旅游团原定前往一处山区景点，出发前当地突发强降雨并发布地质灾害气象风险预警，前往景区的道路存在安全隐患。旅行社与游客协商后决定取消该景点，改游附近的室内博物馆，并相应退还费用差额。下列关于该情形的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "因不可抗力等不可归责于双方的原因导致合同不能按原计划履行的，旅行社与旅游者可以协商变更合同；协商不成的，可以依法解除合同并合理处理相关费用"
+        },
+        {
+          "id": "B",
+          "text": "旅行社应当坚持按原行程游览，游客不得要求变更"
+        },
+        {
+          "id": "C",
+          "text": "行程变更属于旅行社违约，无论何种原因旅行社都应全额赔偿游客全部团费"
+        },
+        {
+          "id": "D",
+          "text": "游客只能自行放弃行程，已交费用一律不予退还"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。强降雨和地质灾害预警属于不可抗力或不可归责于双方的原因，导致原定行程存在安全风险时，双方可以协商变更合同；协商不成的，可以依法解除合同，并按照法律规定和合同约定合理处理费用。B 错误：安全风险面前不能机械坚持原行程；C 错误：因不可抗力导致变更的，旅行社依法可以部分或全部免除责任，并非一律全额赔偿；D 错误：解除合同后费用应按实际支出和法律规定合理处理，并非一律不退。",
+      "tags": [
+        "旅游合同",
+        "不可抗力",
+        "合同变更",
+        "合同解除"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-04",
+      "topic": "游览、餐饮与住宿服务",
+      "prompt": "某团在一家餐厅用午餐，游客中有两位对海鲜过敏。团队到达餐厅后，地陪小陈发现当天的团队餐中有一道菜含虾。下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让过敏游客自己挑去虾再吃其他菜"
+        },
+        {
+          "id": "B",
+          "text": "认为团队餐已提前订好，不必变动，照常上菜"
+        },
+        {
+          "id": "C",
+          "text": "提前向餐厅说明游客的过敏情况，请餐厅调整或另做不含过敏原的菜品，并提醒游客注意饮食安全"
+        },
+        {
+          "id": "D",
+          "text": "让过敏游客到旁边自行解决用餐，导游带其他游客用餐"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。游客有过敏等特殊饮食需求时，导游应提前告知餐厅，请餐厅调整菜品或另行准备，并提醒游客注意食品安全，必要时协助游客另行就餐。A 仅挑去虾并不能保证菜品不含过敏原；B 明知游客过敏仍照常上菜，存在明显安全风险；D 把过敏游客排除在团队用餐之外，做法生硬，也没有积极帮助解决问题。",
+      "tags": [
+        "餐饮服务",
+        "特殊饮食需求",
+        "食品安全"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-04",
+      "topic": "中国宗教文化",
+      "prompt": "导游带团参观一座佛教寺院，游客看到山门内第一重殿中供奉着笑容可掬的弥勒像，两侧为四大天王像。这重殿宇通常是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "大雄宝殿"
+        },
+        {
+          "id": "B",
+          "text": "藏经阁"
+        },
+        {
+          "id": "C",
+          "text": "天王殿"
+        },
+        {
+          "id": "D",
+          "text": "方丈室"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。佛教寺院中，山门后的第一重殿通常是天王殿，正中供奉弥勒菩萨，两侧供奉四大天王，背面常供韦驮。A 大雄宝殿是寺院的主体建筑，供奉佛像；B 藏经阁用于收藏经书；D 方丈室是住持居住和接待的地方。",
+      "tags": [
+        "佛教寺院",
+        "天王殿",
+        "宗教建筑"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-04",
+      "topic": "旅游安全与突发事件法规",
+      "prompt": "某旅行社组织游客前往一处山地景区，出发前气象部门发布暴雨预警，景区部分路段存在落石风险。旅行社工作人员认为行程已售出，仍按原计划发团，也未向游客作安全提示。对该做法的判断，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要游客签字同意，旅行社就可以不采取任何安全措施"
+        },
+        {
+          "id": "B",
+          "text": "天气变化属于不可抗力，旅行社无需履行安全提示和风险防范义务"
+        },
+        {
+          "id": "C",
+          "text": "旅行社应当关注气象和景区安全信息，及时评估风险，向旅游者作出真实说明和明确警示；必要时调整或取消高风险行程，并做好应急处置准备"
+        },
+        {
+          "id": "D",
+          "text": "安全提示只是导游的个人行为，与旅行社无关"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。旅行社应当关注目的地气象、交通和景区安全信息，对可能危及游客安全的情形作出真实说明和明确警示，必要时调整或取消高风险行程，并做好应急预案。A 错误：游客签字不能免除旅行社法定的安全保障义务；B 错误：即使属于不可抗力，旅行社仍应履行提示、警示、救助和减损义务；D 错误：安全保障是旅行社的法定义务，不只是导游个人行为。",
+      "tags": [
+        "旅游安全",
+        "安全警示",
+        "旅行社义务",
+        "风险防范"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-05",
+      "topic": "游客个别要求与投诉处理",
+      "prompt": "游客老李在行程中途提出要离团去探望亲戚，不再参加后续游览，并打算第二天自行到下一站与团队会合。导游小吴的下列做法中，最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接同意，不必询问原因和去向"
+        },
+        {
+          "id": "B",
+          "text": "以团队必须统一行动为由，拒绝其任何离团请求"
+        },
+        {
+          "id": "C",
+          "text": "让老李把行李交给导游后自行离开，不必办理任何手续"
+        },
+        {
+          "id": "D",
+          "text": "了解离团原因和去向，说明离团期间的安全注意事项及相关费用按合同约定处理，请其签署离团确认并保持联系，同时向旅行社报告"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。游客中途离团，导游应了解原因和去向，说明安全注意事项和费用处理方式，办理离团确认手续，保持联系并向旅行社报告，以便掌握团队情况。A 不询问原因、不办手续，游客安全和后续服务都缺乏保障；B 对合理诉求一概拒绝，过于生硬；C 不办理手续也不提醒安全，一旦发生问题难以厘清责任。",
+      "tags": [
+        "个别要求",
+        "中途离团",
+        "安全提示"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-05",
+      "topic": "中国建筑与园林",
+      "prompt": "某江南私家园林面积不大，造园者一方面在园内高处建亭，让游客登亭时能望见园外的远山与古塔，把它们纳入园中景致；另一方面用高墙遮挡园外杂乱的民居，使园内景观不受干扰。该园林运用的主要造园手法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对景与框景"
+        },
+        {
+          "id": "B",
+          "text": "夹景与漏景"
+        },
+        {
+          "id": "C",
+          "text": "添景与对景"
+        },
+        {
+          "id": "D",
+          "text": "借景与障景"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。把园外的远山、古塔组织到园内视野中，属于借景；用高墙遮挡园外杂乱民居、避免一览无余，属于障景。A 对景是在视线相对位置设置景物，框景是用门、窗、洞门等框取景色；B 夹景是两侧景物夹峙形成视线通道，漏景是透过漏窗、花墙等看到若隐若现的景物；C 添景是在近处添置前景以丰富层次。",
+      "tags": [
+        "古典园林",
+        "借景",
+        "障景",
+        "造园手法"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-05",
+      "topic": "旅游资源保护与文明旅游",
+      "prompt": "某热门景区在节假日游客量接近最大承载量，入口处出现长时间排队和拥挤，部分游客翻越护栏进入未开放区域拍照。景区管理方和带团导游的下列做法中，最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "继续售票并放行游客，以增加景区收入"
+        },
+        {
+          "id": "B",
+          "text": "对翻越护栏的游客不予理会，避免发生冲突"
+        },
+        {
+          "id": "C",
+          "text": "关闭景区全部区域，禁止任何游客进入"
+        },
+        {
+          "id": "D",
+          "text": "景区应及时采取分流、限流等措施，必要时暂停售票并发布提示；导游应劝阻游客翻越护栏，说明未开放区域的安全风险，并引导团队有序游览"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。景区接近最大承载量时，应及时采取分流、限流、暂停售票等措施，保障游览安全和资源环境；导游应劝阻游客进入未开放区域，说明安全风险并引导团队有序游览，D 正确。A 无视承载量和安全风险继续放行；B 对翻越护栏行为不劝阻，可能引发安全事故；C 一律关闭全部区域，措施过当，也不符合合理管理的要求。",
+      "tags": [
+        "景区承载量",
+        "旅游资源保护",
+        "文明旅游",
+        "安全提示"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-06",
+      "topic": "旅游事故与应急处置",
+      "prompt": "某团在景区游览时，一位老年游客突然面色苍白、头晕并坐在路边。导游小郑赶到后，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "立即把老人搀扶起来继续游览，以免耽误团队行程"
+        },
+        {
+          "id": "B",
+          "text": "让老人就地休息并了解其不适情况，不随意搬动或喂药；情况严重时立即拨打急救电话，安排人员陪同就医，同时报告旅行社并照看其他游客"
+        },
+        {
+          "id": "C",
+          "text": "给老人服用自己随身携带的止痛药，等其症状缓解后再说"
+        },
+        {
+          "id": "D",
+          "text": "让全团游客围住老人，由游客自行判断病情并决定是否送医"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。游客突发不适时，应让其就地休息、了解情况，不随意搬动或擅自喂药；情况严重时及时拨打急救电话并安排陪同就医，同时报告旅行社、照看其他游客，B 正确。A 强行让老人继续游览可能加重不适；C 导游擅自给游客用药存在风险；D 让游客围观和自行判断病情，既不专业也可能延误救治。",
+      "tags": [
+        "突发疾病",
+        "应急处置",
+        "安全第一"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-06",
+      "topic": "中国饮食、茶文化与非遗",
+      "prompt": "导游带团到茶馆品茶，茶艺师介绍所泡的茶汤色金黄、滋味醇厚回甘，加工工艺属于“半发酵”。按加工工艺和发酵程度划分，这种茶属于（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "绿茶"
+        },
+        {
+          "id": "B",
+          "text": "乌龙茶（青茶）"
+        },
+        {
+          "id": "C",
+          "text": "红茶"
+        },
+        {
+          "id": "D",
+          "text": "黑茶"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。我国茶叶按加工工艺和发酵程度一般分为绿茶、白茶、黄茶、青茶（乌龙茶）、红茶、黑茶六大类，其中乌龙茶属于半发酵茶，B 正确。绿茶是不发酵茶，红茶是全发酵茶，黑茶是后发酵茶，均与“半发酵”不符。",
+      "tags": [
+        "茶文化",
+        "茶叶分类",
+        "乌龙茶"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-06",
+      "topic": "旅游投诉与纠纷处理",
+      "prompt": "某游客认为旅行社安排的酒店标准与合同约定不符，在与旅行社交涉未果后，准备进一步依法维权。下列关于其维权方式的说法，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "游客可以直接扣留旅行社的车辆和导游作为“抵押”"
+        },
+        {
+          "id": "B",
+          "text": "游客可以依法向旅游投诉处理机构投诉，也可以根据合同约定申请仲裁或者向人民法院提起诉讼，并注意保存合同、行程单、发票、照片和沟通记录等证据"
+        },
+        {
+          "id": "C",
+          "text": "游客只要在社交平台发布不实言论，就能立即获得赔偿"
+        },
+        {
+          "id": "D",
+          "text": "游客与旅行社的纠纷只能由旅游投诉处理机构处理，不能通过其他途径解决"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。发生旅游纠纷，旅游者可以依法通过协商、调解、依据仲裁协议申请仲裁或者向人民法院提起诉讼等途径解决，并应注意保存合同、行程单、发票、照片、聊天记录等证据，B 正确。A 错误：扣留车辆、限制他人人身自由属于违法行为；C 错误：发布不实言论可能构成侵权，不能作为索赔依据；D 错误：旅游投诉处理机构的调解并非唯一途径，调解不成或不愿调解的，可以依法申请仲裁或提起诉讼。",
+      "tags": [
+        "旅游纠纷",
+        "维权途径",
+        "证据",
+        "旅游投诉"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "客户签约后，旅游顾问做好行前说明和出团准备，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "提前告知客户集合时间地点、证件要求、行李准备、目的地天气、安全提示、保险信息和紧急联系人"
+        },
+        {
+          "id": "B",
+          "text": "核对游客名单、房型、特殊饮食和无障碍需求、保险信息等，及时向计调或带团人员反馈确认，并跟进落实结果"
+        },
+        {
+          "id": "C",
+          "text": "客户提出的饮食忌口、行动不便等特殊需求，先口头答应，不必告知计调和导游"
+        },
+        {
+          "id": "D",
+          "text": "把客户的证件、联系方式和行程信息发到公开群里，方便同行游客互相联系"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。行前应提前告知集合时间地点、证件、行李、天气、安全、保险和紧急联系人等信息；同时核对名单、房型、特殊饮食和无障碍需求、保险等，向计调或带团人员反馈并跟进落实。C 项对特殊需求只口头答应而不传达，可能导致无法落实；D 项把客户证件和联系方式发到公开群，容易造成个人信息泄露。",
+      "tags": [
+        "旅游顾问",
+        "行前说明",
+        "出团准备"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "旅游顾问在售后跟进和投诉处理中，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "团队出发后保持适当联系，关注行程情况，客户提出诉求时及时响应并转办"
+        },
+        {
+          "id": "B",
+          "text": "客户投诉时，先判断客户是否“难缠”，对反复投诉的客户直接不再回复"
+        },
+        {
+          "id": "C",
+          "text": "行程结束后按公司安排回访，记录客户满意度和意见建议，为后续服务和产品改进提供参考"
+        },
+        {
+          "id": "D",
+          "text": "收到投诉后按流程核实情况、协调处理，超出权限及时上报，向客户反馈处理进度和结果，并做好记录和回访"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：ACD。售后应保持适当联系、及时响应并转办客户诉求；行程结束后做好回访，记录满意度和建议；投诉应按流程核实、协调、上报、反馈并回访记录。B 项给客户贴“难缠”标签、对反复投诉不予回复，属于推诿和歧视性对待，会激化矛盾并损害门店信誉。",
+      "tags": [
+        "旅游顾问",
+        "售后跟进",
+        "投诉处理"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "旅游顾问在客户信息保护和宣传推广中，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为展示门店业绩，把客户的护照照片、机票信息和姓名发到社交账号"
+        },
+        {
+          "id": "B",
+          "text": "客户个人信息仅用于业务必需，按授权权限查询和使用，妥善保管，不随意向无关人员或外部机构提供"
+        },
+        {
+          "id": "C",
+          "text": "宣传线路和服务时做到真实、准确，不虚假宣传、不夸大承诺，不诱导客户好评或删差评；使用客户旅行照片和评价作宣传前应征得同意"
+        },
+        {
+          "id": "D",
+          "text": "为让客户放心，可以承诺“百分百出签”“保证成团、绝不涨价”等结果"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。客户个人信息应仅用于业务必需，按权限查询使用并妥善保管；宣传应真实准确，不虚假宣传、不诱导好评，使用客户照片和评价前应征得同意。A 项公开客户护照、机票和姓名，侵犯隐私；D 项使用“百分百出签”“保证成团、绝不涨价”等保证性承诺，属于夸大宣传，且结果并非旅行社所能完全控制。",
+      "tags": [
+        "旅游顾问",
+        "信息保护",
+        "宣传合规"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-01",
+      "topic": "旅游文化基础",
+      "prompt": "关于旅游文化基础，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "旅游文化是旅游者文化、旅游目的地文化和旅游服务文化等在旅游活动中的综合体现"
+        },
+        {
+          "id": "B",
+          "text": "非物质文化遗产以口头传统、表演艺术、传统技艺、节庆活动等活态形式传承，旅游开发中应尊重其文化内涵和传承人权益"
+        },
+        {
+          "id": "C",
+          "text": "旅游开发中，只要能把文化资源转化为门票收入，就可以随意改变其原有文化内涵和仪式程序"
+        },
+        {
+          "id": "D",
+          "text": "世界遗产的认定只考虑其经济价值，与历史文化、科学研究和审美价值无关"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。旅游文化贯穿旅游主体、客体和介体，是多种文化要素在旅游活动中的综合体现，A 正确；非物质文化遗产具有活态传承特点，开发利用应尊重文化内涵和传承人权益，B 正确。C 错误：文化资源的旅游利用不能以牺牲文化内涵为代价，随意改变仪式程序会破坏其原真性；D 错误：世界遗产强调突出普遍价值，关注历史文化、科学、审美等价值，而非单纯经济价值。",
+      "tags": [
+        "旅游文化",
+        "非物质文化遗产",
+        "世界遗产"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-02",
+      "topic": "团队接待流程",
+      "prompt": "关于团队接待流程，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "地陪在接站前应核对接待计划、确认航班或车次动态，并与司机确认接站时间和地点"
+        },
+        {
+          "id": "B",
+          "text": "团队入住酒店后，导游即可让游客自由活动，不必再核对日程和次日安排"
+        },
+        {
+          "id": "C",
+          "text": "接到团队后，导游应致欢迎辞，并做好首次沿途导游，介绍本地概况和入住酒店注意事项"
+        },
+        {
+          "id": "D",
+          "text": "团队离店前，导游应协助游客办理退房、清点行李与人数，并提前落实叫早、用餐和出发时间"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。接站前核对计划、确认交通动态并与司机对接，是保证接站顺利的基础，A 正确；接到团队后致欢迎辞、开展首次沿途导游，有助于游客了解目的地和入住安排，C 正确；离店前协助退房、清点行李人数并落实叫早、用餐和出发时间，属于送站前的必要工作，D 正确。B 错误：入住后导游仍应核对日程、明确次日集合安排并提醒注意事项，不能放任不管。",
+      "tags": [
+        "团队接待",
+        "接站",
+        "送站",
+        "服务流程"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-02",
+      "topic": "旅行社与导游管理法规",
+      "prompt": "关于旅行社与导游管理，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "旅行社应当与旅游者依法订立书面包价旅游合同，并按照合同约定提供服务，不得擅自变更行程"
+        },
+        {
+          "id": "B",
+          "text": "导游只要取得导游资格，就可以不经过旅行社委派，自行以个人名义承揽团队旅游业务"
+        },
+        {
+          "id": "C",
+          "text": "旅行社应当依法投保旅行社责任险，并在组织高风险旅游项目时向旅游者作出真实说明和明确警示"
+        },
+        {
+          "id": "D",
+          "text": "导游在执业中不得擅自变更旅游行程、中止服务，不得强迫或变相强迫旅游者购物，不得向旅游者索要小费"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。旅行社应与旅游者订立书面包价旅游合同并按约提供服务，不得擅自变更行程，A 正确；旅行社应依法投保责任险，对高风险旅游项目履行说明和警示义务，C 正确；导游执业中不得擅自变更行程、中止服务，不得强迫购物或索要小费，D 正确。B 错误：导游执业应当依法接受旅行社委派，不得私自承揽导游业务，取得导游资格并不等于可以自行承揽团队业务。",
+      "tags": [
+        "旅行社",
+        "导游管理",
+        "包价旅游合同",
+        "责任险"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-03",
+      "topic": "中国民族民俗",
+      "prompt": "关于中国民族民俗，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "我国少数民族主要分布在东部沿海地区，呈现高度集中的单一聚居格局"
+        },
+        {
+          "id": "B",
+          "text": "我国民族分布具有大杂居、小聚居、交错杂居的特点，各民族在长期交往中形成了多元一体的中华民族文化"
+        },
+        {
+          "id": "C",
+          "text": "各民族的节庆、服饰、饮食和民居各具特色，导游应尊重当地风俗习惯和信仰禁忌，引导游客文明参与"
+        },
+        {
+          "id": "D",
+          "text": "为了吸引游客，导游可以把某些民族的传统仪式随意改编成低俗表演，不必尊重传承人的意愿"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。我国民族分布呈大杂居、小聚居、交错杂居的特点，各民族共同创造了多元一体的中华文化，B 正确；各民族民俗各具特色，导游应尊重其风俗和禁忌，引导游客文明参与，C 正确。A 错误：少数民族主要分布在西南、西北和东北等地区，并非只在东部沿海；D 错误：传统仪式和民俗文化应受到尊重，不能为吸引游客而随意低俗化改编。",
+      "tags": [
+        "民族分布",
+        "民族民俗",
+        "文明旅游"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-04",
+      "topic": "游览、餐饮与住宿服务",
+      "prompt": "关于游览、餐饮与住宿服务，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "游客在景点自由活动时，导游可以离开景区处理其他事务，不必约定集合时间和地点"
+        },
+        {
+          "id": "B",
+          "text": "团队用餐前，导游应提前核实用餐时间、人数、餐标以及游客的特殊饮食需求，并提醒餐厅做好安排"
+        },
+        {
+          "id": "C",
+          "text": "游客入住酒店后，导游应介绍酒店主要设施和注意事项，提醒游客妥善保管贵重物品，并落实叫早时间"
+        },
+        {
+          "id": "D",
+          "text": "游览过程中，导游应留意游客的身体状况和队伍情况，做好安全提示与人数清点，防止游客走失"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。用餐前核实用餐信息并照顾特殊饮食需求，是餐饮服务的基本要求，B 正确；入住后介绍酒店设施与注意事项、提醒保管贵重物品并落实叫早，是住宿服务的应有内容，C 正确；游览中关注游客身体状况、及时清点人数和做好安全提示，有助于防止走失和意外，D 正确。A 错误：游客自由活动时，导游必须约定集合时间和地点，并做好安全提醒，不能擅自离岗。",
+      "tags": [
+        "游览服务",
+        "餐饮服务",
+        "住宿服务",
+        "安全提示"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "团队行程第二天，客户在家庭群和社交平台发文，称住宿与合同不符、行程被压缩，要求旅游顾问立即给说法。请回答：\n(1) 旅游顾问应立即采取哪些措施（至少四点）；\n(2) 与客户沟通时应注意哪些要点（至少三点）；\n(3) 应如何做好内部协同和后续改进（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①第一时间回应客户，表达重视和歉意，稳定情绪；②记录客户反映的具体问题、时间、地点和证据；③立即联系导游、地接社和计调核实住宿标准、行程变更原因及实际情况；④向公司负责人报告，按合同和公司方案协调补救，如更换酒店、补足行程或合理补偿；⑤持续向客户反馈处理进度和结果，避免失联；⑥保存合同、行程单、沟通记录和证据，依法依规处理。\n(2) ①先倾听、共情，不急于辩解或指责客户“发网上”；②如实说明核实情况和处理方案，不隐瞒、不推诿；③对暂时无法答复的问题说明时限，按权限处理，不擅自承诺超额赔偿；④注意保护客户隐私，不在公开平台与客户争执或泄露个人信息。\n(3) ①与计调、导游、地接社统一口径，明确责任人和处理时限；②核查产品宣传、合同与实际接待是否一致，纠正偏差；③对供应商履约进行评估和追责，必要时调整合作；④复盘投诉原因，完善行程变更、住宿标准和行前告知流程；⑤将处理结果归档并回访客户。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查旅游顾问在客户行中投诉并公开发声时的响应速度、沟通方式、跨岗位协同和整改能力。应先核实事实、协调补救、及时反馈，而不是与客户对抗或要求删帖。常见错误是失联、推诿、擅自承诺超额赔偿，或只处理个案不改进产品和供应商管理。",
+      "tags": [
+        "旅游顾问",
+        "行中投诉",
+        "舆情应对"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "旅游顾问在检查门店工作时发现以下情况：\n①顾问把客户的身份证、护照照片存在个人手机相册，方便随时查看；\n②为冲业绩，向客户承诺“保证成团、绝对不涨价、全程零自费”，但公司尚未确认；\n③未经客户同意，把客户旅行照片和聊天记录发到门店账号做宣传；\n④让客户把团款转入顾问个人账户，称可以享受“内部价”。\n请回答：\n(1) 分别指出上述做法存在的问题（至少四点）；\n(2) 应如何整改并规范操作（至少四点）；\n(3) 规范经营对客户和门店的意义（至少两点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①把客户证件照片存个人手机，脱离公司管理，存在信息泄露和滥用风险，不符合个人信息保护要求；②承诺“保证成团、绝对不涨价、全程零自费”超出公司确认和实际可控范围，属于虚假或夸大承诺，易引发纠纷；③未经同意公开客户照片和聊天记录，侵犯客户隐私和人格权益，也可能泄露他人信息；④让客户将团款转入个人账户，资金脱离监管，存在财务、税务和廉洁风险，客户权益难以保障。\n(2) ①立即删除个人手机中违规保存的信息和已发布内容，停止个人账户收款，评估影响并按规定报告处理；②客户信息只收集业务必需内容，存入公司授权系统，设置权限、加密和留存期限，禁止发到个人账号或公开平台；③宣传和承诺须以公司确认的产品和合同为准，如实说明行程、费用和不可控因素，不使用绝对化、保证性用语；④使用客户照片、评价作宣传前取得书面或可留痕的同意，允许客户拒绝或撤回；⑤团款必须通过公司对公渠道收取并开具凭证，严禁个人收款；⑥开展合规培训，明确销售话术、信息保护、宣传和收款规范，定期检查。\n(3) ①保护客户个人信息和合法权益，减少泄露、纠纷和财产风险；②规范宣传和收款有助于建立客户信任，维护门店信誉和长期经营；③统一操作和权限，降低经营风险和法律风险，提升服务质量。\n评分要点：第(1)问每指出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查旅游顾问对客户个人信息保护、宣传承诺、客户素材使用和团款收取的合规意识。个人手机存证件、绝对化承诺、未经同意公开客户素材、个人账户收款，都是门店经营中的高风险行为。常见错误是把“方便客户”“冲业绩”当作违规操作的理由，或只删除内容而不建立制度。",
+      "tags": [
+        "旅游顾问",
+        "合规经营",
+        "个人信息保护"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-tour-consultant-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-tour-consultant",
+      "topic": "岗位专项",
+      "prompt": "某门店月度复盘发现：咨询量不少但签约转化率偏低，部分客户反映“报价不透明、行程讲不清”，还有客户在出行后投诉住宿与预期不符。请回答：\n(1) 应从哪些方面分析原因（至少四点）；\n(2) 提出改进措施（至少四点）；\n(3) 如何跟踪评估改进效果（至少两点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①统计咨询量、渠道来源、签约率、退订率和投诉类型，找出主要流失环节；②分析客户未签约原因，如报价、行程、价格、信任和跟进不及时等；③检查产品介绍、报价单、合同和行程说明是否清晰一致，是否存在夸大或遗漏；④检查顾问产品知识和沟通话术，了解培训是否到位；⑤核查供应商住宿等履约标准与合同、宣传是否一致；⑥回访流失客户和投诉客户，收集具体意见。\n(2) ①规范报价单和行程说明，列明包含与不包含、住宿标准、儿童价、单房差、购物和自费项目及退改规则；②加强顾问产品知识、报价核算、沟通和合规培训，统一讲解口径；③优化咨询跟进流程，明确回访时限和记录要求，针对未签约原因改进方案；④严格供应商准入和履约检查，确保住宿、餐饮等标准与合同一致；⑤建立报价和合同复核机制，重要事项由客户确认签字；⑥把常见问题和客户异议整理成话术和资料，提升解答效率。\n(3) ①跟踪签约转化率、退订率、投诉率、客单价和满意度变化；②抽查报价单、合同、行程说明和客户确认记录是否规范；③回访成交与流失客户，验证改进措施是否有效；④定期复盘，针对未达标项持续调整。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查旅游顾问（门店）从转化率和投诉数据中分析原因、改进产品说明和销售服务的复盘能力。要同时看前端咨询、报价说明和后端供应商履约，不能只归因于“客户不认可”。常见错误是只强调销售技巧、不改进报价透明度，或改进措施缺乏可跟踪的指标。",
+      "tags": [
+        "旅游顾问",
+        "门店复盘",
+        "转化率改进"
+      ],
+      "source": "原创",
+      "jobId": "job-tour-consultant"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-culture-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-culture-01",
+      "topic": "旅游文化基础",
+      "prompt": "请简述旅游文化的概念，并说明在旅游开发中应如何处理文化保护与旅游利用的关系。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 概念：旅游文化是旅游活动与文化建设相结合的产物，是旅游者和目的地居民等在旅游活动中共同创造、体验和消费的物质与精神文化的总和，通常可从旅游主体文化（旅游者文化）、旅游客体文化（旅游目的地和旅游资源文化）、旅游介体文化（旅游服务与经营管理文化）等方面理解。\n(2) 保护与利用的关系：坚持保护优先、合理利用、传承发展；保持文化资源的原真性和完整性，尊重当地居民和传承人的主体地位，保障社区参与和利益共享；在挖掘文化内涵的基础上创新展示方式，提升游客体验；防止过度商业化、低俗化、同质化和建设性破坏；依法保护文物和非物质文化遗产；讲解和宣传要区分传说与史实，不编造、不歪曲。\n评分要点：概念答出“旅游活动中物质与精神文化总和”及主体、客体、介体等基本维度得 2 分；关系答出“保护优先、合理利用”得 2 分，答出“原真性、完整性、尊重当地居民、社区参与”得 1 分，答出“防止过度商业化、低俗化、区分传说与史实”得 1 分。意思相近即可，共 6 分。",
+      "explanation": "本题考查旅游文化的基本概念及保护与利用的关系。旅游文化不是单纯的“旅游加文化”，而是贯穿旅游者、目的地和旅游服务全过程的文化现象。旅游开发应以保护为前提，在保持原真性的基础上合理利用；题目常从“过度商业化”“编造传说”“忽视社区居民”等角度设置错误做法。",
+      "tags": [
+        "旅游文化",
+        "文化保护",
+        "合理利用"
+      ],
+      "source": "原创",
+      "courseId": "tour-culture",
+      "courseTitle": "旅游文化",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-guide-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-guide-04",
+      "topic": "游览、餐饮与住宿服务",
+      "prompt": "地陪小周带团入住酒店并安排团队用餐。请简述他在“入住酒店”和“团队用餐”两个环节应做好的主要服务工作。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 入住酒店环节：提前核对团队用房数量、房型和入住时间；到达后协助办理入住手续，合理分房、发放房卡；介绍酒店主要设施、安全通道、贵重物品保管和注意事项；提醒游客遵守酒店规定、注意人身和财物安全；落实叫早时间，与领队或全陪商定查房安排；离店前协助退房、清点行李与人数，处理遗留物品。\n(2) 团队用餐环节：提前与餐厅核实用餐时间、人数、餐标和特殊饮食需求；到达后引导游客入座，介绍当地特色菜品和用餐注意事项；巡视用餐情况，协调上菜速度、菜品质量和服务问题；提醒游客注意饮食卫生，不劝酒、不酗酒；尊重游客的饮食习惯和禁忌，不强制消费或诱导另行付费；按约定完成用餐结算手续。\n评分要点：入住环节答出“提前确认用房、协助入住分房、介绍酒店设施与注意事项、落实叫早、离店退房”中 4 项以上得 3 分；用餐环节答出“提前核实餐标人数和特殊需求、引导入座、巡视协调、提醒食品安全、不强制消费”中 4 项以上得 3 分。意思相近即可，共 6 分。",
+      "explanation": "本题考查团队住宿与餐饮服务。住宿服务的关键是“提前核实、分房有序、提醒安全、离店清点”；餐饮服务的关键是“提前对接、照顾差异、巡视协调、注意食品安全和不强制消费”。常见错误是把用餐安排完全交给餐厅而不再巡视，或忽视游客的过敏、宗教饮食等特殊需求。",
+      "tags": [
+        "住宿服务",
+        "餐饮服务",
+        "团队接待"
+      ],
+      "source": "原创",
+      "courseId": "tour-guide",
+      "courseTitle": "导游业务",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-tour-policy-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-tour-policy-06",
+      "topic": "旅游投诉与纠纷处理",
+      "prompt": "请简述旅游投诉受理应当符合的主要条件，并说明旅游投诉处理机构处理投诉的基本方式以及旅游者依法维权时应注意的问题。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 受理条件：投诉人与投诉事项有直接利害关系；有明确的被投诉人；有具体的投诉请求、事实和理由；属于旅游投诉处理机构的受理范围和管辖；在规定的投诉时效内提出。对于不属于受理范围、已由人民法院或仲裁机构等受理、超过投诉时效或者没有明确被投诉人和事实依据的投诉，依法不予受理或告知其他解决途径。\n(2) 处理方式：受理后调查核实、查明事实、分清责任；在双方自愿的基础上组织调解，促使当事人达成调解协议；调解不成的，告知当事人可以依法申请仲裁或者向人民法院提起诉讼；对投诉中发现的违法行为，依法处理或移送有关部门。\n(3) 旅游者注意：依法、理性表达诉求，不得采取扰乱公共秩序、损害他人合法权益等过激行为；如实陈述事实，保存合同、行程单、发票、照片、聊天记录等证据；明确投诉请求和被投诉人；尊重调解程序，达成协议后按约履行；调解不成时及时通过仲裁或诉讼等途径解决。\n评分要点：受理条件答出“直接利害关系、明确被投诉人、具体请求和事实理由、受理范围与管辖、投诉时效”中 4 项以上得 2.5 分；处理方式答出“调查核实、组织调解、调解不成告知仲裁或诉讼”得 1.5 分；旅游者注意答出“理性维权、保存证据、明确诉求、不采取过激行为”中 3 项以上得 2 分。意思相近即可，共 6 分。",
+      "explanation": "本题考查旅游投诉的受理、处理与维权注意。投诉处理以“查明事实、分清责任、自愿调解”为基本思路，调解不成应引导当事人通过仲裁或诉讼解决；旅游者维权则要依法、理性、留证。常见错误是认为投诉必须“满足全部诉求”、调解协议当然具有强制执行力，或采取堵门、扣车等过激方式维权。",
+      "tags": [
+        "旅游投诉",
+        "投诉受理",
+        "调解",
+        "理性维权"
+      ],
+      "source": "原创",
+      "courseId": "tour-policy",
+      "courseTitle": "旅游政策与法规",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-logic-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-logic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-logic-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-logic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v1-ext-career-communication-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v1-ext-career-communication-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v1-ext-career-data-reasoning-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v1-ext-career-data-reasoning-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-tour-consultant-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-tour-consultant-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-tour-consultant-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-tour-consultant-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-tour-consultant-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-tour-consultant-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-tour-guide-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-tour-culture-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-tour-policy-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-tour-guide-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-tour-culture-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-tour-policy-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-tour-guide-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-tour-culture-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-tour-policy-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-tour-guide-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-tour-culture-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-tour-policy-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-tour-consultant-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-tour-consultant-17",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-tour-consultant-18",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-tour-culture-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-tour-guide-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-tour-policy-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-tour-culture-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-tour-guide-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-tour-consultant-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①第一时间回应客户，表达重视和歉意，稳定情绪；②记录客户反映的具体问题、时间、地点和证据；③立即联系导游、地接社和计调核实住宿标准、行程变更原因及实际情况；④向公司负责人报告，按合同和公司方案协调补救，如更换酒店、补足行程或合理补偿；⑤持续向客户反馈处理进度和结果，避免失联；⑥保存合同、行程单、沟通记录和证据，依法依规处理。\n(2) ①先倾听、共情，不急于辩解或指责客户“发网上”；②如实说明核实情况和处理方案，不隐瞒、不推诿；③对暂时无法答复的问题说明时限，按权限处理，不擅自承诺超额赔偿；④注意保护客户隐私，不在公开平台与客户争执或泄露个人信息。\n(3) ①与计调、导游、地接社统一口径，明确责任人和处理时限；②核查产品宣传、合同与实际接待是否一致，纠正偏差；③对供应商履约进行评估和追责，必要时调整合作；④复盘投诉原因，完善行程变更、住宿标准和行前告知流程；⑤将处理结果归档并回访客户。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-tour-consultant-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①把客户证件照片存个人手机，脱离公司管理，存在信息泄露和滥用风险，不符合个人信息保护要求；②承诺“保证成团、绝对不涨价、全程零自费”超出公司确认和实际可控范围，属于虚假或夸大承诺，易引发纠纷；③未经同意公开客户照片和聊天记录，侵犯客户隐私和人格权益，也可能泄露他人信息；④让客户将团款转入个人账户，资金脱离监管，存在财务、税务和廉洁风险，客户权益难以保障。\n(2) ①立即删除个人手机中违规保存的信息和已发布内容，停止个人账户收款，评估影响并按规定报告处理；②客户信息只收集业务必需内容，存入公司授权系统，设置权限、加密和留存期限，禁止发到个人账号或公开平台；③宣传和承诺须以公司确认的产品和合同为准，如实说明行程、费用和不可控因素，不使用绝对化、保证性用语；④使用客户照片、评价作宣传前取得书面或可留痕的同意，允许客户拒绝或撤回；⑤团款必须通过公司对公渠道收取并开具凭证，严禁个人收款；⑥开展合规培训，明确销售话术、信息保护、宣传和收款规范，定期检查。\n(3) ①保护客户个人信息和合法权益，减少泄露、纠纷和财产风险；②规范宣传和收款有助于建立客户信任，维护门店信誉和长期经营；③统一操作和权限，降低经营风险和法律风险，提升服务质量。\n评分要点：第(1)问每指出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-tour-consultant-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①统计咨询量、渠道来源、签约率、退订率和投诉类型，找出主要流失环节；②分析客户未签约原因，如报价、行程、价格、信任和跟进不及时等；③检查产品介绍、报价单、合同和行程说明是否清晰一致，是否存在夸大或遗漏；④检查顾问产品知识和沟通话术，了解培训是否到位；⑤核查供应商住宿等履约标准与合同、宣传是否一致；⑥回访流失客户和投诉客户，收集具体意见。\n(2) ①规范报价单和行程说明，列明包含与不包含、住宿标准、儿童价、单房差、购物和自费项目及退改规则；②加强顾问产品知识、报价核算、沟通和合规培训，统一讲解口径；③优化咨询跟进流程，明确回访时限和记录要求，针对未签约原因改进方案；④严格供应商准入和履约检查，确保住宿、餐饮等标准与合同一致；⑤建立报价和合同复核机制，重要事项由客户确认签字；⑥把常见问题和客户异议整理成话术和资料，提升解答效率。\n(3) ①跟踪签约转化率、退订率、投诉率、客单价和满意度变化；②抽查报价单、合同、行程说明和客户确认记录是否规范；③回访成交与流失客户，验证改进措施是否有效；④定期复盘，针对未达标项持续调整。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 4 分；第(3)问每答出一点得 1 分，本问最高 2 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-tour-culture-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 概念：旅游文化是旅游活动与文化建设相结合的产物，是旅游者和目的地居民等在旅游活动中共同创造、体验和消费的物质与精神文化的总和，通常可从旅游主体文化（旅游者文化）、旅游客体文化（旅游目的地和旅游资源文化）、旅游介体文化（旅游服务与经营管理文化）等方面理解。\n(2) 保护与利用的关系：坚持保护优先、合理利用、传承发展；保持文化资源的原真性和完整性，尊重当地居民和传承人的主体地位，保障社区参与和利益共享；在挖掘文化内涵的基础上创新展示方式，提升游客体验；防止过度商业化、低俗化、同质化和建设性破坏；依法保护文物和非物质文化遗产；讲解和宣传要区分传说与史实，不编造、不歪曲。\n评分要点：概念答出“旅游活动中物质与精神文化总和”及主体、客体、介体等基本维度得 2 分；关系答出“保护优先、合理利用”得 2 分，答出“原真性、完整性、尊重当地居民、社区参与”得 1 分，答出“防止过度商业化、低俗化、区分传说与史实”得 1 分。意思相近即可，共 6 分。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-tour-guide-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 入住酒店环节：提前核对团队用房数量、房型和入住时间；到达后协助办理入住手续，合理分房、发放房卡；介绍酒店主要设施、安全通道、贵重物品保管和注意事项；提醒游客遵守酒店规定、注意人身和财物安全；落实叫早时间，与领队或全陪商定查房安排；离店前协助退房、清点行李与人数，处理遗留物品。\n(2) 团队用餐环节：提前与餐厅核实用餐时间、人数、餐标和特殊饮食需求；到达后引导游客入座，介绍当地特色菜品和用餐注意事项；巡视用餐情况，协调上菜速度、菜品质量和服务问题；提醒游客注意饮食卫生，不劝酒、不酗酒；尊重游客的饮食习惯和禁忌，不强制消费或诱导另行付费；按约定完成用餐结算手续。\n评分要点：入住环节答出“提前确认用房、协助入住分房、介绍酒店设施与注意事项、落实叫早、离店退房”中 4 项以上得 3 分；用餐环节答出“提前核实餐标人数和特殊需求、引导入座、巡视协调、提醒食品安全、不强制消费”中 4 项以上得 3 分。意思相近即可，共 6 分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-tour-policy-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 受理条件：投诉人与投诉事项有直接利害关系；有明确的被投诉人；有具体的投诉请求、事实和理由；属于旅游投诉处理机构的受理范围和管辖；在规定的投诉时效内提出。对于不属于受理范围、已由人民法院或仲裁机构等受理、超过投诉时效或者没有明确被投诉人和事实依据的投诉，依法不予受理或告知其他解决途径。\n(2) 处理方式：受理后调查核实、查明事实、分清责任；在双方自愿的基础上组织调解，促使当事人达成调解协议；调解不成的，告知当事人可以依法申请仲裁或者向人民法院提起诉讼；对投诉中发现的违法行为，依法处理或移送有关部门。\n(3) 旅游者注意：依法、理性表达诉求，不得采取扰乱公共秩序、损害他人合法权益等过激行为；如实陈述事实，保存合同、行程单、发票、照片、聊天记录等证据；明确投诉请求和被投诉人；尊重调解程序，达成协议后按约履行；调解不成时及时通过仲裁或诉讼等途径解决。\n评分要点：受理条件答出“直接利害关系、明确被投诉人、具体请求和事实理由、受理范围与管辖、投诉时效”中 4 项以上得 2.5 分；处理方式答出“调查核实、组织调解、调解不成告知仲裁或诉讼”得 1.5 分；旅游者注意答出“理性维权、保存证据、明确诉求、不采取过激行为”中 3 项以上得 2 分。意思相近即可，共 6 分。"
+    }
+  ]
+}

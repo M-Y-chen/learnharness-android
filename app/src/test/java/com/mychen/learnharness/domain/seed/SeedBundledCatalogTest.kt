@@ -7,6 +7,7 @@ import com.mychen.learnharness.domain.discover.DiscoverArt
 import com.mychen.learnharness.domain.discover.DiscoverCategory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -14,8 +15,9 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
 /**
- * 内置种子快照校验（真实 assets/seed/seed_catalog.json）：4 学段 / 28 星系 / 128 点卡 / 推荐 56 / 基础 72。
- * 确保 1.9.4 内容与 Supabase 内容库同版（version=2，含星图关联）且字段完整。
+ * 内置种子快照校验（真实 assets/seed/seed_catalog.json）：
+ * 4 学段 / 28 星系 / 128 点卡 / 推荐 56 / 基础 72 / 39 星座 / 96 带名点 / 62 条关联边。
+ * 确保 1.9.5 内容与 Supabase 内容库同版（version=3，含星图关联 + 星座主题名）且字段完整。
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35])
@@ -43,8 +45,8 @@ class SeedBundledCatalogTest {
     fun `bundled snapshot has 4 stages 28 clusters and 128 points-cards`() {
         val loaded = SeedCatalogStore(app).loadBundled()
         assertNotNull("应加载内置快照", loaded)
-        assertEquals(2, catalog.version)
-        assertEquals("2026-12-31", catalog.publishedAt)
+        assertEquals(3, catalog.version)
+        assertEquals("2027-01-01", catalog.publishedAt)
         assertEquals(128, catalog.points.size)
         assertEquals(128, catalog.cards.size)
 
@@ -179,8 +181,8 @@ class SeedBundledCatalogTest {
     }
 
     @Test
-    fun `snapshot v2 relations form symmetric small clusters in every galaxy`() {
-        // 1.9.4 v2：内容标注的主题/先修关联（经典点—经典点由构建脚本维护）——62 条边、96 点有边、32 孤立点。
+    fun `snapshot v3 relations form symmetric small clusters in every galaxy`() {
+        // 1.9.4 v2 建立关联，1.9.5 v3 为每个内容关联簇补充星座主题名：62 条边、96 点有边、32 孤立点。
         val byId = catalog.points.associateBy { it.id }
         var edges = 0
         var maxDegree = 0
@@ -238,5 +240,91 @@ class SeedBundledCatalogTest {
         assertEquals(21, componentSizes.count { it == 2 })
         assertEquals(18, componentSizes.count { it == 3 })
         assertEquals(catalog.points.size, componentSizes.sum())
+    }
+
+    @Test
+    fun `snapshot v3 names every related constellation and leaves isolated stars unnamed`() {
+        // 1.9.5 v3：39 星座（21 个两点簇 + 18 个三点簇）/ 96 带名点 / 32 孤立点；名字 2–6 个汉字。
+        val named = catalog.points.filter { it.constellationName.isNotEmpty() }
+        val isolated = catalog.points.filter { it.relatedPointIds.isEmpty() }
+        assertEquals(96, named.size)
+        assertEquals(32, isolated.size)
+        assertEquals("带名点 = 有边点", named.map { it.id }.toSet(), catalog.points.filter { it.relatedPointIds.isNotEmpty() }.map { it.id }.toSet())
+        assertTrue("孤立点不得有星座名", isolated.all { it.constellationName.isEmpty() })
+
+        val namePattern = Regex("^[\\u4e00-\\u9fff]{2,6}$")
+        for (p in named) {
+            assertTrue("${p.id} 星座名「${p.constellationName}」应为 2–6 个汉字", p.constellationName.matches(namePattern))
+        }
+        assertEquals("39 个不同星座主题名", 39, named.map { it.constellationName }.toSet().size)
+
+        val byName = named.groupBy { it.constellationName }
+        for ((name, points) in byName) {
+            assertEquals("星座「$name」应属于同一星系", 1, points.map { it.clusterId }.toSet().size)
+            // 同星座内：要么是同一个内容关联簇（互相连通），要么至少有同名点——下方按连通分量再校验。
+            assertTrue("星座「$name」至少 2 个点", points.size >= 2)
+            assertTrue("星座「$name」点数应 2–3（实际 ${points.size}）", points.size in 2..3)
+        }
+
+        // 每个内容关联簇内的所有点同名；不同簇不得重名（同星系也唯一）。
+        val byId = catalog.points.associateBy { it.id }
+        val seenNames = HashMap<String, String>() // name -> clusterId
+        var namedComponents = 0
+        for (cluster in catalog.clusters) {
+            val nodes = catalog.pointsForCluster(cluster.id)
+            val visited = HashSet<String>()
+            for (p in nodes) {
+                if (p.id in visited) continue
+                val component = ArrayList<SeedPoint>()
+                val queue = ArrayDeque<String>()
+                queue.add(p.id)
+                visited.add(p.id)
+                while (queue.isNotEmpty()) {
+                    val cur = queue.removeFirst()
+                    val point = byId.getValue(cur)
+                    component.add(point)
+                    for (next in point.relatedPointIds) {
+                        if (next in byId && byId.getValue(next).clusterId == cluster.id && visited.add(next)) queue.add(next)
+                    }
+                }
+                val names = component.map { it.constellationName }.toSet()
+                if (component.size == 1 && component.single().constellationName.isEmpty()) continue
+                namedComponents++
+                assertEquals("${cluster.id} 簇内应同名（实际 $names）", 1, names.size)
+                val name = names.single()
+                assertTrue("${cluster.id} 簇名不应为空", name.isNotEmpty())
+                val previous = seenNames.put(name, cluster.id)
+                assertNull("星座名「$name」被多个簇复用（${previous} / ${cluster.id}）", previous)
+            }
+        }
+        assertEquals("39 个带名关联簇", 39, namedComponents)
+        assertEquals(39, seenNames.size)
+        assertTrue("每个星系至少一个星座", catalog.clusters.all { cluster ->
+            catalog.pointsForCluster(cluster.id).any { it.constellationName.isNotEmpty() }
+        })
+
+        // 经典点继承：32 张经典卡中，有内容关联的 26 个点继承所在簇的星座名；6 个无关联经典点保持无名。
+        val classic = catalog.points.filter { it.id in classicIds }
+        assertEquals(32, classic.size)
+        val namedClassic = classic.filter { it.constellationName.isNotEmpty() }
+        assertEquals(26, namedClassic.size)
+        assertEquals(6, classic.count { it.relatedPointIds.isEmpty() })
+        for (p in classic) {
+            if (p.relatedPointIds.isEmpty()) {
+                assertTrue("${p.id} 经典孤立点不应有星座名", p.constellationName.isEmpty())
+            } else {
+                assertTrue("${p.id} 经典点应继承星座名", p.constellationName.isNotEmpty())
+                assertTrue(
+                    "${p.id} 经典点应与关联点同名",
+                    p.relatedPointIds.all { rid -> byId[rid]?.constellationName == p.constellationName },
+                )
+                assertTrue(
+                    "${p.id} 经典点星座名应与同簇非经典点一致",
+                    catalog.pointsForCluster(p.clusterId)
+                        .filter { it.id in p.relatedPointIds || p.id in it.relatedPointIds }
+                        .all { it.constellationName == p.constellationName },
+                )
+            }
+        }
     }
 }

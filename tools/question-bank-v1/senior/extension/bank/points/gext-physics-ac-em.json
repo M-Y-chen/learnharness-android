@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-ac-em",
+  "topic": "交变电流与电磁波",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-ac-em-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "某正弦式交变电流的电压瞬时值表达式为 $u=220\\sqrt{2}\\sin(100\\pi t)\\ \\mathrm{V}$（$t$ 的单位为 s）。则该交变电压的有效值和频率分别为（　　）",
+      "options": [
+        { "id": "A", "text": "$220\\sqrt{2}\\ \\mathrm{V}$，$50\\ \\mathrm{Hz}$" },
+        { "id": "B", "text": "$220\\sqrt{2}\\ \\mathrm{V}$，$100\\ \\mathrm{Hz}$" },
+        { "id": "C", "text": "$220\\ \\mathrm{V}$，$50\\ \\mathrm{Hz}$" },
+        { "id": "D", "text": "$220\\ \\mathrm{V}$，$100\\ \\mathrm{Hz}$" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。由 $u=U_m\\sin\\omega t$ 知电压最大值 $U_m=220\\sqrt{2}\\ \\mathrm{V}$，有效值 $U=\\frac{U_m}{\\sqrt{2}}=220\\ \\mathrm{V}$；角频率 $\\omega=100\\pi\\ \\mathrm{rad/s}$，频率 $f=\\frac{\\omega}{2\\pi}=50\\ \\mathrm{Hz}$，C 正确。A、B 项把最大值 $220\\sqrt{2}\\ \\mathrm{V}$ 当作有效值；D 项误认为角频率 $\\omega=100\\pi\\ \\mathrm{rad/s}$ 就对应频率 100 Hz，忽略了 $\\omega=2\\pi f$ 中的 $2\\pi$。",
+      "tags": ["正弦交流电", "有效值", "频率", "瞬时值表达式"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-ac-em-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "一理想变压器原线圈匝数 $n_1=1100$ 匝，副线圈匝数 $n_2=220$ 匝，原线圈两端加有效值 $U_1=220\\ \\mathrm{V}$ 的正弦交流电压，副线圈仅接一个阻值 $R=11\\ \\Omega$ 的定值电阻，其他电阻不计。则原线圈中的电流有效值为（　　）",
+      "options": [
+        { "id": "A", "text": "$0.16\\ \\mathrm{A}$" },
+        { "id": "B", "text": "$4.0\\ \\mathrm{A}$" },
+        { "id": "C", "text": "$20\\ \\mathrm{A}$" },
+        { "id": "D", "text": "$0.80\\ \\mathrm{A}$" }
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。由理想变压器电压比 $\\frac{U_1}{U_2}=\\frac{n_1}{n_2}$ 得 $U_2=U_1\\frac{n_2}{n_1}=220\\times\\frac{220}{1100}\\ \\mathrm{V}=44\\ \\mathrm{V}$；副线圈电流 $I_2=\\frac{U_2}{R}=\\frac{44}{11}\\ \\mathrm{A}=4.0\\ \\mathrm{A}$，输出功率 $P_2=U_2I_2=176\\ \\mathrm{W}$。理想变压器输入功率等于输出功率，$P_1=U_1I_1=P_2$，得 $I_1=\\frac{176}{220}\\ \\mathrm{A}=0.80\\ \\mathrm{A}$，也可由 $\\frac{I_1}{I_2}=\\frac{n_2}{n_1}$ 直接求得，D 正确。A 项误用匝数比的平方，把电流比当作 $\\frac{n_2^2}{n_1^2}$，得到 0.16 A；B 项把副线圈电流 4.0 A 当作原线圈电流；C 项把电流与匝数的关系用反，误用 $I_1=I_2\\frac{n_1}{n_2}=4.0\\times5\\ \\mathrm{A}=20\\ \\mathrm{A}$。",
+      "tags": ["理想变压器", "匝数比", "电流有效值", "电功率"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-ac-em-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某小型水电站发电机输出功率 $P=45\\ \\mathrm{kW}$，输出电压 $U_1=450\\ \\mathrm{V}$，通过升压变压器升压后向远处输电。升压变压器原、副线圈匝数比 $n_1:n_2=1:50$，输电线总电阻 $R_0=250\\ \\Omega$，用户端通过降压变压器获得 $U_4=220\\ \\mathrm{V}$ 的电压。变压器均为理想变压器，求：\n（1）升压变压器副线圈电压 $U_2$ 和输电线中的电流 $I_2$；\n（2）输电线上损失的功率和用户得到的功率；\n（3）降压变压器原、副线圈匝数比 $n_3:n_4$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）由 $\\frac{U_1}{U_2}=\\frac{n_1}{n_2}$ 得 $U_2=U_1\\frac{n_2}{n_1}=450\\times50\\ \\mathrm{V}=2.25\\times10^4\\ \\mathrm{V}$；输电线中的电流 $I_2=\\frac{P}{U_2}=\\frac{45\\times10^3}{2.25\\times10^4}\\ \\mathrm{A}=2.0\\ \\mathrm{A}$。\n（2）输电线上损失的功率 $P_{\\text{loss}}=I_2^2R_0=(2.0)^2\\times250\\ \\mathrm{W}=1.0\\times10^3\\ \\mathrm{W}=1.0\\ \\mathrm{kW}$；用户得到的功率 $P_{\\text{user}}=P-P_{\\text{loss}}=45\\ \\mathrm{kW}-1.0\\ \\mathrm{kW}=44\\ \\mathrm{kW}$。\n（3）输电线上的电压损失 $\\Delta U=I_2R_0=2.0\\times250\\ \\mathrm{V}=500\\ \\mathrm{V}$，降压变压器输入电压 $U_3=U_2-\\Delta U=2.25\\times10^4\\ \\mathrm{V}-500\\ \\mathrm{V}=2.20\\times10^4\\ \\mathrm{V}$；故 $\\frac{n_3}{n_4}=\\frac{U_3}{U_4}=\\frac{22000}{220}=\\frac{100}{1}$，即 $n_3:n_4=100:1$。\n评分要点：①求得 $U_2=2.25\\times10^4\\ \\mathrm{V}$（2 分）和 $I_2=2.0\\ \\mathrm{A}$（2 分）；②求得输电线损失功率 $1.0\\ \\mathrm{kW}$（2 分）和用户得到功率 $44\\ \\mathrm{kW}$（2 分）；③求得 $U_3=2.20\\times10^4\\ \\mathrm{V}$（1 分）和 $n_3:n_4=100:1$（1 分）。本题满分 10 分。若先由 $U_3=U_2-I_2R_0$ 求降压变压器输入电压再求匝数比，或先求用户电流 $I_4=\\frac{P_{\\text{user}}}{U_4}=200\\ \\mathrm{A}$ 再用 $\\frac{I_3}{I_4}=\\frac{n_4}{n_3}$ 求匝数比，方法正确同样给分；把损失功率写成 $P_{\\text{loss}}=\\frac{U_2^2}{R_0}$ 属于错误方法，不给分。",
+      "explanation": "思路：升压变压器副线圈电压由匝数比和输入电压决定，输电线电流由输送功率和输送电压决定；线损功率用 $P_{\\text{loss}}=I_2^2R_0$，输电线上电压损失用 $\\Delta U=I_2R_0$；降压变压器输入电压等于升压变压器输出电压减去输电线上的电压损失。易错点：误用 $P_{\\text{loss}}=\\frac{U_2^2}{R_0}$；把输电线电流与用户电流混淆；求降压比时漏减输电线上的电压损失；把匝数比写反。",
+      "tags": ["理想变压器", "远距离输电", "输电线损耗", "匝数比"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-ac-em-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于交变电流、理想变压器和电磁波，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "正弦式交变电流的有效值等于其最大值的 $\\sqrt{2}$ 倍" },
+        { "id": "B", "text": "理想变压器只能改变交变电压，不能改变恒定直流电压" },
+        { "id": "C", "text": "远距离输电时，在输送功率一定的条件下，提高输电电压可以减小输电线上的电流，从而减少输电线上的功率损失" },
+        { "id": "D", "text": "电磁波可以在真空中传播，真空中所有电磁波的传播速度都相同" }
+      ],
+      "answer": ["B", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：BCD。正弦式交变电流的有效值等于最大值的 $\\frac{1}{\\sqrt{2}}$（即 $\\frac{\\sqrt{2}}{2}$）倍，A 把关系写反，错误。理想变压器利用电磁感应原理工作，原线圈中必须是变化的电流才能在副线圈中产生感应电动势，因此不能改变恒定直流电压，B 正确。输送功率一定时，输电电压 $U$ 越高，输电线电流 $I=\\frac{P}{U}$ 越小，线损功率 $P_{\\text{loss}}=I^2R_0$ 越小，C 正确。电磁波的传播不需要介质，可以在真空中传播，真空中所有电磁波的传播速度都等于 $c$（约 $3.0\\times10^8\\ \\mathrm{m/s}$），与频率无关，D 正确。",
+      "tags": ["有效值", "理想变压器", "远距离输电", "电磁波"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-ac-em-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "匝数 $N=100$ 匝、面积 $S=0.020\\ \\mathrm{m^2}$ 的矩形线圈，在磁感应强度 $B=0.50\\ \\mathrm{T}$ 的匀强磁场中绕垂直于磁场方向的固定轴匀速转动，角速度 $\\omega=100\\ \\mathrm{rad/s}$。线圈两端与阻值 $R=10\\ \\Omega$ 的定值电阻构成闭合回路，线圈电阻和导线电阻均不计。从线圈平面与磁场垂直的位置开始计时，则在线圈转过 $\\frac14$ 周期的过程中通过电阻的电荷量，以及线圈转动一个周期内电阻产生的热量分别为（　　）",
+      "options": [
+        { "id": "A", "text": "$0.10\\ \\mathrm{C}$，$10\\pi\\ \\mathrm{J}$" },
+        { "id": "B", "text": "$0.10\\ \\mathrm{C}$，$20\\pi\\ \\mathrm{J}$" },
+        { "id": "C", "text": "$0.20\\ \\mathrm{C}$，$10\\pi\\ \\mathrm{J}$" },
+        { "id": "D", "text": "$0.10\\ \\mathrm{C}$，$5\\pi\\ \\mathrm{J}$" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。线圈中感应电动势最大值 $E_m=NBS\\omega=100\\times0.50\\times0.020\\times100\\ \\mathrm{V}=100\\ \\mathrm{V}$。从线圈平面与磁场垂直的位置开始计时，转过 $\\frac14$ 周期时磁通量由 $\\Phi_1=BS$ 变为 $\\Phi_2=0$，故 $\\Delta\\Phi=BS$，通过电阻的电荷量 $q=\\bar{I}\\Delta t=\\frac{N\\Delta\\Phi}{R}=\\frac{100\\times0.50\\times0.020}{10}\\ \\mathrm{C}=0.10\\ \\mathrm{C}$。计算热量必须用有效值，$E=\\frac{E_m}{\\sqrt{2}}=50\\sqrt{2}\\ \\mathrm{V}$，周期 $T=\\frac{2\\pi}{\\omega}=\\frac{\\pi}{50}\\ \\mathrm{s}$，一个周期内产生的热量 $Q=\\frac{E^2}{R}T=\\frac{(50\\sqrt{2})^2}{10}\\times\\frac{\\pi}{50}\\ \\mathrm{J}=10\\pi\\ \\mathrm{J}\\approx31.4\\ \\mathrm{J}$，A 正确。B 项用最大值代替有效值计算热量，误得 $Q'=\\frac{E_m^2}{R}T=20\\pi\\ \\mathrm{J}$；C 项把 $\\frac14$ 周期内磁通量的变化量错算为 $2BS$，电荷量误得 0.20 C；D 项把热量按半个周期计算，误得 $5\\pi\\ \\mathrm{J}$。",
+      "tags": ["交变电流", "有效值", "感应电荷量", "焦耳热", "法拉第电磁感应定律"],
+      "source": "原创"
+    }
+  ]
+}

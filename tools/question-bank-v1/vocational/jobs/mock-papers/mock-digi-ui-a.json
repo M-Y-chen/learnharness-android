@@ -1,0 +1,2059 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-digi-ui-a",
+  "title": "UI设计助理岗位笔试模拟卷（A卷）",
+  "jobId": "job-digi-ui",
+  "jobTitle": "UI设计助理",
+  "familyId": "fam-digital",
+  "familyTitle": "数字媒体与设计",
+  "directionId": "digi",
+  "variant": "A",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-digi-ui-01",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "某互联网公司招聘 UI 设计助理，下列对该岗位主要工作内容的描述最准确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "独立决定产品功能、商业模式并直接发布上线"
+        },
+        {
+          "id": "B",
+          "text": "只负责给界面配图、修图，不参与组件和交付"
+        },
+        {
+          "id": "C",
+          "text": "协助完成界面原型、图标、组件和视觉规范设计，做好标注与切图交付，配合产品与开发完成走查"
+        },
+        {
+          "id": "D",
+          "text": "只按个人审美绘制高保真效果图，不需要考虑交互和开发实现"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。UI 设计助理的核心工作是协助完成界面原型、图标、组件和视觉规范设计，完成标注、切图等交付，并配合产品与开发走查，保证设计落地。A 项产品功能和发布由产品、开发和业务共同决策，不是 UI 助理的职责；B 项把 UI 工作窄化为配图修图；D 项忽视交互逻辑和开发实现，设计难以落地。",
+      "tags": [
+        "UI设计助理",
+        "岗位职责",
+        "设计交付"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-digi-ui-02",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "在界面设计流程中，低保真线框图或原型的主要作用是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接作为最终上线页面，省去视觉设计和开发"
+        },
+        {
+          "id": "B",
+          "text": "展示精细的材质、光影和品牌插画"
+        },
+        {
+          "id": "C",
+          "text": "只能用于向客户汇报，不能用于内部讨论"
+        },
+        {
+          "id": "D",
+          "text": "以较低成本快速呈现页面结构、信息层级和操作流程，便于在产品早期发现问题、验证方向"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。低保真线框图或原型侧重页面结构、信息层级和操作流程，制作成本低，便于团队在早期讨论和验证，确认方向后再进入高保真视觉设计。A 项线框图不能直接上线，仍需视觉设计和开发实现；B 项精细材质、光影和插画属于高保真视觉阶段的工作；C 项线框图同样适用于内部评审和用户测试。",
+      "tags": [
+        "UI设计助理",
+        "线框图",
+        "原型设计"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-digi-ui-03",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "UI 助理向开发交付设计稿时，下列交付内容最完整、规范的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "页面设计稿、组件状态、尺寸间距、字号字重与颜色值、切图资源、交互说明和必要标注"
+        },
+        {
+          "id": "B",
+          "text": "只交付一张最终效果图，尺寸和颜色由开发自行估算"
+        },
+        {
+          "id": "C",
+          "text": "只交付可点击的演示视频，不提供设计源文件和切图"
+        },
+        {
+          "id": "D",
+          "text": "交付的设计稿保留多种相近颜色和字体，方便开发自行选择"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。规范的 UI 交付应包括页面设计稿、组件各状态、尺寸间距、字号字重、颜色值、切图资源和交互说明等，开发才能准确还原并处理各种状态。B 项让开发自行估算尺寸和颜色，容易产生还原偏差；C 项只给演示视频，缺少可用的源文件、标注和切图；D 项保留多种相近颜色和字体，会造成实现不统一。",
+      "tags": [
+        "UI设计助理",
+        "标注交付",
+        "切图"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-digi-ui-04",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "同一界面中有“提交订单”“保存草稿”“删除记录”三个操作，设计按钮时下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "三个按钮使用完全相同的颜色和样式，让用户自行判断"
+        },
+        {
+          "id": "B",
+          "text": "以“提交订单”为主操作突出显示，“保存草稿”为次操作弱化处理，“删除记录”采用危险操作的警示样式并与常规操作适当区分"
+        },
+        {
+          "id": "C",
+          "text": "把“删除记录”做成最醒目的主按钮，吸引用户点击"
+        },
+        {
+          "id": "D",
+          "text": "所有按钮都使用最鲜艳的红色，数量越多越醒目越好"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。按钮设计应体现操作层级：主操作突出、次操作弱化，危险操作采用警示样式并与常规操作区分，降低误操作风险。A 项三个按钮样式完全相同，用户难以分辨重点和风险；C 项把删除做成最醒目按钮，容易诱导误删；D 项全部使用最鲜艳的红色，既失去层级，也会让危险操作失去警示意义。",
+      "tags": [
+        "UI设计助理",
+        "按钮层级",
+        "视觉规范"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-digi-ui-05",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "为移动端界面设计可点击图标时，关于触控热区，下列做法最恰当的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "点击热区与图标的视觉尺寸完全一致，图标画多小就点多小"
+        },
+        {
+          "id": "B",
+          "text": "只要图标看起来清楚，热区大小不重要"
+        },
+        {
+          "id": "C",
+          "text": "视觉图标可保持简洁比例，但可点击热区应适当放大并满足通用可用性要求（如不小于 44×44 像素），相邻可点击区域之间留出足够间距，避免误触"
+        },
+        {
+          "id": "D",
+          "text": "为防误触，把图标热区尽量缩小并紧贴排列"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。移动端图标的视觉尺寸可以较小，但其可点击热区应适当放大并满足通用可用性要求，相邻操作之间留出间距，减少误触和漏点。A 项热区与视觉尺寸完全一致，小图标很难点中；B 项忽视热区大小，影响基本操作；D 项缩小热区并紧贴排列，反而更容易误触。",
+      "tags": [
+        "UI设计助理",
+        "触控热区",
+        "可用性"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-job-digi-ui-06",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "每个数据展示类页面除正常内容外，还需要考虑多种界面状态。下列属于应覆盖的典型状态的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只有“数据加载成功”一种状态"
+        },
+        {
+          "id": "B",
+          "text": "只考虑网络正常、数据充足的情况"
+        },
+        {
+          "id": "C",
+          "text": "空状态和错误状态由开发自行决定，设计无需考虑"
+        },
+        {
+          "id": "D",
+          "text": "加载中、加载失败、暂无数据、无权限以及内容过长溢出等状态"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。数据展示页面需要覆盖加载中、加载失败、暂无数据、无权限、内容过长溢出等典型状态，并给出明确提示和可操作入口。A、B 项只考虑理想情况，页面一旦无数据或加载失败就会缺少反馈；C 项把空状态和错误状态完全推给开发，容易造成提示不统一、体验断裂。",
+      "tags": [
+        "UI设计助理",
+        "界面状态",
+        "异常设计"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-image-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-image-01",
+      "topic": "位图、矢量图与色彩模式",
+      "prompt": "下列文件格式中，通常属于矢量图形格式、放大后边缘仍能保持清晰的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "SVG"
+        },
+        {
+          "id": "B",
+          "text": "JPG"
+        },
+        {
+          "id": "C",
+          "text": "PNG"
+        },
+        {
+          "id": "D",
+          "text": "BMP"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。SVG 以数学方式描述图形，属于矢量格式，放大后通常仍能保持清晰。JPG、PNG、BMP 都是常见的位图格式，由像素构成，放大到一定程度可能出现模糊或锯齿；其中 PNG 虽支持透明，但仍是位图。",
+      "tags": [
+        "矢量图",
+        "SVG",
+        "图像格式"
+      ],
+      "source": "原创",
+      "courseId": "digi-image",
+      "courseTitle": "图像处理",
+      "chapterNo": 1
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-design-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-design-01",
+      "topic": "设计流程与创意方法",
+      "prompt": "接到一个全新的设计委托后，下列属于设计前期“明确需求”阶段核心工作的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "与需求方沟通，明确设计目标、目标受众、使用场景、风格取向与交付要求"
+        },
+        {
+          "id": "B",
+          "text": "对最终方案进行投票表决并确定制作供应商"
+        },
+        {
+          "id": "C",
+          "text": "按最终规格输出用于生产的文件"
+        },
+        {
+          "id": "D",
+          "text": "统计作品发布后的传播数据并撰写复盘"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。设计前期“明确需求”阶段的核心是了解项目背景与限制，弄清设计要解决什么问题、给谁看、在哪里使用以及要交付什么，为后续创意和制作提供依据。B 的方案表决与供应商确定、C 的生产文件输出、D 的发布后数据复盘，都属于设计流程中较后的阶段，不是启动阶段的首要工作。",
+      "tags": [
+        "设计流程",
+        "需求分析",
+        "设计目标"
+      ],
+      "source": "原创",
+      "courseId": "digi-design",
+      "courseTitle": "设计基础",
+      "chapterNo": 1
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-video-01-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-video-01",
+      "topic": "短视频创意与脚本",
+      "prompt": "在短视频前期策划中，把主题拆解为一个个镜头，并标明画面内容、景别、运镜、时长、台词等信息的表格通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "分镜头脚本"
+        },
+        {
+          "id": "B",
+          "text": "发布排期表"
+        },
+        {
+          "id": "C",
+          "text": "数据复盘表"
+        },
+        {
+          "id": "D",
+          "text": "素材授权清单"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。分镜头脚本把创意和文字脚本落实为具体的镜头安排，通常包含镜号、画面内容、景别、运镜、台词或旁白、字幕、音乐音效和时长等，用于指导拍摄和剪辑。发布排期表安排内容发布时间；数据复盘表记录发布后的数据表现；素材授权清单记录素材来源与授权情况，三者都不描述镜头设计。",
+      "tags": [
+        "分镜头脚本",
+        "短视频策划"
+      ],
+      "source": "原创",
+      "courseId": "digi-video",
+      "courseTitle": "短视频与新媒体",
+      "chapterNo": 1
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-image-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-image-02",
+      "topic": "选区、图层与蒙版",
+      "prompt": "在图像编辑中，用来限定操作范围、使调色或绘制只作用于指定区域的工具或功能是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "图层样式"
+        },
+        {
+          "id": "B",
+          "text": "历史记录"
+        },
+        {
+          "id": "C",
+          "text": "选区"
+        },
+        {
+          "id": "D",
+          "text": "色阶"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。选区圈定的是当前操作可以影响的像素范围，调色、绘画、删除等操作只作用于选区内，选区外不受影响。图层样式主要给图层添加阴影、描边等效果；历史记录用于回退操作步骤；色阶用于调整明暗和对比度，它们都不以“限定编辑范围”为主要作用。",
+      "tags": [
+        "选区",
+        "图像编辑"
+      ],
+      "source": "原创",
+      "courseId": "digi-image",
+      "courseTitle": "图像处理",
+      "chapterNo": 2
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-design-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-design-02",
+      "topic": "色彩基础与配色",
+      "prompt": "在常见的十二色相环中，位于色相环上相对位置、能够形成互补色关系的一对颜色，其色相通常相隔约（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "30°"
+        },
+        {
+          "id": "B",
+          "text": "60°"
+        },
+        {
+          "id": "C",
+          "text": "180°"
+        },
+        {
+          "id": "D",
+          "text": "90°"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。色相环上相距约 180° 的两种颜色互为互补色，如红与绿、蓝与橙，对比强烈，常用来增强视觉冲击或平衡画面。30° 和 60° 属于相近的色相范围，通常用于类似色或邻近色配色；90° 虽然也形成对比，但一般不被视为严格意义上的互补色。",
+      "tags": [
+        "色相环",
+        "互补色",
+        "配色基础"
+      ],
+      "source": "原创",
+      "courseId": "digi-design",
+      "courseTitle": "设计基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-video-02-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-video-02",
+      "topic": "拍摄景别、构图与运镜",
+      "prompt": "拍摄人物时，主要用于表现面部表情和局部细节、增强情绪感染力的景别通常是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "远景"
+        },
+        {
+          "id": "B",
+          "text": "中景"
+        },
+        {
+          "id": "C",
+          "text": "特写"
+        },
+        {
+          "id": "D",
+          "text": "全景"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。特写镜头近距离呈现人物面部或局部细节，能够放大表情、强化情绪，是表现细腻情感的常用景别。远景主要用于交代环境、地点和空间关系；中景多用于表现人物动作、姿态和交流；全景侧重展示人物整体及与周围环境的关系，三者都不以放大面部表情细节为主要作用。",
+      "tags": [
+        "景别",
+        "特写",
+        "情绪表达"
+      ],
+      "source": "原创",
+      "courseId": "digi-video",
+      "courseTitle": "短视频与新媒体",
+      "chapterNo": 2
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-image-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-image-03",
+      "topic": "修图与合成基础",
+      "prompt": "修饰人物皮肤上的痘印等局部瑕疵时，为保留皮肤原有纹理、让效果自然，通常应优先采用的做法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对整张脸使用大半径模糊，把皮肤全部磨平"
+        },
+        {
+          "id": "B",
+          "text": "使用修复、仿制等工具只处理瑕疵区域，并参考周围皮肤纹理，控制修饰强度"
+        },
+        {
+          "id": "C",
+          "text": "大幅提高对比度和饱和度，用强反差掩盖瑕疵"
+        },
+        {
+          "id": "D",
+          "text": "用纯色色块直接涂抹瑕疵，并保留明显硬边"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。局部修复只处理瑕疵、保留周围纹理，并控制叠加与强度，能在去瑕的同时保持皮肤质感。A 错误：整脸大半径模糊会把皮肤纹理和细节一起抹掉，产生“塑料感”，也不自然；C 错误：提高对比度和饱和度会放大瑕疵和肤色不均，不能替代修复；D 错误：用纯色色块覆盖并留下硬边，会出现明显色块和修补痕迹。",
+      "tags": [
+        "人像修图",
+        "局部修复",
+        "皮肤质感"
+      ],
+      "source": "原创",
+      "courseId": "digi-image",
+      "courseTitle": "图像处理",
+      "chapterNo": 3
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-design-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-design-03",
+      "topic": "版式设计与视觉层级",
+      "prompt": "在版式设计中，通过字号大小、字重粗细、色彩对比等方式，让读者按照设计者预期的顺序依次接收信息，这种处理主要体现的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "对齐原则"
+        },
+        {
+          "id": "B",
+          "text": "视觉层级"
+        },
+        {
+          "id": "C",
+          "text": "出血设置"
+        },
+        {
+          "id": "D",
+          "text": "网格系统"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。视觉层级是通过大小、粗细、色彩、位置、留白等手段拉开信息的重要程度，引导读者先看重点再看次要内容。对齐原则关注元素之间的对齐关系；出血是印刷时延伸到裁切线外的部分；网格系统用于组织版面结构与对齐。三者都不能直接概括“按预期顺序阅读信息”这一目标。",
+      "tags": [
+        "版式设计",
+        "视觉层级"
+      ],
+      "source": "原创",
+      "courseId": "digi-design",
+      "courseTitle": "设计基础",
+      "chapterNo": 3
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-video-03-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-video-03",
+      "topic": "剪辑流程与节奏",
+      "prompt": "在视频剪辑中，先对素材进行筛选和排列，确定整体结构、顺序和时长，这一阶段通常称为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "调色"
+        },
+        {
+          "id": "B",
+          "text": "粗剪"
+        },
+        {
+          "id": "C",
+          "text": "字幕制作"
+        },
+        {
+          "id": "D",
+          "text": "输出编码"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。粗剪是在整理素材后，按照脚本或叙事逻辑搭建整体结构、确定镜头顺序和大致时长，为后续精剪打基础。调色是对画面色彩和明暗进行统一与风格化处理；字幕制作是为视频添加文字；输出编码是把成片导出为指定格式，三者都属于后续环节，不是确定整体结构的阶段。",
+      "tags": [
+        "剪辑流程",
+        "粗剪"
+      ],
+      "source": "原创",
+      "courseId": "digi-video",
+      "courseTitle": "短视频与新媒体",
+      "chapterNo": 3
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-image-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-image-04",
+      "topic": "海报与电商图设计",
+      "prompt": "设计电商商品主图时，为了在有限画面中快速突出商品并传递核心卖点，通常应优先（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "把商品缩得很小，四周留出大量空白"
+        },
+        {
+          "id": "B",
+          "text": "用大量装饰元素铺满画面，弱化商品主体"
+        },
+        {
+          "id": "C",
+          "text": "把促销信息写成整段长文，尽量增加文字数量"
+        },
+        {
+          "id": "D",
+          "text": "让商品主体清晰突出，背景简洁，卖点与促销信息层级分明、便于快速识别"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。主图通常在浏览列表中快速被看到，需要让商品主体清晰、背景简洁、卖点突出，信息层级分明，D 符合主图功能。A 错误：商品过小会降低识别度，也浪费画面；B 错误：装饰元素过多会分散对商品的注意；C 错误：主图空间有限，长段文字难以快速阅读，重点反而被淹没。",
+      "tags": [
+        "电商主图",
+        "视觉焦点",
+        "信息层级"
+      ],
+      "source": "原创",
+      "courseId": "digi-image",
+      "courseTitle": "图像处理",
+      "chapterNo": 4
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-design-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-design-04",
+      "topic": "字体与图形创意",
+      "prompt": "在界面正文、图表标注和屏幕长文阅读中，通常更倾向于选用笔画粗细较均匀、结构简洁、没有装饰性笔脚的字体类别是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "书法体"
+        },
+        {
+          "id": "B",
+          "text": "手写体"
+        },
+        {
+          "id": "C",
+          "text": "装饰体"
+        },
+        {
+          "id": "D",
+          "text": "无衬线体"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。无衬线体笔画粗细变化较小、结构简洁，在屏幕上小字号显示时通常更清晰，适合界面正文和长文阅读。书法体、手写体笔触变化大、个性强，装饰体造型复杂，一般用于标题、海报或少量强调文字，不适宜作为屏幕长文正文，因此 A、B、C 不符合题意。",
+      "tags": [
+        "字体分类",
+        "无衬线体",
+        "可读性"
+      ],
+      "source": "原创",
+      "courseId": "digi-design",
+      "courseTitle": "设计基础",
+      "chapterNo": 4
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-digi-video-04-01",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-video-04",
+      "topic": "字幕、音效与调色",
+      "prompt": "短视频中的字幕，除了帮助观众理解语音内容外，重要作用还包括（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "让画面自动变亮，改善曝光"
+        },
+        {
+          "id": "B",
+          "text": "替代背景音乐和音效"
+        },
+        {
+          "id": "C",
+          "text": "使视频文件体积明显减小"
+        },
+        {
+          "id": "D",
+          "text": "在静音观看或听不清时传达关键信息，并可通过位置、字号和停留时间强调重点、补充画面信息"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。字幕能帮助听障用户、静音观看者和在嘈杂环境中观看的观众获取信息，也能通过字号、颜色、位置和出现时机强调关键词、补充时间地点等信息。A 错误：字幕不会改变画面曝光；B 错误：字幕与音乐、音效承担不同功能，不能相互替代；C 错误：字幕主要是信息层，不会使视频文件体积明显减小。",
+      "tags": [
+        "字幕",
+        "信息传达",
+        "短视频"
+      ],
+      "source": "原创",
+      "courseId": "digi-video",
+      "courseTitle": "短视频与新媒体",
+      "chapterNo": 4
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-digi-ui-13",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "关于界面组件库和视觉规范，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "每个页面都单独绘制一套按钮和输入框，更有利于保持一致"
+        },
+        {
+          "id": "B",
+          "text": "相同功能的按钮、输入框、标签等应尽量复用同一组件，并定义默认、悬停、按下、禁用、加载等必要状态"
+        },
+        {
+          "id": "C",
+          "text": "将颜色、字号、间距、圆角等沉淀为统一样式或变量，便于多人协作和后续维护"
+        },
+        {
+          "id": "D",
+          "text": "组件库只需画默认状态，禁用、加载、报错等状态由开发自行处理"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BC。组件库应复用同一组件并定义默认、悬停、按下、禁用、加载等必要状态，同时把颜色、字号、间距、圆角等沉淀为统一样式或变量，便于协作维护。A 项每页单独绘制控件会增加重复劳动和风格差异，不利于一致；D 项只画默认状态，缺少禁用、加载、报错等设计，开发只能各自处理，容易造成体验不一致。",
+      "tags": [
+        "UI设计助理",
+        "组件库",
+        "设计规范"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-digi-ui-14",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "设计一套界面图标时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "为追求“高级感”，使用生僻符号且不配任何文字说明"
+        },
+        {
+          "id": "B",
+          "text": "在同一套图标中统一网格、线宽、圆角和视觉重量，使风格一致"
+        },
+        {
+          "id": "C",
+          "text": "优先使用用户容易理解的通用隐喻，必要时配合文字标签，避免仅凭图标让用户猜测"
+        },
+        {
+          "id": "D",
+          "text": "同时检查图标在浅色和深色背景下的辨识度，避免细线或低对比颜色导致看不清"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：BCD。图标设计应统一网格、线宽、圆角和视觉重量，使用用户容易理解的通用隐喻并配合必要文字标签，同时检查在浅色、深色背景下的辨识度。A 项使用生僻符号且不加说明，用户难以理解，所谓“高级感”不能以牺牲识别性为代价。",
+      "tags": [
+        "UI设计助理",
+        "图标设计",
+        "可识别性"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-digi-ui-15",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "UI 助理向开发做标注和交互说明时，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "标注应包含关键尺寸、间距、字号字重、颜色值、圆角等，并说明切图倍率和资源命名"
+        },
+        {
+          "id": "B",
+          "text": "只需提供最终效果图，尺寸、颜色和切图由开发自行测量和猜测"
+        },
+        {
+          "id": "C",
+          "text": "交互说明只需写“点击后跳转”，无需说明跳转目标、异常和返回逻辑"
+        },
+        {
+          "id": "D",
+          "text": "交互说明应覆盖点击后的跳转或弹窗、加载状态、成功与失败反馈、空状态以及无法操作时的提示"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。标注应包含关键尺寸、间距、字号字重、颜色值、圆角和切图倍率、资源命名；交互说明应覆盖跳转或弹窗、加载、成功与失败反馈、空状态和不可操作提示。B 项让开发自行测量猜测，容易产生还原偏差；C 项只写“点击后跳转”，缺少目标、异常和返回逻辑，开发无法完整实现交互。",
+      "tags": [
+        "UI设计助理",
+        "标注",
+        "交互说明",
+        "交付"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-image-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-image-01",
+      "topic": "位图、矢量图与色彩模式",
+      "prompt": "关于位图、矢量图与色彩模式，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "位图由像素构成，在输出尺寸不变时，提高分辨率通常能保留更多细节"
+        },
+        {
+          "id": "B",
+          "text": "矢量图适合标志、图标等需要缩放的图形，而照片类画面通常不以矢量方式表现"
+        },
+        {
+          "id": "C",
+          "text": "RGB 是减色模式，颜色叠加后越来越暗，主要用于四色印刷"
+        },
+        {
+          "id": "D",
+          "text": "CMYK 是加色模式，主要用于发光屏幕显示"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。位图清晰度与像素数量及输出尺寸有关，在输出尺寸不变时提高分辨率通常能保留更多细节，A 正确；矢量图以数学公式描述图形，适合可缩放的标志和图标，照片类连续色调画面通常用位图表现，B 正确。C 错误：RGB 是加色模式，叠加色光后变亮，主要用于屏幕显示；D 错误：CMYK 是减色模式，主要用于印刷，两者都把色彩模式的特征和用途说反了。",
+      "tags": [
+        "位图",
+        "矢量图",
+        "RGB",
+        "CMYK"
+      ],
+      "source": "原创",
+      "courseId": "digi-image",
+      "courseTitle": "图像处理",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-video-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-video-01",
+      "topic": "短视频创意与脚本",
+      "prompt": "关于短视频创意与脚本，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "短视频开头通常需要尽快呈现主题、冲突或看点，以吸引观众继续观看"
+        },
+        {
+          "id": "B",
+          "text": "分镜头脚本有助于拍摄和剪辑团队统一对画面、时长与节奏的理解，提高拍摄效率"
+        },
+        {
+          "id": "C",
+          "text": "创意越好越不需要考虑拍摄条件，预算、场地和时长等限制可以完全忽略"
+        },
+        {
+          "id": "D",
+          "text": "脚本一旦写完就绝不能再调整，拍摄中即使发现更好的表达也必须照原稿执行"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。开头尽快呈现主题、冲突或看点，有助于留住观众，A 正确；分镜头脚本让拍摄与剪辑团队对画面、时长和节奏形成共识，能提升协作效率，B 正确。C 错误：创意需要结合实际预算、场地、时长和人员条件，脱离条件的创意难以落地；D 错误：脚本是拍摄与剪辑的参考，现场或后期发现更合适的表达时，可以在不偏离主题和目标的前提下调整优化。",
+      "tags": [
+        "短视频脚本",
+        "分镜头",
+        "开场设计"
+      ],
+      "source": "原创",
+      "courseId": "digi-video",
+      "courseTitle": "短视频与新媒体",
+      "chapterNo": 1
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-design-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-design-02",
+      "topic": "色彩基础与配色",
+      "prompt": "关于色彩基础与配色，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "在 RGB 色彩模式中，红、绿、蓝三种色光按不同强度叠加，可以混合出多种颜色"
+        },
+        {
+          "id": "B",
+          "text": "在四色印刷常用的 CMYK 模式中，理论上等量的青、品红、黄三种油墨混合会得到纯白色"
+        },
+        {
+          "id": "C",
+          "text": "类似色配色通常选用色相环上位置相邻或相近的颜色，整体效果较协调统一"
+        },
+        {
+          "id": "D",
+          "text": "配色时除了考虑色相搭配，还应关注明度对比，以确保文字与背景之间有足够的可读性"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。RGB 是加色模式，红、绿、蓝三种色光叠加可形成多种颜色，A 正确；类似色选用色相环上相邻或相近的颜色，容易获得协调统一的效果，C 正确；配色不能只看色相，明度对比直接影响文字和背景的辨识度，D 正确。B 错误：CMYK 是减色模式，理论上等量的青、品红、黄混合后呈近黑色，加入黑版 K 可得到更纯的黑色；等量混合得到纯白色的说法混淆了加色与减色原理。",
+      "tags": [
+        "RGB",
+        "CMYK",
+        "类似色",
+        "明度对比"
+      ],
+      "source": "原创",
+      "courseId": "digi-design",
+      "courseTitle": "设计基础",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-image-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-image-03",
+      "topic": "修图与合成基础",
+      "prompt": "关于修图与图像合成，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "人像修图时应把皮肤全部磨成没有纹理的色块，越平滑越自然"
+        },
+        {
+          "id": "B",
+          "text": "修图通常应保留原图，或使用调整图层、蒙版等方式进行非破坏性编辑，便于回退和对比"
+        },
+        {
+          "id": "C",
+          "text": "合成素材之间的光源方向、色温、透视和清晰度应尽量匹配，否则容易显得不真实"
+        },
+        {
+          "id": "D",
+          "text": "为节省时间，合成时可以直接使用来源不明的网络图片，无需确认授权"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。保留原图并采用调整图层、蒙版等非破坏性方式，便于修改与对比，B 正确；合成素材的光照、色温、透视和清晰度需要匹配，画面才会自然，C 正确。A 错误：过度磨皮会抹掉皮肤纹理，使人物失真、不自然；D 错误：来源不明的网络图片可能受版权或肖像权保护，商用前应确认授权，不能以节省时间为由忽略。",
+      "tags": [
+        "修图",
+        "图像合成",
+        "非破坏性编辑",
+        "素材授权"
+      ],
+      "source": "原创",
+      "courseId": "digi-image",
+      "courseTitle": "图像处理",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-video-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-video-03",
+      "topic": "剪辑流程与节奏",
+      "prompt": "关于剪辑流程与节奏，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "粗剪阶段应一开始就完成最终调色、字幕和音效，之后再考虑整体结构"
+        },
+        {
+          "id": "B",
+          "text": "镜头时长、切换频率、音乐节拍和内容信息密度都会影响观众对节奏的感受"
+        },
+        {
+          "id": "C",
+          "text": "剪辑应注意动作、视线和空间关系的连贯，遵守轴线规律，避免因越轴造成方向混乱，并避免无意义的跳切打乱节奏"
+        },
+        {
+          "id": "D",
+          "text": "转场和特效越多越花哨，视频质量就越高，应尽量用复杂转场替代内容剪辑"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。镜头时长、切换频率、音乐节拍和信息密度都会影响节奏，B 正确；剪辑要注意动作、视线和空间关系的连贯，遵守轴线规律，避免越轴造成方向混乱，也要避免无意义的跳切打乱节奏，C 正确。A 错误：粗剪的重点是确定整体结构和时长，调色、字幕、音效通常放在精剪之后；D 错误：转场和特效只是辅助手段，过多花哨转场会干扰观看、打断节奏，不能替代内容与结构剪辑。",
+      "tags": [
+        "剪辑节奏",
+        "轴线",
+        "转场",
+        "剪辑流程"
+      ],
+      "source": "原创",
+      "courseId": "digi-video",
+      "courseTitle": "短视频与新媒体",
+      "chapterNo": 3
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-digi-ui-19",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "某应用要改版会员中心页面，产品经理把需求交给 UI 助理小周。请回答：\n(1) 在需求理解与原型阶段，小周应做好哪些工作（至少四点）；\n(2) 进入视觉设计阶段，应如何保持界面规范和可交付性（至少三点）；\n(3) 交付开发及上线前，应做好哪些标注、切图与走查工作（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①明确目标用户、使用场景、业务目标和需求边界，与产品确认功能优先级和验收标准；②梳理现有页面问题和用户反馈，了解通用设计模式和同类产品做法，但不照搬；③整理信息架构、页面结构和关键流程，绘制低保真线框图或原型；④与产品、开发评审原型，确认技术可行性和异常状态；⑤明确设计规范、组件复用和多端适配要求。\n(2) ①按统一栅格、间距、色彩、字体和组件规范设计，保持整页一致；②明确主次操作、视觉层级和组件状态（默认、悬停、点击、禁用、加载、报错、空状态等）；③考虑不同屏幕尺寸、长文本、图片缺失等极端情况；④图标、插画、字体等素材确认授权；⑤保持文件、图层和组件命名清晰，便于协作修改。\n(3) ①标注尺寸、间距、字号字重、颜色值、圆角、切图倍率及资源命名；②补充交互说明，包括跳转、弹窗、加载、成功与失败反馈、返回逻辑；③导出并核对切图，确认清晰度、格式和命名；④与开发联调走查，对照设计稿检查还原度，记录问题并复检；⑤验收前确认多端、多状态和基本可访问性。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查 UI 设计助理从需求理解、原型、视觉设计到标注交付和走查的完整工作流程。关键是把产品需求转化为信息架构和界面方案，用规范保证一致性，并以完整标注和交互说明支撑开发还原。常见错误是直接画高保真效果图、忽略异常状态和组件状态，或交付时缺少切图与交互说明。",
+      "tags": [
+        "UI设计助理",
+        "设计流程",
+        "标注交付",
+        "设计走查"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-digi-ui-20",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "功能联调时，开发反馈设计稿中未覆盖接口失败、长文本、图片缺失和弱网加载等情况，而上线时间很紧。请回答：\n(1) 小周应如何快速排查并补充设计（至少四点）；\n(2) 应如何与产品、开发协作决策（至少三点）；\n(3) 上线后如何沉淀经验、减少类似问题（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①先梳理该页面及关联流程的所有状态，列出缺失清单，包括加载中、加载失败、空数据、无权限、内容过长、图片缺失等；②按用户影响和出现频率排优先级，优先补关键路径和高频异常状态；③沿用现有组件和视觉规范快速设计，不另起风格；④为长文本、缺图等定义截断、换行、占位和重试规则；⑤补充交互说明，与开发确认可行性并检查可访问性。\n(2) ①与产品确认上线范围和最低可接受状态，必要时分阶段上线；②与开发确认技术实现成本，优先采用可复用组件和通用容错方案；③明确每项改动的责任人和时间节点，更新设计稿和标注，做好版本记录；④对影响体验但暂不能解决的项，记录为后续迭代事项。\n(3) ①把异常状态纳入设计评审和交付清单，形成页面状态矩阵；②将加载、空状态、错误提示、占位图等沉淀为通用组件；③在设计规范和走查表中增加极端情况检查；④复盘本次协作问题，提前与产品、开发对齐验收标准。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查 UI 助理在时间紧张、设计稿状态缺失情况下的排查、补缺和跨角色协作能力。补设计应依据影响和频率排优先级，沿用组件规范快速落地，并通过状态清单和组件沉淀防止问题重复。常见错误是只补一个“加载失败”提示、忽略长文本和缺图，或把责任全部推给开发。",
+      "tags": [
+        "UI设计助理",
+        "异常状态",
+        "跨角色协作",
+        "设计沉淀"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-digi-ui-21",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-digi-ui",
+      "topic": "岗位专项",
+      "prompt": "某营销活动页设计初稿包含以下内容：①使用未获授权的知名动画角色作为活动装饰；②文案写“全网最低价”“销量第一”，但无可靠依据；③弹窗中“同意并继续”默认勾选，且关闭按钮很小、颜色很淡；④直接照搬另一款应用的活动页版式和插画。请回答：\n(1) 指出上述做法存在的问题与风险（至少四点）；\n(2) 提出修改建议（至少三点）；\n(3) 应如何与运营沟通设计合规要求（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) ①使用未授权动画角色，存在侵犯著作权、商标权等风险，可能引发投诉、索赔和下架；②“全网最低价”“销量第一”等绝对化、无法证实的表述可能构成虚假或误导宣传；③默认勾选、关闭困难属于诱导操作，损害用户知情权和选择权，也可能引发投诉；④照搬他人页面和插画，存在侵权和品牌形象风险；⑤最终交付由团队负责，不能以“运营要求”为由免责。\n(2) ①改用团队自绘或已获授权的插画和角色，保存授权凭证；②修改文案，删去无法证实的绝对化用语，如实说明活动时间、范围、条件和优惠内容；③取消默认勾选，关闭按钮清晰可见、可正常关闭；④参考通用设计模式重新设计，不照搬他人具体表达，形成自己的版式和插画；⑤涉及用户信息收集时说明用途并取得同意。\n(3) ①先理解运营目标，说明合规不是“不做营销”，而是降低侵权、投诉和处罚风险；②用具体问题、风险和替代方案沟通，提供可落地的修改建议；③坚持底线，不擅自执行明显侵权或误导方案，必要时请负责人或合规人员评估；④保留沟通记录，按流程确认最终版本。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。",
+      "explanation": "命题意图：考查 UI 助理对版权、广告合规和用户权益风险的识别与处理能力。设计稿不能只追求点击效果，必须避免未授权素材、无法证实的绝对化宣传、默认勾选和照搬他人设计。常见错误是以“运营要求”“行业都这样做”为由照做，或只改文案而忽略素材授权和关闭按钮。",
+      "tags": [
+        "UI设计助理",
+        "版权",
+        "广告合规",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-digi-ui"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-image-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-image-01",
+      "topic": "位图、矢量图与色彩模式",
+      "prompt": "请比较位图与矢量图的主要区别，并说明 RGB 与 CMYK 两种色彩模式分别适用于什么场景。某品牌要制作一个需要在多种尺寸下使用的标志，同时要印刷宣传册，请给出图像类型、格式与色彩模式方面的选择建议。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：①位图与矢量图的区别：位图由像素组成，记录每个像素的颜色信息，分辨率固定，放大到一定程度会出现模糊、锯齿或马赛克，适合表现照片、复杂光影和质感；矢量图用数学公式描述点、线、面等图形，与分辨率无关，放大后通常仍清晰，文件通常较小，适合标志、图标、字体、插画等简洁图形，但不擅长照片级写实画面。②RGB 与 CMYK：RGB 是加色模式，通过红、绿、蓝三种色光叠加呈色，主要用于屏幕、投影等发光显示设备；CMYK 是减色模式，通过青、品红、黄、黑四种油墨混合呈色，主要用于印刷。③标志：优先采用矢量方式设计，保存矢量源文件，并按需要导出 SVG 或其他矢量格式，便于在不同尺寸和背景上使用；同时考虑单色、小尺寸等场景。④宣传册：以印刷为导向，版面按印厂要求设置出血、安全区和分辨率，照片等位图素材需有足够分辨率（如印刷常用约 300 DPI，具体以印厂要求为准），交付前转换为合适的 CMYK 模式并打样校对；涉及屏幕展示的版本可按需保留 RGB 版本。\n评分要点：共10分。位图与矢量图的构成、放大表现、适用对象答全得3分；RGB 加色、CMYK 减色及适用场景准确得3分；标志采用矢量源文件并考虑多尺寸应用得2分；宣传册注意印刷分辨率、色彩模式、出血或打样得2分。意思相近即可；能指出具体参数以印厂和输出方要求为准的可酌情给分。",
+      "explanation": "本题考查位图与矢量图、RGB 与 CMYK 的区别及选择。核心判断是“看用途”：屏幕用 RGB、印刷用 CMYK；需要任意放大的标志用矢量，照片和复杂图像用高分辨率位图。常见错误是把两种图像类型或两种色彩模式的特征对调，或认为屏幕和印刷可以共用同一份参数而不做转换与打样。",
+      "tags": [
+        "位图",
+        "矢量图",
+        "RGB",
+        "CMYK",
+        "印刷"
+      ],
+      "source": "原创",
+      "courseId": "digi-image",
+      "courseTitle": "图像处理",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-video-03-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-video-03",
+      "topic": "剪辑流程与节奏",
+      "prompt": "请简述视频剪辑的基本流程，并说明如何通过镜头长短、转场和音乐等手段控制剪辑节奏。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：①基本流程：整理与筛选素材，按脚本或主题挑选可用镜头；粗剪，确定整体结构、叙事顺序和大致时长；精剪，细调镜头衔接、动作与视线匹配、节奏和转场；添加字幕、配音、音效和音乐，并完成必要的调色与特效；整体检查音画同步、内容准确、画幅、安全区、错别字和素材版权；按渠道要求导出并复盘。②控制节奏：镜头长短要与内容和情绪匹配，关键动作、冲突或信息点可用短镜头加快节奏，抒情、交代环境或需要消化的信息可用较长镜头放缓节奏；镜头长短有变化，避免全程同一种长度；利用动作衔接、视线引导、匹配剪辑等让画面转换自然；音乐节拍、速度与情绪可以带动剪辑点，但不要为卡点牺牲内容表达；转场方式应与风格一致，过多的花哨转场会打断节奏；信息密度和字幕停留时间也会影响节奏感受，要让观众有时间看清关键信息。\n评分要点：共10分。剪辑流程答出素材整理、粗剪、精剪、字幕声音调色、检查导出等至少四个阶段得5分；节奏控制答出镜头长短与内容情绪匹配、镜头长短变化、音乐节拍、转场、衔接连贯、信息密度等至少四点得5分。意思相近即可；能结合具体视频类型说明的可酌情给分。",
+      "explanation": "本题考查剪辑流程与节奏控制。剪辑不是把素材按顺序拼起来，而是通过结构、镜头长度、衔接和声音设计来组织信息与情绪。常见错误是把节奏等同于“越快越好”，或靠堆砌转场特效制造热闹，却忽略叙事逻辑和观众理解；应先粗剪定结构，再精剪调节奏。",
+      "tags": [
+        "剪辑流程",
+        "剪辑节奏",
+        "转场",
+        "音乐"
+      ],
+      "source": "原创",
+      "courseId": "digi-video",
+      "courseTitle": "短视频与新媒体",
+      "chapterNo": 3
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-digi-design-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-digi-design-06",
+      "topic": "设计规范与版权",
+      "prompt": "某设计小组承接一份商业宣传单，收集素材和制作时出现下列做法：\n① 从网上搜索一张摄影作品直接放进版面；\n② 使用了一款未确认商用授权的字体；\n③ 把某知名卡通形象稍作修改后印在宣传单上；\n④ 用生成式 AI 生成背景图，未核查生成结果是否带有他人权利痕迹，也未按约定做标识；\n⑤ 交付时保留分层源文件，并附上所用素材的授权清单。\n请逐条判断上述做法是否恰当，对不恰当的说明理由并给出改进建议，对恰当的简要说明理由。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：①不恰当。网络图片可能受版权保护，搜索到不等于获得授权。建议使用自制素材或已获商用授权的素材，保留授权凭证；如需使用他人作品，应取得许可并遵守署名等要求。②不恰当。字体同样可能受版权保护，未确认商用授权存在侵权风险。建议选用明确可商用或已购买相应授权的字体，并保存凭证；后续交付时说明字体信息。③不恰当。对知名卡通形象稍作修改并不能规避版权和商标等权利风险，还容易造成消费者混淆。建议不擅自使用他人享有权利的卡通形象；如确需使用，应取得权利人许可，或自行创作具有原创性的形象。④不恰当。AI 生成内容可能存在与既有作品相似、权利来源不清等问题，使用者仍应尽到核查义务。建议选择正规工具并遵守其使用条款，检查生成结果是否存在明显侵权风险，按约定和适用要求进行标识，必要时由人工调整后再使用。⑤恰当。保留分层源文件便于后续修改和责任追溯，附授权清单有助于说明素材来源、避免合规风险，也便于客户核验。\n评分要点：共10分，每条2分。①—④判断正确得1分，理由或改进建议合理得1分；⑤判断正确并说明理由得2分。意思相近即可；提出其他合理且符合版权与AI使用原则的建议可酌情给分。",
+      "explanation": "本题考查设计素材版权、字体授权、AI 使用与交付规范。判断时抓住三条主线：素材是否获得相应授权、改动他人作品是否足以规避权利、AI 生成内容是否尽到核查和标识义务；同时，保留源文件和授权清单属于良好的交付实践。常见错误是认为“网上能搜到”“改一改就不算抄”“AI 生成就无版权风险”，这些认识都不稳妥。",
+      "tags": [
+        "版权",
+        "字体授权",
+        "AI使用",
+        "交付规范"
+      ],
+      "source": "原创",
+      "courseId": "digi-design",
+      "courseTitle": "设计基础",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-digi-ui-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-digi-ui-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-digi-ui-03",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-digi-ui-04",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-digi-ui-05",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-digi-ui-06",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-digi-image-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-digi-design-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-digi-video-01-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-digi-image-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-digi-design-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-digi-video-02-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-digi-image-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-digi-design-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-digi-video-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-digi-image-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-digi-design-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-digi-video-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-digi-ui-13",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-digi-ui-14",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-digi-ui-15",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-digi-image-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-digi-video-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-digi-design-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-digi-image-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-digi-video-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-digi-ui-19",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①明确目标用户、使用场景、业务目标和需求边界，与产品确认功能优先级和验收标准；②梳理现有页面问题和用户反馈，了解通用设计模式和同类产品做法，但不照搬；③整理信息架构、页面结构和关键流程，绘制低保真线框图或原型；④与产品、开发评审原型，确认技术可行性和异常状态；⑤明确设计规范、组件复用和多端适配要求。\n(2) ①按统一栅格、间距、色彩、字体和组件规范设计，保持整页一致；②明确主次操作、视觉层级和组件状态（默认、悬停、点击、禁用、加载、报错、空状态等）；③考虑不同屏幕尺寸、长文本、图片缺失等极端情况；④图标、插画、字体等素材确认授权；⑤保持文件、图层和组件命名清晰，便于协作修改。\n(3) ①标注尺寸、间距、字号字重、颜色值、圆角、切图倍率及资源命名；②补充交互说明，包括跳转、弹窗、加载、成功与失败反馈、返回逻辑；③导出并核对切图，确认清晰度、格式和命名；④与开发联调走查，对照设计稿检查还原度，记录问题并复检；⑤验收前确认多端、多状态和基本可访问性。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-digi-ui-20",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①先梳理该页面及关联流程的所有状态，列出缺失清单，包括加载中、加载失败、空数据、无权限、内容过长、图片缺失等；②按用户影响和出现频率排优先级，优先补关键路径和高频异常状态；③沿用现有组件和视觉规范快速设计，不另起风格；④为长文本、缺图等定义截断、换行、占位和重试规则；⑤补充交互说明，与开发确认可行性并检查可访问性。\n(2) ①与产品确认上线范围和最低可接受状态，必要时分阶段上线；②与开发确认技术实现成本，优先采用可复用组件和通用容错方案；③明确每项改动的责任人和时间节点，更新设计稿和标注，做好版本记录；④对影响体验但暂不能解决的项，记录为后续迭代事项。\n(3) ①把异常状态纳入设计评审和交付清单，形成页面状态矩阵；②将加载、空状态、错误提示、占位图等沉淀为通用组件；③在设计规范和走查表中增加极端情况检查；④复盘本次协作问题，提前与产品、开发对齐验收标准。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-digi-ui-21",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) ①使用未授权动画角色，存在侵犯著作权、商标权等风险，可能引发投诉、索赔和下架；②“全网最低价”“销量第一”等绝对化、无法证实的表述可能构成虚假或误导宣传；③默认勾选、关闭困难属于诱导操作，损害用户知情权和选择权，也可能引发投诉；④照搬他人页面和插画，存在侵权和品牌形象风险；⑤最终交付由团队负责，不能以“运营要求”为由免责。\n(2) ①改用团队自绘或已获授权的插画和角色，保存授权凭证；②修改文案，删去无法证实的绝对化用语，如实说明活动时间、范围、条件和优惠内容；③取消默认勾选，关闭按钮清晰可见、可正常关闭；④参考通用设计模式重新设计，不照搬他人具体表达，形成自己的版式和插画；⑤涉及用户信息收集时说明用途并取得同意。\n(3) ①先理解运营目标，说明合规不是“不做营销”，而是降低侵权、投诉和处罚风险；②用具体问题、风险和替代方案沟通，提供可落地的修改建议；③坚持底线，不擅自执行明显侵权或误导方案，必要时请负责人或合规人员评估；④保留沟通记录，按流程确认最终版本。\n评分要点：第(1)问每答出一点得 1 分，本问最高 4 分；第(2)问每答出一点得 1 分，本问最高 3 分；第(3)问每答出一点得 1 分，本问最高 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-digi-image-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：①位图与矢量图的区别：位图由像素组成，记录每个像素的颜色信息，分辨率固定，放大到一定程度会出现模糊、锯齿或马赛克，适合表现照片、复杂光影和质感；矢量图用数学公式描述点、线、面等图形，与分辨率无关，放大后通常仍清晰，文件通常较小，适合标志、图标、字体、插画等简洁图形，但不擅长照片级写实画面。②RGB 与 CMYK：RGB 是加色模式，通过红、绿、蓝三种色光叠加呈色，主要用于屏幕、投影等发光显示设备；CMYK 是减色模式，通过青、品红、黄、黑四种油墨混合呈色，主要用于印刷。③标志：优先采用矢量方式设计，保存矢量源文件，并按需要导出 SVG 或其他矢量格式，便于在不同尺寸和背景上使用；同时考虑单色、小尺寸等场景。④宣传册：以印刷为导向，版面按印厂要求设置出血、安全区和分辨率，照片等位图素材需有足够分辨率（如印刷常用约 300 DPI，具体以印厂要求为准），交付前转换为合适的 CMYK 模式并打样校对；涉及屏幕展示的版本可按需保留 RGB 版本。\n评分要点：共10分。位图与矢量图的构成、放大表现、适用对象答全得3分；RGB 加色、CMYK 减色及适用场景准确得3分；标志采用矢量源文件并考虑多尺寸应用得2分；宣传册注意印刷分辨率、色彩模式、出血或打样得2分。意思相近即可；能指出具体参数以印厂和输出方要求为准的可酌情给分。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-digi-video-03-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：①基本流程：整理与筛选素材，按脚本或主题挑选可用镜头；粗剪，确定整体结构、叙事顺序和大致时长；精剪，细调镜头衔接、动作与视线匹配、节奏和转场；添加字幕、配音、音效和音乐，并完成必要的调色与特效；整体检查音画同步、内容准确、画幅、安全区、错别字和素材版权；按渠道要求导出并复盘。②控制节奏：镜头长短要与内容和情绪匹配，关键动作、冲突或信息点可用短镜头加快节奏，抒情、交代环境或需要消化的信息可用较长镜头放缓节奏；镜头长短有变化，避免全程同一种长度；利用动作衔接、视线引导、匹配剪辑等让画面转换自然；音乐节拍、速度与情绪可以带动剪辑点，但不要为卡点牺牲内容表达；转场方式应与风格一致，过多的花哨转场会打断节奏；信息密度和字幕停留时间也会影响节奏感受，要让观众有时间看清关键信息。\n评分要点：共10分。剪辑流程答出素材整理、粗剪、精剪、字幕声音调色、检查导出等至少四个阶段得5分；节奏控制答出镜头长短与内容情绪匹配、镜头长短变化、音乐节拍、转场、衔接连贯、信息密度等至少四点得5分。意思相近即可；能结合具体视频类型说明的可酌情给分。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-digi-design-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：①不恰当。网络图片可能受版权保护，搜索到不等于获得授权。建议使用自制素材或已获商用授权的素材，保留授权凭证；如需使用他人作品，应取得许可并遵守署名等要求。②不恰当。字体同样可能受版权保护，未确认商用授权存在侵权风险。建议选用明确可商用或已购买相应授权的字体，并保存凭证；后续交付时说明字体信息。③不恰当。对知名卡通形象稍作修改并不能规避版权和商标等权利风险，还容易造成消费者混淆。建议不擅自使用他人享有权利的卡通形象；如确需使用，应取得权利人许可，或自行创作具有原创性的形象。④不恰当。AI 生成内容可能存在与既有作品相似、权利来源不清等问题，使用者仍应尽到核查义务。建议选择正规工具并遵守其使用条款，检查生成结果是否存在明显侵权风险，按约定和适用要求进行标识，必要时由人工调整后再使用。⑤恰当。保留分层源文件便于后续修改和责任追溯，附授权清单有助于说明素材来源、避免合规风险，也便于客户核验。\n评分要点：共10分，每条2分。①—④判断正确得1分，理由或改进建议合理得1分；⑤判断正确并说明理由得2分。意思相近即可；提出其他合理且符合版权与AI使用原则的建议可酌情给分。"
+    }
+  ]
+}

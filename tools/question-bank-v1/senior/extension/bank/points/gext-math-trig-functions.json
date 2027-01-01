@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-math",
+  "categoryTitle": "数学",
+  "pointId": "gext-math-trig-functions",
+  "topic": "三角函数概念、图象与性质",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-math-trig-functions-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "已知角 $\\alpha$ 的终边经过点 $P(-3,4)$，则 $\\sin(\\pi-\\alpha)=$（　　）",
+      "options": [
+        {"id": "A", "text": "$-\\frac{4}{5}$"},
+        {"id": "B", "text": "$\\frac{3}{5}$"},
+        {"id": "C", "text": "$-\\frac{3}{5}$"},
+        {"id": "D", "text": "$\\frac{4}{5}$"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。由三角函数的定义，$r=\\sqrt{(-3)^2+4^2}=5$，所以 $\\sin\\alpha=\\frac{4}{5}$；再由诱导公式 $\\sin(\\pi-\\alpha)=\\sin\\alpha$，得 $\\sin(\\pi-\\alpha)=\\frac{4}{5}$，选 D。A 项符号错误，误把 $\\sin(\\pi-\\alpha)$ 当成 $-\\sin\\alpha$；B 项 $\\frac35$ 与 C 项 $-\\frac35$ 是 $\\cos\\alpha$ 或 $-\\cos\\alpha$ 的值，混淆了正弦与余弦的定义。",
+      "tags": ["三角函数定义", "诱导公式", "任意角"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-functions-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "将函数 $f(x)=2\\sin\\left(2x-\\frac{\\pi}{3}\\right)$ 的图象向左平移 $\\frac{\\pi}{6}$ 个单位长度，得到函数 $g(x)$ 的图象，则 $g(x)$ 图象的一条对称轴方程为（　　）",
+      "options": [
+        {"id": "A", "text": "$x=\\frac{\\pi}{12}$"},
+        {"id": "B", "text": "$x=\\frac{\\pi}{6}$"},
+        {"id": "C", "text": "$x=\\frac{\\pi}{4}$"},
+        {"id": "D", "text": "$x=\\frac{\\pi}{3}$"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。图象向左平移 $\\frac{\\pi}{6}$ 个单位长度，应把解析式中的 $x$ 换成 $x+\\frac{\\pi}{6}$，得 $g(x)=2\\sin\\left[2\\left(x+\\frac{\\pi}{6}\\right)-\\frac{\\pi}{3}\\right]=2\\sin 2x$。令 $2x=\\frac{\\pi}{2}+k\\pi$（$k\\in\\mathbf Z$），得对称轴方程为 $x=\\frac{\\pi}{4}+\\frac{k\\pi}{2}$（$k\\in\\mathbf Z$），取 $k=0$ 得 $x=\\frac{\\pi}{4}$，选 C。A、B、D 代入后 $g(x)$ 分别为 $1$、$\\sqrt3$、$\\sqrt3$，均不是最值 $\\pm2$，故都不是对称轴；其中 B 项是把 $x=\\frac{\\pi}{6}$ 误当作平移后的零点，忽略了对称轴处函数应取得最值。",
+      "tags": ["图象平移", "对称轴", "正弦型函数"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-functions-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "已知函数 $f(x)=2\\sin(\\omega x+\\varphi)$（$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）的图象经过点 $(0,1)$，且图象上相邻两条对称轴之间的距离为 $\\frac{\\pi}{2}$。\n（1）求 $f(x)$ 的解析式；\n（2）求 $f(x)$ 在区间 $\\left[0,\\frac{\\pi}{2}\\right]$ 上的单调递增区间及最大值。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：（1）$f(x)=2\\sin\\left(2x+\\frac{\\pi}{6}\\right)$；（2）单调递增区间为 $\\left[0,\\frac{\\pi}{6}\\right]$，最大值为 $2$。\n（1）由 $f(0)=2\\sin\\varphi=1$，得 $\\sin\\varphi=\\frac{1}{2}$。因为 $|\\varphi|<\\frac{\\pi}{2}$，所以 $\\varphi=\\frac{\\pi}{6}$。相邻两条对称轴之间的距离为 $\\frac{T}{2}$，故 $\\frac{T}{2}=\\frac{\\pi}{2}$，即 $T=\\pi$；又 $\\omega>0$，所以 $\\omega=\\frac{2\\pi}{T}=2$。因此 $f(x)=2\\sin\\left(2x+\\frac{\\pi}{6}\\right)$。\n（2）由 $2k\\pi-\\frac{\\pi}{2}\\le 2x+\\frac{\\pi}{6}\\le 2k\\pi+\\frac{\\pi}{2}$（$k\\in\\mathbf Z$），得 $k\\pi-\\frac{\\pi}{3}\\le x\\le k\\pi+\\frac{\\pi}{6}$。取 $k=0$，得 $\\left[-\\frac{\\pi}{3},\\frac{\\pi}{6}\\right]$，与 $\\left[0,\\frac{\\pi}{2}\\right]$ 的交集为 $\\left[0,\\frac{\\pi}{6}\\right]$；当 $k\\ge1$ 或 $k\\le-1$ 时交集为空。所以 $f(x)$ 在 $\\left[0,\\frac{\\pi}{2}\\right]$ 上的单调递增区间为 $\\left[0,\\frac{\\pi}{6}\\right]$。当 $x\\in\\left[0,\\frac{\\pi}{2}\\right]$ 时，$2x+\\frac{\\pi}{6}\\in\\left[\\frac{\\pi}{6},\\frac{7\\pi}{6}\\right]$。当 $2x+\\frac{\\pi}{6}=\\frac{\\pi}{2}$，即 $x=\\frac{\\pi}{6}$ 时，$\\sin\\left(2x+\\frac{\\pi}{6}\\right)$ 取得最大值 $1$，所以 $f(x)$ 的最大值为 $2$。\n评分要点：①由 $f(0)=1$ 求得 $\\varphi=\\frac{\\pi}{6}$，得 3 分；②由相邻对称轴距离得 $T=\\pi$、$\\omega=2$，得 2 分；③写对 $f(x)$ 的解析式，得 1 分；④正确求出递增区间 $\\left[0,\\frac{\\pi}{6}\\right]$，得 2 分（只写 $\\left[-\\frac{\\pi}{3},\\frac{\\pi}{6}\\right]$ 而未与给定区间取交集，扣 1 分）；⑤指出 $x=\\frac{\\pi}{6}$ 时取最大值 $2$，得 2 分。本题满分 10 分。",
+      "explanation": "思路：先由函数值和相邻对称轴间距确定 $\\varphi$ 与 $\\omega$，再用整体代换求递增区间与最值。易错点：把相邻两条对称轴之间的距离当作一个周期；由 $f(0)=2\\sin\\varphi=1$ 求 $\\varphi$ 时忽略 $|\\varphi|<\\frac{\\pi}{2}$ 的取舍；求单调区间后不与 $\\left[0,\\frac{\\pi}{2}\\right]$ 取交集；求最值时忽略自变量的取值范围，误以为最大值在 $x=\\frac{\\pi}{2}$ 处取得。",
+      "tags": ["正弦型函数", "解析式", "单调区间", "最值"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-functions-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "下列关于三角函数图象与性质的说法中，正确的有（　　）（多选）",
+      "options": [
+        {"id": "A", "text": "函数 $y=\\tan x$ 在其定义域内是增函数"},
+        {"id": "B", "text": "函数 $f(x)=\\cos\\left(2x+\\frac{\\pi}{3}\\right)$ 的图象关于直线 $x=\\frac{\\pi}{3}$ 对称"},
+        {"id": "C", "text": "函数 $f(x)=\\sin\\left(2x-\\frac{\\pi}{4}\\right)$ 在区间 $\\left[0,\\frac{\\pi}{2}\\right]$ 上单调递增"},
+        {"id": "D", "text": "函数 $f(x)=\\sin x+\\cos x$ 的最大值为 $\\sqrt2$"}
+      ],
+      "answer": ["B", "D"],
+      "reference": "",
+      "explanation": "正确答案：BD。A 错误：$y=\\tan x$ 在每一个区间 $\\left(-\\frac{\\pi}{2}+k\\pi,\\frac{\\pi}{2}+k\\pi\\right)$（$k\\in\\mathbf Z$）上单调递增，但在整个定义域上不是增函数，例如 $\\frac{\\pi}{4}<\\frac{3\\pi}{4}$，而 $\\tan\\frac{\\pi}{4}=1>\\tan\\frac{3\\pi}{4}=-1$。B 正确：$x=\\frac{\\pi}{3}$ 时，$2x+\\frac{\\pi}{3}=\\pi$，$f\\left(\\frac{\\pi}{3}\\right)=\\cos\\pi=-1$ 为最小值，所以直线 $x=\\frac{\\pi}{3}$ 是图象的对称轴。C 错误：当 $x\\in\\left[0,\\frac{\\pi}{2}\\right]$ 时，$2x-\\frac{\\pi}{4}\\in\\left[-\\frac{\\pi}{4},\\frac{3\\pi}{4}\\right]$，正弦函数在 $\\left[\\frac{\\pi}{2},\\frac{3\\pi}{4}\\right]$ 上单调递减，例如 $f\\left(\\frac{3\\pi}{8}\\right)=1>f\\left(\\frac{\\pi}{2}\\right)=\\frac{\\sqrt2}{2}$，故在所给区间上不单调递增。D 正确：$\\sin x+\\cos x=\\sqrt2\\sin\\left(x+\\frac{\\pi}{4}\\right)\\le\\sqrt2$，当 $x=\\frac{\\pi}{4}+2k\\pi$（$k\\in\\mathbf Z$）时取等号，最大值为 $\\sqrt2$。",
+      "tags": ["正切函数", "对称轴", "单调性", "辅助角公式"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-math-trig-functions-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "已知函数 $f(x)=2\\sin(\\omega x+\\varphi)$（$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）。若 $f(0)=1$，$f(x)$ 的图象关于直线 $x=\\frac{\\pi}{3}$ 对称，且将 $f(x)$ 的图象向右平移 $\\frac{\\pi}{6}$ 个单位长度后所得图象关于 $y$ 轴对称，则 $\\omega$ 的最小值为（　　）",
+      "options": [
+        {"id": "A", "text": "$1$"},
+        {"id": "B", "text": "$4$"},
+        {"id": "C", "text": "$7$"},
+        {"id": "D", "text": "$10$"}
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。由 $f(0)=2\\sin\\varphi=1$ 及 $|\\varphi|<\\frac{\\pi}{2}$，得 $\\varphi=\\frac{\\pi}{6}$。由 $x=\\frac{\\pi}{3}$ 是对称轴，得 $\\frac{\\omega\\pi}{3}+\\frac{\\pi}{6}=\\frac{\\pi}{2}+k\\pi$（$k\\in\\mathbf Z$），即 $\\omega=1+3k$，故 $\\omega=1,4,7,10,\\cdots$。向右平移 $\\frac{\\pi}{6}$ 个单位长度后，$g(x)=f\\left(x-\\frac{\\pi}{6}\\right)=2\\sin\\left(\\omega x-\\frac{\\omega\\pi}{6}+\\frac{\\pi}{6}\\right)$。$g(x)$ 为偶函数，需 $-\\frac{\\omega\\pi}{6}+\\frac{\\pi}{6}=\\frac{\\pi}{2}+m\\pi$（$m\\in\\mathbf Z$），即 $\\omega=-2-6m$，故正数 $\\omega=4,10,16,\\cdots$。两式取交集得 $\\omega=4,10,16,\\cdots$，最小值为 $4$，选 B。A 项 $\\omega=1$ 满足前两个条件，但平移后 $g(x)=2\\sin x$ 为奇函数，不满足关于 $y$ 轴对称；C 项 $\\omega=7$ 平移后 $g(x)=-2\\sin 7x$，仍为奇函数；D 项 $\\omega=10$ 是满足条件的下一个值，不是最小值。",
+      "tags": ["正弦型函数", "参数", "图象变换", "奇偶性"],
+      "source": "原创"
+    }
+  ]
+}

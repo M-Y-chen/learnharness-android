@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v1-ext",
+  "stageId": "senior",
+  "categoryId": "gext-physics",
+  "categoryTitle": "物理",
+  "pointId": "gext-physics-thermal",
+  "topic": "分子动理论、气体定律与热力学定律",
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v1-gext-physics-thermal-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "关于分子动理论，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "悬浮在液体中的固体微粒做布朗运动，间接反映了液体分子的无规则运动" },
+        { "id": "B", "text": "布朗运动就是液体分子的无规则运动" },
+        { "id": "C", "text": "分子间距离增大时，分子间的引力和斥力都增大" },
+        { "id": "D", "text": "物体的温度升高时，物体内每个分子的动能都增大" }
+      ],
+      "answer": ["A"],
+      "reference": "",
+      "explanation": "正确答案：A。布朗运动是悬浮在液体（或气体）中的固体微粒的无规则运动，它是由液体（或气体）分子对微粒的不平衡碰撞引起的，间接反映了液体（或气体）分子的无规则运动，A 正确。布朗运动是固体微粒的运动，不是液体分子的运动，B 错误。分子间距离增大时，引力和斥力都减小（斥力减小得更快），C 错误。温度是分子平均动能的标志，温度升高时分子平均动能增大，但并非每个分子的动能都增大，D 错误。",
+      "tags": ["分子动理论", "布朗运动", "分子间作用力", "温度"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-thermal-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "一定质量的理想气体，初始状态压强 $p_1=1.0\\times10^5\\ \\mathrm{Pa}$、体积 $V_1=3.0\\ \\mathrm{L}$、温度 $T_1=300\\ \\mathrm{K}$。气体先经历等温过程，体积压缩到 $V_2=1.0\\ \\mathrm{L}$；再经历等容过程，温度升高到 $T_3=400\\ \\mathrm{K}$。则最终状态气体的压强 $p_3$ 为（　　）",
+      "options": [
+        { "id": "A", "text": "$3.0\\times10^5\\ \\mathrm{Pa}$" },
+        { "id": "B", "text": "$4.0\\times10^5\\ \\mathrm{Pa}$" },
+        { "id": "C", "text": "$2.25\\times10^5\\ \\mathrm{Pa}$" },
+        { "id": "D", "text": "$1.33\\times10^5\\ \\mathrm{Pa}$" }
+      ],
+      "answer": ["B"],
+      "reference": "",
+      "explanation": "正确答案：B。等温压缩过程：$T_2=T_1=300\\ \\mathrm{K}$，由玻意耳定律 $p_1V_1=p_2V_2$，得 $p_2=\\frac{p_1V_1}{V_2}=\\frac{1.0\\times10^5\\times3.0}{1.0}\\ \\mathrm{Pa}=3.0\\times10^5\\ \\mathrm{Pa}$。等容升温过程：$V_3=V_2=1.0\\ \\mathrm{L}$，由查理定律 $\\frac{p_2}{T_2}=\\frac{p_3}{T_3}$，得 $p_3=p_2\\frac{T_3}{T_2}=3.0\\times10^5\\times\\frac{400}{300}\\ \\mathrm{Pa}=4.0\\times10^5\\ \\mathrm{Pa}$，B 正确。A 项只完成了等温压缩，漏掉等容升温；C 项把温度比倒置，得到 $3.0\\times10^5\\times\\frac{300}{400}\\ \\mathrm{Pa}=2.25\\times10^5\\ \\mathrm{Pa}$；D 项直接由 $\\frac{p_1}{T_1}=\\frac{p_3}{T_3}$ 计算（漏掉体积变化），得到约 $1.33\\times10^5\\ \\mathrm{Pa}$。",
+      "tags": ["理想气体", "玻意耳定律", "查理定律", "多过程问题"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-thermal-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "竖直放置的汽缸开口向上，缸内封闭一定质量的理想气体。活塞质量 $m=2.0\\ \\mathrm{kg}$、横截面积 $S=20\\ \\mathrm{cm^2}$，活塞与汽缸壁间无摩擦且不漏气，大气压强 $p_0=1.0\\times10^5\\ \\mathrm{Pa}$。开始时活塞静止，气体体积 $V_1=2.0\\times10^{-3}\\ \\mathrm{m^3}$，温度 $T_1=300\\ \\mathrm{K}$。现对气体缓慢加热，活塞缓慢上升 $h=0.10\\ \\mathrm{m}$。已知该气体的内能 $U$ 与热力学温度 $T$ 成正比，温度每升高 $1\\ \\mathrm{K}$ 内能增加 $2.0\\ \\mathrm{J}$。取 $g=10\\ \\mathrm{m/s^2}$。求：\n（1）加热后气体的温度 $T_2$；\n（2）加热过程中气体对外做的功 $W$；\n（3）加热过程中气体吸收的热量 $Q$。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n（1）活塞缓慢上升过程中，气体压强保持不变。对活塞受力分析，$pS=p_0S+mg$，得 $p=p_0+\\frac{mg}{S}=1.0\\times10^5\\ \\mathrm{Pa}+\\frac{2.0\\times10}{20\\times10^{-4}}\\ \\mathrm{Pa}=1.1\\times10^5\\ \\mathrm{Pa}$。活塞上升 $h$ 后，气体体积 $V_2=V_1+Sh=2.0\\times10^{-3}\\ \\mathrm{m^3}+20\\times10^{-4}\\times0.10\\ \\mathrm{m^3}=2.2\\times10^{-3}\\ \\mathrm{m^3}$。由盖—吕萨克定律 $\\frac{V_1}{T_1}=\\frac{V_2}{T_2}$，得 $T_2=T_1\\frac{V_2}{V_1}=300\\times\\frac{2.2\\times10^{-3}}{2.0\\times10^{-3}}\\ \\mathrm{K}=330\\ \\mathrm{K}$。\n（2）气体对外做功 $W=p\\Delta V=pSh=1.1\\times10^5\\times20\\times10^{-4}\\times0.10\\ \\mathrm{J}=22\\ \\mathrm{J}$。\n（3）气体内能变化 $\\Delta U=2.0\\times(T_2-T_1)\\ \\mathrm{J}=2.0\\times(330-300)\\ \\mathrm{J}=60\\ \\mathrm{J}$。由热力学第一定律 $\\Delta U=Q-W$（$W$ 为气体对外做的功），得 $Q=\\Delta U+W=60\\ \\mathrm{J}+22\\ \\mathrm{J}=82\\ \\mathrm{J}$。\n评分要点：①由活塞受力平衡求出气体压强 $p=1.1\\times10^5\\ \\mathrm{Pa}$，并由体积关系求出 $V_2=2.2\\times10^{-3}\\ \\mathrm{m^3}$（2 分）；②由等压过程求出 $T_2=330\\ \\mathrm{K}$（2 分）；③求出气体对外做的功 $W=22\\ \\mathrm{J}$（2 分）；④求出 $\\Delta U=60\\ \\mathrm{J}$ 并由热力学第一定律求出 $Q=82\\ \\mathrm{J}$（2 分）。本题满分 8 分。若将热力学第一定律写成 $\\Delta U=Q+W_{外}$，其中 $W_{外}=-22\\ \\mathrm{J}$，算出 $Q=82\\ \\mathrm{J}$ 同样给分。",
+      "explanation": "思路：活塞缓慢上升，气体做等压变化；先由活塞受力平衡求气体压强，再由盖—吕萨克定律求温度；气体对外做功 $W=p\\Delta V$；由内能与温度的关系求 $\\Delta U$，最后用热力学第一定律求吸热。易错点：漏掉大气压；把活塞重力产生的压强算错（横截面积未由 $\\mathrm{cm^2}$ 换算为 $\\mathrm{m^2}$）；把气体对外做功的符号弄反；把 $Q=\\Delta U+W$ 写成 $Q=\\Delta U-W$。",
+      "tags": ["理想气体", "等压过程", "热力学第一定律", "汽缸活塞模型"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-thermal-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "（多选）关于热力学定律和理想气体，下列说法正确的是（　　）",
+      "options": [
+        { "id": "A", "text": "一定质量的理想气体等压膨胀时，温度一定升高" },
+        { "id": "B", "text": "一定质量的理想气体在等温压缩过程中，外界对气体做的功等于气体放出的热量" },
+        { "id": "C", "text": "热量不能从低温物体传到高温物体" },
+        { "id": "D", "text": "物体内能增加时，温度不一定升高" }
+      ],
+      "answer": ["A", "B", "D"],
+      "reference": "",
+      "explanation": "正确答案：ABD。一定质量的理想气体等压膨胀，由盖—吕萨克定律 $\\frac{V}{T}=$ 常量可知温度升高，A 正确。理想气体等温压缩时内能不变，即 $\\Delta U=0$；外界对气体做正功，由热力学第一定律可知气体对外放热，且放出的热量等于外界做的功，B 正确。热量不能自发地从低温物体传到高温物体，但在外界做功的情况下可以从低温物体传到高温物体（如制冷机），C 错误。物体内能增加时温度不一定升高，例如晶体熔化时吸收热量、内能增加，但温度保持不变，D 正确。",
+      "tags": ["热力学第一定律", "热力学第二定律", "理想气体", "内能"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v1-gext-physics-thermal-05",
+      "kind": "single",
+      "difficulty": "challenge",
+      "prompt": "一定质量的理想气体从状态 A 经状态 B 到状态 C，其中 A→B 为等容过程，B→C 为等压过程。已知状态 A 的压强 $p_A=1.0\\times10^5\\ \\mathrm{Pa}$、体积 $V_A=2.0\\times10^{-3}\\ \\mathrm{m^3}$、温度 $T_A=300\\ \\mathrm{K}$、内能 $U_A=300\\ \\mathrm{J}$；状态 B 的压强 $p_B=2.0\\times10^5\\ \\mathrm{Pa}$；状态 C 的体积 $V_C=3.0\\times10^{-3}\\ \\mathrm{m^3}$。该气体内能 $U$ 与热力学温度 $T$ 成正比。则从状态 A 经状态 B 到状态 C 的过程中，气体吸收的热量为（　　）",
+      "options": [
+        { "id": "A", "text": "$200\\ \\mathrm{J}$" },
+        { "id": "B", "text": "$500\\ \\mathrm{J}$" },
+        { "id": "C", "text": "$800\\ \\mathrm{J}$" },
+        { "id": "D", "text": "$600\\ \\mathrm{J}$" }
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。A→B 为等容过程，$V_B=V_A$，由 $\\frac{p_A}{T_A}=\\frac{p_B}{T_B}$ 得 $T_B=T_A\\frac{p_B}{p_A}=300\\times2=600\\ \\mathrm{K}$。B→C 为等压过程，$p_C=p_B$，由 $\\frac{V_B}{T_B}=\\frac{V_C}{T_C}$ 得 $T_C=T_B\\frac{V_C}{V_B}=600\\times\\frac{3.0}{2.0}\\ \\mathrm{K}=900\\ \\mathrm{K}$。由内能与热力学温度成正比，且 $U_A=300\\ \\mathrm{J}$ 对应 $T_A=300\\ \\mathrm{K}$，得 $U_B=600\\ \\mathrm{J}$、$U_C=900\\ \\mathrm{J}$。A→B 过程体积不变，气体不做功，$W_{AB}=0$，$\\Delta U_{AB}=600\\ \\mathrm{J}-300\\ \\mathrm{J}=300\\ \\mathrm{J}$，故 $Q_{AB}=\\Delta U_{AB}+W_{AB}=300\\ \\mathrm{J}$。B→C 过程气体对外做功 $W_{BC}=p_B(V_C-V_B)=2.0\\times10^5\\times(3.0-2.0)\\times10^{-3}\\ \\mathrm{J}=200\\ \\mathrm{J}$，内能增加 $\\Delta U_{BC}=900\\ \\mathrm{J}-600\\ \\mathrm{J}=300\\ \\mathrm{J}$，故 $Q_{BC}=\\Delta U_{BC}+W_{BC}=300\\ \\mathrm{J}+200\\ \\mathrm{J}=500\\ \\mathrm{J}$。整个过程中 $Q=Q_{AB}+Q_{BC}=300\\ \\mathrm{J}+500\\ \\mathrm{J}=800\\ \\mathrm{J}$，C 正确。A 项算的是整个过程中气体对外做的总功 $200\\ \\mathrm{J}$；B 项只算了 B→C 过程吸收的热量 $500\\ \\mathrm{J}$；D 项算的是整个过程中气体内能的增加量 $600\\ \\mathrm{J}$。",
+      "tags": ["理想气体状态方程", "热力学第一定律", "多过程问题", "内能"],
+      "source": "原创"
+    }
+  ]
+}

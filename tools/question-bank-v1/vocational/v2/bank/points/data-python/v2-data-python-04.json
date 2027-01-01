@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "v2",
+  "stageId": "vocational",
+  "directionId": "data",
+  "directionTitle": "大数据技术",
+  "courseId": "data-python",
+  "courseTitle": "Python数据分析",
+  "pointId": "v2-data-python-04",
+  "topic": "Pandas分组聚合与透视",
+  "chapterNo": 4,
+  "generatedAt": "2027-01-01",
+  "questions": [
+    {
+      "id": "qb-v2-data-python-04-01",
+      "kind": "single",
+      "difficulty": "basic",
+      "prompt": "在 Pandas 中，要按 `city` 列把销售数据分组并计算每组的销售额均值，下列写法正确的是（　）。",
+      "options": [
+        {"id": "A", "text": "`df.groupby('amount')['city'].mean()`"},
+        {"id": "B", "text": "`df.groupby('city')['amount'].sum()`"},
+        {"id": "C", "text": "`df.groupby('city')['amount'].count()`"},
+        {"id": "D", "text": "`df.groupby('city')['amount'].mean()`"}
+      ],
+      "answer": ["D"],
+      "reference": "",
+      "explanation": "正确答案：D。`groupby('city')` 按城市分组，`['amount']` 选出要聚合的销售额列，`.mean()` 计算每组的均值，写法完整正确。A 把分组键和聚合列弄反了，按金额分组去求城市的均值没有业务意义且通常无法计算；B 虽然按城市分组正确，但 `sum()` 求的是合计而不是均值；C 的 `count()` 统计的是每组非空记录数，也不是均值。",
+      "tags": ["Pandas", "groupby", "均值"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-python-04-02",
+      "kind": "single",
+      "difficulty": "standard",
+      "prompt": "执行下列 Pandas 代码后，`result.index.tolist()` 与 `result.loc['南京', 'avg']` 的值依次是（　）。\n`df = pd.DataFrame({'city': ['南京', '南京', '苏州', '苏州', '苏州', '无锡'], 'amount': [120, 80, 90, 60, 150, 70]})`\n`result = df.groupby('city')['amount'].agg(total='sum', avg='mean').sort_values('total', ascending=False)`",
+      "options": [
+        {"id": "A", "text": "`['苏州', '南京', '无锡']` 和 `70.0`"},
+        {"id": "B", "text": "`['南京', '苏州', '无锡']` 和 `120.0`"},
+        {"id": "C", "text": "`['苏州', '南京', '无锡']` 和 `100.0`"},
+        {"id": "D", "text": "`['无锡', '南京', '苏州']` 和 `100.0`"}
+      ],
+      "answer": ["C"],
+      "reference": "",
+      "explanation": "正确答案：C。分组后各城市合计与均值分别为：苏州 90 + 60 + 150 = 300、均值 100；南京 120 + 80 = 200、均值 100；无锡 70、均值 70。按 `total` 降序排序后索引依次为 `['苏州', '南京', '无锡']`，南京的 `avg` 为 `(120 + 80) ÷ 2 = 100.0`。A 的均值 70 是无锡的均值；B 没有按合计降序排序，且 120 是南京的第一条记录而不是均值；D 的索引顺序相当于按合计升序排列。",
+      "tags": ["Pandas", "groupby", "agg", "排序"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-python-04-03",
+      "kind": "short",
+      "difficulty": "standard",
+      "prompt": "某连锁门店 3 月的销售流水如下（单位：万元）：\n`df = pd.DataFrame({'city': ['南京', '南京', '苏州', '苏州', '苏州', '无锡'], 'category': ['水果', '蔬菜', '水果', '水果', '蔬菜', '水果'], 'amount': [12, 8, 9, 6, 15, 7]})`\n请回答：\n(1) 要按城市汇总销售额，写出 `groupby` 表达式，并给出各城市合计。\n(2) 要同时得到各城市的总销售额和订单笔数，应使用什么聚合方法？分别用什么聚合函数？\n(3) 要得到“城市为行、品类为列、值为销售额合计”的交叉表，应使用哪个函数？请写出南京、苏州、无锡在水果和蔬菜上的合计结果。\n(4) `groupby` 与 `pivot_table` 在结果形态和适用场景上主要有什么区别？",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 表达式为 `df.groupby('city')['amount'].sum()`。各城市合计为：南京 12 + 8 = 20 万元，苏州 9 + 6 + 15 = 30 万元，无锡 7 万元。\n(2) 使用 `agg()` 一次指定多个聚合函数，例如 `df.groupby('city')['amount'].agg(total='sum', orders='count')`：`sum` 求总销售额，`count` 统计每组非空金额的笔数（本题金额均非空，等价于订单行数；若要统计包括空值在内的行数，可用 `size`）。结果为南京 2 笔、苏州 3 笔、无锡 1 笔。\n(3) 使用 `pivot_table()`，例如 `df.pivot_table(index='city', columns='category', values='amount', aggfunc='sum', fill_value=0)`。结果为：南京水果 12、蔬菜 8；苏州水果 9 + 6 = 15、蔬菜 15；无锡水果 7，蔬菜没有记录，按 `fill_value=0` 记为 0（若不填充则为缺失）。\n(4) `groupby` 侧重按一个或多个键对明细分组并汇总，结果通常每个分组一行，适合计算各类指标；`pivot_table` 侧重把两个分类维度分别放到行和列，重组成二维交叉表，便于从两个方向对比，内部同样做聚合（默认求均值），并可用 `aggfunc` 指定聚合函数、用 `fill_value` 处理缺失组合、用 `margins` 增加合计行列。`pivot_table` 也可以看作一种更强调行列布局的聚合工具，两者可按展示需求选用。\n评分要点：第(1)问表达式正确得 1 分、三个城市合计正确得 1 分，共 2 分；第(2)问答出 `agg` 与 `sum`、`count` 得 1 分，结果正确得 1 分，共 2 分；第(3)问答出 `pivot_table` 得 1 分，交叉结果正确得 1 分，共 2 分；第(4)问答出分组汇总与二维交叉表的区别、适用场景得 2 分。意思相近即可。",
+      "explanation": "本题考查 Pandas 的 `groupby` 聚合与 `pivot_table` 透视。按城市汇总用 `groupby('city')['amount'].sum()`；同时计算多个指标用 `agg()`；二维交叉汇总用 `pivot_table()` 并指定 `index`、`columns`、`values` 与 `aggfunc`。本题各城市数据为：南京 20（水果 12、蔬菜 8）、苏州 30（水果 15、蔬菜 15）、无锡 7（水果 7、无蔬菜记录）。常见错误是把 `count` 与 `size` 混用、忘记无锡没有蔬菜记录会产生缺失，以及把 `pivot_table` 与只做行列重排、不做聚合的透视操作混为一谈。",
+      "tags": ["Pandas", "groupby", "agg", "pivot_table", "透视"],
+      "source": "原创"
+    },
+    {
+      "id": "qb-v2-data-python-04-04",
+      "kind": "multi",
+      "difficulty": "standard",
+      "prompt": "关于 Pandas 的分组聚合与透视，下列说法正确的有（多选）（　）。",
+      "options": [
+        {"id": "A", "text": "`df.groupby('city')['amount'].mean()` 的结果一定还是一个与 `df` 行数相同的 Series"},
+        {"id": "B", "text": "`agg()` 可以一次传入多个聚合函数，同时计算合计、均值、计数等指标"},
+        {"id": "C", "text": "`pivot_table()` 可以通过 `aggfunc` 指定聚合函数，默认对数值列求均值"},
+        {"id": "D", "text": "`df.groupby(['city', 'category'])['amount'].sum()` 会按城市和品类的组合分别汇总"}
+      ],
+      "answer": ["B", "C", "D"],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。`agg()` 支持一次传入多个聚合函数或“名称—函数”映射，可同时得到合计、均值、计数等结果，B 正确；`pivot_table()` 默认用均值对数值列聚合，可通过 `aggfunc` 改为求和、计数等，C 正确；按多个列分组时会按这些列取值的组合分别汇总，D 正确。A 错误：按城市分组求均值后，每个城市只对应一行结果，结果长度等于分组数而不是原表行数，通常会变短。",
+      "tags": ["Pandas", "agg", "pivot_table", "多列分组"],
+      "source": "原创"
+    }
+  ]
+}

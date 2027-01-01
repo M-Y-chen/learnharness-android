@@ -1,0 +1,2063 @@
+{
+  "schemaVersion": 1,
+  "paperVersion": "jobs-mock-1.0",
+  "paperId": "mock-acct-assistant-b",
+  "title": "会计助理岗位笔试模拟卷（B卷）",
+  "jobId": "job-acct-assistant",
+  "jobTitle": "会计助理",
+  "familyId": "fam-finance",
+  "familyTitle": "财经与税务",
+  "directionId": "acct",
+  "variant": "B",
+  "generatedAt": "2027-01-01",
+  "durationMinutes": 90,
+  "totalScore": 100,
+  "questionCount": 40,
+  "instructions": "本卷共 40 题，满分 100 分，建议限时 90 分钟。第一部分为通用职业能力单选；第二至四部分为岗位专业能力题，专业单选由岗位专项题与关联课程题组成，多选与简答覆盖岗位专项和关联课程。请先浏览全卷、合理分配时间；多项选择题错选、漏选均不得分；简答题按要点分点作答。",
+  "sections": [
+    {
+      "id": "general",
+      "title": "一、通用职业能力（单项选择）",
+      "kind": "single",
+      "count": 8,
+      "score": 2,
+      "totalScore": 16
+    },
+    {
+      "id": "pro-single",
+      "title": "二、岗位专业单项选择",
+      "kind": "single",
+      "count": 18,
+      "score": 2,
+      "totalScore": 36
+    },
+    {
+      "id": "pro-multi",
+      "title": "三、岗位专业多项选择",
+      "kind": "multi",
+      "count": 8,
+      "score": 3,
+      "totalScore": 24
+    },
+    {
+      "id": "pro-short",
+      "title": "四、岗位专业简答/案例",
+      "kind": "short",
+      "count": 6,
+      "score": 4,
+      "totalScore": 24
+    }
+  ],
+  "questions": [
+    {
+      "no": 1,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-03-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一辆汽车以 60 千米/时的速度匀速行驶 2.5 小时，行驶的路程为（　）千米。",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。路程 = 速度 × 时间 = 60 × 2.5 = 150（千米）。A 项 120 相当于只算了 2 小时的路程；C 项 180 相当于按 3 小时计算；D 项 240 相当于按 4 小时计算，均与题意不符。",
+      "tags": [
+        "行程问题",
+        "路程",
+        "速度"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 2,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-03-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-03",
+      "topic": "行程、工程与利润问题",
+      "prompt": "一项工程，甲队单独做需要 12 天完成，乙队单独做需要 24 天完成。两队合作完成这项工程需要（　）天。",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。把工程总量看作单位 1，甲队每天完成 1/12，乙队每天完成 1/24，两队合作每天完成 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8，所以合作需要 1 ÷ 1/8 = 8（天）。B、C 两项与计算结果不符；D 项 18 是把甲、乙单独完成时间直接取平均（(12 + 24) ÷ 2 = 18）得到的，合作效率应相加，而不是把时间取平均。",
+      "tags": [
+        "工程问题",
+        "合作效率",
+        "单位 1"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 3
+    },
+    {
+      "no": 3,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-04-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司四个季度营业收入合计为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "3800"
+        },
+        {
+          "id": "B",
+          "text": "3900"
+        },
+        {
+          "id": "C",
+          "text": "3950"
+        },
+        {
+          "id": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。四个季度营业收入合计 = 800 + 950 + 1000 + 1250 = 4000（万元）。A 项 3800 少加了 200；B 项 3900 少加了 100；C 项 3950 少加了 50，均与表中数据不符。",
+      "tags": [
+        "统计表",
+        "求和",
+        "数据读取"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 4,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-04-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-04",
+      "topic": "统计表与数据材料阅读",
+      "prompt": "根据下表回答问题。\n\n| 季度 | 营业收入（万元） | 营业成本（万元） | 净利润（万元） |\n|---|---:|---:|---:|\n| 第一季度 | 800 | 560 | 96 |\n| 第二季度 | 950 | 665 | 114 |\n| 第三季度 | 1000 | 720 | 112 |\n| 第四季度 | 1250 | 900 | 140 |\n\n2026 年该公司营业成本合计约占营业收入合计的（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "68.5%"
+        },
+        {
+          "id": "B",
+          "text": "69.8%"
+        },
+        {
+          "id": "C",
+          "text": "71.1%"
+        },
+        {
+          "id": "D",
+          "text": "73.6%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。营业成本合计 = 560 + 665 + 720 + 900 = 2845（万元），营业收入合计 = 4000（万元），所求比重 = 2845 ÷ 4000 × 100% = 71.125% ≈ 71.1%。A、B、D 三项均与计算结果不符；注意不能只取某一个季度的成本占收入比重（如第四季度 900 ÷ 1250 = 72%）来代表全年。",
+      "tags": [
+        "统计表",
+        "比重",
+        "合计"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 4
+    },
+    {
+      "no": 5,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-05-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某公司 2026 年营业收入为 4800 万元，2025 年为 4000 万元，则 2026 年营业收入同比增长率为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "16.7%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "120%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。增长率 =（本期量 − 基期量）÷ 基期量 × 100% =（4800 − 4000）÷ 4000 × 100% = 800 ÷ 4000 × 100% = 20%。B 项 16.7% 是把基期和本期颠倒后的错误结果（800 ÷ 4800 ≈ 16.7%）；C 项 25% 是把增长量与基期混淆后的误算；D 项 120% 是本期量占基期量的比例（4800 ÷ 4000），不是增长率。",
+      "tags": [
+        "增长率",
+        "基期量",
+        "同比"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 6,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-05-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-05",
+      "topic": "增长率、比重与平均数",
+      "prompt": "某企业 2026 年营业收入为 6000 万元，同比增长 20%；2026 年净利润为 720 万元，同比增长 8%。则 2025 年该企业的净利润率（净利润 ÷ 营业收入）约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "13.0%"
+        },
+        {
+          "id": "C",
+          "text": "13.6%"
+        },
+        {
+          "id": "D",
+          "text": "13.3%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。2025 年营业收入 = 6000 ÷ (1 + 20%) = 5000（万元）；2025 年净利润 = 720 ÷ (1 + 8%) = 666.67（万元）；2025 年净利润率 = 666.67 ÷ 5000 × 100% ≈ 13.3%。A 项 12.0% 是 2026 年的净利润率（720 ÷ 6000），不是 2025 年；B、C 两项均与计算结果不符。",
+      "tags": [
+        "基期量",
+        "净利润率",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 5
+    },
+    {
+      "no": 7,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "basic",
+      "questionId": "qb-v2-career-quant-06-01",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年上半年该公司营业收入同比增速最高的月份是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 月"
+        },
+        {
+          "id": "B",
+          "text": "3 月"
+        },
+        {
+          "id": "C",
+          "text": "4 月"
+        },
+        {
+          "id": "D",
+          "text": "6 月"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。直接比较“同比增速”一列，4 月为 25%，在六个月中最高。6 月营业收入最高（560 万元），但同比增速为 12%，低于 4 月和 3 月；A 项 1 月为 5%，B 项 3 月为 15%，均不是最高。注意“营业收入最高”与“增速最高”不是同一概念。",
+      "tags": [
+        "资料分析",
+        "同比增速",
+        "统计表"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 8,
+      "sectionId": "general",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-career-quant-06-02",
+      "sourceBank": "v2",
+      "origin": "general",
+      "pointId": "v2-career-quant-06",
+      "topic": "资料分析综合与陷阱识别",
+      "prompt": "根据下表回答问题。\n\n| 月份 | 营业收入（万元） | 同比增速 |\n|---|---:|---:|\n| 1 月 | 420 | 5% |\n| 2 月 | 360 | −10% |\n| 3 月 | 460 | 15% |\n| 4 月 | 500 | 25% |\n| 5 月 | 520 | 4% |\n| 6 月 | 560 | 12% |\n\n2026 年 6 月该公司营业收入的环比增速约为（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.0%"
+        },
+        {
+          "id": "B",
+          "text": "7.7%"
+        },
+        {
+          "id": "C",
+          "text": "4.0%"
+        },
+        {
+          "id": "D",
+          "text": "8.0%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。环比增速 =（本月量 − 上月量）÷ 上月量 × 100% =（560 − 520）÷ 520 × 100% = 40 ÷ 520 × 100% ≈ 7.7%。A 项 12.0% 是表格给出的 6 月同比增速，不是环比增速；C 项 4.0% 是 5 月的同比增速；D 项 8.0% 接近但不符合计算结果。",
+      "tags": [
+        "环比",
+        "同比",
+        "增长率"
+      ],
+      "source": "原创",
+      "courseId": "career-quant",
+      "courseTitle": "数量关系与资料分析",
+      "chapterNo": 6
+    },
+    {
+      "no": 9,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-07",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在审核采购报销单据时，发现一张购货发票的金额栏有明显涂改痕迹，且涂改处已加盖开票方印章。下列处理正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "只要涂改处有开票方印章，即可按涂改后的金额入账"
+        },
+        {
+          "id": "B",
+          "text": "不予受理该发票，退回报销人并要求开票方按规定重新开具合规发票，同时向会计主管报告"
+        },
+        {
+          "id": "C",
+          "text": "由会计助理按实际采购金额自行改写发票金额，并附情况说明入账"
+        },
+        {
+          "id": "D",
+          "text": "在发票上注明“以实际金额为准”后，与报销单一并作为入账依据"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。原始凭证金额有错误的，不得由出具单位在原件上更正，应由原开票方按规定作废或开具红字发票后重新开具，会计助理应拒绝受理并报告。A 项涂改金额的发票不能作为合规入账依据；C 项由会计助理改写金额属于变造凭证；D 项附注说明不能替代合规发票。",
+      "tags": [
+        "会计助理",
+        "原始凭证审核",
+        "发票涂改"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 10,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-08",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理根据银行付款回单入账：公司以银行存款支付上月所欠供应商货款 50 000 元（不考虑增值税等其他因素）。下列会计分录正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "借：银行存款 50 000　贷：应付账款 50 000"
+        },
+        {
+          "id": "B",
+          "text": "借：原材料 50 000　贷：银行存款 50 000"
+        },
+        {
+          "id": "C",
+          "text": "借：应付账款 50 000　贷：银行存款 50 000"
+        },
+        {
+          "id": "D",
+          "text": "借：管理费用 50 000　贷：银行存款 50 000"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。支付前欠货款，使应付账款减少、银行存款减少，应借记“应付账款”、贷记“银行存款”。A 项借贷方向相反；B 项未反映偿还债务，而是重复确认采购；D 项将偿债支出计入管理费用，均不正确。",
+      "tags": [
+        "会计助理",
+        "应付账款",
+        "会计分录"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 11,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-09",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "月末，会计助理编制的试算平衡表中借方发生额合计与贷方发生额合计不相等，差额为 1 000 元。下列处理正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "试算不平衡属于正常现象，可直接结账并编制报表"
+        },
+        {
+          "id": "B",
+          "text": "差额为整千元，说明一定是漏记了一笔 1 000 元的业务，无需逐笔检查"
+        },
+        {
+          "id": "C",
+          "text": "将 1 000 元差额记入“其他应付款”科目，使试算平衡表自动平衡"
+        },
+        {
+          "id": "D",
+          "text": "说明记账存在差错，应逐笔核对记账凭证和账簿，查找原因后按规定的错账更正方法处理，不得强行调平"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。试算不平衡说明借贷记录存在差错，应逐笔核对凭证、账簿，查明是借贷方向记反、金额错记、漏记等问题后按错账更正方法处理。A 项不平衡时不能直接结账；B 项差额为整千元也可能是单个数字错位、方向记反等，不能武断下结论；C 项把差额挂账强行调平，掩盖差错。",
+      "tags": [
+        "会计助理",
+        "试算平衡",
+        "错账查找"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 12,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-10",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在核对上月账簿时发现，一张已登记入账的记账凭证将应记入“制造费用”的 6 400 元误记为“管理费用”，应借、应贷方向和金额均无误。对该错账应采用的更正方法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "红字更正法：先用红字填制一张与原错误凭证内容相同的记账凭证冲销原记录，再用蓝字填制一张正确的记账凭证并登记入账"
+        },
+        {
+          "id": "B",
+          "text": "补充登记法：用蓝字填制一张金额为 6 400 元的记账凭证，补记少记金额后登记入账"
+        },
+        {
+          "id": "C",
+          "text": "划线更正法：在账簿中将“管理费用”划线改为“制造费用”，由会计助理签章"
+        },
+        {
+          "id": "D",
+          "text": "将原记账凭证及账页撕下作废，重新编制一张正确凭证，无需保留原凭证和说明"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。记账凭证中应借、应贷会计科目用错且已登记入账，应采用红字更正法：先用红字冲销原错误记录，再编制正确的蓝字记账凭证并登记入账。B 项补充登记法适用于科目正确、金额少记的情形，本题金额无误；C 项划线更正法适用于结账前账簿记录有误而记账凭证无误的情形，本题错误源于记账凭证；D 项撕毁凭证和账页违反会计档案管理要求。",
+      "tags": [
+        "会计助理",
+        "红字更正法",
+        "科目用错",
+        "错账更正"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 13,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-11",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理协助编制月度利润表。某企业本月主营业务收入 300 000 元，主营业务成本 210 000 元，税金及附加 6 000 元，销售费用 12 000 元，管理费用 18 000 元，无其他损益项目。该企业本月营业利润为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 000"
+        },
+        {
+          "id": "B",
+          "text": "54 000"
+        },
+        {
+          "id": "C",
+          "text": "66 000"
+        },
+        {
+          "id": "D",
+          "text": "60 000"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。营业利润 = `300 000 - 210 000 - 6 000 - 12 000 - 18 000 = 54 000` 元。A 项只减主营业务成本，未扣减税金及附加和期间费用；C 项漏扣销售费用；D 项漏扣税金及附加，均不正确。",
+      "tags": [
+        "会计助理",
+        "利润表",
+        "营业利润",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 14,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-12",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在整理记账凭证附件时，发现一张购货发票同时涉及两张记账凭证。下列做法正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "将发票原件裁成两半，分别附在两张记账凭证后面"
+        },
+        {
+          "id": "B",
+          "text": "两张记账凭证均不附发票，只在摘要中写明“发票见后”"
+        },
+        {
+          "id": "C",
+          "text": "将发票原件附在一张主要记账凭证后面，在另一张记账凭证上注明该发票的编号和所在凭证号，必要时附发票复印件"
+        },
+        {
+          "id": "D",
+          "text": "将发票原件交经办人个人保管，记账凭证后附一张白条说明"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。一张原始凭证涉及几张记账凭证的，应把原始凭证附在一张主要的记账凭证后面，在其他记账凭证上注明该原始凭证的编号和所在凭证号，必要时附复印件。A 项裁切原件会破坏凭证完整性；B 项两张都不附原件，无法核对业务真实性；D 项白条不能替代原始凭证，原件也不应由个人保管。",
+      "tags": [
+        "会计助理",
+        "记账凭证附件",
+        "原始凭证"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 15,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-03",
+      "topic": "会计科目与借贷记账法",
+      "prompt": "某企业收到客户预付的货款 20 000 元，已存入银行，但尚未向客户交付商品。不考虑增值税等其他因素，下列会计分录中正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "借：银行存款 20 000 元；贷：预收账款 20 000 元"
+        },
+        {
+          "id": "B",
+          "text": "借：银行存款 20 000 元；贷：主营业务收入 20 000 元"
+        },
+        {
+          "id": "C",
+          "text": "借：预收账款 20 000 元；贷：银行存款 20 000 元"
+        },
+        {
+          "id": "D",
+          "text": "借：应收账款 20 000 元；贷：主营业务收入 20 000 元"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。企业收到客户预付货款时，银行存款增加 20 000 元，应借记“银行存款”；但尚未交付商品，不符合收入确认条件，不能确认主营业务收入，而是形成一项负债，应贷记“预收账款”20 000 元。B 提前确认了主营业务收入，不符合收入确认条件；C 把借贷方向记反，且预收账款应因收到款项而增加（贷记），而不是减少（借记）；D 虚增了应收账款和主营业务收入，企业实际已收到款项，且商品尚未交付。",
+      "tags": [
+        "借贷记账法",
+        "会计分录",
+        "预收账款"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 16,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "某企业购入一台不需要安装的生产设备，入账价值为 100 000 元，预计使用年限为 5 年，预计净残值为 4 000 元，采用双倍余额递减法计提折旧。该设备第 2 年应计提的折旧额为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 000"
+        },
+        {
+          "id": "B",
+          "text": "20 000"
+        },
+        {
+          "id": "C",
+          "text": "19 200"
+        },
+        {
+          "id": "D",
+          "text": "40 000"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。双倍余额递减法的年折旧率为 2 ÷ 预计使用年限 × 100% = 2 ÷ 5 × 100% = 40%。第 1 年折旧额 = 100 000 × 40% = 40 000（元），第 1 年末账面净值 = 100 000 − 40 000 = 60 000（元）；第 2 年折旧额 = 60 000 × 40% = 24 000（元）。B 20 000 元是按 100 000 ÷ 5 计算的直线法折旧额（且未扣净残值）；C 19 200 元是按（100 000 − 4 000）÷ 5 计算的年限平均法年折旧额；D 40 000 元是第 1 年的折旧额，不是第 2 年。",
+      "tags": [
+        "固定资产",
+        "双倍余额递减法",
+        "折旧"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 17,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-03-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-03",
+      "topic": "消费税基础",
+      "prompt": "某酒厂销售自产白酒一批，不含增值税销售额为 100 000 元，该批白酒共 1 000 千克。按本题给定：白酒消费税比例税率为 20%，定额税率为每 500 克 0.5 元。该批白酒应纳消费税为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "21 000"
+        },
+        {
+          "id": "B",
+          "text": "20 000"
+        },
+        {
+          "id": "C",
+          "text": "20 500"
+        },
+        {
+          "id": "D",
+          "text": "22 000"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A。白酒实行从价定率和从量定额相结合的复合计征办法。从价定率部分：100 000 × 20% = 20 000（元）。从量定额部分：1 000 千克 = 1 000 000 克，相当于 1 000 000 ÷ 500 = 2 000 个 500 克，应纳税额 = 2 000 × 0.5 = 1 000（元）。应纳消费税合计 = 20 000 + 1 000 = 21 000（元）。B 20 000 元只计算了从价部分，漏计从量定额税；C 20 500 元把从量税误按 1 000 × 0.5 元计算，未将千克换算为 500 克；D 22 000 元在换算 500 克单位时重复翻倍，错算为 2 000 元从量税。",
+      "tags": [
+        "消费税",
+        "白酒",
+        "复合计征"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 3
+    },
+    {
+      "no": 18,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-04",
+      "topic": "原始凭证与记账凭证",
+      "prompt": "会计人员在审核原始凭证时，发现一张购货发票的金额有错误。下列处理方式中，正确的是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "由会计人员直接在发票上更正，并在更正处签字"
+        },
+        {
+          "id": "B",
+          "text": "退回原单位，由原单位经办人在发票上更正并加盖印章"
+        },
+        {
+          "id": "C",
+          "text": "退回原单位，由出具单位重开，不得在原始凭证上更正"
+        },
+        {
+          "id": "D",
+          "text": "由本单位负责人签字批准后，按会计人员核实的金额入账"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。原始凭证有错误的，应当由出具单位重开或者更正，更正处应当加盖出具单位印章；但原始凭证金额有错误的，应当由出具单位重开，不得在原始凭证上更正。因此金额有错误的购货发票应退回原单位重开，C 正确。A 由会计人员自行更正、B 在金额错误的发票上更正、D 未经重开即按核实金额入账，均不符合原始凭证金额错误的处理要求。",
+      "tags": [
+        "原始凭证",
+        "凭证审核"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 19,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-04",
+      "topic": "负债核算",
+      "prompt": "某企业本月应付职工工资总额为 300 000 元，其中生产工人工资 180 000 元，车间管理人员工资 40 000 元，行政管理人员工资 60 000 元，销售人员工资 20 000 元。分配本月工资费用时，应记入“制造费用”科目的金额为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "180 000"
+        },
+        {
+          "id": "B",
+          "text": "300 000"
+        },
+        {
+          "id": "C",
+          "text": "40 000"
+        },
+        {
+          "id": "D",
+          "text": "60 000"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。职工工资应按受益对象分配：生产工人工资 180 000 元计入“生产成本”；车间管理人员工资 40 000 元计入“制造费用”；行政管理人员工资 60 000 元计入“管理费用”；销售人员工资 20 000 元计入“销售费用”。因此应记入“制造费用”科目的金额为 40 000 元。A 是生产工人工资，应计入生产成本；B 是工资总额；D 是行政管理人员工资，应计入管理费用。",
+      "tags": [
+        "负债",
+        "应付职工薪酬",
+        "工资分配"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 20,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-04-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-04",
+      "topic": "企业所得税基础",
+      "prompt": "某企业年度会计利润总额为 800 万元，当年发生业务招待费 20 万元，当年销售（营业）收入为 2 000 万元。按本题给定：业务招待费按发生额的 60% 扣除，但最高不得超过当年销售（营业）收入的 5‰。假定无其他纳税调整事项，该企业年度应纳税所得额为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "800"
+        },
+        {
+          "id": "B",
+          "text": "808"
+        },
+        {
+          "id": "C",
+          "text": "810"
+        },
+        {
+          "id": "D",
+          "text": "820"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：C。业务招待费扣除限额一：20 × 60% = 12（万元）；扣除限额二：2 000 × 5‰ = 10（万元）；税法允许扣除的金额为两者中的较低者，即 10 万元。实际发生 20 万元，应调增应纳税所得额 = 20 − 10 = 10（万元）。应纳税所得额 = 会计利润总额 800 + 纳税调增 10 = 810（万元）。A 800 未作纳税调整；B 808 误按 12 万元作为扣除限额，只调增 8 万元；D 820 误将业务招待费 20 万元全额调增。",
+      "tags": [
+        "企业所得税",
+        "应纳税所得额",
+        "业务招待费",
+        "纳税调整"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 4
+    },
+    {
+      "no": 21,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-05",
+      "topic": "账簿登记与错账更正",
+      "prompt": "某企业以银行存款支付短期借款利息 1 800 元，记账凭证中借记“财务费用”、贷记“银行存款”，但金额误写为 180 元，并已登记入账。发现该错误后，正确的更正方法是（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "划线更正法，在账簿上将 180 元划去改为 1 800 元并盖章"
+        },
+        {
+          "id": "B",
+          "text": "红字更正法，用红字冲销 180 元后重新登记 1 800 元"
+        },
+        {
+          "id": "C",
+          "text": "红字更正法，用红字补记 1 620 元"
+        },
+        {
+          "id": "D",
+          "text": "补充登记法，按少记金额 1 620 元补记"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。该笔业务记账凭证的会计科目正确，只是金额少记了 1 800 − 180 = 1 620（元），且已登记入账，应采用补充登记法：按少记金额 1 620 元填制一张与原记账凭证会计科目相同的记账凭证，并据以登记入账。A 划线更正法适用于记账凭证无误、账簿记录有笔误的情况，本题错误源于记账凭证金额写错，不能直接改账簿；B 红字更正法适用于金额多记或会计科目错误，本题是金额少记；C 用红字补记不符合更正规则，红字一般用于冲销多记金额或错误记录。",
+      "tags": [
+        "错账更正",
+        "补充登记法"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 5
+    },
+    {
+      "no": 22,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-05",
+      "topic": "所有者权益与收入费用利润",
+      "prompt": "某企业本期营业收入为 600 万元，营业成本为 400 万元，税金及附加为 10 万元，销售费用为 30 万元，管理费用为 40 万元，财务费用为 10 万元，营业外收入为 20 万元，营业外支出为 5 万元，所得税费用为 30 万元。该企业本期营业利润为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "125"
+        },
+        {
+          "id": "B",
+          "text": "95"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "110"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。营业利润 = 营业收入 − 营业成本 − 税金及附加 − 销售费用 − 管理费用 − 财务费用 + 其他收益、投资收益等（本题无其他项目）= 600 − 400 − 10 − 30 − 40 − 10 = 110（万元）。营业外收入 20 万元和营业外支出 5 万元影响利润总额，不影响营业利润；所得税费用 30 万元影响净利润，不影响营业利润。A 125 万元是利润总额（110 + 20 − 5）；B 95 万元是净利润（125 − 30）；C 120 万元漏减了税金及附加 10 万元。",
+      "tags": [
+        "所有者权益",
+        "收入费用利润",
+        "营业利润"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 5
+    },
+    {
+      "no": 23,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-05-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-05",
+      "topic": "个人所得税基础",
+      "prompt": "某居民个人本年 1 月取得工资薪金收入 12 000 元，当月个人负担的专项扣除（三险一金）为 1 500 元，专项附加扣除为 1 000 元，无其他扣除项目。按本题给定：工资薪金所得预扣预缴时，减除费用为每月 5 000 元；应纳税所得额不超过 3 000 元的部分适用 3% 税率，超过 3 000 元至 12 000 元的部分适用 10% 税率、速算扣除数 210 元。该居民个人 1 月工资薪金所得应由扣缴义务人预扣预缴的个人所得税为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "450"
+        },
+        {
+          "id": "B",
+          "text": "210"
+        },
+        {
+          "id": "C",
+          "text": "490"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：D。1 月累计应纳税所得额 = 12 000 − 5 000 − 1 500 − 1 000 = 4 500（元）。4 500 元中，不超过 3 000 元的部分适用 3%，超过 3 000 元的部分适用 10%，按速算扣除数计算：应预扣预缴税额 = 4 500 × 10% − 210 = 450 − 210 = 240（元）。A 450 元只按 10% 计算、未减速算扣除数 210 元；B 210 元是速算扣除数，不是应纳税额；C 490 元未减除专项扣除 1 500 元和专项附加扣除 1 000 元（12 000 − 5 000 = 7 000，7 000 × 10% − 210 = 490）。",
+      "tags": [
+        "个人所得税",
+        "工资薪金所得",
+        "预扣预缴"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 5
+    },
+    {
+      "no": 24,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-06",
+      "topic": "期末结账与财务报表编制基础",
+      "prompt": "某企业年末有关账户余额如下（单位：万元）：库存现金 5，银行存款 95，应收账款 60，存货 80，固定资产 200，累计折旧 40，应付账款 70，短期借款 50，实收资本 200，未分配利润 80。不考虑其他因素，该企业年末资产负债表中“固定资产”项目的列报金额为（　）万元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "200"
+        },
+        {
+          "id": "B",
+          "text": "160"
+        },
+        {
+          "id": "C",
+          "text": "240"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。资产负债表中的“固定资产”项目，应根据“固定资产”科目期末余额减去“累计折旧”和“固定资产减值准备”等科目期末余额后的金额填列。本题中固定资产原值 200 万元、累计折旧 40 万元，因此列报金额 = 200 − 40 = 160（万元）。A 未扣除累计折旧；C 错误地把累计折旧加到固定资产原值上；D 的 120 万元没有依据。其余账户资料可用于核对：资产总计 5 + 95 + 60 + 80 + 160 = 400（万元），负债合计 70 + 50 = 120（万元），所有者权益合计 200 + 80 = 280（万元），120 + 280 = 400（万元），会计等式成立。",
+      "tags": [
+        "财务报表",
+        "资产负债表",
+        "固定资产"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 6
+    },
+    {
+      "no": 25,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-06",
+      "topic": "财务报告编制",
+      "prompt": "某企业年末“应收账款”科目借方余额为 200 000 元，“坏账准备——应收账款”科目贷方余额为 10 000 元；“预收账款”科目贷方余额为 30 000 元，属于预收货款，不考虑其他因素。该企业年末资产负债表中“应收账款”项目应填列的金额为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "200 000"
+        },
+        {
+          "id": "B",
+          "text": "190 000"
+        },
+        {
+          "id": "C",
+          "text": "170 000"
+        },
+        {
+          "id": "D",
+          "text": "220 000"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。资产负债表中的“应收账款”项目，应根据“应收账款”科目所属各明细科目的期末借方余额合计数，加上“预收账款”科目所属各明细科目的期末借方余额合计数，再减去相应的坏账准备后的金额填列。本题中“预收账款”科目为贷方余额 30 000 元，属于预收货款，应列示在“预收款项”项目，不能与应收账款抵销。因此“应收账款”项目金额 = 200 000 − 10 000 = 190 000（元）。A 未扣除坏账准备；C 错误地把预收账款贷方余额从应收账款中扣除；D 错误地把预收账款贷方余额加到应收账款上。",
+      "tags": [
+        "财务报告",
+        "资产负债表",
+        "应收账款",
+        "坏账准备"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 6
+    },
+    {
+      "no": 26,
+      "sectionId": "pro-single",
+      "score": 2,
+      "kind": "single",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-06-02",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-06",
+      "topic": "纳税申报与税务风险",
+      "prompt": "某企业未按规定期限缴纳税款，税务机关责令其限期缴纳，并从滞纳税款之日起按日加收滞纳金。按本题给定，滞纳金按日加收比例为万分之五。该企业滞纳税款 200 000 元，滞纳 10 天，应加收的滞纳金为（　）元。",
+      "options": [
+        {
+          "id": "A",
+          "text": "500"
+        },
+        {
+          "id": "B",
+          "text": "1 000"
+        },
+        {
+          "id": "C",
+          "text": "2 000"
+        },
+        {
+          "id": "D",
+          "text": "10 000"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B。滞纳金 = 滞纳税款 × 日加收比例 × 滞纳天数 = 200 000 × 0.05% × 10 = 200 000 × 0.0005 × 10 = 1 000（元）。A 500 元少计算了 5 天；C 2 000 元多计算了 10 天（相当于按 20 天计算）；D 10 000 元误将万分之五当作千分之五（200 000 × 0.005 × 10 = 10 000）计算。",
+      "tags": [
+        "纳税申报",
+        "税款缴纳",
+        "滞纳金"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 6
+    },
+    {
+      "no": 27,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-16",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理使用财务软件进行日常核算，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用本人账号和权限登录操作，妥善保管密码，不共用或出借账号"
+        },
+        {
+          "id": "B",
+          "text": "为方便同事代录凭证，可将管理员密码张贴在电脑旁"
+        },
+        {
+          "id": "C",
+          "text": "每月结账前无需备份数据，软件出现故障时可自动恢复全部数据"
+        },
+        {
+          "id": "D",
+          "text": "定期对账套数据进行备份，备份介质分开保管；软件升级或更换前先做好备份"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AD。A 项实名登录、妥善保管密码是财务软件操作的基本安全要求；D 项定期备份并分开保管，可在故障或误操作时恢复数据。B 项张贴管理员密码、共用账号，容易造成越权操作和数据泄露；C 项软件故障不一定能自动恢复全部数据，结账前更应做好备份，故错误。",
+      "tags": [
+        "会计助理",
+        "财务软件",
+        "数据安全"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 28,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-17",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理协助开具和保管发票，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "应客户要求，可将实际销售的原材料开具为“办公用品”，以方便客户报销"
+        },
+        {
+          "id": "B",
+          "text": "作废发票可直接丢弃，无需留存，以免占用档案空间"
+        },
+        {
+          "id": "C",
+          "text": "按实际经营业务如实开具发票，购买方信息、项目名称、金额、税额等完整准确"
+        },
+        {
+          "id": "D",
+          "text": "空白发票、发票专用章应妥善保管，作废发票按规定加盖“作废”戳记并留存"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：CD。C 项如实开具、要素完整是发票管理的基本要求；D 项空白发票与发票专用章妥善保管、作废发票留存，可防止发票流失和重复使用。A 项变更品名开票与实际业务不符，属于不实开票；B 项作废发票应按规定留存，不能随意丢弃。",
+      "tags": [
+        "会计助理",
+        "发票管理",
+        "发票保管"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 29,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-18",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "月末会计助理协助结账和编制基础报表，下列做法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "结账前核对各账户余额，检查本期经济业务是否全部入账，并按规定计提折旧、摊销和结转成本费用"
+        },
+        {
+          "id": "B",
+          "text": "结账后各损益类账户应无余额，其发生额转入“本年利润”账户"
+        },
+        {
+          "id": "C",
+          "text": "结账后发现漏记业务，可直接修改已结账月份的账簿，不作任何说明"
+        },
+        {
+          "id": "D",
+          "text": "编制报表可直接根据记账凭证逐笔抄录，无需与总账、明细账核对"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：AB。A 项结账前完成账项调整和核对，是报表数字可靠的前提；B 项期末将损益类账户发生额结转“本年利润”，结转后损益类账户无余额。C 项已结账月份账簿不能随意修改，应按错账更正或调整凭证处理并说明；D 项报表应根据核对无误的总账和明细账分析填列，不能直接抄录凭证。",
+      "tags": [
+        "会计助理",
+        "期末结账",
+        "基础报表"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 30,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-01-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "关于货币资金与应收款项的核算，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "企业现金清查中发现现金溢余，属于应支付给有关人员或单位的，应记入“其他应付款”"
+        },
+        {
+          "id": "B",
+          "text": "企业持有的不带息应收票据到期收回款项时，应借记“银行存款”，贷记“应收票据”"
+        },
+        {
+          "id": "C",
+          "text": "企业实际发生坏账损失时，应借记“信用减值损失”，贷记“应收账款”"
+        },
+        {
+          "id": "D",
+          "text": "银行存款余额调节表调节后的余额，可以直接作为调整企业银行存款日记账账面记录的依据"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、B。现金清查中发现现金溢余，属于应支付给有关人员或单位的，应记入“其他应付款”；属于无法查明原因的，计入“营业外收入”，A 正确；不带息应收票据到期收回款项时，按实际收到的金额借记“银行存款”，贷记“应收票据”，B 正确。C 错误：实际发生坏账损失时，应借记“坏账准备”、贷记“应收账款”；计提坏账准备时才是借记“信用减值损失”、贷记“坏账准备”。D 错误：银行存款余额调节表只用于核对账目，不能作为记账依据，不能直接据此调整银行存款日记账。",
+      "tags": [
+        "货币资金",
+        "应收票据",
+        "坏账准备",
+        "银行存款余额调节表"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 31,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-02",
+      "topic": "会计要素与会计等式",
+      "prompt": "关于会计要素与会计等式，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "资产 = 负债 + 所有者权益，是编制资产负债表的依据"
+        },
+        {
+          "id": "B",
+          "text": "企业发生的任何经济业务，都会引起资产总额和负债总额同时增加"
+        },
+        {
+          "id": "C",
+          "text": "企业实现收入一般会导致所有者权益增加，且与所有者投入资本无关"
+        },
+        {
+          "id": "D",
+          "text": "一项资产增加、另一项资产减少的业务，不会改变资产总额，也不会影响负债和所有者权益总额"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。资产 = 负债 + 所有者权益是会计基本等式，也是编制资产负债表的依据，A 正确；收入的定义强调其会导致所有者权益增加且与所有者投入资本无关，C 正确；资产内部一增一减的业务（如以银行存款购入原材料）只改变资产结构，资产总额、负债总额和所有者权益总额均不变，D 正确。B 错误：经济业务对会计等式的影响有多种类型，既有资产和负债同增，也有资产和所有者权益同增、资产和负债同减、资产内部一增一减、负债内部一增一减等，并非任何业务都会使资产和负债同时增加。",
+      "tags": [
+        "会计等式",
+        "会计要素",
+        "收入"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 2
+    },
+    {
+      "no": 32,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-02-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-02",
+      "topic": "增值税基础与计算",
+      "prompt": "关于增值税的进项税额抵扣与视同销售，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "增值税一般纳税人购进货物取得符合规定的增值税专用发票，其注明的进项税额一般可以抵扣"
+        },
+        {
+          "id": "B",
+          "text": "纳税人将自产货物用于集体福利或者个人消费，不属于增值税视同销售，不计算销项税额"
+        },
+        {
+          "id": "C",
+          "text": "纳税人购进货物用于简易计税方法计税项目、免征增值税项目、集体福利或者个人消费的，其进项税额不得从销项税额中抵扣"
+        },
+        {
+          "id": "D",
+          "text": "增值税一般纳税人销售货物，其当期应纳税额一般等于当期销项税额减去当期准予抵扣的进项税额"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：A、C、D。一般纳税人购进货物取得符合规定的增值税专用发票，注明的进项税额一般准予抵扣，A 正确；购进货物用于简易计税方法计税项目、免征增值税项目、集体福利或个人消费的，其进项税额不得抵扣，C 正确；一般纳税人销售货物的应纳税额，一般按当期销项税额减去当期准予抵扣的进项税额计算，D 正确。B 错误：将自产、委托加工的货物用于集体福利或个人消费，以及将自产、委托加工或购进的货物用于投资、分配、赠送等，应按规定视同销售货物计算销项税额，并非不计算销项税额。",
+      "tags": [
+        "增值税",
+        "进项税额",
+        "视同销售",
+        "不得抵扣"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 2
+    },
+    {
+      "no": 33,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-03-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-03",
+      "topic": "固定资产与无形资产",
+      "prompt": "关于固定资产与无形资产的后续计量，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "企业当月增加的固定资产，当月开始计提折旧；当月减少的固定资产，当月不再计提折旧"
+        },
+        {
+          "id": "B",
+          "text": "固定资产使用寿命、预计净残值和折旧方法一经确定，不得随意变更；确需变更的，应当作为会计估计变更处理"
+        },
+        {
+          "id": "C",
+          "text": "使用寿命有限的无形资产，其应摊销金额应当在使用寿命内系统合理摊销；使用寿命不确定的无形资产不应摊销，但应至少每年进行减值测试"
+        },
+        {
+          "id": "D",
+          "text": "企业自行研究开发无形资产发生的开发阶段支出，应当全部费用化计入当期损益"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C。固定资产使用寿命、预计净残值和折旧方法一经确定，不得随意变更；确需变更的，应当作为会计估计变更处理，B 正确；使用寿命有限的无形资产应在使用寿命内系统合理摊销，使用寿命不确定的无形资产不应摊销，但应至少每年进行减值测试，C 正确。A 错误：固定资产当月增加的，当月不计提折旧、从下月起计提；当月减少的，当月仍计提折旧、从下月起不计提。D 错误：自行研究开发无形资产的支出应区分研究阶段与开发阶段，研究阶段支出一般费用化，开发阶段支出满足资本化条件的应予资本化，不满足资本化条件的才计入当期损益，不能一律费用化。",
+      "tags": [
+        "固定资产",
+        "无形资产",
+        "折旧",
+        "摊销",
+        "研发支出"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 3
+    },
+    {
+      "no": 34,
+      "sectionId": "pro-multi",
+      "score": 3,
+      "kind": "multi",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-04-04",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-04",
+      "topic": "原始凭证与记账凭证",
+      "prompt": "关于原始凭证与记账凭证，下列说法正确的有（多选）（　）。",
+      "options": [
+        {
+          "id": "A",
+          "text": "记账凭证可以根据企业需要随意简化，不必注明所附原始凭证的张数"
+        },
+        {
+          "id": "B",
+          "text": "从外单位取得的原始凭证，应加盖填制单位的公章或者规定的专用章"
+        },
+        {
+          "id": "C",
+          "text": "原始凭证有错误的，应当由出具单位重开或者更正，更正处应当加盖出具单位印章；金额有错误的，应当由出具单位重开"
+        },
+        {
+          "id": "D",
+          "text": "除结账和更正错账可以不附原始凭证外，记账凭证必须附有原始凭证"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "reference": "",
+      "explanation": "正确答案：B、C、D。从外单位取得的原始凭证，应加盖填制单位的公章或者规定的专用章，以证明凭证来源和真实性，B 正确；原始凭证有错误的，应由出具单位重开或更正，更正处加盖出具单位印章，金额有错误的必须重开、不得更正，C 正确；除结账和更正错账可以不附原始凭证外，记账凭证必须附有原始凭证，D 正确。A 错误：记账凭证应当注明所附原始凭证的张数，以保证会计凭证之间相互核对、责任明确，不能随意简化。",
+      "tags": [
+        "原始凭证",
+        "记账凭证",
+        "凭证管理"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 35,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-22",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理协助编制某企业当月利润表，相关资料如下（单位：元）：主营业务收入 480 000，其他业务收入 20 000，主营业务成本 300 000，其他业务成本 12 000，税金及附加 8 000，销售费用 25 000，管理费用 30 000，财务费用 5 000，营业外收入 6 000，营业外支出 4 000，所得税费用 22 000（按本题给定，不考虑纳税调整）。\n要求：\n(1) 计算该企业当月营业利润、利润总额和净利润；\n(2) 说明利润表编制的基本步骤和数据来源（至少写出三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 营业利润 = 480 000 + 20 000 - 300 000 - 12 000 - 8 000 - 25 000 - 30 000 - 5 000 = 120 000（元）；利润总额 = 120 000 + 6 000 - 4 000 = 122 000（元）；净利润 = 122 000 - 22 000 = 100 000（元）。\n(2) 编制步骤与数据来源：① 根据总账和明细账的本期发生额，汇总营业收入、营业成本、税金及附加、期间费用等项目，计算营业利润；② 加营业外收入、减营业外支出，计算利润总额；③ 减所得税费用，计算净利润；④ 按利润表项目顺序填列，与总账、明细账核对，保证账表相符；⑤ 与资产负债表、附注相关数据核对，检查勾稽关系。\n评分要点：第(1)问营业利润 120 000 元得 3 分，利润总额 122 000 元得 2 分，净利润 100 000 元得 2 分，共 7 分；第(2)问每答出一点合理步骤或数据来源得 1 分，至少三点得 3 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查会计助理根据损益类账户资料编制利润表的基本能力。营业利润只包含营业收入、营业成本、税金及附加和期间费用等营业性项目；营业外收支影响利润总额，不影响营业利润；净利润再扣除所得税费用。常见错误是把营业外收入计入营业利润、漏扣其他业务成本，或在计算利润总额时重复加减营业外收支。",
+      "tags": [
+        "会计助理",
+        "利润表",
+        "营业利润",
+        "计算"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 36,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-23",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "会计助理在整理凭证时，业务部门送来一张金额为 20 000 元的“咨询服务费”发票，要求计入管理费用，以冲减当月利润；业务人员称该项服务实际未发生，是“领导口头同意”的，并催促会计助理尽快入账。\n要求：\n(1) 指出会计助理若照办可能带来的风险（至少三点）；\n(2) 说明会计助理的正确处理做法；\n(3) 说明应如何与业务人员及负责人沟通，并提出加强费用报销管理的建议（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险：虚假列支费用会虚增成本费用、少计利润和税款，企业面临补税、滞纳金、罚款等税务风险；会计助理参与虚假入账，违反会计法规和职业道德，可能承担相应责任；凭证与实际业务不符，影响报表真实性，误导管理层决策；一旦被查处，影响企业信用和会计人员职业记录。\n(2) 正确做法：拒绝将无真实业务背景的发票入账；要求业务部门提供合同、服务成果、验收单等真实资料，说明业务情况；向财务负责人或单位负责人报告，不能仅凭口头同意办理；如负责人坚持违规处理，应坚持原则、保存相关证据，必要时按法律法规和内部举报渠道反映，不得伪造、变造凭证。\n(3) 沟通与建议：向业务人员说明虚假费用列支的法律后果和公司制度，争取理解，避免简单冲突；请财务负责人介入协调；建议完善费用报销审批制度，明确经办人、部门负责人、财务审核和审批人责任；加强发票查验、合同和成果验收等真实性审核；定期开展费用分析和内部检查，建立问题报告与责任追究机制。\n评分要点：第(1)问每答出一点合理风险得 1 分，至少三点得 3 分；第(2)问拒绝入账得 1 分，要求补充真实业务资料或说明情况得 1 分，向财务负责人报告得 1 分，坚持原则、不伪造变造凭证并留存证据得 1 分，共 4 分；第(3)问每答出一点合理沟通或管理建议得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查会计助理面对不实费用入账要求时的职业判断、合规底线和沟通能力。核心是“无真实业务不入账、口头同意不能替代审批、发现问题要报告”，既不能参与虚假账务，也要通过补充资料、完善制度和沟通协调解决问题。常见错误是碍于领导或业务压力照办，或简单拒绝而不说明理由、不报告。",
+      "tags": [
+        "会计助理",
+        "合规",
+        "不实发票",
+        "沟通"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 37,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-job-acct-assistant-24",
+      "sourceBank": "jobs",
+      "origin": "job-specific",
+      "pointId": "job-acct-assistant",
+      "topic": "岗位专项",
+      "prompt": "某公司会计助理在月末工作中经常出现以下情况：记账凭证所附原始凭证不齐；摘要填写过于简单，无法看出业务内容；明细科目混用；平时不处理，月末集中补录；凭证装订和归档滞后，查找困难；银行对账单和发票勾选确认也常拖到最后一刻。\n要求：\n(1) 分析上述做法可能造成的后果（至少三点）；\n(2) 提出改进记账、审核和档案管理工作的措施（至少四点）；\n(3) 说明会计助理在改进中应如何与会计主管、业务部门协作（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：\n(1) 后果：原始凭证不齐，入账依据不足，难以证明业务真实性和合规性，审计、税务检查时存在风险；摘要不清、明细科目混用，导致账务信息失真，查询、分析和报表编制困难；月末集中补录，容易漏记、错记、重复记账，影响结账和报表及时性；装订归档滞后，凭证和资料易丢失、损坏，影响会计档案完整性和可追溯性；对账、勾选确认拖延，可能造成未达账项长期挂账、进项抵扣或申报差错。\n(2) 改进措施：建立原始凭证交接和审核清单，凭证不齐不予受理；规范摘要和明细科目使用，制定常用业务摘要模板和科目对照表；日常业务及时处理，实行日清周结，月末前预留复核时间；实行制单、审核、复核分离，凭证审核后再登记账簿；凭证按月装订、编号、归档，编制档案目录并专人保管；定期核对银行对账单和发票勾选确认情况，建立月末结账检查表。\n(3) 协作：主动向会计主管报告问题，按主管安排落实整改和复核；加强业务部门沟通，明确报销单据和附件要求，提供填单指引和培训；与出纳、仓库、采购等岗位建立单据交接和定期核对机制；对拖延或不合规事项及时提醒并报告，形成闭环。\n评分要点：第(1)问每答出一点合理后果得 1 分，至少三点得 3 分；第(2)问每答出一点合理改进措施得 1 分，至少四点得 4 分；第(3)问每答出一点合理协作方式得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查会计助理对日常账务工作问题的分析和改进能力。材料反映的是凭证附件、摘要与明细科目、业务处理时效、档案归档以及月结对账等多环节问题，改进需从制度、流程、复核和协作同时入手。常见错误是只提出“认真负责”“加强学习”等空泛措施，未针对具体问题给出可操作的清单、模板、时限和复核责任人。",
+      "tags": [
+        "会计助理",
+        "工作改进",
+        "会计档案",
+        "协作"
+      ],
+      "source": "原创",
+      "jobId": "job-acct-assistant"
+    },
+    {
+      "no": 38,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-finance-01-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-finance-01",
+      "topic": "货币资金与应收款项",
+      "prompt": "某企业 2026 年 6 月 30 日银行存款日记账余额为 256 000 元，银行对账单余额为 254 000 元。经逐笔核对，发现以下未达账项：(1) 企业已收、银行未收：企业收到客户转账支票 12 000 元，已登记银行存款日记账，银行尚未入账；(2) 企业已付、银行未付：企业开出转账支票 8 000 元，已登记银行存款日记账，持票人尚未到银行办理转账；(3) 银行已收、企业未收：银行代收货款 6 000 元，已记入银行对账单，企业尚未收到收款通知；(4) 银行已付、企业未付：银行代付水电费 4 000 元，已记入银行对账单，企业尚未收到付款通知。要求：(1) 计算调节后的银行存款余额，并列出银行存款余额调节表的计算过程；(2) 说明调节后余额相等的含义，以及企业能否直接依据该调节表调整银行存款日记账；(3) 若调节后双方余额仍不相等，可能的原因有哪些（列出两种），企业应如何处理。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) 企业银行存款日记账调节后余额 = 256 000 + 6 000 − 4 000 = 258 000（元）；银行对账单调节后余额 = 254 000 + 12 000 − 8 000 = 258 000（元）。双方调节后余额相等，均为 258 000 元。(2) 调节后余额相等，说明企业银行存款日记账与银行对账单的记录基本一致，未达账项是造成双方账面余额不一致的主要原因，企业银行存款实有数一般为调节后的余额 258 000 元。银行存款余额调节表只用于核对账目，不能作为记账依据；企业不能直接根据调节表调整银行存款日记账，对于未达账项，应待有关结算凭证到达后，再按正常程序进行账务处理。(3) 调节后余额仍不相等，可能的原因有：企业或银行一方或双方存在记账错误，如金额记错、借贷方向记反、漏记或重记；存在尚未查明的未达账项；银行对账单或企业日记账有涂改、计算错误；企业将不属于本企业账户的收支记入该账户等。企业应逐笔核对账簿记录与银行对账单，查明原因后分别处理：属于记账错误的，按规定更正；属于未达账项的，待凭证到达后入账。评分要点：第(1)问企业调节后余额 258 000 元并列出计算过程得 2 分，银行调节后余额 258 000 元并列出计算过程得 2 分，共 4 分；第(2)问答出双方记账基本一致、未达账项是主要原因得 1 分，答出调节表不能作为记账依据、待凭证到达后再入账得 2 分，共 3 分；第(3)问答出两种可能原因得 2 分（每种 1 分），答出应逐笔核对查明原因并正确处理得 1 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查银行存款余额调节表的编制。未达账项包括企业已收银行未收、企业已付银行未付、银行已收企业未收、银行已付企业未付四种。编制调节表时，在企业日记账余额一方，加上银行已收企业未收、减去银行已付企业未付；在银行对账单余额一方，加上企业已收银行未收、减去企业已付银行未付。调节后余额相等，只能说明双方记账基本一致；调节表不是记账凭证，不能据此调整日记账，未达账项应待凭证到达后入账。若调节后仍不相等，应进一步核对是否存在记账错误或未查明的未达账项。",
+      "tags": [
+        "银行存款",
+        "未达账项",
+        "银行存款余额调节表"
+      ],
+      "source": "原创",
+      "courseId": "acct-finance",
+      "courseTitle": "财务会计",
+      "chapterNo": 1
+    },
+    {
+      "no": 39,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-basic-04-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-basic-04",
+      "topic": "原始凭证与记账凭证",
+      "prompt": "某企业财务部门收到以下原始凭证：① 一张购货发票，购买方名称填写为其他公司；② 一张办公用品发票，小写金额为 500 元，大写金额为 5 000 元；③ 一张从个人处取得的小额收据，未写明收款人姓名和款项用途；④ 银行转来的付款回单，显示企业已支付本月电话费 800 元。要求：(1) 判断上述凭证哪些可以作为该企业报销、入账的依据，哪些不能，并说明理由；(2) 列出原始凭证审核的主要内容（至少三项）；(3) 说明记账凭证与原始凭证的关系以及记账凭证附原始凭证的要求。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) ①②③不能作为报销、入账依据，④可以作为报销、入账依据。理由：①原始凭证的购买方名称不是本企业，不能证明本企业发生了该项经济业务，应退回；②原始凭证的金额大写与小写不一致，属于金额有错误，应由出具单位重开，不得在原件上更正；③从个人处取得的原始凭证应写明收款人姓名、款项用途等内容，该凭证内容不完整，应退回补填或补办手续；④银行付款回单是证明企业已支付款项的原始凭证，内容完整、来源合法，可以作为入账依据。(2) 原始凭证审核的主要内容包括：真实性审核，审核经济业务是否真实发生；合法性、合规性审核，审核业务内容是否符合法律法规和内部制度；完整性审核，审核凭证的各项要素是否填写齐全、手续是否完备；正确性审核，审核金额计算、大小写是否一致、数字是否正确；时效性审核，审核凭证是否在规定的期限内取得和报销。答出其中三项即可。(3) 原始凭证是记账凭证的编制依据，记账凭证应当根据审核无误的原始凭证填制，用以确定会计分录、明确经济责任；除结账和更正错账可以不附原始凭证外，记账凭证必须附有原始凭证，并注明所附原始凭证的张数。原始凭证数量较多时，可以按规定单独装订保管，并在记账凭证上注明。评分要点：第(1)问每张凭证判断及理由正确各得 1 分，共 4 分；第(2)问答出三项审核内容得 3 分（每项 1 分）；第(3)问答出记账凭证以审核无误的原始凭证为依据得 1 分，答出除结账和更正错账外必须附原始凭证并注明张数得 2 分，共 3 分。合计 10 分，意思相近即可。",
+      "explanation": "本题考查原始凭证的审核、记账凭证与原始凭证的关系。原始凭证审核重点看真实性、合法性、完整性、正确性和时效性：抬头不是本企业的凭证不能证明本企业业务；金额大小写不一致属于金额错误，应由出具单位重开；内容不完整的凭证应退回补填。记账凭证必须依据审核无误的原始凭证编制，除结账和更正错账外应附原始凭证并注明张数，以保证会计记录有据可查。",
+      "tags": [
+        "原始凭证",
+        "凭证审核",
+        "记账凭证"
+      ],
+      "source": "原创",
+      "courseId": "acct-basic",
+      "courseTitle": "基础会计",
+      "chapterNo": 4
+    },
+    {
+      "no": 40,
+      "sectionId": "pro-short",
+      "score": 4,
+      "kind": "short",
+      "difficulty": "standard",
+      "questionId": "qb-v2-acct-tax-06-03",
+      "sourceBank": "v2",
+      "origin": "mapped-course",
+      "pointId": "v2-acct-tax-06",
+      "topic": "纳税申报与税务风险",
+      "prompt": "某企业财务人员在办理纳税申报和日常税务管理时出现以下情况：① 本月经营亏损，财务人员认为没有应纳税款，因此不办理纳税申报；② 因资金紧张，企业决定将本月应缴税款推迟到下月，与下月税款一并缴纳；③ 企业发现以前月份少缴税款 20 000 元，主动向税务机关报告并补缴税款及滞纳金；④ 企业将一笔销售收入记入“其他应付款”，未计入当期收入，也未申报纳税。要求：(1) 逐项判断上述做法是否正确，并说明理由；(2) 说明企业逾期缴纳税款可能产生的后果（至少两点）；(3) 说明企业防范税务风险的主要措施（至少三点）。",
+      "options": [],
+      "answer": [],
+      "reference": "参考答案：(1) ① 错误。纳税人无论当期是否盈利、是否有应纳税款，都应当按照规定的期限办理纳税申报；经营亏损也应按期申报。② 错误。企业不得自行决定延期缴纳税款；确有特殊困难不能按期缴纳税款的，应按规定报经税务机关批准后，方可延期缴纳，未经批准逾期缴纳的，应加收滞纳金。③ 正确。发现以前月份少缴税款，应主动向税务机关报告，补缴税款并按规定缴纳滞纳金；主动纠正有助于降低税务风险，但是否给予行政处罚由税务机关依法认定。④ 错误。将销售收入隐匿在“其他应付款”中，不确认收入、不申报纳税，属于逃避缴纳税款的行为，应补缴税款、滞纳金，并可能面临罚款；情节严重的，依法追究刑事责任。(2) 逾期缴纳税款可能产生的后果：从滞纳税款之日起按日加收滞纳金；税务机关责令限期缴纳，逾期仍未缴纳的，可依法采取强制执行措施；可能被处以罚款；影响企业纳税信用评价，进而影响发票领用、融资等经营活动；情节严重的，可能承担刑事责任。答出两点即可。(3) 防范税务风险的主要措施：建立健全财务和税务内部控制制度，规范会计核算；准确、完整、及时地确认收入、成本和费用，依法取得和开具发票；按期办理纳税申报和税款缴纳，不隐匿收入、不虚开发票；加强发票、合同、银行流水等涉税资料的留存管理；定期开展税务自查，发现少缴税款及时补缴；关注税收政策变化，必要时咨询专业税务机构或人员。答出三点即可。评分要点：第(1)问每项判断及理由正确得 1.5 分，共 6 分（只判断正确未说明理由的每项得 0.5 分）；第(2)问答出两点后果得 2 分（每点 1 分）；第(3)问答出三点措施得 2 分（答出三点及以上得 2 分，两点得 1 分）。合计 10 分，意思相近即可。",
+      "explanation": "本题考查纳税申报义务、逾期缴税后果和税务风险防范。依法按期、如实办理纳税申报是纳税人的基本义务，即使当期亏损没有应纳税款，也应按期申报；延期缴纳税款必须符合条件并报经税务机关批准，不能自行推迟。发现少缴税款应主动补缴并承担滞纳金，这有助于降低风险。隐匿收入、不申报纳税属于严重税务违法行为，可能面临补税、滞纳金、罚款乃至刑事责任。企业应通过健全内控、规范核算、合规开票、按期申报、留存资料和定期自查等措施防范税务风险。",
+      "tags": [
+        "纳税申报",
+        "税务风险",
+        "滞纳金",
+        "合规经营"
+      ],
+      "source": "原创",
+      "courseId": "acct-tax",
+      "courseTitle": "纳税实务",
+      "chapterNo": 6
+    }
+  ],
+  "answerKey": [
+    {
+      "no": 1,
+      "questionId": "qb-v2-career-quant-03-01",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 2,
+      "questionId": "qb-v2-career-quant-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 3,
+      "questionId": "qb-v2-career-quant-04-01",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 4,
+      "questionId": "qb-v2-career-quant-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 5,
+      "questionId": "qb-v2-career-quant-05-01",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 6,
+      "questionId": "qb-v2-career-quant-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 7,
+      "questionId": "qb-v2-career-quant-06-01",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 8,
+      "questionId": "qb-v2-career-quant-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 9,
+      "questionId": "qb-job-acct-assistant-07",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 10,
+      "questionId": "qb-job-acct-assistant-08",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 11,
+      "questionId": "qb-job-acct-assistant-09",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 12,
+      "questionId": "qb-job-acct-assistant-10",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 13,
+      "questionId": "qb-job-acct-assistant-11",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 14,
+      "questionId": "qb-job-acct-assistant-12",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 15,
+      "questionId": "qb-v2-acct-basic-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 16,
+      "questionId": "qb-v2-acct-finance-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 17,
+      "questionId": "qb-v2-acct-tax-03-02",
+      "kind": "single",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "no": 18,
+      "questionId": "qb-v2-acct-basic-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 19,
+      "questionId": "qb-v2-acct-finance-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 20,
+      "questionId": "qb-v2-acct-tax-04-02",
+      "kind": "single",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "no": 21,
+      "questionId": "qb-v2-acct-basic-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 22,
+      "questionId": "qb-v2-acct-finance-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 23,
+      "questionId": "qb-v2-acct-tax-05-02",
+      "kind": "single",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "no": 24,
+      "questionId": "qb-v2-acct-basic-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 25,
+      "questionId": "qb-v2-acct-finance-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 26,
+      "questionId": "qb-v2-acct-tax-06-02",
+      "kind": "single",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "no": 27,
+      "questionId": "qb-job-acct-assistant-16",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "no": 28,
+      "questionId": "qb-job-acct-assistant-17",
+      "kind": "multi",
+      "answer": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 29,
+      "questionId": "qb-job-acct-assistant-18",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 30,
+      "questionId": "qb-v2-acct-finance-01-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "no": 31,
+      "questionId": "qb-v2-acct-basic-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 32,
+      "questionId": "qb-v2-acct-tax-02-04",
+      "kind": "multi",
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 33,
+      "questionId": "qb-v2-acct-finance-03-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "no": 34,
+      "questionId": "qb-v2-acct-basic-04-04",
+      "kind": "multi",
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "no": 35,
+      "questionId": "qb-job-acct-assistant-22",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 营业利润 = 480 000 + 20 000 - 300 000 - 12 000 - 8 000 - 25 000 - 30 000 - 5 000 = 120 000（元）；利润总额 = 120 000 + 6 000 - 4 000 = 122 000（元）；净利润 = 122 000 - 22 000 = 100 000（元）。\n(2) 编制步骤与数据来源：① 根据总账和明细账的本期发生额，汇总营业收入、营业成本、税金及附加、期间费用等项目，计算营业利润；② 加营业外收入、减营业外支出，计算利润总额；③ 减所得税费用，计算净利润；④ 按利润表项目顺序填列，与总账、明细账核对，保证账表相符；⑤ 与资产负债表、附注相关数据核对，检查勾稽关系。\n评分要点：第(1)问营业利润 120 000 元得 3 分，利润总额 122 000 元得 2 分，净利润 100 000 元得 2 分，共 7 分；第(2)问每答出一点合理步骤或数据来源得 1 分，至少三点得 3 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 36,
+      "questionId": "qb-job-acct-assistant-23",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 风险：虚假列支费用会虚增成本费用、少计利润和税款，企业面临补税、滞纳金、罚款等税务风险；会计助理参与虚假入账，违反会计法规和职业道德，可能承担相应责任；凭证与实际业务不符，影响报表真实性，误导管理层决策；一旦被查处，影响企业信用和会计人员职业记录。\n(2) 正确做法：拒绝将无真实业务背景的发票入账；要求业务部门提供合同、服务成果、验收单等真实资料，说明业务情况；向财务负责人或单位负责人报告，不能仅凭口头同意办理；如负责人坚持违规处理，应坚持原则、保存相关证据，必要时按法律法规和内部举报渠道反映，不得伪造、变造凭证。\n(3) 沟通与建议：向业务人员说明虚假费用列支的法律后果和公司制度，争取理解，避免简单冲突；请财务负责人介入协调；建议完善费用报销审批制度，明确经办人、部门负责人、财务审核和审批人责任；加强发票查验、合同和成果验收等真实性审核；定期开展费用分析和内部检查，建立问题报告与责任追究机制。\n评分要点：第(1)问每答出一点合理风险得 1 分，至少三点得 3 分；第(2)问拒绝入账得 1 分，要求补充真实业务资料或说明情况得 1 分，向财务负责人报告得 1 分，坚持原则、不伪造变造凭证并留存证据得 1 分，共 4 分；第(3)问每答出一点合理沟通或管理建议得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 37,
+      "questionId": "qb-job-acct-assistant-24",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：\n(1) 后果：原始凭证不齐，入账依据不足，难以证明业务真实性和合规性，审计、税务检查时存在风险；摘要不清、明细科目混用，导致账务信息失真，查询、分析和报表编制困难；月末集中补录，容易漏记、错记、重复记账，影响结账和报表及时性；装订归档滞后，凭证和资料易丢失、损坏，影响会计档案完整性和可追溯性；对账、勾选确认拖延，可能造成未达账项长期挂账、进项抵扣或申报差错。\n(2) 改进措施：建立原始凭证交接和审核清单，凭证不齐不予受理；规范摘要和明细科目使用，制定常用业务摘要模板和科目对照表；日常业务及时处理，实行日清周结，月末前预留复核时间；实行制单、审核、复核分离，凭证审核后再登记账簿；凭证按月装订、编号、归档，编制档案目录并专人保管；定期核对银行对账单和发票勾选确认情况，建立月末结账检查表。\n(3) 协作：主动向会计主管报告问题，按主管安排落实整改和复核；加强业务部门沟通，明确报销单据和附件要求，提供填单指引和培训；与出纳、仓库、采购等岗位建立单据交接和定期核对机制；对拖延或不合规事项及时提醒并报告，形成闭环。\n评分要点：第(1)问每答出一点合理后果得 1 分，至少三点得 3 分；第(2)问每答出一点合理改进措施得 1 分，至少四点得 4 分；第(3)问每答出一点合理协作方式得 1 分，至少三点得 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 38,
+      "questionId": "qb-v2-acct-finance-01-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) 企业银行存款日记账调节后余额 = 256 000 + 6 000 − 4 000 = 258 000（元）；银行对账单调节后余额 = 254 000 + 12 000 − 8 000 = 258 000（元）。双方调节后余额相等，均为 258 000 元。(2) 调节后余额相等，说明企业银行存款日记账与银行对账单的记录基本一致，未达账项是造成双方账面余额不一致的主要原因，企业银行存款实有数一般为调节后的余额 258 000 元。银行存款余额调节表只用于核对账目，不能作为记账依据；企业不能直接根据调节表调整银行存款日记账，对于未达账项，应待有关结算凭证到达后，再按正常程序进行账务处理。(3) 调节后余额仍不相等，可能的原因有：企业或银行一方或双方存在记账错误，如金额记错、借贷方向记反、漏记或重记；存在尚未查明的未达账项；银行对账单或企业日记账有涂改、计算错误；企业将不属于本企业账户的收支记入该账户等。企业应逐笔核对账簿记录与银行对账单，查明原因后分别处理：属于记账错误的，按规定更正；属于未达账项的，待凭证到达后入账。评分要点：第(1)问企业调节后余额 258 000 元并列出计算过程得 2 分，银行调节后余额 258 000 元并列出计算过程得 2 分，共 4 分；第(2)问答出双方记账基本一致、未达账项是主要原因得 1 分，答出调节表不能作为记账依据、待凭证到达后再入账得 2 分，共 3 分；第(3)问答出两种可能原因得 2 分（每种 1 分），答出应逐笔核对查明原因并正确处理得 1 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 39,
+      "questionId": "qb-v2-acct-basic-04-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) ①②③不能作为报销、入账依据，④可以作为报销、入账依据。理由：①原始凭证的购买方名称不是本企业，不能证明本企业发生了该项经济业务，应退回；②原始凭证的金额大写与小写不一致，属于金额有错误，应由出具单位重开，不得在原件上更正；③从个人处取得的原始凭证应写明收款人姓名、款项用途等内容，该凭证内容不完整，应退回补填或补办手续；④银行付款回单是证明企业已支付款项的原始凭证，内容完整、来源合法，可以作为入账依据。(2) 原始凭证审核的主要内容包括：真实性审核，审核经济业务是否真实发生；合法性、合规性审核，审核业务内容是否符合法律法规和内部制度；完整性审核，审核凭证的各项要素是否填写齐全、手续是否完备；正确性审核，审核金额计算、大小写是否一致、数字是否正确；时效性审核，审核凭证是否在规定的期限内取得和报销。答出其中三项即可。(3) 原始凭证是记账凭证的编制依据，记账凭证应当根据审核无误的原始凭证填制，用以确定会计分录、明确经济责任；除结账和更正错账可以不附原始凭证外，记账凭证必须附有原始凭证，并注明所附原始凭证的张数。原始凭证数量较多时，可以按规定单独装订保管，并在记账凭证上注明。评分要点：第(1)问每张凭证判断及理由正确各得 1 分，共 4 分；第(2)问答出三项审核内容得 3 分（每项 1 分）；第(3)问答出记账凭证以审核无误的原始凭证为依据得 1 分，答出除结账和更正错账外必须附原始凭证并注明张数得 2 分，共 3 分。合计 10 分，意思相近即可。"
+    },
+    {
+      "no": 40,
+      "questionId": "qb-v2-acct-tax-06-03",
+      "kind": "short",
+      "answer": [],
+      "reference": "参考答案：(1) ① 错误。纳税人无论当期是否盈利、是否有应纳税款，都应当按照规定的期限办理纳税申报；经营亏损也应按期申报。② 错误。企业不得自行决定延期缴纳税款；确有特殊困难不能按期缴纳税款的，应按规定报经税务机关批准后，方可延期缴纳，未经批准逾期缴纳的，应加收滞纳金。③ 正确。发现以前月份少缴税款，应主动向税务机关报告，补缴税款并按规定缴纳滞纳金；主动纠正有助于降低税务风险，但是否给予行政处罚由税务机关依法认定。④ 错误。将销售收入隐匿在“其他应付款”中，不确认收入、不申报纳税，属于逃避缴纳税款的行为，应补缴税款、滞纳金，并可能面临罚款；情节严重的，依法追究刑事责任。(2) 逾期缴纳税款可能产生的后果：从滞纳税款之日起按日加收滞纳金；税务机关责令限期缴纳，逾期仍未缴纳的，可依法采取强制执行措施；可能被处以罚款；影响企业纳税信用评价，进而影响发票领用、融资等经营活动；情节严重的，可能承担刑事责任。答出两点即可。(3) 防范税务风险的主要措施：建立健全财务和税务内部控制制度，规范会计核算；准确、完整、及时地确认收入、成本和费用，依法取得和开具发票；按期办理纳税申报和税款缴纳，不隐匿收入、不虚开发票；加强发票、合同、银行流水等涉税资料的留存管理；定期开展税务自查，发现少缴税款及时补缴；关注税收政策变化，必要时咨询专业税务机构或人员。答出三点即可。评分要点：第(1)问每项判断及理由正确得 1.5 分，共 6 分（只判断正确未说明理由的每项得 0.5 分）；第(2)问答出两点后果得 2 分（每点 1 分）；第(3)问答出三点措施得 2 分（答出三点及以上得 2 分，两点得 1 分）。合计 10 分，意思相近即可。"
+    }
+  ]
+}
