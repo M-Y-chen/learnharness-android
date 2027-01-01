@@ -74,7 +74,7 @@ lines.push(`- 细点结构：每点含 id、title、年级、领域、难度、�
 lines.push("- **不新增静态题**：本层不含题目、选项、答案、长篇讲解；需要现成题目时按 `anchorId` 取 `extension/bank/points/<anchorId>.json` 的 5 道精题。");
 lines.push(`- 结构校验结果：${validationLine}（详见 [VALIDATION.md](VALIDATION.md)）`);
 lines.push(`- 独立验证：**${verified}/${plan.categories.length} 个分类验证通过**${missingVer ? `，缺失 ${missingVer}` : ""}${nonPassVer ? `，未通过 ${nonPassVer}` : ""}；记录见 [verification/](verification/)，覆盖审计见 [VERIFICATION-AUDIT.md](VERIFICATION-AUDIT.md)`);
-lines.push("- 现有 134 个锚点的 **670 道精题**与 v1 的 35 点 / 105 题保持未改；仅按现行教材同步了 1 个语文锚点的 `scope` 表述及其生成物（题目未改）；未修改 App/数据库/`_shared/`");
+lines.push("- 现有 134 个锚点的 **670 道精题**与 v1 的 35 点 / 105 题保持未改；持续补充按 `EXPANSION-GUIDE.md` §3 的受限例外只追加锚点 `scope` 的最小说明（不改编题目、锚点 ID/标题/keyPoints/avoid），逐轮记录见 `EXPANSION-LOG.md` 与 `EXPANSION-SCOPE-SYNC.md`；未修改 App/数据库/`_shared/`");
 lines.push("");
 lines.push("## 2. 分类、题量与验证");
 lines.push("");
@@ -153,7 +153,7 @@ lines.push("## 7. 成果声明");
 lines.push("");
 lines.push("- 写作与独立验证由多个独立子代理并行完成；验证者与所验证分类的写手不重合，15 份验证记录完整保存在 `reports/verification/`。");
 lines.push("- 本层只做重点卡，不含题库；所有表述均为原创归纳，不复制教材、教辅或网络原文；不含图片、音频、外部链接、商业品牌与真实个人隐私。");
-lines.push("- 未修改现有 `extension/` 的题库题目（仍 670 题）与 v1 的 8 个工作区、`_shared/`、App 代码与数据库；仅同步更新了 `jext-chinese-literary-culture` 的 `scope`（2024 修订版名著范围 + 旧版 2 部拓展）并重生成对应索引/文档。");
+lines.push("- 未修改现有 `extension/` 的题库题目（仍 670 题）与 v1 的 8 个工作区、`_shared/`、App 代码与数据库；锚点 `scope` 仅在持续补充的受限例外下追加并重生成索引/文档（含既有 `jext-chinese-literary-culture` 的范围同步；本轮逐条见 `EXPANSION-SCOPE-SYNC.md`），题目未改。");
 lines.push("");
 fs.writeFileSync(path.join(outlineDir, "reports", "SUMMARY.md"), lines.join("\n"), "utf8");
 console.log(`已写入 reports/SUMMARY.md（${outline.categoryCount} 类 / ${outline.anchorCount} 锚点 / ${flat.count} 细点 / 验证 ${verified}/${plan.categories.length}）`);

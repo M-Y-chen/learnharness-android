@@ -1,0 +1,1167 @@
+{
+  "groupId": "H2",
+  "label": "材料与化学",
+  "edges": [
+    {
+      "from": "materials-science-01",
+      "to": "materials-science-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "晶体结合与晶体学基础是学习典型金属晶体结构的前提。"
+    },
+    {
+      "from": "materials-science-02",
+      "to": "materials-science-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "晶体几何与密度计算以典型晶体结构、晶胞原子数与原子半径关系为基础。"
+    },
+    {
+      "from": "materials-science-02",
+      "to": "materials-science-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "固溶体与中间相的形成和分类建立在晶体结构及组元性质之上。"
+    },
+    {
+      "from": "materials-science-02",
+      "to": "materials-science-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "点缺陷是晶体结构中的局部偏离，需先掌握晶体结构与间隙位置。"
+    },
+    {
+      "from": "materials-science-02",
+      "to": "materials-science-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "位错类型与柏氏矢量需借助晶体结构、滑移系来理解。"
+    },
+    {
+      "from": "materials-science-05",
+      "to": "materials-science-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "点缺陷与位错同属晶体缺陷，先建立缺陷分类与点缺陷概念再学线缺陷。"
+    },
+    {
+      "from": "materials-science-06",
+      "to": "materials-science-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "小角度晶界可由位错模型描述，面缺陷学习以位错概念为基础。"
+    },
+    {
+      "from": "materials-science-02",
+      "to": "materials-science-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "晶界、孪晶界与层错等面缺陷的判断依赖晶体结构与堆垛知识。"
+    },
+    {
+      "from": "materials-science-05",
+      "to": "materials-science-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "空位是置换/自扩散的主要机制，点缺陷概念是固体扩散的基础。"
+    },
+    {
+      "from": "materials-science-06",
+      "to": "materials-science-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "位错管道扩散与短路扩散涉及位错结构，位错知识有助于理解扩散路径。"
+    },
+    {
+      "from": "materials-science-07",
+      "to": "materials-science-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "晶界、表面和层错是短路扩散通道，面缺陷知识支撑扩散机制分析。"
+    },
+    {
+      "from": "materials-science-06",
+      "to": "materials-science-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "滑移与孪生由位错运动与缺陷协调完成，位错理论是塑性变形的基础。"
+    },
+    {
+      "from": "materials-science-07",
+      "to": "materials-science-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "多晶体塑性变形受晶界约束，晶界与界面知识是理解 Hall-Petch 效应的前提。"
+    },
+    {
+      "from": "materials-science-09",
+      "to": "materials-science-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "冷变形金属的储存能与缺陷组态是回复、再结晶的驱动力来源。"
+    },
+    {
+      "from": "materials-science-07",
+      "to": "materials-science-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "再结晶形核与晶粒长大依赖晶界迁移，需先掌握晶界结构与晶界能。"
+    },
+    {
+      "from": "materials-science-04",
+      "to": "materials-science-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二元相图中的固溶体、中间相和相平衡以固溶体与中间相知识为基础。"
+    },
+    {
+      "from": "materials-science-11",
+      "to": "materials-science-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "铁碳相图是二元相图的具体实例，杠杆定律和相区分析方法是其基础。"
+    },
+    {
+      "from": "materials-science-11",
+      "to": "materials-science-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "合金凝固组织与相变路径需依据二元相图判断相区与成分过冷。"
+    },
+    {
+      "from": "materials-science-11",
+      "to": "materials-science-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "三元相图在二元相图基础上扩展到三组元，杠杆/直线法则与相区分析一脉相承。"
+    },
+    {
+      "from": "materials-science-08",
+      "to": "materials-science-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "固态相变多为扩散控制过程，扩散机制与动力学是理解相变的前提。"
+    },
+    {
+      "from": "materials-science-12",
+      "to": "materials-science-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "铁碳合金中的珠光体、贝氏体、马氏体相变均以 Fe-C 相图和奥氏体化为基础。"
+    },
+    {
+      "from": "materials-science-04",
+      "to": "materials-science-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "过饱和固溶体脱溶、调幅分解与时效强化直接建立在固溶体与中间相知识上。"
+    },
+    {
+      "from": "materials-science-11",
+      "to": "materials-science-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "相图给出平衡相与转变温度，是分析非平衡固态相变产物的参照。"
+    },
+    {
+      "from": "materials-science-13",
+      "to": "materials-science-15",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "凝固与固态相变均涉及形核—长大与组织演化，可对照理解液—固与固—固相变。"
+    },
+    {
+      "from": "materials-mechanical-properties-01",
+      "to": "materials-mechanical-properties-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "力学性能测试共性（试样、加载、应力/应变测量）是弹性模量测定的基础。"
+    },
+    {
+      "from": "materials-mechanical-properties-02",
+      "to": "materials-mechanical-properties-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "弹性变形之后进入塑性屈服，弹性模量与弹性行为是理解屈服的前提。"
+    },
+    {
+      "from": "materials-mechanical-properties-02",
+      "to": "materials-mechanical-properties-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "拉伸性能指标中的弹性模量与弹性阶段需先掌握弹性变形。"
+    },
+    {
+      "from": "materials-mechanical-properties-03",
+      "to": "materials-mechanical-properties-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "屈服、加工硬化与真应力—真应变是拉伸性能指标的核心内容。"
+    },
+    {
+      "from": "materials-mechanical-properties-04",
+      "to": "materials-mechanical-properties-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "压缩/扭转/弯曲性能常与单向拉伸对比，拉伸性能指标是基础。"
+    },
+    {
+      "from": "materials-mechanical-properties-04",
+      "to": "materials-mechanical-properties-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "硬度与强度经验关系、硬度检验需以拉伸强度/塑性指标为参照。"
+    },
+    {
+      "from": "materials-mechanical-properties-04",
+      "to": "materials-mechanical-properties-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "冲击韧性评价需先掌握强度、塑性与拉伸试验方法。"
+    },
+    {
+      "from": "materials-mechanical-properties-04",
+      "to": "materials-mechanical-properties-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "断裂韧性判据与 K_IC 计算需要应力、强度与裂纹尺寸等基本概念。"
+    },
+    {
+      "from": "materials-mechanical-properties-04",
+      "to": "materials-mechanical-properties-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "疲劳强度与抗拉强度、应力幅相关，拉伸性能是疲劳学习的基础。"
+    },
+    {
+      "from": "materials-mechanical-properties-08",
+      "to": "materials-mechanical-properties-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "疲劳裂纹扩展用 ΔK 与断裂韧性描述，断裂力学是疲劳裂纹扩展分析的前提。"
+    },
+    {
+      "from": "materials-mechanical-properties-03",
+      "to": "materials-mechanical-properties-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "蠕变是时间相关的塑性变形，塑性变形机制与加工硬化是理解蠕变的基础。"
+    },
+    {
+      "from": "materials-mechanical-properties-08",
+      "to": "materials-mechanical-properties-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "应力腐蚀开裂与氢致开裂涉及裂纹扩展/应力强度因子，需断裂力学基础。"
+    },
+    {
+      "from": "materials-mechanical-properties-09",
+      "to": "materials-mechanical-properties-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "腐蚀疲劳是腐蚀介质与循环应力协同作用，需先掌握疲劳行为。"
+    },
+    {
+      "from": "materials-mechanical-properties-06",
+      "to": "materials-mechanical-properties-12",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "硬度是耐磨性的重要指标，硬度试验与磨损机制联系紧密。"
+    },
+    {
+      "from": "materials-mechanical-properties-03",
+      "to": "materials-mechanical-properties-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "加工硬化、位错强化等强化机制以塑性变形与屈服行为为基础。"
+    },
+    {
+      "from": "materials-mechanical-properties-08",
+      "to": "materials-mechanical-properties-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "强韧化设计需兼顾断裂韧性，断裂力学是理解韧化机制的前提。"
+    },
+    {
+      "from": "materials-mechanical-properties-07",
+      "to": "materials-mechanical-properties-08",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "冲击吸收功/韧脆转变与 K_IC 断裂韧性是两类不同韧性指标，常被混淆。"
+    },
+    {
+      "from": "materials-mechanical-properties-13",
+      "to": "materials-mechanical-properties-14",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "固溶/细晶/第二相/复合强化与韧化机制用于解释陶瓷、高分子与复合材料的力学性能。"
+    },
+    {
+      "from": "materials-physical-chemistry-01",
+      "to": "materials-physical-chemistry-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "第一定律与焓/热容概念是热化学和 Hess 定律计算的基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-01",
+      "to": "materials-physical-chemistry-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "热力学第一定律建立能量守恒，卡诺循环与第二定律在此基础上讨论能量退化。"
+    },
+    {
+      "from": "materials-physical-chemistry-01",
+      "to": "materials-physical-chemistry-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Gibbs/Helmholtz 自由能由内能、焓与熵组合定义，需先掌握第一定律的状态函数。"
+    },
+    {
+      "from": "materials-physical-chemistry-02",
+      "to": "materials-physical-chemistry-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Hess 定律与反应焓是计算反应 ΔG° 和判断自发性的基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-03",
+      "to": "materials-physical-chemistry-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "熵与熵增原理是推导自由能判据和自发性判据的前提。"
+    },
+    {
+      "from": "materials-physical-chemistry-04",
+      "to": "materials-physical-chemistry-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "化学势由 Gibbs 自由能对组分偏导定义，多组分热力学以自由能为基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-04",
+      "to": "materials-physical-chemistry-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "ΔG° 与平衡常数的关系是化学平衡热力学的核心，需先掌握自由能判据。"
+    },
+    {
+      "from": "materials-physical-chemistry-05",
+      "to": "materials-physical-chemistry-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "化学势与活度用于处理真实体系的化学平衡。"
+    },
+    {
+      "from": "materials-physical-chemistry-05",
+      "to": "materials-physical-chemistry-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "相平衡条件由化学势相等推导，相律与相图以化学势/相平衡为基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-07",
+      "to": "materials-physical-chemistry-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "单组分相图与相律是分析二组分相图相区和自由度变化的基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-09",
+      "to": "materials-physical-chemistry-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "速率方程与级数概念是讨论温度影响、Arrhenius 公式的前提。"
+    },
+    {
+      "from": "materials-physical-chemistry-09",
+      "to": "materials-physical-chemistry-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "复杂反应/近似处理建立在简单级数反应动力学与速率方程之上。"
+    },
+    {
+      "from": "materials-physical-chemistry-10",
+      "to": "materials-physical-chemistry-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Arrhenius 活化能与温度效应是理解催化、复杂反应表观活化能的基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-12",
+      "to": "materials-physical-chemistry-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电解质溶液、离子迁移与电导是理解电极过程、可逆电池的前提。"
+    },
+    {
+      "from": "materials-physical-chemistry-14",
+      "to": "materials-physical-chemistry-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "表面张力、吸附与表面活性剂是理解胶体分散系统稳定性和界面现象的基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-04",
+      "to": "materials-physical-chemistry-13",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "ΔG=−nFE 将 Gibbs 自由能判据应用于可逆电池电动势与电化学平衡。"
+    },
+    {
+      "from": "materials-physical-chemistry-06",
+      "to": "materials-physical-chemistry-09",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "化学平衡（热力学）与反应速率（动力学）分别回答反应方向/限度与快慢，常被混淆。"
+    },
+    {
+      "from": "materials-organic-chemistry-01",
+      "to": "materials-organic-chemistry-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "杂化轨道、电子效应与立体化学描述分子三维结构，是有机结构基础。"
+    },
+    {
+      "from": "materials-organic-chemistry-02",
+      "to": "materials-organic-chemistry-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "烷烃构象与环烷烃立体化学依赖手性/构象概念。"
+    },
+    {
+      "from": "materials-organic-chemistry-03",
+      "to": "materials-organic-chemistry-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "烷烃是烯烃/炔烃的母体，饱和烃结构与反应是学习不饱和烃的基础。"
+    },
+    {
+      "from": "materials-organic-chemistry-04",
+      "to": "materials-organic-chemistry-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "共轭二烯与芳香烃的离域 π 体系和不饱和键反应建立在烯烃/炔烃亲电加成之上。"
+    },
+    {
+      "from": "materials-organic-chemistry-04",
+      "to": "materials-organic-chemistry-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "卤代烃可由烯烃加成制备，亲核取代/消除与烯烃亲电加成形成对照。"
+    },
+    {
+      "from": "materials-organic-chemistry-06",
+      "to": "materials-organic-chemistry-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "醇、醚可由卤代烃经亲核取代制备，卤代烃反应是含氧衍生物学习的基础。"
+    },
+    {
+      "from": "materials-organic-chemistry-07",
+      "to": "materials-organic-chemistry-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "醇的氧化/脱氢生成醛酮，醇羟基化学是羰基化合物学习的前置。"
+    },
+    {
+      "from": "materials-organic-chemistry-08",
+      "to": "materials-organic-chemistry-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "醛酮氧化是羧酸的重要来源，羰基化学是羧酸及其衍生物学习的基础。"
+    },
+    {
+      "from": "materials-organic-chemistry-09",
+      "to": "materials-organic-chemistry-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "羧酸衍生物（酰胺/腈）与含氮化合物制备相关，羧酸化学是含氮化合物学习的基础之一。"
+    },
+    {
+      "from": "materials-organic-chemistry-05",
+      "to": "materials-organic-chemistry-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "杂环化合物的芳香性、亲电取代与芳香烃一脉相承。"
+    },
+    {
+      "from": "materials-organic-chemistry-08",
+      "to": "materials-organic-chemistry-12",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "单糖是含羰基与多羟基的化合物，糖类结构/反应以醛酮化学为基础。"
+    },
+    {
+      "from": "materials-organic-chemistry-09",
+      "to": "materials-organic-chemistry-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "氨基酸含羧基，肽键形成与羧酸衍生物（酰胺）化学相关。"
+    },
+    {
+      "from": "materials-organic-chemistry-10",
+      "to": "materials-organic-chemistry-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "氨基酸含氨基，胺的碱性与反应是理解氨基酸/蛋白质的基础。"
+    },
+    {
+      "from": "materials-organic-chemistry-08",
+      "to": "materials-organic-chemistry-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "羰基化合物是 IR/NMR/MS 解析的典型对象，醛酮化学支撑波谱解析。"
+    },
+    {
+      "from": "materials-organic-chemistry-09",
+      "to": "materials-organic-chemistry-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "羧酸及其衍生物的特征官能团是波谱解析的重要对象。"
+    },
+    {
+      "from": "materials-organic-chemistry-14",
+      "to": "materials-organic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "波谱结构推断是合成路线设计与产物确证的必要工具。"
+    },
+    {
+      "from": "materials-organic-chemistry-05",
+      "to": "materials-organic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "芳香亲电取代与 Diels-Alder 是构建芳环/环状骨架的重要合成反应。"
+    },
+    {
+      "from": "materials-organic-chemistry-06",
+      "to": "materials-organic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "SN/E 与格氏反应是官能团转化和 C—C 键构建的基础工具。"
+    },
+    {
+      "from": "materials-organic-chemistry-08",
+      "to": "materials-organic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "羟醛缩合、羰基加成与还原是合成设计中的核心 C—C 键构建反应。"
+    },
+    {
+      "from": "materials-organic-chemistry-09",
+      "to": "materials-organic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "β-二羰基化合物与 Claisen 缩合是合成设计的重要方法。"
+    },
+    {
+      "from": "materials-organic-chemistry-08",
+      "to": "materials-organic-chemistry-09",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "醛酮（亲核加成）与羧酸衍生物（亲核酰基取代）同属羰基化学但反应类型不同，易混。"
+    },
+    {
+      "from": "materials-organic-chemistry-10",
+      "to": "materials-organic-chemistry-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "吡啶/吡咯等含氮杂环的酸碱性可与胺类对比，含氮化合物是杂环化学的衔接基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-02",
+      "to": "materials-inorganic-chemistry-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Gibbs 自由能与反应商是化学平衡常数和平衡移动的基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-05",
+      "to": "materials-inorganic-chemistry-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "原子结构与杂化/成键理论是理解化学键与分子结构的前提。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-06",
+      "to": "materials-inorganic-chemistry-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "离子键与离子晶体结构建立在化学键理论和离子极化基础上。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-06",
+      "to": "materials-inorganic-chemistry-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "配位键、杂化轨道与分子构型是配位化合物结构理论的基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-03",
+      "to": "materials-inorganic-chemistry-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "酸碱解离平衡是化学平衡在质子转移体系中的具体应用。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-03",
+      "to": "materials-inorganic-chemistry-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "沉淀溶解平衡是化学平衡在难溶电解质体系中的应用。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-09",
+      "to": "materials-inorganic-chemistry-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "酸度影响沉淀溶解度，酸碱平衡是沉淀平衡分析的基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-03",
+      "to": "materials-inorganic-chemistry-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "氧化还原反应的方向与限度需用化学平衡/电极电势判断。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-05",
+      "to": "materials-inorganic-chemistry-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "碱金属/碱土金属的性质递变需用原子结构与周期律解释。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-05",
+      "to": "materials-inorganic-chemistry-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "硼族/碳族/氮族元素性质需以原子结构、周期律与键合特征为基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-05",
+      "to": "materials-inorganic-chemistry-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "氧族/卤素氧化性递变与周期律密切相关。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-05",
+      "to": "materials-inorganic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "过渡金属的电子构型、氧化态与性质需以原子结构和周期律为基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-08",
+      "to": "materials-inorganic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "过渡金属配合物与配位平衡是过渡元素化学的重要组成部分。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-11",
+      "to": "materials-inorganic-chemistry-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "过渡金属多变价与氧化还原性质需用氧化还原/电极电势分析。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-11",
+      "to": "materials-inorganic-chemistry-14",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "氧化还原与电极电势用于解释卤素、氧族元素氧化性/还原性的递变和歧化。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-03",
+      "to": "materials-inorganic-chemistry-04",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "化学平衡研究反应方向与限度，反应速率研究快慢，二者常被混淆。"
+    },
+    {
+      "from": "materials-analytical-chemistry-01",
+      "to": "materials-analytical-chemistry-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "误差、有效数字与数据处理是滴定分析计算和结果评价的基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-02",
+      "to": "materials-analytical-chemistry-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "滴定分析概论、标准溶液与化学计量计算是酸碱滴定的基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-02",
+      "to": "materials-analytical-chemistry-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "配位滴定计算与滴定方式以滴定分析概论为基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-02",
+      "to": "materials-analytical-chemistry-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "氧化还原滴定曲线、返滴定和计算以滴定分析概论为基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-02",
+      "to": "materials-analytical-chemistry-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "沉淀滴定与重量分析计算需先掌握滴定分析概论与标准溶液。"
+    },
+    {
+      "from": "materials-analytical-chemistry-02",
+      "to": "materials-analytical-chemistry-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电位滴定是滴定分析的一种终点指示方式，需滴定分析基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-02",
+      "to": "materials-analytical-chemistry-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "库仑滴定以滴定分析和 Faraday 定律为基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-09",
+      "to": "materials-analytical-chemistry-10",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "UV-Vis 为分子吸收光谱，AAS 为原子吸收光谱，吸收物种与仪器配置不同，易混。"
+    },
+    {
+      "from": "materials-analytical-chemistry-09",
+      "to": "materials-analytical-chemistry-12",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "UV-Vis 测吸收、荧光测发射，激发/发射过程和定量关系不同，适合对比。"
+    },
+    {
+      "from": "materials-analytical-chemistry-09",
+      "to": "materials-analytical-chemistry-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "UV-Vis 与 IR 均为分子吸收光谱，分别对应电子跃迁与振动跃迁，可对照理解。"
+    },
+    {
+      "from": "materials-analytical-chemistry-13",
+      "to": "materials-analytical-chemistry-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "色谱保留、塔板理论与分离度是气相色谱条件优化的基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-13",
+      "to": "materials-analytical-chemistry-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "色谱基本理论是高效液相色谱方法开发的共同基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-14",
+      "to": "materials-analytical-chemistry-15",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "气相色谱与高效液相色谱在流动相、固定相、检测器与适用样品上差异明显，适合对比。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-06",
+      "to": "materials-organic-chemistry-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "杂化轨道、分子结构与极性是理解有机共价键和电子效应的基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-09",
+      "to": "materials-organic-chemistry-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "酸碱平衡与 pKa 概念是无机化学基础，用于比较有机酸碱性。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-09",
+      "to": "materials-analytical-chemistry-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "酸碱解离平衡、pH 与缓冲/滴定曲线是酸碱滴定的理论基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-08",
+      "to": "materials-analytical-chemistry-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "配位平衡、稳定常数与螯合效应是配位滴定的理论基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-11",
+      "to": "materials-analytical-chemistry-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "氧化还原、电极电势与 Nernst 方程是氧化还原滴定的理论基础。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-10",
+      "to": "materials-analytical-chemistry-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "溶度积与沉淀溶解平衡是沉淀滴定和重量分析的依据。"
+    },
+    {
+      "from": "materials-physical-chemistry-04",
+      "to": "materials-science-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "空位平衡浓度由 Gibbs 自由能最小化导出，热力学基本方程可用于点缺陷平衡分析。"
+    },
+    {
+      "from": "materials-physical-chemistry-07",
+      "to": "materials-science-11",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "相律与单组分相图是分析二元相图相区、自由度和不变反应的基础工具。"
+    },
+    {
+      "from": "materials-physical-chemistry-12",
+      "to": "materials-analytical-chemistry-08",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电导、离子迁移与电导率用于电导滴定和电导分析。"
+    },
+    {
+      "from": "materials-physical-chemistry-13",
+      "to": "materials-analytical-chemistry-07",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Nernst 方程、电极电势与电池电动势是电位分析法测 pH/离子活度的理论基础。"
+    },
+    {
+      "from": "materials-science-09",
+      "to": "materials-mechanical-properties-03",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "位错滑移、孪生与多晶体变形机制直接解释材料屈服、塑性变形与加工硬化。"
+    },
+    {
+      "from": "materials-science-06",
+      "to": "materials-mechanical-properties-13",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "位错运动/增殖与位错强化是理解加工硬化、固溶/第二相强化的微观基础。"
+    },
+    {
+      "from": "materials-physical-chemistry-14",
+      "to": "materials-mechanical-properties-01",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "表面吸附与 BET 理论用于材料比表面积表征，支撑 mp01 的 BET 方法。"
+    },
+    {
+      "from": "materials-science-08",
+      "to": "materials-mechanical-properties-10",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "扩散机制用于解释蠕变中的扩散蠕变与位错攀移，连接固体扩散与高温蠕变。"
+    },
+    {
+      "from": "materials-physical-chemistry-10",
+      "to": "materials-science-08",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "固体扩散与化学反应速率均呈 Arrhenius 温度依赖，可借助活化能概念横向联系。"
+    },
+    {
+      "from": "materials-physical-chemistry-08",
+      "to": "materials-science-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两课程都讲二元相图与杠杆规则，材料科学侧重合金组织，物理化学侧重相平衡热力学。"
+    },
+    {
+      "from": "materials-mechanical-properties-01",
+      "to": "materials-science-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "XRD 物相分析依赖晶体结构知识，表征方法与晶体结构基础相互支撑。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-06",
+      "to": "materials-science-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无机化学的化学键/杂化/分子结构与本课程晶体结合、晶体类型内容同源，可相互参照。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-11",
+      "to": "materials-physical-chemistry-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物理化学与无机化学均讨论原电池、电极电势与 Nernst 方程，可对照复习。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-02",
+      "to": "materials-physical-chemistry-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两课程均讨论 Gibbs 自由能与反应自发性，物理化学侧重判据推导，无机侧重应用计算。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-03",
+      "to": "materials-physical-chemistry-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两课程均讨论标准平衡常数、反应商与平衡移动，可相互参照。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-04",
+      "to": "materials-physical-chemistry-10",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两课程均涉及 Arrhenius 公式、活化能与温度对速率的影响。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-01",
+      "to": "materials-physical-chemistry-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "稀溶液依数性与多组分化学势/活度从不同深度解释溶液性质。"
+    },
+    {
+      "from": "materials-analytical-chemistry-11",
+      "to": "materials-organic-chemistry-14",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "红外吸收光谱在有机结构推断与分析化学官能团鉴定中共同使用，可横向联系。"
+    },
+    {
+      "from": "materials-mechanical-properties-11",
+      "to": "materials-mechanical-properties-12",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "腐蚀磨损与微动磨损同时涉及环境介质与摩擦磨损，两类失效可关联分析。"
+    },
+    {
+      "from": "materials-mechanical-properties-14",
+      "to": "materials-science-07",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "陶瓷晶界、高分子表面与复合材料界面行为与材料科学基础的面缺陷/界面知识相关。"
+    },
+    {
+      "from": "materials-inorganic-chemistry-07",
+      "to": "materials-science-02",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "典型金属晶体（金属键、密堆结构）与离子晶体（离子键、配位多面体）在键合、配位与性质上适合对比。"
+    },
+    {
+      "from": "math-calculus-18",
+      "to": "materials-physical-chemistry-04",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "偏导数、全微分与复合函数求导用于推导热力学基本方程、Maxwell 关系与判据。"
+    },
+    {
+      "from": "materials-mechanical-properties-04",
+      "to": "mechanical-materials-mechanics-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "两课程都讨论材料拉伸/压缩时的应力—应变、强度与塑性指标；材料力学侧重构件强度，材料力学性能侧重性能测试与机理。"
+    },
+    {
+      "from": "materials-mechanical-properties-08",
+      "to": "mechanical-materials-mechanics-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "强度理论（组合应力失效）与断裂韧性（裂纹扩展失效）是互补的失效判据，可对照理解。"
+    },
+    {
+      "from": "biology-biochemistry-01",
+      "to": "materials-organic-chemistry-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生物化学的氨基酸/肽/蛋白质结构层次与有机化学对应内容高度重叠，可衔接复习。"
+    },
+    {
+      "from": "materials-physical-chemistry-11",
+      "to": "biology-biochemistry-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "复杂反应近似与酶催化 Michaelis-Menten 动力学的概念用于酶促反应动力学分析。"
+    },
+    {
+      "from": "materials-analytical-chemistry-01",
+      "to": "materials-analytical-chemistry-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "误差、有效数字与数据处理是色谱定量（标准曲线、内标/外标、峰面积测量与结果评价）的共同基础。"
+    },
+    {
+      "from": "materials-analytical-chemistry-09",
+      "to": "materials-analytical-chemistry-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "UV-Vis 与色谱是仪器分析中互补的分离/检测手段，HPLC-UV 等联用同时利用色谱分离与紫外检测，二者定量思路可相互参照。"
+    }
+  ],
+  "notes": [
+    "本组为 H2 材料与化学 6 门课、89 个考点补边，共 144 条（约考点数的 1.62 倍，略高于建议的 1.0–1.6 倍：因色谱章连通性补 2 条边），全部端点均来自 taxonomy-plan；89 个考点全部覆盖、无孤立点。类型统计：prerequisite 104 条、appliesTo 13 条、contrast 8 条、related 19 条；所有边 source 均为 editorial，均带 strength 与 note。",
+    "先修边按课程章节顺序组织：材料科学基础按晶体结构→缺陷→扩散→形变再结晶→相图/凝固→固态相变推进；材料力学性能按测试/弹性→塑性/拉伸→其他加载与硬度→冲击/断裂→疲劳/蠕变→环境/磨损→强韧化；物理化学按热力学一/二定律→多组分/平衡/相平衡→动力学→电化学→表面胶体；有机化学按结构/立体化学→烃→卤代烃/含氧/含氮→杂环/生物有机→波谱/合成；无机化学按热力学/动力学→结构→水溶液平衡→元素化学；分析化学按误差/滴定概论→四大滴定→电化学/光学/色谱。",
+    "组内跨课程先修边仅用于确有概念依赖处：无机化学酸碱/配位/沉淀/氧化还原基础→分析化学四大滴定（ic09→ac03、ic08→ac04、ic10→ac06、ic11→ac05）；无机化学化学键/酸碱→有机化学基础（ic06→oc01、ic09→oc01）。物理化学与材料科学/材料力学性能/分析化学之间用 appliesTo（pc04→ms05、pc07→ms11、pc14→mp01、pc12→ac08、pc13→ac07）；材料科学基础位错/塑性机制→材料力学性能（ms06→mp13、ms09→mp03）；固体扩散→高温蠕变（ms08→mp10）。重叠内容不强行设为先修：物理化学与无机化学的热力学/平衡/动力学/Nernst 内容、物理化学与材料科学的相图内容、材料力学性能与材料力学的拉伸性能内容用 related/contrast 处理。",
+    "跨组边 5 条：math-calculus-18→materials-physical-chemistry-04（偏导数/全微分→热力学基本方程与 Maxwell 关系，appliesTo，strong）；materials-mechanical-properties-04↔mechanical-materials-mechanics-03（拉伸/压缩力学性能，related，strong）；materials-mechanical-properties-08↔mechanical-materials-mechanics-11（断裂韧性判据与强度理论，related，medium）；biology-biochemistry-01↔materials-organic-chemistry-13（氨基酸/肽/蛋白质结构，related，medium）；materials-physical-chemistry-11→biology-biochemistry-05（复杂反应/酶催化动力学→酶促反应动力学，appliesTo，medium）。均在建议的 2–5 条范围内。",
+    "有意保留的同对多关系：materials-organic-chemistry-08 与 -09 同时有 prerequisite（醛酮→羧酸衍生物）与 contrast（亲核加成 vs 亲核酰基取代），已分别在 note 说明，属于“先修+易混”双重关系；其余同一对端点仅一种类型。",
+    "待决/复核：①跨课程先修方向按通常培养方案设定（无机/物化基础在前、分析/材料应用在后）；若具体院校培养方案把物理化学与无机化学、材料科学基础与材料力学性能安排为不同顺序，合并时需复核相关先修/相关边方向；②分析化学与物理化学电化学、材料力学性能与材料力学存在内容重叠，本稿用 related/appliesTo 保留横向联系而不强行前置；③若负责人希望把跨组边扩展到医学（如物化酶动力学→医学-生化酶学）或分析化学→生化定量，可在合并阶段增补；目前控制在 5 条高置信度跨组边。",
+    "补充修订：原色谱章仅由 ac13→ac14、ac13→ac15、ac14↔ac15 内部相连，形成独立连通分量。本次新增 2 条边接入主图：① materials-analytical-chemistry-01 → materials-analytical-chemistry-13（prerequisite，medium；误差、有效数字与数据处理是色谱标准曲线/内标外标/峰面积定量的共同基础）；② materials-analytical-chemistry-09 ↔ materials-analytical-chemistry-13（related，medium；UV-Vis 与色谱为互补的分离/检测手段，HPLC-UV 等联用可相互参照）。新增后全组 89 点单连通，无先修环。"
+  ]
+}

@@ -145,7 +145,8 @@ fun DiscoverScreen(
         if (stageId == null) {
             catalog.clusters
         } else {
-            val dirs = profile.directions.filter { catalog.cluster(it)?.stageId == stageId }.toSet()
+            // 2.0.0：旧学习档案方向迁移（职教旧大类 → 新方向；旧大学物理 → 电子信息/机械/材料等）。
+            val dirs = catalog.resolveDirections(stageId, profile.directions).toSet()
             catalog.clustersFor(stageId, dirs.takeIf { it.isNotEmpty() })
         }
     }

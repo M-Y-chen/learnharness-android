@@ -1057,6 +1057,62 @@
       "strength": "medium",
       "source": "editorial",
       "note": "教育心理学学习策略中的精加工、组织策略与元认知监控（计划、监控、调节）可用于英语阅读中的细节定位、信息整合与理解监控；这是跨学科方法应用，不表示先修关系。"
+    },
+    {
+      "from": "english-01",
+      "to": "english-13",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "语境词义与构词法都服务于词汇理解；构词法帮助根据词根词缀推断派生词与生词词义，与熟词僻义/一词多义互补。"
+    },
+    {
+      "from": "english-07",
+      "to": "english-13",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "阅读中词义猜测可利用构词法（派生、合成、转化、缩略）辅助语境推断。"
+    },
+    {
+      "from": "english-07",
+      "to": "english-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "先能概括主旨与理解词义，再分析篇章结构、论证方法与观点异同。"
+    },
+    {
+      "from": "english-08",
+      "to": "english-14",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "新题型（七选五/排序/小标题）与阅读 A 节能力 6–8 均依赖篇章结构与上下文逻辑分析，二者互补。"
+    },
+    {
+      "from": "english-05",
+      "to": "english-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "多项对应需先定位具体信息、识别同义替换，再与选项匹配。"
+    },
+    {
+      "from": "english-08",
+      "to": "english-15",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "同属阅读理解 B 节新题型：08 覆盖英语一与英语二小标题，15 补齐英语二多项对应；均考查信息匹配与概括比较。"
+    },
+    {
+      "from": "english-11",
+      "to": "english-16",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "同属应用文写作：11 覆盖书信/邮件/通知/告示，16 补齐 2027 大纲明确的纪要，可对照迁移格式与语域。"
     }
   ],
   "notes": [
@@ -1069,6 +1125,7 @@
     "有意保留的同对多关系：english-05↔english-07 同时有 prerequisite（细节→主旨）与 contrast（细节题 vs 主旨题）；mechanical-theory-of-machines-10↔mechanical-theory-of-machines-11 同时有 prerequisite（定轴→周转）与 contrast（定轴轮系 vs 周转轮系）。两对均在对应 note 说明，其余同一对端点仅一种类型。",
     "待决/复核：①数学→机械的 3 条跨组边依赖 A 组数学草稿的最终口径（数学教材通常先于理论力学/材料力学开设），合并时需与 A 组核对是否已写同一对边及类型；截至初稿自检，A 组草稿（60 条）未包含这 3 条边；②机械原理→机械设计（mechanical-theory-of-machines-07→mechanical-machine-design-06 先修、mechanical-theory-of-machines-09→mechanical-machine-design-07 先修、mechanical-theory-of-machines-08 与 mechanical-theory-of-machines-09 related）按“机械原理先于机械设计”的常规培养方案设定，若院校两课并行，应将两条先修边改用 appliesTo；③材料力学→机械设计（mechanical-materials-mechanics-03→mechanical-machine-design-01 appliesTo）按材料性能先于机械设计总论设定；④材料力学中 mechanical-materials-mechanics-05→mechanical-materials-mechanics-10 未设直接先修（扭转切应力→应力状态），应力状态由 mechanical-materials-mechanics-02→mechanical-materials-mechanics-10、mechanical-materials-mechanics-07→mechanical-materials-mechanics-10 支撑，扭转通过 mechanical-materials-mechanics-05→mechanical-materials-mechanics-11 进入弯扭组合，若教材先讲应力状态再讲扭转需复核；⑤英语模块间以能力迁移为主，未为全部模块建立硬先修，符合指南对英语“不必强行先修链”的要求；⑥边数 132 为点数的 1.94 倍，低于 2 倍上限但高于建议区间，若负责人要求严格控制在 1.0–1.6 倍，可优先删减同一方法的多条 appliesTo 或部分 related，本稿认为这些迁移关系有教学价值，暂保留。",
     "初稿合并兼容性自检：截至初稿完成时，其他 12 组草稿均已有边文件；按 (type, from, to) 及对称关系规范化端点逐条比对，与 G 无重复边。H2 组已有 2 条入 G 的 related 边（materials-mechanical-properties-04↔mechanical-materials-mechanics-03、materials-mechanical-properties-08↔mechanical-materials-mechanics-11），本稿未重复；A 组草稿未包含本稿 3 条数学→机械跨组边，合并时直接并入即可。补修订后的复核见末条。",
-    "补充修订（英语组件接入主图）：合并后的 graph/relations.json 中，英语 12 点原为独立连通分量（12 点），普通心理学-08（语言与言语）与教育心理学-13（学习策略的分类、教学与训练）均位于主连通分量（919 点）。本稿新增 2 条高置信度跨组边：english-02→psychology-general-08（related，strong，句法分析与语言/言语的句子加工、语言理解交叉）与 education-psychology-13→english-05（appliesTo，medium，学习策略中的精加工、组织与元认知监控用于英语阅读的细节定位、信息整合与理解监控）；均不设先修。新增后本稿 132 条、跨组边 7 条、类型统计 prerequisite 72 / appliesTo 33 / related 16 / contrast 11，68 点覆盖不变；两条新边与合并图及现有其他组草稿无重复，目标端点均在主图。合并时请以本稿 132 条为最终边集重新合并。"
+    "补充修订（英语组件接入主图）：合并后的 graph/relations.json 中，英语 12 点原为独立连通分量（12 点），普通心理学-08（语言与言语）与教育心理学-13（学习策略的分类、教学与训练）均位于主连通分量（919 点）。本稿新增 2 条高置信度跨组边：english-02→psychology-general-08（related，strong，句法分析与语言/言语的句子加工、语言理解交叉）与 education-psychology-13→english-05（appliesTo，medium，学习策略中的精加工、组织与元认知监控用于英语阅读的细节定位、信息整合与理解监控）；均不设先修。新增后本稿 132 条、跨组边 7 条、类型统计 prerequisite 72 / appliesTo 33 / related 16 / contrast 11，68 点覆盖不变；两条新边与合并图及现有其他组草稿无重复，目标端点均在主图。合并时请以本稿 132 条为最终边集重新合并。",
+    "【持续维护 2027-01-01】本轮为新增 4 个英语考点补 7 条英语课程内部边（source 均为 editorial）：english-01↔13、english-07↔13（构词法）；english-07→14、english-08↔14（篇章结构与论证）；english-05→15、english-08↔15（多项对应）；english-11↔16（纪要）。英语现 16 点，本组 72 点；english-08 原“覆盖英语一与英语二的新题型”表述未改，已列入 backlog 复核。最新全图统计见 maintenance/STATUS.md 与 reports/GRAPH-VALIDATION.md；上方历史统计为基线。"
   ]
 }

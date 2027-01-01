@@ -1,0 +1,4628 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01",
+  "stageId": "vocational",
+  "description": "职业教育关系图第一阶段只读节点清单：25 个 v1 种子 + 48 个 ext-* 通识扩展 + 288 个 v2-* 章节，共 361 个知识节点；80 个 job-* 岗位节点不纳入本阶段，节点源未改动。",
+  "grouping": "direction = v2 的 16 个专业方向；course = v2 课程 / v1 种子按方向归入 / extension 按方向归入（v1 与 extension 各用 1 个占位章）；chapter = v2 章节 / v1、extension 占位章。分组仅用于覆盖与跨课程/跨方向统计，不改变节点 ID 与标题。",
+  "sources": [
+    {
+      "layer": "v1",
+      "nodes": 25,
+      "path": "voc-*/bank/points/*.json"
+    },
+    {
+      "layer": "extension",
+      "nodes": 48,
+      "path": "extension/taxonomy.json"
+    },
+    {
+      "layer": "v2",
+      "nodes": 288,
+      "path": "v2/taxonomy.json"
+    }
+  ],
+  "directions": [
+    {
+      "id": "soft",
+      "title": "软件技术",
+      "courses": [
+        {
+          "id": "soft-prog",
+          "title": "程序设计基础（Python）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "变量、数据类型与输入输出",
+              "points": [
+                {
+                  "id": "v2-soft-prog-01",
+                  "title": "变量、数据类型与输入输出",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "运算符与表达式",
+              "points": [
+                {
+                  "id": "v2-soft-prog-02",
+                  "title": "运算符与表达式",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "顺序、分支与循环结构",
+              "points": [
+                {
+                  "id": "v2-soft-prog-03",
+                  "title": "顺序、分支与循环结构",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "列表、元组与字符串",
+              "points": [
+                {
+                  "id": "v2-soft-prog-04",
+                  "title": "列表、元组与字符串",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "函数与模块",
+              "points": [
+                {
+                  "id": "v2-soft-prog-05",
+                  "title": "函数与模块",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "面向对象基础与异常处理",
+              "points": [
+                {
+                  "id": "v2-soft-prog-06",
+                  "title": "面向对象基础与异常处理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "soft-db",
+          "title": "数据库应用",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "数据库基础与关系模型",
+              "points": [
+                {
+                  "id": "v2-soft-db-01",
+                  "title": "数据库基础与关系模型",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "SQL查询与条件筛选",
+              "points": [
+                {
+                  "id": "v2-soft-db-02",
+                  "title": "SQL查询与条件筛选",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "聚合、分组与排序",
+              "points": [
+                {
+                  "id": "v2-soft-db-03",
+                  "title": "聚合、分组与排序",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "多表连接与子查询",
+              "points": [
+                {
+                  "id": "v2-soft-db-04",
+                  "title": "多表连接与子查询",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "数据增删改与事务",
+              "points": [
+                {
+                  "id": "v2-soft-db-05",
+                  "title": "数据增删改与事务",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "索引、视图与数据库设计基础",
+              "points": [
+                {
+                  "id": "v2-soft-db-06",
+                  "title": "索引、视图与数据库设计基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "soft-web",
+          "title": "Web前端开发",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "HTML文档结构与常用标签",
+              "points": [
+                {
+                  "id": "v2-soft-web-01",
+                  "title": "HTML文档结构与常用标签",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "CSS选择器与盒模型",
+              "points": [
+                {
+                  "id": "v2-soft-web-02",
+                  "title": "CSS选择器与盒模型",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "页面布局与响应式基础",
+              "points": [
+                {
+                  "id": "v2-soft-web-03",
+                  "title": "页面布局与响应式基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "JavaScript基础语法与DOM",
+              "points": [
+                {
+                  "id": "v2-soft-web-04",
+                  "title": "JavaScript基础语法与DOM",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "事件、表单与交互",
+              "points": [
+                {
+                  "id": "v2-soft-web-05",
+                  "title": "事件、表单与交互",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "浏览器调试与前端工程基础",
+              "points": [
+                {
+                  "id": "v2-soft-web-06",
+                  "title": "浏览器调试与前端工程基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-soft",
+          "title": "v1 种子·程序与数据基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "tech-binary",
+                  "title": "二进制",
+                  "layer": "v1",
+                  "sourceFile": "voc-it/bank/points/tech-binary.json"
+                },
+                {
+                  "id": "voc-it-program-flow",
+                  "title": "程序流程设计",
+                  "layer": "v1",
+                  "sourceFile": "voc-it/bank/points/voc-it-program-flow.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-soft",
+          "title": "通识扩展·软件与系统基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-it-computer-hardware",
+                  "title": "计算机硬件与存储基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-it-operating-system",
+                  "title": "操作系统与文件管理",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-it-software-testing",
+                  "title": "软件测试基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "title": "计算机网络技术",
+      "courses": [
+        {
+          "id": "net-basic",
+          "title": "计算机网络基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "网络体系结构与OSI/TCP-IP模型",
+              "points": [
+                {
+                  "id": "v2-net-basic-01",
+                  "title": "网络体系结构与OSI/TCP-IP模型",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "物理层与传输介质",
+              "points": [
+                {
+                  "id": "v2-net-basic-02",
+                  "title": "物理层与传输介质",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "数据链路层与以太网",
+              "points": [
+                {
+                  "id": "v2-net-basic-03",
+                  "title": "数据链路层与以太网",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "IP地址与子网划分",
+              "points": [
+                {
+                  "id": "v2-net-basic-04",
+                  "title": "IP地址与子网划分",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "传输层TCP与UDP",
+              "points": [
+                {
+                  "id": "v2-net-basic-05",
+                  "title": "传输层TCP与UDP",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "应用层协议与常见网络服务",
+              "points": [
+                {
+                  "id": "v2-net-basic-06",
+                  "title": "应用层协议与常见网络服务",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "net-route",
+          "title": "路由与交换技术",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "交换机基础与VLAN",
+              "points": [
+                {
+                  "id": "v2-net-route-01",
+                  "title": "交换机基础与VLAN",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "生成树与链路聚合基础",
+              "points": [
+                {
+                  "id": "v2-net-route-02",
+                  "title": "生成树与链路聚合基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "静态路由与默认路由",
+              "points": [
+                {
+                  "id": "v2-net-route-03",
+                  "title": "静态路由与默认路由",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "动态路由基础（RIP/OSPF）",
+              "points": [
+                {
+                  "id": "v2-net-route-04",
+                  "title": "动态路由基础（RIP/OSPF）",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "访问控制列表ACL",
+              "points": [
+                {
+                  "id": "v2-net-route-05",
+                  "title": "访问控制列表ACL",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "NAT与网络互联配置",
+              "points": [
+                {
+                  "id": "v2-net-route-06",
+                  "title": "NAT与网络互联配置",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "net-sec",
+          "title": "网络安全技术",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "网络安全基础与常见威胁",
+              "points": [
+                {
+                  "id": "v2-net-sec-01",
+                  "title": "网络安全基础与常见威胁",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "防火墙与访问控制",
+              "points": [
+                {
+                  "id": "v2-net-sec-02",
+                  "title": "防火墙与访问控制",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "加密、数字签名与证书基础",
+              "points": [
+                {
+                  "id": "v2-net-sec-03",
+                  "title": "加密、数字签名与证书基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "Web常见攻击与防护",
+              "points": [
+                {
+                  "id": "v2-net-sec-04",
+                  "title": "Web常见攻击与防护",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "无线与终端安全",
+              "points": [
+                {
+                  "id": "v2-net-sec-05",
+                  "title": "无线与终端安全",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "安全运维、日志与应急响应",
+              "points": [
+                {
+                  "id": "v2-net-sec-06",
+                  "title": "安全运维、日志与应急响应",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-net",
+          "title": "v1 种子·网络基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-it-wireless-network",
+                  "title": "无线网络配置",
+                  "layer": "v1",
+                  "sourceFile": "voc-it/bank/points/voc-it-wireless-network.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-net",
+          "title": "通识扩展·网络基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-it-network-ip",
+                  "title": "计算机网络与IP地址",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "大数据技术",
+      "courses": [
+        {
+          "id": "data-python",
+          "title": "Python数据分析",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "Python环境与数据结构复习",
+              "points": [
+                {
+                  "id": "v2-data-python-01",
+                  "title": "Python环境与数据结构复习",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "NumPy数组与向量化计算",
+              "points": [
+                {
+                  "id": "v2-data-python-02",
+                  "title": "NumPy数组与向量化计算",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "Pandas数据读取与清洗",
+              "points": [
+                {
+                  "id": "v2-data-python-03",
+                  "title": "Pandas数据读取与清洗",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "Pandas分组聚合与透视",
+              "points": [
+                {
+                  "id": "v2-data-python-04",
+                  "title": "Pandas分组聚合与透视",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "数据可视化与图表表达",
+              "points": [
+                {
+                  "id": "v2-data-python-05",
+                  "title": "数据可视化与图表表达",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "数据分析流程与业务指标",
+              "points": [
+                {
+                  "id": "v2-data-python-06",
+                  "title": "数据分析流程与业务指标",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "data-sql",
+          "title": "SQL与数据仓库",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "数据库与数据仓库基础",
+              "points": [
+                {
+                  "id": "v2-data-sql-01",
+                  "title": "数据库与数据仓库基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "SQL查询与条件过滤",
+              "points": [
+                {
+                  "id": "v2-data-sql-02",
+                  "title": "SQL查询与条件过滤",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "分组聚合与窗口函数",
+              "points": [
+                {
+                  "id": "v2-data-sql-03",
+                  "title": "分组聚合与窗口函数",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "多表连接与子查询",
+              "points": [
+                {
+                  "id": "v2-data-sql-04",
+                  "title": "多表连接与子查询",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "数据增删改与事务",
+              "points": [
+                {
+                  "id": "v2-data-sql-05",
+                  "title": "数据增删改与事务",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "索引、分区与查询优化基础",
+              "points": [
+                {
+                  "id": "v2-data-sql-06",
+                  "title": "索引、分区与查询优化基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "data-viz",
+          "title": "数据可视化与报表",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "数据分析流程与指标体系",
+              "points": [
+                {
+                  "id": "v2-data-viz-01",
+                  "title": "数据分析流程与指标体系",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "数据清洗与异常值处理",
+              "points": [
+                {
+                  "id": "v2-data-viz-02",
+                  "title": "数据清洗与异常值处理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "描述性统计与对比分析",
+              "points": [
+                {
+                  "id": "v2-data-viz-03",
+                  "title": "描述性统计与对比分析",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "图表选择与可视化规范",
+              "points": [
+                {
+                  "id": "v2-data-viz-04",
+                  "title": "图表选择与可视化规范",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "仪表盘与报表设计",
+              "points": [
+                {
+                  "id": "v2-data-viz-05",
+                  "title": "仪表盘与报表设计",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "数据故事与常见图表误导",
+              "points": [
+                {
+                  "id": "v2-data-viz-06",
+                  "title": "数据故事与常见图表误导",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-data",
+          "title": "v1 种子·数据与报表",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-it-database-query",
+                  "title": "数据库查询",
+                  "layer": "v1",
+                  "sourceFile": "voc-it/bank/points/voc-it-database-query.json"
+                },
+                {
+                  "id": "voc-it-pivot-table",
+                  "title": "数据透视表",
+                  "layer": "v1",
+                  "sourceFile": "voc-it/bank/points/voc-it-pivot-table.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-data",
+          "title": "通识扩展·数据与可视化",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-it-sql-dml",
+                  "title": "SQL数据操作与事务基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-it-data-visualization",
+                  "title": "数据分析与图表表达",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elec",
+      "title": "电气自动化技术",
+      "courses": [
+        {
+          "id": "elec-circuit",
+          "title": "电工电子技术",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "直流电路与欧姆定律",
+              "points": [
+                {
+                  "id": "v2-elec-circuit-01",
+                  "title": "直流电路与欧姆定律",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "交流电路与三相电基础",
+              "points": [
+                {
+                  "id": "v2-elec-circuit-02",
+                  "title": "交流电路与三相电基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "磁路与变压器基础",
+              "points": [
+                {
+                  "id": "v2-elec-circuit-03",
+                  "title": "磁路与变压器基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "二极管与三极管基础",
+              "points": [
+                {
+                  "id": "v2-elec-circuit-04",
+                  "title": "二极管与三极管基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "放大电路与集成运放基础",
+              "points": [
+                {
+                  "id": "v2-elec-circuit-05",
+                  "title": "放大电路与集成运放基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "数字电路与逻辑门基础",
+              "points": [
+                {
+                  "id": "v2-elec-circuit-06",
+                  "title": "数字电路与逻辑门基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "elec-motor",
+          "title": "电机与电气控制",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "三相异步电动机结构与原理",
+              "points": [
+                {
+                  "id": "v2-elec-motor-01",
+                  "title": "三相异步电动机结构与原理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "电动机启动、制动与调速基础",
+              "points": [
+                {
+                  "id": "v2-elec-motor-02",
+                  "title": "电动机启动、制动与调速基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "常用低压电器与电气识图",
+              "points": [
+                {
+                  "id": "v2-elec-motor-03",
+                  "title": "常用低压电器与电气识图",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "电动机正反转与顺序控制",
+              "points": [
+                {
+                  "id": "v2-elec-motor-04",
+                  "title": "电动机正反转与顺序控制",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "电气控制线路故障排查",
+              "points": [
+                {
+                  "id": "v2-elec-motor-05",
+                  "title": "电气控制线路故障排查",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "变频器与伺服控制基础",
+              "points": [
+                {
+                  "id": "v2-elec-motor-06",
+                  "title": "变频器与伺服控制基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "elec-plc",
+          "title": "PLC应用技术",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "PLC组成与工作原理",
+              "points": [
+                {
+                  "id": "v2-elec-plc-01",
+                  "title": "PLC组成与工作原理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "梯形图与基本逻辑指令",
+              "points": [
+                {
+                  "id": "v2-elec-plc-02",
+                  "title": "梯形图与基本逻辑指令",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "定时器与计数器",
+              "points": [
+                {
+                  "id": "v2-elec-plc-03",
+                  "title": "定时器与计数器",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "顺序控制与状态机",
+              "points": [
+                {
+                  "id": "v2-elec-plc-04",
+                  "title": "顺序控制与状态机",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "模拟量处理与PID基础",
+              "points": [
+                {
+                  "id": "v2-elec-plc-05",
+                  "title": "模拟量处理与PID基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "PLC通信、组态与系统调试",
+              "points": [
+                {
+                  "id": "v2-elec-plc-06",
+                  "title": "PLC通信、组态与系统调试",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-elec",
+          "title": "v1 种子·电工电子与电气控制",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-electrical-safety",
+                  "title": "安全用电与触电急救",
+                  "layer": "v1",
+                  "sourceFile": "voc-electrical/bank/points/voc-electrical-safety.json"
+                },
+                {
+                  "id": "voc-electrical-multimeter",
+                  "title": "万用表使用",
+                  "layer": "v1",
+                  "sourceFile": "voc-electrical/bank/points/voc-electrical-multimeter.json"
+                },
+                {
+                  "id": "voc-electrical-motor-control",
+                  "title": "电动机正反转控制",
+                  "layer": "v1",
+                  "sourceFile": "voc-electrical/bank/points/voc-electrical-motor-control.json"
+                },
+                {
+                  "id": "voc-electrical-sensors",
+                  "title": "传感器应用",
+                  "layer": "v1",
+                  "sourceFile": "voc-electrical/bank/points/voc-electrical-sensors.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-elec",
+          "title": "通识扩展·电子电气与自动化",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-elec-dc-ac",
+                  "title": "直流与交流电路基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-elec-components",
+                  "title": "常用电子元器件",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-elec-drawings",
+                  "title": "电气图识读基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-elec-plc",
+                  "title": "PLC控制基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-elec-distribution",
+                  "title": "低压配电与照明基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-elec-soldering",
+                  "title": "电子焊接与装配基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mech",
+      "title": "机电一体化技术",
+      "courses": [
+        {
+          "id": "mech-drawing",
+          "title": "机械制图与CAD",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "制图基本知识与投影",
+              "points": [
+                {
+                  "id": "v2-mech-drawing-01",
+                  "title": "制图基本知识与投影",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "三视图与组合体",
+              "points": [
+                {
+                  "id": "v2-mech-drawing-02",
+                  "title": "三视图与组合体",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "剖视图与断面图",
+              "points": [
+                {
+                  "id": "v2-mech-drawing-03",
+                  "title": "剖视图与断面图",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "零件图与尺寸标注",
+              "points": [
+                {
+                  "id": "v2-mech-drawing-04",
+                  "title": "零件图与尺寸标注",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "公差配合与表面粗糙度",
+              "points": [
+                {
+                  "id": "v2-mech-drawing-05",
+                  "title": "公差配合与表面粗糙度",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "装配图与CAD绘图基础",
+              "points": [
+                {
+                  "id": "v2-mech-drawing-06",
+                  "title": "装配图与CAD绘图基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mech-base",
+          "title": "机械基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "平面连杆机构与凸轮机构",
+              "points": [
+                {
+                  "id": "v2-mech-base-01",
+                  "title": "平面连杆机构与凸轮机构",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "带传动与链传动",
+              "points": [
+                {
+                  "id": "v2-mech-base-02",
+                  "title": "带传动与链传动",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "齿轮传动与轮系",
+              "points": [
+                {
+                  "id": "v2-mech-base-03",
+                  "title": "齿轮传动与轮系",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "轴、键与轴承",
+              "points": [
+                {
+                  "id": "v2-mech-base-04",
+                  "title": "轴、键与轴承",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "螺纹连接与联轴器",
+              "points": [
+                {
+                  "id": "v2-mech-base-05",
+                  "title": "螺纹连接与联轴器",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "液压与气压传动基础",
+              "points": [
+                {
+                  "id": "v2-mech-base-06",
+                  "title": "液压与气压传动基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mech-sensor",
+          "title": "传感器与检测技术",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "传感器基础与信号转换",
+              "points": [
+                {
+                  "id": "v2-mech-sensor-01",
+                  "title": "传感器基础与信号转换",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "位置、位移与接近检测",
+              "points": [
+                {
+                  "id": "v2-mech-sensor-02",
+                  "title": "位置、位移与接近检测",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "温度、压力与流量检测",
+              "points": [
+                {
+                  "id": "v2-mech-sensor-03",
+                  "title": "温度、压力与流量检测",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "光电检测与视觉检测",
+              "points": [
+                {
+                  "id": "v2-mech-sensor-04",
+                  "title": "光电检测与视觉检测",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "信号调理与接口电路",
+              "points": [
+                {
+                  "id": "v2-mech-sensor-05",
+                  "title": "信号调理与接口电路",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "自动化检测系统与抗干扰",
+              "points": [
+                {
+                  "id": "v2-mech-sensor-06",
+                  "title": "自动化检测系统与抗干扰",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-mech",
+          "title": "v1 种子·机械制造基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-mechanical-three-view",
+                  "title": "三视图识读",
+                  "layer": "v1",
+                  "sourceFile": "voc-mechanical/bank/points/voc-mechanical-three-view.json"
+                },
+                {
+                  "id": "voc-mechanical-metals",
+                  "title": "常用金属材料",
+                  "layer": "v1",
+                  "sourceFile": "voc-mechanical/bank/points/voc-mechanical-metals.json"
+                },
+                {
+                  "id": "voc-mechanical-tolerance",
+                  "title": "公差配合与检测",
+                  "layer": "v1",
+                  "sourceFile": "voc-mechanical/bank/points/voc-mechanical-tolerance.json"
+                },
+                {
+                  "id": "voc-mechanical-turning",
+                  "title": "车削加工基础",
+                  "layer": "v1",
+                  "sourceFile": "voc-mechanical/bank/points/voc-mechanical-turning.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-mech",
+          "title": "通识扩展·机械制造与智能制造",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-mech-section-view",
+                  "title": "剖视图与零件图识读",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-mech-transmission",
+                  "title": "常用机械传动与连接",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-mech-heat-treatment",
+                  "title": "钢的热处理基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-mech-cnc",
+                  "title": "数控加工基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-mech-welding",
+                  "title": "焊接工艺与安全基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-mech-measurement",
+                  "title": "常用量具与质量检测",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "title": "汽车检测与维修技术",
+      "courses": [
+        {
+          "id": "auto-structure",
+          "title": "汽车构造",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "汽车总体构造与分类",
+              "points": [
+                {
+                  "id": "v2-auto-structure-01",
+                  "title": "汽车总体构造与分类",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "发动机结构与工作原理",
+              "points": [
+                {
+                  "id": "v2-auto-structure-02",
+                  "title": "发动机结构与工作原理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "曲柄连杆机构与配气机构",
+              "points": [
+                {
+                  "id": "v2-auto-structure-03",
+                  "title": "曲柄连杆机构与配气机构",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "燃油供给与进排气系统",
+              "points": [
+                {
+                  "id": "v2-auto-structure-04",
+                  "title": "燃油供给与进排气系统",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "传动系与行驶系",
+              "points": [
+                {
+                  "id": "v2-auto-structure-05",
+                  "title": "传动系与行驶系",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "转向系与制动系",
+              "points": [
+                {
+                  "id": "v2-auto-structure-06",
+                  "title": "转向系与制动系",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "auto-elec",
+          "title": "汽车电气设备",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "汽车电源系统",
+              "points": [
+                {
+                  "id": "v2-auto-elec-01",
+                  "title": "汽车电源系统",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "起动与点火系统",
+              "points": [
+                {
+                  "id": "v2-auto-elec-02",
+                  "title": "起动与点火系统",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "照明与信号系统",
+              "points": [
+                {
+                  "id": "v2-auto-elec-03",
+                  "title": "照明与信号系统",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "仪表与辅助电气",
+              "points": [
+                {
+                  "id": "v2-auto-elec-04",
+                  "title": "仪表与辅助电气",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "空调与舒适系统",
+              "points": [
+                {
+                  "id": "v2-auto-elec-05",
+                  "title": "空调与舒适系统",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "汽车电路识图与故障检修",
+              "points": [
+                {
+                  "id": "v2-auto-elec-06",
+                  "title": "汽车电路识图与故障检修",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "auto-diag",
+          "title": "汽车故障诊断与维护",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "汽车维护制度与保养项目",
+              "points": [
+                {
+                  "id": "v2-auto-diag-01",
+                  "title": "汽车维护制度与保养项目",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "常用工具、量具与检测设备",
+              "points": [
+                {
+                  "id": "v2-auto-diag-02",
+                  "title": "常用工具、量具与检测设备",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "发动机常见故障诊断",
+              "points": [
+                {
+                  "id": "v2-auto-diag-03",
+                  "title": "发动机常见故障诊断",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "底盘与制动系统故障诊断",
+              "points": [
+                {
+                  "id": "v2-auto-diag-04",
+                  "title": "底盘与制动系统故障诊断",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "电气与空调系统故障诊断",
+              "points": [
+                {
+                  "id": "v2-auto-diag-05",
+                  "title": "电气与空调系统故障诊断",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "新能源汽车基础与安全作业",
+              "points": [
+                {
+                  "id": "v2-auto-diag-06",
+                  "title": "新能源汽车基础与安全作业",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acct",
+      "title": "大数据与会计",
+      "courses": [
+        {
+          "id": "acct-basic",
+          "title": "基础会计",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "会计概念、职能与基本假设",
+              "points": [
+                {
+                  "id": "v2-acct-basic-01",
+                  "title": "会计概念、职能与基本假设",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "会计要素与会计等式",
+              "points": [
+                {
+                  "id": "v2-acct-basic-02",
+                  "title": "会计要素与会计等式",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "会计科目与借贷记账法",
+              "points": [
+                {
+                  "id": "v2-acct-basic-03",
+                  "title": "会计科目与借贷记账法",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "原始凭证与记账凭证",
+              "points": [
+                {
+                  "id": "v2-acct-basic-04",
+                  "title": "原始凭证与记账凭证",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "账簿登记与错账更正",
+              "points": [
+                {
+                  "id": "v2-acct-basic-05",
+                  "title": "账簿登记与错账更正",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "期末结账与财务报表编制基础",
+              "points": [
+                {
+                  "id": "v2-acct-basic-06",
+                  "title": "期末结账与财务报表编制基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acct-finance",
+          "title": "财务会计",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "货币资金与应收款项",
+              "points": [
+                {
+                  "id": "v2-acct-finance-01",
+                  "title": "货币资金与应收款项",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "存货核算",
+              "points": [
+                {
+                  "id": "v2-acct-finance-02",
+                  "title": "存货核算",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "固定资产与无形资产",
+              "points": [
+                {
+                  "id": "v2-acct-finance-03",
+                  "title": "固定资产与无形资产",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "负债核算",
+              "points": [
+                {
+                  "id": "v2-acct-finance-04",
+                  "title": "负债核算",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "所有者权益与收入费用利润",
+              "points": [
+                {
+                  "id": "v2-acct-finance-05",
+                  "title": "所有者权益与收入费用利润",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "财务报告编制",
+              "points": [
+                {
+                  "id": "v2-acct-finance-06",
+                  "title": "财务报告编制",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acct-tax",
+          "title": "纳税实务",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "税收基础与发票管理",
+              "points": [
+                {
+                  "id": "v2-acct-tax-01",
+                  "title": "税收基础与发票管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "增值税基础与计算",
+              "points": [
+                {
+                  "id": "v2-acct-tax-02",
+                  "title": "增值税基础与计算",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "消费税基础",
+              "points": [
+                {
+                  "id": "v2-acct-tax-03",
+                  "title": "消费税基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "企业所得税基础",
+              "points": [
+                {
+                  "id": "v2-acct-tax-04",
+                  "title": "企业所得税基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "个人所得税基础",
+              "points": [
+                {
+                  "id": "v2-acct-tax-05",
+                  "title": "个人所得税基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "纳税申报与税务风险",
+              "points": [
+                {
+                  "id": "v2-acct-tax-06",
+                  "title": "纳税申报与税务风险",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-acct",
+          "title": "v1 种子·会计与成本核算",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-business-bookkeeping",
+                  "title": "借贷记账实务",
+                  "layer": "v1",
+                  "sourceFile": "voc-business/bank/points/voc-business-bookkeeping.json"
+                },
+                {
+                  "id": "voc-business-costing",
+                  "title": "产品成本核算",
+                  "layer": "v1",
+                  "sourceFile": "voc-business/bank/points/voc-business-costing.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-acct",
+          "title": "通识扩展·会计与税务基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-biz-financial-statements",
+                  "title": "财务报表阅读基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-biz-tax-invoice",
+                  "title": "发票与纳税基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "电子商务",
+      "courses": [
+        {
+          "id": "ecom-basic",
+          "title": "电子商务基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "电子商务概念与模式",
+              "points": [
+                {
+                  "id": "v2-ecom-basic-01",
+                  "title": "电子商务概念与模式",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "电子商务平台与交易流程",
+              "points": [
+                {
+                  "id": "v2-ecom-basic-02",
+                  "title": "电子商务平台与交易流程",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "电子支付与结算",
+              "points": [
+                {
+                  "id": "v2-ecom-basic-03",
+                  "title": "电子支付与结算",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "电子商务物流",
+              "points": [
+                {
+                  "id": "v2-ecom-basic-04",
+                  "title": "电子商务物流",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "电子商务法律法规与消费者权益",
+              "points": [
+                {
+                  "id": "v2-ecom-basic-05",
+                  "title": "电子商务法律法规与消费者权益",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "电子商务安全与数据合规",
+              "points": [
+                {
+                  "id": "v2-ecom-basic-06",
+                  "title": "电子商务安全与数据合规",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ecom-ops",
+          "title": "网店运营",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "选品与商品规划",
+              "points": [
+                {
+                  "id": "v2-ecom-ops-01",
+                  "title": "选品与商品规划",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "商品上架与详情页",
+              "points": [
+                {
+                  "id": "v2-ecom-ops-02",
+                  "title": "商品上架与详情页",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "店铺流量与推广",
+              "points": [
+                {
+                  "id": "v2-ecom-ops-03",
+                  "title": "店铺流量与推广",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "客服与售后",
+              "points": [
+                {
+                  "id": "v2-ecom-ops-04",
+                  "title": "客服与售后",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "数据分析与运营复盘",
+              "points": [
+                {
+                  "id": "v2-ecom-ops-05",
+                  "title": "数据分析与运营复盘",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "店铺活动与会员运营",
+              "points": [
+                {
+                  "id": "v2-ecom-ops-06",
+                  "title": "店铺活动与会员运营",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ecom-marketing",
+          "title": "网络营销与直播",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "网络营销基础与用户画像",
+              "points": [
+                {
+                  "id": "v2-ecom-marketing-01",
+                  "title": "网络营销基础与用户画像",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "内容营销与文案",
+              "points": [
+                {
+                  "id": "v2-ecom-marketing-02",
+                  "title": "内容营销与文案",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "短视频营销",
+              "points": [
+                {
+                  "id": "v2-ecom-marketing-03",
+                  "title": "短视频营销",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "直播电商流程与话术",
+              "points": [
+                {
+                  "id": "v2-ecom-marketing-04",
+                  "title": "直播电商流程与话术",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "社交媒体与私域运营",
+              "points": [
+                {
+                  "id": "v2-ecom-marketing-05",
+                  "title": "社交媒体与私域运营",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "营销效果数据与合规",
+              "points": [
+                {
+                  "id": "v2-ecom-marketing-06",
+                  "title": "营销效果数据与合规",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-ecom",
+          "title": "v1 种子·客户服务基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-business-complaint",
+                  "title": "客户投诉处理",
+                  "layer": "v1",
+                  "sourceFile": "voc-business/bank/points/voc-business-complaint.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-ecom",
+          "title": "通识扩展·电子商务与直播基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-biz-ecommerce",
+                  "title": "电子商务与网店运营基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-biz-live-commerce",
+                  "title": "直播电商运营基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "log",
+      "title": "现代物流管理",
+      "courses": [
+        {
+          "id": "log-basic",
+          "title": "物流基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "物流概念与物流系统",
+              "points": [
+                {
+                  "id": "v2-log-basic-01",
+                  "title": "物流概念与物流系统",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "物流功能与作业流程",
+              "points": [
+                {
+                  "id": "v2-log-basic-02",
+                  "title": "物流功能与作业流程",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "物流设施与设备",
+              "points": [
+                {
+                  "id": "v2-log-basic-03",
+                  "title": "物流设施与设备",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "物流成本与绩效",
+              "points": [
+                {
+                  "id": "v2-log-basic-04",
+                  "title": "物流成本与绩效",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "物流标准化与绿色物流",
+              "points": [
+                {
+                  "id": "v2-log-basic-05",
+                  "title": "物流标准化与绿色物流",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "物流信息技术与智慧物流",
+              "points": [
+                {
+                  "id": "v2-log-basic-06",
+                  "title": "物流信息技术与智慧物流",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "log-warehouse",
+          "title": "仓储与配送",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "仓库规划与储位管理",
+              "points": [
+                {
+                  "id": "v2-log-warehouse-01",
+                  "title": "仓库规划与储位管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "入库验收与保管",
+              "points": [
+                {
+                  "id": "v2-log-warehouse-02",
+                  "title": "入库验收与保管",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "库存控制与盘点",
+              "points": [
+                {
+                  "id": "v2-log-warehouse-03",
+                  "title": "库存控制与盘点",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "拣货、复核与出库",
+              "points": [
+                {
+                  "id": "v2-log-warehouse-04",
+                  "title": "拣货、复核与出库",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "配送中心与配送路线",
+              "points": [
+                {
+                  "id": "v2-log-warehouse-05",
+                  "title": "配送中心与配送路线",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "仓储安全与异常处理",
+              "points": [
+                {
+                  "id": "v2-log-warehouse-06",
+                  "title": "仓储安全与异常处理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "log-scm",
+          "title": "供应链管理",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "供应链概念与结构",
+              "points": [
+                {
+                  "id": "v2-log-scm-01",
+                  "title": "供应链概念与结构",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "采购与供应商管理",
+              "points": [
+                {
+                  "id": "v2-log-scm-02",
+                  "title": "采购与供应商管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "需求预测与计划",
+              "points": [
+                {
+                  "id": "v2-log-scm-03",
+                  "title": "需求预测与计划",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "生产物流与库存协同",
+              "points": [
+                {
+                  "id": "v2-log-scm-04",
+                  "title": "生产物流与库存协同",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "运输与配送管理",
+              "points": [
+                {
+                  "id": "v2-log-scm-05",
+                  "title": "运输与配送管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "供应链风险与数字化",
+              "points": [
+                {
+                  "id": "v2-log-scm-06",
+                  "title": "供应链风险与数字化",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-log",
+          "title": "通识扩展·仓储与物流基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-biz-logistics",
+                  "title": "仓储与物流管理基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mkt",
+      "title": "市场营销",
+      "courses": [
+        {
+          "id": "mkt-basic",
+          "title": "市场营销基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "市场与市场营销",
+              "points": [
+                {
+                  "id": "v2-mkt-basic-01",
+                  "title": "市场与市场营销",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "市场营销环境分析",
+              "points": [
+                {
+                  "id": "v2-mkt-basic-02",
+                  "title": "市场营销环境分析",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "消费者市场与购买行为",
+              "points": [
+                {
+                  "id": "v2-mkt-basic-03",
+                  "title": "消费者市场与购买行为",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "市场细分、目标市场与定位",
+              "points": [
+                {
+                  "id": "v2-mkt-basic-04",
+                  "title": "市场细分、目标市场与定位",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "产品与品牌策略",
+              "points": [
+                {
+                  "id": "v2-mkt-basic-05",
+                  "title": "产品与品牌策略",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "价格、渠道与促销策略",
+              "points": [
+                {
+                  "id": "v2-mkt-basic-06",
+                  "title": "价格、渠道与促销策略",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mkt-consumer",
+          "title": "消费者行为分析",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "消费者行为与决策过程",
+              "points": [
+                {
+                  "id": "v2-mkt-consumer-01",
+                  "title": "消费者行为与决策过程",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "需要、动机与感知",
+              "points": [
+                {
+                  "id": "v2-mkt-consumer-02",
+                  "title": "需要、动机与感知",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "学习、态度与个性",
+              "points": [
+                {
+                  "id": "v2-mkt-consumer-03",
+                  "title": "学习、态度与个性",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "社会文化与参照群体",
+              "points": [
+                {
+                  "id": "v2-mkt-consumer-04",
+                  "title": "社会文化与参照群体",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "情境与数字消费者行为",
+              "points": [
+                {
+                  "id": "v2-mkt-consumer-05",
+                  "title": "情境与数字消费者行为",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "消费者调研与洞察",
+              "points": [
+                {
+                  "id": "v2-mkt-consumer-06",
+                  "title": "消费者调研与洞察",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mkt-sales",
+          "title": "销售与商务谈判",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "销售流程与销售礼仪",
+              "points": [
+                {
+                  "id": "v2-mkt-sales-01",
+                  "title": "销售流程与销售礼仪",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "客户开发与需求挖掘",
+              "points": [
+                {
+                  "id": "v2-mkt-sales-02",
+                  "title": "客户开发与需求挖掘",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "产品呈现与异议处理",
+              "points": [
+                {
+                  "id": "v2-mkt-sales-03",
+                  "title": "产品呈现与异议处理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "商务谈判准备与策略",
+              "points": [
+                {
+                  "id": "v2-mkt-sales-04",
+                  "title": "商务谈判准备与策略",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "报价、让步与合同",
+              "points": [
+                {
+                  "id": "v2-mkt-sales-05",
+                  "title": "报价、让步与合同",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "客户关系维护与复盘",
+              "points": [
+                {
+                  "id": "v2-mkt-sales-06",
+                  "title": "客户关系维护与复盘",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-mkt",
+          "title": "v1 种子·市场营销基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-business-marketing-mix",
+                  "title": "营销组合策略",
+                  "layer": "v1",
+                  "sourceFile": "voc-business/bank/points/voc-business-marketing-mix.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nurse",
+      "title": "护理",
+      "courses": [
+        {
+          "id": "nurse-basic",
+          "title": "基础护理技术",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "护理程序与护患沟通",
+              "points": [
+                {
+                  "id": "v2-nurse-basic-01",
+                  "title": "护理程序与护患沟通",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "生命体征与健康评估",
+              "points": [
+                {
+                  "id": "v2-nurse-basic-02",
+                  "title": "生命体征与健康评估",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "无菌技术、消毒隔离与感染控制",
+              "points": [
+                {
+                  "id": "v2-nurse-basic-03",
+                  "title": "无菌技术、消毒隔离与感染控制",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "给药技术基础",
+              "points": [
+                {
+                  "id": "v2-nurse-basic-04",
+                  "title": "给药技术基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "卧位、搬运与压力性损伤预防",
+              "points": [
+                {
+                  "id": "v2-nurse-basic-05",
+                  "title": "卧位、搬运与压力性损伤预防",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "营养、排泄与标本采集",
+              "points": [
+                {
+                  "id": "v2-nurse-basic-06",
+                  "title": "营养、排泄与标本采集",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nurse-internal",
+          "title": "内科护理",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "呼吸系统疾病护理",
+              "points": [
+                {
+                  "id": "v2-nurse-internal-01",
+                  "title": "呼吸系统疾病护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "循环系统疾病护理",
+              "points": [
+                {
+                  "id": "v2-nurse-internal-02",
+                  "title": "循环系统疾病护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "消化系统疾病护理",
+              "points": [
+                {
+                  "id": "v2-nurse-internal-03",
+                  "title": "消化系统疾病护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "内分泌与代谢疾病护理",
+              "points": [
+                {
+                  "id": "v2-nurse-internal-04",
+                  "title": "内分泌与代谢疾病护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "泌尿与神经系统疾病护理",
+              "points": [
+                {
+                  "id": "v2-nurse-internal-05",
+                  "title": "泌尿与神经系统疾病护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "血液系统疾病护理与化疗护理",
+              "points": [
+                {
+                  "id": "v2-nurse-internal-06",
+                  "title": "血液系统疾病护理与化疗护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nurse-surgical",
+          "title": "外科护理",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "围手术期护理",
+              "points": [
+                {
+                  "id": "v2-nurse-surgical-01",
+                  "title": "围手术期护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "外科感染与损伤护理",
+              "points": [
+                {
+                  "id": "v2-nurse-surgical-02",
+                  "title": "外科感染与损伤护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "普外科疾病护理",
+              "points": [
+                {
+                  "id": "v2-nurse-surgical-03",
+                  "title": "普外科疾病护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "骨科疾病与牵引护理",
+              "points": [
+                {
+                  "id": "v2-nurse-surgical-04",
+                  "title": "骨科疾病与牵引护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "泌尿外科护理",
+              "points": [
+                {
+                  "id": "v2-nurse-surgical-05",
+                  "title": "泌尿外科护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "急危重症与急救护理",
+              "points": [
+                {
+                  "id": "v2-nurse-surgical-06",
+                  "title": "急危重症与急救护理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-nurse",
+          "title": "v1 种子·基础护理与急救",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-health-vitals",
+                  "title": "生命体征测量",
+                  "layer": "v1",
+                  "sourceFile": "voc-health/bank/points/voc-health-vitals.json"
+                },
+                {
+                  "id": "voc-health-hand-hygiene",
+                  "title": "七步洗手法",
+                  "layer": "v1",
+                  "sourceFile": "voc-health/bank/points/voc-health-hand-hygiene.json"
+                },
+                {
+                  "id": "voc-health-cpr",
+                  "title": "心肺复苏操作",
+                  "layer": "v1",
+                  "sourceFile": "voc-health/bank/points/voc-health-cpr.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-nurse",
+          "title": "通识扩展·护理基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-health-aseptic",
+                  "title": "无菌技术与消毒隔离",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-health-medication",
+                  "title": "安全给药与用药观察",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-health-nursing-record",
+                  "title": "护理文书与交接沟通",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elder",
+      "title": "智慧健康养老服务与管理",
+      "courses": [
+        {
+          "id": "elder-care",
+          "title": "老年照护",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "老年人生理与心理特点",
+              "points": [
+                {
+                  "id": "v2-elder-care-01",
+                  "title": "老年人生理与心理特点",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "生活照护：饮食、清洁与排泄",
+              "points": [
+                {
+                  "id": "v2-elder-care-02",
+                  "title": "生活照护：饮食、清洁与排泄",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "压疮、跌倒与误吸预防",
+              "points": [
+                {
+                  "id": "v2-elder-care-03",
+                  "title": "压疮、跌倒与误吸预防",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "失能与失智照护",
+              "points": [
+                {
+                  "id": "v2-elder-care-04",
+                  "title": "失能与失智照护",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "常见慢病照护",
+              "points": [
+                {
+                  "id": "v2-elder-care-05",
+                  "title": "常见慢病照护",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "安宁疗护与心理支持",
+              "points": [
+                {
+                  "id": "v2-elder-care-06",
+                  "title": "安宁疗护与心理支持",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "elder-rehab",
+          "title": "老年康复",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "康复护理基础与评估",
+              "points": [
+                {
+                  "id": "v2-elder-rehab-01",
+                  "title": "康复护理基础与评估",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "体位管理与转移技术",
+              "points": [
+                {
+                  "id": "v2-elder-rehab-02",
+                  "title": "体位管理与转移技术",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "关节活动与肌力训练",
+              "points": [
+                {
+                  "id": "v2-elder-rehab-03",
+                  "title": "关节活动与肌力训练",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "助行辅具与无障碍环境",
+              "points": [
+                {
+                  "id": "v2-elder-rehab-04",
+                  "title": "助行辅具与无障碍环境",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "生活自理能力训练",
+              "points": [
+                {
+                  "id": "v2-elder-rehab-05",
+                  "title": "生活自理能力训练",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "中医适宜技术与文娱活动",
+              "points": [
+                {
+                  "id": "v2-elder-rehab-06",
+                  "title": "中医适宜技术与文娱活动",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "elder-admin",
+          "title": "养老机构管理",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "养老政策与服务标准",
+              "points": [
+                {
+                  "id": "v2-elder-admin-01",
+                  "title": "养老政策与服务标准",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "机构运营与质量管理",
+              "points": [
+                {
+                  "id": "v2-elder-admin-02",
+                  "title": "机构运营与质量管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "老年人能力评估与照护计划",
+              "points": [
+                {
+                  "id": "v2-elder-admin-03",
+                  "title": "老年人能力评估与照护计划",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "安全管理与风险防控",
+              "points": [
+                {
+                  "id": "v2-elder-admin-04",
+                  "title": "安全管理与风险防控",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "人力资源与团队建设",
+              "points": [
+                {
+                  "id": "v2-elder-admin-05",
+                  "title": "人力资源与团队建设",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "智慧养老与信息化管理",
+              "points": [
+                {
+                  "id": "v2-elder-admin-06",
+                  "title": "智慧养老与信息化管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-elder",
+          "title": "v1 种子·老年照护基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-health-fall-prevention",
+                  "title": "老年人防跌倒",
+                  "layer": "v1",
+                  "sourceFile": "voc-health/bank/points/voc-health-fall-prevention.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-elder",
+          "title": "通识扩展·老年照护与康复",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-health-eldercare",
+                  "title": "老年生活照护基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-health-dementia",
+                  "title": "失智症照护基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-health-rehabilitation",
+                  "title": "体位转移与康复护理基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "title": "旅游管理",
+      "courses": [
+        {
+          "id": "tour-guide",
+          "title": "导游业务",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "导游服务与导游人员",
+              "points": [
+                {
+                  "id": "v2-tour-guide-01",
+                  "title": "导游服务与导游人员",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "团队接待流程",
+              "points": [
+                {
+                  "id": "v2-tour-guide-02",
+                  "title": "团队接待流程",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "导游讲解技巧",
+              "points": [
+                {
+                  "id": "v2-tour-guide-03",
+                  "title": "导游讲解技巧",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "游览、餐饮与住宿服务",
+              "points": [
+                {
+                  "id": "v2-tour-guide-04",
+                  "title": "游览、餐饮与住宿服务",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "游客个别要求与投诉处理",
+              "points": [
+                {
+                  "id": "v2-tour-guide-05",
+                  "title": "游客个别要求与投诉处理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "旅游事故与应急处置",
+              "points": [
+                {
+                  "id": "v2-tour-guide-06",
+                  "title": "旅游事故与应急处置",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tour-culture",
+          "title": "旅游文化",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "旅游文化基础",
+              "points": [
+                {
+                  "id": "v2-tour-culture-01",
+                  "title": "旅游文化基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "中国历史文化",
+              "points": [
+                {
+                  "id": "v2-tour-culture-02",
+                  "title": "中国历史文化",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "中国民族民俗",
+              "points": [
+                {
+                  "id": "v2-tour-culture-03",
+                  "title": "中国民族民俗",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "中国宗教文化",
+              "points": [
+                {
+                  "id": "v2-tour-culture-04",
+                  "title": "中国宗教文化",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "中国建筑与园林",
+              "points": [
+                {
+                  "id": "v2-tour-culture-05",
+                  "title": "中国建筑与园林",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "中国饮食、茶文化与非遗",
+              "points": [
+                {
+                  "id": "v2-tour-culture-06",
+                  "title": "中国饮食、茶文化与非遗",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tour-policy",
+          "title": "旅游政策与法规",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "旅游法与旅游者权益",
+              "points": [
+                {
+                  "id": "v2-tour-policy-01",
+                  "title": "旅游法与旅游者权益",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "旅行社与导游管理法规",
+              "points": [
+                {
+                  "id": "v2-tour-policy-02",
+                  "title": "旅行社与导游管理法规",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "旅游合同与违约责任",
+              "points": [
+                {
+                  "id": "v2-tour-policy-03",
+                  "title": "旅游合同与违约责任",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "旅游安全与突发事件法规",
+              "points": [
+                {
+                  "id": "v2-tour-policy-04",
+                  "title": "旅游安全与突发事件法规",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "旅游资源保护与文明旅游",
+              "points": [
+                {
+                  "id": "v2-tour-policy-05",
+                  "title": "旅游资源保护与文明旅游",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "旅游投诉与纠纷处理",
+              "points": [
+                {
+                  "id": "v2-tour-policy-06",
+                  "title": "旅游投诉与纠纷处理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-tour",
+          "title": "v1 种子·导游服务基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-tourism-guiding",
+                  "title": "导游景点讲解",
+                  "layer": "v1",
+                  "sourceFile": "voc-tourism/bank/points/voc-tourism-guiding.json"
+                },
+                {
+                  "id": "voc-tourism-lost-guest",
+                  "title": "游客走失处理",
+                  "layer": "v1",
+                  "sourceFile": "voc-tourism/bank/points/voc-tourism-lost-guest.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-tour",
+          "title": "通识扩展·旅游服务基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-tourism-safety",
+                  "title": "旅游安全与应急处置",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-tourism-study-tour",
+                  "title": "研学旅行服务基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-tourism-culture",
+                  "title": "旅游文化与目的地服务",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-tourism-travel-agency",
+                  "title": "旅行社业务基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "酒店管理与数字化运营",
+      "courses": [
+        {
+          "id": "hotel-front",
+          "title": "前厅服务",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "前厅部组织与岗位职责",
+              "points": [
+                {
+                  "id": "v2-hotel-front-01",
+                  "title": "前厅部组织与岗位职责",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "客房预订与房态管理",
+              "points": [
+                {
+                  "id": "v2-hotel-front-02",
+                  "title": "客房预订与房态管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "入住登记与退房结账",
+              "points": [
+                {
+                  "id": "v2-hotel-front-03",
+                  "title": "入住登记与退房结账",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "礼宾与宾客关系",
+              "points": [
+                {
+                  "id": "v2-hotel-front-04",
+                  "title": "礼宾与宾客关系",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "前厅投诉与突发事件",
+              "points": [
+                {
+                  "id": "v2-hotel-front-05",
+                  "title": "前厅投诉与突发事件",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "前厅收益管理与数字化系统",
+              "points": [
+                {
+                  "id": "v2-hotel-front-06",
+                  "title": "前厅收益管理与数字化系统",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hotel-house",
+          "title": "客房服务",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "客房部组织与岗位职责",
+              "points": [
+                {
+                  "id": "v2-hotel-house-01",
+                  "title": "客房部组织与岗位职责",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "客房清扫流程与标准",
+              "points": [
+                {
+                  "id": "v2-hotel-house-02",
+                  "title": "客房清扫流程与标准",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "铺床与布草管理",
+              "points": [
+                {
+                  "id": "v2-hotel-house-03",
+                  "title": "铺床与布草管理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "公共区域清洁与保养",
+              "points": [
+                {
+                  "id": "v2-hotel-house-04",
+                  "title": "公共区域清洁与保养",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "客房安全与消防",
+              "points": [
+                {
+                  "id": "v2-hotel-house-05",
+                  "title": "客房安全与消防",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "客房服务与个性化需求",
+              "points": [
+                {
+                  "id": "v2-hotel-house-06",
+                  "title": "客房服务与个性化需求",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hotel-food",
+          "title": "餐饮服务",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "餐饮部组织与岗位职责",
+              "points": [
+                {
+                  "id": "v2-hotel-food-01",
+                  "title": "餐饮部组织与岗位职责",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "中餐服务与摆台",
+              "points": [
+                {
+                  "id": "v2-hotel-food-02",
+                  "title": "中餐服务与摆台",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "西餐服务与酒水",
+              "points": [
+                {
+                  "id": "v2-hotel-food-03",
+                  "title": "西餐服务与酒水",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "宴会与会议服务",
+              "points": [
+                {
+                  "id": "v2-hotel-food-04",
+                  "title": "宴会与会议服务",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "餐饮营销与成本控制",
+              "points": [
+                {
+                  "id": "v2-hotel-food-05",
+                  "title": "餐饮营销与成本控制",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "餐饮安全、卫生与投诉处理",
+              "points": [
+                {
+                  "id": "v2-hotel-food-06",
+                  "title": "餐饮安全、卫生与投诉处理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v1-hotel",
+          "title": "v1 种子·酒店服务基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子知识点",
+              "points": [
+                {
+                  "id": "voc-tourism-check-in",
+                  "title": "前台入住登记",
+                  "layer": "v1",
+                  "sourceFile": "voc-tourism/bank/points/voc-tourism-check-in.json"
+                },
+                {
+                  "id": "voc-tourism-housekeeping",
+                  "title": "客房清洁整理",
+                  "layer": "v1",
+                  "sourceFile": "voc-tourism/bank/points/voc-tourism-housekeeping.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-hotel",
+          "title": "通识扩展·酒店服务基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-tourism-food-service",
+                  "title": "餐饮服务基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-tourism-homestay",
+                  "title": "民宿运营基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digi",
+      "title": "数字媒体技术",
+      "courses": [
+        {
+          "id": "digi-design",
+          "title": "设计基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "设计流程与创意方法",
+              "points": [
+                {
+                  "id": "v2-digi-design-01",
+                  "title": "设计流程与创意方法",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "色彩基础与配色",
+              "points": [
+                {
+                  "id": "v2-digi-design-02",
+                  "title": "色彩基础与配色",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "版式设计与视觉层级",
+              "points": [
+                {
+                  "id": "v2-digi-design-03",
+                  "title": "版式设计与视觉层级",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "字体与图形创意",
+              "points": [
+                {
+                  "id": "v2-digi-design-04",
+                  "title": "字体与图形创意",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "品牌视觉与VI基础",
+              "points": [
+                {
+                  "id": "v2-digi-design-05",
+                  "title": "品牌视觉与VI基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "设计规范与版权",
+              "points": [
+                {
+                  "id": "v2-digi-design-06",
+                  "title": "设计规范与版权",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "digi-image",
+          "title": "图像处理",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "位图、矢量图与色彩模式",
+              "points": [
+                {
+                  "id": "v2-digi-image-01",
+                  "title": "位图、矢量图与色彩模式",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "选区、图层与蒙版",
+              "points": [
+                {
+                  "id": "v2-digi-image-02",
+                  "title": "选区、图层与蒙版",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "修图与合成基础",
+              "points": [
+                {
+                  "id": "v2-digi-image-03",
+                  "title": "修图与合成基础",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "海报与电商图设计",
+              "points": [
+                {
+                  "id": "v2-digi-image-04",
+                  "title": "海报与电商图设计",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "图标与界面元素制作",
+              "points": [
+                {
+                  "id": "v2-digi-image-05",
+                  "title": "图标与界面元素制作",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "输出、压缩与交付规范",
+              "points": [
+                {
+                  "id": "v2-digi-image-06",
+                  "title": "输出、压缩与交付规范",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "digi-video",
+          "title": "短视频与新媒体",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "短视频创意与脚本",
+              "points": [
+                {
+                  "id": "v2-digi-video-01",
+                  "title": "短视频创意与脚本",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "拍摄景别、构图与运镜",
+              "points": [
+                {
+                  "id": "v2-digi-video-02",
+                  "title": "拍摄景别、构图与运镜",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "剪辑流程与节奏",
+              "points": [
+                {
+                  "id": "v2-digi-video-03",
+                  "title": "剪辑流程与节奏",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "字幕、音效与调色",
+              "points": [
+                {
+                  "id": "v2-digi-video-04",
+                  "title": "字幕、音效与调色",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "新媒体内容运营",
+              "points": [
+                {
+                  "id": "v2-digi-video-05",
+                  "title": "新媒体内容运营",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "数据复盘与合规",
+              "points": [
+                {
+                  "id": "v2-digi-video-06",
+                  "title": "数据复盘与合规",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-digi",
+          "title": "通识扩展·数字媒体与设计",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-digital-color-layout",
+                  "title": "色彩与版式设计基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-digital-image-processing",
+                  "title": "图像处理与设计工具基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-digital-short-video",
+                  "title": "短视频拍摄与剪辑基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-digital-new-media",
+                  "title": "新媒体内容运营基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-digital-copywriting",
+                  "title": "文案策划与品牌传播基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-digital-ai-prompt",
+                  "title": "生成式AI与提示词基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "通用职业能力",
+      "courses": [
+        {
+          "id": "career-lang",
+          "title": "言语理解与表达",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "词语与成语辨析",
+              "points": [
+                {
+                  "id": "v2-career-lang-01",
+                  "title": "词语与成语辨析",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "病句与歧义辨析",
+              "points": [
+                {
+                  "id": "v2-career-lang-02",
+                  "title": "病句与歧义辨析",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "片段阅读与主旨概括",
+              "points": [
+                {
+                  "id": "v2-career-lang-03",
+                  "title": "片段阅读与主旨概括",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "细节判断与词句理解",
+              "points": [
+                {
+                  "id": "v2-career-lang-04",
+                  "title": "细节判断与词句理解",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "语句排序与语句衔接",
+              "points": [
+                {
+                  "id": "v2-career-lang-05",
+                  "title": "语句排序与语句衔接",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "应用文与职场表达",
+              "points": [
+                {
+                  "id": "v2-career-lang-06",
+                  "title": "应用文与职场表达",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "career-quant",
+          "title": "数量关系与资料分析",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "计算与估算技巧",
+              "points": [
+                {
+                  "id": "v2-career-quant-01",
+                  "title": "计算与估算技巧",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "比例、百分数与平均数",
+              "points": [
+                {
+                  "id": "v2-career-quant-02",
+                  "title": "比例、百分数与平均数",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "行程、工程与利润问题",
+              "points": [
+                {
+                  "id": "v2-career-quant-03",
+                  "title": "行程、工程与利润问题",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "统计表与数据材料阅读",
+              "points": [
+                {
+                  "id": "v2-career-quant-04",
+                  "title": "统计表与数据材料阅读",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "增长率、比重与平均数",
+              "points": [
+                {
+                  "id": "v2-career-quant-05",
+                  "title": "增长率、比重与平均数",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "资料分析综合与陷阱识别",
+              "points": [
+                {
+                  "id": "v2-career-quant-06",
+                  "title": "资料分析综合与陷阱识别",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "career-logic",
+          "title": "判断推理与职业素养",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "数字推理与数列规律",
+              "points": [
+                {
+                  "id": "v2-career-logic-01",
+                  "title": "数字推理与数列规律",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "定义判断",
+              "points": [
+                {
+                  "id": "v2-career-logic-02",
+                  "title": "定义判断",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "类比推理",
+              "points": [
+                {
+                  "id": "v2-career-logic-03",
+                  "title": "类比推理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "逻辑判断：必然性推理",
+              "points": [
+                {
+                  "id": "v2-career-logic-04",
+                  "title": "逻辑判断：必然性推理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "逻辑判断：可能性推理",
+              "points": [
+                {
+                  "id": "v2-career-logic-05",
+                  "title": "逻辑判断：可能性推理",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "职业素养、企业文化与常识判断",
+              "points": [
+                {
+                  "id": "v2-career-logic-06",
+                  "title": "职业素养、企业文化与常识判断",
+                  "layer": "v2",
+                  "sourceFile": "v2/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-career",
+          "title": "通识扩展·公共基础与职业素养",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-career-ethics",
+                  "title": "职业道德与劳动安全",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-career-communication",
+                  "title": "职场沟通与团队协作",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-career-office-writing",
+                  "title": "常用办公文书写作",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-career-office-software",
+                  "title": "办公软件综合应用",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-career-data-reasoning",
+                  "title": "资料分析与逻辑判断",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                },
+                {
+                  "id": "ext-career-job-search",
+                  "title": "求职面试与职业适应",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ext-hr",
+          "title": "通识扩展·人力资源管理基础",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "通识扩展知识点",
+              "points": [
+                {
+                  "id": "ext-biz-hr",
+                  "title": "人力资源管理基础",
+                  "layer": "extension",
+                  "sourceFile": "extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1413 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01",
+  "stageId": "junior",
+  "description": "初中关系图第一阶段只读节点清单：35 个 v1 种子锚点 + 134 个 jext-* 扩展锚点，共 169 个节点；jfine-* 细点不纳入。sourceFile 相对 question-bank-v1 根目录。",
+  "grouping": "direction=学科/领域（15 个扩展学科 + v1 的经济与决策、学习与心理）；course=来源层（v1 种子 / 全科扩展）；chapter=占位来源章；节点 ID/标题逐字取自现有源，未改写。",
+  "sources": [
+    {
+      "layer": "v1",
+      "nodes": 35,
+      "path": "junior/junior-*/bank/points/*.json"
+    },
+    {
+      "layer": "extension",
+      "nodes": 134,
+      "path": "junior/extension/taxonomy.json"
+    }
+  ],
+  "directions": [
+    {
+      "id": "chinese",
+      "title": "语文",
+      "courses": [
+        {
+          "id": "jext-chinese",
+          "title": "语文（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-chinese-pronunciation",
+                  "title": "字音字形与书写规范",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-vocabulary",
+                  "title": "词语、成语与近义辨析",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-sentence",
+                  "title": "病句辨析与修改",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-punctuation-rhetoric",
+                  "title": "标点符号与修辞手法",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-literary-culture",
+                  "title": "文学文化常识与名著阅读",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-classics-recitation",
+                  "title": "古诗文默写与名句理解",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-classical-reading",
+                  "title": "文言实词、虚词与翻译",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-poetry-appreciation",
+                  "title": "古诗词鉴赏",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-narrative-reading",
+                  "title": "记叙文阅读",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-expository-reading",
+                  "title": "说明文与非连续性文本阅读",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-argumentative-reading",
+                  "title": "议论文阅读",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chinese-writing",
+                  "title": "写作与语言综合运用",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "数学",
+      "courses": [
+        {
+          "id": "junior-math-v1",
+          "title": "初中数学（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "junior-math-congruent-triangles",
+                  "title": "全等三角形",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-math/bank/points/junior-math-congruent-triangles.json"
+                },
+                {
+                  "id": "junior-math-inverse-proportion",
+                  "title": "反比例函数",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-math/bank/points/junior-math-inverse-proportion.json"
+                },
+                {
+                  "id": "junior-math-linear-system",
+                  "title": "二元一次方程组",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-math/bank/points/junior-math-linear-system.json"
+                },
+                {
+                  "id": "math-pythagorean",
+                  "title": "勾股定理",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-math/bank/points/math-pythagorean.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jext-math",
+          "title": "数学（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-math-real-numbers",
+                  "title": "有理数与实数",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-integral-expressions",
+                  "title": "整式与因式分解",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-fractions-radicals",
+                  "title": "分式与二次根式",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-equations",
+                  "title": "方程与方程组",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-inequalities",
+                  "title": "不等式与不等式组",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-linear-functions",
+                  "title": "一次函数",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-inverse-proportion",
+                  "title": "反比例函数",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-quadratic-functions",
+                  "title": "二次函数",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-triangles-congruence",
+                  "title": "三角形与全等",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-pythagorean",
+                  "title": "勾股定理与直角三角形",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-similarity-trigonometry",
+                  "title": "相似三角形与锐角三角函数",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-quadrilaterals",
+                  "title": "四边形",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-circles",
+                  "title": "圆",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-transformations-views",
+                  "title": "图形变换与视图投影",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-statistics-probability",
+                  "title": "统计与概率",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-math-modeling",
+                  "title": "数学建模与综合应用",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": "英语",
+      "courses": [
+        {
+          "id": "jext-english",
+          "title": "英语（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-english-phonetics-vocabulary",
+                  "title": "语音、词汇与拼读",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-nouns-pronouns",
+                  "title": "名词、代词与冠词",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-adjectives-adverbs",
+                  "title": "形容词、副词与介词",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-verb-tenses",
+                  "title": "动词时态与语态",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-modal-nonfinite",
+                  "title": "情态动词与非谓语动词",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-sentence-patterns",
+                  "title": "句子成分与基本句型",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-complex-sentences",
+                  "title": "并列句与复合句",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-cloze",
+                  "title": "完形填空",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-reading",
+                  "title": "阅读理解",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-dialogue",
+                  "title": "补全对话与情景交际",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-task-reading",
+                  "title": "任务型阅读与信息转换",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-english-writing",
+                  "title": "书面表达",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morality",
+      "title": "道德与法治",
+      "courses": [
+        {
+          "id": "jext-morality",
+          "title": "道德与法治（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-morality-growth",
+                  "title": "青春成长与自我认识",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-relationships",
+                  "title": "友谊、师生与家庭交往",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-life-emotions",
+                  "title": "生命教育与情绪管理",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-collective-rules",
+                  "title": "集体生活、规则与社会秩序",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-law-constitution",
+                  "title": "法律基础与宪法",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-rights-obligations",
+                  "title": "公民权利与义务",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-state-governance",
+                  "title": "国家机构与民主法治",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-culture-ecology",
+                  "title": "文化自信与生态文明",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-development-innovation",
+                  "title": "富强发展与创新驱动",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-morality-world-future",
+                  "title": "世界舞台与中国担当",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "历史",
+      "courses": [
+        {
+          "id": "jext-history",
+          "title": "历史（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-history-ancient-1",
+                  "title": "史前时期与夏商周",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-ancient-2",
+                  "title": "春秋战国与秦汉",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-ancient-3",
+                  "title": "三国两晋南北朝与隋唐",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-ancient-4",
+                  "title": "宋元明清",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-modern-1",
+                  "title": "列强侵略与近代化探索",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-modern-2",
+                  "title": "辛亥革命与新民主主义革命",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-modern-3",
+                  "title": "抗日战争与解放战争",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-prc-1",
+                  "title": "新中国成立与社会主义建设",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-prc-2",
+                  "title": "改革开放与中国特色社会主义",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-world-1",
+                  "title": "古代亚非欧文明与中古世界",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-world-2",
+                  "title": "走向近代、资本主义制度与工业革命",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-history-world-3",
+                  "title": "两次世界大战、冷战与当代世界",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "地理",
+      "courses": [
+        {
+          "id": "junior-earth-v1",
+          "title": "天文与地球（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "earth-moon-phases",
+                  "title": "月相",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-earth/bank/points/earth-moon-phases.json"
+                },
+                {
+                  "id": "earth-plate-tectonics",
+                  "title": "板块运动",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-earth/bank/points/earth-plate-tectonics.json"
+                },
+                {
+                  "id": "earth-seasons",
+                  "title": "四季成因",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-earth/bank/points/earth-seasons.json"
+                },
+                {
+                  "id": "earth-water-cycle",
+                  "title": "水循环",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-earth/bank/points/earth-water-cycle.json"
+                },
+                {
+                  "id": "junior-earth-day-night-time-zones",
+                  "title": "昼夜交替与时区",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-earth/bank/points/junior-earth-day-night-time-zones.json"
+                },
+                {
+                  "id": "junior-earth-solar-system",
+                  "title": "太阳系与八大行星",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-earth/bank/points/junior-earth-solar-system.json"
+                },
+                {
+                  "id": "junior-earth-weather-climate",
+                  "title": "天气与气候",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-earth/bank/points/junior-earth-weather-climate.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jext-geography",
+          "title": "地理（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-geography-earth-map",
+                  "title": "地球与地图",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-land-sea",
+                  "title": "陆地和海洋",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-weather-climate",
+                  "title": "天气与气候",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-world-regions",
+                  "title": "世界居民、大洲与地区",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-china-territory",
+                  "title": "中国疆域、人口与民族",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-china-terrain",
+                  "title": "中国地形、地势与气候",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-china-rivers",
+                  "title": "中国河流、湖泊与自然灾害",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-china-resources",
+                  "title": "中国自然资源与经济发展",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-china-regions",
+                  "title": "中国区域差异与区域发展",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-geography-sustainability",
+                  "title": "人地协调与地理实践",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "物理",
+      "courses": [
+        {
+          "id": "junior-physics-v1",
+          "title": "初中物理（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "junior-physics-density",
+                  "title": "密度与物质鉴别",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-physics/bank/points/junior-physics-density.json"
+                },
+                {
+                  "id": "junior-physics-series-parallel-circuits",
+                  "title": "串联与并联电路",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-physics/bank/points/junior-physics-series-parallel-circuits.json"
+                },
+                {
+                  "id": "junior-physics-sound",
+                  "title": "声音的产生与传播",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-physics/bank/points/junior-physics-sound.json"
+                },
+                {
+                  "id": "physics-energy-conservation",
+                  "title": "能量守恒",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-physics/bank/points/physics-energy-conservation.json"
+                },
+                {
+                  "id": "physics-newton-first",
+                  "title": "牛顿第一定律",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-physics/bank/points/physics-newton-first.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jext-physics",
+          "title": "物理（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-physics-motion",
+                  "title": "机械运动与参照物",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-sound",
+                  "title": "声现象",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-thermal",
+                  "title": "物态变化与内能",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-optics",
+                  "title": "光现象与透镜",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-mass-density",
+                  "title": "质量与密度",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-force-motion",
+                  "title": "力、运动和力",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-pressure-buoyancy",
+                  "title": "压强与浮力",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-work-energy",
+                  "title": "功、机械能与简单机械",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-circuits",
+                  "title": "电流、电路与电压电阻",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-ohm-power",
+                  "title": "欧姆定律与电功率",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-electromagnetism",
+                  "title": "电与磁、信息与能源",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-physics-experiments",
+                  "title": "物理实验与科学探究",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "title": "化学",
+      "courses": [
+        {
+          "id": "junior-chemistry-v1",
+          "title": "初中化学（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "chemistry-acid-base",
+                  "title": "酸碱中和",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-chemistry/bank/points/chemistry-acid-base.json"
+                },
+                {
+                  "id": "chemistry-atomic-structure",
+                  "title": "原子结构",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-chemistry/bank/points/chemistry-atomic-structure.json"
+                },
+                {
+                  "id": "junior-chemistry-conservation-of-mass",
+                  "title": "质量守恒定律",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-chemistry/bank/points/junior-chemistry-conservation-of-mass.json"
+                },
+                {
+                  "id": "junior-chemistry-physical-chemical-change",
+                  "title": "物理变化与化学变化",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-chemistry/bank/points/junior-chemistry-physical-chemical-change.json"
+                },
+                {
+                  "id": "junior-chemistry-solution",
+                  "title": "溶解与溶液",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-chemistry/bank/points/junior-chemistry-solution.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jext-chemistry",
+          "title": "化学（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-chemistry-matter-oxygen",
+                  "title": "物质的变化、空气与氧气",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-particles-elements",
+                  "title": "分子、原子与元素",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-water-solutions",
+                  "title": "水与溶液",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-equations-mass",
+                  "title": "化学方程式与质量守恒",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-carbon",
+                  "title": "碳和碳的氧化物",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-metals",
+                  "title": "金属与金属材料",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-acids-bases",
+                  "title": "常见的酸和碱",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-salts",
+                  "title": "盐、化肥与酸碱盐综合",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-life-materials",
+                  "title": "化学与生活、材料与能源",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-chemistry-experiments",
+                  "title": "化学实验、计算与探究",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "title": "生物",
+      "courses": [
+        {
+          "id": "junior-biology-v1",
+          "title": "初中生物（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "biology-cellular-respiration",
+                  "title": "细胞呼吸",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-biology/bank/points/biology-cellular-respiration.json"
+                },
+                {
+                  "id": "biology-photosynthesis",
+                  "title": "光合作用",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-biology/bank/points/biology-photosynthesis.json"
+                },
+                {
+                  "id": "junior-biology-blood-circulation",
+                  "title": "血液循环",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-biology/bank/points/junior-biology-blood-circulation.json"
+                },
+                {
+                  "id": "junior-biology-cell-structure",
+                  "title": "细胞的基本结构",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-biology/bank/points/junior-biology-cell-structure.json"
+                },
+                {
+                  "id": "junior-biology-heredity-dominance",
+                  "title": "基因的显性与隐性",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-biology/bank/points/junior-biology-heredity-dominance.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jext-biology",
+          "title": "生物（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-biology-cells-levels",
+                  "title": "细胞与生物体结构层次",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-ecosystems",
+                  "title": "生物与环境、生态系统",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-plants",
+                  "title": "绿色植物的类群与生活",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-photosynthesis-respiration",
+                  "title": "光合作用与呼吸作用",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-human-nutrition-respiration",
+                  "title": "人体营养、呼吸与循环",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-human-regulation",
+                  "title": "人体排泄、神经与激素调节",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-reproduction-development",
+                  "title": "生殖、发育与青春期",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-genetics-evolution",
+                  "title": "遗传、变异与生物进化",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-microbes-biotech",
+                  "title": "微生物、生物技术与健康生活",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-biology-biodiversity",
+                  "title": "生物多样性、分类与保护",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it",
+      "title": "信息科技",
+      "courses": [
+        {
+          "id": "junior-tech-v1",
+          "title": "计算机与逻辑（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "junior-tech-internet-ip",
+                  "title": "互联网与IP地址",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-tech/bank/points/junior-tech-internet-ip.json"
+                },
+                {
+                  "id": "junior-tech-password-security",
+                  "title": "密码与信息安全",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-tech/bank/points/junior-tech-password-security.json"
+                },
+                {
+                  "id": "junior-tech-variable-assignment",
+                  "title": "变量与赋值",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-tech/bank/points/junior-tech-variable-assignment.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jext-it",
+          "title": "信息科技（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-it-data-encoding",
+                  "title": "数据、编码与数字表示",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-it-algorithm-flowchart",
+                  "title": "算法与流程图",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-it-programming-basics",
+                  "title": "变量、数据类型与顺序结构",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-it-control-structures",
+                  "title": "分支、循环与程序调试",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-it-data-structures",
+                  "title": "列表、字符串与模块化",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-it-network",
+                  "title": "互联网、IP 地址与网络协议",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-it-security",
+                  "title": "密码、加密与网络安全",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-it-intelligent-systems",
+                  "title": "物联网、人工智能与信息社会责任",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "科学",
+      "courses": [
+        {
+          "id": "jext-science",
+          "title": "科学（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-science-inquiry",
+                  "title": "科学探究与问题提出",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-science-measurement",
+                  "title": "测量、误差与实验规范",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-science-data",
+                  "title": "数据处理、图像与证据推理",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-science-engineering",
+                  "title": "跨学科实践与工程设计",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pe",
+      "title": "体育与健康",
+      "courses": [
+        {
+          "id": "jext-pe",
+          "title": "体育与健康（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-pe-fitness",
+                  "title": "体能发展与运动负荷",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-pe-track-ball",
+                  "title": "田径与球类运动技能",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-pe-injury-health",
+                  "title": "运动损伤预防与急救",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-pe-healthy-life",
+                  "title": "健康生活方式与心理调适",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "title": "艺术",
+      "courses": [
+        {
+          "id": "jext-art",
+          "title": "艺术（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-art-music-theory",
+                  "title": "音乐基础与识谱",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-art-music-appreciation",
+                  "title": "中外音乐欣赏",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-art-visual-elements",
+                  "title": "美术造型、色彩与构图",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-art-chinese-art",
+                  "title": "中国画、书法与传统工艺",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-art-world-art",
+                  "title": "世界美术与设计鉴赏",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-art-creativity",
+                  "title": "艺术表现与创意实践",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labor",
+      "title": "劳动",
+      "courses": [
+        {
+          "id": "jext-labor",
+          "title": "劳动（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-labor-daily-cooking",
+                  "title": "生活劳动与营养烹饪",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-labor-home-maintenance",
+                  "title": "家居整理与常见工具使用",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-labor-planting-craft",
+                  "title": "种植养护与手工制作",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-labor-service-career",
+                  "title": "服务性劳动与职业体验",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "综合实践",
+      "courses": [
+        {
+          "id": "jext-practice",
+          "title": "综合实践（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "全科扩展锚点",
+              "points": [
+                {
+                  "id": "jext-practice-topic-design",
+                  "title": "选题与方案设计",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-practice-research-methods",
+                  "title": "访谈、问卷与信息搜集",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-practice-implementation",
+                  "title": "实施、安全与团队协作",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                },
+                {
+                  "id": "jext-practice-presentation",
+                  "title": "成果表达、展示与反思",
+                  "layer": "extension",
+                  "sourceFile": "junior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "title": "经济与决策",
+      "courses": [
+        {
+          "id": "junior-economics-v1",
+          "title": "经济与决策（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "junior-economics-advertising",
+                  "title": "广告与消费决策",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-economics/bank/points/junior-economics-advertising.json"
+                },
+                {
+                  "id": "junior-economics-budget",
+                  "title": "收支与预算",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-economics/bank/points/junior-economics-budget.json"
+                },
+                {
+                  "id": "junior-economics-risk-insurance",
+                  "title": "风险与保险",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-economics/bank/points/junior-economics-risk-insurance.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "学习与心理",
+      "courses": [
+        {
+          "id": "junior-learning-v1",
+          "title": "学习与心理（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子锚点",
+              "points": [
+                {
+                  "id": "junior-learning-growth-mindset",
+                  "title": "成长型思维",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-learning/bank/points/junior-learning-growth-mindset.json"
+                },
+                {
+                  "id": "junior-learning-metacognition",
+                  "title": "元认知与自我检查",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-learning/bank/points/junior-learning-metacognition.json"
+                },
+                {
+                  "id": "junior-learning-sleep-memory",
+                  "title": "睡眠与记忆",
+                  "layer": "v1",
+                  "sourceFile": "junior/junior-learning/bank/points/junior-learning-sleep-memory.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

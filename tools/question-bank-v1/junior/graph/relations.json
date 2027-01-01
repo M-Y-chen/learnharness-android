@@ -1,0 +1,2516 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01",
+  "status": "full",
+  "description": "初中知识网络第一阶段关系图：以 169 个有题锚点为节点，按 prerequisite/related/contrast/appliesTo 四类关系标注；覆盖 35 个 v1 种子点与 134 个 jext-* 扩展锚点。",
+  "nodeSource": "nodes.json",
+  "relationTypes": "relation-types.json",
+  "stats": {
+    "nodes": 169,
+    "edges": 310,
+    "byType": {
+      "prerequisite": 116,
+      "related": 102,
+      "contrast": 16,
+      "appliesTo": 76
+    },
+    "strength": {
+      "strong": 109,
+      "medium": 201,
+      "weak": 0
+    },
+    "source": {
+      "editorial": 310,
+      "legacy-related": 0,
+      "derived": 0
+    },
+    "crossCourse": 84,
+    "crossDirection": 38,
+    "multiTypePairs": 0,
+    "components": 1,
+    "largestComponent": 169,
+    "warnings": 0
+  },
+  "edges": [
+    {
+      "from": "biology-photosynthesis",
+      "to": "jext-biology-photosynthesis-respiration",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "光合作用的原料、条件、产物及光能转化，是进一步分析光合速率、探究实验与生产应用的前提。"
+    },
+    {
+      "from": "chemistry-atomic-structure",
+      "to": "junior-chemistry-conservation-of-mass",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "原子由原子核和核外电子构成、质子数决定元素种类，为反应前后原子种类与质量不变的微观解释提供结构基础。"
+    },
+    {
+      "from": "earth-plate-tectonics",
+      "to": "jext-geography-china-terrain",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "板块碰撞挤压隆起形成喜马拉雅山和青藏高原，是理解我国主要山脉、高原分布及地势格局成因的基础。"
+    },
+    {
+      "from": "earth-plate-tectonics",
+      "to": "jext-geography-land-sea",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "板块碰撞挤压与张裂分离的机制，是解释海陆变迁、喜马拉雅山脉形成和火山地震带分布的前提。"
+    },
+    {
+      "from": "earth-water-cycle",
+      "to": "jext-geography-china-resources",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "水循环是淡水资源更新的基础，理解降水、径流与下渗才能分析水资源分布、调配与节水。"
+    },
+    {
+      "from": "earth-water-cycle",
+      "to": "jext-geography-china-rivers",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "蒸发、降水、下渗与径流环节，是理解河流补给、内流河与外流河水文特征及洪涝成因的基础。"
+    },
+    {
+      "from": "earth-water-cycle",
+      "to": "jext-geography-weather-climate",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "水循环的蒸发、凝结与降水环节，是理解降水形成、降水分布规律和气候类型的基础。"
+    },
+    {
+      "from": "jext-art-music-theory",
+      "to": "jext-art-music-appreciation",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "音符时值、拍号、力度与速度记号是识别作品节奏、节拍和情绪特征的直接工具，不识谱难以从音乐要素入手欣赏评析。"
+    },
+    {
+      "from": "jext-art-visual-elements",
+      "to": "jext-art-chinese-art",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "点、线、面、体、明暗等造型要素和疏密、留白等构图手段，是理解中国画以线造型、墨色浓淡与空间意境的基础。"
+    },
+    {
+      "from": "jext-art-visual-elements",
+      "to": "jext-art-world-art",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "色彩冷暖与对比、明暗、焦点透视和构图知识，是分析西方绘画的色彩笔触、空间纵深与设计视觉层次的基础。"
+    },
+    {
+      "from": "jext-biology-cells-levels",
+      "to": "biology-cellular-respiration",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "线粒体的结构与功能，是理解有氧呼吸主要场所、有机物彻底氧化与能量释放的基础。"
+    },
+    {
+      "from": "jext-biology-cells-levels",
+      "to": "biology-photosynthesis",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "叶绿体的结构与功能，是理解光合作用场所、光能转化与有机物合成的基础。"
+    },
+    {
+      "from": "jext-biology-cells-levels",
+      "to": "jext-biology-genetics-evolution",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "细胞分裂时染色体先复制再平均分配、细胞核含遗传物质，是理解染色体与基因传递的基础。"
+    },
+    {
+      "from": "jext-biology-cells-levels",
+      "to": "jext-biology-human-nutrition-respiration",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "人体的上皮、结缔、肌肉、神经组织及器官系统层次，是学习消化、呼吸和循环系统的基础。"
+    },
+    {
+      "from": "jext-biology-cells-levels",
+      "to": "jext-biology-plants",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "植物体的组织与器官层次、细胞结构知识，是理解根尖分区、输导组织和气孔功能的基础。"
+    },
+    {
+      "from": "jext-biology-human-nutrition-respiration",
+      "to": "jext-biology-human-regulation",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "血液成分、气体交换与循环途径，是理解肾单位滤过重吸收、激素随血液运输及血糖调节的前提。"
+    },
+    {
+      "from": "jext-biology-human-regulation",
+      "to": "jext-biology-reproduction-development",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "激素调节的概念及其与神经调节的关系，是理解青春期第二性征和性激素变化的基础。"
+    },
+    {
+      "from": "jext-biology-plants",
+      "to": "jext-biology-photosynthesis-respiration",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "根吸收水分、导管运输、气孔开闭与种子萌发等植物生活知识，为分析光合呼吸原料与实验提供基础。"
+    },
+    {
+      "from": "jext-biology-reproduction-development",
+      "to": "junior-biology-heredity-dominance",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "精子、卵细胞与受精过程，是理解杂交实验中生殖细胞类型及后代基因组合的前提。"
+    },
+    {
+      "from": "jext-chemistry-acids-bases",
+      "to": "jext-chemistry-salts",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "复分解反应条件、酸碱盐之间的反应及变质检验，都需以酸和碱的性质与中和反应为基础。"
+    },
+    {
+      "from": "jext-chemistry-equations-mass",
+      "to": "jext-chemistry-acids-bases",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "酸和碱的通性、中和反应及溶质质量分数计算，均需正确书写方程式并运用质量守恒进行定量分析。"
+    },
+    {
+      "from": "jext-chemistry-equations-mass",
+      "to": "jext-chemistry-carbon",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "碳燃烧、二氧化碳制取与一氧化碳还原等反应都需书写方程式并计算，方程式能力是这些内容的前提。"
+    },
+    {
+      "from": "jext-chemistry-equations-mass",
+      "to": "jext-chemistry-metals",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "金属与氧气、酸、盐溶液反应的方程式书写和含杂质计算，都依赖守恒与方程式质量关系。"
+    },
+    {
+      "from": "jext-chemistry-particles-elements",
+      "to": "jext-chemistry-equations-mass",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "化学式、化合价与原子守恒是正确书写和配平方程式的前提，元素质量关系也来自微粒组成。"
+    },
+    {
+      "from": "jext-chemistry-water-solutions",
+      "to": "jext-chemistry-salts",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "粗盐提纯的溶解、过滤、蒸发步骤和混合样品分析中的溶质质量分数计算，都需以溶液知识为基础。"
+    },
+    {
+      "from": "jext-chinese-classical-reading",
+      "to": "jext-chinese-poetry-appreciation",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "读懂诗句依赖文言实词、虚词与句意翻译，文言基础不足会直接阻碍诗歌鉴赏。"
+    },
+    {
+      "from": "jext-chinese-classics-recitation",
+      "to": "jext-chinese-classical-reading",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "背诵积累形成文言语感并储备常用词句，是读懂浅易文言文、据语境推断词义的基础。"
+    },
+    {
+      "from": "jext-chinese-pronunciation",
+      "to": "jext-chinese-classics-recitation",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "字音字形训练中的同音字、形近字辨析，能直接减少古诗文默写中的错别字。"
+    },
+    {
+      "from": "jext-chinese-pronunciation",
+      "to": "jext-chinese-vocabulary",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "识字辨音是准确认读、理解词语和辨析近义成语的前提，字形字音不清会直接误读误写。"
+    },
+    {
+      "from": "jext-english-adjectives-adverbs",
+      "to": "jext-english-sentence-patterns",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "形容词常作定语、副词常作状语，先掌握两类词的句法功能，才能准确识别句子成分与主系表等句型。"
+    },
+    {
+      "from": "jext-english-nouns-pronouns",
+      "to": "jext-english-sentence-patterns",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "主语、宾语、表语多由名词或代词充当，先分清名词单复数、代词格与冠词用法，才能准确划分句子成分。"
+    },
+    {
+      "from": "jext-english-phonetics-vocabulary",
+      "to": "jext-english-adjectives-adverbs",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "形容词、副词的意义、-ly 构成和比较级拼写都以词汇积累为前提，词义不清也难判断修饰关系。"
+    },
+    {
+      "from": "jext-english-phonetics-vocabulary",
+      "to": "jext-english-cloze",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "完形填空直接考查语境词汇辨析、固定搭配与拼写词形，词汇量和词义推断是做题的直接基础。"
+    },
+    {
+      "from": "jext-english-phonetics-vocabulary",
+      "to": "jext-english-nouns-pronouns",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "名词复数拼写、a/an 的读音依据和代词指代，都依赖单词读音与词义积累，词汇不足会直接卡住。"
+    },
+    {
+      "from": "jext-english-phonetics-vocabulary",
+      "to": "jext-english-reading",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "阅读的细节定位、词义猜测和同义复现都要靠核心词汇支撑，词汇量不足会直接阻碍篇章理解。"
+    },
+    {
+      "from": "jext-english-sentence-patterns",
+      "to": "jext-english-complex-sentences",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "从句在句中作状语、宾语或定语，先能划分主句成分和修饰关系，才能判断从句类型与连接词。"
+    },
+    {
+      "from": "jext-english-sentence-patterns",
+      "to": "jext-english-modal-nonfinite",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "情态动词后接原形、不定式作宾补或状语，需先识别谓语、宾语和宾补等成分，才能判断用谓语还是非谓语。"
+    },
+    {
+      "from": "jext-english-sentence-patterns",
+      "to": "jext-english-verb-tenses",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "时态语态要先找出主语和谓语、判断主谓一致和主被动关系，句子成分不清就难以确定谓语形式。"
+    },
+    {
+      "from": "jext-english-verb-tenses",
+      "to": "jext-english-complex-sentences",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宾语从句、状语从句的时态呼应和主从句时态一致，以掌握常见时态的形式与意义为前提。"
+    },
+    {
+      "from": "jext-english-verb-tenses",
+      "to": "jext-english-reading",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "记叙文按时间线索叙述，掌握时态形式与时间状语才能判断动作先后和事件关系。"
+    },
+    {
+      "from": "jext-geography-china-regions",
+      "to": "jext-geography-sustainability",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "四大区域差异、因地制宜与优势互补的分析，是理解人地协调和可持续发展原则的直接基础。"
+    },
+    {
+      "from": "jext-geography-china-resources",
+      "to": "jext-geography-china-regions",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "自然资源分布与农业、工业、交通发展格局，是分析区域差异、因地制宜和优势互补的前提。"
+    },
+    {
+      "from": "jext-geography-china-resources",
+      "to": "jext-geography-sustainability",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "资源总量丰富、人均不足与时空分布不均的国情，是理解节约资源国策、清洁能源与绿色发展的基础。"
+    },
+    {
+      "from": "jext-geography-china-rivers",
+      "to": "jext-geography-china-regions",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "长江黄河等河流与湖泊构成区域自然特征和发展条件，是分析长三角、珠三角及三江源区域差异的基础。"
+    },
+    {
+      "from": "jext-geography-china-rivers",
+      "to": "jext-geography-china-resources",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "长江黄河、湖泊与水文特征关系水能开发、航运和灌溉，是理解水资源分布、跨流域调水与农业发展的前提。"
+    },
+    {
+      "from": "jext-geography-china-terrain",
+      "to": "jext-geography-china-regions",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "四大地理区域界线由气候、降水与地形地势主导，我国地形气候特征是划分区域和分析区域特征的前提。"
+    },
+    {
+      "from": "jext-geography-china-terrain",
+      "to": "jext-geography-china-resources",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "地形、气候与降水的地区差异决定土地与水资源分布，是理解东耕西牧格局和农业因地制宜的基础。"
+    },
+    {
+      "from": "jext-geography-china-terrain",
+      "to": "jext-geography-china-rivers",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "地势西高东低使大河向东流、阶梯交界水能丰富，地形与气候还决定河流水文和洪涝特征。"
+    },
+    {
+      "from": "jext-geography-china-territory",
+      "to": "jext-geography-china-terrain",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "我国位于亚洲东部、太平洋西岸的海陆位置与纬度位置，是理解季风气候显著和气候差异的基础。"
+    },
+    {
+      "from": "jext-geography-earth-map",
+      "to": "earth-seasons",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "地球公转、地轴倾斜、太阳直射点移动与昼夜长短变化，是理解四季成因和季节差异的基础。"
+    },
+    {
+      "from": "jext-geography-earth-map",
+      "to": "jext-geography-land-sea",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "经纬网定位、半球判断与地图三要素，是判读七大洲、四大洋分布及大洲分界线的工具基础。"
+    },
+    {
+      "from": "jext-geography-earth-map",
+      "to": "junior-earth-day-night-time-zones",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "地球自转方向、周期及昼夜交替与时间差异，是进一步划分时区、换算区时的直接基础。"
+    },
+    {
+      "from": "jext-geography-land-sea",
+      "to": "jext-geography-china-territory",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "我国位于亚洲东部、太平洋西岸，判断领土范围与陆上邻国需以七大洲、四大洋及海陆分布为背景。"
+    },
+    {
+      "from": "jext-geography-land-sea",
+      "to": "jext-geography-weather-climate",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "海陆分布与海陆位置是影响气温降水的重要因素，认识海陆格局是理解季风气候与气候类型分布的基础。"
+    },
+    {
+      "from": "jext-geography-land-sea",
+      "to": "jext-geography-world-regions",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "七大洲、四大洋及大洲分界线，是判断世界人口分布、主要地区位置与自然特征的前提。"
+    },
+    {
+      "from": "jext-geography-weather-climate",
+      "to": "jext-geography-china-terrain",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "气温分布、降水规律、气候类型及影响因素，是分析我国气候特征、温度带干湿区和季风影响的前提。"
+    },
+    {
+      "from": "jext-geography-weather-climate",
+      "to": "jext-geography-world-regions",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "气温降水分布规律与气候类型判读，是分析世界人口分布、传统民居和区域自然特征的基础。"
+    },
+    {
+      "from": "jext-history-ancient-1",
+      "to": "jext-history-ancient-2",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "西周分封制与夏商周早期国家，是理解春秋战国社会变革、商鞅变法和秦朝郡县制的前提。"
+    },
+    {
+      "from": "jext-history-ancient-2",
+      "to": "jext-history-ancient-3",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "秦汉统一多民族国家与丝绸之路、佛教传入，是理解魏晋南北朝分裂后隋唐重建大一统和开放交流的基础。"
+    },
+    {
+      "from": "jext-history-ancient-3",
+      "to": "jext-history-ancient-4",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "魏晋江南开发与隋唐大运河为宋代经济重心南移奠定基础；科举制在隋唐创立，宋明清沿用而渐趋僵化。"
+    },
+    {
+      "from": "jext-history-ancient-4",
+      "to": "jext-history-modern-1",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "清朝闭关锁国与专制强化是鸦片战争前落后挨打的内部背景，明清对边疆的管辖又为近代反侵略提供基础。"
+    },
+    {
+      "from": "jext-history-modern-1",
+      "to": "jext-history-modern-2",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "列强侵略加深民族危机，戊戌变法失败说明改良道路走不通；新文化运动的思想启蒙为五四运动准备了条件。"
+    },
+    {
+      "from": "jext-history-modern-2",
+      "to": "jext-history-modern-3",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "长征胜利使革命转危为安，中共调整政策推动抗日民族统一战线形成，为全民族抗战奠定基础。"
+    },
+    {
+      "from": "jext-history-modern-3",
+      "to": "jext-history-prc-1",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "抗日战争胜利提高中国国际地位，解放战争胜利推翻国民党政权，为新中国成立奠定基础。"
+    },
+    {
+      "from": "jext-history-prc-1",
+      "to": "jext-history-prc-2",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "社会主义基本制度建立和建设探索的成就与教训，是十一届三中全会作出改革开放决策的历史前提。"
+    },
+    {
+      "from": "jext-history-world-1",
+      "to": "jext-history-world-2",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文艺复兴借助复兴古希腊罗马文化，西欧城市与大学兴起提供社会土壤；雅典民主、罗马法影响近代欧美制度。"
+    },
+    {
+      "from": "jext-history-world-2",
+      "to": "jext-history-world-3",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "第二次工业革命使主要资本主义国家进入垄断阶段，政治经济发展不平衡加剧，列强争夺殖民地埋下一战祸根。"
+    },
+    {
+      "from": "jext-it-algorithm-flowchart",
+      "to": "jext-it-control-structures",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "判断框的双出口与循环回边，对应分支的条件取舍和循环的重复执行，先读顺流程图再写控制语句更易把握边界。"
+    },
+    {
+      "from": "jext-it-control-structures",
+      "to": "jext-it-data-structures",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "列表遍历要靠循环逐个取元素，函数内又常含条件判断，先掌握分支循环，才能读懂并修改数据处理的程序。"
+    },
+    {
+      "from": "jext-it-data-encoding",
+      "to": "jext-it-programming-basics",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二进制与字符编码说明整数、字符在机器中的表示，先懂数据如何编码，才能理解不同数据类型为何要区分与转换。"
+    },
+    {
+      "from": "jext-it-network",
+      "to": "jext-it-intelligent-systems",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物联网“感知—传输—处理—控制”中的传输依赖 IP 寻址与数据包转发，先懂网络协议才能分析设备联网与隐私泄露风险。"
+    },
+    {
+      "from": "jext-it-network",
+      "to": "jext-it-security",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "HTTPS 的加密保护与公共 Wi-Fi 的窃听风险，都要放在数据包经多段转发的场景中理解，网络协议是安全分析的基础。"
+    },
+    {
+      "from": "jext-it-programming-basics",
+      "to": "jext-it-control-structures",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "分支和循环要反复读写变量、做比较运算并追踪输入输出，变量赋值与顺序执行不熟，就读不懂控制语句的执行过程。"
+    },
+    {
+      "from": "jext-it-programming-basics",
+      "to": "jext-it-data-structures",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "列表和字符串建立在变量、数据类型与运算之上，函数调用还要追踪参数和返回值，顺序程序基础不牢就难以推演结果。"
+    },
+    {
+      "from": "jext-math-equations",
+      "to": "jext-math-inequalities",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "解一元一次不等式的移项、合并同类项、系数化为1与解一元一次方程步骤一致，方程是直接基础。"
+    },
+    {
+      "from": "jext-math-equations",
+      "to": "jext-math-linear-functions",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "待定系数法求一次函数解析式要解方程组，一次函数与一元一次方程的解也相互对应，需先会解方程。"
+    },
+    {
+      "from": "jext-math-equations",
+      "to": "jext-math-quadratic-functions",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二次函数与x轴交点个数、判别式及方程型最值，都以一元二次方程的解法与根的判别式为基础。"
+    },
+    {
+      "from": "jext-math-fractions-radicals",
+      "to": "jext-math-equations",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分式方程需先去分母转化为整式方程，并检验分母是否为零，故以分式有意义条件和分式运算为基础。"
+    },
+    {
+      "from": "jext-math-fractions-radicals",
+      "to": "jext-math-similarity-trigonometry",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "相似比、比例变形与锐角三角函数值（如sin60°=√3/2）都要用分式化简和二次根式运算。"
+    },
+    {
+      "from": "jext-math-integral-expressions",
+      "to": "jext-math-equations",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "解方程去括号、移项、合并同类项及因式分解法解一元二次方程，都依赖整式变形与因式分解。"
+    },
+    {
+      "from": "jext-math-integral-expressions",
+      "to": "jext-math-fractions-radicals",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "分式约分通分要靠因式分解，二次根式化简与分母有理化也要用整式乘法和乘法公式。"
+    },
+    {
+      "from": "jext-math-integral-expressions",
+      "to": "jext-math-quadratic-functions",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "把一般式配方为顶点式、求顶点坐标和最值，要用整式乘法公式、完全平方式与合并同类项。"
+    },
+    {
+      "from": "jext-math-linear-functions",
+      "to": "jext-math-quadratic-functions",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二次函数沿用一次函数建立的函数概念、图象平移与待定系数法，再研究抛物线的顶点和最值。"
+    },
+    {
+      "from": "jext-math-real-numbers",
+      "to": "jext-math-fractions-radicals",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "平方根、算术平方根与实数大小比较是理解二次根式意义、化简和估算的直接基础。"
+    },
+    {
+      "from": "jext-math-real-numbers",
+      "to": "jext-math-inequalities",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "不等式解集要在数轴上表示，并借助实数大小比较确定公共部分，需先掌握数轴与实数。"
+    },
+    {
+      "from": "jext-math-real-numbers",
+      "to": "jext-math-integral-expressions",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "整式幂的运算、单项式与多项式乘除都要以有理数四则运算、乘方意义和符号法则为基础。"
+    },
+    {
+      "from": "jext-math-triangles-congruence",
+      "to": "jext-math-circles",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "圆周角定理证明、切线判定与圆中角度计算，以三角形内角和、等腰三角形和全等推理为基础。"
+    },
+    {
+      "from": "jext-math-triangles-congruence",
+      "to": "jext-math-pythagorean",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "勾股定理的逆定理、斜边中线及折叠计算都要用三角形边角关系、全等和规范推理作基础。"
+    },
+    {
+      "from": "jext-math-triangles-congruence",
+      "to": "jext-math-quadrilaterals",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "平行四边形、矩形、菱形、正方形的性质证明要用全等三角形，中点四边形还要用三角形中位线定理。"
+    },
+    {
+      "from": "jext-math-triangles-congruence",
+      "to": "jext-math-similarity-trigonometry",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "相似三角形的判定与性质以三角形边角关系、对应关系和全等推理为基础，再由对应边相等到成比例推广。"
+    },
+    {
+      "from": "jext-morality-collective-rules",
+      "to": "jext-morality-law-constitution",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "理解规则划定自由边界、靠他律与自律维护秩序，是认识法律这一特殊社会规则的基础。"
+    },
+    {
+      "from": "jext-morality-development-innovation",
+      "to": "jext-morality-world-future",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "理解改革开放、新发展理念及我国仍是发展中国家的国情，是分析中国全球担当的前提。"
+    },
+    {
+      "from": "jext-morality-law-constitution",
+      "to": "jext-morality-rights-obligations",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "法律的特征与作用、宪法保障公民权利，是理解公民基本权利与义务及依法维权的前提。"
+    },
+    {
+      "from": "jext-morality-rights-obligations",
+      "to": "jext-morality-state-governance",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "掌握公民基本权利、监督权及依法行权界限，是理解国家机构受监督与公民有序参与民主生活的基础。"
+    },
+    {
+      "from": "jext-pe-fitness",
+      "to": "jext-pe-track-ball",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "心肺耐力、速度、灵敏、协调与力量等体能，是学习跑跳和球类动作、承受练习负荷的身体基础。"
+    },
+    {
+      "from": "jext-physics-circuits",
+      "to": "jext-physics-electromagnetism",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电流的磁效应、电磁铁与电动机都建立在电流、电路和电压电阻知识之上，是后续电磁现象学习的前提。"
+    },
+    {
+      "from": "jext-physics-circuits",
+      "to": "jext-physics-ohm-power",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电流、电压、电阻概念及电表、滑动变阻器的规范使用，是欧姆定律实验与计算的前提。"
+    },
+    {
+      "from": "jext-physics-force-motion",
+      "to": "jext-physics-pressure-buoyancy",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "压力、重力、二力平衡和受力分析是理解压强作用效果、浮力产生及浮沉条件的基础。"
+    },
+    {
+      "from": "jext-physics-force-motion",
+      "to": "jext-physics-work-energy",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "力、重力与二力平衡的知识，是判断做功、计算功以及分析杠杆平衡和滑轮组受力的基础。"
+    },
+    {
+      "from": "jext-physics-mass-density",
+      "to": "jext-physics-pressure-buoyancy",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "密度公式、密度单位换算和密度比较，是液体压强、浮力计算及物体浮沉判断的必备基础。"
+    },
+    {
+      "from": "jext-physics-motion",
+      "to": "jext-physics-force-motion",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "速度、参照物和运动状态描述是分析力如何改变运动、探究阻力对运动影响的前提。"
+    },
+    {
+      "from": "jext-physics-motion",
+      "to": "physics-newton-first",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "速度、参照物与匀速直线运动等运动学概念，是理解牛顿第一定律所述运动状态和惯性现象的前提。"
+    },
+    {
+      "from": "jext-practice-implementation",
+      "to": "jext-practice-presentation",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "成果展示与反思要以实施中收集的原始问卷、访谈记录、观察资料和进度记录为证据，缺少实施就无从呈现和归因。"
+    },
+    {
+      "from": "jext-practice-research-methods",
+      "to": "jext-practice-implementation",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "实施阶段要发放与回收问卷、按流程开展访谈、保存原始记录并遵守调查伦理，这些都要以调研方法为基础。"
+    },
+    {
+      "from": "jext-practice-topic-design",
+      "to": "jext-practice-implementation",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "实施要按研究方案分解任务、明确分工与时间节点，并落实方案中的安全预案；没有可行方案，实施便失去依据。"
+    },
+    {
+      "from": "jext-practice-topic-design",
+      "to": "jext-practice-research-methods",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "只有先明确研究问题、对象和可调查的指标，才能据此选择问卷、访谈或观察方法并设计问题与提纲。"
+    },
+    {
+      "from": "jext-science-measurement",
+      "to": "jext-science-data",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "表格中的单位、平均值和异常值判断都来自测量规范与误差概念，先分清误差与错误，才能解释数据偏差并合理处理。"
+    },
+    {
+      "from": "junior-biology-cell-structure",
+      "to": "jext-biology-cells-levels",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "细胞膜、细胞质、细胞核等基本结构，是进一步比较动植物细胞、理解细胞分裂分化与组织器官层次的基础。"
+    },
+    {
+      "from": "junior-biology-cell-structure",
+      "to": "jext-biology-microbes-biotech",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "细菌与真菌的细胞结构差异、病毒无细胞结构，都要以动植物细胞的基本结构为参照。"
+    },
+    {
+      "from": "junior-biology-heredity-dominance",
+      "to": "jext-biology-genetics-evolution",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "显隐性判断、基因组成与后代比例的推导，为分析可遗传变异、育种和自然选择提供遗传基础。"
+    },
+    {
+      "from": "junior-chemistry-conservation-of-mass",
+      "to": "jext-chemistry-equations-mass",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "质量守恒是书写和配平化学方程式、依据方程式计算的依据，未掌握守恒关系就难以理解配平与质量比。"
+    },
+    {
+      "from": "junior-chemistry-physical-chemical-change",
+      "to": "jext-chemistry-matter-oxygen",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "能否判断是否有新物质生成，是分析空气成分、氧气性质与燃烧实验的前提，需先建立变化类型概念。"
+    },
+    {
+      "from": "junior-chemistry-physical-chemical-change",
+      "to": "jext-chemistry-particles-elements",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "原子是化学变化中的最小粒子、分子保持物质化学性质，理解这些定义需先区分物理变化与化学变化。"
+    },
+    {
+      "from": "junior-chemistry-solution",
+      "to": "jext-chemistry-water-solutions",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "溶液、溶质、溶剂与饱和溶液的概念，是学习溶解度、溶质质量分数和溶液配制的基础。"
+    },
+    {
+      "from": "junior-earth-weather-climate",
+      "to": "jext-geography-weather-climate",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "天气与气候的区别、天气预报信息判读，是进一步归纳气温降水分布规律和气候类型的直接基础。"
+    },
+    {
+      "from": "junior-physics-series-parallel-circuits",
+      "to": "jext-physics-ohm-power",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "串、并联电路的电流与电压规律是欧姆定律、电功率在组合电路中计算与分配的必备基础。"
+    },
+    {
+      "from": "biology-cellular-respiration",
+      "to": "jext-biology-human-nutrition-respiration",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "人体呼吸与循环负责运送氧气和二氧化碳，组织细胞则通过细胞呼吸利用氧、释放能量。"
+    },
+    {
+      "from": "biology-cellular-respiration",
+      "to": "jext-biology-photosynthesis-respiration",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "细胞呼吸中有机物氧化分解释放能量的过程，可帮助理解呼吸作用实质及其与光合作用的对比。"
+    },
+    {
+      "from": "chemistry-acid-base",
+      "to": "jext-chemistry-acids-bases",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "种子点聚焦中和反应实质，扩展点补全酸碱通性、指示剂与pH，二者主题重叠可对照复习。"
+    },
+    {
+      "from": "chemistry-atomic-structure",
+      "to": "jext-chemistry-particles-elements",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "原子结构深化电子层与同位素，分子、原子与元素延伸到元素符号、化学式、化合价和离子判断，两者微观认识互补。"
+    },
+    {
+      "from": "earth-moon-phases",
+      "to": "junior-earth-day-night-time-zones",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "月相随月球公转与观察角度改变，昼夜由地球自转形成，二者都源于太阳照亮天体一半，可联系复习。"
+    },
+    {
+      "from": "earth-moon-phases",
+      "to": "junior-earth-solar-system",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "太阳作为中心天体、地球为绕日行星，是建立日地月相对位置并理解月相成因的空间背景。"
+    },
+    {
+      "from": "earth-plate-tectonics",
+      "to": "jext-geography-china-rivers",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "我国西南地处板块交界地带，地壳活跃，地震、滑坡等地质灾害多发，可与板块运动联系理解成因。"
+    },
+    {
+      "from": "earth-seasons",
+      "to": "junior-earth-solar-system",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "四季成因与地球在太阳系中的公转轨道、近日点远日点可相互联系，宜结合理解。"
+    },
+    {
+      "from": "earth-water-cycle",
+      "to": "junior-earth-weather-climate",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "蒸发、凝结、降水等水循环环节是云雨形成的基础，与天气预报中的气温、降水和天气系统相互衔接。"
+    },
+    {
+      "from": "jext-art-chinese-art",
+      "to": "jext-art-creativity",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国画的笔墨留白、书法的线条韵律和传统工艺的吉祥纹样，为传统文化主题创作提供素材与手法，创意实践推动其创新转化。"
+    },
+    {
+      "from": "jext-art-chinese-art",
+      "to": "jext-chinese-poetry-appreciation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国画常将诗、书、画、印结合，以留白营造意境，与古诗词的意象经营相通。"
+    },
+    {
+      "from": "jext-art-chinese-art",
+      "to": "jext-morality-culture-ecology",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "中国画、书法、剪纸、刺绣等传统艺术与工艺承载中华优秀传统文化和吉祥寓意，与文化自信相呼应。"
+    },
+    {
+      "from": "jext-art-creativity",
+      "to": "jext-art-music-appreciation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "欣赏中积累的旋律、节奏、音色与体裁经验，为节奏创编和主题创作提供素材；创编实践又反过来加深对作品情感的理解。"
+    },
+    {
+      "from": "jext-art-creativity",
+      "to": "jext-art-world-art",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "世界美术的构图、色彩与笔触处理，以及设计鉴赏对功能、材料、环境的考量，可为创意构思与作品评价提供参照。"
+    },
+    {
+      "from": "jext-art-world-art",
+      "to": "jext-history-world-2",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "达·芬奇、米开朗基罗、拉斐尔等文艺复兴美术，与文艺复兴兴起、人文主义思想相互印证，可结合时代背景鉴赏。"
+    },
+    {
+      "from": "jext-biology-biodiversity",
+      "to": "jext-biology-ecosystems",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "生态系统多样性是生物多样性层次之一，保护栖息地与维持生态平衡是保护生物多样性的重要途径。"
+    },
+    {
+      "from": "jext-biology-biodiversity",
+      "to": "jext-biology-genetics-evolution",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "遗传变异是遗传多样性的基础，分类中的亲缘关系也体现生物进化的联系。"
+    },
+    {
+      "from": "jext-biology-biodiversity",
+      "to": "jext-biology-plants",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "藻类、苔藓、蕨类和种子植物是分类与物种多样性的重要内容，珍稀植物的保护也以此为基础。"
+    },
+    {
+      "from": "jext-biology-biodiversity",
+      "to": "jext-morality-culture-ecology",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "生物多样性保护与生态文明理念相互支撑，都强调尊重自然、保护栖息地与可持续发展。"
+    },
+    {
+      "from": "jext-biology-ecosystems",
+      "to": "jext-biology-microbes-biotech",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "细菌和真菌作为分解者参与物质循环，是理解生态系统组成与生态平衡的重要环节。"
+    },
+    {
+      "from": "jext-biology-ecosystems",
+      "to": "jext-biology-plants",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "绿色植物通过光合作用制造有机物，是生态系统中的生产者，其蒸腾作用还参与水循环。"
+    },
+    {
+      "from": "jext-biology-ecosystems",
+      "to": "jext-geography-sustainability",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "生态系统的组成、能量流动与自动调节能力，是理解人地协调、生态保护和可持续发展的重要基础。"
+    },
+    {
+      "from": "jext-biology-human-nutrition-respiration",
+      "to": "jext-biology-microbes-biotech",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消化道和呼吸道是病原体侵入的常见门户，营养与血液循环状况又影响人体抗病能力。"
+    },
+    {
+      "from": "jext-biology-human-nutrition-respiration",
+      "to": "jext-chemistry-life-materials",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "人体对糖类、蛋白质、油脂、维生素和无机盐的需求与消化吸收，与六大营养素的来源和生理功能互为表里。"
+    },
+    {
+      "from": "jext-biology-human-nutrition-respiration",
+      "to": "junior-biology-blood-circulation",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "体循环、肺循环的途径与血液成分变化，是人体呼吸与循环中气体交换和物质运输的核心内容。"
+    },
+    {
+      "from": "jext-biology-microbes-biotech",
+      "to": "jext-biology-reproduction-development",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "克隆、植物组织培养属于无性生殖，转基因涉及基因转移，可与有性生殖和遗传变异联系起来理解。"
+    },
+    {
+      "from": "jext-biology-photosynthesis-respiration",
+      "to": "jext-chemistry-carbon",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "光合作用吸收二氧化碳、呼吸作用释放二氧化碳，共同维持碳氧平衡，与碳循环、温室效应直接相关。"
+    },
+    {
+      "from": "jext-chemistry-carbon",
+      "to": "jext-chemistry-life-materials",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "含碳燃料燃烧产生二氧化碳，碳循环、温室效应与低碳生活把碳的氧化物知识和化石燃料、环保联系起来。"
+    },
+    {
+      "from": "jext-chemistry-carbon",
+      "to": "jext-chemistry-metals",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "碳单质和一氧化碳都能夺取金属氧化物的氧，焦炭炼铁与一氧化碳还原氧化铁原理相通，可联系对比与尾气处理。"
+    },
+    {
+      "from": "jext-chemistry-life-materials",
+      "to": "jext-chemistry-matter-oxygen",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "化石燃料燃烧会排放二氧化硫、氮氧化物和颗粒物，空气污染物识别与能源利用、减排措施相互联系。"
+    },
+    {
+      "from": "jext-chemistry-life-materials",
+      "to": "jext-chemistry-metals",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "合金与金属材料属于生活材料，废旧金属回收既节约资源又减少污染，与材料、能源和环保主题直接相关。"
+    },
+    {
+      "from": "jext-chinese-literary-culture",
+      "to": "jext-chinese-poetry-appreciation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "鉴赏古诗词需联系作家作品、朝代背景与传统文化意象，两者常结合考查、宜互相印证。"
+    },
+    {
+      "from": "jext-chinese-literary-culture",
+      "to": "jext-history-ancient-4",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "《水浒传》《儒林外史》等明清小说与宋元明清的文学成就、社会背景相互印证，可结合复习。"
+    },
+    {
+      "from": "jext-chinese-literary-culture",
+      "to": "jext-morality-culture-ecology",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "中华优秀传统文化、传统美德与文学文化常识共同构成文化自信的内容基础，适合结合复习。"
+    },
+    {
+      "from": "jext-chinese-narrative-reading",
+      "to": "jext-english-reading",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "记叙文阅读中梳理情节、归纳主旨和推断隐含信息的方法，在语文与英语阅读间可相互迁移。"
+    },
+    {
+      "from": "jext-chinese-sentence",
+      "to": "jext-chinese-vocabulary",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "病句中的搭配不当、语义重复需辨明词义与搭配习惯，与词语成语辨析宜结合复习。"
+    },
+    {
+      "from": "jext-chinese-writing",
+      "to": "jext-english-writing",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两种语言的书面表达都重视审题、结构衔接与读者意识，语文写作的谋篇经验可迁移。"
+    },
+    {
+      "from": "jext-english-modal-nonfinite",
+      "to": "jext-english-verb-tenses",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两者都涉及动词形式变化：时态语态改变谓语形式，情态动词后接原形、非谓语不作谓语，适合一起复习。"
+    },
+    {
+      "from": "jext-geography-sustainability",
+      "to": "jext-morality-culture-ecology",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "节约资源、保护环境的基本国策、绿色低碳生活与绿水青山理念，是人地协调观和生态文明教育的共同内容。"
+    },
+    {
+      "from": "jext-geography-world-regions",
+      "to": "jext-history-world-1",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "古埃及、古巴比伦、古印度文明分别兴起于尼罗河、两河流域和印度河流域，与大洲和地区分布相互对应。"
+    },
+    {
+      "from": "jext-history-ancient-3",
+      "to": "jext-history-world-1",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "日本遣唐使学习唐朝制度文化，大化改新仿效唐制建立中央集权，体现隋唐文明的对外辐射。"
+    },
+    {
+      "from": "jext-history-ancient-4",
+      "to": "jext-history-world-2",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宋元指南针应用于航海后经阿拉伯人传入欧洲，为哥伦布、麦哲伦远洋航行和世界连为整体提供条件。"
+    },
+    {
+      "from": "jext-history-modern-1",
+      "to": "jext-history-prc-2",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "洋务运动学习西方技术与改革开放引进外资技术，同属后发现代化探索，但前者受半殖民地制约，后者在独立自主中推进。"
+    },
+    {
+      "from": "jext-history-modern-1",
+      "to": "jext-history-world-2",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "工业革命后西方列强为开拓市场加紧殖民扩张，鸦片战争等侵略使中国逐步沦为半殖民地，近代化探索随之兴起。"
+    },
+    {
+      "from": "jext-history-modern-2",
+      "to": "jext-history-world-3",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "俄国十月革命推动马克思主义在中国传播，为中共成立提供思想条件，也推动先进知识分子探索中国革命新道路。"
+    },
+    {
+      "from": "jext-history-modern-3",
+      "to": "jext-history-world-3",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "中国战场是世界反法西斯战争的东方主战场，中国抗战与世界反法西斯力量相互支援，胜利进程紧密相连。"
+    },
+    {
+      "from": "jext-history-prc-1",
+      "to": "jext-history-world-3",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新中国成立初期抗美援朝、二十世纪七十年代中美关系正常化与恢复联合国合法席位，都处在冷战与两极格局背景下。"
+    },
+    {
+      "from": "jext-history-prc-2",
+      "to": "jext-history-world-3",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "改革开放和加入世界贸易组织顺应经济全球化潮流，苏联解体后世界多极化趋势为中国发展提供国际背景。"
+    },
+    {
+      "from": "jext-history-prc-2",
+      "to": "jext-morality-development-innovation",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "改革开放与中国特色社会主义的发展历程，是理解新发展理念、共同富裕与创新驱动战略的历史前提。"
+    },
+    {
+      "from": "jext-history-world-3",
+      "to": "jext-morality-world-future",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "冷战结束后的多极化、全球化趋势，与当今世界特点、人类命运共同体理念相互衔接。"
+    },
+    {
+      "from": "jext-it-algorithm-flowchart",
+      "to": "jext-it-programming-basics",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "流程图用顺序、判断和循环描述步骤，程序把同样逻辑写成语句，二者对照能同时训练算法追踪与代码阅读。"
+    },
+    {
+      "from": "jext-it-intelligent-systems",
+      "to": "jext-science-engineering",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "工程实践常以智能装置为载体，物联网“感知—传输—处理—控制”与工程“方案—原型—测试—迭代”可相互对应。"
+    },
+    {
+      "from": "jext-it-network",
+      "to": "junior-tech-internet-ip",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "种子卡用数据包、IP 与域名解析讲传输过程，扩展点深化地址格式与 HTTP、HTTPS 协议，属同一主题的加深。"
+    },
+    {
+      "from": "jext-it-programming-basics",
+      "to": "junior-tech-variable-assignment",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "赋值先算右边再存回左边的规则，在 Python 基础中落到具体语法与类型，两处讲同一机制，可互相印证并一起复习。"
+    },
+    {
+      "from": "jext-it-security",
+      "to": "jext-morality-law-constitution",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "网络安全、个人信息保护与未成年人网络保护需要法律规范，安全实践与法治教育相互支撑。"
+    },
+    {
+      "from": "jext-it-security",
+      "to": "junior-tech-password-security",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "种子卡讲强密码、加密与钓鱼防范，扩展点分析 HTTPS、公共 Wi-Fi 与账号异常处置，安全习惯与原理互补。"
+    },
+    {
+      "from": "jext-labor-daily-cooking",
+      "to": "jext-labor-home-maintenance",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "烹饪后的台面清理、厨余垃圾分类与厨房用火用电安全，和家居整理中的清洁顺序、清洁剂安全、工具归位同属家务劳动规范。"
+    },
+    {
+      "from": "jext-labor-daily-cooking",
+      "to": "jext-labor-planting-craft",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "绿豆、蒜苗等种植成果可直接进入清洗、切配与烹饪，种植观察也帮助学生理解食材来源、新鲜度与食品安全。"
+    },
+    {
+      "from": "jext-labor-daily-cooking",
+      "to": "jext-pe-healthy-life",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "合理膳食、食物多样、荤素搭配、少油少盐少糖及不盲目节食，在营养烹饪与健康生活方式中要求一致。"
+    },
+    {
+      "from": "jext-math-circles",
+      "to": "jext-math-transformations-views",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "圆是轴对称图形，垂径定理由圆的轴对称性得出；圆中折叠与最短路径问题也常用轴对称转化。"
+    },
+    {
+      "from": "jext-math-equations",
+      "to": "junior-math-linear-system",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二元一次方程组是方程与方程组中的一类，代入消元、加减消元和列方程组建模是两者的共同核心。"
+    },
+    {
+      "from": "jext-math-inequalities",
+      "to": "jext-math-linear-functions",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "一次函数图象在x轴上方或下方，对应一元一次不等式大于0或小于0的解集，可互相转化。"
+    },
+    {
+      "from": "jext-math-inverse-proportion",
+      "to": "junior-math-inverse-proportion",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "扩展点包含种子点的图象象限、同支增减性与待定系数法，并延伸到与一次函数交点及几何综合。"
+    },
+    {
+      "from": "jext-math-pythagorean",
+      "to": "jext-math-transformations-views",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "折叠问题中轴对称给出对应边相等，勾股定理据此列方程求线段长，两种方法常在同一题中配合。"
+    },
+    {
+      "from": "jext-math-pythagorean",
+      "to": "math-pythagorean",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "种子点聚焦勾股定理与逆定理求边长、判定直角三角形；扩展点补全斜边中线、特殊角、勾股数及折叠方程。"
+    },
+    {
+      "from": "jext-math-triangles-congruence",
+      "to": "junior-math-congruent-triangles",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "种子点只取全等判定、性质与对应边角；扩展点还含三角形边角关系、三边关系和倍长中线等辅助线。"
+    },
+    {
+      "from": "jext-morality-collective-rules",
+      "to": "jext-morality-growth",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "集体生活涵养品格、发展个性，是认识自我、接纳自我和做更好的自己的重要实践场域。"
+    },
+    {
+      "from": "jext-morality-collective-rules",
+      "to": "jext-morality-relationships",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "友谊不能没有原则，网上交往需理性辨别与自我保护，交往底线与规则、法律意识相通。"
+    },
+    {
+      "from": "jext-morality-collective-rules",
+      "to": "jext-morality-rights-obligations",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "规则划定自由边界，与行使权利不得损害国家、社会、集体和他人合法权益，是同一界限意识。"
+    },
+    {
+      "from": "jext-morality-collective-rules",
+      "to": "jext-morality-state-governance",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "社区公约、基层群众自治是规则意识在公共生活中的延伸，民主参与和监督同样需要秩序与规则。"
+    },
+    {
+      "from": "jext-morality-culture-ecology",
+      "to": "jext-morality-development-innovation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生态文明对应新发展理念中的绿色要求，文化自信为高质量发展提供精神支撑，二者与发展议题紧密相连。"
+    },
+    {
+      "from": "jext-morality-culture-ecology",
+      "to": "jext-morality-law-constitution",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文化遗产保护与最严格的生态环境保护制度都离不开法律规范和法治保障，是法律保护作用的体现。"
+    },
+    {
+      "from": "jext-morality-culture-ecology",
+      "to": "jext-morality-world-future",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文明交流互鉴、尊重文化多样性与全球生态治理，需要以文化自信和生态文明理念为支撑。"
+    },
+    {
+      "from": "jext-morality-growth",
+      "to": "jext-morality-life-emotions",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "青春期身心变化与自我接纳，直接影响情绪波动与挫折应对，两者常结合具体情境一起理解。"
+    },
+    {
+      "from": "jext-morality-growth",
+      "to": "jext-morality-relationships",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "青春期自我认识与同伴、亲子交往相互影响，悦纳自己有助于妥善处理交往中的矛盾。"
+    },
+    {
+      "from": "jext-morality-growth",
+      "to": "junior-learning-growth-mindset",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "正确认识自我、接纳自己与成长型思维相互呼应，都强调以发展和努力的眼光看待能力。"
+    },
+    {
+      "from": "jext-morality-law-constitution",
+      "to": "jext-morality-life-emotions",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "未成年人家庭、学校、社会等特殊保护，与守护生命、安全自护相互配合，共同保障健康成长。"
+    },
+    {
+      "from": "jext-morality-life-emotions",
+      "to": "jext-pe-healthy-life",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "规律作息、适量运动、放松训练和主动求助，与守护生命、调节情绪、增强韧性相互补充。"
+    },
+    {
+      "from": "jext-morality-relationships",
+      "to": "jext-morality-rights-obligations",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "孝亲敬长不只是家庭美德，也对应赡养扶助父母义务；师生交往中的受教育同样是公民权利与义务。"
+    },
+    {
+      "from": "jext-pe-fitness",
+      "to": "jext-pe-healthy-life",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "规律作息、充足睡眠与合理营养是体能恢复的保障，健康生活方式中的适量运动又为发展体能、坚持锻炼提供日常途径。"
+    },
+    {
+      "from": "jext-pe-fitness",
+      "to": "jext-pe-injury-health",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "准备活动、整理放松、循序渐进和负荷自我监控，既是科学锻炼的要求，也是预防损伤与识别负荷过大的共同措施。"
+    },
+    {
+      "from": "jext-pe-healthy-life",
+      "to": "jext-pe-injury-health",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "合理营养、充足睡眠与规律作息是损伤预防和恢复的日常基础，损伤预防中身体不适不勉强运动也属于健康管理。"
+    },
+    {
+      "from": "jext-pe-healthy-life",
+      "to": "junior-learning-sleep-memory",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "规律作息、约九小时睡眠、减少睡前电子产品，与睡眠记忆的作息建议和记忆巩固机制一致。"
+    },
+    {
+      "from": "jext-physics-circuits",
+      "to": "junior-physics-series-parallel-circuits",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "两节点都围绕串、并联电路的电流与电压规律：由电流、电压、电阻及电表使用切入，再用于连接识别和故障分析，内容互补。"
+    },
+    {
+      "from": "jext-physics-electromagnetism",
+      "to": "jext-physics-ohm-power",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电动机与发电机涉及电能、机械能的相互转化，电功和电功率为量化电能消耗与转化提供计算工具。"
+    },
+    {
+      "from": "jext-physics-electromagnetism",
+      "to": "jext-physics-optics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "光属于电磁波，真空中光速与电磁波传播速度相同，光现象可与电磁波、信息传递相互印证。"
+    },
+    {
+      "from": "jext-physics-electromagnetism",
+      "to": "physics-energy-conservation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电动机、发电机实现电能与机械能转化，能源开发与节能分析都要用能量守恒和能量品质的观点。"
+    },
+    {
+      "from": "jext-physics-experiments",
+      "to": "jext-science-measurement",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "测量、误差与实验规范是物理实验的基本功，两节点在仪器读数、误差分析和安全操作上高度重合。"
+    },
+    {
+      "from": "jext-physics-force-motion",
+      "to": "physics-newton-first",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "牛顿第一定律与惯性是力与运动关系的核心，扩展点补充力、摩擦力、二力平衡及其实验探究，二者可整体复习。"
+    },
+    {
+      "from": "jext-physics-mass-density",
+      "to": "junior-physics-density",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "两节点同属密度主题：由质量与天平测量建立密度概念，再用于密度计算与物质鉴别，内容互补，适合整体复习。"
+    },
+    {
+      "from": "jext-physics-motion",
+      "to": "jext-physics-sound",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "回声测距、运动物体鸣笛等问题要把声速传播时间与物体运动路程对应，速度公式和参照物知识可直接迁移。"
+    },
+    {
+      "from": "jext-physics-ohm-power",
+      "to": "jext-physics-thermal",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "焦耳定律计算电流产生的热量，电热器把电能转化为内能，与热传递、内能改变的内容直接衔接。"
+    },
+    {
+      "from": "jext-physics-pressure-buoyancy",
+      "to": "jext-physics-thermal",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "液体沸点随气压升高而升高，大气压知识与物态变化中的沸腾现象可以相互解释。"
+    },
+    {
+      "from": "jext-physics-sound",
+      "to": "junior-physics-sound",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "两节点同属声现象主题：由振动产生、介质传播与声速，扩展到音调响度、噪声控制和声的利用，宜串联复习。"
+    },
+    {
+      "from": "jext-physics-thermal",
+      "to": "physics-energy-conservation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物态变化伴随吸放热，内能改变、热值与加热效率都体现能量转化与守恒，适合结合能量流向复习。"
+    },
+    {
+      "from": "jext-physics-work-energy",
+      "to": "physics-energy-conservation",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "做功伴随能量转化，动能、势能与机械效率是能量守恒的典型情境；能量守恒又为分析机械能损失提供总原则。"
+    },
+    {
+      "from": "jext-practice-presentation",
+      "to": "jext-practice-topic-design",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "选题时确定的研究目标、核心问题与预期成果，是展示时组织证据、回应质疑和反思改进的对照依据，首尾相互呼应。"
+    },
+    {
+      "from": "jext-science-inquiry",
+      "to": "jext-science-measurement",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "探究方案要写明观察、测量与记录证据的方法，测量时的读数与误差又会检验假设，二者在实验设计中相互配合。"
+    },
+    {
+      "from": "junior-economics-budget",
+      "to": "junior-economics-risk-insurance",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "预算中留出应急储蓄、保持收支余量，与保险、预防共同构成完整的风险管理。"
+    },
+    {
+      "from": "junior-learning-growth-mindset",
+      "to": "junior-learning-metacognition",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "成长型思维让人把错误当反馈并坚持找方法，元认知的计划、监控与反思则提供落实信念的具体方法。"
+    },
+    {
+      "from": "junior-learning-metacognition",
+      "to": "junior-learning-sleep-memory",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "睡前回想、次日主动回忆等自测方法，需要依托睡眠对记忆的巩固；自测又能检验睡眠后的掌握情况。"
+    },
+    {
+      "from": "junior-tech-internet-ip",
+      "to": "junior-tech-password-security",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数据包在公网转发时可能被截获或篡改，理解这一风险才能明白密码为何要加密传输、浏览器小锁为何只证明加密。"
+    },
+    {
+      "from": "biology-cellular-respiration",
+      "to": "biology-photosynthesis",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二者在原料产物和能量变化上相反、条件场所不同，易把氧气来源、昼夜进行情况与能量去向混淆。"
+    },
+    {
+      "from": "chemistry-acid-base",
+      "to": "jext-chemistry-salts",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中和反应生成盐和水，但盐溶液不一定呈中性，纯碱等盐溶液显碱性；酸碱性与反应类型需要对比辨析。"
+    },
+    {
+      "from": "earth-plate-tectonics",
+      "to": "earth-water-cycle",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "板块运动能量源于地球内部，水循环由太阳辐射和重力驱动，二者能量来源不同，可对比区分内力与外力过程。"
+    },
+    {
+      "from": "earth-seasons",
+      "to": "junior-earth-day-night-time-zones",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "昼夜交替由地球自转产生，四季更替由公转与地轴倾斜决定，成因和现象易混，宜对比周期、方向与地理意义。"
+    },
+    {
+      "from": "jext-art-chinese-art",
+      "to": "jext-art-world-art",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国画以线造型、借留白造境，西方绘画重焦点透视与明暗光色；学生易把焦点透视或“像不像”当作评判中国画的唯一标准。"
+    },
+    {
+      "from": "jext-chinese-argumentative-reading",
+      "to": "jext-chinese-expository-reading",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "说明文中的举例子、作比较、打比方，易与议论文的举例论证、对比论证、比喻论证混淆。"
+    },
+    {
+      "from": "jext-chinese-argumentative-reading",
+      "to": "jext-chinese-narrative-reading",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "议论文中的记叙多为概括事实以充当论据，记叙文中的记叙重具体情节与形象，作用易混。"
+    },
+    {
+      "from": "jext-chinese-argumentative-reading",
+      "to": "jext-chinese-punctuation-rhetoric",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "比喻、对比的修辞手法易与比喻论证、对比论证混淆，需按说理目的与表达效果区分。"
+    },
+    {
+      "from": "jext-chinese-expository-reading",
+      "to": "jext-chinese-narrative-reading",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "说明文重说明对象与信息整合，记叙文重人物情节与情感主旨，说明方法与描写方法易混。"
+    },
+    {
+      "from": "jext-english-cloze",
+      "to": "jext-english-reading",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "完形侧重空格处的语境词汇与逻辑衔接，阅读侧重篇章理解与选项回文核对，能力侧重不同，适合对比。"
+    },
+    {
+      "from": "jext-history-ancient-1",
+      "to": "jext-history-world-1",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中华文明多元一体、连续发展，古埃及、两河流域、古印度同属大河农耕文明但文字、制度成就各异，可对比文明起源路径。"
+    },
+    {
+      "from": "jext-history-ancient-2",
+      "to": "jext-history-world-1",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "秦朝皇帝制度与郡县制强化君主集权，雅典公民大会实行直接民主但排斥妇女、外邦人和奴隶，可对比古代东西方政治制度。"
+    },
+    {
+      "from": "jext-history-modern-2",
+      "to": "jext-history-world-2",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "英美法通过资产阶级革命确立君主立宪或民主共和，辛亥革命推翻帝制建立共和却果实被窃取，可对比革命条件与结果。"
+    },
+    {
+      "from": "jext-math-inverse-proportion",
+      "to": "jext-math-linear-functions",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "一次函数图象是直线，反比例函数是双曲线两支；k的符号对增减性影响不同，比较函数值还须防跨分支。"
+    },
+    {
+      "from": "jext-math-similarity-trigonometry",
+      "to": "junior-math-congruent-triangles",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "全等是相似比为1的特例：全等要求对应边相等，相似只要求对应边成比例，判定条件与对应书写极易混用。"
+    },
+    {
+      "from": "jext-physics-thermal",
+      "to": "junior-chemistry-physical-chemical-change",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物态变化吸放热但不生成新物质，可与化学变化特征对比，辨析“吸放热不等于化学变化”。"
+    },
+    {
+      "from": "biology-cellular-respiration",
+      "to": "jext-biology-microbes-biotech",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用酵母菌无氧呼吸产生酒精和二氧化碳的知识，解释酿酒、面包等发酵食品的制作原理。"
+    },
+    {
+      "from": "earth-water-cycle",
+      "to": "jext-geography-sustainability",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "水循环中蒸发、下渗与径流规律，可用于分析海绵城市、坡地治理和生态农业等生态措施。"
+    },
+    {
+      "from": "jext-art-music-theory",
+      "to": "jext-art-creativity",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "运用音符时值、附点、拍号与强弱规律设计节奏型，是音乐基础知识在节奏创编中的直接应用。"
+    },
+    {
+      "from": "jext-art-visual-elements",
+      "to": "jext-art-creativity",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "造型要素、色彩冷暖对比与构图均衡等知识，可用于绘画、拼贴等创意作品的画面设计与形式美感评价。"
+    },
+    {
+      "from": "jext-biology-human-nutrition-respiration",
+      "to": "jext-pe-healthy-life",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "合理营养、呼吸与循环知识可用于理解运动中的能量供给、健康饮食和生活方式选择。"
+    },
+    {
+      "from": "jext-biology-photosynthesis-respiration",
+      "to": "jext-biology-ecosystems",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "运用光合储能与呼吸耗能的原理，分析生态系统能量流动的起点，并解释生物圈碳—氧平衡的维持。"
+    },
+    {
+      "from": "jext-biology-plants",
+      "to": "jext-labor-planting-craft",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "种子萌发条件、根吸水与蒸腾作用原理，可用于解释播种、浇水、遮阴等种植养护措施。"
+    },
+    {
+      "from": "jext-chemistry-equations-mass",
+      "to": "jext-chemistry-experiments",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "依据化学方程式和守恒关系进行含杂质、纯度及溶质质量分数计算，是化学实验数据处理与综合计算的核心工具。"
+    },
+    {
+      "from": "jext-chemistry-experiments",
+      "to": "jext-chemistry-carbon",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "气体发生与收集装置的选择、验满检验及方案评价方法，用于二氧化碳制取和性质探究实验。"
+    },
+    {
+      "from": "jext-chemistry-experiments",
+      "to": "jext-chemistry-matter-oxygen",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "药品取用、加热、装置选择、收集检验与安全操作，直接用于氧气制取和氧气性质实验的开展。"
+    },
+    {
+      "from": "jext-chemistry-experiments",
+      "to": "jext-chemistry-metals",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "控制变量、对比实验与证据推理方法，用于探究铁生锈条件和金属活动性顺序的实验分析。"
+    },
+    {
+      "from": "jext-chemistry-experiments",
+      "to": "jext-chemistry-salts",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "过滤、蒸发、离子检验与方案评价等实验方法，用于粗盐提纯、物质鉴别除杂和混合样品分析。"
+    },
+    {
+      "from": "jext-chemistry-salts",
+      "to": "jext-chemistry-life-materials",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用盐类的性质、用途及化肥的合理施用，解释食品、医药、建材等生活材料与环保问题。"
+    },
+    {
+      "from": "jext-chinese-argumentative-reading",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "议论文的论点提炼、论据选择与论证结构，可用于议论性写作和演讲稿的说理表达。"
+    },
+    {
+      "from": "jext-chinese-classics-recitation",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "名句理解与情境引用可用于演讲稿、推荐语等写作任务，增强表达的文化意蕴和感染力。"
+    },
+    {
+      "from": "jext-chinese-expository-reading",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "说明顺序、说明方法与准确用语，可用于说明性写作、应用文的信息组织和依据材料的表达任务。"
+    },
+    {
+      "from": "jext-chinese-literary-culture",
+      "to": "jext-chinese-classical-reading",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "年龄称谓、节气节日与谦辞敬辞等文化常识，用于解读文言文中的人物关系、礼仪场景和文意。"
+    },
+    {
+      "from": "jext-chinese-narrative-reading",
+      "to": "jext-chinese-literary-culture",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "记叙文的情节梳理、人物分析与主旨概括方法，用于名著阅读的情节复述和人物评价。"
+    },
+    {
+      "from": "jext-chinese-narrative-reading",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "记叙文阅读中的人物描写、环境描写与详略安排，可直接迁移到写作的选材、描写和结构。"
+    },
+    {
+      "from": "jext-chinese-poetry-appreciation",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "古诗词的意象营造、借景抒情与炼字手法，可迁移到写作中的描写抒情和语言润色。"
+    },
+    {
+      "from": "jext-chinese-punctuation-rhetoric",
+      "to": "jext-chinese-narrative-reading",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "比喻、拟人、排比等修辞的辨认与效果分析，用于记叙文关键词句品味和描写赏析。"
+    },
+    {
+      "from": "jext-chinese-punctuation-rhetoric",
+      "to": "jext-chinese-poetry-appreciation",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "对偶、比喻、拟人等修辞的辨认与效果分析，用于古诗词炼字、名句赏析和手法判断。"
+    },
+    {
+      "from": "jext-chinese-punctuation-rhetoric",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "标点的规范使用与修辞手法的恰当选用，用于写作中的语句衔接、描写抒情和语言润色。"
+    },
+    {
+      "from": "jext-chinese-sentence",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "病句的检查与修改方法用于习作和应用文的润色，帮助删改赘余、理顺搭配与语序。"
+    },
+    {
+      "from": "jext-chinese-vocabulary",
+      "to": "jext-chinese-writing",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "词义、感情色彩与搭配习惯的准确掌握，直接用于写作中的遣词造句和语言得体。"
+    },
+    {
+      "from": "jext-english-complex-sentences",
+      "to": "jext-english-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用并列句及状语、宾语、定语从句表达因果、转折、条件等逻辑，丰富书面表达的句式层次。"
+    },
+    {
+      "from": "jext-english-modal-nonfinite",
+      "to": "jext-english-dialogue",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用情态动词表达请求、允许、建议和禁止，是补全对话中礼貌应答的常用手段。"
+    },
+    {
+      "from": "jext-english-phonetics-vocabulary",
+      "to": "jext-english-task-reading",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用构词法、词形变化和近义辨析完成同义替换与词性转换，直接服务任务型阅读的信息转换。"
+    },
+    {
+      "from": "jext-english-phonetics-vocabulary",
+      "to": "jext-english-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用核心词汇的拼写、词形变化与固定搭配，保证书面表达选词准确、拼写规范。"
+    },
+    {
+      "from": "jext-english-reading",
+      "to": "jext-english-task-reading",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "把阅读中定位关键句、归纳主旨和同义替换的方法，用于表格、摘要与简答的信息转换。"
+    },
+    {
+      "from": "jext-english-reading",
+      "to": "jext-english-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "借鉴阅读中梳理篇章结构、指代关系与逻辑衔接的方法，迁移到书面表达的谋篇布局。"
+    },
+    {
+      "from": "jext-english-sentence-patterns",
+      "to": "jext-english-cloze",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "完形选词填空要先判断空格所缺词性和句子成分，再用主谓一致等规则确定词形。"
+    },
+    {
+      "from": "jext-english-sentence-patterns",
+      "to": "jext-english-writing",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "用五种基本句型和句子成分知识组织结构完整的句子，是书面表达语法准确、少写病句的直接工具。"
+    },
+    {
+      "from": "jext-english-verb-tenses",
+      "to": "jext-english-writing",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "按叙述时间选用一般现在时、一般过去时等时态，并用被动语态准确表达主被动关系。"
+    },
+    {
+      "from": "jext-english-writing",
+      "to": "jext-practice-presentation",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "书面表达中审题选材、安排开头结尾和衔接段落的方法，可用于综合实践成果展示的讲稿撰写与内容组织。"
+    },
+    {
+      "from": "jext-geography-earth-map",
+      "to": "jext-geography-sustainability",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "等高线判读、比例尺与方向运用，可直接用于引水选址、登山选线和地理实践中的观测调查设计。"
+    },
+    {
+      "from": "jext-it-algorithm-flowchart",
+      "to": "jext-it-intelligent-systems",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物联网“采集—判断—控制”的逻辑可拆成顺序、分支与循环，用流程图描述能检查智能系统的处理步骤是否遗漏。"
+    },
+    {
+      "from": "jext-it-data-encoding",
+      "to": "jext-it-network",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二进制与十六进制转换、位与字节概念，能解释 IPv4 的 32 位结构和 IPv6 的 128 位地址空间与表示方式。"
+    },
+    {
+      "from": "jext-it-data-structures",
+      "to": "jext-it-intelligent-systems",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "传感器读数与训练样本常成批出现，用列表遍历、字符串清理和函数封装来整理，是数据结构在智能系统数据处理中的直接应用。"
+    },
+    {
+      "from": "jext-it-security",
+      "to": "jext-it-intelligent-systems",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "把强密码、加密传输与个人信息保护的习惯用于智能设备和 AI 应用，可落实数据最小必要、防诈骗与账号异常处置。"
+    },
+    {
+      "from": "jext-labor-home-maintenance",
+      "to": "jext-labor-planting-craft",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "家居劳动中形成的工具选择、安全操作与用后归位规范，可直接迁移到手工制作的测量画线、裁剪与连接环节。"
+    },
+    {
+      "from": "jext-labor-home-maintenance",
+      "to": "jext-labor-service-career",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "整理收纳、清洁顺序与垃圾分类等生活劳动方法，可用于校园服务、社区环境清理和环保宣传等公益劳动。"
+    },
+    {
+      "from": "jext-math-equations",
+      "to": "jext-math-modeling",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "建模中的数量关系常先翻译成一元一次方程、二元一次方程组或一元二次方程，再求解并检验实际意义。"
+    },
+    {
+      "from": "jext-math-inequalities",
+      "to": "jext-math-modeling",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "购买方案、费用限制等建模问题，需要列不等式（组）、取整数解并比较方案优劣。"
+    },
+    {
+      "from": "jext-math-inverse-proportion",
+      "to": "jext-physics-ohm-power",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电压一定时电流与电阻成反比，反比例函数模型可用于分析欧姆定律及电功率中的反比关系。"
+    },
+    {
+      "from": "jext-math-linear-functions",
+      "to": "jext-math-modeling",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "方案比较与分段计费模型常借助一次函数解析式表示费用，结合不等式确定最优取值。"
+    },
+    {
+      "from": "jext-math-linear-functions",
+      "to": "jext-science-data",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "一次函数的线性关系与图象，可用于判断实验数据是否呈线性变化并写出关系式。"
+    },
+    {
+      "from": "jext-math-modeling",
+      "to": "jext-science-engineering",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "建模中的变量设定、关系式建立与结果检验，可迁移到工程设计中比较方案并依据测试数据改进原型。"
+    },
+    {
+      "from": "jext-math-pythagorean",
+      "to": "jext-math-circles",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "垂径定理求半径、弦长、弦心距，以及直径所对圆周角为直角后的计算，都直接用勾股定理。"
+    },
+    {
+      "from": "jext-math-pythagorean",
+      "to": "jext-math-linear-functions",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "一次函数与坐标轴围成图形、等腰三角形存在性等坐标几何题，常借勾股定理列方程求线段长。"
+    },
+    {
+      "from": "jext-math-pythagorean",
+      "to": "jext-math-quadrilaterals",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "矩形、菱形、正方形中求边长、对角线与面积，常构造直角三角形用勾股定理列方程。"
+    },
+    {
+      "from": "jext-math-pythagorean",
+      "to": "jext-math-similarity-trigonometry",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "锐角三角函数定义在直角三角形中，特殊角函数值与解直角三角形常借勾股定理求边长和斜边。"
+    },
+    {
+      "from": "jext-math-quadratic-functions",
+      "to": "jext-math-modeling",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "利润最大、面积最大等建模问题，要靠二次函数顶点式或配方法求最值并检验定义域。"
+    },
+    {
+      "from": "jext-math-statistics-probability",
+      "to": "jext-biology-genetics-evolution",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用列表法或树状图求等可能事件概率的方法，可用于推算一对相对性状杂交后代的基因型与表现型比例。"
+    },
+    {
+      "from": "jext-math-statistics-probability",
+      "to": "jext-math-modeling",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "用样本估计总体、用频率估计概率，可为建模中的总体推断和决策提供统计依据。"
+    },
+    {
+      "from": "jext-math-statistics-probability",
+      "to": "jext-practice-research-methods",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "抽样调查、样本估计总体与统计图表方法，可用于问卷回收后的数据分类、图表呈现与结论表述。"
+    },
+    {
+      "from": "jext-math-statistics-probability",
+      "to": "junior-economics-risk-insurance",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "用频率估计概率、用样本估计总体的统计观念，可用于理解风险发生的可能性与保险分摊损失。"
+    },
+    {
+      "from": "jext-math-transformations-views",
+      "to": "jext-math-inverse-proportion",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "反比例函数图象上的动点求线段和最小值，要用轴对称把折线化为直线，与将军饮马思路一致。"
+    },
+    {
+      "from": "jext-morality-life-emotions",
+      "to": "jext-morality-relationships",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "改变认知评价、合理宣泄等情绪调节方法，可用于化解亲子冲突、师生误会和友谊摩擦。"
+    },
+    {
+      "from": "jext-pe-injury-health",
+      "to": "jext-pe-track-ball",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "把充分热身、场地器材检查、正确技术和量力而行等预防措施，以及扭伤、中暑的现场处理，用于跑跳与球类练习的安全防护。"
+    },
+    {
+      "from": "jext-physics-experiments",
+      "to": "jext-physics-force-motion",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "控制变量法、理想实验法和转换法用于探究阻力对运动的影响、滑动摩擦力及二力平衡条件。"
+    },
+    {
+      "from": "jext-physics-experiments",
+      "to": "jext-physics-optics",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "实验方案设计、数据记录与多组现象归纳的方法，用于探究凸透镜成像规律及像的动态变化。"
+    },
+    {
+      "from": "jext-physics-experiments",
+      "to": "jext-physics-work-energy",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "控制变量法、数据处理与方案评估用于探究杠杆平衡条件、测量滑轮组机械效率等实验。"
+    },
+    {
+      "from": "jext-physics-ohm-power",
+      "to": "jext-physics-experiments",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "欧姆定律与电功率公式是探究电流与电压电阻关系、测小灯泡电功率实验的原理和计算依据。"
+    },
+    {
+      "from": "jext-physics-optics",
+      "to": "jext-biology-human-regulation",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "凸透镜成像规律可用于理解眼球折光、近视与远视成因及矫正，体现物理光学在生理上的应用。"
+    },
+    {
+      "from": "jext-physics-thermal",
+      "to": "jext-geography-weather-climate",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物态变化中的汽化、液化、凝华与吸放热，可用于解释云雨雪形成、气温变化和降水现象。"
+    },
+    {
+      "from": "jext-practice-research-methods",
+      "to": "jext-practice-presentation",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "把问卷与访谈资料分类、统计和图表呈现的方法，用于成果展示中的数据图表、证据组织与结论表述。"
+    },
+    {
+      "from": "jext-science-data",
+      "to": "jext-science-engineering",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "用表格整理测试数据、比较指标并区分证据与结论，能判断原型是否达标并确定迭代方向，是工程测试的直接方法。"
+    },
+    {
+      "from": "jext-science-inquiry",
+      "to": "jext-biology-photosynthesis-respiration",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "单一变量、对照实验与重复测量方法，可用于设计并分析光合作用或呼吸作用的探究实验。"
+    },
+    {
+      "from": "jext-science-inquiry",
+      "to": "jext-physics-experiments",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "提出可检验问题、控制变量、设置对照与重复实验，是物理实验探究设计与评价的通用方法。"
+    },
+    {
+      "from": "jext-science-inquiry",
+      "to": "jext-practice-research-methods",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "科学探究中提出问题、控制变量、收集证据与反思改进的方法，可用于综合实践的调查研究设计。"
+    },
+    {
+      "from": "jext-science-inquiry",
+      "to": "jext-science-engineering",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "把真实需求转化为可检验的问题与指标，用控制变量、设置对照和证据评价方案，这些探究方法直接用于工程设计。"
+    },
+    {
+      "from": "jext-science-measurement",
+      "to": "jext-chemistry-experiments",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "天平、量筒的规范读数及误差与错误分析，直接支撑化学定量实验的称量、量取和误差判断。"
+    },
+    {
+      "from": "jext-science-measurement",
+      "to": "jext-science-engineering",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "原型功能测试要按规范选量具、读数并控制误差，测量与实验规范保证测试数据可信，才能据此判断作品是否达标。"
+    },
+    {
+      "from": "junior-economics-budget",
+      "to": "junior-economics-advertising",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "预算按需要、想要、储蓄分类，并借记账和比价，可帮助识别广告制造的紧迫感、避免冲动消费。"
+    },
+    {
+      "from": "junior-physics-density",
+      "to": "jext-physics-experiments",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "密度公式、排水法测体积和物质鉴别思路，用于实验探究中的密度测量、数据处理与误差分析。"
+    }
+  ]
+}

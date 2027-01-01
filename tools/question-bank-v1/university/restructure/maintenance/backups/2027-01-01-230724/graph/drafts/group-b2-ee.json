@@ -1,0 +1,877 @@
+{
+  "groupId": "B2",
+  "label": "电子信息",
+  "edges": [
+    {
+      "from": "ee-circuit-analysis-01",
+      "to": "ee-circuit-analysis-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电路变量、参考方向与基本元件伏安关系是列写 KCL/KVL、计算功率的基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-02",
+      "to": "ee-circuit-analysis-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "KCL/KVL 与欧姆定律是电阻串并联、混联等效化简的基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-02",
+      "to": "ee-circuit-analysis-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "支路电流法、网孔/回路电流法直接以 KCL、KVL 为方程来源。"
+    },
+    {
+      "from": "ee-circuit-analysis-02",
+      "to": "ee-circuit-analysis-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "节点电压法对独立节点列写 KCL，需先掌握 KCL/KVL 与参考方向。"
+    },
+    {
+      "from": "ee-circuit-analysis-03",
+      "to": "ee-circuit-analysis-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电源等效变换与含源一端口化简以电阻串并联、混联等效为基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-03",
+      "to": "ee-circuit-analysis-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "叠加定理需对独立源单独作用下的电阻电路进行计算，电阻等效是基本工具。"
+    },
+    {
+      "from": "ee-circuit-analysis-04",
+      "to": "ee-circuit-analysis-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "戴维宁/诺顿等效常由电源等效变换与含源一端口化简得到，二者思路一脉相承。"
+    },
+    {
+      "from": "ee-circuit-analysis-02",
+      "to": "ee-circuit-analysis-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "理想运放电路分析依赖 KCL/KVL，虚短与虚断只是补充约束。"
+    },
+    {
+      "from": "ee-circuit-analysis-06",
+      "to": "ee-circuit-analysis-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "含运放的电阻网络通常用节点电压法分析，节点法是运放电路计算的直接工具。"
+    },
+    {
+      "from": "ee-circuit-analysis-01",
+      "to": "ee-circuit-analysis-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电容、电感的储能与伏安关系是换路定则和一阶电路响应分析的基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-10",
+      "to": "ee-circuit-analysis-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "一阶电路响应是二阶电路分析的入门，二阶电路在此基础上增加阻尼与振荡分析。"
+    },
+    {
+      "from": "ee-circuit-analysis-01",
+      "to": "ee-circuit-analysis-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "正弦稳态阻抗、导纳与功率计算建立在 R、L、C 元件伏安关系与储能之上。"
+    },
+    {
+      "from": "ee-circuit-analysis-12",
+      "to": "ee-circuit-analysis-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "耦合电感与变压器分析以相量法和阻抗概念为基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-12",
+      "to": "ee-circuit-analysis-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "频率响应与谐振分析以相量法、阻抗导纳和网络函数为基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-02",
+      "to": "ee-circuit-analysis-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二端口参数与方程由端口 KCL/KVL 及网络方程导出，需先掌握电路基本定律。"
+    },
+    {
+      "from": "ee-circuit-analysis-12",
+      "to": "ee-circuit-analysis-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "正弦稳态二端口参数与等效常需相量法、阻抗参数配合使用。"
+    },
+    {
+      "from": "ee-circuit-analysis-05",
+      "to": "ee-circuit-analysis-06",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "网孔/回路法以 KVL 列方程、节点法以 KCL 列方程，方程数与适用场景易混，适合对比辨析。"
+    },
+    {
+      "from": "ee-circuit-analysis-04",
+      "to": "ee-circuit-analysis-08",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电源等效变换与戴维宁/诺顿等效都做含源一端口化简，但等效对象与适用条件不同，易混。"
+    },
+    {
+      "from": "ee-circuit-analysis-08",
+      "to": "ee-circuit-analysis-15",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "戴维宁/诺顿处理一端口外特性，二端口网络推广到双端口，同属网络等效思想。"
+    },
+    {
+      "from": "ee-signals-systems-01",
+      "to": "ee-signals-systems-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "信号的基本分类与运算是系统性质判断和 LTI 系统分析的起点。"
+    },
+    {
+      "from": "ee-signals-systems-02",
+      "to": "ee-signals-systems-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "连续时间系统微分方程与响应建立在系统线性、时不变等基本性质之上。"
+    },
+    {
+      "from": "ee-signals-systems-02",
+      "to": "ee-signals-systems-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "卷积积分是 LTI 系统零状态响应的核心表示，需先理解系统性质与冲激响应。"
+    },
+    {
+      "from": "ee-signals-systems-01",
+      "to": "ee-signals-systems-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分段信号卷积需要信号平移、反转、尺度等基本运算。"
+    },
+    {
+      "from": "ee-signals-systems-02",
+      "to": "ee-signals-systems-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "离散时间系统差分方程与响应分析建立在 LTI 系统性质之上。"
+    },
+    {
+      "from": "ee-signals-systems-02",
+      "to": "ee-signals-systems-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "卷积和是离散 LTI 系统零状态响应的核心表示，需先理解系统性质与单位脉冲响应。"
+    },
+    {
+      "from": "ee-signals-systems-03",
+      "to": "ee-signals-systems-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "微分方程求解与卷积积分是连续 LTI 系统时域分析的两种等价途径，可互相验证。"
+    },
+    {
+      "from": "ee-signals-systems-05",
+      "to": "ee-signals-systems-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "差分方程递推与卷积和是离散 LTI 系统时域分析的两种等价途径，可互相验证。"
+    },
+    {
+      "from": "ee-signals-systems-03",
+      "to": "ee-signals-systems-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "连续系统微分方程与响应是拉普拉斯变换法求解系统响应的问题来源。"
+    },
+    {
+      "from": "ee-signals-systems-04",
+      "to": "ee-signals-systems-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "卷积积分与 LTI 卷积表示是傅里叶变换卷积性质和频域系统分析的基础。"
+    },
+    {
+      "from": "ee-signals-systems-07",
+      "to": "ee-signals-systems-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "傅里叶级数研究周期信号频谱，傅里叶变换推广到非周期信号。"
+    },
+    {
+      "from": "ee-signals-systems-08",
+      "to": "ee-signals-systems-09",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "傅里叶变换与拉普拉斯变换在收敛域包含虚轴时相互转化，频域与 s 域分析密切相关。"
+    },
+    {
+      "from": "ee-signals-systems-08",
+      "to": "ee-signals-systems-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "采样定理用傅里叶变换分析采样后频谱的周期延拓与混叠。"
+    },
+    {
+      "from": "ee-signals-systems-08",
+      "to": "ee-signals-systems-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "傅里叶变换是频率响应、无失真传输与滤波分析的频域基础。"
+    },
+    {
+      "from": "ee-signals-systems-09",
+      "to": "ee-signals-systems-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "拉普拉斯变换与收敛域是系统函数 H(s)、零极点与 s 域稳定性分析的基础。"
+    },
+    {
+      "from": "ee-signals-systems-10",
+      "to": "ee-signals-systems-12",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "连续系统 H(s) 极点看左半平面、离散系统 H(z) 极点看单位圆内，两类稳定判据易混。"
+    },
+    {
+      "from": "ee-signals-systems-05",
+      "to": "ee-signals-systems-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "差分方程是 Z 变换求系统函数和零状态响应的出发点。"
+    },
+    {
+      "from": "ee-signals-systems-11",
+      "to": "ee-signals-systems-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Z 变换与收敛域是 H(z)、零极点与 z 域稳定性分析的基础。"
+    },
+    {
+      "from": "ee-signals-systems-12",
+      "to": "ee-signals-systems-14",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "离散系统 H(z) 在单位圆上的取值给出频率响应，与连续系统频率响应可类比。"
+    },
+    {
+      "from": "ee-signals-systems-02",
+      "to": "ee-signals-systems-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "状态方程描述 LTI 系统内部状态，先理解系统性质与微分/差分方程表示。"
+    },
+    {
+      "from": "ee-analog-circuits-01",
+      "to": "ee-analog-circuits-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PN 结单向导电与二极管特性是理解三极管结构和工作机理的起点。"
+    },
+    {
+      "from": "ee-analog-circuits-01",
+      "to": "ee-analog-circuits-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二极管整流电路是直流电源整流、滤波与稳压的前置。"
+    },
+    {
+      "from": "ee-analog-circuits-02",
+      "to": "ee-analog-circuits-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "BJT 特性与工作区是共射放大电路 Q 点和微变等效分析的基础。"
+    },
+    {
+      "from": "ee-analog-circuits-02",
+      "to": "ee-analog-circuits-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "BJT 与 MOSFET 是两类核心有源器件，特性曲线与工作区判断可类比对比。"
+    },
+    {
+      "from": "ee-analog-circuits-04",
+      "to": "ee-analog-circuits-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "共射放大是基本放大电路核心，共集、共基在此基础上对比分析。"
+    },
+    {
+      "from": "ee-analog-circuits-04",
+      "to": "ee-analog-circuits-05",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "共射、共集、共基组态的输入输出电阻、相位与用途易混，适合对比辨析。"
+    },
+    {
+      "from": "ee-analog-circuits-04",
+      "to": "ee-analog-circuits-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "差分放大电路的小信号分析与 Q 点计算以基本放大电路分析为基础。"
+    },
+    {
+      "from": "ee-analog-circuits-04",
+      "to": "ee-analog-circuits-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "功率放大电路是放大电路的特殊类型，先掌握基本放大电路与失真分析。"
+    },
+    {
+      "from": "ee-analog-circuits-04",
+      "to": "ee-analog-circuits-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "放大电路频率响应以共射等基本放大电路的中频增益与等效电路为基础。"
+    },
+    {
+      "from": "ee-analog-circuits-04",
+      "to": "ee-analog-circuits-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "反馈类型识别与作用分析常以基本放大电路为对象，需先掌握放大电路组态与增益。"
+    },
+    {
+      "from": "ee-analog-circuits-08",
+      "to": "ee-analog-circuits-12",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "有源滤波器的截止频率与幅频特性分析以放大电路频率响应为基础。"
+    },
+    {
+      "from": "ee-analog-circuits-09",
+      "to": "ee-analog-circuits-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "深度负反馈与稳定性分析建立在反馈类型判断和负反馈基本作用之上。"
+    },
+    {
+      "from": "ee-analog-circuits-09",
+      "to": "ee-analog-circuits-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "集成运放线性运算电路工作于深度负反馈，先理解反馈概念有助于分析虚短/虚断。"
+    },
+    {
+      "from": "ee-analog-circuits-09",
+      "to": "ee-analog-circuits-12",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "负反馈线性应用与正反馈电压比较器易混，适合对比辨析。"
+    },
+    {
+      "from": "ee-analog-circuits-11",
+      "to": "ee-analog-circuits-12",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "有源滤波与电压比较器建立在运放线性/非线性应用与反馈概念之上。"
+    },
+    {
+      "from": "ee-digital-circuits-01",
+      "to": "ee-digital-circuits-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数制转换与二进制运算是原码、反码、补码和常用编码的基础。"
+    },
+    {
+      "from": "ee-digital-circuits-03",
+      "to": "ee-digital-circuits-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "逻辑代数公式、定理与最小项表示是卡诺图化简和逻辑函数形式转换的基础。"
+    },
+    {
+      "from": "ee-digital-circuits-03",
+      "to": "ee-digital-circuits-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "组合逻辑分析与设计需要逻辑函数表示、公式变换与化简。"
+    },
+    {
+      "from": "ee-digital-circuits-04",
+      "to": "ee-digital-circuits-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "卡诺图化简是组合逻辑设计（门级实现）的核心工具。"
+    },
+    {
+      "from": "ee-digital-circuits-05",
+      "to": "ee-digital-circuits-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "门电路的逻辑功能与电平特性是组合逻辑电路实现的基础。"
+    },
+    {
+      "from": "ee-digital-circuits-05",
+      "to": "ee-digital-circuits-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "触发器由门电路构成，理解门电路电平、边沿与传输延迟有助于掌握触发方式。"
+    },
+    {
+      "from": "ee-digital-circuits-05",
+      "to": "ee-digital-circuits-12",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "555 定时器内部由比较器、RS 触发器与放电管组成，门电路是分析其阈值与输出的基础。"
+    },
+    {
+      "from": "ee-digital-circuits-06",
+      "to": "ee-digital-circuits-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "编码器、译码器、数据选择器等中规模组合器件是组合逻辑的具体应用。"
+    },
+    {
+      "from": "ee-digital-circuits-06",
+      "to": "ee-digital-circuits-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "加法器、比较器是组合逻辑的典型功能模块，需先掌握组合逻辑分析与综合。"
+    },
+    {
+      "from": "ee-digital-circuits-07",
+      "to": "ee-digital-circuits-08",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "译码器、MUX 与加法器、比较器同属中规模组合器件，常综合使用。"
+    },
+    {
+      "from": "ee-digital-circuits-07",
+      "to": "ee-digital-circuits-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "半导体存储器的地址译码与位线选择用到译码器、数据选择器等组合逻辑器件。"
+    },
+    {
+      "from": "ee-digital-circuits-08",
+      "to": "ee-digital-circuits-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "逐次逼近型 ADC 用到比较器与 DAC，组合逻辑比较器是 ADC 的电路基础。"
+    },
+    {
+      "from": "ee-digital-circuits-09",
+      "to": "ee-digital-circuits-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "同步时序逻辑分析以触发器特性方程和状态转移为基础。"
+    },
+    {
+      "from": "ee-digital-circuits-09",
+      "to": "ee-digital-circuits-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "寄存器、计数器由触发器构成，触发器特性方程是分析计数器状态循环的基础。"
+    },
+    {
+      "from": "ee-digital-circuits-09",
+      "to": "ee-digital-circuits-12",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "555 定时器中的基本 RS 触发器用于保持比较结果，触发器知识有助于理解其状态翻转。"
+    },
+    {
+      "from": "ee-digital-circuits-10",
+      "to": "ee-digital-circuits-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "计数器是同步时序电路的重要实例，状态机分析与自启动检验常用于计数器设计。"
+    },
+    {
+      "from": "ee-digital-circuits-11",
+      "to": "ee-digital-circuits-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "双积分型 ADC 使用计数器定时，计数器是 ADC 转换控制的基础电路之一。"
+    },
+    {
+      "from": "ee-digital-circuits-02",
+      "to": "ee-digital-circuits-08",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "补码与二进制数制直接服务于加法器、比较器的数值运算与比较功能。"
+    },
+    {
+      "from": "ee-communication-01",
+      "to": "ee-communication-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "通信系统模型与性能指标是分析 AM/DSB 等线性调制系统有效性与可靠性的基础。"
+    },
+    {
+      "from": "ee-communication-01",
+      "to": "ee-communication-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数字基带传输系统以通信系统模型、码元速率与带宽指标为基础。"
+    },
+    {
+      "from": "ee-communication-02",
+      "to": "ee-communication-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "随机过程、白噪声与相关函数是信道噪声与信道容量分析的基础。"
+    },
+    {
+      "from": "ee-communication-02",
+      "to": "ee-communication-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数字调制误码性能以高斯白噪声与随机过程统计特性为基础。"
+    },
+    {
+      "from": "ee-communication-03",
+      "to": "ee-communication-08",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "信道容量与香农公式为数字调制方式选择和误码性能比较提供理论基准。"
+    },
+    {
+      "from": "ee-communication-04",
+      "to": "ee-communication-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "线性调制（AM/DSB）的频谱与抗噪声分析为角度调制（FM）学习提供基础。"
+    },
+    {
+      "from": "ee-communication-04",
+      "to": "ee-communication-05",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "线性调制与角度调制在带宽、抗噪声与功率利用上易混，适合对比辨析。"
+    },
+    {
+      "from": "ee-communication-04",
+      "to": "ee-communication-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "2ASK、2PSK 等带通调制以线性调制中的载波搬移和相干解调概念为基础。"
+    },
+    {
+      "from": "ee-communication-04",
+      "to": "ee-communication-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "频分复用 FDM 是线性调制频谱搬移的直接应用，与多址技术中的 FDMA 相关。"
+    },
+    {
+      "from": "ee-communication-06",
+      "to": "ee-communication-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数字基带信号码型与功率谱是分析码间串扰、奈奎斯特第一准则的基础。"
+    },
+    {
+      "from": "ee-communication-06",
+      "to": "ee-communication-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "时分复用 TDM 以数字信号的时隙分配与码元定时为基础，先理解数字基带信号。"
+    },
+    {
+      "from": "ee-communication-07",
+      "to": "ee-communication-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "带通数字调制的基带等效、带宽与码间串扰分析以数字基带传输理论为基础。"
+    },
+    {
+      "from": "ee-communication-07",
+      "to": "ee-communication-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "QPSK/QAM 的频带利用率与带宽分析同样以奈奎斯特准则和码间串扰理论为基础。"
+    },
+    {
+      "from": "ee-communication-08",
+      "to": "ee-communication-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "2ASK/2FSK/2PSK/2DPSK 是二进制数字调制基础，QPSK/QAM 在此基础上扩展为多进制/正交调制。"
+    },
+    {
+      "from": "ee-communication-10",
+      "to": "ee-communication-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "抽样定理与量化是 PCM 编码的理论与实现基础。"
+    },
+    {
+      "from": "ee-communication-11",
+      "to": "ee-communication-12",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PCM 输出数字码流在传输中需要差错控制编码保护，二者是信源编码与信道编码的配合。"
+    },
+    {
+      "from": "ee-communication-12",
+      "to": "ee-communication-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "汉明码与线性分组码的校验矩阵、伴随式思想是循环码和 CRC 校验的基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-02",
+      "to": "ee-analog-circuits-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "KCL/KVL、等效电路与功率概念是共射放大电路静态与动态分析的电路基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-09",
+      "to": "ee-analog-circuits-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "理想运放模型、虚短/虚断和电阻运放网络是模拟电子技术中集成运放线性运算电路的先修基础。"
+    },
+    {
+      "from": "ee-circuit-analysis-14",
+      "to": "ee-analog-circuits-08",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电路频率响应、谐振与滤波概念用于分析放大电路的频率响应和增益带宽。"
+    },
+    {
+      "from": "ee-circuit-analysis-11",
+      "to": "ee-signals-systems-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "RLC 二阶电路响应是连续 LTI 系统微分方程与响应分析的具体物理原型。"
+    },
+    {
+      "from": "ee-circuit-analysis-14",
+      "to": "ee-signals-systems-14",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "频率响应、谐振与滤波概念用于信号与系统中的频率响应、无失真传输与滤波分析。"
+    },
+    {
+      "from": "ee-analog-circuits-08",
+      "to": "ee-signals-systems-08",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "放大电路频率响应与信号频域分析共享傅里叶/频率响应视角，可对照学习。"
+    },
+    {
+      "from": "ee-analog-circuits-12",
+      "to": "ee-signals-systems-14",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "有源滤波与频率响应、滤波概念直接相关，模拟电子与信号与系统可对照学习。"
+    },
+    {
+      "from": "ee-signals-systems-08",
+      "to": "ee-communication-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "傅里叶变换与频谱分析是线性调制（AM/DSB/SSB）频谱、带宽与滤波分析的基础。"
+    },
+    {
+      "from": "ee-signals-systems-13",
+      "to": "ee-communication-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "采样定理是通信原理中抽样定理与 PCM 的理论基础。"
+    },
+    {
+      "from": "ee-communication-05",
+      "to": "ee-signals-systems-14",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "频率响应、滤波与调制概念同模拟调制/抗噪声分析相关；信号与系统侧重系统频域特性，通信原理侧重调制系统。"
+    },
+    {
+      "from": "ee-digital-circuits-14",
+      "to": "ee-communication-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数字电子技术中的 ADC/DAC 与量化概念为通信原理的抽样定理、量化与 PCM 提供电路与实现基础。"
+    },
+    {
+      "from": "ee-digital-circuits-02",
+      "to": "ee-communication-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PCM 编码以二进制码表示量化电平，数制与编码是理解 PCM 码字的基础。"
+    },
+    {
+      "from": "ee-communication-14",
+      "to": "ee-digital-circuits-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "时分复用的帧同步与时隙分配在数字系统中由计数器、时序电路实现，可横向联系。"
+    },
+    {
+      "from": "ee-digital-circuits-14",
+      "to": "ee-signals-systems-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "ADC/DAC 与采样定理、量化编码相互对应，数字电子技术与信号与系统可对照学习。"
+    },
+    {
+      "from": "math-calculus-09",
+      "to": "ee-circuit-analysis-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "导数与微分是电容电流 i=C du/dt、电感电压 u=L di/dt 及动态电路暂态分析所需的数学基础。"
+    },
+    {
+      "from": "math-calculus-16",
+      "to": "ee-circuit-analysis-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二阶常系数线性微分方程是 RLC 二阶电路零输入/零状态响应分析的直接数学工具。"
+    },
+    {
+      "from": "math-calculus-24",
+      "to": "ee-signals-systems-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "幂级数与傅里叶级数是连续时间周期信号傅里叶级数展开、频谱分析的前置数学基础。"
+    },
+    {
+      "from": "math-probability-statistics-03",
+      "to": "ee-communication-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "分布函数、概率密度与随机变量是随机过程统计特性、平稳性与白噪声分析的前置概率基础。"
+    },
+    {
+      "from": "cs-computer-networks-03",
+      "to": "ee-communication-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "计算机网络的数据通信基础、编码调制与信道容量，与通信原理的信道特性、调制与香农容量高度重合，可横向对照。"
+    }
+  ],
+  "notes": [
+    "跨组边 5 条（在指南建议的 2–5 条内）：math-calculus-09→ee-circuit-analysis-10（导数/微分→动态电路）、math-calculus-16→ee-circuit-analysis-11（二阶常系数线性微分方程→RLC 二阶电路）、math-calculus-24→ee-signals-systems-07（幂级数与傅里叶级数→连续时间傅里叶级数）、math-probability-statistics-03→ee-communication-02（分布函数/概率密度→随机过程与白噪声）为跨组先修边；cs-computer-networks-03↔ee-communication-03（数据通信基础/编码调制/信道容量↔信道特性与信道容量）为主题相关边。",
+    "跨组边取舍：另有若干高置信度候选未纳入，以控制跨组边数量并避免与他组重复（math-linear-algebra-07→ee-signals-systems-15 特征值/状态转移矩阵；cs-computer-organization-02↔ee-digital-circuits-02 数制与补码；mechanical-theoretical-mechanics-08↔ee-circuit-analysis-11 二阶微分方程/机电类比；math-calculus-12→ee-signals-systems-04 定积分与卷积积分）。如负责人在全局合并时希望补充，可据这些候选扩展。",
+    "本组内部跨课程先修链：电路分析→模拟电子技术（KCL/KVL→共射 Q 点；理想运放→集成运放线性运算）、电路分析→信号与系统（二阶电路→连续 LTI 微分方程）、信号与系统→通信原理（傅里叶变换→线性调制；采样定理→抽样与 PCM）、数字电子技术→通信原理（ADC/DAC→抽样量化/PCM；数制编码→PCM 码字）；另以 appliesTo/related 连接电路频率响应↔放大器/系统频率响应、有源滤波↔信号滤波、通信多址↔数字计数器。",
+    "先修环与关系类型：所有 prerequisite 边沿课程内由先修到后续章节，或跨课程沿数学→电路/信号/通信、电路→模拟/信号、信号→通信、数字→通信方向；related/contrast 均按 from<to 存储；未使用四种登记类型以外的关系。",
+    "本组未修改任何他组草稿、taxonomy-plan、relation-types、groups 或 pilot 文件；跨组边的目标端点均取自 taxonomy-plan 的现有考点，需对应组/负责人在全局合并时确认。"
+  ]
+}

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
  * 合并 13 个组草稿，校验课程/章节/考点结构及旧题覆盖，生成完整方案与迁移表。
+ * 支持持续维护：已有考点 ID 保持不变，新增考点使用同课程当前最大序号 + 1（stable-append-only）。
  * 只读旧题库；只写 restructure/ 下的方案文件。
  *
  * 用法：node university/restructure/tools/build-plan.mjs
@@ -11,7 +12,9 @@ import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const planDir = path.resolve(here, "..");
-const date = "2027-01-01";
+const date =
+  process.env.PLAN_DATE ||
+  new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 
 function readJson(p) {
   return JSON.parse(fs.readFileSync(p, "utf8"));
@@ -107,7 +110,8 @@ for (const g of assignments.groups) {
     const chapterTitles = new Set();
     const pointTitles = new Set();
     const chapters = [...c.chapters].sort(sortedByNo);
-    let pointCounter = 0;
+    const usedPointIds = new Set();
+    const pointIdPattern = new RegExp(`^${c.id.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}-\\d{2,}$`);
     const mergedChapters = [];
     for (let ci = 0; ci < chapters.length; ci++) {
       const ch = chapters[ci];
@@ -121,9 +125,11 @@ for (const g of assignments.groups) {
       }
       const mergedPoints = [];
       for (const p of ch.points) {
-        pointCounter++;
-        const expectedPid = `${c.id}-${String(pointCounter).padStart(2, "0")}`;
-        if (p.id !== expectedPid) err(`${c.id}: 第 ${pointCounter} 个考点 ID 应为 ${expectedPid}，实际 ${JSON.stringify(p.id)}`);
+        const pidOk = typeof p.id === "string" && pointIdPattern.test(p.id);
+        if (!pidOk) err(`${c.id}: 考点 ID 不符合 <courseId>-NN 形式：${JSON.stringify(p.id)}`);
+        else if (usedPointIds.has(p.id)) err(`${c.id}: 考点 ID 重复：${p.id}`);
+        else usedPointIds.add(p.id);
+        const expectedPid = typeof p.id === "string" && p.id ? p.id : `${c.id}-??`;
         if (!isNonEmptyString(p.title)) err(`${expectedPid}: 缺少 title`);
         if (pointTitles.has(p.title)) err(`${c.id}: 考点标题重复“${p.title}”`);
         pointTitles.add(p.title);
@@ -362,18 +368,20 @@ const dirs = assignments.directions.map((d) => ({
   courses: d.courses.map((c) => allCourses.find((x) => x.id === c.id)),
 }));
 const taxonomyPlan = {
-  version: "university-restructure-plan-1.0",
+  version: "university-restructure-plan-1.1",
   status: "proposal",
   generatedAt: date,
   stageId: "university",
   title: "大学课程工作区重构方案",
-  description:
-    "按“考研科目/课程拆分工作区、名称不带考研、以教材章节与考研考点细化知识点”的方向，将原 6 个 v1 工作区和 17 个 kaoyan 工作区重组为 16 个方向、67 个课程工作区；每个工作区再按教材章分组，章下设置独立考研考点。本文件是方案，不是已迁移题库。",
+  description: `按“考研科目/课程拆分工作区、名称不带考研、以教材章节与考研考点细化知识点”的方向，将原 6 个 v1 工作区和 17 个 kaoyan 工作区重组为 ${stats.directions} 个方向、${stats.courses} 个课程工作区；每个工作区再按教材章分组，章下设置独立考研考点。本文件是方案，不是已迁移题库；支持按维护规范持续增补。`,
   structure: {
     workUnit: "course",
     futureWorkspacePath: "university/workspaces/<courseId>/",
     levels: ["direction", "course", "chapter", "point"],
-    note: "direction 只用于分组；未来工作区是 course；chapter 只用于组织；point 是写题与验证的最小单位。",
+    note: "direction 只用于分组；未来工作区是 course；chapter 只用于组织；point 是写题与验证的最小单位。持续维护采用 stable-append-only：基线 949 个考点 ID 保持不变，新增考点使用同课程当前最大序号 + 1，不重编号已有考点。",
+    idPolicy: "stable-append-only",
+    maintenancePolicy: "maintenance/README.md",
+    baselineSnapshot: "maintenance/snapshots/baseline-2027-01-01",
   },
   stats,
   directions: dirs,
@@ -385,7 +393,7 @@ fs.writeFileSync(path.join(planDir, "taxonomy-plan.json"), JSON.stringify(taxono
 const md = [];
 md.push("# 大学课程/章节/考点清单（方案）");
 md.push("");
-md.push("> 状态：方案已完成（待确认）；尚未迁移旧题库或写新题。");
+md.push("> 状态：方案持续维护中（基线 2027-01-01，按 maintenance/README.md 每日增补）；尚未迁移旧题库或写新题。");
 md.push("> 结构：方向 → 课程工作区 → 教材章 → 独立考研考点。一个课程未来对应一个独立工作区。");
 md.push("");
 md.push("## 规模");
@@ -442,8 +450,8 @@ fs.writeFileSync(path.join(planDir, "COURSE-CHAPTERS.md"), md.join("\n") + "\n",
 const outline = [];
 outline.push("# 大学课程/章节/考点速览（方案）");
 outline.push("");
-outline.push("> 状态：方案已完成（待确认）；尚未迁移旧题库或写新题。");
-outline.push("> 本文件用于快速审阅 **67 门课程工作区、466 个教材章、949 个考点**的标题与分布；每个考点的范围、要点与旧题明细见 [COURSE-CHAPTERS.md](COURSE-CHAPTERS.md) 和 [taxonomy-plan.json](taxonomy-plan.json)。");
+outline.push("> 状态：方案持续维护中（基线 2027-01-01，按 maintenance/README.md 每日增补）；尚未迁移旧题库或写新题。");
+outline.push(`> 本文件用于快速审阅 **${stats.courses} 门课程工作区、${stats.chapters} 个教材章、${stats.points} 个考点**的标题与分布；每个考点的范围、要点与旧题明细见 [COURSE-CHAPTERS.md](COURSE-CHAPTERS.md) 和 [taxonomy-plan.json](taxonomy-plan.json)。`);
 outline.push("");
 outline.push("## 方向总览");
 outline.push("");
@@ -564,7 +572,7 @@ for (const c of allCourses) {
   mm.push(`| ${c.title}（\`${c.id}\`） | ${c.chapterCount} | ${c.pointCount} | ${c.oldQuestionCount} | ${oldQuestionPoints} | ${newQ} | ${need3} | ${need4} |`);
 }
 mm.push("");
-mm.push("> 新增题数按“每个考点补齐到 3 / 4 题”逐点计算；已有旧题超过该题量的考点不倒扣。若改用总量公式 `949×k−404`，按 3 / 4 题的下界分别为 2443 / 3392 题。以上均不含旧题改写与验证返修，实际题量以下一阶段确认的题量模板为准。");
+mm.push(`> 新增题数按“每个考点补齐到 3 / 4 题”逐点计算；已有旧题超过该题量的考点不倒扣。若改用总量公式 \`${stats.points}×k−${stats.legacyQuestions}\`，按 3 / 4 题的下界分别为 ${stats.points * 3 - stats.legacyQuestions} / ${stats.points * 4 - stats.legacyQuestions} 题。以上均不含旧题改写与验证返修，实际题量以下一阶段确认的题量模板为准。`);
 mm.push("");
 fs.writeFileSync(path.join(planDir, "MIGRATION-MAP.md"), mm.join("\n") + "\n", "utf8");
 
@@ -581,9 +589,9 @@ report.push(`- 结构与映射错误：0；警告：${warnings.length}`);
 report.push("");
 report.push("## 已执行检查");
 report.push("");
-report.push("- 13 个组草稿齐全，课程 ID/标题与分派表一致，16 个方向、67 门课程全覆盖且无重复；");
-report.push("- 课程章号连续，章下考点 ID 按 `<courseId>-NN` 连续；每章至少 1 个考点；");
-report.push("- 每考点含 scope 与 3–5 条 keyPoints；每组旧题恰好映射一次，404 道旧题全部覆盖，无未知/重复/遗漏题号；");
+report.push(`- ${assignments.groups.length} 个组草稿齐全，课程 ID/标题与分派表一致，${stats.directions} 个方向、${stats.courses} 门课程全覆盖且无重复；`);
+report.push("- 课程章号连续；考点 ID 符合 `<courseId>-NN` 且同课程内唯一（基线 949 点按序；持续维护新增点使用同课程最大序号 + 1，不重编号已有考点）；每章至少 1 个考点；");
+report.push(`- 每考点含 scope 与 3–5 条 keyPoints；每组旧题恰好映射一次，${stats.legacyQuestions} 道旧题全部覆盖，无未知/重复/遗漏题号；`);
 report.push("- 未对旧工作区、旧题、旧验证记录做任何写入。");
 report.push("");
 report.push("## 警告");

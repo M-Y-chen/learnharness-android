@@ -1,4 +1,79 @@
-# 种子内容库工具与快照（1.9.5 内容 v3）
+# 种子内容库工具与快照（2.0.0 内容 v4；1.9.5–1.9.6 内容 v3 见下文历史）
+
+## 2.0.0 当前快照（内容 v4，2027-01-01）
+
+`seed_catalog.json` 当前为 **v4**：从题库 `junior` / `senior` / `university` / `vocational` 全量知识层生成，
+供 **2.0.0-preview（versionCode 17）** 内置使用；生成时点 2027-01-01 23:25（Asia/Shanghai），
+文件 7,390,272 字节，SHA-256 `4d966bfa27b91730485c21c62bef4be8025985411451da8e3ca2a3fcc9e648a7`。
+生成脚本、规格、校验报告与源哈希在仓库外 `F:\Study\qingxue-work\2.0.0\`
+（`CONTENT-V4-SPEC.md`、`build-content-v4.mjs`、`content-v4-report.md`、`content-v4-validation.json`）。
+
+### v4 数据规模
+
+| 项目 | 数量 | 说明 |
+|---|---:|---|
+| 学段 / 分类 | 4 / **63** | 初中 17 / 高中 13 / 大学 16 / 职教 17（含「岗位」） |
+| 分组（第 2 层） | **416** | 初中 142（v1 8 + 锚点 134）/ 高中 120 / 大学 67（课程）/ 职教 87（课程 75 + 岗位族 12） |
+| 云图可见点 | **3,173** | 初中 1,173 / 高中 602 / 大学 957 / 职教 441 |
+| 仅发现卡旧点 | 32 | 旧大学经典点 `mapVisible=false`、`layer="legacy"`，仍可按旧卡学习与点亮 |
+| `points` 合计 | **3,205** | 可见 3,173 + 隐藏 32 |
+| 发现卡 | **128** | 旧卡 128 张全部保留（推荐 56 / 基础 72）；新知识点暂不生成发现卡 |
+| 树形归属连线 | **1,425** | jfine→锚点 1,004（`anchor`）+ gks→gext 421（`relatedGext`）；断链/自环/重复/跨分类均 0 |
+
+可见点来源层：`v1` 96（旧 v1 点保留 ID/旧卡/推荐/旧关联）、`ext` 182（jext 134 + 职教 ext 48）、
+`jfine` 1,004、`gext` 162、`gks` 404（10 学科 / 67 模块，含新增「计算机与逻辑」8 点）、
+`restructure` 957（大学 16 方向 / 67 课 / 466 章）、`v2` 288、`job` 80。
+
+### v4 结构与语义
+
+- **三层**：分类（`cluster`，学科/方向）→ 分组（`point.groupId/groupTitle`：锚点 / 模块 / 课程 / 岗位族）→
+  知识点（`point.title`）。
+  - 初中：v1 点归「基础锚点」组；jext 锚点自成一组（`groupId=锚点 id`，`groupTitle=锚点标题`），其 jfine 细点同组；
+  - 高中：v1 点归「基础锚点」组；gext 与 gks 按模块标题合并为同一组（`groupId=<clusterId>::<moduleTitle>`），
+    先 gext 点后 gks 点；同名模块 5 组（语文 4 + 英语「写作」1），未合并的 gks 模块单独成组；
+  - 大学：分组 = 课程（67 组）；职教：分组 = 课程（v2 / v1 种子 / ext 通识课程）；岗位：分组 = 岗位族（12 组）。
+- **详情** `point.detail`（只写非空字段）：`scope` / `keyPoints` / `examFocus` / `commonMistakes` / `formulas` /
+  `methods` / `boundary` / `avoid` / `grades` / `domain` / `difficulty` / `curriculumRef` / `contentRequirements` /
+  `knowledge`（`heading` + `bullets`）/ `mappingNote` / `sourceNote` / `mappedCourses` / `jobProfile` /
+  `examPapers`；全部逐字取题库源，不改写学科结论。旧 v1 点详情为空，由旧发现卡正文承担。
+- **发现卡**：128 张旧卡的 `id/title/summary/body/category/level/tags/art/readMinutes/isAi/basis` 不变；
+  仅按内容映射更新 `seedClusterId` 与 `subjectLabel`（新分类标题）。旧 32 个大学经典点隐藏后仍计入推荐/基础卡。
+- **旧学习档案方向迁移**（`SeedCatalog.resolveDirections`）：职教旧 6 大类拆到新方向；旧 `uni-physics` 展开为
+  `uni-ee / uni-mechanical / uni-materials`；旧 `uni-economics` 保留经济学并展开金融/会计/管理；其它有效 id 原样保留。
+- **云图连线**：2.0.0 只展示树形归属（jfine→锚点、gks→gext）。**语义关系边（先修/相关/对比/应用）不进入内置目录、
+  不在 2.0.0 云图展示**；关系图 v1 仍在返修，关系图 v2 另行评审后再接入。
+- 旧大学 32 个经典点映射到新方向：`uni-physics` → `uni-mechanical`(2)/`uni-ee`(1)/`uni-materials`(1)；
+  `uni-economics` 中会计/公司金融 → `uni-accounting`/`uni-finance`，其余 6 点留 `uni-economics`；
+  `uni-math`/`uni-biology`/`uni-cs`/`uni-psychology` 保留原分类 id。
+
+### 与 Supabase / `seed-content.sql` 的关系
+
+- **远端仍是 v3 结构**（表没有 `group_id/group_title/detail/links` 列），当前线上 `content_meta.version=3`。
+  2.0.0 内置 v4 后，`SeedCatalogStore.refreshRemote` 在 `currentVersion >= 4` 时直接跳过，避免旧 schema 覆盖 v4；
+  因此已安装 2.0.0 不会从远端拉到降级内容（离线也可用）。
+- `seed-content.sql` 仍为 **1.9.5 v3 历史建库脚本**（41 条语句）；2.0.0 **未**更新远端表，也**不要**用旧 SQL 覆盖 v4。
+  未来如需远端更新内容，须先扩展 Supabase 表与 SQL（group/detail/link 等列），再提升 `content_meta.version` 并放开 guard。
+- 1.9.4–1.9.6 的 128 点 / 28 星系发现卡与旧 `relatedPointIds`/`constellationName` 仍在旧点字段中保留；
+  v4 云图对显式分组数据走新三层逻辑，只有旧 v3 数据（无 `groupId`）才回落到旧关联簇 + 星座名逻辑。
+
+### 内容 v4 校验摘要（生成脚本 11/11 PASS）
+
+- 顶层：version=4 / publishedAt=2027-01-01 / 4 stages / 63 clusters（17/13/16/17，颜色学段内唯一、category 合法）。
+- 点：3,205；可见 3,173（1,173 / 602 / 957 / 441）；隐藏 32 仅 `legacy`；ID 唯一；标题/摘要非空；sortOrder 连续。
+- 组：416（142/120/67/87）；组内点连续、标题一致；隐藏 32 点不参与分组且排在目标 cluster 最前。
+- 旧点/旧卡：旧 v1 96 的 ID/卡/推荐/旧关联与旧快照一致；旧大学 32 全部按标题精确映射；128 卡全部解析到新分类
+  （seedClusterId 变更 31 张、subjectLabel 变更 51 张）；推荐 56 / 基础 72。
+- links：1,425 = 1,004 anchor + 421 relatedGext；两端同分类、类型端点正确、无重复/自环/断链；gks 381 点有 1+ 条，gks-tech 8 点无 link。
+- 详情：全量按源回读通过；非空率：jext/gext/jfine 关键字段 100%，gks 课标/知识讲解/聚焦/边界/索引 100%，
+  大学 scope/keyPoints 100%（mappingNote 640/957），职教 v2 scope/sourceNote 100%，岗位画像/课程/模拟卷/来源 100%。
+
+> **内容冻结**：生成时点后题库源（尤其初中扩展/高中课标/职教扩充）仍可能继续增长；本快照记录各源 SHA-256，
+> 后续内容刷新另开批次（重新运行 `build-content-v4.mjs` 可重复生成并校验）。`vocational/expansion/`（独立持续增长层）
+> 本轮不纳入；其内容待晋升核心后另行接入。
+
+---
+
+## 1.9.5–1.9.6 历史：内容 v3（1.9.5 发布时快照；2.0.0 已由 v4 取代）
 
 本目录保存「预置种子内容库」首期（**v3**，含星图关联与星座主题名）的版本化快照与建库 SQL，供复现、审阅与后续更新使用（内容 v3 已随 **1.9.5-preview** 预发布，2027-01-01；tag `v1.9.5-preview`，release id `506277166`，Android 仓库 `f223beb…`）。
 内容审阅请直接看 [docs/SEED_CONTENT_1.9.4.md](../../docs/SEED_CONTENT_1.9.4.md)（完整列出 96 张新增卡原文、32 张经典卡归属、各星系星图关联簇、39 个星座主题名与 1.9.5 自学记录归类口径）。

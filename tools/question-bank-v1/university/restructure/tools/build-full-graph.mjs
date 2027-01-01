@@ -12,6 +12,9 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const planDir = path.resolve(here, "..");
 const graphDir = path.join(planDir, "graph");
 const readJson = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
+const date =
+  process.env.PLAN_DATE ||
+  new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 
 const groups = readJson(path.join(graphDir, "groups.json")).groups;
 const taxonomy = readJson(path.join(planDir, "taxonomy-plan.json"));
@@ -231,9 +234,9 @@ const typeRank = new Map(typeOrder.map((t, i) => [t, i]));
 edges.sort((a, b) => (typeRank.get(a.type) - typeRank.get(b.type)) || a.from.localeCompare(b.from) || a.to.localeCompare(b.to));
 const out = {
   schemaVersion: "1.0",
-  generatedAt: "2027-01-01",
+  generatedAt: date,
   status: "full",
-  description: "大学知识网络全量关系图：以 949 个考点为节点，按 prerequisite/related/contrast/appliesTo 四类关系标注；由高数 pilot 与 13 个分组草稿合并去重。",
+  description: `大学知识网络全量关系图：以 ${nodes.size} 个考点为节点，按 prerequisite/related/contrast/appliesTo 四类关系标注；由高数 pilot 与 ${groups.length} 个分组草稿合并去重，并按维护规范持续增补。`,
   nodeSource: "../taxonomy-plan.json",
   relationTypes: "relation-types.json",
   stats,

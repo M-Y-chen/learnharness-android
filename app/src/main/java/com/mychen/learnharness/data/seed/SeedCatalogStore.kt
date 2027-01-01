@@ -25,6 +25,10 @@ import java.net.URL
  *  3. Supabase 只读内容表（`seed_stages/seed_clusters/seed_points/seed_cards/content_meta`）按 `content_meta.version`
  *     版本号拉取更新并写缓存；失败/未配置 Supabase 时静默保留内置快照或缓存。
  *
+ * 2.0.0 说明：内置快照已升级到内容 v4（三层分组 + 详情 + 归属连线），但远端表仍是 v3 结构
+ * （没有 group/detail/link 列）。因此 v4 内置/缓存快照不会再被远端 v3 覆盖；远端扩展 schema 前，
+ * 保持 content_meta.version <= 4。旧 v3 缓存/远端仍可反序列化（新字段取默认值，云图回落旧逻辑）。
+ *
  * 不涉及账号、不写云端、不需要登录；只读发布者的预置内容。
  */
 class SeedCatalogStore(
@@ -64,6 +68,8 @@ class SeedCatalogStore(
      */
     fun refreshRemote(currentVersion: Int): SeedCatalog? = runCatching {
         if (!config.isConfigured) return null
+        // 远端仍是 v3 schema：内容 v4 内置后不再拉取旧结构覆盖（否则会丢分组/详情/归属连线）。
+        if (currentVersion >= 4) return null
         val base = config.normalizedUrl + "/rest/v1"
         val metaText = get("$base/content_meta?id=eq.1&select=version,published_at") ?: return null
         val meta = json.decodeFromString<List<RemoteMeta>>(metaText).firstOrNull() ?: return null

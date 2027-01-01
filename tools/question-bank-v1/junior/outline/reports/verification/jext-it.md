@@ -216,3 +216,48 @@
 ## 8. 结论
 
 结论：**通过（全部细点 verified，无未关闭 issue）**
+
+---
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+- 验证者：verify-r6-it-pe（独立验证子代理，未参与本轮起草、合并、范围同步与校验器编写）
+- 日期：2027-01-01
+- 分类：信息科技（`jext-it`）
+- 范围：本轮新增 5 个细点：`jfine-it-data-structures-07`、`jfine-it-data-structures-08`、`jfine-it-algorithm-flowchart-08`、`jfine-it-network-07`、`jfine-it-intelligent-systems-07`；scope 同步锚点 3 个：`jext-it-algorithm-flowchart`、`jext-it-network`、`jext-it-intelligent-systems`；`jext-it-data-structures` 本轮未改 scope。
+
+### 方法与依据
+
+1. 通读 `EXPANSION-GUIDE.md`（v1.1）、`AUTHORING-GUIDE.md`、`outline-plan.json`、最新 handoff（73 个新增点 / 47 个 scope 同步）、`EXPANSION-SCOPE-SYNC.md`、`BREADTH-AUDIT.md`、`SUMMARY.md`，并完整读取 `jext-it` 全部 8 份 part 的既有 51 点与新增 5 点（共 56 点）。
+2. 依据 2022 年义务教育信息科技课程标准与现行初中信息科技教材/教学指南核对知识内容；用本机 Python 3.13.4 实测 `sort/sorted/reverse/max/min`、`find/count/join`、`split/join` 及枚举例题的行为，核对返回值、原地/新列表语义与边界。网络与 AI 伦理内容核对域名层级、URL 组成、DNS 与推荐/信息茧房表述是否审慎、是否依赖特定平台或版本。
+3. 只读运行 `node outline/tools/validate-outline.mjs --only=jext-it,jext-pe`（PASS，0 error / 0 warning）；对照 `before/fine-points.json` 全量深比较旧 1004 点，核对新增 73 点与 handoff、parts/fine-points 一致性；对照 `before/taxonomy.json` 核对 47 个 scope 同步与其余元数据；对照 `hash-before-expansion.json` 核对冻结层哈希。
+
+### 逐点结论（5/5 通过）
+
+| 细点 ID | 结论 | 核对要点 |
+|---|---|---|
+| `jfine-it-data-structures-07` 列表排序、反转与最值 | 通过 | `a.sort()` 原地升序返回 None、`a.sort(reverse=True)` 降序、`sorted(a)` 返回新列表且原列表不变、`a.reverse()` 原地反转返回 None、`max()/min()` 求最值；元素需可比较；原地修改与返回新列表的区分准确，已实测。 |
+| `jfine-it-data-structures-08` 字符串查找、计数与拼接 | 通过 | `find()` 返回首次出现索引、找不到返回 -1；`count()` 找不到返回 0；分隔符 `.join()` 仅连接字符串元素、原列表不变；`split()` 与 `join()` 对象类型、方法不改变原字符串均准确，已实测。 |
+| `jfine-it-algorithm-flowchart-08` 枚举法设计简单算法 | 通过 | 枚举对象与全部可能取值、逐一检验、保留满足条件解、范围不重复、循环加分支/流程图或伪代码表达、合理缩小范围减少检验次数均准确；鸡兔同笼、百钱买鸡、水仙花数属熟悉情境，未涉递归、复杂度证明或具体语言语法。 |
+| `jfine-it-network-07` 域名层级与 URL 组成 | 通过 | 域名从右向左层级升高、`www.example.com` 中 `com` 为顶级域名、常见 gTLD/ccTLD 举例、URL 的协议/域名（主机名）/路径、域名先经 DNS 解析为 IP 再请求资源均准确；使用保留示例域名，不涉及真实网站、端口或子网等 `avoid` 排除项。 |
+| `jfine-it-intelligent-systems-07` 智能推荐与信息茧房 | 通过 | 以浏览、点赞、停留等行为数据推测兴趣、个性化推荐便利与局限、信息茧房对观点接触的影响、主动搜索/多来源核实/调整设置等应对、平台算法与设置责任均审慎；未点名具体平台，未神化或绝对化 AI，未提供规避管理或侵犯隐私的操作。 |
+
+### scope 同步复核
+
+- 全库 47 个 scope 同步锚点与 handoff 一致：除 `scope` 外所有元数据（id、title、summary、keyPoints、avoid、aliases、v1Links 等）0 变化；生成 `extension/taxonomy.json` 与 134 个源锚点 0 差异。
+- IT 3 个追加句均为单句、只覆盖本轮新增点：`algorithm-flowchart` 追加“考查用枚举法确定枚举对象与范围、逐一检验条件并设计简单算法”；`network` 追加“考查域名的层级结构与常见顶级域名，以及 URL 中协议、域名和路径等组成”；`intelligent-systems` 追加“考查个性化推荐依据行为数据形成兴趣画像，认识信息茧房的成因、风险与应对”。均能追溯到 2022 课标或现行教材，未扩成整块新内容。
+- `jext-it-data-structures` 未改 scope：两个新点位于旧 scope “列表常用方法（如 append、insert、remove、pop）、常用函数（如 len、sum）”“字符串常用方法（如 upper、lower、strip、replace、split、startswith）”的开放列举，以及锚点 keyPoints “……等”“掌握字符串常用方法”的范围内；`avoid` 未排除排序/反转/最值或查找/计数/拼接，无需追加 scope。
+- PE 两锚点 scope 在重建后的 `extension/taxonomy.json`、`extension/points/jext-pe-*.md` 中已同步；本记录 PE 部分详细复核。
+
+### 旧点与题库未改核对
+
+- 旧 1004 点逐点深比较：0 缺失、0 字段变化；当前 1077 点 = 旧 1004 + 本轮 73 新增，新增点均与 handoff 及 part 一致；IT 类旧点 51 个前缀与内容保持不变，新增 5 点后为 56 点，8 个锚点全部 ≤10（最大 8）。全库 134 锚点均 ≤10，ID 连续。
+- IT/PE 共 12 份 part 与 `fine-points.json` 一致，旧 part 内容未被改写；9 个新点 10 字段、长度、年级/领域/难度、别名均通过检查；无占位词、外链、Markdown/题目答案痕迹。
+- 扩展层 134 个 point 题库文件 / 670 题；`extension/bank/**`、`graph/**`、v1 各工作区、旧 `extension/reports/verification/**` 的 SHA-256 与 `hash-before-expansion.json` 一致；扩展层只读校验 PASS（0 error，134/134，670 题）；`extension/reports/VALIDATION.md` 重建后仍为 PASS/134/670。
+
+### 问题
+
+- 无阻塞问题，无未关闭 issue。
+- 非阻塞备注（保留供命题/后续维护参考，不影响逐点通过）：① `jfine-it-data-structures-08` “count() 返回子串出现次数”为初中常见简化，Python 实际为非重叠计数（实测 `"aaa".count("aa")==1`）；涉及重叠子串的题目宜避开或注明“不重叠”。② `jfine-it-algorithm-flowchart-08` 的百钱买鸡、水仙花数均有多个合法解（实测各 4 个）；为落实锚点 `avoid` 的“结果唯一”，命题应明确输出全部解/解的个数及固定顺序；卡片本身未声称唯一解。③ `jfine-it-intelligent-systems-07` 的“兴趣画像”出现在 scope 与 examFocus，keyPoints 以“推测兴趣”表述，概念已覆盖，属术语对齐的可选优化。
+
+结论：通过（本轮新增 5 个细点逐点 verified，scope 同步、旧点与题库核对通过，无未关闭 issue）

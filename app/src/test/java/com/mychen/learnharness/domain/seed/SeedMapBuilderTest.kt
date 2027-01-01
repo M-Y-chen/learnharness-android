@@ -598,4 +598,80 @@ class SeedMapBuilderTest {
         assertEquals(listOf("a4"), byPoint.getValue("a3").seedRelatedPointIds)
         assertEquals(listOf("a3"), byPoint.getValue("a4").seedRelatedPointIds)
     }
+
+    @Test
+    fun `explicit v4 groups details and attribution links are propagated while hidden legacy points stay off the map`() {
+        val v4Points = listOf(
+            point("anchor", "c1", "锚点", false, 1).copy(
+                cardId = "",
+                layer = "ext",
+                groupId = "anchor",
+                groupTitle = "锚点标题",
+            ),
+            point("child", "c1", "细点", false, 2).copy(
+                cardId = "",
+                layer = "jfine",
+                groupId = "anchor",
+                groupTitle = "锚点标题",
+                detail = SeedPointDetail(scope = "考查范围", keyPoints = listOf("要点一")),
+            ),
+            point("gks", "c1", "知识层", false, 3).copy(
+                cardId = "",
+                layer = "gks",
+                groupId = "gks-module",
+                groupTitle = "模块标题",
+                detail = SeedPointDetail(examFocus = "考试聚焦"),
+            ),
+            point("legacy", "c1", "旧大学点", false, 4).copy(
+                cardId = "legacy",
+                mapVisible = false,
+                layer = "legacy",
+            ),
+        )
+        val v4Catalog = SeedCatalog(
+            version = 4,
+            publishedAt = "2027-01-01",
+            stages = listOf(stage("junior", "初中", 1)),
+            clusters = listOf(cluster("c1", "junior", "综合", DiscoverCategory.MATH, "#E6B450", 1)),
+            points = v4Points,
+            cards = listOf(card("legacy", "旧大学点", DiscoverCategory.MATH, "综合", "c1")),
+            links = listOf(
+                SeedLink("child", "anchor", "anchor"),
+                SeedLink("gks", "anchor", "relatedGext"),
+                SeedLink("child", "legacy", "anchor"),
+            ),
+        )
+
+        val data = SeedMapBuilder.build(v4Catalog, "junior", setOf("c1"), emptyList(), ReviewUiState())
+        val byPoint = data.nodes.filter { it.seedPointId != null }.associateBy { it.seedPointId }
+        assertEquals("隐藏旧点不进入云图", setOf("anchor", "child", "gks"), byPoint.keys)
+        assertEquals(1, data.clusters.size)
+        assertEquals(listOf("anchor", "child", "gks"), data.clusters.single().nodes.map { it.seedPointId })
+
+        val anchor = byPoint.getValue("anchor")
+        val child = byPoint.getValue("child")
+        val gks = byPoint.getValue("gks")
+        assertEquals("anchor", anchor.seedGroupId)
+        assertEquals("锚点标题", anchor.seedGroupTitle)
+        assertEquals("anchor", child.seedGroupId)
+        assertEquals("锚点标题", child.seedGroupTitle)
+        assertEquals("gks-module", gks.seedGroupId)
+        assertEquals("模块标题", gks.seedGroupTitle)
+        assertEquals("ext", anchor.seedLayer)
+        assertEquals("jfine", child.seedLayer)
+        assertEquals("gks", gks.seedLayer)
+
+        // 归属连线只保留当前可见点对；child→legacy 的越界目标被忽略。
+        assertEquals(listOf("anchor"), child.seedAttributionIds)
+        assertEquals(listOf("anchor"), gks.seedAttributionIds)
+        assertTrue(anchor.seedAttributionIds.isEmpty())
+
+        // 详情原样传递；新点没有旧发现卡（seedCardId 为 null）。
+        assertNull(child.seedCardId)
+        assertEquals("考查范围", child.seedDetail.scope)
+        assertEquals(listOf("要点一"), child.seedDetail.keyPoints)
+        assertEquals("考试聚焦", gks.seedDetail.examFocus)
+        assertEquals("", anchor.seedDetail.scope)
+        assertEquals(KnowledgeMastery.NOT_STARTED, child.mastery)
+    }
 }

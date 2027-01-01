@@ -33,6 +33,8 @@ const categoryOutputs = [];
 const flatPoints = [];
 let totalPoints = 0;
 let totalAnchors = 0;
+let minAnchorPointCount = Infinity;
+let maxAnchorPointCount = 0;
 
 for (const cat of plan.categories) {
   const anchors = [];
@@ -41,6 +43,8 @@ for (const cat of plan.categories) {
     const part = loadPart(anchor);
     const points = part.points;
     catPoints += points.length;
+    minAnchorPointCount = Math.min(minAnchorPointCount, points.length);
+    maxAnchorPointCount = Math.max(maxAnchorPointCount, points.length);
     totalAnchors++;
     anchors.push({
       anchorId: anchor.id,
@@ -193,7 +197,7 @@ lines.push("");
 lines.push("## 1. 这一层是什么");
 lines.push("");
 lines.push("- **上一层的锚点**：`extension/taxonomy.json` 的 134 个知识点，每点 5 题，见 `extension/bank/junior-extension.json`。");
-lines.push("- **这一层的细考点**：把每个锚点拆成 4–9 个可单独学习/练习的「重点卡」，共 **" + totalPoints + " 个**。");
+lines.push(`- **这一层的细考点**：把每个锚点拆成 ${minAnchorPointCount}–${maxAnchorPointCount} 个可单独学习/练习的「重点卡」，共 **${totalPoints} 个**。`);
 lines.push("- **每张重点卡包含**：所属学科与锚点、年级、领域、难度、标题、一句话重点、2–4 条关键要点、常见考法、常见易错、检索词。");
 lines.push("- **不含**：静态题目、选项、答案、长篇讲解。选中细点后，把卡片上下文交给大模型实时生成；需要现成题目时，按 `anchorId` 取锚点的 5 道精题。");
 lines.push("");
@@ -250,7 +254,7 @@ lines.push("");
 lines.push("## 6. 设计边界");
 lines.push("");
 lines.push("- 本层是「重点卡/细目」，不是题库；不替代锚点精题，也不替代运行时的讲解与练习生成。");
-lines.push("- 为对齐 2024 修订版统编教材，本层制作期间同步更新了 `jext-chinese-literary-culture` 锚点的 scope（现行 12 部必读为主、旧版《海底两万里》《艾青诗选》为拓展）；该锚点 5 道精题未改，670 题总数不变。");
+lines.push("- 持续补充按 `EXPANSION-GUIDE.md` §3 的受限例外，只为新增细点所必需的锚点追加 `scope` 说明（不改编题目、锚点 ID/标题/keyPoints/avoid）；逐轮记录见 `outline/reports/EXPANSION-LOG.md` 与 `outline/reports/EXPANSION-SCOPE-SYNC.md`；670 题总数不变。");
 lines.push("- 年级与领域为学习定位参考，各地教材版本、教学进度与中考安排可能不同；以当地教材与考试说明为准。");
 lines.push("- 细点范围不超出 2022 年版义务教育课程标准和初中主流教材的公共内容；不使用高中/竞赛内容充数。");
 lines.push("");

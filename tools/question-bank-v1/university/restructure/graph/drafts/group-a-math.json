@@ -481,6 +481,70 @@
       "strength": "strong",
       "source": "editorial",
       "note": "点估计的矩估计、最大似然估计与估计量评价（无偏性、有效性、一致性）是心理统计中参数点估计与区间估计的数学基础。"
+    },
+    {
+      "from": "math-calculus-17",
+      "to": "math-calculus-25",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "空间解析几何中的平面/直线方程、法向量与向量运算，是求空间曲线切线、法平面与曲面切平面、法线的基础。"
+    },
+    {
+      "from": "math-calculus-18",
+      "to": "math-calculus-25",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "偏导数、全微分与隐函数求导直接用于求空间曲线切向量与曲面法向量。"
+    },
+    {
+      "from": "math-calculus-18",
+      "to": "math-calculus-26",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "散度与旋度由偏导数定义，需先掌握多元函数偏导数与向量场基础。"
+    },
+    {
+      "from": "math-calculus-22",
+      "to": "math-calculus-26",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "曲线曲面积分、高斯公式与斯托克斯公式是理解散度（通量密度）与旋度（环量密度）的前提。"
+    },
+    {
+      "from": "math-linear-algebra-05",
+      "to": "math-linear-algebra-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "向量组的线性相关性、秩与极大无关组是定义基、维数、坐标与过渡矩阵的直接基础。"
+    },
+    {
+      "from": "math-linear-algebra-08",
+      "to": "math-linear-algebra-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两者均涉及内积与规范正交基；点 08 侧重实对称矩阵正交对角化与施密特正交化，点 11 侧重向量空间结构、基变换与坐标变换。"
+    },
+    {
+      "from": "math-probability-statistics-05",
+      "to": "math-probability-statistics-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "联合分布、边缘分布、条件分布与独立性是学习二维均匀分布、二维正态分布的前提。"
+    },
+    {
+      "from": "math-probability-statistics-08",
+      "to": "math-probability-statistics-14",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "协方差/相关系数刻画二维正态分布的线性关系，且二维正态中不相关与独立等价，二者可互相参照。"
     }
   ],
   "notes": [
@@ -489,6 +553,7 @@
     "跨组去重说明：其他组草稿已写入若干数学跨组边，截至本稿写入时包括 B1 的 P02 -> cs-machine-learning-06、L07 -> cs-machine-learning-09；B2 的 C09 -> ee-circuit-analysis-10、C16 -> ee-circuit-analysis-11、C24 -> ee-signals-systems-07、P03 -> ee-communication-02；C1 的 C19 -> econ-microeconomics-05、C11 -> econ-microeconomics-08、P08 -> finance-investments-02；D1 的 P10 -> psychology-statistics-measurement-04、P13 -> psychology-statistics-measurement-06；E2 的 P01 -> biology-genetics-13；H2 的 C18 -> materials-physical-chemistry-04。本稿均未重复；其中投资组合协方差关系（P08 -> finance-investments-02）已由 C1 覆盖，故本组改为提供 P07 -> finance-investments-01 以补足金融方向且避免全局重复。若其他组后续再补写与本稿 5 条相同的 (type, from, to)，请在汇总时去重。",
     "数学内部跨课程边除本稿的 math-linear-algebra-10 -> math-calculus-19（appliesTo，正定矩阵用于 Hessian 极值判别）外，pilot 已有 math-calculus-12 -> math-probability-statistics-03（prerequisite）；二者按 A 组内边计，不计入跨组边。",
     "范围口径：高数 C21 三重积分、C22 曲线曲面积分为数一内容，C23 数项级数为数一/数三内容，C24 中傅里叶级数仅数一；概率统计仅数一、数三考查（数二不考）。当前图谱边不区分试卷类型，若后续按考试类型生成学习路径，需在查询层或节点元数据中增加 examPapers 过滤，本轮未改 taxonomy/schema。",
-    "强度为编辑判断：核心先修与直接数学基础多为 strong；类比推广、工具性支撑或部分应用场景为 medium。pilot 中 C07 -> C09 同时存在 prerequisite 与 contrast 属既有编辑选择（连续与可导的关系），本稿未改动、未重复。少数新考点当前边数较少（如 P02 仅由 P01 -> P02 覆盖、C17/C20/C21/C22/C23/C24/L05/L08/L10/P01/P04/P06/P09/P13 度为 2），已保证有边；若后续希望增强其关联，可在不超过 1.6 倍边数建议的前提下再补。"
+    "强度为编辑判断：核心先修与直接数学基础多为 strong；类比推广、工具性支撑或部分应用场景为 medium。pilot 中 C07 -> C09 同时存在 prerequisite 与 contrast 属既有编辑选择（连续与可导的关系），本稿未改动、未重复。少数新考点当前边数较少（如 P02 仅由 P01 -> P02 覆盖、C17/C20/C21/C22/C23/C24/L05/L08/L10/P01/P04/P06/P09/P13 度为 2），已保证有边；若后续希望增强其关联，可在不超过 1.6 倍边数建议的前提下再补。",
+    "【持续维护 2027-01-01】本轮为新增 4 个数学考点补 8 条组内边（source 均为 editorial）：math-calculus-17→25、math-calculus-18→25（几何应用）；math-calculus-22→26、math-calculus-18→26（散度/旋度）；math-linear-algebra-05→11、math-linear-algebra-08↔11（向量空间）；math-probability-statistics-05→14、math-probability-statistics-08↔14（二维常见分布）。本组现涉及 51 个考点；最新全图统计见 maintenance/STATUS.md 与 reports/GRAPH-VALIDATION.md。上方历史统计为 2027-01-01 基线，以本条为最新。"
   ]
 }

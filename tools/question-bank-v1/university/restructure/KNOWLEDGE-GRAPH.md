@@ -1,8 +1,8 @@
 # 大学知识网络（Knowledge Graph）方案与全量关系图
 
-> 日期：2027-01-01  
-> 状态：**全量关系图已完成**——13 个起草组补齐，949 个考点、1530 条关系边，全部考点覆盖，整图连通；结构校验 PASS（0 error / 1 warning），独立 QA PASS。  
-> 范围：计划中的大学 949 个考点。**未改动旧 6 个 v1 工作区、`kaoyan/`、`_shared/`，也未改动 949 点方案本体与题目数据。**
+> 日期：2027-01-01（基线；持续维护自 2027-01-01 起）  
+> 状态：**全量关系图基线已完成**——13 个起草组补齐，949 个考点、1530 条关系边，全部考点覆盖，整图连通；结构校验 PASS（0 error / 1 warning），独立 QA PASS。此后每日按 [maintenance/README.md](maintenance/README.md) 比对并增补高置信考点与关系边；**本文数字为 2027-01-01 基线，最新规模/增量/校验见 [maintenance/STATUS.md](maintenance/STATUS.md)**。  
+> 范围：基线为大学 949 个考点；**基线阶段未改动旧 6 个 v1 工作区、`kaoyan/`、`_shared/` 或题目数据；方案本体自 2027-01-01 起按维护规范持续增补高置信考点与关系边（见 [maintenance/STATUS.md](maintenance/STATUS.md)）。**
 >
 > 本文说明知识点原来怎么存、为什么需要显式的关联数据结构、当前全量图的结果与使用方式。其他学段（junior / senior / vocational）的追加方案见各自目录下的 `KNOWLEDGE-GRAPH.md`。
 

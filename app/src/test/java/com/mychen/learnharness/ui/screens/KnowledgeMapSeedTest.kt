@@ -424,30 +424,32 @@ class KnowledgeMapSeedTest {
         composeRule.onNodeWithTag("map_info_dialog").assertExists()
         // 一张统一星图 + 按距离区分学科 + 仅画布带星云肌理（浅色/深色各自适配）。
         composeRule.onNodeWithText("同一张固定视角的 2.5D 星图", substring = true).assertExists()
-        composeRule.onNodeWithText("不同学科之间用较远的距离区分", substring = true).assertExists()
+        composeRule.onNodeWithText("不同学科靠距离区分", substring = true).assertExists()
         composeRule.onNodeWithText("只有星图画布带星云肌理", substring = true).assertExists()
         composeRule.onNodeWithText("浅色主题使用柔和的浅色星云", substring = true).assertExists()
         composeRule.onNodeWithText("深色主题使用深空星云", substring = true).assertExists()
         // 操作与缩放层级。
         composeRule.onNodeWithText("固定 2.5D 视角，不支持拖动旋转", substring = true).assertExists()
         composeRule.onNodeWithText("单指拖动旋转视角", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithText("单指拖动平移", substring = true).assertExists()
         composeRule.onNodeWithText("单指点按星点", substring = true).assertExists()
         composeRule.onNodeWithText("双指捏合缩放（朝捏合中心放大）", substring = true).assertExists()
         composeRule.onNodeWithText("双指拖动平移", substring = true).assertExists()
         composeRule.onNodeWithText("右上角重置", substring = true).assertExists()
         composeRule.onNodeWithText("默认全图不显示文字", substring = true).assertExists()
         composeRule.onNodeWithText("放大后先显示学科名", substring = true).assertExists()
-        composeRule.onNodeWithText("星座主题名来自内容 v3", substring = true).assertExists()
+        composeRule.onNodeWithText("分组名（锚点 / 模块 / 课程 / 岗位族）", substring = true).assertExists()
+        composeRule.onNodeWithText("星座主题名来自内容 v3", substring = true).assertDoesNotExist()
         composeRule.onNodeWithText("放大到具体星球时才显示知识点标题", substring = true).assertExists()
-        // 关联来源仍包含同一学习会话（星座关系与连线语义两处）；学习目标/步骤改由学习计划展示。
-        composeRule.onAllNodesWithText("同一学习会话", substring = true).assertCountEquals(2)
-        composeRule.onNodeWithText("学习计划", substring = true).assertExists()
+        // 2.0.0：连线只表示树形归属，不展示未复核的语义关系；关系图另做。
+        composeRule.onNodeWithText("连线只表示树形归属", substring = true).assertExists()
+        composeRule.onNodeWithText("不表示先修关系", substring = true).assertExists()
         composeRule.onNodeWithText("点亮与掌握", substring = true).assertExists()
         composeRule.onNodeWithText("不会伪造推理链", substring = true).assertExists()
         // 自学记录归入学科：不再有「我的星团」或独立自学分区，本地相似度归类与同色同规则写进说明。
         composeRule.onNodeWithText("不再另设独立的自学分区", substring = true).assertExists()
         composeRule.onNodeWithText("本地文本相似度", substring = true).assertExists()
-        composeRule.onNodeWithText("自学要点归入分野后与种子点采用同一套领域色与掌握度样式", substring = true)
+        composeRule.onNodeWithText("自学要点归入分组后与种子点采用同一套领域色与掌握度样式", substring = true)
             .assertExists()
         composeRule.onNodeWithText("纯通用栏目标题", substring = true).assertExists()
         composeRule.onNodeWithText("只保留在知识要点库中", substring = true).assertExists()
@@ -686,14 +688,14 @@ class KnowledgeMapSeedTest {
     // ---------------------------------------------------------------------
 
     @Test
-    fun `single finger drag does not rotate the 2_5D map and keeps reset hidden`() {
+    fun `single finger drag pans the 2_5D map keeps zoom and reset restores the view`() {
         setMapSeed(profile = allJunior)
         val canvas = composeRule.onAllNodesWithTag("map_cloud_canvas").onFirst()
         val initial = listOf("jm-1", "jm-2", "jm-3").map { center("map_node_seed:$it") }
         composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(0)
         assertEquals("缩放 1.0 倍", zoomState())
 
-        // 固定 2.5D：单指拖动不旋转、不平移，不出现重置、不误开详情。
+        // 固定 2.5D：单指拖动改为平移（不缩放、不旋转）；拖动后出现重置、不误开详情。
         canvas.performTouchInput {
             val c = center
             down(0, c)
@@ -703,19 +705,35 @@ class KnowledgeMapSeedTest {
             up(0)
         }
         composeRule.waitForIdle()
-        composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(0)
+        composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(1)
         composeRule.onNodeWithTag("map_node_detail").assertDoesNotExist()
         val afterDrag = listOf("jm-1", "jm-2", "jm-3").map { center("map_node_seed:$it") }
+        val moves = initial.indices.map { i -> distance(initial[i], afterDrag[i]) }
+        assertTrue("单指拖动应平移星点（位移 $moves dp）", moves.any { it > 10f })
+        // 平移是整体屏幕位移：各星点位移应基本一致（避免误缩放）。
+        val avgDx = initial.indices.map { afterDrag[it].first - initial[it].first }.average().toFloat()
+        val avgDy = initial.indices.map { afterDrag[it].second - initial[it].second }.average().toFloat()
         initial.indices.forEach { i ->
-            assertTrue(
-                "单指拖动不应改变 2.5D 星点投影（第 $i 颗位移 ${distance(initial[i], afterDrag[i])}dp）",
-                distance(initial[i], afterDrag[i]) < 0.75f,
-            )
+            val dx = afterDrag[i].first - initial[i].first
+            val dy = afterDrag[i].second - initial[i].second
+            assertTrue("星点 $i 应随整体平移（dx=$dx, dy=$dy, 平均 $avgDx/$avgDy）", kotlin.math.abs(dx - avgDx) < 1.5f && kotlin.math.abs(dy - avgDy) < 1.5f)
         }
         assertEquals("单指拖动不应改变缩放倍数", "缩放 1.0 倍", zoomState())
         assertEquals(emptyList<String>(), subjectLabels())
         assertEquals(emptyList<String>(), constellationLabels())
         assertEquals(emptyList<String>(), nodeTitleTags())
+
+        // 重置恢复默认缩放与位置。
+        composeRule.onNodeWithTag("map_cloud_reset").performClick()
+        composeRule.waitForIdle()
+        composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(0)
+        val afterReset = listOf("jm-1", "jm-2", "jm-3").map { center("map_node_seed:$it") }
+        initial.indices.forEach { i ->
+            assertTrue(
+                "重置后星点应回到原位（第 $i 颗位移 ${distance(initial[i], afterReset[i])}dp）",
+                distance(initial[i], afterReset[i]) < 0.75f,
+            )
+        }
 
         // 单指点按仍然正常打开详情。
         composeRule.onNodeWithTag("map_node_seed:jm-1").performClick()

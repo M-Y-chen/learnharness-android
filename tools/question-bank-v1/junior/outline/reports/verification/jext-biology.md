@@ -318,3 +318,43 @@
 ## 9. 结论
 
 结论：**通过（全部细点 verified，无未关闭 issue）**
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+- **验证者**：`verify-r4-chem-bio-science`（独立验证子代理；未参与本轮候选起草、合并、范围同步与校验器编写）
+- **日期**：2027-01-01
+- **分类**：生物（`jext-biology`）
+- **范围**：本轮新增 3 点：`jfine-biology-photosynthesis-respiration-09`（探究二氧化碳是光合作用的原料）、`jfine-biology-reproduction-development-08`（花的结构与果实种子的形成）、`jfine-biology-microbes-biotech-09`（心血管疾病、癌症与健康生活方式）。scope 同步锚点 2 个：`jext-biology-photosynthesis-respiration`、`jext-biology-reproduction-development`；`jext-biology-microbes-biotech` 新增细点但未改 scope。复核读取 3 个受影响 part 的全量既有细点与新增细点，并对照生物 10 个锚点的 `summary`/`scope`/`keyPoints`/`avoid`。
+- **方法与依据**：逐份通读受影响 part 及同分类邻近锚点，逐条核对探究二氧化碳原料实验的变量、对照、暗处理、脱色与碘液检验、NaOH 安全边界；花的结构、传粉与受精、果实和种子各结构来源；心血管疾病、癌症的可干预危险因素与健康表述审慎性；对照 `before/fine-points.json`、`before/taxonomy.json`、最新 handoff 与 `hash-before-expansion.json` 做全量比对；依据《义务教育生物学课程标准（2022年版）》相关概念与学业要求（4.3.1、4.1.5、6.2.1 等）、2024 人教版《生物学》七年级下册（第三单元第一章第三节、第二章第二节）与八年级下册（第八单元第三章第二节）；只读运行 `node outline/tools/validate-outline.mjs --only=jext-chemistry,jext-biology,jext-science`。
+
+### 逐点结论
+
+| 新增细点 | 独立核对要点 | 结论 |
+|---|---|---|
+| `jfine-biology-photosynthesis-respiration-09` 探究二氧化碳是光合作用的原料 | 以 NaOH 溶液吸收 CO₂ 为实验组、等量清水为对照组，其他条件相同且适宜；暗处理一昼夜、同光照射、脱色漂洗滴碘液；预期“吸收 CO₂ 组不变蓝、对照变蓝”，结论落在“缺 CO₂ 不能合成淀粉、CO₂ 是原料”；NaOH 强腐蚀性与密闭、废液处理表述审慎；与 `photosynthesis-02`（光与淀粉）、`-08`（光强数据）分工清楚；standard 适当。 | 通过 |
+| `jfine-biology-reproduction-development-08` 花的结构与果实种子的形成 | 雄蕊（花药、花丝）与雌蕊（柱头、花柱、子房）组成准确；自花/异花传粉；花粉萌发后精子与胚珠内卵细胞结合；子房→果实、子房壁→果皮、胚珠→种子、珠被→种皮、受精卵→胚对应准确；玉米缺粒、向日葵空瘪与人工辅助授粉成立；与 `reproduction-06` 的“总—分”关系合理；七年级标注符合 2024 人教版七下“开花和结果”；standard 适当。 | 通过 |
+| `jfine-biology-microbes-biotech-09` 心血管疾病、癌症与健康生活方式 | 心血管疾病、癌症为遗传、环境与不健康生活方式等多因素所致；吸烟、过量饮酒、不合理膳食、缺乏运动、超重或肥胖为可干预危险因素；明确“降低风险≠保证不得病”；定期体检、异常及时就医、不迷信偏方或保健品；未写诊断、治疗、发病率，未作患者污名化，未夸大单一习惯；与 `microbes-07` 为健康生活方式向慢性病风险的深化，与体育健康生活方式点仅在行为建议上语境复现；standard 适当。 | 通过 |
+
+### scope 同步复核
+
+- `jext-biology-photosynthesis-respiration`：旧 scope 只含“绿叶在光下制造有机物”实验、光强数据分析等，未含 CO₂ 原料探究；追加“考查探究二氧化碳是光合作用原料等实验的设计与对照分析”。必要：2022 课标 4.3.1、学业要求（4）及“探究光合作用的条件、原料和产物”活动建议，2024 人教版七下“光合作用”相关内容明确承载；最小：只补 CO₂ 原料实验的设计与对照，不重复光/淀粉实验与光强数据分析，未引入光反应、暗反应、ATP、定量计算等 avoid 内容。通过。
+- `jext-biology-reproduction-development`：旧 scope 只笼统含植物有性生殖与无性繁殖技术，未列花的结构与果实种子形成；追加“考查花的结构、传粉与受精过程，以及果实和种子的形成”。必要：2022 课标 4.1.5、学业要求（1）及“解剖和观察花的结构”活动建议，2024 人教版七下“开花和结果”明确承载；最小：只补结构、传粉受精与果实种子形成，不重复有性/无性生殖比较、嫁接扦插组织培养，不涉及生殖器官细微解剖、减数分裂、胚胎学等 avoid 内容。通过。
+- `jext-biology-microbes-biotech`：本轮未改 scope。新点落在原 scope“健康生活方式”范围内，并对应 2022 课标 6.2.1“心血管疾病、癌症等疾病严重危害人体健康”与 2024 人教版八下“选择健康的生活方式”；未越 avoid（不考具体疾病的最新疫情、发病率与诊疗方案）。通过。
+- 全量核对（按最新重建后的 taxonomy 与 handoff）：47 个 scope 同步锚点均满足 after scope = before scope 去掉句末“。”后追加“；”+追加句+“。”，47/47 与 handoff 一致；非 scope 元数据 0 变化；未涉及锚点未改；`extension/taxonomy/points/` 与 `extension/points/` 仅这 47 个 scope 同步锚点相应更新，旧点文件与旧验证记录未改。
+
+### 旧点/题库未改核对
+
+- 全量 1004 个旧细点与 `before/fine-points.json` 逐字段深比较：0 个缺失、0 个字段变化；73 个新增 ID 全部与 handoff 一致、无重复。生物旧 79 点全部保持原样，新增 3 点后 82 点。
+- 3 个受影响 part 的旧点前缀与旧全量逐字段一致，新点按 09/08/09 顺序追加；生物 10 个锚点 ID 连续、均 ≤10，分类合计 82（目标 82，允许 77–87），10/10 锚点覆盖；受影响锚点：photosynthesis-respiration 9、reproduction-development 8、microbes-biotech 9；其余 7 个锚点 part 哈希未变。
+- 哈希基线（910 个文件）：`extension/bank` 150 个文件（134 个锚点题库，670 题）0 变化；`extension` 旧验证记录 134 个 0 变化；v1 137 个、graph 3 个 0 变化；`outline/parts` 仅 handoff 的 61 个锚点变化。`extension/reports/VALIDATION.md`：PASS（0 error），134/134 知识点、670 题。
+- 结构校验：`jext-biology: 锚点 10/10，细考点 82（目标 82，允许 77–87），difficulty basic 32/standard 39/challenge 11`；`PASS（0 error / 0 warning）`。`outline.json` 为 15 分类/134 锚点/1077 点；`fine-points.json` 为 1077 点，与 handoff 的 73 个新增点一致。
+
+### 问题与边界说明
+
+- 本批未发现需修订的知识错误、越界、实质重复、旧点改写、scope 越权或非 scope 元数据改动；无未关闭问题。
+- 非阻塞提示 1：`jfine-biology-photosynthesis-respiration-09` 的“须由教师规范演示”是 NaOH 强腐蚀性下的安全边界，不构成知识错误或超纲；运行时可按学校条件采用教师演示或在教师指导、防护到位的前提下操作，卡片未鼓励学生自行处置浓碱。
+- 非阻塞提示 2：`jfine-biology-microbes-biotech-09` 与体育与健康中“健康生活方式/拒绝烟酒”在行为建议上有语境复现，但本点落点在心血管疾病、癌症的多因素成因、可干预危险因素与“降低风险非保证”边界，未重复体能训练与心理调适内容；与 `microbes-07` 属“健康生活方式—慢性病风险”的深化，非实质重复。
+
+本记录为增量复核，前文初验与修订记录保持原样；验证者只追加本记录，未修改 parts、题库、taxonomy、其他分类或生成物。
+
+结论：通过（生物 3 个新增细点、2 个 scope 同步锚点全部独立复核通过；旧点、题库与冻结层未改，无未关闭问题）

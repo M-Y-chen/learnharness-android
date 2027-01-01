@@ -301,3 +301,46 @@
 ## 8. 结论
 
 结论：**通过（全部细点 verified，无未关闭 issue）**
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+- 验证者：verify-r3-english-history（独立验证子代理，未参与本轮候选起草、合并、范围同步与校验器编写）
+- 日期：2027-01-01
+- 分类：英语（`jext-english`）
+- 复核范围：本轮新增 6 个细点：`jfine-english-nouns-pronouns-08` other、another与others的辨析；`jfine-english-adjectives-adverbs-08` 频度副词的位置与用法；`jfine-english-adjectives-adverbs-09` as...as原级比较句型；`jfine-english-sentence-patterns-07` 祈使句的构成与否定形式；`jfine-english-sentence-patterns-08` 感叹句What与How的用法；`jfine-english-dialogue-07` 同意、不同意与观点表达。scope 同步锚点 2 个：`jext-english-adjectives-adverbs`、`jext-english-sentence-patterns`。
+- 方法与依据：完整重读 4 个受影响 part（nouns-pronouns 8 点、adjectives-adverbs 9 点、sentence-patterns 8 点、dialogue 7 点，共 32 点，其中旧点 26、新点 6），逐点核对形式、用法、例句、搭配、语用、年级/领域/难度、MECE 与 avoid；对照《义务教育英语课程标准（2022年版）》附录 4 语法项目表（形容词/副词比较等级、祈使句、感叹句等）及现行人教版（2024）七下 Unit 2 No Rules, No Order、Unit 3 Keep Fit，八上 Unit 3、Unit 5 What a Delicious Meal! 等教材内容；对照 `before/fine-points.json` 旧 1004 点、`before/taxonomy.json` 元数据、`verification-handoff.json` 与 `outline-plan.json`；只读运行 `node outline/tools/validate-outline.mjs --only=jext-english,jext-history`；核对扩展层 134 锚点/670 题与题库、图、v1 哈希。负责人修订历史两处阻塞项及 prc-1 非阻塞建议后，本记录在最新文件上重新校验；英语新增 6 点与草稿逐字段比对 0 处差异，修订未影响英语字段。
+
+### 逐点结论
+
+| 细点 ID | 逐点结论 |
+|---|---|
+| `jfine-english-nouns-pronouns-08` other、another与others的辨析 | 通过。other 作形容词后接复数名词或不可数名词、others=other+复数名词泛指、the other 表两者中的另一个/the others 表一定范围内其余全部、another 表三者及以上中的另一个及 another+数词+复数名词表“再……个”、one...the other.../some...others.../each other 等均准确；例句与 commonMistakes（another books、others students、两者中的另一个误用 another）对应真实误区。年级八、九，领域语法与句型，难度 standard 合理。落在旧 scope“常见不定代词的基本用法”内，与 07（some/any、both/all、each/every、复合不定代词）不实质重复；未触及 avoid。 |
+| `jfine-english-adjectives-adverbs-08` 频度副词的位置与用法 | 通过。always、usually、often、sometimes、seldom、hardly ever、never 的频率顺序，be 动词/情态动词/第一个助动词之后与实义动词之前的位置，sometimes 置句首/句末/实义动词前，How often 与 How long 的区分，once/twice 等答语与拼写均准确；例句及错误例证（plays always football、always is late、How long 问频率等）成立。年级七、八，难度 basic 合理。落在旧 scope“副词修饰动词、形容词等的句法功能”内，与旧 01/02/03/07 不实质重复；未触及 avoid。 |
+| `jfine-english-adjectives-adverbs-09` as...as原级比较句型 | 通过。as+形容词/副词原级+as、not as/so+原级+as、as...as possible、as...as 中必须用原级而非比较级、比较对象同类等结构、例句与错误例证（as taller as、as tall than、My bike is as new as you）均准确。年级八，难度 standard 合理。scope 已同步追加“as...as 等原级比较句型的结构与用法”，新增点落在 scope 内；未触及 avoid。 |
+| `jfine-english-sentence-patterns-07` 祈使句的构成与否定形式 | 通过。祈使句以动词原形开头并省略主语 you、Don't+动词原形、Let's+动词原形/Let's not...、Please 表请求、No+动名词表禁止（No smoke→No smoking）等均准确；错误例证（误加 you、Don't+doing、Let's to go 等）符合常见误区。年级七，难度 basic 合理。scope 已同步追加祈使句，属于简单句基本规则；avoid 排除的是并列句、复合句、倒装、强调句、独立主格等，未排除祈使句；与旧 01–06 不重复。 |
+| `jfine-english-sentence-patterns-08` 感叹句What与How的用法 | 通过。What+(a/an)+形容词+名词+主语+谓语、How+形容词或副词+主语+谓语、按中心词判断 What/How、复数或不可数名词前不用 a/an、What a nice day 与 How nice the day is 的转换均准确；错误例证（How a nice day、What beautiful the flowers are、What a nice weather、How nice day 等）对应真实误区。年级八，难度 standard 合理。scope 已同步追加 what/how 感叹句，新增点落在 scope 内；未触及 avoid；与旧 01–07 不重复。 |
+| `jfine-english-dialogue-07` 同意、不同意与观点表达 | 通过。What do you think of...?/How do you like...?/What's your opinion、I agree (with you)/I think so/You're right、I don't agree/I don't think so/I'm afraid not、I think/believe (that).../In my opinion 等表达及礼貌、委婉程度准确；commonMistakes（用 I think so 回答 What do you think of...?、把 I don't think so 当同意、直接 You're wrong）符合情景交际常见误区。年级八、九，领域情景交际，难度 standard 合理。落在旧 scope 的“等”交际功能内，与旧 03（邀请、建议与请求）、05（电话/祝愿/提醒等）、06（上下文衔接）不实质重复；未触及 avoid。 |
+
+### scope 同步复核
+
+本分类 2 个 scope 同步锚点均只在旧 scope 末尾追加一句；旧句末句号改为分号，其余文字保留，锚点 ID/标题/summary/keyPoints/avoid/aliases/v1Links/level 等元数据全部未变。
+
+| 锚点 | 追加句 | 必要性与可追溯性 | 最小性判断 |
+|---|---|---|---|
+| `jext-english-adjectives-adverbs` 形容词、副词与介词 | 考查 as...as 等原级比较句型的结构与用法 | 旧 scope 只列比较级和最高级，新增 09 需原级比较；可追溯至 2022 年版英语课标附录 4 比较等级及现行人教版八上 Unit 3。 | 只补原级比较一句；频度副词已由旧 scope“副词……句法功能”覆盖，未借机追加其他内容。必要、最小、可追溯。 |
+| `jext-english-sentence-patterns` 句子成分与基本句型 | 考查祈使句的构成与否定形式，以及 what 与 how 引导的感叹句 | 旧 scope 未列这两类简单句；2022 年版英语课标附录 4“句子种类”列祈使句、感叹句，现行人教版七下 Unit 2 与八上 Unit 5 分别承载；锚点 summary“等简单句基本规则”与 keyPoint 5“比较、归类句型”可覆盖，avoid 未排除这两类。 | 只补两类简单句一句；未扩成并列句/复合句或超纲结构。必要、最小、可追溯。 |
+
+全库 47 个 scope 同步锚点经比对仅 `scope` 变化，其他元数据 0 变化；本分类 2 个追加句与 `verification-handoff.json` 及 `EXPANSION-SCOPE-SYNC.md` 一致，未发现越权扩块或改动其他元数据。
+
+### 旧点与题库未改核对
+
+- 旧 1004 个细点与 `before/fine-points.json` 全量比对：0 缺失、0 改写；旧点顺序保持，新点仅在锚点末尾追加。新增 73 点与 handoff 完全一致；本分类 92/92 点（允许 87–97），12 个锚点，各锚点 4–10 点（最大 9），ID 连续，旧点/新点字段长度、年级、领域、难度均合规。
+- 当前 `outline.json`、`fine-points.json`、`categories/jext-english.json` 与 `docs/jext-english.md` 均包含 6 个新增点，且 revised 内容与 parts 一致；英语 6 点与草稿逐字段比对 0 处差异。
+- 扩展层仍为 134 锚点/670 题；`extension/bank/` 150 个文件哈希与 `hash-before-expansion.json` 一致，134 个点文件各 5 题、合计 670 题；`extension/reports/verification/` 134 文件、`extension/reports/SUMMARY.md`、`graph/` 3 文件、v1/`_shared` 137 文件哈希未变；`extension/reports/VALIDATION.md` 为 PASS（134/134、670 题、0 error/0 warning）。
+- 只读运行 `node outline/tools/validate-outline.mjs --only=jext-english,jext-history`：PASS（0 error / 0 warning）；`outline/reports/VALIDATION.md` 未被本次校验改写。
+
+### 问题
+
+初次复核英语 6 点未发现需修订问题。非阻塞完善建议（感叹句 What 公式可把“主语+谓语”标为可省略、`the other + 复数名词` 与 any/some/no + other + 单数名词等例外可补全）仅记录于工作笔记，不作为修订要求，不影响通过。复查时英语 6 点字段未发生变化，无未关闭问题。
+
+结论：通过（6/6 新增细点 verified；2 个 scope 同步锚点合规；旧点与题库未改；无未关闭问题）

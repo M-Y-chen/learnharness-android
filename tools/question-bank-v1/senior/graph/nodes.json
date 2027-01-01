@@ -1,0 +1,1737 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01",
+  "stageId": "senior",
+  "description": "高中关系图第一阶段只读节点清单（36 个 v1 种子 + 162 个 gext 扩展锚点；节点源未改动）",
+  "grouping": "direction=高中学科/方向（9 门高考科目 + v1 种子中的天文与地球、经济与决策、学习与心理、计算机与逻辑）；course=来源层（v1 种子 / 全科扩展）；chapter=v1 种子占位章或 gext 模块（主题单元）",
+  "sources": [
+    {
+      "layer": "v1",
+      "nodes": 36,
+      "path": "senior/senior-*/bank/points/*.json"
+    },
+    {
+      "layer": "extension",
+      "nodes": 162,
+      "path": "senior/extension/taxonomy.json"
+    }
+  ],
+  "directions": [
+    {
+      "id": "chinese",
+      "title": "语文",
+      "courses": [
+        {
+          "id": "senior-chinese-gext",
+          "title": "语文（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "现代文阅读",
+              "points": [
+                {
+                  "id": "gext-chinese-info-reading",
+                  "title": "信息类文本阅读",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-fiction-reading",
+                  "title": "文学类文本阅读·小说",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-essay-reading",
+                  "title": "文学类文本阅读·散文",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-comparative-reading",
+                  "title": "多文本比较与探究",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "古诗文阅读",
+              "points": [
+                {
+                  "id": "gext-chinese-classical-words",
+                  "title": "文言实词、虚词与断句",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-classical-translation",
+                  "title": "文言翻译与内容概括",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-poetry-image",
+                  "title": "古代诗歌的形象、语言与手法",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-poetry-emotion",
+                  "title": "古代诗歌的情感、主旨与比较",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-dictation",
+                  "title": "名篇名句情境默写",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "语言文字运用",
+              "points": [
+                {
+                  "id": "gext-chinese-idioms-syntax",
+                  "title": "成语、词语与病句辨析",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-rhetoric",
+                  "title": "标点、修辞与表达效果",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-coherence",
+                  "title": "语句衔接、补写与压缩",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-sentence-transform",
+                  "title": "句式变换、仿写与逻辑连贯",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "写作",
+              "points": [
+                {
+                  "id": "gext-chinese-writing-theme",
+                  "title": "审题立意与论点提炼",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-writing-structure",
+                  "title": "结构布局与论证方法",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chinese-writing-task",
+                  "title": "任务驱动型作文与语言表达",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "整本书阅读与积累",
+              "points": [
+                {
+                  "id": "gext-chinese-reading-culture",
+                  "title": "整本书阅读与文学文化常识",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "数学",
+      "courses": [
+        {
+          "id": "senior-math-v1",
+          "title": "数学（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-math-trig-periodic",
+                  "title": "三角函数的周期",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-math/bank/points/senior-math-trig-periodic.json"
+                },
+                {
+                  "id": "senior-math-vector-decomposition",
+                  "title": "平面向量的分解",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-math/bank/points/senior-math-vector-decomposition.json"
+                },
+                {
+                  "id": "senior-math-derivative-rate",
+                  "title": "导数与瞬时变化率",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-math/bank/points/senior-math-derivative-rate.json"
+                },
+                {
+                  "id": "math-law-of-large-numbers",
+                  "title": "大数定律",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-math/bank/points/math-law-of-large-numbers.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "senior-math-gext",
+          "title": "数学（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "集合、逻辑与不等式",
+              "points": [
+                {
+                  "id": "gext-math-sets-logic",
+                  "title": "集合与常用逻辑用语",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-equations-inequalities",
+                  "title": "等式与不等式",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "函数与导数",
+              "points": [
+                {
+                  "id": "gext-math-functions",
+                  "title": "函数的概念与性质",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-exp-log",
+                  "title": "指数函数与对数函数",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-zeros-models",
+                  "title": "函数零点与函数模型",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-derivative-basic",
+                  "title": "导数及其应用（单调性、极值最值）",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-derivative-comprehensive",
+                  "title": "导数综合（恒成立、零点、不等式证明）",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "三角函数与解三角形",
+              "points": [
+                {
+                  "id": "gext-math-trig-functions",
+                  "title": "三角函数概念、图象与性质",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-trig-identities-triangle",
+                  "title": "三角恒等变换与解三角形",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "平面向量与复数",
+              "points": [
+                {
+                  "id": "gext-math-vectors-complex",
+                  "title": "平面向量与复数",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "数列",
+              "points": [
+                {
+                  "id": "gext-math-sequences-basic",
+                  "title": "等差数列与等比数列",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-sequences-sum",
+                  "title": "数列求和与递推",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "立体几何",
+              "points": [
+                {
+                  "id": "gext-math-solid-basic",
+                  "title": "空间几何体与点线面关系",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-solid-vector",
+                  "title": "空间向量与立体几何",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 7,
+              "title": "解析几何",
+              "points": [
+                {
+                  "id": "gext-math-line-circle",
+                  "title": "直线与圆",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-conics",
+                  "title": "圆锥曲线（椭圆、双曲线、抛物线）",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-conics-comprehensive",
+                  "title": "直线与圆锥曲线综合",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 8,
+              "title": "概率与统计",
+              "points": [
+                {
+                  "id": "gext-math-probability",
+                  "title": "概率与随机变量",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-statistics",
+                  "title": "统计与统计案例",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-math-counting",
+                  "title": "计数原理与二项式定理",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 9,
+              "title": "数学建模与创新",
+              "points": [
+                {
+                  "id": "gext-math-modeling",
+                  "title": "数学建模与创新综合",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": "英语",
+      "courses": [
+        {
+          "id": "senior-english-gext",
+          "title": "英语（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "听力与交际",
+              "points": [
+                {
+                  "id": "gext-english-listening",
+                  "title": "听力理解与情景交际（文本化训练）",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "语法与词汇",
+              "points": [
+                {
+                  "id": "gext-english-nouns-pronouns",
+                  "title": "名词、代词与冠词",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-adjectives-adverbs",
+                  "title": "形容词、副词与比较结构",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-tense-voice",
+                  "title": "动词时态与语态",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-modal-subjunctive",
+                  "title": "情态动词与虚拟语气",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-nonfinite",
+                  "title": "非谓语动词",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-attributive",
+                  "title": "定语从句",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-noun-clauses",
+                  "title": "名词性从句",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-adverbial-special",
+                  "title": "状语从句、并列句与特殊句式",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-word-formation",
+                  "title": "构词法与词汇拓展",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "阅读与完形",
+              "points": [
+                {
+                  "id": "gext-english-cloze",
+                  "title": "完形填空",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-reading-detail",
+                  "title": "阅读理解：细节、推理与词义猜测",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-reading-main",
+                  "title": "阅读理解：主旨大意与观点态度",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-seven-five-grammar",
+                  "title": "七选五与语法填空",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "写作",
+              "points": [
+                {
+                  "id": "gext-english-writing-app",
+                  "title": "应用文写作",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-english-writing-continuation",
+                  "title": "读后续写",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "物理",
+      "courses": [
+        {
+          "id": "senior-physics-v1",
+          "title": "物理（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-physics-newton-second",
+                  "title": "牛顿第二定律",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-physics/bank/points/senior-physics-newton-second.json"
+                },
+                {
+                  "id": "senior-physics-electric-field-potential",
+                  "title": "电场与电势",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-physics/bank/points/senior-physics-electric-field-potential.json"
+                },
+                {
+                  "id": "senior-physics-momentum-conservation",
+                  "title": "动量守恒",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-physics/bank/points/senior-physics-momentum-conservation.json"
+                },
+                {
+                  "id": "physics-electromagnetic-induction",
+                  "title": "电磁感应",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-physics/bank/points/physics-electromagnetic-induction.json"
+                },
+                {
+                  "id": "physics-wave-frequency",
+                  "title": "波与频率",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-physics/bank/points/physics-wave-frequency.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "senior-physics-gext",
+          "title": "物理（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "力学",
+              "points": [
+                {
+                  "id": "gext-physics-kinematics",
+                  "title": "运动的描述与匀变速直线运动",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-interactions",
+                  "title": "相互作用与共点力平衡",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-newton-laws",
+                  "title": "牛顿运动定律及其应用",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-projectile",
+                  "title": "曲线运动与抛体运动",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-circular-gravity",
+                  "title": "圆周运动与万有引力",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-energy",
+                  "title": "功、动能定理与机械能守恒",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-momentum",
+                  "title": "动量、冲量与动量守恒",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-vibration-wave",
+                  "title": "机械振动与机械波",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "热学",
+              "points": [
+                {
+                  "id": "gext-physics-thermal",
+                  "title": "分子动理论、气体定律与热力学定律",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "电磁学",
+              "points": [
+                {
+                  "id": "gext-physics-electrostatics",
+                  "title": "静电场与带电粒子在电场中的运动",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-circuits",
+                  "title": "恒定电流与电路分析",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-magnetic-field",
+                  "title": "磁场与带电粒子在磁场中的运动",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-induction",
+                  "title": "电磁感应",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-ac-em",
+                  "title": "交变电流与电磁波",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "光学与近代物理",
+              "points": [
+                {
+                  "id": "gext-physics-optics",
+                  "title": "几何光学与光的波动性",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-modern",
+                  "title": "波粒二象性、原子结构与原子核",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "实验与综合",
+              "points": [
+                {
+                  "id": "gext-physics-experiments",
+                  "title": "物理实验与探究",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-physics-comprehensive",
+                  "title": "物理综合建模与多过程问题",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "title": "化学",
+      "courses": [
+        {
+          "id": "senior-chemistry-v1",
+          "title": "化学（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-chemistry-reaction-rate",
+                  "title": "化学反应速率",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-chemistry/bank/points/senior-chemistry-reaction-rate.json"
+                },
+                {
+                  "id": "senior-chemistry-redox",
+                  "title": "氧化还原反应",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-chemistry/bank/points/senior-chemistry-redox.json"
+                },
+                {
+                  "id": "senior-chemistry-equilibrium",
+                  "title": "化学平衡与平衡移动",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-chemistry/bank/points/senior-chemistry-equilibrium.json"
+                },
+                {
+                  "id": "chemistry-chemical-bond",
+                  "title": "化学键",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-chemistry/bank/points/chemistry-chemical-bond.json"
+                },
+                {
+                  "id": "chemistry-periodic-law",
+                  "title": "元素周期律",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-chemistry/bank/points/chemistry-periodic-law.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "senior-chemistry-gext",
+          "title": "化学（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "基本概念与计量",
+              "points": [
+                {
+                  "id": "gext-chemistry-basic-language",
+                  "title": "物质的分类、化学用语与物质的量",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-ionic",
+                  "title": "离子反应",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-redox",
+                  "title": "氧化还原反应",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "物质结构与元素化合物",
+              "points": [
+                {
+                  "id": "gext-chemistry-periodic-bonding",
+                  "title": "元素周期律与化学键",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-sodium-chlorine",
+                  "title": "钠、氯及其化合物",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-metals",
+                  "title": "铁、铜等金属及其化合物",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-sulfur-nitrogen",
+                  "title": "硫、氮及其化合物",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-silicon-materials",
+                  "title": "硅与无机非金属材料",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "反应原理",
+              "points": [
+                {
+                  "id": "gext-chemistry-rate-equilibrium",
+                  "title": "化学反应速率与化学平衡",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-solution-equilibrium",
+                  "title": "水溶液中的离子平衡",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-electrochem",
+                  "title": "电化学",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-thermochem",
+                  "title": "反应热与热化学",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "有机化学",
+              "points": [
+                {
+                  "id": "gext-chemistry-organic-hydrocarbons",
+                  "title": "有机化学：烃",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-organic-derivatives",
+                  "title": "有机化学：烃的衍生物",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-organic-synthesis",
+                  "title": "有机合成与推断",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "实验与综合",
+              "points": [
+                {
+                  "id": "gext-chemistry-structure",
+                  "title": "物质结构与性质",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-experiments",
+                  "title": "化学实验基础与探究",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-chemistry-comprehensive",
+                  "title": "化学计算与综合应用",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "title": "生物",
+      "courses": [
+        {
+          "id": "senior-biology-v1",
+          "title": "生物学（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-biology-membrane-transport",
+                  "title": "细胞膜与物质运输",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-biology/bank/points/senior-biology-membrane-transport.json"
+                },
+                {
+                  "id": "senior-biology-segregation-law",
+                  "title": "基因的分离定律",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-biology/bank/points/senior-biology-segregation-law.json"
+                },
+                {
+                  "id": "senior-biology-energy-flow",
+                  "title": "生态系统的能量流动",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-biology/bank/points/senior-biology-energy-flow.json"
+                },
+                {
+                  "id": "biology-dna-gene",
+                  "title": "DNA 与基因",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-biology/bank/points/biology-dna-gene.json"
+                },
+                {
+                  "id": "biology-natural-selection",
+                  "title": "自然选择",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-biology/bank/points/biology-natural-selection.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "senior-biology-gext",
+          "title": "生物（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "分子与细胞",
+              "points": [
+                {
+                  "id": "gext-biology-molecules",
+                  "title": "细胞的分子组成",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-cell-structure",
+                  "title": "细胞的结构与功能",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-transport",
+                  "title": "物质跨膜运输",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-enzymes-atp",
+                  "title": "酶与ATP",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-energy",
+                  "title": "细胞呼吸与光合作用",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-cell-cycle",
+                  "title": "细胞增殖与生命周期",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "遗传与进化",
+              "points": [
+                {
+                  "id": "gext-biology-meiosis",
+                  "title": "减数分裂与受精作用",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-mendel",
+                  "title": "孟德尔遗传规律",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-sex-linked",
+                  "title": "伴性遗传与人类遗传病",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-gene",
+                  "title": "基因的本质、表达与中心法则",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-variation",
+                  "title": "基因突变、基因重组与染色体变异",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-breeding-evolution",
+                  "title": "育种与现代生物进化理论",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "稳态与调节",
+              "points": [
+                {
+                  "id": "gext-biology-homeostasis",
+                  "title": "内环境与稳态",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-neural",
+                  "title": "神经调节",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-humoral-immune",
+                  "title": "体液调节与免疫调节",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-plant-hormone",
+                  "title": "植物激素调节",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "生物与环境",
+              "points": [
+                {
+                  "id": "gext-biology-population-community",
+                  "title": "种群与群落",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-ecosystem",
+                  "title": "生态系统与生态工程",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "生物技术与实验",
+              "points": [
+                {
+                  "id": "gext-biology-biotech",
+                  "title": "生物技术与工程",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-biology-experiments",
+                  "title": "实验与探究",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "title": "思想政治",
+      "courses": [
+        {
+          "id": "senior-politics-gext",
+          "title": "思想政治（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "中国特色社会主义",
+              "points": [
+                {
+                  "id": "gext-politics-socialism",
+                  "title": "社会主义与中国特色社会主义",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "经济与社会",
+              "points": [
+                {
+                  "id": "gext-politics-ownership-market",
+                  "title": "生产资料所有制与市场经济",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-development-common-prosperity",
+                  "title": "经济发展与共同富裕",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "政治与法治",
+              "points": [
+                {
+                  "id": "gext-politics-party-leadership",
+                  "title": "中国共产党的领导",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-people-democracy",
+                  "title": "人民当家作主",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-rule-of-law",
+                  "title": "全面依法治国",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "哲学与文化",
+              "points": [
+                {
+                  "id": "gext-politics-dialectical-materialism",
+                  "title": "辩证唯物论与认识论",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-materialist-dialectics",
+                  "title": "唯物辩证法",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-historical-materialism",
+                  "title": "历史唯物主义与价值选择",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-culture",
+                  "title": "文化传承与文化创新",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "当代国际政治与经济",
+              "points": [
+                {
+                  "id": "gext-politics-international",
+                  "title": "当代国际政治与经济",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-china-diplomacy",
+                  "title": "中国外交与人类命运共同体",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 6,
+              "title": "法律与生活",
+              "points": [
+                {
+                  "id": "gext-politics-civil-rights",
+                  "title": "民事权利与义务",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-family-employment",
+                  "title": "家庭、就业与社会争议解决",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 7,
+              "title": "逻辑与思维",
+              "points": [
+                {
+                  "id": "gext-politics-formal-logic",
+                  "title": "形式逻辑与科学思维",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-politics-dialectical-logic",
+                  "title": "辩证思维与创新思维",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 8,
+              "title": "综合探究",
+              "points": [
+                {
+                  "id": "gext-politics-comprehensive",
+                  "title": "综合材料分析与规范表达",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "历史",
+      "courses": [
+        {
+          "id": "senior-history-gext",
+          "title": "历史（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "中国古代史",
+              "points": [
+                {
+                  "id": "gext-history-ancient-early",
+                  "title": "中华文明起源与先秦",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-ancient-qin-han",
+                  "title": "秦汉统一多民族国家",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-ancient-sui-tang",
+                  "title": "三国两晋南北朝与隋唐",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-ancient-song-yuan",
+                  "title": "宋元经济与社会",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-ancient-ming-qing",
+                  "title": "明清统一多民族国家与近代前夜",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "中国近现代史",
+              "points": [
+                {
+                  "id": "gext-history-modern-late-qing",
+                  "title": "晚清列强侵略与近代化探索",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-modern-republic",
+                  "title": "辛亥革命与中华民国",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-modern-cpc",
+                  "title": "新民主主义革命与中国共产党",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-prc-socialism",
+                  "title": "中华人民共和国成立与社会主义建设",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-prc-reform",
+                  "title": "改革开放与新时代",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "世界史",
+              "points": [
+                {
+                  "id": "gext-history-world-ancient",
+                  "title": "古代世界文明与中古世界",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-world-modern",
+                  "title": "走向近代与资本主义制度确立",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-world-industrial",
+                  "title": "工业革命、马克思主义与世界市场",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-world-wars",
+                  "title": "两次世界大战与冷战",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-world-contemporary",
+                  "title": "当代世界发展与全球化",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "选择性必修专题",
+              "points": [
+                {
+                  "id": "gext-history-institutions",
+                  "title": "国家制度与社会治理",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-economy-society",
+                  "title": "经济与社会生活",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-history-culture-exchange",
+                  "title": "文化交流与传播",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 5,
+              "title": "方法与论证",
+              "points": [
+                {
+                  "id": "gext-history-methods",
+                  "title": "史料实证、历史解释与开放性论述",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "地理",
+      "courses": [
+        {
+          "id": "senior-geography-gext",
+          "title": "地理（全科扩展）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "自然地理",
+              "points": [
+                {
+                  "id": "gext-geography-earth-motion",
+                  "title": "地球运动与地理意义",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-atmosphere",
+                  "title": "大气受热过程与热力环流",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-climate",
+                  "title": "大气环流与气候",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-weather",
+                  "title": "天气系统",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-water-ocean",
+                  "title": "水循环与洋流",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-geomorphology",
+                  "title": "地质作用与地貌",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-environment",
+                  "title": "自然环境的整体性与差异性",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-vegetation-soil",
+                  "title": "植被与土壤",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-hazards",
+                  "title": "自然灾害与防灾减灾",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 2,
+              "title": "人文地理",
+              "points": [
+                {
+                  "id": "gext-geography-population",
+                  "title": "人口分布与迁移",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-urban",
+                  "title": "城镇化与乡村聚落",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-industry",
+                  "title": "农业、工业与服务业区位",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-transport",
+                  "title": "交通运输与区域联系",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 3,
+              "title": "区域发展与国家安全",
+              "points": [
+                {
+                  "id": "gext-geography-regional",
+                  "title": "区域发展与区域协调",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                },
+                {
+                  "id": "gext-geography-security",
+                  "title": "资源、环境与国家安全",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            },
+            {
+              "no": 4,
+              "title": "地理实践与综合",
+              "points": [
+                {
+                  "id": "gext-geography-practice",
+                  "title": "地理信息技术、图表判读与地理实践",
+                  "layer": "extension",
+                  "sourceFile": "senior/extension/taxonomy.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "天文与地球",
+      "courses": [
+        {
+          "id": "senior-earth-v1",
+          "title": "天文与地球（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-earth-kepler-laws",
+                  "title": "开普勒行星运动定律",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-earth/bank/points/senior-earth-kepler-laws.json"
+                },
+                {
+                  "id": "senior-earth-rock-cycle",
+                  "title": "岩石循环",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-earth/bank/points/senior-earth-rock-cycle.json"
+                },
+                {
+                  "id": "senior-earth-atmospheric-circulation",
+                  "title": "大气环流与气候",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-earth/bank/points/senior-earth-atmospheric-circulation.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "title": "经济与决策",
+      "courses": [
+        {
+          "id": "senior-economics-v1",
+          "title": "经济与决策（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-economics-price-elasticity",
+                  "title": "需求价格弹性",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-economics/bank/points/senior-economics-price-elasticity.json"
+                },
+                {
+                  "id": "senior-economics-externalities-public-goods",
+                  "title": "外部性与公共物品",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-economics/bank/points/senior-economics-externalities-public-goods.json"
+                },
+                {
+                  "id": "senior-economics-game-theory",
+                  "title": "博弈与纳什均衡",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-economics/bank/points/senior-economics-game-theory.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "学习与心理",
+      "courses": [
+        {
+          "id": "senior-learning-v1",
+          "title": "学习与心理（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-learning-memory-strategies",
+                  "title": "记忆策略与精细加工",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-learning/bank/points/senior-learning-memory-strategies.json"
+                },
+                {
+                  "id": "senior-learning-focus-attention",
+                  "title": "专注与注意控制",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-learning/bank/points/senior-learning-focus-attention.json"
+                },
+                {
+                  "id": "senior-learning-stress-performance",
+                  "title": "压力与学习表现",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-learning/bank/points/senior-learning-stress-performance.json"
+                },
+                {
+                  "id": "learning-forgetting-curve",
+                  "title": "遗忘曲线",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-learning/bank/points/learning-forgetting-curve.json"
+                },
+                {
+                  "id": "learning-spaced-repetition",
+                  "title": "间隔重复",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-learning/bank/points/learning-spaced-repetition.json"
+                },
+                {
+                  "id": "learning-deliberate-practice",
+                  "title": "刻意练习",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-learning/bank/points/learning-deliberate-practice.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "计算机与逻辑",
+      "courses": [
+        {
+          "id": "senior-tech-v1",
+          "title": "计算机与逻辑（v1 种子）",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "v1 种子",
+              "points": [
+                {
+                  "id": "senior-tech-network-layers",
+                  "title": "计算机网络的分层",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-tech/bank/points/senior-tech-network-layers.json"
+                },
+                {
+                  "id": "senior-tech-recursion-enumeration",
+                  "title": "枚举与递归",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-tech/bank/points/senior-tech-recursion-enumeration.json"
+                },
+                {
+                  "id": "senior-tech-propositional-logic",
+                  "title": "命题逻辑与真值表",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-tech/bank/points/senior-tech-propositional-logic.json"
+                },
+                {
+                  "id": "tech-syllogism",
+                  "title": "三段论",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-tech/bank/points/tech-syllogism.json"
+                },
+                {
+                  "id": "tech-logical-fallacies",
+                  "title": "常见逻辑谬误",
+                  "layer": "v1",
+                  "sourceFile": "senior/senior-tech/bank/points/tech-logical-fallacies.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

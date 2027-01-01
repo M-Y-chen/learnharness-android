@@ -231,6 +231,37 @@ if (graph.status !== "pilot") {
   for (const id of isolatedNodes) err(`全量图存在未覆盖考点：${id} ${nodes.get(id)?.title || ""}`);
 }
 
+// 全量图要求整体连通（忽略关系方向）；试点图不强制。
+const undirectedAdj = new Map([...nodes.keys()].map((id) => [id, new Set()]));
+for (const e of graph.edges) {
+  if (!nodes.has(e.from) || !nodes.has(e.to)) continue;
+  undirectedAdj.get(e.from).add(e.to);
+  undirectedAdj.get(e.to).add(e.from);
+}
+const seen = new Set();
+const components = [];
+for (const start of nodes.keys()) {
+  if (seen.has(start)) continue;
+  const comp = [];
+  const stack = [start];
+  seen.add(start);
+  while (stack.length) {
+    const v = stack.pop();
+    comp.push(v);
+    for (const w of undirectedAdj.get(v)) {
+      if (!seen.has(w)) {
+        seen.add(w);
+        stack.push(w);
+      }
+    }
+  }
+  components.push(comp);
+}
+components.sort((a, b) => b.length - a.length);
+if (graph.status !== "pilot" && components.length > 1) {
+  err(`全量图应为 1 个无向连通分量，实际 ${components.length} 个（最大分量 ${components[0]?.length || 0} 个节点）`);
+}
+
 const report = [];
 report.push(`# 知识网络校验报告${graph.status === "pilot" ? "（试点）" : ""}`);
 report.push("");
@@ -253,6 +284,7 @@ for (const [id, rt] of typeById) {
 report.push("");
 report.push(`- 跨课程边：${crossCourse} 条；跨方向边：${crossDirection} 条；`);
 report.push(`- 同一对节点存在多种关系的对数：${multiTypePairs.length} 对。`);
+report.push(`- 无向连通分量：${components.length} 个${components.length ? `（最大分量 ${components[0].length} 个节点）` : ""}。`);
 report.push("");
 report.push("## 已执行的校验");
 report.push("");
@@ -260,7 +292,7 @@ report.push("- 关系类型必须来自注册表；from/to 必须是 taxonomy �
 report.push("- 对称关系（related/contrast）按字典序 from < to 唯一存储；同类型重复边报错；不同关系类型允许共存；");
 report.push("- strength/source 使用受控枚举；字段必须为白名单字段；");
 report.push("- 注册表中 acyclic=true 的关系做有向环检测。");
-report.push(`- ${graph.status === "pilot" ? "试点图不要求全节点覆盖" : "全量图要求 949 个节点全部至少出现一次"}。`);
+report.push(`- ${graph.status === "pilot" ? "试点图不要求全节点覆盖" : `全量图要求 ${nodes.size} 个节点全部至少出现一次，且整体为 1 个无向连通分量`}。`);
 report.push("");
 report.push("## 错误");
 report.push("");
@@ -271,8 +303,8 @@ if (warnings.length) report.push(...warnings.map((x) => `- ${x}`), ""); else rep
 report.push("## 说明");
 report.push("");
 report.push("- 本校验只验证结构、端点、方向和环，不判断每条关系在学科上是否成立；关系语义需由内容负责人/验证者审核。");
-if (graph.status === "pilot") report.push("- 试点图只覆盖部分高数考点与 1 条跨课程先修边，不要求覆盖 949 个考点；覆盖率不是试点 PASS 的条件。");
-else report.push("- 全量图只做结构、端点、方向、无环与全节点覆盖校验；分组覆盖、跨组连接和关系语义由合并脚本、内容负责人和独立 QA 进一步检查。");
+if (graph.status === "pilot") report.push(`- 试点图只覆盖部分高数考点与 1 条跨课程先修边，不要求覆盖全部 ${nodes.size} 个考点；覆盖率不是试点 PASS 的条件。`);
+else report.push("- 全量图做结构、端点、方向、无环、全节点覆盖与整体连通校验；分组覆盖、跨组连接和关系语义由合并脚本、内容负责人和独立 QA 进一步检查。");
 report.push("");
 
 const reportPath = reportArg

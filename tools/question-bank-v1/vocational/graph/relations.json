@@ -1,0 +1,5956 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01",
+  "status": "full",
+  "description": "职业教育知识网络第一阶段关系图：361 个知识节点（25 个 v1 种子 + 48 个 ext-* 通识扩展 + 288 个 v2-* 章节），按 prerequisite/related/contrast/appliesTo 四类关系人工逐条标注；80 个 job-* 岗位节点不纳入本阶段。",
+  "nodeSource": "nodes.json",
+  "relationTypes": "relation-types.json",
+  "stats": {
+    "nodes": 361,
+    "edges": 740,
+    "byType": {
+      "prerequisite": 370,
+      "related": 347,
+      "contrast": 9,
+      "appliesTo": 14
+    },
+    "strength": {
+      "strong": 228,
+      "medium": 512,
+      "weak": 0
+    },
+    "source": {
+      "editorial": 740,
+      "legacy-related": 0,
+      "derived": 0
+    },
+    "crossCourse": 329,
+    "crossDirection": 116,
+    "multiTypePairs": 0,
+    "components": 1,
+    "largestComponent": 361,
+    "warnings": 0
+  },
+  "edges": [
+    {
+      "from": "ext-elec-dc-ac",
+      "to": "ext-elec-components",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直流/交流电路与基本电路定律是理解二极管、三极管等元器件伏安特性的基础。"
+    },
+    {
+      "from": "ext-it-computer-hardware",
+      "to": "ext-it-operating-system",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "计算机硬件（CPU、内存、外存、输入输出设备）是操作系统运行与资源管理的物质基础。"
+    },
+    {
+      "from": "tech-binary",
+      "to": "ext-it-computer-hardware",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二进制与存储单位换算是理解内存/外存容量、硬件性能参数的基础。"
+    },
+    {
+      "from": "v2-acct-basic-01",
+      "to": "v2-acct-basic-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "会计职能与基本假设是理解会计要素、会计等式与确认计量要求的前提。"
+    },
+    {
+      "from": "v2-acct-basic-02",
+      "to": "v2-acct-basic-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "会计要素与会计等式是设置会计科目、运用借贷记账法的理论基础。"
+    },
+    {
+      "from": "v2-acct-basic-02",
+      "to": "v2-acct-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "会计要素与会计等式是资产负债表、利润表项目列示与平衡关系的基础。"
+    },
+    {
+      "from": "v2-acct-basic-03",
+      "to": "v2-acct-basic-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "记账凭证的填制需要会计分录与借贷记账法知识，科目与方向由记账方法确定。"
+    },
+    {
+      "from": "v2-acct-basic-03",
+      "to": "v2-acct-basic-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "账簿登记依据记账凭证与会计科目，先掌握借贷记账法才能正确登账。"
+    },
+    {
+      "from": "v2-acct-basic-03",
+      "to": "v2-acct-finance-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "借贷记账法与会计科目是货币资金、应收款项等具体业务账务处理的基础。"
+    },
+    {
+      "from": "v2-acct-basic-04",
+      "to": "v2-acct-basic-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "原始凭证与记账凭证是登记账簿的直接依据，凭证审核与填制是登账前提。"
+    },
+    {
+      "from": "v2-acct-basic-05",
+      "to": "v2-acct-basic-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "期末结账与财务报表编制建立在账簿登记、对账和错账更正之上。"
+    },
+    {
+      "from": "v2-acct-basic-06",
+      "to": "v2-acct-finance-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "基础会计的期末结账与财务报表编制基础是财务会计编制完整财务报告的前提。"
+    },
+    {
+      "from": "v2-acct-basic-06",
+      "to": "v2-acct-tax-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "企业所得税以会计利润为基础进行纳税调整，需先掌握期末结账与财务报表基础知识。"
+    },
+    {
+      "from": "v2-acct-finance-01",
+      "to": "v2-acct-finance-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "货币资金、应收款项的期末计价与坏账处理影响报表资产和信用减值损失。"
+    },
+    {
+      "from": "v2-acct-finance-02",
+      "to": "v2-acct-finance-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "存货计价与期末跌价准备影响营业成本和期末资产列报。"
+    },
+    {
+      "from": "v2-acct-finance-03",
+      "to": "v2-acct-finance-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "固定资产折旧与无形资产摊销影响期末资产账面价值与利润，是报表编制的基础。"
+    },
+    {
+      "from": "v2-acct-finance-04",
+      "to": "v2-acct-finance-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "负债的确认、利息计提与偿还影响报表负债和财务费用。"
+    },
+    {
+      "from": "v2-acct-finance-05",
+      "to": "v2-acct-finance-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "收入、费用与利润的结转是利润表及所有者权益变动的基础，最终汇入财务报告。"
+    },
+    {
+      "from": "v2-acct-tax-01",
+      "to": "v2-acct-tax-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "增值税基础与计算需先理解税收要素、纳税人身份与发票管理。"
+    },
+    {
+      "from": "v2-acct-tax-01",
+      "to": "v2-acct-tax-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消费税基础需先掌握税收要素、税目、税率与计税依据等基础概念。"
+    },
+    {
+      "from": "v2-acct-tax-01",
+      "to": "v2-acct-tax-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "企业所得税基础涉及收入、扣除与发票凭证，需先了解税收基础与发票管理。"
+    },
+    {
+      "from": "v2-acct-tax-01",
+      "to": "v2-acct-tax-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "个人所得税基础需先理解纳税人、征税对象与税率等税收基础。"
+    },
+    {
+      "from": "v2-acct-tax-02",
+      "to": "v2-acct-tax-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "企业所得税收入与成本费用核算常涉及增值税发票与价税分离，需衔接增值税知识。"
+    },
+    {
+      "from": "v2-acct-tax-02",
+      "to": "v2-acct-tax-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "纳税申报需按税种计算应纳税额，增值税申报以销项、进项核算为基础。"
+    },
+    {
+      "from": "v2-acct-tax-04",
+      "to": "v2-acct-tax-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "企业所得税申报以应纳税所得额调整与税额计算为基础。"
+    },
+    {
+      "from": "v2-acct-tax-05",
+      "to": "v2-acct-tax-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "个人所得税申报需掌握综合/分类所得、预扣预缴与年度汇算的计算方法。"
+    },
+    {
+      "from": "v2-auto-diag-01",
+      "to": "v2-auto-diag-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "维护制度与保养项目决定工具、量具与检测设备的使用场景、精度与周期。"
+    },
+    {
+      "from": "v2-auto-diag-01",
+      "to": "v2-auto-diag-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "发动机常见故障诊断需结合维护保养制度、检查项目与周期开展。"
+    },
+    {
+      "from": "v2-auto-diag-01",
+      "to": "v2-auto-diag-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新能源汽车维护与安全作业同样遵循维护制度与保养规范，并需执行高压安全流程。"
+    },
+    {
+      "from": "v2-auto-diag-02",
+      "to": "v2-auto-diag-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "常用工具、量具与检测设备是发动机故障诊断获取压力、缸压、尾气等数据的基础。"
+    },
+    {
+      "from": "v2-auto-diag-02",
+      "to": "v2-auto-diag-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "底盘与制动故障诊断需使用举升设备、量具与检测仪器测量间隙、制动力等。"
+    },
+    {
+      "from": "v2-auto-diag-02",
+      "to": "v2-auto-diag-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电气与空调故障诊断需用万用表、诊断仪、压力表等检测设备。"
+    },
+    {
+      "from": "v2-auto-elec-01",
+      "to": "v2-auto-elec-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "起动与点火系统由电源系统供电，需先理解蓄电池、发电机与充电系统。"
+    },
+    {
+      "from": "v2-auto-elec-01",
+      "to": "v2-auto-elec-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "照明与信号系统依赖电源与充电系统供电及电路保护，电源是前提。"
+    },
+    {
+      "from": "v2-auto-elec-01",
+      "to": "v2-auto-elec-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "仪表与辅助电气由电源系统供电，并监测充电与用电状态。"
+    },
+    {
+      "from": "v2-auto-elec-01",
+      "to": "v2-auto-elec-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "空调与舒适系统使用车载电源与电气控制，需先掌握电源系统。"
+    },
+    {
+      "from": "v2-auto-elec-02",
+      "to": "v2-auto-elec-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "起动与点火系统是汽车电路识图与故障检修的典型电路，识图训练常以其为例。"
+    },
+    {
+      "from": "v2-auto-elec-03",
+      "to": "v2-auto-elec-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "照明与信号电路是识图与故障检修的基础电路之一。"
+    },
+    {
+      "from": "v2-auto-elec-04",
+      "to": "v2-auto-elec-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "仪表与辅助电气故障检修需结合电路图、电源与搭铁检查。"
+    },
+    {
+      "from": "v2-auto-elec-05",
+      "to": "v2-auto-diag-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "空调与舒适系统的工作原理及部件是空调系统故障诊断的基础。"
+    },
+    {
+      "from": "v2-auto-elec-05",
+      "to": "v2-auto-elec-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "空调与舒适系统故障检修涉及传感器、执行器与控制电路识图。"
+    },
+    {
+      "from": "v2-auto-elec-06",
+      "to": "v2-auto-diag-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "汽车电路识图与故障检修方法是诊断电气与空调系统故障的前提。"
+    },
+    {
+      "from": "v2-auto-structure-01",
+      "to": "v2-auto-diag-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "汽车总体构造与分类是理解维护制度、保养项目及各系统检查内容的基础。"
+    },
+    {
+      "from": "v2-auto-structure-01",
+      "to": "v2-auto-structure-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "汽车总体构造中发动机是动力源，先了解整车组成再学发动机结构更系统。"
+    },
+    {
+      "from": "v2-auto-structure-01",
+      "to": "v2-auto-structure-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "整车总体构造与分类帮助定位传动系、行驶系在汽车中的位置与作用。"
+    },
+    {
+      "from": "v2-auto-structure-02",
+      "to": "v2-auto-diag-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "发动机结构与工作原理是分析发动机异响、动力不足、排放异常等故障的基础。"
+    },
+    {
+      "from": "v2-auto-structure-02",
+      "to": "v2-auto-structure-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "曲柄连杆机构与配气机构是实现发动机工作循环的核心机构，需先掌握发动机工作原理。"
+    },
+    {
+      "from": "v2-auto-structure-02",
+      "to": "v2-auto-structure-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "燃油供给与进排气系统服务于发动机燃烧过程，需先理解发动机工作循环。"
+    },
+    {
+      "from": "v2-auto-structure-03",
+      "to": "v2-auto-structure-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "配气相位与进排气过程直接影响燃油供给、混合气形成与排放。"
+    },
+    {
+      "from": "v2-auto-structure-05",
+      "to": "v2-auto-diag-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "传动系与行驶系结构是诊断底盘异响、抖动与行驶故障的基础。"
+    },
+    {
+      "from": "v2-auto-structure-06",
+      "to": "v2-auto-diag-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "转向系与制动系结构原理是制动失效、跑偏等底盘故障诊断的基础。"
+    },
+    {
+      "from": "v2-career-lang-01",
+      "to": "v2-career-lang-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "词语与成语辨析是判断病句、歧义与用词是否得当的基础。"
+    },
+    {
+      "from": "v2-career-lang-01",
+      "to": "v2-career-lang-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "词语、成语的准确使用是应用文与职场书面表达的基本要求。"
+    },
+    {
+      "from": "v2-career-lang-02",
+      "to": "v2-career-lang-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "病句与歧义辨析能力有助于准确理解片段阅读中的句意与主旨。"
+    },
+    {
+      "from": "v2-career-lang-03",
+      "to": "v2-career-lang-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "主旨概括是细节判断与词句理解的前提，需先把握文段中心。"
+    },
+    {
+      "from": "v2-career-lang-03",
+      "to": "v2-career-lang-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "语句排序与衔接需先理解文段主旨与行文逻辑。"
+    },
+    {
+      "from": "v2-career-lang-04",
+      "to": "v2-career-lang-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "细节判断与词句理解帮助确定语句排序中的指代、衔接与逻辑关系。"
+    },
+    {
+      "from": "v2-career-lang-04",
+      "to": "v2-career-lang-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "准确理解词句与细节是职场应用文写作与修改的基础。"
+    },
+    {
+      "from": "v2-career-lang-05",
+      "to": "v2-career-lang-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "语句连贯与表达规范是应用文和职场表达的基础。"
+    },
+    {
+      "from": "v2-career-logic-03",
+      "to": "v2-career-logic-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "类比推理中的概念关系是学习必然性推理（概念、命题、推理）的基础。"
+    },
+    {
+      "from": "v2-career-quant-01",
+      "to": "v2-career-quant-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "计算与估算技巧是比例、百分数与平均数运算的基础。"
+    },
+    {
+      "from": "v2-career-quant-01",
+      "to": "v2-career-quant-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "估算是资料分析中快速判断量级、排除选项的重要技巧。"
+    },
+    {
+      "from": "v2-career-quant-02",
+      "to": "v2-career-quant-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "行程、工程与利润问题都需用比例、百分数与方程思想建模。"
+    },
+    {
+      "from": "v2-career-quant-02",
+      "to": "v2-career-quant-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "统计表与数据材料阅读需要比例、百分数与平均数的快速计算能力。"
+    },
+    {
+      "from": "v2-career-quant-02",
+      "to": "v2-career-quant-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "增长率、比重与平均数计算建立在比例、百分数与平均数基础上。"
+    },
+    {
+      "from": "v2-career-quant-04",
+      "to": "v2-career-quant-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "资料分析中的增长率、比重等指标需从统计表/文字材料中提取数据后计算。"
+    },
+    {
+      "from": "v2-career-quant-05",
+      "to": "v2-career-quant-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "资料分析综合与陷阱识别需熟练运用增长率、比重、平均数等指标。"
+    },
+    {
+      "from": "v2-data-python-01",
+      "to": "v2-data-python-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "NumPy 数组与向量化运算建立在 Python 数据结构、循环与函数基础之上。"
+    },
+    {
+      "from": "v2-data-python-01",
+      "to": "v2-data-python-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Pandas 读取与清洗需要 Python 基础语法与列表、字典等数据结构支撑。"
+    },
+    {
+      "from": "v2-data-python-02",
+      "to": "v2-data-python-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Pandas 的 Series/DataFrame 以 NumPy 数组为底层，向量化思维有助于数据读取与清洗。"
+    },
+    {
+      "from": "v2-data-python-03",
+      "to": "v2-data-python-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "分组聚合与透视需先完成缺失值、类型与异常数据清洗，保证聚合口径可靠。"
+    },
+    {
+      "from": "v2-data-python-04",
+      "to": "v2-data-python-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "可视化通常基于清洗与聚合后的结果表，分组结果决定图表维度与指标。"
+    },
+    {
+      "from": "v2-data-python-05",
+      "to": "v2-data-python-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数据分析流程与业务指标需要把可视化与汇总结果转化为结论、建议和业务判断。"
+    },
+    {
+      "from": "v2-data-sql-01",
+      "to": "v2-data-sql-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据仓库分层、表结构与 SQL 执行顺序是编写查询与条件过滤的前提。"
+    },
+    {
+      "from": "v2-data-sql-01",
+      "to": "v2-data-sql-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数据增删改与事务依赖表结构、约束与原子性、一致性等数据库基础概念。"
+    },
+    {
+      "from": "v2-data-sql-01",
+      "to": "v2-data-sql-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "索引、分区与查询优化建立在数据存储结构、表组织与查询执行过程之上。"
+    },
+    {
+      "from": "v2-data-sql-02",
+      "to": "v2-data-sql-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "分组聚合与窗口函数建立在 SELECT、WHERE 与聚合语义之上。"
+    },
+    {
+      "from": "v2-data-sql-02",
+      "to": "v2-data-sql-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "多表连接与子查询需要先掌握单表查询、表别名与结果集概念。"
+    },
+    {
+      "from": "v2-data-sql-02",
+      "to": "v2-data-sql-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "增删改必须准确使用 WHERE 条件并理解结果集，避免误操作全表。"
+    },
+    {
+      "from": "v2-data-sql-04",
+      "to": "v2-data-sql-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "连接与子查询的执行方式是索引设计和查询优化的重要分析对象。"
+    },
+    {
+      "from": "v2-data-viz-01",
+      "to": "v2-data-viz-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "明确分析流程与指标口径后，才能确定数据清洗与异常值处理的规则和边界。"
+    },
+    {
+      "from": "v2-data-viz-01",
+      "to": "v2-data-viz-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "指标体系决定描述性统计与对比分析的分组维度、对比基期和计算口径。"
+    },
+    {
+      "from": "v2-data-viz-01",
+      "to": "v2-data-viz-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分析目标与指标决定图表选择（趋势、对比、构成等），指标不清会导致图表误用。"
+    },
+    {
+      "from": "v2-data-viz-02",
+      "to": "v2-data-viz-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "缺失值与异常值处理直接影响均值、分布、同比环比等描述性统计结果。"
+    },
+    {
+      "from": "v2-data-viz-03",
+      "to": "v2-data-viz-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "描述性统计与对比结果决定图表类型、坐标轴和数据编码方式的选择。"
+    },
+    {
+      "from": "v2-data-viz-03",
+      "to": "v2-data-viz-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "统计对比结果是仪表盘指标卡、趋势图与区域对比图的数据来源。"
+    },
+    {
+      "from": "v2-data-viz-04",
+      "to": "v2-data-viz-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "图表选择与可视化规范是仪表盘布局、组件选型与报表呈现的基础。"
+    },
+    {
+      "from": "v2-data-viz-05",
+      "to": "v2-data-viz-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据故事与常见图表误导识别需先理解仪表盘/报表的设计与呈现方式。"
+    },
+    {
+      "from": "v2-digi-design-01",
+      "to": "v2-digi-design-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "设计流程与创意方法帮助确定色彩、版式等视觉要素的设计方向。"
+    },
+    {
+      "from": "v2-digi-design-01",
+      "to": "v2-digi-design-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "设计流程与信息梳理是版式设计与视觉层级组织的前提。"
+    },
+    {
+      "from": "v2-digi-design-02",
+      "to": "v2-digi-design-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "色彩基础与配色影响版式中的视觉层级、对比与重点突出。"
+    },
+    {
+      "from": "v2-digi-design-02",
+      "to": "v2-digi-design-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "色彩与视觉风格是字体、图形创意表现的重要基础。"
+    },
+    {
+      "from": "v2-digi-design-02",
+      "to": "v2-digi-design-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "色彩与版式是构建统一品牌视觉识别（VI）基础的重要组成部分。"
+    },
+    {
+      "from": "v2-digi-design-03",
+      "to": "v2-digi-design-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "版式构图与视觉层级影响字体和图形元素的组织与呈现。"
+    },
+    {
+      "from": "v2-digi-design-03",
+      "to": "v2-digi-design-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "视觉层级与版式规范是构建统一品牌视觉识别的基础。"
+    },
+    {
+      "from": "v2-digi-design-03",
+      "to": "v2-digi-design-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "版式设计中的素材、模板与参考使用需遵守版权与设计规范。"
+    },
+    {
+      "from": "v2-digi-design-04",
+      "to": "v2-digi-design-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "字体与图形创意是品牌标志、辅助图形与视觉识别的重要构成。"
+    },
+    {
+      "from": "v2-digi-design-04",
+      "to": "v2-digi-design-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "字体与图形素材的使用涉及授权、原创与版权规范。"
+    },
+    {
+      "from": "v2-digi-design-05",
+      "to": "v2-digi-design-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "品牌视觉规范（VI）的落地应用需遵守版权、素材授权与设计规范。"
+    },
+    {
+      "from": "v2-digi-image-01",
+      "to": "v2-digi-image-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "位图/矢量图与色彩模式是理解选区、图层、蒙版操作对象及输出要求的基础。"
+    },
+    {
+      "from": "v2-digi-image-01",
+      "to": "v2-digi-image-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "色彩模式（RGB/CMYK）、位图/矢量差异直接决定输出格式与印刷/屏幕交付规范。"
+    },
+    {
+      "from": "v2-digi-image-02",
+      "to": "v2-digi-image-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "修图与合成需要选区、图层与蒙版进行局部调整、抠图与融合。"
+    },
+    {
+      "from": "v2-digi-image-02",
+      "to": "v2-digi-image-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "选区、图层与蒙版是海报/电商图设计中素材合成与抠图的基础。"
+    },
+    {
+      "from": "v2-digi-image-02",
+      "to": "v2-digi-image-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "图层、蒙版与源文件组织是输出交付与后期修改的基础。"
+    },
+    {
+      "from": "v2-digi-image-03",
+      "to": "v2-digi-image-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "海报与电商图设计常以修图、合成与版式处理为基础。"
+    },
+    {
+      "from": "v2-digi-image-03",
+      "to": "v2-digi-image-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "图标与界面元素制作需要修图、合成与图形绘制能力。"
+    },
+    {
+      "from": "v2-digi-image-04",
+      "to": "v2-digi-image-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "海报与电商图设计完成后需按输出、压缩与交付规范交付印厂或运营。"
+    },
+    {
+      "from": "v2-digi-image-05",
+      "to": "v2-digi-image-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "图标与界面元素输出需遵循尺寸、格式、透明背景与命名交付规范。"
+    },
+    {
+      "from": "v2-digi-video-01",
+      "to": "v2-digi-video-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "短视频创意与脚本是拍摄景别、构图与运镜设计的依据。"
+    },
+    {
+      "from": "v2-digi-video-01",
+      "to": "v2-digi-video-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "短视频创意与脚本是新媒体内容运营选题与内容规划的基础。"
+    },
+    {
+      "from": "v2-digi-video-01",
+      "to": "v2-digi-video-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "创意脚本阶段需考虑版权、广告合规与平台内容规则，以避免后期返工。"
+    },
+    {
+      "from": "v2-digi-video-02",
+      "to": "v2-digi-video-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "拍摄素材（景别、构图、运镜）是剪辑流程与节奏控制的基础。"
+    },
+    {
+      "from": "v2-digi-video-03",
+      "to": "v2-digi-video-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "剪辑流程与节奏是添加字幕、音效与调色的前提。"
+    },
+    {
+      "from": "v2-digi-video-03",
+      "to": "v2-digi-video-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "剪辑完成的内容是新媒体发布、分发与运营的基础。"
+    },
+    {
+      "from": "v2-digi-video-04",
+      "to": "v2-digi-video-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "字幕、音效、调色等成片质量影响数据表现与版权/广告合规审核。"
+    },
+    {
+      "from": "v2-digi-video-05",
+      "to": "v2-digi-video-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据复盘与合规需以内容发布、运营数据和平台规则为基础。"
+    },
+    {
+      "from": "v2-ecom-basic-01",
+      "to": "v2-ecom-basic-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电子商务概念与模式是理解平台角色、交易流程与各参与方关系的基础。"
+    },
+    {
+      "from": "v2-ecom-basic-01",
+      "to": "v2-ecom-basic-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子支付与结算是电商交易流程中的资金环节，需先了解电商模式与交易环节。"
+    },
+    {
+      "from": "v2-ecom-basic-01",
+      "to": "v2-ecom-basic-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子商务法律法规与消费者权益保护需先了解电商模式与交易关系。"
+    },
+    {
+      "from": "v2-ecom-basic-02",
+      "to": "v2-ecom-basic-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电子支付嵌入交易流程（下单—支付—确认），需先理解平台交易流程。"
+    },
+    {
+      "from": "v2-ecom-basic-02",
+      "to": "v2-ecom-basic-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子商务物流承担交易后的履约配送，理解交易流程有助于掌握物流环节。"
+    },
+    {
+      "from": "v2-ecom-basic-02",
+      "to": "v2-ecom-basic-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "平台交易流程涉及合同成立、退换货与消费者权益，需结合交易流程理解法律适用。"
+    },
+    {
+      "from": "v2-ecom-basic-02",
+      "to": "v2-ecom-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电商平台交易流程中的账号、订单、支付数据是安全与数据合规的保护对象。"
+    },
+    {
+      "from": "v2-ecom-basic-03",
+      "to": "v2-ecom-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子支付安全（密码、证书、交易数据）是电商安全与数据合规的重要组成部分。"
+    },
+    {
+      "from": "v2-ecom-marketing-01",
+      "to": "v2-ecom-marketing-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "网络营销基础与用户画像为内容选题、文案表达提供目标用户与渠道依据。"
+    },
+    {
+      "from": "v2-ecom-marketing-01",
+      "to": "v2-ecom-marketing-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "短视频营销需先明确营销目标、目标用户与平台传播逻辑。"
+    },
+    {
+      "from": "v2-ecom-marketing-01",
+      "to": "v2-ecom-marketing-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直播电商流程与话术需基于用户画像、营销目标和转化路径设计。"
+    },
+    {
+      "from": "v2-ecom-marketing-01",
+      "to": "v2-ecom-marketing-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "社交媒体与私域运营建立在用户画像、营销基础与关系运营之上。"
+    },
+    {
+      "from": "v2-ecom-marketing-01",
+      "to": "v2-ecom-marketing-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "营销效果数据与合规需先明确营销目标、指标口径与用户触达方式。"
+    },
+    {
+      "from": "v2-ecom-marketing-02",
+      "to": "v2-ecom-marketing-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内容营销与文案能力为直播脚本、卖点话术与互动表达提供基础。"
+    },
+    {
+      "from": "v2-ecom-marketing-02",
+      "to": "v2-ecom-marketing-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内容与文案发布涉及广告标识、素材版权、数据合规等要求。"
+    },
+    {
+      "from": "v2-ecom-marketing-05",
+      "to": "v2-ecom-marketing-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "私域与社群运营涉及用户授权、退订与个人信息保护，是合规重点场景。"
+    },
+    {
+      "from": "v2-ecom-ops-01",
+      "to": "v2-ecom-ops-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "选品与商品规划决定上架商品结构、卖点提炼与详情页内容方向。"
+    },
+    {
+      "from": "v2-ecom-ops-01",
+      "to": "v2-ecom-ops-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "商品规划与店铺定位影响活动选品、促销主题和会员权益设计。"
+    },
+    {
+      "from": "v2-ecom-ops-02",
+      "to": "v2-ecom-ops-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "商品上架与详情页是流量承接与推广转化的基础载体，推广需先有承接页面。"
+    },
+    {
+      "from": "v2-ecom-ops-02",
+      "to": "v2-ecom-ops-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "商品信息与详情页是客服售前答复、售后处理的依据，客服需熟悉商品资料。"
+    },
+    {
+      "from": "v2-ecom-ops-03",
+      "to": "v2-ecom-ops-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "流量与推广数据是运营数据分析与复盘的重要对象，投放效果需数据评估。"
+    },
+    {
+      "from": "v2-ecom-ops-04",
+      "to": "v2-ecom-ops-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客服与售后数据（咨询、退货、投诉）是运营复盘的重要输入。"
+    },
+    {
+      "from": "v2-ecom-ops-05",
+      "to": "v2-ecom-ops-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据分析与复盘为店铺活动、会员运营的策划与优化提供依据。"
+    },
+    {
+      "from": "v2-elder-admin-01",
+      "to": "v2-elder-admin-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "养老政策与服务标准是机构运营、质量管理与合规服务的基础。"
+    },
+    {
+      "from": "v2-elder-admin-01",
+      "to": "v2-elder-admin-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年人能力评估与照护计划需依据养老服务标准和政策要求开展。"
+    },
+    {
+      "from": "v2-elder-admin-01",
+      "to": "v2-elder-admin-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "养老政策与服务标准对机构安全管理、消防与风险防控提出要求。"
+    },
+    {
+      "from": "v2-elder-admin-02",
+      "to": "v2-elder-admin-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "机构运营与质量管理需要以能力评估和照护计划为服务组织依据。"
+    },
+    {
+      "from": "v2-elder-admin-02",
+      "to": "v2-elder-admin-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "机构运营管理中的安全制度、应急预案与演练是风险管理的基础。"
+    },
+    {
+      "from": "v2-elder-admin-02",
+      "to": "v2-elder-admin-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "人力资源与团队建设是机构运营与质量管理的重要保障。"
+    },
+    {
+      "from": "v2-elder-admin-02",
+      "to": "v2-elder-admin-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "智慧养老与信息化管理服务于机构运营、服务记录与质量管理。"
+    },
+    {
+      "from": "v2-elder-admin-03",
+      "to": "v2-elder-admin-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "安全管理与风险防控需结合老人能力评估结果制定分级风险措施。"
+    },
+    {
+      "from": "v2-elder-admin-03",
+      "to": "v2-elder-admin-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "能力评估、照护计划与服务记录是智慧养老系统的主要数据来源。"
+    },
+    {
+      "from": "v2-elder-admin-04",
+      "to": "v2-elder-admin-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "安全风险监测与报警响应是智慧养老信息化管理的重要功能。"
+    },
+    {
+      "from": "v2-elder-care-01",
+      "to": "v2-elder-care-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "老年人生理与心理特点（咀嚼、消化、皮肤、感知等退化）是生活照护方法设计的基础。"
+    },
+    {
+      "from": "v2-elder-care-01",
+      "to": "v2-elder-care-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年人皮肤、感觉、平衡与吞咽功能退化是压疮、跌倒与误吸预防的生理基础。"
+    },
+    {
+      "from": "v2-elder-care-01",
+      "to": "v2-elder-care-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年生理变化与慢病共存特点影响慢病照护目标及饮食、用药管理。"
+    },
+    {
+      "from": "v2-elder-care-02",
+      "to": "v2-elder-care-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "饮食、清洁、排泄等生活照护操作与压疮、跌倒、误吸预防密切相关。"
+    },
+    {
+      "from": "v2-elder-care-03",
+      "to": "v2-elder-care-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "压疮、跌倒与误吸预防是失能/失智老人日常照护与安全保护的基础。"
+    },
+    {
+      "from": "v2-elder-care-03",
+      "to": "v2-elder-care-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "常见慢病照护需结合跌倒、压疮、误吸等风险预防措施。"
+    },
+    {
+      "from": "v2-elder-care-04",
+      "to": "v2-elder-care-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "失智/失能老人的心理支持与安宁疗护需以照护沟通和行为照护经验为基础。"
+    },
+    {
+      "from": "v2-elder-care-05",
+      "to": "v2-elder-care-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "常见慢病终末期进入安宁疗护时需衔接慢病照护与症状管理。"
+    },
+    {
+      "from": "v2-elder-rehab-01",
+      "to": "v2-elder-rehab-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "康复护理基础与功能评估是制定体位管理、转移技术训练方案的前提。"
+    },
+    {
+      "from": "v2-elder-rehab-01",
+      "to": "v2-elder-rehab-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "关节活动与肌力训练需先评估关节活动度、肌力与耐受程度。"
+    },
+    {
+      "from": "v2-elder-rehab-01",
+      "to": "v2-elder-rehab-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "康复护理基础与评估是选择中医适宜技术和文娱活动的前提（需评估耐受与禁忌）。"
+    },
+    {
+      "from": "v2-elder-rehab-02",
+      "to": "v2-elder-rehab-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "正确的体位与转移是开展关节活动、肌力训练的安全基础。"
+    },
+    {
+      "from": "v2-elder-rehab-03",
+      "to": "v2-elder-rehab-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "助行辅具选择与无障碍环境改造需依据肌力、平衡与步行能力评估/训练结果。"
+    },
+    {
+      "from": "v2-elder-rehab-03",
+      "to": "v2-elder-rehab-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "生活自理能力训练以关节活动、肌力与耐力训练为基础。"
+    },
+    {
+      "from": "v2-elder-rehab-04",
+      "to": "v2-elder-rehab-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "助行辅具与无障碍环境支持老人完成进食、穿衣、如厕等自理活动。"
+    },
+    {
+      "from": "v2-elec-circuit-01",
+      "to": "v2-auto-elec-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "汽车电源系统以直流电路为基础，欧姆定律与串并联分析用于理解充放电和负载电路。"
+    },
+    {
+      "from": "v2-elec-circuit-01",
+      "to": "v2-elec-circuit-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "交流电路与三相电分析建立在直流电路、欧姆定律与功率计算基础之上。"
+    },
+    {
+      "from": "v2-elec-circuit-01",
+      "to": "v2-elec-circuit-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "磁路与变压器涉及电磁感应和电压、电流变换，需先掌握电路基本量与功率概念。"
+    },
+    {
+      "from": "v2-elec-circuit-01",
+      "to": "v2-elec-circuit-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二极管、三极管电路分析需先掌握电路定律、元件伏安关系与串并联分析。"
+    },
+    {
+      "from": "v2-elec-circuit-02",
+      "to": "v2-elec-circuit-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "交流有效值、相位与相量概念是理解变压器交流变换与绕组关系的前提。"
+    },
+    {
+      "from": "v2-elec-circuit-02",
+      "to": "v2-elec-motor-01",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "三相交流电、旋转磁场与功率概念是理解三相异步电动机结构与工作原理的基础。"
+    },
+    {
+      "from": "v2-elec-circuit-03",
+      "to": "v2-elec-motor-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "磁路与变压器原理是理解电机电磁感应、励磁与能量转换的基础。"
+    },
+    {
+      "from": "v2-elec-circuit-04",
+      "to": "v2-elec-circuit-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "放大电路与集成运放以二极管、三极管的器件特性与工作状态为基础。"
+    },
+    {
+      "from": "v2-elec-circuit-04",
+      "to": "v2-elec-circuit-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数字电路中的门电路由二极管、三极管的开关特性实现，需先理解器件开关作用。"
+    },
+    {
+      "from": "v2-elec-motor-01",
+      "to": "v2-elec-motor-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "启动、制动与调速都建立在三相异步电动机结构、旋转磁场与电磁转矩原理之上。"
+    },
+    {
+      "from": "v2-elec-motor-02",
+      "to": "v2-elec-motor-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "正反转与顺序控制通过改变相序、控制回路实现，需先理解启动与制动控制原理。"
+    },
+    {
+      "from": "v2-elec-motor-02",
+      "to": "v2-elec-motor-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "变频器与伺服调速建立在电动机调速原理和启动控制基础上。"
+    },
+    {
+      "from": "v2-elec-motor-03",
+      "to": "v2-elec-motor-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "正反转与顺序控制线路需用接触器、继电器、按钮等低压电器和电气图表达，识图是前提。"
+    },
+    {
+      "from": "v2-elec-motor-03",
+      "to": "v2-elec-motor-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "低压电器与电气图识读是故障排查中查线、测点与判断触点状态的前提。"
+    },
+    {
+      "from": "v2-elec-motor-04",
+      "to": "v2-elec-motor-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "控制线路故障排查需先读懂正反转/顺序控制电路的工作过程与联锁关系。"
+    },
+    {
+      "from": "v2-elec-motor-05",
+      "to": "v2-elec-motor-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "变频/伺服系统调试需具备电气控制线路排查与信号检测能力。"
+    },
+    {
+      "from": "v2-elec-plc-01",
+      "to": "v2-elec-plc-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "梯形图与基本指令依托 PLC 的输入/输出映像、循环扫描与工作原理。"
+    },
+    {
+      "from": "v2-elec-plc-02",
+      "to": "v2-elec-plc-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "定时器与计数器指令需在梯形图逻辑和基本逻辑指令基础上使用。"
+    },
+    {
+      "from": "v2-elec-plc-02",
+      "to": "v2-elec-plc-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "顺序控制与状态机需用梯形图/基本逻辑指令实现步进、保持与互锁。"
+    },
+    {
+      "from": "v2-elec-plc-02",
+      "to": "v2-elec-plc-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "模拟量处理涉及数据寄存器、字传送与运算指令，需先理解基本指令与寻址方式。"
+    },
+    {
+      "from": "v2-elec-plc-03",
+      "to": "v2-elec-plc-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "定时器与计数器常用于顺序控制中的延时切换、步序计数和节拍控制。"
+    },
+    {
+      "from": "v2-elec-plc-04",
+      "to": "v2-elec-plc-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "系统调试需验证顺序控制逻辑、联锁与状态转换是否正确，顺序控制是调试对象。"
+    },
+    {
+      "from": "v2-elec-plc-05",
+      "to": "v2-elec-plc-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "通信、组态与调试需读取/下发模拟量、寄存器等数据，模拟量处理是基础。"
+    },
+    {
+      "from": "v2-hotel-food-01",
+      "to": "v2-hotel-food-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "餐饮部组织、岗位职责与服务规范是学习具体餐饮服务流程的基础。"
+    },
+    {
+      "from": "v2-hotel-food-01",
+      "to": "v2-hotel-food-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "西餐服务与酒水是餐饮部服务业务的一部分，需先了解部门分工与服务标准。"
+    },
+    {
+      "from": "v2-hotel-food-01",
+      "to": "v2-hotel-food-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "餐饮部岗位职责与卫生制度是餐饮安全、卫生与投诉处理的组织基础。"
+    },
+    {
+      "from": "v2-hotel-food-02",
+      "to": "v2-hotel-food-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "宴会与会议服务需要以中餐服务、摆台与上菜流程为基础。"
+    },
+    {
+      "from": "v2-hotel-food-02",
+      "to": "v2-hotel-food-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "餐饮营销与成本控制需结合中餐菜单、服务流程与物料消耗。"
+    },
+    {
+      "from": "v2-hotel-food-02",
+      "to": "v2-hotel-food-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "餐饮安全、卫生与投诉处理需先掌握中餐服务流程与操作规范。"
+    },
+    {
+      "from": "v2-hotel-food-03",
+      "to": "v2-hotel-food-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宴会中的酒水与西餐服务常与中西餐宴会安排结合。"
+    },
+    {
+      "from": "v2-hotel-food-04",
+      "to": "v2-hotel-food-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宴会/会议菜单设计与成本核算直接影响餐饮营销定价与毛利。"
+    },
+    {
+      "from": "v2-hotel-food-04",
+      "to": "v2-hotel-food-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宴会与会议服务中的食品留样、卫生与投诉处置是餐饮安全的重要场景。"
+    },
+    {
+      "from": "v2-hotel-front-01",
+      "to": "v2-hotel-front-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "前厅部组织、岗位职责与预订/房态管理流程是前厅服务的基础。"
+    },
+    {
+      "from": "v2-hotel-front-02",
+      "to": "v2-hotel-front-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "预订与房态管理直接影响入住登记、排房与退房结账。"
+    },
+    {
+      "from": "v2-hotel-front-02",
+      "to": "v2-hotel-front-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宾客预订信息与历史偏好是礼宾/宾客关系个性化服务的依据。"
+    },
+    {
+      "from": "v2-hotel-front-02",
+      "to": "v2-hotel-front-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "客房预订、房态与入住率数据是前厅收益管理的基础。"
+    },
+    {
+      "from": "v2-hotel-front-03",
+      "to": "v2-hotel-front-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "入住登记与退房结账是礼宾、宾客关系服务接触的重要环节。"
+    },
+    {
+      "from": "v2-hotel-front-03",
+      "to": "v2-hotel-front-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "前厅投诉与突发事件常发生在入住、退房及住店服务环节。"
+    },
+    {
+      "from": "v2-hotel-front-03",
+      "to": "v2-hotel-front-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "入住登记与退房结账产生房价、房型与消费数据，是收益分析的数据来源。"
+    },
+    {
+      "from": "v2-hotel-front-04",
+      "to": "v2-hotel-front-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "宾客关系维护与投诉处理是前厅投诉与突发事件管理的重要组成部分。"
+    },
+    {
+      "from": "v2-hotel-house-01",
+      "to": "v2-hotel-house-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "客房部组织、岗位职责与工作标准是客房清扫流程与标准执行的基础。"
+    },
+    {
+      "from": "v2-hotel-house-02",
+      "to": "v2-hotel-house-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "铺床与布草管理是客房清扫流程中的重要环节，需先掌握清扫顺序与标准。"
+    },
+    {
+      "from": "v2-hotel-house-02",
+      "to": "v2-hotel-house-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "公共区域清洁与保养同属清洁作业，与客房清扫在工具、清洁剂和操作规范上同源。"
+    },
+    {
+      "from": "v2-hotel-house-02",
+      "to": "v2-hotel-house-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客房清扫与检查流程中的安全操作（用电、登高、化学品）是客房安全的基础。"
+    },
+    {
+      "from": "v2-hotel-house-02",
+      "to": "v2-hotel-house-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客房清扫标准与检查是满足宾客个性化需求、提供客房服务的基础。"
+    },
+    {
+      "from": "v2-hotel-house-03",
+      "to": "v2-hotel-house-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "布草与客用品配置直接影响宾客个性化需求的满足。"
+    },
+    {
+      "from": "v2-hotel-house-04",
+      "to": "v2-hotel-house-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "公共区域清洁保养中的防滑、用电与化学品安全是客房安全消防的一部分。"
+    },
+    {
+      "from": "v2-hotel-house-05",
+      "to": "v2-hotel-house-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客房安全与消防是开展客房服务与个性化需求的前提保障。"
+    },
+    {
+      "from": "v2-log-basic-01",
+      "to": "v2-log-basic-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "物流概念与系统构成是理解运输、仓储、配送等功能作业流程的基础。"
+    },
+    {
+      "from": "v2-log-basic-02",
+      "to": "v2-log-basic-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流设施与设备服务于各功能作业，需先了解物流作业流程与环节。"
+    },
+    {
+      "from": "v2-log-basic-02",
+      "to": "v2-log-basic-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流成本按功能/作业发生，需先理解各物流功能与作业流程。"
+    },
+    {
+      "from": "v2-log-basic-02",
+      "to": "v2-log-basic-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流标准化与绿色物流贯穿运输、仓储、包装等作业环节，需先了解物流功能流程。"
+    },
+    {
+      "from": "v2-log-basic-02",
+      "to": "v2-log-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流信息技术与智慧物流应用于订单、仓储、运输等业务流程，需先理解物流功能。"
+    },
+    {
+      "from": "v2-log-basic-03",
+      "to": "v2-log-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流设施设备（自动化立体库、分拣线、定位设备等）是物流信息技术的应用载体。"
+    },
+    {
+      "from": "v2-log-scm-01",
+      "to": "v2-log-scm-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "供应链结构与成员角色是理解采购、供应商关系与供应链协同的基础。"
+    },
+    {
+      "from": "v2-log-scm-01",
+      "to": "v2-log-scm-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "需求预测与计划是供应链计划的核心环节，需先理解供应链结构与运作流程。"
+    },
+    {
+      "from": "v2-log-scm-01",
+      "to": "v2-log-scm-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生产物流与库存协同涉及供应链上下游计划与物料流，需先了解供应链结构。"
+    },
+    {
+      "from": "v2-log-scm-01",
+      "to": "v2-log-scm-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "运输与配送管理是供应链物流环节，需先理解供应链整体结构与流程。"
+    },
+    {
+      "from": "v2-log-scm-01",
+      "to": "v2-log-scm-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "供应链风险与数字化需以供应链结构、流程与协同关系为基础。"
+    },
+    {
+      "from": "v2-log-scm-02",
+      "to": "v2-log-scm-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "采购与供应商管理影响物料供应和库存水平，是生产物流协同的前提。"
+    },
+    {
+      "from": "v2-log-scm-02",
+      "to": "v2-log-scm-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "供应商交付风险与采购中断是供应链风险的重要来源。"
+    },
+    {
+      "from": "v2-log-scm-03",
+      "to": "v2-log-scm-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "需求预测与计划直接决定生产物流与库存补货计划。"
+    },
+    {
+      "from": "v2-log-scm-03",
+      "to": "v2-log-scm-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "需求预测与计划是运输配送计划与运力安排的基础。"
+    },
+    {
+      "from": "v2-log-scm-04",
+      "to": "v2-log-scm-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "库存协同失衡与生产物流中断是供应链风险管理的重点。"
+    },
+    {
+      "from": "v2-log-scm-05",
+      "to": "v2-log-scm-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "运输延误、线路中断等是供应链风险与数字化监控的典型场景。"
+    },
+    {
+      "from": "v2-log-warehouse-01",
+      "to": "v2-log-warehouse-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "仓库规划与储位管理决定入库验收后的存放位置、保管条件与作业路线。"
+    },
+    {
+      "from": "v2-log-warehouse-01",
+      "to": "v2-log-warehouse-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "仓库规划中的消防通道、功能分区与设施布局是仓储安全的基础。"
+    },
+    {
+      "from": "v2-log-warehouse-02",
+      "to": "v2-log-warehouse-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "库存控制与盘点需以入库验收、保管账目和库存记录为基础。"
+    },
+    {
+      "from": "v2-log-warehouse-02",
+      "to": "v2-log-warehouse-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "拣货、复核与出库需要准确的库存与储位信息，入库保管是前提。"
+    },
+    {
+      "from": "v2-log-warehouse-02",
+      "to": "v2-log-warehouse-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "仓储安全（防火、防潮、防损）与异常处理需贯穿入库验收与保管环节。"
+    },
+    {
+      "from": "v2-log-warehouse-03",
+      "to": "v2-log-warehouse-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "拣货与出库以可用库存和储位数据为依据，库存控制保证账实一致。"
+    },
+    {
+      "from": "v2-log-warehouse-04",
+      "to": "v2-log-warehouse-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "配送中心与配送路线安排需以拣货复核、出库备货结果为基础。"
+    },
+    {
+      "from": "v2-log-warehouse-05",
+      "to": "v2-log-warehouse-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "配送运输与交接环节的异常是仓储异常处理的重要组成部分。"
+    },
+    {
+      "from": "v2-mech-base-03",
+      "to": "v2-auto-structure-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "齿轮传动与轮系原理是理解汽车变速器、主减速器和差速器结构的基础。"
+    },
+    {
+      "from": "v2-mech-base-03",
+      "to": "v2-mech-base-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "齿轮与轮系需安装在轴、键与轴承上，轴系结构知识是理解齿轮传动装置的基础。"
+    },
+    {
+      "from": "v2-mech-base-04",
+      "to": "v2-auto-structure-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "轴、键与轴承是汽车传动系中传递扭矩和支承旋转件的基础零件。"
+    },
+    {
+      "from": "v2-mech-base-04",
+      "to": "v2-mech-base-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "轴与轴上零件的连接常用螺纹连接、联轴器，需先理解轴系结构与固定方式。"
+    },
+    {
+      "from": "v2-mech-base-06",
+      "to": "v2-auto-structure-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "汽车转向助力与制动系统常用液压/气压传动，需先掌握液压与气压传动基础。"
+    },
+    {
+      "from": "v2-mech-drawing-01",
+      "to": "v2-mech-drawing-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "投影法与三视图形成规律是绘制、识读组合体三视图的基础。"
+    },
+    {
+      "from": "v2-mech-drawing-02",
+      "to": "v2-mech-drawing-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "剖视图与断面图在组合体视图基础上表达内部结构，需先掌握视图投影对应关系。"
+    },
+    {
+      "from": "v2-mech-drawing-02",
+      "to": "v2-mech-drawing-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "零件图用视图表达零件结构，组合体读图与尺寸标注是零件图的基础。"
+    },
+    {
+      "from": "v2-mech-drawing-03",
+      "to": "v2-mech-drawing-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "装配图常采用剖视表达内部装配关系，剖视图读法是装配图识读的前提。"
+    },
+    {
+      "from": "v2-mech-drawing-04",
+      "to": "v2-mech-drawing-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "公差配合与表面粗糙度是零件图上的技术要求，需先读懂零件图结构与尺寸标注。"
+    },
+    {
+      "from": "v2-mech-drawing-04",
+      "to": "v2-mech-drawing-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "装配图的零件序号、尺寸与配合标注依赖零件图识读能力。"
+    },
+    {
+      "from": "v2-mech-drawing-05",
+      "to": "v2-mech-drawing-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "装配图上的配合代号与公差要求需用公差配合知识解读。"
+    },
+    {
+      "from": "v2-mech-sensor-01",
+      "to": "v2-mech-sensor-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "传感器基础（敏感元件、转换原理、信号类型）是学习位移/接近检测选型与接线的基础。"
+    },
+    {
+      "from": "v2-mech-sensor-01",
+      "to": "v2-mech-sensor-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "温度、压力、流量检测需先理解传感器基本特性、量程选择与信号转换方式。"
+    },
+    {
+      "from": "v2-mech-sensor-01",
+      "to": "v2-mech-sensor-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "光电检测依赖光电效应与信号转换基础，属传感器基础在光电场景的延伸。"
+    },
+    {
+      "from": "v2-mech-sensor-01",
+      "to": "v2-mech-sensor-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "信号调理与接口电路针对传感器输出信号进行放大、滤波和电平转换，需先了解信号特性。"
+    },
+    {
+      "from": "v2-mech-sensor-02",
+      "to": "v2-mech-sensor-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "位置、位移与接近传感器是自动化检测系统常用的输入前端。"
+    },
+    {
+      "from": "v2-mech-sensor-03",
+      "to": "v2-mech-sensor-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "温度、压力与流量检测回路是工业自动化检测系统的主要被测参数通道。"
+    },
+    {
+      "from": "v2-mech-sensor-04",
+      "to": "v2-mech-sensor-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "光电与视觉检测是自动化检测系统中非接触检测的重要方式。"
+    },
+    {
+      "from": "v2-mech-sensor-05",
+      "to": "v2-mech-sensor-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "自动化检测系统与抗干扰需以信号调理、隔离、屏蔽和接口匹配为基础。"
+    },
+    {
+      "from": "v2-mkt-basic-01",
+      "to": "v2-mkt-basic-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "市场与市场营销概念是分析营销环境、识别机会与威胁的基础。"
+    },
+    {
+      "from": "v2-mkt-basic-02",
+      "to": "v2-mkt-basic-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "营销环境分析帮助理解消费者所处环境及其购买行为的影响因素。"
+    },
+    {
+      "from": "v2-mkt-basic-02",
+      "to": "v2-mkt-basic-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "市场环境分析（竞争、政策、技术等）影响细分与定位决策。"
+    },
+    {
+      "from": "v2-mkt-basic-03",
+      "to": "v2-mkt-basic-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "消费者市场与购买行为是市场细分、目标市场选择与定位的依据。"
+    },
+    {
+      "from": "v2-mkt-basic-04",
+      "to": "v2-mkt-basic-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "目标市场与定位决定产品组合、品牌定位与品牌策略。"
+    },
+    {
+      "from": "v2-mkt-basic-04",
+      "to": "v2-mkt-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "目标市场与定位直接影响价格、渠道和促销组合的选择。"
+    },
+    {
+      "from": "v2-mkt-basic-05",
+      "to": "v2-mkt-basic-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "产品与品牌策略是制定价格、渠道与促销策略的基础。"
+    },
+    {
+      "from": "v2-mkt-consumer-01",
+      "to": "v2-mkt-consumer-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "消费者行为与决策过程是理解需要、动机、感知等内部心理因素作用的基础。"
+    },
+    {
+      "from": "v2-mkt-consumer-01",
+      "to": "v2-mkt-consumer-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "社会文化与参照群体通过影响消费者决策过程与购买行为发挥作用。"
+    },
+    {
+      "from": "v2-mkt-consumer-01",
+      "to": "v2-mkt-consumer-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消费者行为与决策过程模型是设计调研问题与洞察框架的基础。"
+    },
+    {
+      "from": "v2-mkt-consumer-02",
+      "to": "v2-mkt-consumer-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "需要与动机是学习、态度和个性形成并影响消费行为的重要基础。"
+    },
+    {
+      "from": "v2-mkt-consumer-02",
+      "to": "v2-mkt-consumer-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "需要、动机与感知在数字情境中表现为内容触达、口碑与即时反馈等。"
+    },
+    {
+      "from": "v2-mkt-consumer-03",
+      "to": "v2-mkt-consumer-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "学习、态度与个性影响数字消费者的内容偏好、品牌态度与复购。"
+    },
+    {
+      "from": "v2-mkt-consumer-04",
+      "to": "v2-mkt-consumer-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "社会文化、社群与参照群体在社交媒体和私域场景中影响消费决策。"
+    },
+    {
+      "from": "v2-mkt-consumer-05",
+      "to": "v2-mkt-consumer-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "消费者调研与洞察需结合数字消费者行为特征设计调研方法与指标。"
+    },
+    {
+      "from": "v2-mkt-sales-01",
+      "to": "v2-mkt-sales-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "销售流程与销售礼仪是规范开展客户开发、需求挖掘与拜访沟通的基础。"
+    },
+    {
+      "from": "v2-mkt-sales-01",
+      "to": "v2-mkt-sales-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "销售流程中的客户跟进与售后服务是客户关系维护与复盘的组成部分。"
+    },
+    {
+      "from": "v2-mkt-sales-02",
+      "to": "v2-mkt-sales-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "客户需求挖掘结果决定产品呈现重点与异议处理策略。"
+    },
+    {
+      "from": "v2-mkt-sales-03",
+      "to": "v2-mkt-sales-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "产品呈现和异议处理能力是商务谈判前准备与策略制定的基础。"
+    },
+    {
+      "from": "v2-mkt-sales-04",
+      "to": "v2-mkt-sales-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "报价、让步与合同条款需在谈判准备与策略指导下进行。"
+    },
+    {
+      "from": "v2-mkt-sales-05",
+      "to": "v2-mkt-sales-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "合同签订后的履约、交付与客户关系维护需以报价、合同条款和承诺为基础。"
+    },
+    {
+      "from": "v2-net-basic-01",
+      "to": "v2-net-basic-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分层模型明确物理层负责比特与介质传输，先理解层次职责再学传输介质更清晰。"
+    },
+    {
+      "from": "v2-net-basic-01",
+      "to": "v2-net-basic-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据链路层的帧封装、MAC 寻址与差错控制需以 OSI/TCP-IP 分层模型为框架。"
+    },
+    {
+      "from": "v2-net-basic-01",
+      "to": "v2-net-basic-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "IP 地址、子网与路由属网络层，需先理解网络层寻址与分组转发职责。"
+    },
+    {
+      "from": "v2-net-basic-02",
+      "to": "v2-net-basic-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "以太网帧需通过物理介质传输，介质与信号知识帮助理解链路层的带宽与传输距离限制。"
+    },
+    {
+      "from": "v2-net-basic-03",
+      "to": "v2-net-route-01",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "以太网帧、MAC 地址与交换机转发是学习 VLAN 划分与端口配置的基础。"
+    },
+    {
+      "from": "v2-net-basic-04",
+      "to": "v2-net-basic-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "TCP/UDP 的端口复用、分段与端到端传输依赖 IP 寻址和网络层交付。"
+    },
+    {
+      "from": "v2-net-basic-04",
+      "to": "v2-net-route-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "IP 地址、子网掩码与网关概念是配置静态路由和默认路由的基础。"
+    },
+    {
+      "from": "v2-net-basic-05",
+      "to": "v2-net-basic-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "应用层协议与服务通过 TCP/UDP 端口承载，需先理解传输层连接、可靠性与端口概念。"
+    },
+    {
+      "from": "v2-net-basic-05",
+      "to": "v2-net-route-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "ACL 匹配 TCP/UDP 端口与应用协议，需先理解传输层端口、连接与协议字段。"
+    },
+    {
+      "from": "v2-net-basic-06",
+      "to": "v2-net-sec-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Web 攻击与防护涉及 HTTP、DNS 等应用层协议，需先掌握常见网络服务与端口。"
+    },
+    {
+      "from": "v2-net-route-01",
+      "to": "v2-net-route-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "VLAN 划分与交换环路问题（STP、链路聚合）需先理解交换机端口、VLAN 与二层转发。"
+    },
+    {
+      "from": "v2-net-route-01",
+      "to": "v2-net-route-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "ACL 常部署在 VLAN 网关或三层接口上，VLAN 与接口知识是规则应用的基础。"
+    },
+    {
+      "from": "v2-net-route-03",
+      "to": "v2-net-route-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "动态路由（RIP/OSPF）需先理解路由表、静态/默认路由与下一跳概念。"
+    },
+    {
+      "from": "v2-net-route-04",
+      "to": "v2-net-route-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内外网互联与 NAT 出口配置需理解动态路由和默认路由的选路关系。"
+    },
+    {
+      "from": "v2-net-route-05",
+      "to": "v2-net-route-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "NAT 地址转换常用 ACL 匹配内网流量，ACL 规则与接口方向是配置 NAT 的前提。"
+    },
+    {
+      "from": "v2-net-route-05",
+      "to": "v2-net-sec-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "访问控制列表的匹配逻辑、规则顺序与部署方向是防火墙与访问控制策略的基础。"
+    },
+    {
+      "from": "v2-net-sec-01",
+      "to": "v2-net-sec-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "防火墙与访问控制是应对常见网络威胁的核心手段，需先明确威胁类型与安全目标。"
+    },
+    {
+      "from": "v2-net-sec-01",
+      "to": "v2-net-sec-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "加密、签名与证书用于实现机密性、完整性与身份认证等安全目标，属安全基础的具体机制。"
+    },
+    {
+      "from": "v2-net-sec-01",
+      "to": "v2-net-sec-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无线与终端安全是常见网络威胁在无线接入、终端失陷场景的延伸。"
+    },
+    {
+      "from": "v2-net-sec-02",
+      "to": "v2-net-sec-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "安全运维与应急响应常依据防火墙和访问控制策略定位暴露面、处置异常流量。"
+    },
+    {
+      "from": "v2-net-sec-03",
+      "to": "v2-net-sec-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Web 攻击防护涉及 HTTPS、证书与加密传输，需先理解密码学基础。"
+    },
+    {
+      "from": "v2-net-sec-04",
+      "to": "v2-net-sec-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "日志分析与应急响应需识别 Web 攻击、异常访问等安全事件，Web 攻击知识是研判基础。"
+    },
+    {
+      "from": "v2-nurse-basic-01",
+      "to": "v2-nurse-basic-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "护理程序与护患沟通是开展健康评估、生命体征测量与护理记录的基础。"
+    },
+    {
+      "from": "v2-nurse-basic-01",
+      "to": "v2-nurse-surgical-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "护理程序与护患沟通是围手术期评估、宣教与心理护理的基础。"
+    },
+    {
+      "from": "v2-nurse-basic-02",
+      "to": "v2-nurse-basic-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "健康评估与生命体征观察是判断感染风险、执行无菌操作与消毒隔离的前提。"
+    },
+    {
+      "from": "v2-nurse-basic-02",
+      "to": "v2-nurse-basic-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "给药前需评估生命体征、过敏史与病情，健康评估是安全给药的基础。"
+    },
+    {
+      "from": "v2-nurse-basic-02",
+      "to": "v2-nurse-basic-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "卧位、搬运与压力性损伤预防需先评估患者病情、活动能力与皮肤情况。"
+    },
+    {
+      "from": "v2-nurse-basic-02",
+      "to": "v2-nurse-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "营养、排泄与标本采集需结合生命体征与健康评估结果进行。"
+    },
+    {
+      "from": "v2-nurse-basic-02",
+      "to": "v2-nurse-internal-01",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "生命体征与健康评估是呼吸系统疾病病情观察（呼吸频率、血氧等）的基础。"
+    },
+    {
+      "from": "v2-nurse-basic-02",
+      "to": "v2-nurse-internal-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "循环系统疾病护理依赖血压、心率、心律等生命体征监测与评估。"
+    },
+    {
+      "from": "v2-nurse-basic-03",
+      "to": "v2-nurse-basic-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "无菌技术、消毒隔离与感染控制是注射、输液等给药操作的基本原则。"
+    },
+    {
+      "from": "v2-nurse-basic-03",
+      "to": "v2-nurse-basic-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "压力性损伤预防与伤口护理需要无菌、消毒隔离知识。"
+    },
+    {
+      "from": "v2-nurse-basic-03",
+      "to": "v2-nurse-internal-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "血液系统疾病与化疗护理需严格执行无菌、消毒隔离与感染防护。"
+    },
+    {
+      "from": "v2-nurse-basic-03",
+      "to": "v2-nurse-surgical-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "无菌技术、消毒隔离与感染控制是外科感染与损伤护理的核心基础。"
+    },
+    {
+      "from": "v2-nurse-basic-04",
+      "to": "v2-nurse-internal-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "循环系统用药（强心、利尿、降压等）需以安全给药与用药观察为基础。"
+    },
+    {
+      "from": "v2-nurse-basic-04",
+      "to": "v2-nurse-internal-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内分泌与代谢疾病（如糖尿病）护理涉及给药技术、低血糖观察与用药指导。"
+    },
+    {
+      "from": "v2-nurse-basic-04",
+      "to": "v2-nurse-surgical-01",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "围手术期用药、输液与术后镇痛护理需要安全给药技术基础。"
+    },
+    {
+      "from": "v2-nurse-basic-05",
+      "to": "v2-nurse-basic-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "卧位与搬运影响排泄护理和标本采集的体位、隐私与安全。"
+    },
+    {
+      "from": "v2-nurse-basic-05",
+      "to": "v2-nurse-surgical-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "骨科体位管理、牵引护理与压力性损伤预防需以卧位、搬运与压疮预防技术为基础。"
+    },
+    {
+      "from": "v2-nurse-basic-06",
+      "to": "v2-nurse-internal-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消化系统疾病护理常涉及饮食、排泄与标本采集等基础护理技术。"
+    },
+    {
+      "from": "v2-nurse-surgical-01",
+      "to": "v2-nurse-surgical-02",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "围手术期护理（术前准备、术后观察）是外科感染与损伤护理的基础。"
+    },
+    {
+      "from": "v2-nurse-surgical-01",
+      "to": "v2-nurse-surgical-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "普外科疾病多需手术治疗，围手术期护理是普外科护理的核心前提。"
+    },
+    {
+      "from": "v2-nurse-surgical-01",
+      "to": "v2-nurse-surgical-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "骨科疾病常需手术与牵引固定，围手术期护理与体位管理是基础。"
+    },
+    {
+      "from": "v2-nurse-surgical-01",
+      "to": "v2-nurse-surgical-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "泌尿外科手术患者的术前准备与术后引流护理依赖围手术期护理知识。"
+    },
+    {
+      "from": "v2-nurse-surgical-01",
+      "to": "v2-nurse-surgical-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "围手术期并发症（出血、感染、休克）的观察与急救是急危重症护理的重要部分。"
+    },
+    {
+      "from": "v2-nurse-surgical-02",
+      "to": "v2-nurse-surgical-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "外科感染与损伤处理原则（清创、引流、抗感染）是普外科疾病护理的基础。"
+    },
+    {
+      "from": "v2-nurse-surgical-02",
+      "to": "v2-nurse-surgical-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "损伤与感染护理原则适用于骨科创伤、开放骨折与牵引患者。"
+    },
+    {
+      "from": "v2-nurse-surgical-02",
+      "to": "v2-nurse-surgical-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "外科感染、损伤与休克等急危重症的识别和处置是急救护理的基础。"
+    },
+    {
+      "from": "v2-nurse-surgical-03",
+      "to": "v2-nurse-surgical-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "普外科急腹症、消化道出血等急危重症需结合普外科护理知识进行急救。"
+    },
+    {
+      "from": "v2-nurse-surgical-05",
+      "to": "v2-nurse-surgical-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "泌尿外科急症（肾绞痛、尿潴留、血尿等）护理与急救相互衔接。"
+    },
+    {
+      "from": "v2-soft-db-01",
+      "to": "v2-soft-db-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "关系模型、表/行/列与主键概念是编写 SELECT 查询、理解结果集与条件筛选的基础。"
+    },
+    {
+      "from": "v2-soft-db-01",
+      "to": "v2-soft-db-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "索引、视图与数据库设计依托关系模型、键约束与表结构知识。"
+    },
+    {
+      "from": "v2-soft-db-02",
+      "to": "ext-it-sql-dml",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "SELECT 查询与 WHERE 条件是学习 INSERT、UPDATE、DELETE 等数据操作与事务的基础。"
+    },
+    {
+      "from": "v2-soft-db-02",
+      "to": "v2-soft-db-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "分组聚合与排序需先掌握 SELECT、WHERE 过滤及聚合函数的作用对象。"
+    },
+    {
+      "from": "v2-soft-db-02",
+      "to": "v2-soft-db-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "多表连接与子查询建立在单表查询、别名、条件筛选与结果集概念之上。"
+    },
+    {
+      "from": "v2-soft-db-02",
+      "to": "v2-soft-db-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "增删改操作需准确使用 WHERE 条件并理解结果集，避免误改全表或漏改数据。"
+    },
+    {
+      "from": "v2-soft-db-04",
+      "to": "v2-soft-db-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "视图常封装多表连接或子查询，索引设计也需结合查询的连接与过滤方式。"
+    },
+    {
+      "from": "v2-soft-prog-01",
+      "to": "v2-soft-prog-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "变量、数据类型与输入输出是理解运算符作用对象、类型转换与表达式结果的基础。"
+    },
+    {
+      "from": "v2-soft-prog-02",
+      "to": "v2-soft-prog-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "条件与循环控制需要用比较、逻辑等运算符构造判断表达式，运算符是控制流程的前提。"
+    },
+    {
+      "from": "v2-soft-prog-03",
+      "to": "v2-soft-prog-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "列表、字符串的索引、切片与遍历常结合分支和循环处理，控制结构帮助完成序列操作。"
+    },
+    {
+      "from": "v2-soft-prog-05",
+      "to": "v2-soft-prog-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "类是对数据与方法的封装，异常处理常在函数/方法调用中展开，先掌握函数再学面向对象更顺。"
+    },
+    {
+      "from": "v2-soft-web-01",
+      "to": "v2-soft-web-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "CSS 选择器依赖 HTML 的元素、类与嵌套层级定位样式作用对象，结构是样式的前提。"
+    },
+    {
+      "from": "v2-soft-web-01",
+      "to": "v2-soft-web-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "JavaScript 的 DOM 查询与修改需先理解 HTML 文档结构与节点层级。"
+    },
+    {
+      "from": "v2-soft-web-02",
+      "to": "v2-soft-web-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "盒模型、定位与选择器是理解弹性/网格布局、响应式尺寸与断点设计的基础。"
+    },
+    {
+      "from": "v2-soft-web-04",
+      "to": "v2-soft-web-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "事件监听、表单校验与页面交互建立在 JavaScript 语法和 DOM 操作之上。"
+    },
+    {
+      "from": "v2-tour-culture-01",
+      "to": "v2-tour-culture-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游文化基础概念与分类是学习中国历史文化等具体文化内容的前提。"
+    },
+    {
+      "from": "v2-tour-culture-02",
+      "to": "v2-tour-culture-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国历史文化脉络（朝代、社会变迁）是理解民族民俗形成与演变的背景。"
+    },
+    {
+      "from": "v2-tour-culture-02",
+      "to": "v2-tour-culture-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国历史与宗教传播脉络是理解宗教文化遗存、教义与礼仪的基础。"
+    },
+    {
+      "from": "v2-tour-culture-02",
+      "to": "v2-tour-culture-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国历史文化与建筑发展脉络是理解古建筑、园林风格的基础。"
+    },
+    {
+      "from": "v2-tour-culture-02",
+      "to": "v2-tour-culture-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国历史与地域文化是理解饮食、茶文化与非遗形成的基础。"
+    },
+    {
+      "from": "v2-tour-guide-01",
+      "to": "v2-tour-guide-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "导游服务职责与导游人员素养是规范执行团队接待流程的基础。"
+    },
+    {
+      "from": "v2-tour-guide-02",
+      "to": "v2-tour-guide-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "团队接待流程中的讲解安排需要导游讲解技巧支撑。"
+    },
+    {
+      "from": "v2-tour-guide-02",
+      "to": "v2-tour-guide-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "游览、餐饮与住宿服务是团队接待流程的具体环节与落实。"
+    },
+    {
+      "from": "v2-tour-guide-02",
+      "to": "v2-tour-guide-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "团队接待流程中的安全提示、集合清点与应急预案是事故处置的基础。"
+    },
+    {
+      "from": "v2-tour-guide-03",
+      "to": "v2-tour-guide-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "讲解技巧影响游览服务效果，是游览服务的重要能力。"
+    },
+    {
+      "from": "v2-tour-guide-04",
+      "to": "v2-tour-guide-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "游览、餐饮、住宿服务过程中常出现游客个别要求与投诉，需先理解服务规范。"
+    },
+    {
+      "from": "v2-tour-guide-04",
+      "to": "v2-tour-guide-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "游览与食宿环节是旅游事故与应急处置的高发场景。"
+    },
+    {
+      "from": "v2-tour-guide-05",
+      "to": "v2-tour-guide-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "游客投诉与个别要求处理不当可能升级为突发事件，需掌握应急处理原则。"
+    },
+    {
+      "from": "v2-tour-policy-01",
+      "to": "v2-tour-policy-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游法与旅游者权益是理解旅行社、导游管理法规与经营许可的基础。"
+    },
+    {
+      "from": "v2-tour-policy-01",
+      "to": "v2-tour-policy-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游合同与违约责任建立在旅游法、旅游者权益与合同关系之上。"
+    },
+    {
+      "from": "v2-tour-policy-01",
+      "to": "v2-tour-policy-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游安全与突发事件法规需以旅游法与旅游者权益保护为基础。"
+    },
+    {
+      "from": "v2-tour-policy-01",
+      "to": "v2-tour-policy-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游资源保护与文明旅游是旅游法确立的基本原则与规范要求。"
+    },
+    {
+      "from": "v2-tour-policy-01",
+      "to": "v2-tour-policy-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游者权益保护与旅游法是投诉受理、赔偿与纠纷处理的基本依据。"
+    },
+    {
+      "from": "v2-tour-policy-02",
+      "to": "v2-tour-policy-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅行社与导游的法定资质、义务影响旅游合同主体与履行责任。"
+    },
+    {
+      "from": "v2-tour-policy-02",
+      "to": "v2-tour-policy-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅行社、导游违规经营与服务质量问题是旅游投诉的重要来源。"
+    },
+    {
+      "from": "v2-tour-policy-03",
+      "to": "v2-tour-guide-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游合同与违约责任知识是处理游客个别要求、投诉与赔偿诉求的依据。"
+    },
+    {
+      "from": "v2-tour-policy-03",
+      "to": "v2-tour-policy-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游投诉与纠纷处理需依据合同约定与违约责任进行责任认定。"
+    },
+    {
+      "from": "v2-tour-policy-04",
+      "to": "v2-tour-guide-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游安全与突发事件法规是导游事故应急处置与报告流程的规范依据。"
+    },
+    {
+      "from": "v2-tour-policy-04",
+      "to": "v2-tour-policy-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游安全事件引发的投诉与纠纷需结合安全应急法规处理。"
+    },
+    {
+      "from": "voc-electrical-safety",
+      "to": "v2-elec-motor-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "安全用电与触电急救是电气控制线路检修的安全前提（停电、验电、挂牌与防护）。"
+    },
+    {
+      "from": "voc-mechanical-three-view",
+      "to": "ext-mech-section-view",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "三视图识读与投影对应关系是学习剖视图、断面图等内部结构表达的基础。"
+    },
+    {
+      "from": "voc-mechanical-turning",
+      "to": "ext-mech-cnc",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "车削加工基础（刀具、切削用量、工件装夹）是学习数控车削与数控加工编程的基础。"
+    },
+    {
+      "from": "ext-biz-ecommerce",
+      "to": "ext-biz-live-commerce",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直播电商是电子商务运营的重要形式，二者在网店运营与交易流程上衔接。"
+    },
+    {
+      "from": "ext-biz-ecommerce",
+      "to": "ext-biz-logistics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子商务交易履约依赖仓储与物流管理，电商运营与物流基础相互衔接。"
+    },
+    {
+      "from": "ext-biz-ecommerce",
+      "to": "v2-ecom-basic-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电子商务与网店运营基础与电子商务概念、模式直接对应。"
+    },
+    {
+      "from": "ext-biz-ecommerce",
+      "to": "v2-ecom-basic-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电商平台与交易流程是电子商务与网店运营基础的核心内容。"
+    },
+    {
+      "from": "ext-biz-ecommerce",
+      "to": "v2-ecom-ops-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "选品与商品规划是网店运营的起点，与电商运营基础内容衔接。"
+    },
+    {
+      "from": "ext-biz-financial-statements",
+      "to": "v2-acct-basic-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务报表阅读基础与期末结账、财务报表编制基础在报表结构、项目与平衡关系上衔接。"
+    },
+    {
+      "from": "ext-biz-financial-statements",
+      "to": "v2-acct-finance-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "财务报表阅读与财务报告编制在资产负债表、利润表、现金流量表的结构与勾稽关系上对应。"
+    },
+    {
+      "from": "ext-biz-financial-statements",
+      "to": "voc-business-bookkeeping",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "借贷记账与账簿登记是读懂财务报表各项目形成过程与数据来源的基础。"
+    },
+    {
+      "from": "ext-biz-hr",
+      "to": "ext-career-communication",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "招聘面试、员工沟通与团队协作依赖职场沟通能力。"
+    },
+    {
+      "from": "ext-biz-hr",
+      "to": "ext-career-job-search",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "招聘与求职是人力资源管理中的人员甄选与应聘环节，二者相互衔接。"
+    },
+    {
+      "from": "ext-biz-hr",
+      "to": "v2-career-logic-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "企业文化、职业道德与职业素养是人力资源管理的基础内容。"
+    },
+    {
+      "from": "ext-biz-hr",
+      "to": "v2-elder-admin-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "养老机构人力资源与团队建设涉及招聘、培训、绩效与劳动用工，与人力资源管理基础相通。"
+    },
+    {
+      "from": "ext-biz-live-commerce",
+      "to": "v2-ecom-marketing-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直播电商的用户画像、目标受众与营销目标需以网络营销基础为支撑。"
+    },
+    {
+      "from": "ext-biz-live-commerce",
+      "to": "v2-ecom-marketing-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "直播电商流程与话术是直播电商运营基础的核心内容。"
+    },
+    {
+      "from": "ext-biz-live-commerce",
+      "to": "v2-ecom-marketing-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直播电商的观看、成交、退款等数据与广告合规是营销效果与合规的重要内容。"
+    },
+    {
+      "from": "ext-biz-logistics",
+      "to": "v2-ecom-basic-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子商务物流是电商交易履约环节，与仓储和物流管理基础相互衔接。"
+    },
+    {
+      "from": "ext-biz-logistics",
+      "to": "v2-log-basic-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "仓储与物流管理基础与物流概念、物流系统直接对应。"
+    },
+    {
+      "from": "ext-biz-logistics",
+      "to": "v2-log-basic-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "仓储与物流管理基础中的运输、仓储、配送、包装等功能与物流功能与作业流程衔接。"
+    },
+    {
+      "from": "ext-biz-logistics",
+      "to": "v2-log-warehouse-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "仓储与物流管理基础中的入库、保管、出库与仓储课程入库验收与保管直接衔接。"
+    },
+    {
+      "from": "ext-biz-tax-invoice",
+      "to": "v2-acct-basic-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "发票是重要原始凭证，其审核与填制是记账凭证的基础。"
+    },
+    {
+      "from": "ext-biz-tax-invoice",
+      "to": "v2-acct-tax-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "发票与纳税基础中的发票管理、税收要素与纳税实务第一章直接对应。"
+    },
+    {
+      "from": "ext-biz-tax-invoice",
+      "to": "v2-acct-tax-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "增值税发票开具、进项抵扣与增值税基础及计算直接相关。"
+    },
+    {
+      "from": "ext-biz-tax-invoice",
+      "to": "voc-business-bookkeeping",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "发票与账簿、凭证记录相互印证，是记账与纳税管理衔接的基础。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "ext-career-ethics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "职业道德中的诚信、尊重与责任是职场沟通与团队协作的价值基础。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "ext-career-job-search",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "面试表达、自我介绍与职场融入依赖沟通与团队协作能力。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "ext-career-office-writing",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "办公文书写作与职场沟通同属职业书面/口头表达，服务对象与规范要求相通。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "ext-health-nursing-record",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "护理交接与护患沟通是职场沟通能力在临床场景的具体应用。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "ext-tourism-food-service",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "餐饮服务中的迎宾、点菜、席间沟通与投诉应对依赖职场沟通能力。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "v2-career-lang-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "职场沟通与团队协作与职场表达在口头沟通、倾听、反馈与书面表达上相互衔接。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "v2-hotel-front-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "礼宾与宾客关系服务依赖有效沟通、倾听、同理与投诉应对能力。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "v2-mkt-sales-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "销售礼仪与销售流程中的客户沟通是职场沟通能力的专业应用。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "v2-nurse-basic-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "护患沟通与护理程序中的沟通技巧是职场沟通能力在护理场景的应用。"
+    },
+    {
+      "from": "ext-career-communication",
+      "to": "v2-tour-guide-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "导游讲解与游客沟通需要清晰表达、倾听反馈与现场应变能力。"
+    },
+    {
+      "from": "ext-career-data-reasoning",
+      "to": "ext-career-office-software",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "办公软件的数据处理、函数与图表是资料分析与逻辑判断的工具基础。"
+    },
+    {
+      "from": "ext-career-data-reasoning",
+      "to": "v2-career-logic-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "资料分析中的判断推理与必然性推理在逻辑规则、概念关系与论证分析上相通。"
+    },
+    {
+      "from": "ext-career-data-reasoning",
+      "to": "v2-career-logic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "逻辑判断中的可能性推理（削弱、加强、解释）是资料分析与逻辑判断的重要题型。"
+    },
+    {
+      "from": "ext-career-data-reasoning",
+      "to": "v2-career-quant-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "资料分析与逻辑判断中的增长率、比重、平均数计算与数量关系章节直接对应。"
+    },
+    {
+      "from": "ext-career-data-reasoning",
+      "to": "v2-career-quant-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "资料分析综合与陷阱识别是资料分析与逻辑判断的综合应用。"
+    },
+    {
+      "from": "ext-career-ethics",
+      "to": "ext-career-job-search",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "诚信求职、遵守职业道德与劳动安全是职业适应的重要内容。"
+    },
+    {
+      "from": "ext-career-ethics",
+      "to": "ext-tourism-travel-agency",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅行社诚信经营、合同履约与旅游者权益保护与职业道德、合规要求相关。"
+    },
+    {
+      "from": "ext-career-ethics",
+      "to": "v2-career-logic-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "职业道德与劳动安全是职业素养、企业文化与常识判断的重要组成部分。"
+    },
+    {
+      "from": "ext-career-ethics",
+      "to": "v2-ecom-basic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "诚信经营、消费者权益保护与职业道德、合规要求相关。"
+    },
+    {
+      "from": "ext-career-ethics",
+      "to": "voc-electrical-safety",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "职业道德与劳动安全中的用电安全、规范作业与触电急救与安全用电知识相通。"
+    },
+    {
+      "from": "ext-career-job-search",
+      "to": "v2-career-lang-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "求职简历、自荐信与面试表达属于应用文与职场表达的常见场景。"
+    },
+    {
+      "from": "ext-career-job-search",
+      "to": "v2-career-logic-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "求职面试与职业适应涉及职业素养、企业文化、沟通表达与岗位认知。"
+    },
+    {
+      "from": "ext-career-office-software",
+      "to": "ext-digital-ai-prompt",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生成式 AI 提示词可辅助办公软件中的文档撰写、表格处理与演示制作。"
+    },
+    {
+      "from": "ext-career-office-software",
+      "to": "ext-it-operating-system",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "操作系统的文件管理、窗口与快捷操作同办公软件的文件保存、窗口切换相互配合。"
+    },
+    {
+      "from": "ext-career-office-software",
+      "to": "v2-data-python-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子表格的分组汇总、透视与 Pandas 分组聚合在数据汇总思维上相通。"
+    },
+    {
+      "from": "ext-career-office-software",
+      "to": "voc-it-pivot-table",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据透视表是办公软件在数据处理、汇总与分析中的常用功能。"
+    },
+    {
+      "from": "ext-career-office-writing",
+      "to": "ext-health-nursing-record",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "护理文书的规范记录需要应用文写作与书面表达基本功。"
+    },
+    {
+      "from": "ext-career-office-writing",
+      "to": "v2-career-lang-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "常用办公文书写作与职场应用文在格式、结构、语言规范与表达要求上直接对应。"
+    },
+    {
+      "from": "ext-career-office-writing",
+      "to": "v2-mkt-sales-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "销售合同、报价单与商务函件属于办公文书在销售场景的应用。"
+    },
+    {
+      "from": "ext-career-office-writing",
+      "to": "v2-tour-policy-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游合同、通知与投诉处理文书需要规范的应用文写作能力。"
+    },
+    {
+      "from": "ext-digital-ai-prompt",
+      "to": "ext-digital-image-processing",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "AI 图像生成与提示词应用需要理解图像处理中的分辨率、风格与合成基础。"
+    },
+    {
+      "from": "ext-digital-ai-prompt",
+      "to": "v2-digi-design-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生成式 AI 提示词有助于设计流程中的创意发散、方案比较与素材生成。"
+    },
+    {
+      "from": "ext-digital-ai-prompt",
+      "to": "v2-digi-image-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "AI 图像生成与修图合成结合时需理解图像处理基础与版权、标识要求。"
+    },
+    {
+      "from": "ext-digital-ai-prompt",
+      "to": "v2-digi-video-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生成式 AI 可用于短视频脚本构思、分镜与文案生成，但需人工审核。"
+    },
+    {
+      "from": "ext-digital-color-layout",
+      "to": "v2-digi-design-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "色彩与版式设计基础中的色彩三要素、配色方法与色彩基础与配色直接对应。"
+    },
+    {
+      "from": "ext-digital-color-layout",
+      "to": "v2-digi-design-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "版式设计原则（对齐、对比、重复、亲密性）与版式设计与视觉层级直接对应。"
+    },
+    {
+      "from": "ext-digital-color-layout",
+      "to": "v2-digi-image-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "色彩模式（RGB/CMYK/HSB）与位图/矢量图、色彩模式章节相互衔接。"
+    },
+    {
+      "from": "ext-digital-copywriting",
+      "to": "ext-digital-new-media",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新媒体内容运营的选题、标题与正文依赖文案策划能力。"
+    },
+    {
+      "from": "ext-digital-copywriting",
+      "to": "v2-digi-design-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文案策划与创意方法同设计流程中的信息梳理、创意构思相互配合。"
+    },
+    {
+      "from": "ext-digital-copywriting",
+      "to": "v2-ecom-marketing-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "内容营销与文案是文案策划与品牌传播基础的核心内容。"
+    },
+    {
+      "from": "ext-digital-copywriting",
+      "to": "v2-mkt-basic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "品牌传播文案服务于产品与品牌策略的表达和传播。"
+    },
+    {
+      "from": "ext-digital-image-processing",
+      "to": "v2-digi-image-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "图像处理与设计工具基础中的位图、矢量图、分辨率与色彩模式是图像处理课程的基础。"
+    },
+    {
+      "from": "ext-digital-image-processing",
+      "to": "v2-digi-image-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "选区、图层与蒙版是图像处理与设计工具基础的核心操作。"
+    },
+    {
+      "from": "ext-digital-image-processing",
+      "to": "v2-digi-image-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "修图与合成是图像处理基础技能的综合应用。"
+    },
+    {
+      "from": "ext-digital-new-media",
+      "to": "ext-digital-short-video",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "短视频是新媒体内容运营的重要载体，二者在选题、发布与运营上衔接。"
+    },
+    {
+      "from": "ext-digital-new-media",
+      "to": "v2-digi-video-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "新媒体内容运营是短视频与新媒体课程的组成章节。"
+    },
+    {
+      "from": "ext-digital-new-media",
+      "to": "v2-digi-video-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "新媒体内容运营需要数据复盘与合规作为效果评估和风险控制。"
+    },
+    {
+      "from": "ext-digital-new-media",
+      "to": "v2-ecom-marketing-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "社交媒体与私域运营是新媒体内容运营在营销场景的延伸。"
+    },
+    {
+      "from": "ext-digital-short-video",
+      "to": "v2-digi-video-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "短视频拍摄与剪辑基础与短视频创意与脚本章节相互衔接。"
+    },
+    {
+      "from": "ext-digital-short-video",
+      "to": "v2-digi-video-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "景别、构图与运镜是短视频拍摄与剪辑基础的核心内容。"
+    },
+    {
+      "from": "ext-digital-short-video",
+      "to": "v2-digi-video-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "剪辑流程与节奏是短视频拍摄与剪辑基础的核心技能。"
+    },
+    {
+      "from": "ext-digital-short-video",
+      "to": "v2-ecom-marketing-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "短视频拍摄与剪辑是短视频营销内容生产的基础。"
+    },
+    {
+      "from": "ext-elec-components",
+      "to": "ext-elec-drawings",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电路图中的元器件符号、参数与极性标注需要以元器件知识为基础。"
+    },
+    {
+      "from": "ext-elec-components",
+      "to": "ext-elec-soldering",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子元器件的识别、引脚与参数是电子焊接装配与检测的基础。"
+    },
+    {
+      "from": "ext-elec-components",
+      "to": "v2-elec-circuit-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二极管、三极管等常用电子元器件是学习二极管/三极管电路与放大电路的基础。"
+    },
+    {
+      "from": "ext-elec-components",
+      "to": "voc-electrical-sensors",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "传感器属于常用检测元件，其输出信号常需放大、转换与接口处理。"
+    },
+    {
+      "from": "ext-elec-dc-ac",
+      "to": "v2-elec-circuit-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "直流电路与欧姆定律是交直流电路基础的核心内容，与电工电子技术第一章直接对应。"
+    },
+    {
+      "from": "ext-elec-dc-ac",
+      "to": "v2-elec-circuit-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "交流电有效值、三相电与功率概念在通识扩展和电工电子技术中内容衔接。"
+    },
+    {
+      "from": "ext-elec-dc-ac",
+      "to": "voc-electrical-multimeter",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "万用表测量电压、电流、电阻需要理解直流/交流电路量与串并联关系。"
+    },
+    {
+      "from": "ext-elec-distribution",
+      "to": "ext-elec-drawings",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "低压配电系统图、照明平面图是电气图识读在配电与照明场景的应用。"
+    },
+    {
+      "from": "ext-elec-distribution",
+      "to": "v2-elec-circuit-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "三相交流电与低压配电系统在电源制式、线电压/相电压与用电安全上直接相关。"
+    },
+    {
+      "from": "ext-elec-distribution",
+      "to": "voc-electrical-safety",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "低压配电与照明基础中的配电箱、漏电保护、接地与安全用电直接相关。"
+    },
+    {
+      "from": "ext-elec-drawings",
+      "to": "v2-elec-motor-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "常用低压电器与电气识图直接对应电气图形符号、文字符号与接线图读法。"
+    },
+    {
+      "from": "ext-elec-drawings",
+      "to": "voc-electrical-motor-control",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电动机正反转控制线路的识读与绘制需要电气图识读基础。"
+    },
+    {
+      "from": "ext-elec-plc",
+      "to": "v2-elec-motor-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PLC 控制常用于实现电动机正反转与顺序控制，需与电气控制线路知识结合。"
+    },
+    {
+      "from": "ext-elec-plc",
+      "to": "v2-elec-plc-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "PLC 组成与工作原理是通识扩展中 PLC 控制基础的核心内容。"
+    },
+    {
+      "from": "ext-elec-plc",
+      "to": "v2-elec-plc-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "梯形图与基本逻辑指令是 PLC 控制基础的重点，与通识扩展内容衔接。"
+    },
+    {
+      "from": "ext-elec-soldering",
+      "to": "v2-elec-circuit-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子焊接与装配基础服务于二极管/三极管电路的搭接、焊接与检测。"
+    },
+    {
+      "from": "ext-health-aseptic",
+      "to": "v2-nurse-basic-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "无菌技术与消毒隔离是基础护理感染控制章节的核心，二者内容直接对应。"
+    },
+    {
+      "from": "ext-health-aseptic",
+      "to": "v2-nurse-surgical-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "外科感染与损伤护理需严格执行无菌技术、消毒隔离与感染控制。"
+    },
+    {
+      "from": "ext-health-aseptic",
+      "to": "voc-health-hand-hygiene",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "七步洗手法是无菌技术与手卫生的基本操作，二者直接衔接。"
+    },
+    {
+      "from": "ext-health-dementia",
+      "to": "ext-health-eldercare",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "失智症照护是老年照护的特殊领域，需以老年生活照护基础为支撑。"
+    },
+    {
+      "from": "ext-health-dementia",
+      "to": "v2-elder-admin-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "失智老人走失、误吸、跌倒等风险防控是养老机构安全管理的重要内容。"
+    },
+    {
+      "from": "ext-health-dementia",
+      "to": "v2-elder-care-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "失能与失智照护是失智症照护基础在老年照护课程中的系统化内容。"
+    },
+    {
+      "from": "ext-health-dementia",
+      "to": "v2-elder-rehab-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "失智老人生活自理能力训练需结合认知与行为特点。"
+    },
+    {
+      "from": "ext-health-eldercare",
+      "to": "v2-elder-care-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年人生理与心理特点是老年生活照护基础的知识背景。"
+    },
+    {
+      "from": "ext-health-eldercare",
+      "to": "v2-elder-care-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "老年生活照护基础与饮食、清洁、排泄等生活照护章节直接对应。"
+    },
+    {
+      "from": "ext-health-eldercare",
+      "to": "voc-health-fall-prevention",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年生活照护中的防跌倒措施与老年人防跌倒入门知识相衔接。"
+    },
+    {
+      "from": "ext-health-medication",
+      "to": "ext-health-nursing-record",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "给药与用药观察需在护理文书中准确记录药名、时间、剂量与反应。"
+    },
+    {
+      "from": "ext-health-medication",
+      "to": "v2-elder-care-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年慢病共存与多重用药照护需以安全给药与用药观察为基础。"
+    },
+    {
+      "from": "ext-health-medication",
+      "to": "v2-nurse-basic-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "安全给药与用药观察是给药技术基础的核心内容。"
+    },
+    {
+      "from": "ext-health-medication",
+      "to": "v2-nurse-internal-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内分泌与代谢疾病（如糖尿病）护理涉及给药技术、低血糖观察与用药指导。"
+    },
+    {
+      "from": "ext-health-nursing-record",
+      "to": "v2-nurse-basic-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "护理程序、护患沟通与护理文书书写、交接记录相互衔接。"
+    },
+    {
+      "from": "ext-health-nursing-record",
+      "to": "v2-nurse-surgical-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "围手术期护理记录与交接是护理文书的重要应用场景。"
+    },
+    {
+      "from": "ext-health-rehabilitation",
+      "to": "v2-elder-rehab-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "体位转移与康复护理基础是老年体位管理与转移技术章节的直接来源。"
+    },
+    {
+      "from": "ext-health-rehabilitation",
+      "to": "v2-elder-rehab-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "关节活动与肌力训练是康复护理基础在老年康复中的具体训练方法。"
+    },
+    {
+      "from": "ext-health-rehabilitation",
+      "to": "v2-elder-rehab-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "助行辅具与无障碍环境是体位转移与康复护理基础的延伸应用。"
+    },
+    {
+      "from": "ext-health-rehabilitation",
+      "to": "v2-nurse-basic-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "基础护理的卧位、搬运与压力性损伤预防与体位转移、康复护理基础直接衔接。"
+    },
+    {
+      "from": "ext-health-rehabilitation",
+      "to": "voc-health-fall-prevention",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "体位转移与康复训练需防跌倒，与老年人防跌倒要点相互配合。"
+    },
+    {
+      "from": "ext-it-data-visualization",
+      "to": "v2-data-python-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Pandas/Matplotlib 可视化与数据分析图表表达都涉及图表类型选择、坐标与数据映射。"
+    },
+    {
+      "from": "ext-it-data-visualization",
+      "to": "v2-data-viz-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "图表选择与可视化规范在通识扩展与数据可视化课程中同为图表表达的核心。"
+    },
+    {
+      "from": "ext-it-data-visualization",
+      "to": "v2-data-viz-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "仪表盘与报表是数据可视化在业务分析中的综合呈现形式。"
+    },
+    {
+      "from": "ext-it-data-visualization",
+      "to": "voc-it-pivot-table",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数据透视表的汇总结果常用图表呈现，是数据分析与图表表达的基础工具。"
+    },
+    {
+      "from": "ext-it-network-ip",
+      "to": "ext-it-operating-system",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "操作系统中的 IP、DNS、网关等网络配置与 IP 地址基础知识直接对应。"
+    },
+    {
+      "from": "ext-it-network-ip",
+      "to": "tech-binary",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "IP 地址与子网掩码采用二进制表示，二进制基础有助于理解子网划分与地址计算。"
+    },
+    {
+      "from": "ext-it-network-ip",
+      "to": "v2-net-basic-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "网络分层模型是理解 IP 地址所在网络层地位、封装与寻址职责的基础。"
+    },
+    {
+      "from": "ext-it-network-ip",
+      "to": "v2-net-basic-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "IP 地址分类、子网掩码与网段划分是网络基础课程与通识扩展共同的核心内容。"
+    },
+    {
+      "from": "ext-it-network-ip",
+      "to": "voc-it-wireless-network",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无线网络配置需要设置 IP 地址、子网与网关，IP 基础直接支撑无线网络调试。"
+    },
+    {
+      "from": "ext-it-operating-system",
+      "to": "v2-soft-prog-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "操作系统提供文件管理、程序运行环境与路径概念，是学习 Python 环境与文件读写的背景知识。"
+    },
+    {
+      "from": "ext-it-software-testing",
+      "to": "v2-soft-prog-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "异常处理与程序健壮性测试都关注异常输入、错误分支与恢复行为。"
+    },
+    {
+      "from": "ext-it-software-testing",
+      "to": "v2-soft-web-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "浏览器调试与软件测试都涉及缺陷定位、用例验证、回归检查与结果记录。"
+    },
+    {
+      "from": "ext-it-software-testing",
+      "to": "voc-it-program-flow",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "程序流程图中的分支与循环路径是设计测试用例、覆盖判定条件的基础。"
+    },
+    {
+      "from": "ext-it-sql-dml",
+      "to": "v2-data-sql-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据增删改与事务在业务数据库和数据仓库 SQL 课程中都是写入与一致性的基础。"
+    },
+    {
+      "from": "ext-it-sql-dml",
+      "to": "v2-soft-db-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据增删改与事务在 DML 语法、提交与回滚、一致性要求上直接对应。"
+    },
+    {
+      "from": "ext-it-sql-dml",
+      "to": "voc-it-database-query",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数据库查询与 SQL 数据操作都以表结构、条件筛选和结果集处理为基础。"
+    },
+    {
+      "from": "ext-mech-cnc",
+      "to": "ext-mech-heat-treatment",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数控加工工序常与热处理工序衔接（粗加工—热处理—精加工），需统筹工艺路线。"
+    },
+    {
+      "from": "ext-mech-cnc",
+      "to": "ext-mech-measurement",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数控加工首件与过程检测依赖量具与质量检测方法，二者配合保证加工精度。"
+    },
+    {
+      "from": "ext-mech-cnc",
+      "to": "v2-mech-drawing-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数控编程需要读懂零件图的尺寸、公差、表面粗糙度与工艺要求。"
+    },
+    {
+      "from": "ext-mech-heat-treatment",
+      "to": "ext-mech-welding",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "焊接热循环会引起热影响区组织与性能变化，需结合热处理与材料知识理解。"
+    },
+    {
+      "from": "ext-mech-heat-treatment",
+      "to": "voc-mechanical-metals",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "常用金属材料的性能与热处理（退火、正火、淬火、回火）直接相关，选材与工艺需结合理解。"
+    },
+    {
+      "from": "ext-mech-measurement",
+      "to": "v2-mech-drawing-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "量具选择与测量方法需依据零件图上的公差配合与表面粗糙度要求确定。"
+    },
+    {
+      "from": "ext-mech-measurement",
+      "to": "voc-mechanical-tolerance",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "常用量具与质量检测直接服务于公差配合与检测，测量方法与公差要求相互对应。"
+    },
+    {
+      "from": "ext-mech-measurement",
+      "to": "voc-mechanical-turning",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "车削加工中的尺寸测量与质量检验需要量具使用和检测技能。"
+    },
+    {
+      "from": "ext-mech-section-view",
+      "to": "v2-mech-drawing-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "剖视图与断面图的表达方法、剖切与投影规则是通识扩展和机械制图课程的核心内容。"
+    },
+    {
+      "from": "ext-mech-section-view",
+      "to": "v2-mech-drawing-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "装配图常采用剖视表达内部装配关系，剖视图识读是装配图学习的基础。"
+    },
+    {
+      "from": "ext-mech-transmission",
+      "to": "v2-auto-structure-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "汽车传动系中的变速器、主减速器与差速器以齿轮传动和轮系知识为基础。"
+    },
+    {
+      "from": "ext-mech-transmission",
+      "to": "v2-mech-base-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "带传动、链传动的类型、特点与适用场合在通识扩展和机械基础中内容衔接。"
+    },
+    {
+      "from": "ext-mech-transmission",
+      "to": "v2-mech-base-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "齿轮传动、传动比与轮系计算是通识扩展和机械基础共同的重点。"
+    },
+    {
+      "from": "ext-mech-welding",
+      "to": "v2-mech-drawing-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "装配图与焊接结构图中需识别焊接符号、接头形式与焊缝标注。"
+    },
+    {
+      "from": "ext-mech-welding",
+      "to": "voc-mechanical-metals",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "焊接工艺与材料密切相关，常用金属材料的焊接性影响焊接方法与工艺选择。"
+    },
+    {
+      "from": "ext-tourism-culture",
+      "to": "ext-tourism-study-tour",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "研学旅行课程内容常依托历史文化、非遗等旅游资源，与文化知识直接相关。"
+    },
+    {
+      "from": "ext-tourism-culture",
+      "to": "v2-tour-culture-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游文化与目的地服务中的中国历史文化与旅游文化课程内容直接对应。"
+    },
+    {
+      "from": "ext-tourism-culture",
+      "to": "v2-tour-culture-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "建筑与园林文化是旅游文化与目的地服务的重点内容。"
+    },
+    {
+      "from": "ext-tourism-culture",
+      "to": "v2-tour-culture-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "饮食、茶文化与非遗是旅游文化与目的地服务的重要组成。"
+    },
+    {
+      "from": "ext-tourism-culture",
+      "to": "v2-tour-guide-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文化知识通过导游讲解技巧转化为游客可理解的解说内容。"
+    },
+    {
+      "from": "ext-tourism-culture",
+      "to": "voc-tourism-guiding",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游文化与目的地服务是导游景点讲解的内容基础。"
+    },
+    {
+      "from": "ext-tourism-food-service",
+      "to": "v2-hotel-food-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "餐饮服务基础与中餐服务、摆台流程直接对应。"
+    },
+    {
+      "from": "ext-tourism-food-service",
+      "to": "v2-hotel-food-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "西餐服务与酒水是餐饮服务基础的重要组成部分。"
+    },
+    {
+      "from": "ext-tourism-food-service",
+      "to": "v2-hotel-food-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "餐饮服务人员的卫生操作、食品安全与投诉处理与餐饮服务基础相关。"
+    },
+    {
+      "from": "ext-tourism-food-service",
+      "to": "v2-tour-guide-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "导游安排的团队餐饮服务需要餐饮服务基础技能支撑。"
+    },
+    {
+      "from": "ext-tourism-homestay",
+      "to": "ext-tourism-travel-agency",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "民宿常与旅行社、旅游平台合作获客，二者在旅游服务链上衔接。"
+    },
+    {
+      "from": "ext-tourism-homestay",
+      "to": "v2-hotel-front-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "民宿的前台接待、入住与房态管理需以前厅部组织与岗位职责为基础。"
+    },
+    {
+      "from": "ext-tourism-homestay",
+      "to": "v2-hotel-house-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "民宿运营中的客房服务、个性化接待与客房服务章节相互衔接。"
+    },
+    {
+      "from": "ext-tourism-homestay",
+      "to": "voc-tourism-check-in",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "民宿入住登记与酒店前台入住登记在身份核验、房态确认与登记流程上相通。"
+    },
+    {
+      "from": "ext-tourism-homestay",
+      "to": "voc-tourism-housekeeping",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "民宿客房清洁整理与客房清洁整理实务直接对应。"
+    },
+    {
+      "from": "ext-tourism-safety",
+      "to": "ext-tourism-study-tour",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "研学旅行中的学生安全、交通与活动风险管理需以旅游安全与应急处置为基础。"
+    },
+    {
+      "from": "ext-tourism-safety",
+      "to": "v2-hotel-house-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "酒店客房消防、疏散与宾客安全是旅游安全与应急处置在住宿场景的延伸。"
+    },
+    {
+      "from": "ext-tourism-safety",
+      "to": "v2-tour-guide-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游安全与应急处置是导游旅游事故与应急处置章节的基础内容。"
+    },
+    {
+      "from": "ext-tourism-safety",
+      "to": "v2-tour-policy-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅游安全与突发事件法规是旅游安全与应急处置的规范依据。"
+    },
+    {
+      "from": "ext-tourism-safety",
+      "to": "voc-tourism-lost-guest",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "游客走失处理是旅游安全与应急处置的典型场景。"
+    },
+    {
+      "from": "ext-tourism-study-tour",
+      "to": "ext-tourism-travel-agency",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "研学旅行产品多由旅行社策划、组织与接待，需熟悉旅行社业务。"
+    },
+    {
+      "from": "ext-tourism-study-tour",
+      "to": "v2-tour-guide-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "研学旅行团队接待沿用团队接待流程，并需结合学生特点管理。"
+    },
+    {
+      "from": "ext-tourism-study-tour",
+      "to": "v2-tour-guide-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "研学讲解需结合课程目标与讲解技巧，兼顾知识性与趣味性。"
+    },
+    {
+      "from": "ext-tourism-study-tour",
+      "to": "voc-tourism-guiding",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "研学旅行指导师需要导游景点讲解的基本功与课程组织能力。"
+    },
+    {
+      "from": "ext-tourism-travel-agency",
+      "to": "v2-tour-guide-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅行社业务需了解导游服务与导游人员职责，二者在团队业务中配合。"
+    },
+    {
+      "from": "ext-tourism-travel-agency",
+      "to": "v2-tour-guide-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅行社团队业务与团队接待流程直接衔接。"
+    },
+    {
+      "from": "ext-tourism-travel-agency",
+      "to": "v2-tour-policy-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "旅行社业务基础需遵循旅行社与导游管理法规的经营许可与执业规范。"
+    },
+    {
+      "from": "tech-binary",
+      "to": "v2-soft-prog-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二进制与数据编码是理解计算机中整数、字符等数据表示方式的基础。"
+    },
+    {
+      "from": "v2-acct-basic-03",
+      "to": "voc-business-bookkeeping",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "借贷记账实务与会计科目、借贷记账法直接对应，是实务操作与理论方法的衔接。"
+    },
+    {
+      "from": "v2-acct-basic-04",
+      "to": "v2-acct-basic-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "凭证与账簿数据是期末编制报表的数据来源，需保证账证、账账相符。"
+    },
+    {
+      "from": "v2-acct-basic-04",
+      "to": "v2-ecom-basic-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子支付与交易结算产生原始凭证和发票，是会计凭证填制与入账的依据。"
+    },
+    {
+      "from": "v2-acct-basic-04",
+      "to": "voc-business-bookkeeping",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "原始凭证与记账凭证的审核填制是借贷记账实务的操作基础。"
+    },
+    {
+      "from": "v2-acct-basic-05",
+      "to": "voc-business-bookkeeping",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "账簿登记与错账更正承接借贷记账实务，是记账工作的后续环节。"
+    },
+    {
+      "from": "v2-acct-finance-01",
+      "to": "v2-acct-finance-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "货币资金/应收款项与存货同属流动资产核算，均需关注计价、减值与期末列报。"
+    },
+    {
+      "from": "v2-acct-finance-02",
+      "to": "v2-hotel-food-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "餐饮成本控制需核算食材库存与耗用，与存货核算中的发出计价、盘点衔接。"
+    },
+    {
+      "from": "v2-acct-finance-02",
+      "to": "v2-log-warehouse-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "库存控制与盘点结果直接影响存货账面数量、计价与期末结存。"
+    },
+    {
+      "from": "v2-acct-finance-02",
+      "to": "voc-business-costing",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "产品成本核算与存货核算在材料、人工、制造费用归集分配和完工产品成本结转上相互衔接。"
+    },
+    {
+      "from": "v2-acct-finance-04",
+      "to": "v2-log-scm-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "采购与供应商管理形成应付账款、预付款等负债，需与负债核算衔接。"
+    },
+    {
+      "from": "v2-acct-finance-05",
+      "to": "v2-ecom-ops-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "收入、费用与利润核算为网店运营复盘中的营收、成本与利润指标提供口径。"
+    },
+    {
+      "from": "v2-acct-finance-05",
+      "to": "v2-hotel-front-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "前厅收益管理（入住率、ADR、RevPAR）与收入费用利润核算在营收指标上相互衔接。"
+    },
+    {
+      "from": "v2-acct-finance-05",
+      "to": "v2-log-basic-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流成本与绩效分析需与收入费用利润核算衔接，才能评估对整体利润的影响。"
+    },
+    {
+      "from": "v2-acct-finance-05",
+      "to": "voc-business-costing",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "产品成本影响营业成本和利润，需与收入费用利润核算衔接。"
+    },
+    {
+      "from": "v2-acct-finance-06",
+      "to": "v2-acct-tax-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "财务报表数据与纳税申报数据需相互核对（收入、成本、税金），申报前对账是税务风险控制要点。"
+    },
+    {
+      "from": "v2-acct-tax-01",
+      "to": "v2-ecom-basic-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电商电子支付与结算涉及发票开具、价税分离和税务凭证管理。"
+    },
+    {
+      "from": "v2-acct-tax-02",
+      "to": "v2-acct-tax-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "增值税与消费税同属流转税，均在销售/生产环节征收，需结合计税依据与发票学习。"
+    },
+    {
+      "from": "v2-auto-diag-04",
+      "to": "v2-auto-diag-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "底盘/制动与电气/空调故障常相互影响（如 ABS 传感器、制动灯电路），诊断时需综合排查。"
+    },
+    {
+      "from": "v2-auto-diag-05",
+      "to": "v2-auto-diag-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新能源汽车电气系统故障诊断需结合高压安全作业与绝缘检测要求。"
+    },
+    {
+      "from": "v2-auto-diag-06",
+      "to": "v2-elec-circuit-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新能源汽车高压系统涉及三相交流与直流变换，交直流电基础有助于理解高压部件与安全风险。"
+    },
+    {
+      "from": "v2-auto-elec-04",
+      "to": "v2-auto-elec-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "仪表/辅助电气与空调舒适系统都涉及车载电子控制、传感器信号与执行器检测。"
+    },
+    {
+      "from": "v2-auto-elec-04",
+      "to": "v2-mech-sensor-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "汽车仪表需要采集温度、压力等信号，与温度、压力检测原理直接相关。"
+    },
+    {
+      "from": "v2-auto-elec-06",
+      "to": "v2-elec-motor-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "汽车电路识图与电气控制线路识图都需掌握图形符号、回路与读图顺序，方法相通。"
+    },
+    {
+      "from": "v2-auto-structure-04",
+      "to": "v2-auto-structure-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "发动机燃油供给与进排气系统影响动力输出特性，与传动系匹配、换挡和行驶性能分析相关。"
+    },
+    {
+      "from": "v2-auto-structure-05",
+      "to": "v2-auto-structure-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "传动/行驶系与转向/制动系同属底盘，共同保证动力传递与行驶安全，内容上相互关联。"
+    },
+    {
+      "from": "v2-career-logic-01",
+      "to": "v2-career-logic-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数字推理与定义判断同属判断推理基础题型，分别考查数量规律与概念界定。"
+    },
+    {
+      "from": "v2-career-logic-02",
+      "to": "v2-career-logic-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "定义判断与类比推理都要求准确把握概念内涵、外延及概念间关系。"
+    },
+    {
+      "from": "v2-career-logic-02",
+      "to": "v2-career-logic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "定义判断中概念边界与论证前提的识别有助于可能性推理的削弱/加强分析。"
+    },
+    {
+      "from": "v2-career-quant-03",
+      "to": "v2-career-quant-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "行程、工程、利润等数量关系题型常与资料分析综合题结合考查。"
+    },
+    {
+      "from": "v2-career-quant-06",
+      "to": "v2-data-viz-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "资料分析中的陷阱识别与数据故事中的图表误导识别都强调口径、基数与视觉偏差。"
+    },
+    {
+      "from": "v2-data-python-01",
+      "to": "v2-soft-prog-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Python 数据结构复习直接覆盖列表、元组、字符串等基础，与编程基础章节内容衔接。"
+    },
+    {
+      "from": "v2-data-python-02",
+      "to": "v2-data-python-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "向量化计算常用于分组聚合后的指标加工与透视计算，二者在处理流程中配合。"
+    },
+    {
+      "from": "v2-data-python-03",
+      "to": "v2-data-viz-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Pandas 数据读取与清洗与数据清洗、异常值处理在缺失值、重复值和异常值处理上相互对应。"
+    },
+    {
+      "from": "v2-data-python-04",
+      "to": "v2-data-viz-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分组聚合与透视结果是描述性统计和对比分析的主要数据来源。"
+    },
+    {
+      "from": "v2-data-python-04",
+      "to": "v2-data-viz-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "透视与分组汇总结果为仪表盘、报表提供指标和维度数据。"
+    },
+    {
+      "from": "v2-data-python-04",
+      "to": "voc-it-pivot-table",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据透视表的交叉汇总与 Pandas 分组聚合、透视表在分析思路上相通。"
+    },
+    {
+      "from": "v2-data-python-05",
+      "to": "v2-data-viz-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Python 可视化与图表表达和图表选择与可视化规范在图表类型、数据编码与呈现上直接对应。"
+    },
+    {
+      "from": "v2-data-python-06",
+      "to": "v2-data-viz-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据分析流程与业务指标在两门课中同为分析目标、指标口径与结论输出的顶层框架。"
+    },
+    {
+      "from": "v2-data-sql-01",
+      "to": "v2-soft-db-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "关系模型、表结构与数据库基础概念在数据库应用和数据仓库课程中相通。"
+    },
+    {
+      "from": "v2-data-sql-02",
+      "to": "v2-soft-db-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "两门课都训练 SELECT 与 WHERE 条件过滤，查询语法与结果集概念一致。"
+    },
+    {
+      "from": "v2-data-sql-02",
+      "to": "voc-it-database-query",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据库查询是 SQL 查询与条件过滤的实务基础，二者内容衔接。"
+    },
+    {
+      "from": "v2-data-sql-03",
+      "to": "v2-data-sql-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "窗口函数常与连接后的多表结果配合，子查询也可为聚合与排名提供数据。"
+    },
+    {
+      "from": "v2-data-sql-03",
+      "to": "v2-data-viz-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "SQL 分组聚合与统计指标计算为描述性统计和对比分析提供数据基础。"
+    },
+    {
+      "from": "v2-data-sql-03",
+      "to": "v2-soft-db-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "聚合、分组、排序以及窗口函数都建立在 SQL 聚合语义之上，内容衔接紧密。"
+    },
+    {
+      "from": "v2-data-sql-04",
+      "to": "v2-soft-db-04",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "多表连接与子查询是两门 SQL 课程共同的核心查询能力。"
+    },
+    {
+      "from": "v2-data-sql-05",
+      "to": "v2-soft-db-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据增删改与事务在业务数据库和数据仓库场景中都是写入一致性的基础。"
+    },
+    {
+      "from": "v2-data-sql-06",
+      "to": "v2-soft-db-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "索引、视图与数据库设计（数据库应用）和索引、分区与查询优化（数据仓库）主题对应。"
+    },
+    {
+      "from": "v2-data-viz-02",
+      "to": "v2-data-viz-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "清洗后的数据质量影响图表呈现，异常值处理方式需在图表和结论中说明。"
+    },
+    {
+      "from": "v2-data-viz-05",
+      "to": "voc-it-pivot-table",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数据透视表汇总结果是仪表盘与报表指标卡、汇总表的重要数据来源。"
+    },
+    {
+      "from": "v2-digi-design-01",
+      "to": "v2-digi-design-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "设计流程中的审核与交付环节涉及原创性核查、版权确认与规范验收。"
+    },
+    {
+      "from": "v2-digi-design-05",
+      "to": "v2-mkt-basic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "产品与品牌策略需要通过品牌视觉识别（VI）与视觉表达落地。"
+    },
+    {
+      "from": "v2-digi-design-06",
+      "to": "v2-ecom-basic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "设计规范与版权保护和电商法律法规、消费者权益中的知识产权、广告合规相关。"
+    },
+    {
+      "from": "v2-digi-image-01",
+      "to": "v2-mech-drawing-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "CAD 制图属于矢量图形绘制，理解位图/矢量图与色彩模式有助于制图与图形输出。"
+    },
+    {
+      "from": "v2-digi-image-04",
+      "to": "v2-digi-image-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "海报/电商图与图标/界面元素同属视觉设计输出，在风格统一与组件复用上相互配合。"
+    },
+    {
+      "from": "v2-digi-video-05",
+      "to": "v2-ecom-marketing-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新媒体内容运营与社交媒体/私域运营在内容分发、互动和用户沉淀上相互配合。"
+    },
+    {
+      "from": "v2-digi-video-06",
+      "to": "v2-ecom-marketing-06",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "短视频数据复盘与合规和营销效果数据、广告与内容合规直接对应。"
+    },
+    {
+      "from": "v2-ecom-basic-01",
+      "to": "v2-mkt-basic-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子商务是市场营销在数字渠道的延伸，电商模式需要市场与营销观念支撑。"
+    },
+    {
+      "from": "v2-ecom-basic-03",
+      "to": "v2-net-sec-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子支付安全依赖加密、数字签名与证书机制，与网络安全中的密码学基础相关。"
+    },
+    {
+      "from": "v2-ecom-basic-04",
+      "to": "v2-log-basic-02",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电商物流是物流功能与作业流程在电商场景的应用，订单履约需经过仓储、配送等环节。"
+    },
+    {
+      "from": "v2-ecom-basic-04",
+      "to": "v2-log-warehouse-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "配送中心与配送路线是电商物流履约的关键环节，与电商物流基础直接对应。"
+    },
+    {
+      "from": "v2-ecom-basic-05",
+      "to": "v2-ecom-basic-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消费者权益保护与数据合规都约束电商平台对用户信息和交易数据的处理，合规要求相互衔接。"
+    },
+    {
+      "from": "v2-ecom-marketing-01",
+      "to": "v2-mkt-consumer-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数字消费者行为特征（触点、决策路径）是网络营销用户画像的依据。"
+    },
+    {
+      "from": "v2-ecom-marketing-01",
+      "to": "voc-business-marketing-mix",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "网络营销基础与用户画像需以营销组合和目标市场策略为基础。"
+    },
+    {
+      "from": "v2-ecom-marketing-02",
+      "to": "v2-ecom-marketing-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "图文内容与短视频内容可复用选题、卖点与文案逻辑，适合协同策划。"
+    },
+    {
+      "from": "v2-ecom-marketing-04",
+      "to": "v2-ecom-marketing-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直播引流与私域沉淀常形成“公域—私域”联动，需协同设计承接路径。"
+    },
+    {
+      "from": "v2-ecom-marketing-05",
+      "to": "v2-mkt-consumer-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "社交媒体与私域运营直接利用数字消费者的互动、分享与社群行为规律。"
+    },
+    {
+      "from": "v2-ecom-ops-03",
+      "to": "v2-ecom-ops-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "流量推广与店铺活动/会员运营常配合实施（拉新—转化—复购），需协同优化。"
+    },
+    {
+      "from": "v2-ecom-ops-03",
+      "to": "v2-mkt-basic-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "价格、渠道与促销策略是网店流量与推广活动的策划依据。"
+    },
+    {
+      "from": "v2-ecom-ops-04",
+      "to": "v2-log-warehouse-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电商客服与售后处理退换货，与仓储拣货、复核、出库及退货入库流程相衔接。"
+    },
+    {
+      "from": "v2-ecom-ops-04",
+      "to": "v2-mkt-sales-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "产品呈现与异议处理是网店客服售前答疑、售后沟通能力的基础。"
+    },
+    {
+      "from": "v2-ecom-ops-04",
+      "to": "voc-business-complaint",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客户投诉处理是网店客服与售后的重要工作内容。"
+    },
+    {
+      "from": "v2-ecom-ops-05",
+      "to": "v2-hotel-front-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "前厅收益管理依赖入住率、房价等数据分析，与运营复盘的数据方法相通。"
+    },
+    {
+      "from": "v2-ecom-ops-06",
+      "to": "v2-mkt-sales-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客户关系维护与复盘方法用于店铺会员运营与复购提升。"
+    },
+    {
+      "from": "v2-ecom-ops-06",
+      "to": "voc-business-marketing-mix",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "店铺活动与会员运营是营销组合在电商场景的具体落地。"
+    },
+    {
+      "from": "v2-elder-admin-03",
+      "to": "v2-nurse-basic-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "护理程序（评估—计划—实施—评价）与老年人能力评估/照护计划的工作逻辑相通。"
+    },
+    {
+      "from": "v2-elder-admin-04",
+      "to": "v2-nurse-basic-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年人用药安全管理是养老机构风险防控的重要内容，需以安全给药知识为基础。"
+    },
+    {
+      "from": "v2-elder-admin-05",
+      "to": "v2-elder-admin-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "信息化系统应用需要人员培训与岗位协作，团队建设影响系统落地效果。"
+    },
+    {
+      "from": "v2-elder-care-02",
+      "to": "v2-elder-care-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生活照护中的舒适、清洁与尊严维护贯穿安宁疗护与心理支持。"
+    },
+    {
+      "from": "v2-elder-care-03",
+      "to": "v2-nurse-basic-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "感染控制与皮肤护理原则用于老年人压疮、跌倒与误吸预防。"
+    },
+    {
+      "from": "v2-elder-care-03",
+      "to": "v2-nurse-basic-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "卧位、搬运与压力性损伤预防技术直接用于老年人压疮、跌倒与误吸预防。"
+    },
+    {
+      "from": "v2-elder-care-03",
+      "to": "voc-health-fall-prevention",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "老年人防跌倒是压疮、跌倒与误吸预防章节的核心内容。"
+    },
+    {
+      "from": "v2-elder-care-05",
+      "to": "v2-nurse-basic-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生命体征监测与健康评估是老年常见慢病照护中病情观察的基础。"
+    },
+    {
+      "from": "v2-elder-care-05",
+      "to": "v2-nurse-basic-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "安全给药与用药观察是老年慢病共存、多重用药照护的重要基础。"
+    },
+    {
+      "from": "v2-elder-care-05",
+      "to": "voc-health-vitals",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "老年常见慢病照护中的血压、血糖、体温等监测与生命体征测量相关。"
+    },
+    {
+      "from": "v2-elder-care-06",
+      "to": "v2-nurse-basic-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "护患沟通与心理支持是安宁疗护与心理支持的重要技能。"
+    },
+    {
+      "from": "v2-elder-rehab-02",
+      "to": "v2-nurse-basic-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "基础护理的卧位、搬运技术是老年体位管理与转移技术的基础。"
+    },
+    {
+      "from": "v2-elder-rehab-02",
+      "to": "voc-health-fall-prevention",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "体位转移与康复训练需重视防跌倒，与老年人防跌倒要点相互配合。"
+    },
+    {
+      "from": "v2-elder-rehab-03",
+      "to": "v2-nurse-basic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "正确体位与防压疮是开展老年关节活动与肌力训练的安全前提。"
+    },
+    {
+      "from": "v2-elder-rehab-05",
+      "to": "v2-elder-rehab-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生活自理能力训练与文娱活动都有助于维持功能、参与社会和提高生活质量。"
+    },
+    {
+      "from": "v2-elec-circuit-01",
+      "to": "voc-electrical-multimeter",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "万用表测电压、电流、电阻是验证欧姆定律与电路计算的重要测量手段。"
+    },
+    {
+      "from": "v2-elec-circuit-02",
+      "to": "v2-elec-circuit-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "交流小信号与频率响应是放大电路分析的重要内容，交流电路知识可与放大电路结合。"
+    },
+    {
+      "from": "v2-elec-circuit-06",
+      "to": "v2-elec-plc-01",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PLC 以数字逻辑和输入输出处理为核心，数字电路与逻辑门概念有助于理解其工作原理。"
+    },
+    {
+      "from": "v2-elec-motor-01",
+      "to": "v2-elec-motor-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电气识图中的电机符号、接线方式与控制要求需结合电机结构原理理解。"
+    },
+    {
+      "from": "v2-elec-motor-04",
+      "to": "v2-elec-plc-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "继电器正反转/顺序控制与 PLC 顺序控制解决同类电机控制任务，可对照学习。"
+    },
+    {
+      "from": "v2-elec-motor-04",
+      "to": "voc-electrical-motor-control",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电动机正反转控制是电动机正反转与顺序控制章节的直接基础内容。"
+    },
+    {
+      "from": "v2-elec-motor-05",
+      "to": "v2-elec-plc-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电气控制线路故障排查与 PLC 系统调试都需要检查联锁、接线、信号与执行器。"
+    },
+    {
+      "from": "v2-elec-plc-03",
+      "to": "v2-elec-plc-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "定时/计数功能在系统调试与通信联锁中常需监控、校验和参数调整。"
+    },
+    {
+      "from": "v2-elec-plc-05",
+      "to": "v2-mech-sensor-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PLC 模拟量输入需与传感器信号调理后的电压/电流信号匹配，二者在量程与接口上衔接。"
+    },
+    {
+      "from": "v2-elec-plc-05",
+      "to": "voc-electrical-sensors",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "传感器输出信号需接入 PLC 模拟量或开关量输入，选型与接口需匹配。"
+    },
+    {
+      "from": "v2-elec-plc-06",
+      "to": "v2-mech-sensor-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "自动化检测系统的传感器信号最终接入 PLC 或控制系统，通信、屏蔽与抗干扰设计相互配合。"
+    },
+    {
+      "from": "v2-elec-plc-06",
+      "to": "v2-net-basic-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PLC 通信、组态与系统调试常基于工业以太网和 Modbus/TCP 等协议，与网络应用层协议知识相关。"
+    },
+    {
+      "from": "v2-hotel-food-02",
+      "to": "v2-tour-culture-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国饮食与茶文化知识有助于中餐服务中的菜品介绍与席间服务。"
+    },
+    {
+      "from": "v2-hotel-food-02",
+      "to": "v2-tour-guide-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "导游安排的团队餐饮服务需与中餐摆台、上菜与席间服务流程衔接。"
+    },
+    {
+      "from": "v2-hotel-food-05",
+      "to": "v2-mkt-basic-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "餐饮营销与成本控制需要运用价格、渠道与促销组合策略。"
+    },
+    {
+      "from": "v2-hotel-front-02",
+      "to": "voc-tourism-check-in",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "入住登记需以客房预订、房态管理与排房为基础。"
+    },
+    {
+      "from": "v2-hotel-front-03",
+      "to": "v2-tour-guide-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "导游安排的住宿服务与酒店入住登记、退房结账直接衔接。"
+    },
+    {
+      "from": "v2-hotel-front-03",
+      "to": "voc-tourism-check-in",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "前台入住登记是入住登记与退房结账章节的直接实务基础。"
+    },
+    {
+      "from": "v2-hotel-front-05",
+      "to": "v2-hotel-front-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "投诉与突发事件处理质量影响宾客满意度、复购与收益，需与收益管理协同。"
+    },
+    {
+      "from": "v2-hotel-front-05",
+      "to": "v2-tour-guide-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "游客投诉与酒店前厅投诉处理都遵循倾听、核实、依规处理与回访的原则。"
+    },
+    {
+      "from": "v2-hotel-front-05",
+      "to": "voc-business-complaint",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "酒店前厅投诉与突发事件处理与客户投诉处理原则相通。"
+    },
+    {
+      "from": "v2-hotel-front-05",
+      "to": "voc-tourism-lost-guest",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "住店宾客失联或走失涉及酒店前厅突发事件处理与部门协作。"
+    },
+    {
+      "from": "v2-hotel-house-02",
+      "to": "voc-tourism-housekeeping",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "客房清洁整理是客房清扫流程与标准章节的直接实务基础。"
+    },
+    {
+      "from": "v2-hotel-house-03",
+      "to": "v2-hotel-house-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "布草管理与清洁用品管理同公共区域清洁保养在清洁物料、工具和耗材管理上相互配合。"
+    },
+    {
+      "from": "v2-hotel-house-03",
+      "to": "voc-tourism-housekeeping",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "铺床与布草管理是客房清洁整理的重要组成部分。"
+    },
+    {
+      "from": "v2-hotel-house-05",
+      "to": "v2-tour-guide-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游事故应急与客房消防/突发事件处置在预案、报警、疏散和救助上相通。"
+    },
+    {
+      "from": "v2-hotel-house-05",
+      "to": "v2-tour-policy-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游安全法规与酒店客房消防、应急疏散要求相互衔接。"
+    },
+    {
+      "from": "v2-hotel-house-06",
+      "to": "voc-tourism-housekeeping",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客房清洁整理后的检查与客用品补充服务于客房服务与个性化需求。"
+    },
+    {
+      "from": "v2-log-basic-04",
+      "to": "v2-log-basic-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流成本与绩效、标准化与绿色物流都关注物流系统优化与可持续发展。"
+    },
+    {
+      "from": "v2-log-basic-04",
+      "to": "v2-log-basic-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物流成本核算与绩效分析依赖物流信息系统提供的数据，信息化提升成本可视化。"
+    },
+    {
+      "from": "v2-log-basic-04",
+      "to": "voc-business-costing",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "成本核算方法可用于物流成本归集与绩效分析，二者在成本口径上衔接。"
+    },
+    {
+      "from": "v2-mech-base-01",
+      "to": "v2-mech-base-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "连杆/凸轮机构与带/链传动同属常用机构与传动，均用于传递运动和动力。"
+    },
+    {
+      "from": "v2-mech-drawing-01",
+      "to": "v2-mech-drawing-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "图幅、比例、线型、字体等制图基本规范贯穿零件图绘制与识读全过程。"
+    },
+    {
+      "from": "v2-mech-drawing-02",
+      "to": "voc-mechanical-three-view",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "三视图识读与三视图/组合体章节在投影规律、视图对应关系上直接衔接。"
+    },
+    {
+      "from": "v2-mech-drawing-04",
+      "to": "voc-mechanical-turning",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "车削加工需读懂零件图的尺寸、公差与表面要求，与零件图章节衔接。"
+    },
+    {
+      "from": "v2-mech-drawing-05",
+      "to": "voc-mechanical-tolerance",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "公差配合与检测和公差配合与表面粗糙度章节在尺寸公差、配合与检测上直接衔接。"
+    },
+    {
+      "from": "v2-mech-sensor-01",
+      "to": "voc-electrical-sensors",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "传感器应用基础与传感器基础/信号转换在敏感元件、输出信号与选型上相衔接。"
+    },
+    {
+      "from": "v2-mech-sensor-02",
+      "to": "v2-mech-sensor-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "光电/视觉检测常用于位置、位移的非接触测量，与位移/接近检测互为补充。"
+    },
+    {
+      "from": "v2-mkt-basic-03",
+      "to": "v2-mkt-consumer-01",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "消费者市场与购买行为是消费者行为决策过程理论在市场分析中的对应内容。"
+    },
+    {
+      "from": "v2-mkt-basic-04",
+      "to": "v2-mkt-consumer-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消费者调研与洞察为市场细分、目标市场选择与定位提供依据。"
+    },
+    {
+      "from": "v2-mkt-basic-04",
+      "to": "v2-mkt-sales-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "客户开发与需求挖掘需要围绕目标市场与定位选择客户。"
+    },
+    {
+      "from": "v2-mkt-basic-04",
+      "to": "voc-business-marketing-mix",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "营销组合需围绕目标市场与定位进行配置，二者相互衔接。"
+    },
+    {
+      "from": "v2-mkt-basic-06",
+      "to": "v2-mkt-sales-05",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "报价、让步与合同条款是价格策略与渠道/促销组合在销售环节的落地。"
+    },
+    {
+      "from": "v2-mkt-basic-06",
+      "to": "voc-business-marketing-mix",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "营销组合（4P）是价格、渠道与促销策略章节的直接基础。"
+    },
+    {
+      "from": "v2-mkt-sales-03",
+      "to": "v2-mkt-sales-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "产品价值呈现与异议处理直接影响报价说服力与让步空间。"
+    },
+    {
+      "from": "v2-mkt-sales-05",
+      "to": "v2-tour-policy-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "报价、让步与合同条款需与旅游合同中的权利义务、违约责任衔接。"
+    },
+    {
+      "from": "v2-mkt-sales-06",
+      "to": "voc-business-complaint",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "投诉处理与客户关系维护、服务复盘直接相关。"
+    },
+    {
+      "from": "v2-net-basic-03",
+      "to": "voc-it-wireless-network",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无线局域网与以太网同属局域网技术，需理解帧、信道与接入方式的差异。"
+    },
+    {
+      "from": "v2-net-sec-02",
+      "to": "v2-net-sec-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无线接入与终端准入涉及认证、授权等访问控制思路，与防火墙策略相互补充。"
+    },
+    {
+      "from": "v2-net-sec-05",
+      "to": "v2-net-sec-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无线与终端失陷事件是安全运维与应急响应的主要来源，终端排查和日志分析需配合。"
+    },
+    {
+      "from": "v2-net-sec-05",
+      "to": "voc-it-wireless-network",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "无线网络配置中的加密、认证、SSID 与接入点管理直接关联无线与终端安全。"
+    },
+    {
+      "from": "v2-nurse-basic-02",
+      "to": "voc-health-vitals",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "生命体征测量是生命体征与健康评估章节的直接基础内容。"
+    },
+    {
+      "from": "v2-nurse-basic-03",
+      "to": "voc-health-hand-hygiene",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "七步洗手法是无菌技术、消毒隔离与感染控制的基本操作。"
+    },
+    {
+      "from": "v2-nurse-basic-05",
+      "to": "voc-health-fall-prevention",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "防跌倒与卧位、搬运、压力性损伤预防同属基础护理安全管理。"
+    },
+    {
+      "from": "v2-nurse-internal-01",
+      "to": "v2-nurse-internal-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "呼吸与循环系统疾病相互影响（如肺心病、心衰），病情观察与护理重点密切相关。"
+    },
+    {
+      "from": "v2-nurse-internal-02",
+      "to": "v2-nurse-internal-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "循环与消化系统疾病在循环容量、饮食与用药护理上相互影响。"
+    },
+    {
+      "from": "v2-nurse-internal-02",
+      "to": "v2-nurse-surgical-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内科循环系统急症（心衰、心梗等）与外科急危重症护理在急救流程上相互衔接。"
+    },
+    {
+      "from": "v2-nurse-internal-02",
+      "to": "voc-health-vitals",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "循环系统疾病护理依赖血压、心率、心律等生命体征监测。"
+    },
+    {
+      "from": "v2-nurse-internal-03",
+      "to": "v2-nurse-internal-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消化与内分泌疾病在饮食、营养和血糖管理方面存在交叉护理。"
+    },
+    {
+      "from": "v2-nurse-internal-03",
+      "to": "v2-nurse-surgical-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "消化系统疾病的内科治疗与普外科手术护理相互衔接（如消化道出血、急腹症）。"
+    },
+    {
+      "from": "v2-nurse-internal-04",
+      "to": "v2-nurse-internal-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内分泌与泌尿/神经系统疾病在液体平衡、排泄和并发症观察上相互联系。"
+    },
+    {
+      "from": "v2-nurse-internal-05",
+      "to": "v2-nurse-internal-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "泌尿/神经与血液系统疾病均可出现贫血、感染或出血风险，护理观察有交叉。"
+    },
+    {
+      "from": "v2-nurse-internal-05",
+      "to": "v2-nurse-surgical-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "泌尿系统疾病的内科护理与泌尿外科围手术期护理相互衔接。"
+    },
+    {
+      "from": "v2-nurse-surgical-06",
+      "to": "voc-health-cpr",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "心肺复苏是急危重症与急救护理中对心搏骤停患者实施现场急救的核心技能。"
+    },
+    {
+      "from": "v2-soft-db-02",
+      "to": "v2-soft-web-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "前端表单与交互常通过接口查询或提交数据，SQL 查询结果与页面交互需衔接。"
+    },
+    {
+      "from": "v2-soft-db-02",
+      "to": "voc-it-database-query",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据库查询与 SQL 查询、条件筛选直接对应。"
+    },
+    {
+      "from": "v2-soft-db-03",
+      "to": "v2-soft-db-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分组聚合常与连接后的多表数据配合，子查询也可为聚合和筛选提供数据来源。"
+    },
+    {
+      "from": "v2-soft-db-03",
+      "to": "v2-soft-db-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分组聚合与报表类查询是视图和索引优化的常见对象，二者在查询性能上相互关联。"
+    },
+    {
+      "from": "v2-soft-db-05",
+      "to": "v2-soft-web-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "表单提交对应数据新增或修改，前端交互与数据库事务/写入需保持一致。"
+    },
+    {
+      "from": "v2-soft-prog-03",
+      "to": "v2-soft-web-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Python 的分支、循环与 JavaScript 的控制流语法在程序结构上相通，可对照迁移。"
+    },
+    {
+      "from": "v2-soft-prog-03",
+      "to": "voc-it-program-flow",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "程序流程图中的顺序、分支、循环与顺序、分支与循环结构章节直接对应。"
+    },
+    {
+      "from": "v2-soft-prog-04",
+      "to": "v2-soft-prog-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "函数常以列表、字符串等序列作为参数或返回值，序列操作与函数封装在程序设计中配合使用。"
+    },
+    {
+      "from": "v2-soft-prog-04",
+      "to": "v2-soft-web-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Python 列表/字符串与 JavaScript 数组/字符串在索引、遍历等操作上概念相近。"
+    },
+    {
+      "from": "v2-soft-web-02",
+      "to": "v2-soft-web-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "CSS 选择器与 JavaScript 选择 DOM 节点思路相通，样式与交互常需配合修改。"
+    },
+    {
+      "from": "v2-soft-web-03",
+      "to": "v2-soft-web-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "响应式布局问题常通过浏览器设备模拟、审查元素与调试工具定位。"
+    },
+    {
+      "from": "v2-soft-web-05",
+      "to": "v2-soft-web-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "浏览器调试与前端工程基础主要用于排查 JavaScript、DOM 与事件交互问题，与事件/表单章节配合使用。"
+    },
+    {
+      "from": "v2-tour-culture-02",
+      "to": "v2-tour-guide-03",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "中国历史文化知识是导游讲解历史景点、区分传说与史实的内容基础。"
+    },
+    {
+      "from": "v2-tour-culture-03",
+      "to": "v2-tour-culture-04",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "民族民俗与宗教文化在节庆、礼仪和禁忌上相互交织，适合关联讲解。"
+    },
+    {
+      "from": "v2-tour-culture-05",
+      "to": "v2-tour-culture-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "古建筑园林与饮食茶文化同属旅游文化资源，常用于目的地体验设计。"
+    },
+    {
+      "from": "v2-tour-culture-05",
+      "to": "v2-tour-guide-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "建筑与园林文化知识用于古建、园林类景点的现场讲解。"
+    },
+    {
+      "from": "v2-tour-culture-05",
+      "to": "voc-tourism-guiding",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "景点讲解常涉及古建筑与园林文化知识，需结合文化背景解说。"
+    },
+    {
+      "from": "v2-tour-culture-06",
+      "to": "v2-tour-guide-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "饮食、茶文化与非遗知识用于美食体验和非遗类景点的讲解。"
+    },
+    {
+      "from": "v2-tour-guide-01",
+      "to": "v2-tour-policy-02",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅行社与导游管理法规规定导游资质、执业与服务规范，与导游服务职责直接相关。"
+    },
+    {
+      "from": "v2-tour-guide-03",
+      "to": "voc-tourism-guiding",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "导游景点讲解与导游讲解技巧章节直接对应。"
+    },
+    {
+      "from": "v2-tour-guide-05",
+      "to": "voc-tourism-lost-guest",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "游客走失常与个别要求、集合延误等接待问题相关，需结合投诉与个别要求处理。"
+    },
+    {
+      "from": "v2-tour-guide-06",
+      "to": "voc-tourism-lost-guest",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "游客走失处理是旅游事故与应急处置的典型场景。"
+    },
+    {
+      "from": "v2-tour-policy-03",
+      "to": "v2-tour-policy-05",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "旅游合同中的安全提示、文明旅游条款体现资源保护与文明旅游要求。"
+    },
+    {
+      "from": "ext-elec-soldering",
+      "to": "ext-mech-welding",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电子焊接（钎焊）与机械焊接在加热温度、连接方式与适用材料上不同，适合对比辨析。"
+    },
+    {
+      "from": "v2-acct-finance-02",
+      "to": "v2-acct-finance-03",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "存货与固定资产/无形资产在确认、计价、摊销折旧和减值处理上不同，适合对比辨析。"
+    },
+    {
+      "from": "v2-acct-finance-04",
+      "to": "v2-acct-finance-05",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "负债与所有者权益在清偿义务、剩余索取权和核算规则上不同，适合对比辨析。"
+    },
+    {
+      "from": "v2-career-logic-04",
+      "to": "v2-career-logic-05",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "必然性推理与可能性推理在前提对结论的支持方式、推理规则和结论确定性上不同，适合对比辨析。"
+    },
+    {
+      "from": "v2-elec-circuit-05",
+      "to": "v2-elec-circuit-06",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "模拟放大与数字逻辑在信号形态、器件工作区和分析方法上不同，适合对比辨析。"
+    },
+    {
+      "from": "v2-elec-motor-06",
+      "to": "v2-mech-base-06",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "变频/伺服电驱动与液压/气压传动是不同执行与传动方案，在调速、布局和过载特性上可对比选用。"
+    },
+    {
+      "from": "v2-hotel-food-02",
+      "to": "v2-hotel-food-03",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中餐与西餐在摆台、上菜顺序、餐具和酒水服务方式上不同，适合对比辨析。"
+    },
+    {
+      "from": "v2-mech-base-02",
+      "to": "v2-mech-base-03",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "带/链传动与齿轮传动在传动比、承载能力、平稳性和过载保护特点上不同，适合对比选用。"
+    },
+    {
+      "from": "v2-mech-base-02",
+      "to": "v2-mech-base-06",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "带/链等机械传动与液压/气压传动在传动介质、布局和过载特性上差异明显，适合对比选用。"
+    },
+    {
+      "from": "v2-career-quant-04",
+      "to": "v2-data-viz-03",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "统计表与数据材料阅读方法用于描述性统计与对比分析中的取数、核对与运算。"
+    },
+    {
+      "from": "v2-career-quant-05",
+      "to": "v2-data-viz-01",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "增长率、比重与平均数计算方法用于建立数据分析指标体系及同比、环比口径。"
+    },
+    {
+      "from": "v2-career-quant-05",
+      "to": "v2-ecom-ops-05",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "增长率、比重、平均数等资料分析指标用于网店运营复盘中的销售、转化与客单价分析。"
+    },
+    {
+      "from": "v2-digi-design-03",
+      "to": "v2-ecom-ops-02",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "版式设计、视觉层级方法用于商品详情页的信息组织与卖点呈现。"
+    },
+    {
+      "from": "v2-digi-image-04",
+      "to": "v2-ecom-ops-02",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "海报与电商图设计方法直接用于商品主图、详情页和活动图的制作。"
+    },
+    {
+      "from": "v2-digi-video-01",
+      "to": "v2-ecom-marketing-03",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "短视频创意与脚本方法用于商品短视频营销的选题、分镜与卖点设计。"
+    },
+    {
+      "from": "v2-elec-circuit-04",
+      "to": "v2-auto-elec-01",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "二极管整流原理用于汽车交流发电机的整流与电源系统，是器件知识在汽车电气中的应用。"
+    },
+    {
+      "from": "v2-elec-circuit-05",
+      "to": "v2-mech-sensor-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "集成运放与放大电路用于传感器微弱信号的放大、滤波和电平调理。"
+    },
+    {
+      "from": "v2-elec-plc-05",
+      "to": "v2-elec-motor-06",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PLC 模拟量处理与 PID 控制方法用于变频器/伺服系统的速度给定与闭环调节。"
+    },
+    {
+      "from": "voc-electrical-multimeter",
+      "to": "v2-elec-motor-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "万用表测量电压、电流、通断是电气控制线路故障排查的基本检测技能。"
+    },
+    {
+      "from": "voc-health-cpr",
+      "to": "ext-tourism-safety",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "心肺复苏是旅游安全与应急处置中对心搏骤停游客实施现场急救的重要方法。"
+    },
+    {
+      "from": "voc-health-cpr",
+      "to": "v2-hotel-house-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "心肺复苏用于客房安全与消防等突发情形下对心跳呼吸骤停人员的急救。"
+    },
+    {
+      "from": "voc-health-cpr",
+      "to": "v2-tour-guide-06",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "心肺复苏用于旅游事故与应急处置中对心搏骤停游客的现场急救。"
+    },
+    {
+      "from": "voc-health-hand-hygiene",
+      "to": "v2-hotel-food-06",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "七步洗手法是餐饮服务人员落实手部卫生、预防食源性污染的基本方法。"
+    }
+  ]
+}

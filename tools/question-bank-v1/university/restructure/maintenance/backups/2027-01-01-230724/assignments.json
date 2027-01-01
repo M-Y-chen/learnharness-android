@@ -1,0 +1,1175 @@
+{
+  "version": "university-restructure-plan-1.0",
+  "status": "proposal",
+  "generatedAt": "2027-01-01",
+  "stageId": "university",
+  "title": "大学课程工作区重构方案分派表",
+  "note": "本文件只用于方案起草；不是正式 taxonomy。工作区未来以课程为单位，名称不带“考研”。",
+  "directions": [
+    {
+      "id": "math",
+      "title": "数学",
+      "category": "公共课",
+      "examCodes": [
+        "301",
+        "302",
+        "303"
+      ],
+      "examPapers": [
+        "数学一",
+        "数学二",
+        "数学三"
+      ],
+      "positioning": "面向数学一、数学二、数学三，按高等数学、线性代数、概率论与数理统计三门课程组织；覆盖极限、微分、积分、微分方程、级数、线性代数与概率统计的核心考点。",
+      "courses": [
+        {
+          "id": "math-calculus",
+          "title": "高等数学",
+          "examCodes": [
+            "301",
+            "302",
+            "303"
+          ]
+        },
+        {
+          "id": "math-linear-algebra",
+          "title": "线性代数",
+          "examCodes": [
+            "301",
+            "302",
+            "303"
+          ]
+        },
+        {
+          "id": "math-probability-statistics",
+          "title": "概率论与数理统计",
+          "examCodes": [
+            "301",
+            "303"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": "英语",
+      "category": "公共课",
+      "examCodes": [
+        "201",
+        "204"
+      ],
+      "examPapers": [
+        "英语一",
+        "英语二"
+      ],
+      "positioning": "面向英语一、英语二，按词汇与语法、阅读、翻译、写作等能力模块组织；材料原创，解析与评分要点使用中文。",
+      "courses": [
+        {
+          "id": "english",
+          "title": "英语",
+          "examCodes": [
+            "201",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "title": "思想政治理论",
+      "category": "公共课",
+      "examCodes": [
+        "101"
+      ],
+      "examPapers": [
+        "思想政治理论（101）"
+      ],
+      "positioning": "面向思想政治理论（101），按马克思主义基本原理、毛泽东思想和中国特色社会主义理论体系、习近平新时代中国特色社会主义思想、中国近现代史纲要、思想道德与法治、当代世界经济与政治组织；以稳定基本理论与历史判断为主，不押时政。",
+      "courses": [
+        {
+          "id": "politics-marxism",
+          "title": "马克思主义基本原理",
+          "examCodes": [
+            "101"
+          ]
+        },
+        {
+          "id": "politics-mao-socialism",
+          "title": "毛泽东思想和中国特色社会主义理论体系概论",
+          "examCodes": [
+            "101"
+          ]
+        },
+        {
+          "id": "politics-xi-thought",
+          "title": "习近平新时代中国特色社会主义思想概论",
+          "examCodes": [
+            "101"
+          ]
+        },
+        {
+          "id": "politics-history",
+          "title": "中国近现代史纲要",
+          "examCodes": [
+            "101"
+          ]
+        },
+        {
+          "id": "politics-morality-law",
+          "title": "思想道德与法治",
+          "examCodes": [
+            "101"
+          ]
+        },
+        {
+          "id": "politics-contemporary-world",
+          "title": "当代世界经济与政治",
+          "examCodes": [
+            "101"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cs",
+      "title": "计算机科学",
+      "category": "专业课",
+      "examCodes": [
+        "408",
+        "部分院校自命题"
+      ],
+      "examPapers": [
+        "计算机学科专业基础（408）",
+        "部分院校自命题"
+      ],
+      "positioning": "面向计算机学科专业基础（408）与部分院校自命题，按数据结构、计算机组成原理、操作系统、计算机网络及机器学习基础组织。",
+      "courses": [
+        {
+          "id": "cs-data-structures",
+          "title": "数据结构",
+          "examCodes": [
+            "408"
+          ]
+        },
+        {
+          "id": "cs-computer-organization",
+          "title": "计算机组成原理",
+          "examCodes": [
+            "408"
+          ]
+        },
+        {
+          "id": "cs-operating-systems",
+          "title": "操作系统",
+          "examCodes": [
+            "408"
+          ]
+        },
+        {
+          "id": "cs-computer-networks",
+          "title": "计算机网络",
+          "examCodes": [
+            "408"
+          ]
+        },
+        {
+          "id": "cs-machine-learning",
+          "title": "机器学习",
+          "examCodes": [
+            "各校自命题（计算机/人工智能相关）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "title": "经济学",
+      "category": "专业课",
+      "examCodes": [
+        "各校自命题（常见 801/802/803 等）",
+        "396 经济类综合能力（部分专硕）"
+      ],
+      "examPapers": [
+        "经济学专业课（各校自命题）",
+        "396 经济类综合能力（部分专硕）"
+      ],
+      "positioning": "面向经济学学硕与部分经济类专硕，按微观经济学与宏观经济学组织；不针对单一院校自命题风格。",
+      "courses": [
+        {
+          "id": "econ-microeconomics",
+          "title": "微观经济学",
+          "examCodes": [
+            "各校自命题（经济学）",
+            "396 经济类综合能力（部分专硕）"
+          ]
+        },
+        {
+          "id": "econ-macroeconomics",
+          "title": "宏观经济学",
+          "examCodes": [
+            "各校自命题（经济学）",
+            "396 经济类综合能力（部分专硕）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "金融学",
+      "category": "专业课",
+      "examCodes": [
+        "431"
+      ],
+      "examPapers": [
+        "金融学综合（431）"
+      ],
+      "positioning": "面向金融硕士 431 及金融学相关专业课，按金融学、公司金融、投资学组织；各校自命题范围有差异，取共同核心。",
+      "courses": [
+        {
+          "id": "finance-principles",
+          "title": "金融学",
+          "examCodes": [
+            "431"
+          ]
+        },
+        {
+          "id": "finance-corporate",
+          "title": "公司金融",
+          "examCodes": [
+            "431"
+          ]
+        },
+        {
+          "id": "finance-investments",
+          "title": "投资学",
+          "examCodes": [
+            "431"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accounting",
+      "title": "会计与财务管理",
+      "category": "专业课",
+      "examCodes": [
+        "会计学/财务管理专业课（各校自命题）"
+      ],
+      "examPapers": [
+        "会计学/财务管理专业课（各校自命题）"
+      ],
+      "positioning": "面向会计学、财务管理与 MPAcc 相关专业课，按会计学、财务管理、管理会计组织；不含 199 管理类联考。",
+      "courses": [
+        {
+          "id": "accounting-principles",
+          "title": "会计学",
+          "examCodes": [
+            "会计学/财务管理专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "accounting-financial-management",
+          "title": "财务管理",
+          "examCodes": [
+            "会计学/财务管理专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "accounting-management",
+          "title": "管理会计",
+          "examCodes": [
+            "会计学/财务管理专业课（各校自命题）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "管理学",
+      "category": "专业课",
+      "examCodes": [
+        "管理学专业课（各校自命题）"
+      ],
+      "examPapers": [
+        "管理学专业课（各校自命题）"
+      ],
+      "positioning": "面向管理学学硕及相关专业课，按管理学原理与组织行为学组织；199 管理类联考另列路线。",
+      "courses": [
+        {
+          "id": "management-principles",
+          "title": "管理学原理",
+          "examCodes": [
+            "管理学专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "management-organizational-behavior",
+          "title": "组织行为学",
+          "examCodes": [
+            "管理学专业课（各校自命题）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psychology",
+      "title": "心理学",
+      "category": "专业课",
+      "examCodes": [
+        "312"
+      ],
+      "examPapers": [
+        "心理学专业基础（312）"
+      ],
+      "positioning": "面向心理学专业基础（312），按普通心理学、发展心理学、教育心理学、实验心理学、心理统计与测量组织。",
+      "courses": [
+        {
+          "id": "psychology-general",
+          "title": "普通心理学",
+          "examCodes": [
+            "312"
+          ]
+        },
+        {
+          "id": "psychology-development",
+          "title": "发展心理学",
+          "examCodes": [
+            "312"
+          ]
+        },
+        {
+          "id": "psychology-education",
+          "title": "教育心理学",
+          "examCodes": [
+            "312"
+          ]
+        },
+        {
+          "id": "psychology-experimental",
+          "title": "实验心理学",
+          "examCodes": [
+            "312"
+          ]
+        },
+        {
+          "id": "psychology-statistics-measurement",
+          "title": "心理统计与测量",
+          "examCodes": [
+            "312"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "教育学",
+      "category": "专业课",
+      "examCodes": [
+        "311"
+      ],
+      "examPapers": [
+        "教育学专业基础（311）"
+      ],
+      "positioning": "面向教育学专业基础（311），按教育学原理、中外教育史、教育心理学、教育研究方法组织。",
+      "courses": [
+        {
+          "id": "education-principles",
+          "title": "教育学原理",
+          "examCodes": [
+            "311"
+          ]
+        },
+        {
+          "id": "education-history",
+          "title": "中外教育史",
+          "examCodes": [
+            "311"
+          ]
+        },
+        {
+          "id": "education-psychology",
+          "title": "教育心理学",
+          "examCodes": [
+            "311"
+          ]
+        },
+        {
+          "id": "education-research-methods",
+          "title": "教育研究方法",
+          "examCodes": [
+            "311"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "法学",
+      "category": "专业课",
+      "examCodes": [
+        "398",
+        "498"
+      ],
+      "examPapers": [
+        "法律硕士专业基础（398）",
+        "法律硕士综合（498）"
+      ],
+      "positioning": "面向法律硕士联考 398/498，按刑法学、民法学、法理学、宪法学、中国法制史组织；以现行基本法律制度与稳定法理为主。",
+      "courses": [
+        {
+          "id": "law-criminal",
+          "title": "刑法学",
+          "examCodes": [
+            "398"
+          ]
+        },
+        {
+          "id": "law-civil",
+          "title": "民法学",
+          "examCodes": [
+            "398"
+          ]
+        },
+        {
+          "id": "law-jurisprudence",
+          "title": "法理学",
+          "examCodes": [
+            "498"
+          ]
+        },
+        {
+          "id": "law-constitution",
+          "title": "宪法学",
+          "examCodes": [
+            "498"
+          ]
+        },
+        {
+          "id": "law-legal-history",
+          "title": "中国法制史",
+          "examCodes": [
+            "498"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "title": "临床医学",
+      "category": "专业课",
+      "examCodes": [
+        "306"
+      ],
+      "examPapers": [
+        "临床医学综合能力（西医，306）"
+      ],
+      "positioning": "面向临床医学综合能力（西医，306），按生理学、生物化学、病理学、内科学、外科学、临床医学人文精神组织；不考具体药物剂量与器械操作细节。",
+      "courses": [
+        {
+          "id": "medicine-physiology",
+          "title": "生理学",
+          "examCodes": [
+            "306"
+          ]
+        },
+        {
+          "id": "medicine-biochemistry",
+          "title": "生物化学",
+          "examCodes": [
+            "306"
+          ]
+        },
+        {
+          "id": "medicine-pathology",
+          "title": "病理学",
+          "examCodes": [
+            "306"
+          ]
+        },
+        {
+          "id": "medicine-internal",
+          "title": "内科学",
+          "examCodes": [
+            "306"
+          ]
+        },
+        {
+          "id": "medicine-surgery",
+          "title": "外科学",
+          "examCodes": [
+            "306"
+          ]
+        },
+        {
+          "id": "medicine-humanities",
+          "title": "临床医学人文精神",
+          "examCodes": [
+            "306"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee",
+      "title": "电子信息",
+      "category": "专业课",
+      "examCodes": [
+        "0854 电子信息专业课（各校自命题）"
+      ],
+      "examPapers": [
+        "电子信息专业课（各校自命题）"
+      ],
+      "positioning": "面向电子信息相关专业课，按电路分析、信号与系统、模拟电子技术、数字电子技术、通信原理组织；具体科目因院校而异。",
+      "courses": [
+        {
+          "id": "ee-circuit-analysis",
+          "title": "电路分析",
+          "examCodes": [
+            "0854 电子信息专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "ee-signals-systems",
+          "title": "信号与系统",
+          "examCodes": [
+            "0854 电子信息专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "ee-analog-circuits",
+          "title": "模拟电子技术",
+          "examCodes": [
+            "0854 电子信息专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "ee-digital-circuits",
+          "title": "数字电子技术",
+          "examCodes": [
+            "0854 电子信息专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "ee-communication",
+          "title": "通信原理",
+          "examCodes": [
+            "0854 电子信息专业课（各校自命题）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mechanical",
+      "title": "机械工程",
+      "category": "专业课",
+      "examCodes": [
+        "机械工程专业课（各校自命题）"
+      ],
+      "examPapers": [
+        "机械工程专业课（各校自命题）"
+      ],
+      "positioning": "面向机械工程相关专业课，按理论力学、材料力学、机械原理、机械设计组织；题目给足力学条件。",
+      "courses": [
+        {
+          "id": "mechanical-theoretical-mechanics",
+          "title": "理论力学",
+          "examCodes": [
+            "机械工程专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "mechanical-materials-mechanics",
+          "title": "材料力学",
+          "examCodes": [
+            "机械工程专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "mechanical-theory-of-machines",
+          "title": "机械原理",
+          "examCodes": [
+            "机械工程专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "mechanical-machine-design",
+          "title": "机械设计",
+          "examCodes": [
+            "机械工程专业课（各校自命题）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "材料与化学",
+      "category": "专业课",
+      "examCodes": [
+        "材料与化工/材料科学与工程专业课（各校自命题）",
+        "化学专业课（各校自命题）"
+      ],
+      "examPapers": [
+        "材料与化工/材料科学与工程专业课（各校自命题）",
+        "化学专业课（各校自命题）"
+      ],
+      "positioning": "面向材料与化工、材料科学与工程及化学相关专业课，按材料科学基础、材料力学性能、物理化学、有机化学、无机化学、分析化学组织。",
+      "courses": [
+        {
+          "id": "materials-science",
+          "title": "材料科学基础",
+          "examCodes": [
+            "材料与化工/材料科学与工程专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "materials-mechanical-properties",
+          "title": "材料力学性能",
+          "examCodes": [
+            "材料与化工/材料科学与工程专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "materials-physical-chemistry",
+          "title": "物理化学",
+          "examCodes": [
+            "化学专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "materials-organic-chemistry",
+          "title": "有机化学",
+          "examCodes": [
+            "化学专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "materials-inorganic-chemistry",
+          "title": "无机化学",
+          "examCodes": [
+            "化学专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "materials-analytical-chemistry",
+          "title": "分析化学",
+          "examCodes": [
+            "化学专业课（各校自命题）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "title": "生物学",
+      "category": "专业课",
+      "examCodes": [
+        "生物学/生物与医药专业课（各校自命题）"
+      ],
+      "examPapers": [
+        "生物学/生物与医药专业课（各校自命题）"
+      ],
+      "positioning": "面向生物学、生物与医药相关专业课，按生物化学、细胞生物学、分子生物学、遗传学、生态学、进化生物学、免疫学组织。",
+      "courses": [
+        {
+          "id": "biology-biochemistry",
+          "title": "生物化学",
+          "examCodes": [
+            "生物学/生物与医药专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "biology-cell",
+          "title": "细胞生物学",
+          "examCodes": [
+            "生物学/生物与医药专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "biology-molecular",
+          "title": "分子生物学",
+          "examCodes": [
+            "生物学/生物与医药专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "biology-genetics",
+          "title": "遗传学",
+          "examCodes": [
+            "生物学/生物与医药专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "biology-ecology",
+          "title": "生态学",
+          "examCodes": [
+            "生物学/生物与医药专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "biology-evolution",
+          "title": "进化生物学",
+          "examCodes": [
+            "生物学/生物与医药专业课（各校自命题）"
+          ]
+        },
+        {
+          "id": "biology-immunology",
+          "title": "免疫学",
+          "examCodes": [
+            "生物学/生物与医药专业课（各校自命题）"
+          ]
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "A",
+      "label": "数学",
+      "ownerAgent": "kw-math",
+      "draftFile": "drafts/group-a-math.json",
+      "directionIds": [
+        "math"
+      ],
+      "courseIds": [
+        "math-calculus",
+        "math-linear-algebra",
+        "math-probability-statistics"
+      ],
+      "legacyPointCount": 19,
+      "legacyQuestionCount": 71,
+      "legacySubjectIds": [
+        "ky-math",
+        "ky-math-limits",
+        "uni-math"
+      ],
+      "legacyPointIds": [
+        "ky-math-limits-differential",
+        "ky-math-integral-ode-series",
+        "ky-math-multivariable",
+        "ky-math-linear-algebra",
+        "ky-math-probability-statistics",
+        "ky-math-limits-elementary",
+        "ky-math-limits-indeterminate",
+        "ky-math-limits-integral",
+        "ky-math-limits-sequence",
+        "ky-math-limits-continuity",
+        "ky-math-limits-existence",
+        "ky-math-limits-concept-properties",
+        "ky-math-limits-infinitesimal",
+        "ky-math-limits-closed-interval",
+        "math-bayes",
+        "uni-math-derivative-optimization",
+        "uni-math-hypothesis-testing",
+        "uni-math-limits-continuity",
+        "uni-math-matrix-transformation"
+      ],
+      "teachingNote": "重点：保留原有 9 个极限知识点为高等数学独立考点，不合并降级；高数按完整课程章节补全。"
+    },
+    {
+      "id": "B1",
+      "label": "计算机科学",
+      "ownerAgent": "kw-cs",
+      "draftFile": "drafts/group-b1-cs.json",
+      "directionIds": [
+        "cs"
+      ],
+      "courseIds": [
+        "cs-data-structures",
+        "cs-computer-organization",
+        "cs-operating-systems",
+        "cs-computer-networks",
+        "cs-machine-learning"
+      ],
+      "legacyPointCount": 10,
+      "legacyQuestionCount": 35,
+      "legacySubjectIds": [
+        "ky-cs",
+        "uni-cs"
+      ],
+      "legacyPointIds": [
+        "ky-cs-data-structures-linear",
+        "ky-cs-data-structures-graph-sort",
+        "ky-cs-computer-organization",
+        "ky-cs-operating-systems",
+        "ky-cs-computer-networks",
+        "tech-algorithm-complexity",
+        "uni-cs-computer-networks",
+        "uni-cs-data-structures",
+        "uni-cs-machine-learning",
+        "uni-cs-operating-systems"
+      ],
+      "teachingNote": "408 四门课分别设工作区；机器学习为 v1 原有内容，保留为独立课程。"
+    },
+    {
+      "id": "B2",
+      "label": "电子信息",
+      "ownerAgent": "kw-english",
+      "draftFile": "drafts/group-b2-ee.json",
+      "directionIds": [
+        "ee"
+      ],
+      "courseIds": [
+        "ee-circuit-analysis",
+        "ee-signals-systems",
+        "ee-analog-circuits",
+        "ee-digital-circuits",
+        "ee-communication"
+      ],
+      "legacyPointCount": 5,
+      "legacyQuestionCount": 19,
+      "legacySubjectIds": [
+        "ky-ee",
+        "uni-physics"
+      ],
+      "legacyPointIds": [
+        "ky-ee-signals-systems",
+        "ky-ee-digital-circuits",
+        "ky-ee-analog-circuits",
+        "ky-ee-communication",
+        "uni-physics-circuit-analysis"
+      ],
+      "teachingNote": "原 v1 电路分析题并入电路分析课程；其余按原电子信息四门核心课扩展。"
+    },
+    {
+      "id": "C1",
+      "label": "经济学、金融学",
+      "ownerAgent": "kw-economics",
+      "draftFile": "drafts/group-c1-economics-finance.json",
+      "directionIds": [
+        "economics",
+        "finance"
+      ],
+      "courseIds": [
+        "econ-microeconomics",
+        "econ-macroeconomics",
+        "finance-principles",
+        "finance-corporate",
+        "finance-investments"
+      ],
+      "legacyPointCount": 17,
+      "legacyQuestionCount": 60,
+      "legacySubjectIds": [
+        "ky-economics",
+        "ky-finance",
+        "uni-math",
+        "uni-economics"
+      ],
+      "legacyPointIds": [
+        "ky-economics-micro-demand-consumer",
+        "ky-economics-micro-production-market",
+        "ky-economics-micro-welfare-failure",
+        "ky-economics-macro-is-lm",
+        "ky-economics-macro-growth-open",
+        "ky-finance-money-banking",
+        "ky-finance-markets-institutions",
+        "ky-finance-corporate-investment",
+        "ky-finance-policy-global",
+        "math-compound-interest",
+        "economics-inflation",
+        "economics-marginal-utility",
+        "economics-opportunity-cost",
+        "economics-supply-demand",
+        "uni-economics-corporate-finance",
+        "uni-economics-game-theory",
+        "uni-economics-market-structure"
+      ],
+      "teachingNote": "原 v1 复利与指数增长归入公司金融/金融学（货币时间价值）；公司金融基础归入公司金融。"
+    },
+    {
+      "id": "C2",
+      "label": "会计与财务管理、管理学",
+      "ownerAgent": "plan-business",
+      "draftFile": "drafts/group-c2-accounting-management.json",
+      "directionIds": [
+        "accounting",
+        "management"
+      ],
+      "courseIds": [
+        "accounting-principles",
+        "accounting-financial-management",
+        "accounting-management",
+        "management-principles",
+        "management-organizational-behavior"
+      ],
+      "legacyPointCount": 9,
+      "legacyQuestionCount": 35,
+      "legacySubjectIds": [
+        "ky-accounting",
+        "ky-management",
+        "uni-economics"
+      ],
+      "legacyPointIds": [
+        "ky-accounting-principles-reporting",
+        "ky-accounting-assets-liabilities",
+        "ky-accounting-income-analysis",
+        "ky-accounting-finance-management",
+        "ky-management-intro-decision",
+        "ky-management-organization-behavior",
+        "ky-management-leadership-motivation",
+        "ky-management-control-strategy",
+        "uni-economics-accounting-bookkeeping"
+      ],
+      "teachingNote": "原 v1 会计基础归入会计学；原财务管理与管理会计基础内容拆分到两门课。"
+    },
+    {
+      "id": "D1",
+      "label": "心理学",
+      "ownerAgent": "kw-psychology",
+      "draftFile": "drafts/group-d1-psychology.json",
+      "directionIds": [
+        "psychology"
+      ],
+      "courseIds": [
+        "psychology-general",
+        "psychology-development",
+        "psychology-education",
+        "psychology-experimental",
+        "psychology-statistics-measurement"
+      ],
+      "legacyPointCount": 8,
+      "legacyQuestionCount": 28,
+      "legacySubjectIds": [
+        "ky-psychology",
+        "uni-psychology"
+      ],
+      "legacyPointIds": [
+        "ky-psychology-intro",
+        "ky-psychology-development-education",
+        "ky-psychology-experimental",
+        "ky-psychology-stat-measurement",
+        "uni-psychology-attention-perception",
+        "uni-psychology-cognitive-development",
+        "uni-psychology-research-methods",
+        "uni-psychology-social-influence"
+      ],
+      "teachingNote": "心理学 312 拆为五门课；v1 认知负荷归教育心理学（在 D2 组映射），其余心理学 v1 点在本组映射。"
+    },
+    {
+      "id": "D2",
+      "label": "教育学",
+      "ownerAgent": "plan-education",
+      "draftFile": "drafts/group-d2-education.json",
+      "directionIds": [
+        "education"
+      ],
+      "courseIds": [
+        "education-principles",
+        "education-history",
+        "education-psychology",
+        "education-research-methods"
+      ],
+      "legacyPointCount": 5,
+      "legacyQuestionCount": 19,
+      "legacySubjectIds": [
+        "ky-education",
+        "uni-psychology"
+      ],
+      "legacyPointIds": [
+        "ky-education-principles",
+        "ky-education-history",
+        "ky-education-psychology",
+        "ky-education-research-methods",
+        "learning-cognitive-load"
+      ],
+      "teachingNote": "教育学 311 拆为四门课；v1 learning-cognitive-load 归教育心理学。"
+    },
+    {
+      "id": "E1",
+      "label": "法学",
+      "ownerAgent": "kw-law",
+      "draftFile": "drafts/group-e1-law.json",
+      "directionIds": [
+        "law"
+      ],
+      "courseIds": [
+        "law-criminal",
+        "law-civil",
+        "law-jurisprudence",
+        "law-constitution",
+        "law-legal-history"
+      ],
+      "legacyPointCount": 4,
+      "legacyQuestionCount": 16,
+      "legacySubjectIds": [
+        "ky-law"
+      ],
+      "legacyPointIds": [
+        "ky-law-criminal",
+        "ky-law-civil",
+        "ky-law-jurisprudence-constitution",
+        "ky-law-legal-history"
+      ],
+      "teachingNote": "原‘法理学与宪法学’合并点需按题拆分到法理学、宪法学两门课。"
+    },
+    {
+      "id": "E2",
+      "label": "生物学",
+      "ownerAgent": "plan-biology",
+      "draftFile": "drafts/group-e2-biology.json",
+      "directionIds": [
+        "biology"
+      ],
+      "courseIds": [
+        "biology-biochemistry",
+        "biology-cell",
+        "biology-molecular",
+        "biology-genetics",
+        "biology-ecology",
+        "biology-evolution",
+        "biology-immunology"
+      ],
+      "legacyPointCount": 8,
+      "legacyQuestionCount": 28,
+      "legacySubjectIds": [
+        "ky-biology",
+        "uni-biology"
+      ],
+      "legacyPointIds": [
+        "ky-biology-biochemistry",
+        "ky-biology-cell-biology",
+        "ky-biology-molecular-genetics",
+        "ky-biology-ecology-evolution",
+        "uni-biology-cell-signaling",
+        "uni-biology-ecosystem-energy-flow",
+        "uni-biology-gene-expression",
+        "uni-biology-immune-response-vaccines"
+      ],
+      "teachingNote": "原‘分子生物学与遗传学’‘生态学与生物进化’需按题拆分；v1 免疫应答归入免疫学。"
+    },
+    {
+      "id": "F",
+      "label": "临床医学",
+      "ownerAgent": "kw-medicine",
+      "draftFile": "drafts/group-f-medicine.json",
+      "directionIds": [
+        "medicine"
+      ],
+      "courseIds": [
+        "medicine-physiology",
+        "medicine-biochemistry",
+        "medicine-pathology",
+        "medicine-internal",
+        "medicine-surgery",
+        "medicine-humanities"
+      ],
+      "legacyPointCount": 5,
+      "legacyQuestionCount": 20,
+      "legacySubjectIds": [
+        "ky-medicine"
+      ],
+      "legacyPointIds": [
+        "ky-medicine-physiology",
+        "ky-medicine-biochemistry",
+        "ky-medicine-pathology",
+        "ky-medicine-internal",
+        "ky-medicine-surgery-humanities"
+      ],
+      "teachingNote": "306 拆为六门课；原‘外科学（含骨科学）与临床医学人文精神’按题拆分到外科学、临床医学人文精神。"
+    },
+    {
+      "id": "G",
+      "label": "英语、机械工程",
+      "ownerAgent": "plan-english-mech",
+      "draftFile": "drafts/group-g-english-mechanical.json",
+      "directionIds": [
+        "english",
+        "mechanical"
+      ],
+      "courseIds": [
+        "english",
+        "mechanical-theoretical-mechanics",
+        "mechanical-materials-mechanics",
+        "mechanical-theory-of-machines",
+        "mechanical-machine-design"
+      ],
+      "legacyPointCount": 10,
+      "legacyQuestionCount": 38,
+      "legacySubjectIds": [
+        "ky-english",
+        "ky-mechanical",
+        "uni-physics"
+      ],
+      "legacyPointIds": [
+        "ky-english-vocabulary-grammar",
+        "ky-english-reading",
+        "ky-english-translation",
+        "ky-english-writing",
+        "ky-mechanical-theoretical-mechanics",
+        "ky-mechanical-materials-mechanics",
+        "ky-mechanical-theory-of-machines",
+        "ky-mechanical-machine-design",
+        "uni-physics-kinematics-dynamics",
+        "uni-physics-stress-strain"
+      ],
+      "teachingNote": "英语作为一门课程按能力模块分解；v1 运动学与动力学归理论力学，应力与应变归材料力学。"
+    },
+    {
+      "id": "H1",
+      "label": "思想政治理论",
+      "ownerAgent": "kw-politics",
+      "draftFile": "drafts/group-h1-politics.json",
+      "directionIds": [
+        "politics"
+      ],
+      "courseIds": [
+        "politics-marxism",
+        "politics-mao-socialism",
+        "politics-xi-thought",
+        "politics-history",
+        "politics-morality-law",
+        "politics-contemporary-world"
+      ],
+      "legacyPointCount": 4,
+      "legacyQuestionCount": 16,
+      "legacySubjectIds": [
+        "ky-politics"
+      ],
+      "legacyPointIds": [
+        "ky-politics-marxism",
+        "ky-politics-mao-socialism",
+        "ky-politics-history",
+        "ky-politics-morality-contemporary"
+      ],
+      "teachingNote": "101 拆为六门课；原毛中特点拆出习思想，原思修与当代点拆为思想道德与法治、当代世界经济与政治。"
+    },
+    {
+      "id": "H2",
+      "label": "材料与化学",
+      "ownerAgent": "plan-materials",
+      "draftFile": "drafts/group-h2-materials.json",
+      "directionIds": [
+        "materials"
+      ],
+      "courseIds": [
+        "materials-science",
+        "materials-mechanical-properties",
+        "materials-physical-chemistry",
+        "materials-organic-chemistry",
+        "materials-inorganic-chemistry",
+        "materials-analytical-chemistry"
+      ],
+      "legacyPointCount": 5,
+      "legacyQuestionCount": 19,
+      "legacySubjectIds": [
+        "ky-materials",
+        "uni-physics"
+      ],
+      "legacyPointIds": [
+        "ky-materials-materials-science",
+        "ky-materials-mechanical-properties",
+        "ky-materials-physical-chemistry",
+        "ky-materials-organic-inorganic",
+        "uni-physics-thermodynamics-entropy"
+      ],
+      "teachingNote": "原‘有机化学与无机/分析化学’拆为有机化学、无机化学、分析化学；v1 热力学与熵归物理化学。"
+    }
+  ],
+  "totals": {
+    "directions": 16,
+    "courses": 67,
+    "groups": 13,
+    "legacyPoints": 109,
+    "legacyQuestions": 404
+  }
+}

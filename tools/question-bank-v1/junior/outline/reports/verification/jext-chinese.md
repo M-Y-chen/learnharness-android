@@ -304,3 +304,50 @@
 经逐点核对及修订后复核，语文 12 个锚点、87 个细点全部 verified；CN-01、CN-02 均已关闭，无未关闭 issue；结构校验 0 error / 0 warning。
 
 结论：**通过（全部细点 verified，无未关闭 issue）**
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+- **验证者**：`verify-r1-chinese-morality`（独立验证子代理；未参与本轮候选起草、合并、范围同步与校验器编写）
+- **日期**：2027-01-01
+- **分类**：语文（`jext-chinese`）
+- **范围**：本轮新增 5 点：`jfine-chinese-narrative-reading-09`（叙述人称与视角的作用）、`jfine-chinese-writing-10`（简单议论文的写作）、`jfine-chinese-literary-culture-10`（名著专题探究与跨作品比较）、`jfine-chinese-expository-reading-08`（说明文开头与引用材料的作用）、`jfine-chinese-sentence-07`（概念并列不当、主客颠倒与前后矛盾）。scope 同步锚点 4 个：`jext-chinese-narrative-reading`、`jext-chinese-writing`、`jext-chinese-literary-culture`、`jext-chinese-expository-reading`；`jext-chinese-sentence` 新增细点、未改 scope。通读 5 个受影响 part 的全量既有细点与新增细点，并对照语文 12 个锚点的 `summary`/`scope`/`keyPoints`/`avoid`。
+- **方法与依据**：逐点独立核对概念、例证、方法边界与年级/领域/难度；以《义务教育语文课程标准（2022年版）》第四学段阅读与鉴赏第3、5、7条、表达与交流第6条为主要依据，结合统编版初中语文教材现行/2024修订版相关单元（九上《我的叔叔于勒》、九下《孔乙己》及名著导读《简·爱》：外国小说的阅读；九上写作“观点要明确”“议论要言之有据”“论证要合理”；八上《中国石拱桥》《梦回繁华》、八下《大自然的语言》等说明文；七至九名著导读/整本书阅读的专题探究与比较阅读）及中考常见考法；并留意2025年课标日常修订的公开信息，未发现冲突或过时提法。对照 `before/fine-points.json`、`before/taxonomy.json`、`before/outline-plan.json`、`before/extension-VALIDATION.md`、最新 handoff 与 `hash-before-expansion.json` 做全量只读比对；只读运行 `node outline/tools/validate-outline.mjs --only=jext-chinese,jext-morality` 与 `node outline/tools/audit-verification.mjs`。未发现事实错误、过时提法、绝对化/夸大、高中/竞赛内容下沉，亦无题目/选项/答案、外链、占位、隐私或价值导向问题。
+
+### 逐点结论
+
+| 新增细点 | 独立核对要点 | 结论 |
+|---|---|---|
+| `jfine-chinese-narrative-reading-09` 叙述人称与视角的作用 | 第一/二/三人称及全知/有限视角的表述准确；“我”作见证人/次要人物时的线索、衬托作用成立；有限视角“更真实、易设悬念”与“不能只答术语”的答题要求合理；九上《我的叔叔于勒》、九下《孔乙己》及名著导读《简·爱》：外国小说的阅读（第一人称限知、第三人称全知）与中考叙述视角专题可支撑，非高中内容下沉；八、九/现代文阅读/standard 适当；与 -01 至 -08 无实质重复。 | 通过 |
+| `jfine-chinese-writing-10` 简单议论文的写作 | 中心论点与分论点、事实/道理论据、论证结构、准确严密语言四要点准确；与2022课标“写简单的议论性文章，做到观点明确、有理有据”及九上写作单元对应；演讲稿、观点评论仅作考法举例，不抢 -07/-08 应用文与情境表达；九/写作/standard 适当；与议论文阅读锚点分属写作/阅读，无跨锚点抢内容。 | 通过 |
+| `jfine-chinese-literary-culture-10` 名著专题探究与跨作品比较 | 专题探究小切口、情节链/人物关系图/人物卡片/摘句、跨作品比较找可比点、专题小论文/读书报告/读书会发言等表述合理；祥子、保尔、讽刺艺术均在现行名著范围；2022课标“开展专题探究，建构阅读整本书的经验”直接支撑；跨作品比较与课标比较、分析思维及中考比较阅读一致；七、八、九/名著阅读/standard 适当；与 -03 至 -09 单书内容点分工清楚，与古诗词比较鉴赏不交叉。 | 通过 |
+| `jfine-chinese-expository-reading-08` 说明文开头与引用材料的作用 | 开头方式（开门见山、设问、引用、讲故事、描写现象）及引出对象/事理、引发兴趣、引出下文的作用归纳准确；引用诗句/传说/故事/史料/数据在内容、结构、表达效果三维分析成立；删段考量与说明文阅读要求一致；与议论文引用论证的区分恰当；统编八上《中国石拱桥》开头引神话/诗人比喻、《梦回繁华》引《东京梦华录》、八下《大自然的语言》开头描写引出物候学等可支撑；八、九/现代文阅读/standard 适当；与 -02 说明方法、-03 说明顺序分工清楚。 | 通过 |
+| `jfine-chinese-sentence-07` 概念并列不当、主客颠倒与前后矛盾 | 概念并列不当（种属/交叉）、主客颠倒、前后矛盾（“断定”与“大概”、“死难者”与“幸免”）三类界定与例证准确；判断与最小修改方法合理；与 -05 否定失当/两面对一面、-06 规范修改分工清楚；属初中常见“不合逻辑”病句，无方言、网络新造或争议语法；旧 scope“常见病句类型……等”及“逻辑”已覆盖；八、九/积累与运用/standard 适当。 | 通过 |
+
+### scope 同步复核
+
+- `jext-chinese-narrative-reading`：旧 scope 只列情节、人物、描写、环境、写法、词句、标题开头结尾、记叙顺序与详略、情感主旨，未列人称/视角；追加“考查辨析叙述人称与叙述视角，并分析其对情节、人物和主题表达的作用”。必要：2022课标第四学段阅读与鉴赏第3条“了解叙述……表达方式”、统编九下名著导读《简·爱》：外国小说的阅读（第一人称限知/第三人称全知）及中考叙述视角专题可追溯；最小：只补人称/视角及其对情节、人物、主题的作用，未扩到其他手法；新增点涉及的“情感”由旧 scope“体会作者情感”及“人物”涵盖，未形成范围缺口。通过。
+- `jext-chinese-writing`：旧 scope 只列审题立意、选材构思、结构、详略、开头结尾、过渡照应、描写抒情、修改润色、应用文与语言综合，未列议论性文章；追加“考查写简单的议论性文章，做到观点明确、有理有据”。必要：旧 scope 未明列；最小：一句、只覆盖新增点；可追溯：2022课标第四学段表达与交流第6条原句及九上写作单元。通过。
+- `jext-chinese-literary-culture`：旧 scope 只列文学常识、文化常识、名著内容/人物/情节/主题与情境辨析评价，未列专题探究/比较/整本书阅读经验；追加“考查开展名著专题探究与跨作品比较，建构整本书阅读经验”。必要：旧 scope 未明列；最小：只补专题探究、跨作品比较、整本书阅读经验，未新增书目或整块内容（12部书目由本轮前 CN-01 已定）；可追溯：2022课标第四学段阅读与鉴赏第7条“开展专题探究，建构阅读整本书的经验”；“跨作品比较”由课标比较、分析思维、统编名著专题探究与中考比较阅读支撑，属方法细化。通过。
+- `jext-chinese-expository-reading`：旧 scope 只列对象/特征、说明方法、说明顺序、语言、非连续性文本比较核对推断评价，未列开头/引用材料作用；追加“考查分析说明文开头、引用材料等的作用”。必要：旧 scope 未明列；最小：一句、只补开头/引用材料作用及删段考量；可追溯：2022课标第四学段阅读与鉴赏第5条说明性文章阅读要求，统编八上《中国石拱桥》《梦回繁华》、八下《大自然的语言》等课文/课后探究；未扩及科技原理或数据。通过。
+- `jext-chinese-sentence`：本轮未改 scope；旧 scope 以“常见病句类型：……等”开放列举并含“逻辑”能力指向，新增“概念并列不当、主客颠倒、前后矛盾”均属初中常见“不合逻辑”病句，直接落在原 scope 内；按最小变更原则无需同步，未越 avoid。通过。
+- 全量核对（按最新重建后的 taxonomy 与 handoff）：47 个 scope 同步锚点均满足 after scope = before scope 去掉句末“。”后追加“；”+追加句+“。”；47/47 与 handoff 一致；非 scope 元数据 0 变化；未涉及锚点未改；`extension/taxonomy/points/` 与 `extension/points/` 仅这 47 个锚点相应更新；`extension/taxonomy.json` 与点文件 scope 一致。语文 4 个锚点除 scope 外，`id/categoryId/title/level/recommended/aliases/summary/v1Links/keyPoints/avoid` 均与 `before/taxonomy.json` 完全一致；`jext-chinese-sentence` 未改；其余 7 个语文锚点未改。
+
+### 旧点/题库未改核对
+
+- 全量 1004 个旧细点与 `before/fine-points.json` 逐字段深比较：0 个缺失、0 个字段变化；旧点相对顺序保持；73 个新增 ID 与 handoff 一致、无重复；`outline/parts` 134 个锚点共 1077 点，旧点逐字段 0 偏差，新点均在末尾、ID 连续、每锚点 4–10 点；handoff 61 个新增锚点与 61 个变化 part 一致。
+- 语文 87 点全部保持原样，新增 5 点后 92 点（目标 92，允许 87–97）；5 个受影响锚点旧点 39 个 0 偏差，分别由 8/9/9/7/6 追加至 9/10/10/8/7；其余 7 个语文锚点 part 哈希未变。
+- 哈希基线（910 个文件）：`extension/bank` 150 个文件（134 个锚点题库，670 题）0 变化；`extension/reports/verification` 134 个旧验证记录 0 变化；v1 八个工作区 137 个、`reports/`/`tools/` 3 个、graph 3 个 0 变化；`extension/taxonomy-plan.json` 0 变化；`outline/parts` 仅 handoff 的 61 个锚点变化；`extension/reports/VALIDATION.md` 与 `before/extension-VALIDATION.md` 仅“生成时间”一行不同，仍为 PASS（0 error）、134/134、670 题。
+- 配额：`outline/outline-plan.json` 按 EXPANSION-GUIDE §5 由 1000/930–1030 调整为 1077/1047–1107，语文 target 92、允许 87–97；实际 92；`maxPerAnchor` 仍为 10；属配额扩增，不是本轮 scope 元数据越权。
+- 结构校验：`jext-chinese: 锚点 12/12，细考点 92（目标 92，允许 87–97），difficulty basic 26/standard 53/challenge 13`；`PASS（0 error / 0 warning）`。`outline.json` 为 15 分类/134 锚点/1077 点，与 `fine-points.json` 的 1077 个 ID 一致；`audit-verification.mjs` 15/15 通过。
+- 字段审计：5 个新增点均含 10 个必填字段；title 8–16 字且分类内不重复；summary 47–52 字；keyPoints 各 4 条（45–63 字）；examFocus 59–76 字；commonMistakes 各 3 条（25–41 字）；aliases 各 4 个（2–20 字）；grades 合法且按七→八→九排序；domain 均在允许列表；difficulty 均为 standard；无占位、外链、Markdown、题目/选项/答案、真实隐私、品牌或危险表述。
+
+### 问题与边界说明
+
+- 无阻塞问题。
+- 非阻塞说明 1：`jext-chinese-narrative-reading` 追加句以“情节、人物和主题表达”概括，新增点同时涉及“情感”；该维度由旧 scope“体会作者情感与文章主旨”及“人物”涵盖，未形成范围缺口，不构成越界。
+- 非阻塞说明 2：`jfine-chinese-literary-culture-10` 的“跨作品比较”在2022课标中未逐字出现，由“专题探究”“比较、分析”及统编名著专题探究/中考比较阅读支撑，属同一能力的方法细化；示例与现行 12 部名著范围一致，不构成知识错误或超纲。
+- 非阻塞说明 3：`jext-chinese-sentence` 未做 scope 同步的理由见上（旧 scope 开放列举与“逻辑”指向已覆盖）；三类均属初中常见病句，非超纲或教辅偏题。
+
+本记录为增量复核，前文初验与修订记录保持原样；验证者只追加本记录，未修改 parts、题库、taxonomy、其他分类或生成物。
+
+结论：通过（语文 5 个新增细点、4 个 scope 同步锚点全部独立复核通过；旧点、题库与冻结层未改，无未关闭问题）

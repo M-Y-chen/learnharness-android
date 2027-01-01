@@ -61,6 +61,8 @@ import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCatalog
+import com.mychen.learnharness.domain.seed.SeedPoint
+import com.mychen.learnharness.domain.seed.seedPointLearnCard
 import com.mychen.learnharness.ui.components.QuizOverrideDraft
 import com.mychen.learnharness.ui.components.QuizOverrideDraftSaver
 import com.mychen.learnharness.ui.components.errors
@@ -331,6 +333,23 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
         return true
     }
 
+    /**
+     * 2.0.0：没有旧发现卡的知识点从云图灰点开始学习。把题库详情即时拼成内存学习卡片（不写入发现卡库），
+     * 复用现有对话学习流程，并显式记录 会话 ↔ 知识点 映射，使该会话产生的要点/复习点亮对应知识点。
+     */
+    fun startLearningFromSeedPoint(point: SeedPoint): Boolean {
+        if (!configured) {
+            viewModel.notifyUser("请先配置模型服务：在「设置」填写 Base URL、模型名与 API Key 并保存")
+            currentTabName = MainTab.SETTINGS.name
+            return false
+        }
+        val card = seedPointLearnCard(point, seedCatalog?.cluster(point.clusterId))
+        val id = viewModel.startLearningFromCard(card, cardKind = "知识点") ?: return false
+        viewModel.linkSeedSession(id, point.id)
+        openSession(id, MainTab.DISCOVER)
+        return true
+    }
+
     fun startReview(
         itemId: String,
         overrides: com.mychen.learnharness.review.StudyOverrides?,
@@ -511,6 +530,7 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                     learningProfile = learningProfile,
                                     seedSessionLinks = seedSessionLinks,
                                     onLearnCard = { card -> startLearningFromCard(card) },
+                                    onLearnSeedPoint = { point -> startLearningFromSeedPoint(point) },
                                 )
 
                                 MainTab.CHAT -> LandingScreen(

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "university-16-directions",
+  "createdAt": "2027-01-01",
+  "schedule": {
+    "localTime": "22:00",
+    "timezone": "Asia/Shanghai",
+    "frequency": "daily",
+    "target": "university-16-directions"
+  },
+  "baseline": {
+    "date": "2027-01-01",
+    "snapshotDir": "maintenance/snapshots/baseline-2027-01-01",
+    "plan": {
+      "directions": 16,
+      "courses": 67,
+      "chapters": 466,
+      "points": 949,
+      "legacyPoints": 109,
+      "legacyQuestions": 404,
+      "pointsWithOldQuestions": 309,
+      "newPoints": 640
+    },
+    "graph": {
+      "nodes": 949,
+      "edges": 1530,
+      "byType": {
+        "prerequisite": 1074,
+        "related": 225,
+        "contrast": 68,
+        "appliesTo": 163
+      },
+      "crossCourse": 285,
+      "crossGroup": 65,
+      "components": 1,
+      "largestComponent": 949,
+      "strong": 805,
+      "medium": 725
+    }
+  },
+  "rotation": {
+    "mode": "directions-2-per-run",
+    "order": [
+      "math",
+      "english",
+      "politics",
+      "cs",
+      "economics",
+      "finance",
+      "accounting",
+      "management",
+      "psychology",
+      "education",
+      "law",
+      "medicine",
+      "ee",
+      "mechanical",
+      "materials",
+      "biology"
+    ],
+    "cursor": 0,
+    "perRun": 2,
+    "note": "每轮深审 cursor 起的 2 个方向；完成本轮报告后 cursor 前移 2（16 个方向 8 轮覆盖一遍）。未完成项必须写入 backlog，不得谎报完成。"
+  },
+  "runsCompleted": 0,
+  "lastRun": null,
+  "nextFocus": [
+    "math",
+    "english"
+  ],
+  "nextScheduledRun": "2027-01-02T22:00:00+08:00",
+  "backlog": []
+}

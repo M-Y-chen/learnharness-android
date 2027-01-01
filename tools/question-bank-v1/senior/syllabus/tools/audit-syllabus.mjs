@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * gks-1.0 知识库最终完整性审计（只读）。
- * 复核：官方来源哈希、9 科/65 模块/知识点、生成物一致性、验证报告、基准题映射与文档。
+ * 复核：官方来源哈希、9 门高考科目 + 拓展方向、模块/知识点、生成物一致性、验证报告、基准题映射与文档。
  * 用法：node syllabus/tools/audit-syllabus.mjs
  */
 import fs from "node:fs";
@@ -29,7 +29,9 @@ for (const c of gextPlan.categories) for (const p of c.points) gextById.set(p.id
 
 // ---------- 1. 来源文件 ----------
 const resources = manifest.resources || [];
-if (resources.length !== 10) fail(`manifest: 应保留 10 份 PDF，实际 ${resources.length}`);
+const requiredResourceIds = ["course-plan", "chinese", "math", "english", "politics", "history", "geography", "physics", "chemistry", "biology"];
+for (const id of requiredResourceIds) if (!resources.some((r) => r.id === id)) fail(`manifest: 缺少原始来源 ${id}`);
+if (resources.length < requiredResourceIds.length) fail(`manifest: 至少应保留原始 ${requiredResourceIds.length} 份 PDF，实际 ${resources.length}`);
 for (const r of resources) {
   const pdfPath = path.join(SYL, "sources", r.officialFile);
   const txtPath = path.join(SYL, "sources", r.extractedText);
@@ -47,13 +49,19 @@ if (!Array.isArray(manifest.referenceFramework) || manifest.referenceFramework.l
 
 // ---------- 2. 计划与数据 ----------
 if (plan.syllabusVersion !== "gks-1.0") fail("plan.syllabusVersion 应为 gks-1.0");
-if ((plan.subjects || []).length !== 9) fail("plan 应有 9 个学科");
+const allSubjects = plan.subjects || [];
+const isExt = (s) => s.layer === "extension";
+const gaokaoSubjects = allSubjects.filter((s) => !isExt(s));
+const extensionSubjects = allSubjects.filter((s) => isExt(s));
+if (gaokaoSubjects.length !== 9) fail(`plan 应有 9 门高考科目（layer 非 extension），实际 ${gaokaoSubjects.length}`);
+const badLayer = allSubjects.filter((s) => s.layer !== undefined && s.layer !== "gaokao" && s.layer !== "extension");
+if (badLayer.length) fail(`plan layer 仅允许省略、gaokao 或 extension（非法：${badLayer.map((s) => s.slug).join("、")}）`);
 let totalPoints = 0, totalModules = 0, totalRelated = 0;
 const allPointIds = new Map();
 const subjectData = [];
 const expectedModuleTotal = plan.subjects.reduce((s, x) => s + x.modules.length, 0);
 const gextGroupsAll = new Set();
-for (const s of plan.subjects || []) {
+for (const s of allSubjects) {
   const dir = path.join(SYL, "data", s.slug);
   if (!fs.existsSync(dir)) { fail(`缺少学科数据目录：data/${s.slug}/`); continue; }
   const mods = [];
@@ -76,7 +84,7 @@ for (const s of plan.subjects || []) {
     if (p.relatedGext?.length) subjRelated++;
     for (const g of p.relatedGext || []) {
       if (!gextById.has(g)) fail(`${p.id}: relatedGext 不存在 ${g}`);
-      else if (gextById.get(g).categoryId !== s.gextCategoryId) fail(`${p.id}: relatedGext 跨学科 ${g}`);
+      else if (!isExt(s) && gextById.get(g).categoryId !== s.gextCategoryId) fail(`${p.id}: relatedGext 跨学科 ${g}`);
       gextGroupsAll.add(g);
     }
   }
@@ -87,9 +95,11 @@ for (const s of plan.subjects || []) {
 }
 if (totalModules !== expectedModuleTotal) fail(`模块文件数 ${totalModules} ≠ 计划 ${expectedModuleTotal}`);
 if (totalPoints < plan.totalTargetPoints) fail(`知识点总数 ${totalPoints} < 目标 ${plan.totalTargetPoints}`);
-if (totalRelated / totalPoints < 0.8) warn(`基准题关联比例 ${(totalRelated / totalPoints * 100).toFixed(1)}% < 80%`);
+const gaokaoPoints = subjectData.filter((x) => !isExt(x.plan)).reduce((a, x) => a + x.count, 0);
+const gaokaoRelated = subjectData.filter((x) => !isExt(x.plan)).reduce((a, x) => a + x.related, 0);
+if (gaokaoPoints && gaokaoRelated / gaokaoPoints < 0.8) warn(`高考科目基准题关联比例 ${(gaokaoRelated / gaokaoPoints * 100).toFixed(1)}% < 80%`);
 for (const s of subjectData) {
-  if (s.related / s.count < 0.8) warn(`${s.plan.slug}: 基准题关联比例 ${(s.related / s.count * 100).toFixed(1)}% < 80%`);
+  if (!isExt(s.plan) && s.related / s.count < 0.8) warn(`${s.plan.slug}: 基准题关联比例 ${(s.related / s.count * 100).toFixed(1)}% < 80%`);
 }
 
 // ---------- 3. 生成物一致性 ----------
@@ -102,7 +112,7 @@ if (fs.existsSync(path.join(SYL, "knowledge.json"))) {
     if (knowledge.syllabusVersion !== "gks-1.0") fail("knowledge.json syllabusVersion 不符");
     if (knowledge.totals?.points !== totalPoints) fail(`knowledge.json points ${knowledge.totals?.points} ≠ 数据 ${totalPoints}`);
     if (knowledge.totals?.modules !== totalModules) fail(`knowledge.json modules ${knowledge.totals?.modules} ≠ 数据 ${totalModules}`);
-    if (!Array.isArray(knowledge.subjects) || knowledge.subjects.length !== 9) fail("knowledge.json 应有 9 个学科");
+    if (!Array.isArray(knowledge.subjects) || knowledge.subjects.length !== plan.subjects.length) fail(`knowledge.json 应有 ${plan.subjects.length} 个学科/方向`);
     const ids = new Set();
     for (const subj of knowledge.subjects || []) for (const m of subj.modules || []) for (const p of m.points || []) {
       if (ids.has(p.id)) fail(`knowledge.json 点 ID 重复 ${p.id}`);
@@ -143,7 +153,7 @@ for (const s of subjectData) {
 // ---------- 4. 独立验证报告 ----------
 const vdir = path.join(SYL, "reports", "verification");
 const vfiles = fs.existsSync(vdir) ? fs.readdirSync(vdir).filter((f) => f.endsWith(".md")) : [];
-if (vfiles.length !== 9) fail(`验证报告数 ${vfiles.length} ≠ 9`);
+if (vfiles.length !== plan.subjects.length) fail(`验证报告数 ${vfiles.length} ≠ 学科/方向数 ${plan.subjects.length}`);
 for (const s of subjectData) {
   const rp = path.join(vdir, `${s.plan.slug}.md`);
   if (!fs.existsSync(rp)) { fail(`缺少验证报告：reports/verification/${s.plan.slug}.md`); continue; }
@@ -166,9 +176,9 @@ for (const f of ["README.md", "AUTHORING-GUIDE.md", "sources/README.md", "report
 // ---------- 输出 ----------
 console.log("=== gks-1.0 知识库最终完整性审计 ===");
 console.log(`来源：${resources.length} 份官方 PDF（哈希核验）；${resources.filter((r) => fs.existsSync(path.join(SYL, "sources", r.extractedText))).length} 份抽取文本`);
-console.log(`数据：${plan.subjects.length} 科 / ${totalModules} 模块 / ${totalPoints} 个知识点（目标 ${plan.totalTargetPoints}）；关联 ${totalRelated}/${totalPoints} 点（${(totalRelated / totalPoints * 100).toFixed(1)}%），${gextGroupsAll.size} 个 gext 题组`);
+console.log(`数据：${plan.subjects.length} 个学科/方向（高考科目 ${gaokaoSubjects.length} + 拓展方向 ${extensionSubjects.length}）/ ${totalModules} 模块 / ${totalPoints} 个知识点（目标 ${plan.totalTargetPoints}）；关联 ${totalRelated}/${totalPoints} 点（${(totalRelated / totalPoints * 100).toFixed(1)}%），${gextGroupsAll.size} 个 gext 题组`);
 for (const s of subjectData) console.log(`- ${s.plan.title}：${s.count} 点 / ${s.mods.length} 模块；关联基准题组 ${s.related}/${s.count}；模块 ${s.mods.map((m) => m.points.length).join("/")}`);
-console.log(`生成物：knowledge.json、9 份学科手册、INDEX.md、COVERAGE.md、VALIDATION.md；验证报告 ${vfiles.length}/9`);
+console.log(`生成物：knowledge.json、${plan.subjects.length} 份学科/方向手册、INDEX.md、COVERAGE.md、VALIDATION.md；验证报告 ${vfiles.length}/${plan.subjects.length}`);
 if (warnings.length) { console.log(`\n警告（${warnings.length}）：`); for (const w of warnings) console.log("- " + w); }
 if (problems.length) { console.log(`\n发现 ${problems.length} 个问题：`); for (const p of problems) console.log("- " + p); process.exitCode = 1; }
 else console.log("\n最终完整性审计：全部通过（0 error）。");

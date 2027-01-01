@@ -195,3 +195,55 @@
 核对覆盖：6/6 个锚点、44/44 个细点；锚点覆盖与数量、MECE、`scope`/`keyPoints`/`avoid` 一致性、音乐/美术/书法/工艺/设计事实、作品与作者、开放创意多元平等、无图片/音频依赖、年级/领域/难度、表述与格式均已核对；结构校验 0 error / 0 warning；未发现实质问题。
 
 结论：**通过（全部细点 verified，无未关闭 issue）**
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+### 一、基本信息
+
+- **验证者**：`verify-r5-geography-art`（独立验证子代理）
+- **日期**：2027-01-01
+- **分类**：`jext-art`（艺术）
+- **复核范围**：本轮新增细点 5 个——`jfine-art-music-appreciation-09`、`jfine-art-music-appreciation-10`、`jfine-art-chinese-art-09`、`jfine-art-world-art-08`、`jfine-art-creativity-08`；受影响锚点 4 个——`jext-art-music-appreciation`、`jext-art-chinese-art`、`jext-art-world-art`、`jext-art-creativity`。本轮 scope 同步锚点 2 个：`jext-art-music-appreciation`、`jext-art-world-art`；`jext-art-chinese-art`、`jext-art-creativity` 无 scope 变化。复核后艺术合计 49 点（计划目标 49，允许 44–54）。
+- **独立性**：未参与本轮候选起草、合并、范围同步或校验器编写；本记录仅追加复核结论，未修改 parts、taxonomy、题库、计划、工具及其他生成物。
+
+### 二、方法与依据
+
+- 通读 4 个受影响 part 的既有细点与 5 个新增细点，逐项核对 10 个字段、事实与表述；通读同分类邻近锚点（`music-theory`、`visual-elements`）及相关旧点，核对边界与 MECE。
+- 依据 2022 年版义务教育艺术课标、2024 年教材公共内容及锚点 `summary`/`scope`/`keyPoints`/`avoid`；核对京剧四大名旦成员与梅兰芳代表剧目、聂耳与《义勇军进行曲》（田汉词/聂耳曲/《风云儿女》主题歌/进行曲/国歌）、《千里江山图》（王希孟/北宋/青绿山水）与《富春山居图》（黄公望/元代/水墨山水）、标志识别性与适用性、节奏创编与音响探索；检查无音频/图像依赖、开放创意无排名、多元平等。
+- 对照 `before/taxonomy.json`、`before/fine-points.json`、`before/outline-plan.json`、`before/extension-VALIDATION.md`、`hash-before-expansion.json` 作全量旧点/元数据/题库/冻结层核对；只读运行 `node outline/tools/validate-outline.mjs --only=jext-geography,jext-art` PASS，全量只读校验 PASS；未运行 build 或 `--write-report`。
+- 同步复核本轮 `jfine-geography-world-regions-09.examFocus` 修订及 `AUTHORING-GUIDE.md` 目标表、`SUMMARY.md` 范围说明、`BREADTH-AUDIT.md` 模板占位修复对艺术分类无连带影响；最新艺术 part/fine-points/outline/docs 一致。
+
+### 三、逐点结论（5/5 通过）
+
+- **通过** `jfine-art-music-appreciation-09` 梅兰芳与京剧四大名旦：四大名旦为梅兰芳、程砚秋、尚小云、荀慧生，均属旦行；梅兰芳代表剧目《贵妃醉酒》《霸王别姬》《穆桂英挂帅》及旦行青衣/花旦/武旦/老旦等细分准确；唱腔、念白、身段、人物塑造的欣赏要求文本自给，无需音频；与 07 京剧行当/伴奏/脸谱为“行当常识—名家与剧目”分工，非重复。
+- **通过** `jfine-art-music-appreciation-10` 聂耳与《义勇军进行曲》：聂耳“人民音乐家”及《义勇军进行曲》《毕业歌》《卖报歌》《金蛇狂舞》对应准确；《义勇军进行曲》田汉词、聂耳曲，原为电影《风云儿女》主题歌，进行曲体裁与国歌地位准确；《金蛇狂舞》为根据民间乐曲改编的民乐合奏；与 05《黄河大合唱》为不同作品/作者，非重复；无需音频。
+- **通过** `jfine-art-chinese-art-09` 《千里江山图》与《富春山居图》：王希孟（北宋）青绿山水长卷、石青石绿；黄公望（元代）水墨山水长卷、富春江；青绿设色与水墨/皴法比较、散点透视与“三远法”表述准确；与 01/02/03 的国画分类、笔墨、清明上河图，以及 `visual-elements-06` 的西方焦点透视为分工/对照；不依赖图片。
+- **通过** `jfine-art-world-art-08` 标志设计的识别性与适用性：标志定义、识别/记忆/复制、缩小与单色适用、场景与受众、图形/字体/色彩/版式统一、主题文化内涵及评价维度准确；强调具体修改建议与尊重多元创意，无商业品牌、无排名；与 `visual-elements-07` 海报视觉层次、`world-art-06/07` 通用设计角度/公共设施为设计类别分工，非实质重复。
+- **通过** `jfine-art-creativity-08` 节奏创编与音响探索：身体打击乐与纸盒/筷子等安全材料、拍号/速度/小节时值、音符与休止符、重复/变化/叠加/轮奏、图形谱记录等准确；以校园活动/朗诵配乐/给定拍号文字情境评价，不依赖音频或实物；允许多元表达、无排名，安全提示明确；与 `music-theory-03/04/06` 乐理及 `creativity-04` 通用创作方案为应用/分工，非重复。
+
+### 四、scope 同步复核
+
+- `jext-art-music-appreciation`：追加“了解梅兰芳等京剧表演艺术家及四大名旦的代表剧目，能结合唱腔、身段等特点欣赏京剧名家艺术。”——对应新增 09；仅名家、代表剧目与欣赏，最小；可追溯至 2022 艺术课标第四学段“听赏与评述”及 2024 苏少版/人教教材的京剧名家内容；10 聂耳与《义勇军进行曲》属原 scope“中国近现代作品”“作曲家、作品名称、常见体裁”范围，无需另列，追加句未扩成整块戏曲史。
+- `jext-art-world-art`：追加“能对标志等视觉传达设计方案作出有依据的评价。”——对应新增 08；与原 scope 的设计鉴赏角度、公共设施评价并列，是标志评价所需的最小范围；可追溯至 2022 艺术课标 8–9 年级“设计标识”及 2024 人美版标志/VI 内容；与 `visual-elements-07` 海报评价分工，未扩成整块设计史。
+- `jext-art-chinese-art`：无 scope 变化；旧 scope 已含中国画/山水/笔墨及“《清明上河图》等代表作品”，新增 09 落在其内，不追加合理。
+- `jext-art-creativity`：无 scope 变化；旧 scope 已明确包含“节奏创编”，新增 08 落在其内，不追加合理。
+- 元数据核对：最新 taxonomy 相对 before 共 47 个锚点仅 scope 变化、0 个其他字段变化；艺术 4 个受影响锚点中 2 个 scope 同步、2 个无 scope 变化，其余 2 个艺术锚点（`music-theory`、`visual-elements`）未改；追加句与 scope-updates/handoff 精确一致，未改 ID/标题/summary/keyPoints/avoid/aliases/v1Links。
+
+### 五、旧点、题库与结构核对
+
+- 旧 1004 个细点全字段深度比对 0 修改、0 删除、原相对顺序保持；艺术旧 44 点均未改，本轮新增 5 点均追加于锚点末尾，ID 连续（`-09`、`-10`、`-09`、`-08`、`-08`）；4 个受影响锚点均 ≤10 点（10、9、8、8），分类内标题无重复。
+- 艺术 49 点难度 basic 16 / standard 24 / challenge 9，年级七/八/九与领域 5/5 覆盖；均符合 plan。
+- 冻结层：`extension/bank/**` 哈希 0 变化，134 个点文件 × 5 = 670 题；`extension/taxonomy-plan.json`、`extension/reports/verification/**`、`graph/**`、v1 工作区均 0 变化；`extension/reports/VALIDATION.md` 与 before 仅生成时间不同，仍 PASS、134/134、670 题。
+- 生成物：`outline.json` 艺术 49 点、`outline/categories/jext-art.json` 49 点、`outline/docs/jext-art.md` 含全部新增点；134 个 part 与 `fine-points.json` 字段一一一致；最新 `outline/reports/VALIDATION.md` PASS（0 error / 0 warning）。
+
+### 六、表述观察（非阻塞，不构成问题）
+
+- `jfine-art-music-appreciation-09` 的 `grades` 标为八年级、九年级，其依据引用 2024 苏少版七年级上册“国粹流芳”；按 2022 艺术课标第四学段（8–9 年级）定位及本锚点既有京剧点（07 九年级）可解释，作为学习定位可接受，不作修订。
+- 该点 summary/scope 写“四大名旦的代表剧目”，卡片以梅兰芳代表剧目为例，四位名姓与旦行属性准确；属概述性表述，非事实错误；后续若扩充可补其他三位代表剧目。
+- `jext-art-world-art` 追加句“标志等视觉传达设计方案”为类别级框架，略宽于新增 08 的“标志”；新点聚焦识别/适用，海报视觉层次仍由 `visual-elements-07` 承担，未形成实质重复。
+
+### 七、问题
+
+- 复核中未发现艺术新增细点的知识错误、越界、实质重复、旧点改写、scope 越权或元数据变动等阻塞问题；复核中提出的地理 `examFocus` 边界表述及三项文档收尾问题已由负责人修订，本分类核对无连带影响；上述表述观察均为非阻塞，不要求修订。
+
+结论：通过（艺术新增 5 点、2 个 scope 同步锚点及旧点/题库未改核对通过，无未关闭 issue）

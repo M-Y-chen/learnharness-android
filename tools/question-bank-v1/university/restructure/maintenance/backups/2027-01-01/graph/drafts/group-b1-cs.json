@@ -1,0 +1,975 @@
+{
+  "groupId": "B1",
+  "label": "计算机科学",
+  "edges": [
+    {
+      "from": "cs-data-structures-01",
+      "to": "cs-data-structures-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据结构与抽象数据类型的基本概念是进行算法复杂度分析的前提。"
+    },
+    {
+      "from": "cs-data-structures-01",
+      "to": "cs-data-structures-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "线性表是最基本的逻辑结构，先理解逻辑结构与存储结构再学顺序存储。"
+    },
+    {
+      "from": "cs-data-structures-01",
+      "to": "cs-data-structures-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "树形结构属于基本逻辑结构，需先掌握数据结构的基本概念。"
+    },
+    {
+      "from": "cs-data-structures-01",
+      "to": "cs-data-structures-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "图是基本逻辑结构之一，学习图的存储与遍历前需理解逻辑结构与存储结构。"
+    },
+    {
+      "from": "cs-data-structures-03",
+      "to": "cs-data-structures-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "顺序栈和循环队列采用顺序存储，顺序表与下标运算基础是前提。"
+    },
+    {
+      "from": "cs-data-structures-04",
+      "to": "cs-data-structures-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "链栈、链队列的入栈出队操作依赖单链表的指针修改与遍历。"
+    },
+    {
+      "from": "cs-data-structures-03",
+      "to": "cs-data-structures-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "多维数组与特殊矩阵的地址计算建立在顺序存储和下标映射之上。"
+    },
+    {
+      "from": "cs-data-structures-03",
+      "to": "cs-data-structures-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "顺序、折半与分块查找通常在顺序表或数组上实现，顺序存储基础是前提。"
+    },
+    {
+      "from": "cs-data-structures-03",
+      "to": "cs-data-structures-17",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "散列表使用数组作为基本存储，开放定址与探测过程依赖下标寻址。"
+    },
+    {
+      "from": "cs-data-structures-07",
+      "to": "cs-data-structures-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二叉树的遍历与重建需先掌握树与二叉树的概念、性质和存储结构。"
+    },
+    {
+      "from": "cs-data-structures-07",
+      "to": "cs-data-structures-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "树、森林与二叉树的转换以及并查集的结构分析需先理解树与二叉树。"
+    },
+    {
+      "from": "cs-data-structures-07",
+      "to": "cs-data-structures-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "哈夫曼树是二叉树的典型应用，构造与编码需先掌握二叉树结构与性质。"
+    },
+    {
+      "from": "cs-data-structures-07",
+      "to": "cs-data-structures-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二叉排序树、AVL 树属于二叉树应用，需先掌握二叉树结构与查找性质。"
+    },
+    {
+      "from": "cs-data-structures-07",
+      "to": "cs-data-structures-19",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "堆是满足堆序的完全二叉树，建堆与调整需先掌握完全二叉树结构与顺序存储。"
+    },
+    {
+      "from": "cs-data-structures-08",
+      "to": "cs-data-structures-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二叉排序树的中序遍历得到有序序列，其查找、插入、删除过程依赖二叉树遍历。"
+    },
+    {
+      "from": "cs-data-structures-11",
+      "to": "cs-data-structures-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "最小生成树与最短路径算法需要先掌握图的存储结构以及遍历框架。"
+    },
+    {
+      "from": "cs-data-structures-11",
+      "to": "cs-data-structures-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "拓扑排序与关键路径以有向图的存储、邻接关系遍历和入度分析为基础。"
+    },
+    {
+      "from": "cs-data-structures-15",
+      "to": "cs-data-structures-16",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二叉排序树与 AVL 树的平衡查找思想是理解 B 树、B+ 树多路平衡查找的前置基础。"
+    },
+    {
+      "from": "cs-data-structures-18",
+      "to": "cs-data-structures-20",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "学习排序算法的综合比较需先掌握插入、交换等基本内部排序的过程与特点。"
+    },
+    {
+      "from": "cs-data-structures-19",
+      "to": "cs-data-structures-20",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "选择、堆、归并排序是排序算法稳定性、复杂度与适用场景比较的基础。"
+    },
+    {
+      "from": "cs-data-structures-02",
+      "to": "cs-data-structures-14",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "复杂度分析用于比较顺序、折半、分块查找的查找长度与时间复杂度。"
+    },
+    {
+      "from": "cs-data-structures-02",
+      "to": "cs-data-structures-20",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "时间、空间复杂度和增长阶比较是排序算法综合比较与选择的工具。"
+    },
+    {
+      "from": "cs-data-structures-05",
+      "to": "cs-data-structures-08",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "栈用于二叉树先序、中序、后序的非递归遍历和结点访问过程控制。"
+    },
+    {
+      "from": "cs-data-structures-05",
+      "to": "cs-data-structures-11",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "队列用于图的广度优先遍历及层次访问，栈用于深度优先遍历。"
+    },
+    {
+      "from": "cs-data-structures-09",
+      "to": "cs-data-structures-12",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "并查集用于 Kruskal 算法中判断边是否形成环以及合并连通分量。"
+    },
+    {
+      "from": "cs-data-structures-12",
+      "to": "cs-computer-networks-10",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "Dijkstra 等最短路径算法是理解链路状态路由与路由表计算的重要算法基础。"
+    },
+    {
+      "from": "cs-data-structures-16",
+      "to": "cs-operating-systems-12",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "B/B+ 树索引结构用于文件系统目录索引、文件索引与磁盘空间组织。"
+    },
+    {
+      "from": "cs-data-structures-05",
+      "to": "cs-operating-systems-05",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "栈与队列用于实现进程就绪队列、调度队列和中断/调用栈等操作系统数据结构。"
+    },
+    {
+      "from": "cs-data-structures-03",
+      "to": "cs-data-structures-04",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "顺序表与链表在随机存取、插入删除、存储开销上差异明显，适合对比辨析。"
+    },
+    {
+      "from": "cs-data-structures-14",
+      "to": "cs-data-structures-17",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "顺序/折半/分块查找与散列查找在结构、ASL 和适用场景上易混，适合对比。"
+    },
+    {
+      "from": "cs-data-structures-12",
+      "to": "cs-data-structures-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "最小生成树、最短路径与拓扑排序、关键路径同属图的应用算法，常放在一起复习。"
+    },
+    {
+      "from": "cs-data-structures-14",
+      "to": "cs-data-structures-15",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "静态查找与二叉排序树、AVL 等动态查找树同属查找体系，适合联合复习。"
+    },
+    {
+      "from": "cs-computer-organization-01",
+      "to": "cs-computer-organization-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "计算机系统层次结构与性能指标是理解数据表示和运算的基础。"
+    },
+    {
+      "from": "cs-computer-organization-01",
+      "to": "cs-computer-organization-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "CPI、时钟周期、加速比等性能指标是流水线性能分析的计算基础。"
+    },
+    {
+      "from": "cs-computer-organization-02",
+      "to": "cs-computer-organization-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "定点数编码与二进制运算基础是理解浮点数阶码、尾数和规格化表示的前提。"
+    },
+    {
+      "from": "cs-computer-organization-02",
+      "to": "cs-computer-organization-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "补码、移位和加减运算规则是运算器与 ALU 数据通路设计的基础。"
+    },
+    {
+      "from": "cs-computer-organization-03",
+      "to": "cs-computer-organization-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "浮点加减、乘除的对阶与规格化过程依托运算器的基本算术部件。"
+    },
+    {
+      "from": "cs-computer-organization-04",
+      "to": "cs-computer-organization-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "ALU 与运算器是 CPU 数据通路的核心执行部件，先理解运算器再学 CPU 数据流。"
+    },
+    {
+      "from": "cs-computer-organization-05",
+      "to": "cs-computer-organization-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "主存的存储组织与地址划分是理解 Cache 映射和地址字段的前提。"
+    },
+    {
+      "from": "cs-computer-organization-05",
+      "to": "cs-computer-organization-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "主存与辅存的层次关系是理解磁盘、SSD 等外存储器定位的基础。"
+    },
+    {
+      "from": "cs-computer-organization-06",
+      "to": "cs-computer-organization-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "先理解 Cache 的地址映射与访存流程，有助于掌握虚拟存储器与 TLB 的地址转换机制。"
+    },
+    {
+      "from": "cs-computer-organization-09",
+      "to": "cs-computer-organization-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "指令格式与寻址方式是理解 CISC/RISC 指令系统及机器级代码表示的基础。"
+    },
+    {
+      "from": "cs-computer-organization-09",
+      "to": "cs-computer-organization-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "指令格式、操作码和寻址方式决定 CPU 取指、译码与有效地址形成过程。"
+    },
+    {
+      "from": "cs-computer-organization-10",
+      "to": "cs-computer-organization-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "RISC/CISC 指令特征与机器级程序表示是分析 CPU 指令执行与数据通路的前提。"
+    },
+    {
+      "from": "cs-computer-organization-11",
+      "to": "cs-computer-organization-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "CPU 数据通路和寄存器组织确定后，才能分析控制器如何产生控制信号。"
+    },
+    {
+      "from": "cs-computer-organization-11",
+      "to": "cs-computer-organization-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "流水线是 CPU 数据通路的时序化组织，需先理解单条指令的数据流与阶段划分。"
+    },
+    {
+      "from": "cs-computer-organization-11",
+      "to": "cs-computer-organization-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "CPU、主存与 I/O 之间的信息传输通过总线完成，CPU 数据通路学习是理解总线事务的基础。"
+    },
+    {
+      "from": "cs-computer-organization-12",
+      "to": "cs-computer-organization-13",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "控制器产生的节拍与控制信号是分析流水线停顿、冲刷等控制过程的基础。"
+    },
+    {
+      "from": "cs-computer-organization-14",
+      "to": "cs-computer-organization-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "I/O 接口通过总线与 CPU、主存交换信息，总线基础是理解 I/O 接口的前提。"
+    },
+    {
+      "from": "cs-computer-organization-14",
+      "to": "cs-computer-organization-16",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中断响应、DMA 传送和总线仲裁都涉及总线控制权，需先掌握总线基本原理。"
+    },
+    {
+      "from": "cs-computer-organization-15",
+      "to": "cs-computer-organization-16",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "I/O 接口的数据、状态、控制寄存器是程序查询、中断和 DMA 方式的工作基础。"
+    },
+    {
+      "from": "cs-computer-organization-07",
+      "to": "cs-operating-systems-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "虚拟存储器、页表与 TLB 的硬件机制是操作系统分页、分段与地址转换的硬件基础。"
+    },
+    {
+      "from": "cs-computer-organization-16",
+      "to": "cs-operating-systems-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "程序查询、中断与 DMA 等硬件 I/O 控制方式是操作系统 I/O 管理与设备驱动的基础。"
+    },
+    {
+      "from": "cs-computer-organization-08",
+      "to": "cs-operating-systems-14",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "磁盘访问时间的组成（寻道、旋转延迟、传输时间）用于分析磁盘调度算法的性能。"
+    },
+    {
+      "from": "cs-computer-organization-06",
+      "to": "cs-operating-systems-10",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "Cache 替换与虚拟内存页面置换都利用局部性并使用替换策略，但作用层次和淘汰对象不同，适合对比辨析。"
+    },
+    {
+      "from": "ee-digital-circuits-02",
+      "to": "cs-computer-organization-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数字电路中的补码、反码与常用编码是计算机组成原理定点数表示与补码运算的直接基础。"
+    },
+    {
+      "from": "ee-digital-circuits-08",
+      "to": "cs-computer-organization-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "加法器、比较器与组合逻辑综合是 ALU 与运算器硬件实现的直接基础。"
+    },
+    {
+      "from": "cs-operating-systems-01",
+      "to": "cs-operating-systems-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "操作系统的基本特征与功能是理解内核态、系统调用和内核结构的基础。"
+    },
+    {
+      "from": "cs-operating-systems-01",
+      "to": "cs-operating-systems-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "并发、共享等操作系统基本特征通过进程与线程概念具体体现。"
+    },
+    {
+      "from": "cs-operating-systems-02",
+      "to": "cs-operating-systems-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内核态/用户态、中断和系统调用是进程创建、切换与控制机制实现的基础。"
+    },
+    {
+      "from": "cs-operating-systems-03",
+      "to": "cs-operating-systems-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "进程定义、PCB 与状态概念是学习进程状态转换、控制和通信的前提。"
+    },
+    {
+      "from": "cs-operating-systems-03",
+      "to": "cs-operating-systems-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "处理机调度的对象是进程或线程，需先掌握进程与线程的基本概念。"
+    },
+    {
+      "from": "cs-operating-systems-04",
+      "to": "cs-operating-systems-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "进程状态转换和进程控制操作是理解调度时机、就绪队列与上下文切换的基础。"
+    },
+    {
+      "from": "cs-operating-systems-03",
+      "to": "cs-operating-systems-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "并发进程共享资源会产生竞态与互斥需求，进程概念是同步互斥学习的起点。"
+    },
+    {
+      "from": "cs-operating-systems-03",
+      "to": "cs-operating-systems-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "多个并发进程竞争有限资源可能形成死锁，需先理解进程与资源分配关系。"
+    },
+    {
+      "from": "cs-operating-systems-03",
+      "to": "cs-operating-systems-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "进程拥有独立的地址空间，内存管理以进程地址空间与内存保护为服务对象。"
+    },
+    {
+      "from": "cs-operating-systems-08",
+      "to": "cs-operating-systems-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "内存管理的基本功能、地址重定位与分区分配是理解分页、分段与地址转换的基础。"
+    },
+    {
+      "from": "cs-operating-systems-09",
+      "to": "cs-operating-systems-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "分页、页表与地址转换机制是请求分页虚拟内存、缺页处理和页面置换的前提。"
+    },
+    {
+      "from": "cs-operating-systems-11",
+      "to": "cs-operating-systems-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "文件、目录与文件控制块等基本概念是理解文件系统实现、inode 与磁盘空间管理的基础。"
+    },
+    {
+      "from": "cs-operating-systems-12",
+      "to": "cs-operating-systems-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文件系统在磁盘上的空间组织与分配方式，需要结合磁盘访问时间和磁盘调度理解性能。"
+    },
+    {
+      "from": "cs-operating-systems-13",
+      "to": "cs-operating-systems-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "I/O 管理与缓冲机制是理解磁盘 I/O 请求、磁盘调度和性能优化的基础。"
+    },
+    {
+      "from": "cs-operating-systems-04",
+      "to": "cs-operating-systems-06",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "进程通信中的共享存储、消息传递等机制与同步互斥紧密相关，常结合学习。"
+    },
+    {
+      "from": "cs-operating-systems-06",
+      "to": "cs-operating-systems-07",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "信号量使用不当可能造成死锁；同步互斥与死锁同属并发进程协调与资源管理主题。"
+    },
+    {
+      "from": "cs-operating-systems-12",
+      "to": "cs-operating-systems-13",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文件系统实现和 I/O 管理、缓冲、SPOOLing 在文件读写路径与设备管理中相互衔接。"
+    },
+    {
+      "from": "cs-computer-networks-01",
+      "to": "cs-computer-networks-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "计算机网络的概念、组成与性能指标是理解分层体系结构与协议封装的基础。"
+    },
+    {
+      "from": "cs-computer-networks-01",
+      "to": "cs-computer-networks-03",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "带宽、码元与数据率等性能指标是学习数据通信基础和信道容量计算的前提。"
+    },
+    {
+      "from": "cs-computer-networks-02",
+      "to": "cs-computer-networks-05",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "体系结构中的分层、协议数据单元与封装概念是理解数据链路层成帧和链路传输的基础。"
+    },
+    {
+      "from": "cs-computer-networks-02",
+      "to": "cs-computer-networks-08",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "网络层的分组封装与逐跳转发概念是理解 IPv4 地址、子网和 CIDR 的前提。"
+    },
+    {
+      "from": "cs-computer-networks-02",
+      "to": "cs-computer-networks-11",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分层与协议数据单元概念是理解传输层复用分用、端口和 TCP/UDP 报文封装的基础。"
+    },
+    {
+      "from": "cs-computer-networks-03",
+      "to": "cs-computer-networks-04",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数据通信基础、编码调制与信道容量是理解传输介质特性和物理层设备的前提。"
+    },
+    {
+      "from": "cs-computer-networks-03",
+      "to": "cs-computer-networks-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物理层的比特传输与编码基础是理解数据链路层成帧、差错检测和可靠传输的前提。"
+    },
+    {
+      "from": "cs-computer-networks-05",
+      "to": "cs-computer-networks-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据链路层成帧、差错控制与链路访问是理解介质访问控制与以太网帧传输的基础。"
+    },
+    {
+      "from": "cs-computer-networks-05",
+      "to": "cs-computer-networks-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数据链路层的停止-等待、GBN、SR 等可靠传输与滑动窗口思想是理解 TCP 可靠传输与流量控制的基础。"
+    },
+    {
+      "from": "cs-computer-networks-06",
+      "to": "cs-computer-networks-07",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "以太网帧格式、MAC 地址与冲突域概念是理解交换机自学习、转发和 VLAN 的基础。"
+    },
+    {
+      "from": "cs-computer-networks-08",
+      "to": "cs-computer-networks-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "IPv4 地址、子网划分与网络地址概念是理解 ARP 地址解析、ICMP、NAT 和路由器的基础。"
+    },
+    {
+      "from": "cs-computer-networks-08",
+      "to": "cs-computer-networks-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "IP 地址、子网与 CIDR 是理解路由表、最长前缀匹配以及 RIP、OSPF 等路由协议的前提。"
+    },
+    {
+      "from": "cs-computer-networks-09",
+      "to": "cs-computer-networks-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "ARP、ICMP、NAT 与路由器的网络层功能是学习路由协议和路由表更新的基础。"
+    },
+    {
+      "from": "cs-computer-networks-11",
+      "to": "cs-computer-networks-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "TCP 的特点、首部与端口复用分用是理解 TCP 连接管理、序号确认和可靠传输的基础。"
+    },
+    {
+      "from": "cs-computer-networks-12",
+      "to": "cs-computer-networks-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "TCP 连接管理、可靠传输与滑动窗口流量控制是理解慢开始、拥塞避免和快恢复的基础。"
+    },
+    {
+      "from": "cs-computer-networks-11",
+      "to": "cs-computer-networks-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "传输层端口、复用分用以及 UDP/TCP 基础是理解 DNS 与 DHCP 报文传输和端口使用的前提。"
+    },
+    {
+      "from": "cs-computer-networks-11",
+      "to": "cs-computer-networks-15",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "HTTP、FTP、SMTP 等应用层协议建立在 TCP/UDP 传输服务与端口复用分用之上。"
+    },
+    {
+      "from": "cs-computer-networks-14",
+      "to": "cs-computer-networks-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "DNS 域名解析与 DHCP 地址配置为 Web 访问、文件传输和电子邮件等应用提供基础网络配置。"
+    },
+    {
+      "from": "cs-computer-networks-07",
+      "to": "cs-computer-networks-09",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "交换机工作在数据链路层、按 MAC 地址转发，路由器工作在网络层、按 IP 地址转发，二者易混，适合对比辨析。"
+    },
+    {
+      "from": "cs-computer-networks-03",
+      "to": "ee-communication-03",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "计算机网络物理层的数据通信、编码调制与信道容量，和通信原理中的信道特性与信道容量分析同源，适合横向联系。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-02",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "机器学习的基本概念、学习范式与泛化目标，是理解模型、损失函数与优化目标的基础。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "监督学习范式与回归任务概念是学习线性回归模型的前提。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-05",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "监督学习与分类任务的基本概念是理解决策树递归划分与预测流程的基础。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-06",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "概率模型与分类学习的基本概念是理解朴素贝叶斯和 k 近邻分类的前提。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-08",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "无监督学习范式的目标与特点，是理解聚类任务和聚类算法的基础。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-09",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "无监督学习与特征表示的基本思想是理解降维和特征提取作用的基础。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "训练、测试、泛化等基本概念是理解模型评估指标和评估方法的前提。"
+    },
+    {
+      "from": "cs-machine-learning-01",
+      "to": "cs-machine-learning-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "监督、无监督与强化学习范式的基本区别，是学习强化学习基本要素的前提。"
+    },
+    {
+      "from": "cs-machine-learning-02",
+      "to": "cs-machine-learning-03",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "损失函数、经验风险最小化与梯度下降是线性回归参数估计和正则化的基础。"
+    },
+    {
+      "from": "cs-machine-learning-02",
+      "to": "cs-machine-learning-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "模型、损失函数与优化方法是理解逻辑回归的交叉熵损失和参数学习的基础。"
+    },
+    {
+      "from": "cs-machine-learning-02",
+      "to": "cs-machine-learning-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "损失函数与优化基础是理解支持向量机最大化间隔目标和软间隔优化的前提。"
+    },
+    {
+      "from": "cs-machine-learning-02",
+      "to": "cs-machine-learning-13",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "损失函数、梯度下降与优化基础是理解神经网络损失计算、反向传播和参数更新的前提。"
+    },
+    {
+      "from": "cs-machine-learning-03",
+      "to": "cs-machine-learning-04",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "线性回归的线性模型与参数学习是理解逻辑回归作为广义线性分类模型的基础。"
+    },
+    {
+      "from": "cs-machine-learning-03",
+      "to": "cs-machine-learning-10",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "回归模型与回归评估量是理解回归任务评价指标、模型比较与误差分析的基础。"
+    },
+    {
+      "from": "cs-machine-learning-04",
+      "to": "cs-machine-learning-07",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "逻辑回归的线性分类与决策边界是理解支持向量机最大间隔分类的自然前置。"
+    },
+    {
+      "from": "cs-machine-learning-04",
+      "to": "cs-machine-learning-10",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "二分类模型和概率输出是理解混淆矩阵、精确率、召回率、ROC/AUC 等分类评估指标的基础。"
+    },
+    {
+      "from": "cs-machine-learning-05",
+      "to": "cs-machine-learning-12",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "决策树是随机森林、GBDT 等集成学习方法的基学习器，需先掌握其划分与剪枝。"
+    },
+    {
+      "from": "cs-machine-learning-06",
+      "to": "cs-machine-learning-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "贝叶斯公式、先验后验概率与条件独立假设是理解概率图模型和隐马尔可夫模型的基础。"
+    },
+    {
+      "from": "cs-machine-learning-10",
+      "to": "cs-machine-learning-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "评估指标、数据集划分与交叉验证是判断过拟合、比较模型和进行模型选择的前提。"
+    },
+    {
+      "from": "cs-machine-learning-03",
+      "to": "cs-machine-learning-11",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "线性回归中的岭回归、Lasso 等正则化方法用于控制模型复杂度、缓解过拟合。"
+    },
+    {
+      "from": "cs-machine-learning-09",
+      "to": "cs-machine-learning-08",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "PCA、t-SNE 等降维方法常用于高维数据的聚类前处理、结果可视化与结构探索。"
+    },
+    {
+      "from": "cs-machine-learning-11",
+      "to": "cs-machine-learning-12",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "偏差-方差分解与过拟合分析可用于解释 Bagging、Boosting 等集成方法的泛化收益与差异。"
+    },
+    {
+      "from": "cs-machine-learning-13",
+      "to": "cs-machine-learning-15",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "神经网络与反向传播可作为强化学习中值函数、策略函数等函数逼近的实现工具。"
+    },
+    {
+      "from": "cs-machine-learning-04",
+      "to": "cs-machine-learning-06",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "逻辑回归是判别式分类模型，朴素贝叶斯是生成式概率模型；二者假设、估计方式和适用场景易混，适合对比。"
+    },
+    {
+      "from": "math-probability-statistics-02",
+      "to": "cs-machine-learning-06",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "概率论中的全概率公式与贝叶斯公式是推导朴素贝叶斯分类器和后验概率估计的直接基础。"
+    },
+    {
+      "from": "math-linear-algebra-07",
+      "to": "cs-machine-learning-09",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "特征值、特征向量与矩阵分解是理解 PCA、LDA 等降维方法投影方向和求解过程的基础。"
+    }
+  ],
+  "notes": [
+    "全组 80 个考点全部覆盖；共 120 条边（为考点数的 1.5 倍）。类型统计：prerequisite 96、appliesTo 13、related 6、contrast 5。先修边占主体，related/contrast 只用于确有横向联系或易混辨析的考点对，未用“相关”边凑数。",
+    "跨组边共 5 条：ee-digital-circuits-02 → cs-computer-organization-02（prerequisite，补码/编码→定点数）、ee-digital-circuits-08 → cs-computer-organization-04（prerequisite，加法器/组合逻辑→ALU/运算器）、cs-computer-networks-03 ↔ ee-communication-03（related，物理层信道容量↔通信原理信道特性）、math-probability-statistics-02 → cs-machine-learning-06（prerequisite，贝叶斯公式→朴素贝叶斯）、math-linear-algebra-07 → cs-machine-learning-09（prerequisite，特征值/特征向量→PCA/LDA）。",
+    "B1 组内跨课程边 7 条：cs-data-structures-05 → cs-operating-systems-05（appliesTo，栈/队列→调度队列）、cs-data-structures-16 → cs-operating-systems-12（appliesTo，B/B+ 树→文件索引）、cs-data-structures-12 → cs-computer-networks-10（appliesTo，最短路径→路由协议）、cs-computer-organization-07 → cs-operating-systems-09（prerequisite，虚拟存储/TLB 硬件→分页地址转换）、cs-computer-organization-16 → cs-operating-systems-13（prerequisite，中断/DMA→I/O 管理）、cs-computer-organization-08 → cs-operating-systems-14（appliesTo，磁盘访问时间→磁盘调度）、cs-computer-organization-06 ↔ cs-operating-systems-10（contrast，Cache 替换↔页面置换）。",
+    "计组“虚拟存储器与 TLB”与操作系统“分页、分段与地址转换”“虚拟内存、页面置换与抖动”边界较近：本稿以先修边 CO-07 → OS-09 及对比边 CO-06 ↔ OS-10 表达联系，未将操作系统页面置换算法当作计组先修，避免跨课程循环依赖。",
+    "待负责人统一校验时注意：跨组边可能被对方组（B2 电子信息或 A 数学）以相同端点重复标注；本组已按 from < to 存储无向边（NET-03 ↔ EE-communication-03），并采用单向 prerequisite/appliesTo 表达 EE→计组、数学→机器学习的方向。若对方组也声明同一关系的反向先修，需在合并时统一方向并消除潜在环。",
+    "待决说明：EE 数字电路与计算机组成原理在部分培养方案中可能同一学期并行；若严格按“先修”依赖，可将两条 EE→计组的 prerequisite 降级为 related/appliesTo，当前按知识内容依赖标为 prerequisite（strength strong）。",
+    "本轮只写本组关系草稿，未改 relation-types/groups/pilot/taxonomy-plan/other group drafts；边语义与强度为 editorial 人工标注，待负责人和内容复核。"
+  ]
+}

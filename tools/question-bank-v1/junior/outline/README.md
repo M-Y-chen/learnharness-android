@@ -2,20 +2,20 @@
 
 > 位置：`junior/outline/` · 学段：初中 · 版本：jext-fine-1.0 · 日期：2027-01-01
 >
-> 一句话：**把原来的 134 个知识点继续拆成 1004 个「重点卡」；只给重点，题目与讲解由大模型按点实时生成。**
+> 一句话：**把原来的 134 个知识点继续拆成 1077 个「重点卡」；只给重点，题目与讲解由大模型按点实时生成。**
 
 ## 1. 这一层解决什么问题
 
 `junior/extension/`（jext-1.0）已经提供 15 个分类、134 个知识点锚点、每点 5 道精题，共 670 题。它适合作为稳定的精题样本，但作为 App 里的「重点/知识点」目录仍然偏粗：一个「有理数与实数」就包含近十个可分开练的重点。
 
-本层（jext-fine-1.0）把 134 个锚点拆成 **1004 个细考点/重点卡**，每个细点聚焦一个可单独学习、可单独生成练习的重点。它不写题：题目、选项、答案、详细讲解都留给运行时的大模型；稳定不变的是「拆得细、范围准、重点明确」的目录与提示上下文。
+本层（jext-fine-1.0）把 134 个锚点拆成 **1077 个细考点/重点卡**（含第一轮持续补充 73 个），每个细点聚焦一个可单独学习、可单独生成练习的重点。它不写题：题目、选项、答案、详细讲解都留给运行时的大模型；稳定不变的是「拆得细、范围准、重点明确」的目录与提示上下文。
 
 ### 与上一层的关系
 
 ```text
 15 个分类（category）
   └─ 134 个锚点（anchor）：extension/taxonomy.json + extension/bank/points/<anchorId>.json（5 题）
-└─ 1004 个细考点（fine point）：outline/fine-points.json（重点卡，无静态题）
+└─ 1077 个细考点（fine point）：outline/fine-points.json（重点卡，无静态题）
 ```
 
 - 细点的 `anchorId` 指向锚点；细点不会改动锚点的标题、范围、5 道精题。
@@ -180,8 +180,14 @@ node outline/tools/build-summary.mjs
 
 1. 写手按 `outline-plan.json` 与 `AUTHORING-GUIDE.md` 写 `parts/<anchorId>.json`，先自检并运行 `--only=<categoryId>`，0 error；
 2. 未参与写作的验证者逐分类复核后写 `reports/verification/<categoryId>.md`；问题退回原作者修订并由原验证者复核；
-3. 全量校验：锚点 134/134、细点实际 1004（目标 1000，允许 930–1030）、ID/字段/长度/占位/分类范围内；0 error / 0 warning；
+3. 全量校验：锚点 134/134、细点实际 1077（目标 1077，允许 1047–1107）、ID/字段/长度/占位/分类范围内；0 error / 0 warning；
 4. 合并生成与文档同步；运行 `audit-outline.mjs` 审计覆盖与分布、`audit-verification.mjs` 审计验证覆盖率；生成 `reports/SUMMARY.md`；
 5. 最终核对上一层的 134 点 / 670 题与 v1 的 35 点 / 105 题未被改动。
 
 最终实际数量、难度分布、验证与修订闭环见 `reports/SUMMARY.md` 与 `../OUTLINE.md`。
+
+## 8. 持续补充（定时任务）
+
+- 持续比对与补充的专门指引：[EXPANSION-GUIDE.md](EXPANSION-GUIDE.md)。
+- 每轮记录：[reports/EXPANSION-LOG.md](reports/EXPANSION-LOG.md)；广度/宽度/点数盘点：[reports/BREADTH-AUDIT.md](reports/BREADTH-AUDIT.md)，可用 `node outline/tools/audit-breadth.mjs --write-report` 刷新。
+- 补充对象以 `jfine-*` 细考点为主；题目为可选项，候选题池见 `reports/EXPANSION-QUESTIONS.md`（按需创建）。v1、`extension/` 题库与第一阶段关系图属冻结层，不在日常补充中改动。

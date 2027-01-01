@@ -13,7 +13,7 @@
 
 ## 考查范围
 
-考查形容词作定语、表语、宾语补足语与副词修饰动词、形容词等的句法功能；考查形容词、副词比较级和最高级的构成与常见句型（如 than、one of the + 最高级、much + 比较级）；考查 -ed/-ing 形容词的辨析与系动词后接形容词；考查常见时间、地点、方式、原因介词及固定搭配（如 on Friday afternoon、between...and...、be famous for、thank...for）。
+考查形容词作定语、表语、宾语补足语与副词修饰动词、形容词等的句法功能；考查形容词、副词比较级和最高级的构成与常见句型（如 than、one of the + 最高级、much + 比较级）；考查 -ed/-ing 形容词的辨析与系动词后接形容词；考查常见时间、地点、方式、原因介词及固定搭配（如 on Friday afternoon、between...and...、be famous for、thank...for）；考查 as...as 等原级比较句型的结构与用法。
 
 ## 核心要点（出题与评分依据）
 

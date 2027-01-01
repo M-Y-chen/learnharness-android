@@ -1,7 +1,7 @@
 # 高考考纲与课标知识库（gks-1.0）· 工作日志（内部）
 
 > 最后更新：2027-01-01（Asia/Shanghai）  
-> 状态：**全部完成，交付归档**。本文件用于续跑/维护时恢复上下文；不是面向学习者的内容正本。
+> 状态：**首版已完成（§1–§8）；2027-01-01 起持续扩充中（首轮见 §9，已通过独立验证）**。本文件用于续跑/维护时恢复上下文；不是面向学习者的内容正本。
 
 ## 1. 最终状态
 
@@ -118,3 +118,17 @@ node syllabus/tools/audit-syllabus.mjs
 ## 8. 结论
 
 gks-1.0 已完成：官方课标 PDF 入库、9 科 396 点知识内容、9 份学科手册与总索引、381/396 点基准题映射、9/9 独立验证、28 项阻塞问题闭环、0 error/0 warning 结构校验和最终完整性审计。可作为高中高考全科知识梳理与复习底本，配合 gext-1.0 基准题、当地考试说明与完整模拟训练使用。
+
+## 9. 持续扩充首轮（2027-01-01）
+
+- 目标：在 9 门高考科目之外，按 senior 知识网络的 v1 方向补充高中拓展/素养知识层；首轮落“计算机与逻辑”。定位明确为**不属于统一高考 9 科必考范围**。
+- 新增：`gks-tech` / `slug: tech`，2 模块 / 8 点：
+  - `tech-data-algorithm` 数据、算法与程序：数据、信息与编码；算法与算法描述；程序设计基础与调试；枚举与递归。
+  - `tech-network-information` 网络与信息系统：计算机网络与 TCP/IP 协议；网络设备、拓扑与传输介质；信息系统组成与功能；信息安全与信息社会责任。
+- 来源：从官方压缩包新增第 11 份官方 PDF《普通高中信息技术课程标准（2017年版2020年修订）》（83 页，SHA-256 `4e1bf87d1d4903dae8624337cd87bbd947e7d5ef0a20658cc1e41f7ba1dfc677`），抽取文本 `sources/extracted/tech.txt`；`curriculumRef` 依据 PDF 物理页 20–31（逐点见数据）。`relatedGext` 均为 `[]`（本方向暂无 gext 题组；不适用 80% 关联率；题组缺口见 backlog）。
+- 工具升级：`validate-syllabus.mjs`、`build-syllabus.mjs`、`audit-syllabus.mjs` 支持“9 门高考科目 + N 个拓展方向”，`layer: "extension"`、`gextCategoryId: null`；保留原 9 科严格校验；审计按 11 份 PDF / 10 份验证报告 / 10 个学科方向核对。`plan.json`、`sources/manifest.json`、`sources/README.md`、`AUTHORING-GUIDE.md`、`README.md`、`reports/SUMMARY.md` 同步更新。
+- 规模：学科/方向 9→10；模块 65→67；知识点 396→404（计划目标 358→366）；官方 PDF 10→11；验证报告 9→10；gext 关联仍 381/396、162 组 / 810 题不变；全库 381/404（94.3%）。新增 8 点：2 模块、6,239 字（含标题）、31 个知识块、86 条要点。
+- 校验/审计：`validate-syllabus --write-report` → PASS（0 error / 0 warning）；`build-syllabus` 成功；`audit-syllabus` → **0 error**（11 份 PDF、10 份验证报告、10 个学科/方向）；首版 9 科数据、9 份验证报告、9 份手册哈希核对未变。
+- 独立验证：见 [verification/tech.md](verification/tech.md)（未参与写作者独立复核）；**结论通过、0 阻塞**；N1–N13 为非阻塞建议/边界说明，已登记至 backlog。
+- 未纳入/后续：形式逻辑（命题逻辑与真值表、三段论、逻辑谬误）需补权威逻辑来源；数据与数据结构（信息技术选必1）、数据管理与分析（选必3）可由现有信息技术课标支撑、优先下一轮；天文与地球、经济与决策、学习与心理仍是 0→1 待办。详见 [EXPANSION-BACKLOG.md](EXPANSION-BACKLOG.md)，每轮记录见 [EXPANSION-LOG.md](EXPANSION-LOG.md)。
+- 边界：仅改 `senior/syllabus/`；未改 v1 工作区、`extension/` 题库、`graph/`、关系图、其他学段、Android、归档、发布仓库或官网；未运行 Git/部署。

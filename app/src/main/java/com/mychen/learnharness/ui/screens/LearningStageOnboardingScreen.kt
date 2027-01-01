@@ -230,7 +230,14 @@ fun LearningProfileDialog(
     val clusters = remember(catalog, stageId) {
         if (stageId.isBlank()) emptyList() else catalog.clustersFor(stageId)
     }
-    val initialDirections = remember(initial) { initial.directions.toSet() }
+    // 2.0.0：旧档案方向迁移（职教旧 6 大类 → 新 16 方向；旧大学「物理与工程」→ 电子信息/机械/材料等）。
+    val initialDirections = remember(initial, catalog) {
+        if (catalog.stage(initial.stageId) != null) {
+            catalog.resolveDirections(initial.stageId, initial.directions).toSet()
+        } else {
+            initial.directions.toSet()
+        }
+    }
     var selectedDirections by rememberSaveable(stageId, stateSaver = directionListSaver) {
         mutableStateOf(
             if (stageId == initial.stageId) {

@@ -914,4 +914,63 @@ class UnifiedStarLayoutTest {
         assertEquals(0f, zeroCanvas.offsetY, 0f)
         assertEquals(1f, zeroCanvas.zoom, 1e-6f)
     }
+
+    @Test
+    fun `panBy translates screen offset keeps zoom and clamps offsets`() {
+        val width = 400f
+        val height = 300f
+        val limit = 800f
+
+        // 单指平移：zoom 不变，offset 按手势累加。
+        val panned = UnifiedStarLayout.panBy(
+            zoom = 2.5f,
+            offsetX = 10f,
+            offsetY = -5f,
+            panX = 30f,
+            panY = -20f,
+            widthPx = width,
+            heightPx = height,
+        )
+        assertEquals(2.5f, panned.zoom, 1e-6f)
+        assertEquals(40f, panned.offsetX, 1e-4f)
+        assertEquals(-25f, panned.offsetY, 1e-4f)
+
+        // 投影层：所有星点整体平移相同的屏幕像素，深度与相对距离不变。
+        val stars = listOf(
+            SeedStarLayout.Star3D(-0.6f, 0.3f, 0.1f),
+            SeedStarLayout.Star3D(0.2f, -0.4f, -0.2f),
+            SeedStarLayout.Star3D(0.5f, 0.2f, -0.1f),
+        )
+        val before = SeedStarLayout.project(stars, UnifiedStarLayout.DEFAULT_YAW_RAD, UnifiedStarLayout.DEFAULT_PITCH_RAD, 2.5f, width, height)
+        val camera = UnifiedStarLayout.panBy(2.5f, 0f, 0f, 25f, -15f, width, height)
+        val after = SeedStarLayout.project(
+            stars, UnifiedStarLayout.DEFAULT_YAW_RAD, UnifiedStarLayout.DEFAULT_PITCH_RAD,
+            camera.zoom, width, height, offsetX = camera.offsetX, offsetY = camera.offsetY,
+        )
+        for (i in stars.indices) {
+            assertEquals("点 $i 的 x 应整体平移 25px", before[i].x + 25f, after[i].x, 1e-2f)
+            assertEquals("点 $i 的 y 应整体平移 -15px", before[i].y - 15f, after[i].y, 1e-2f)
+            assertEquals("点 $i 的深度不应改变", before[i].z, after[i].z, 1e-5f)
+        }
+
+        // 超大平移被限幅到 ±max(宽, 高)×2；限幅基准是 max(宽, 高)。
+        val clamped = UnifiedStarLayout.panBy(1f, 0f, 0f, 100_000f, -100_000f, width, height)
+        assertEquals(limit, clamped.offsetX, 0f)
+        assertEquals(-limit, clamped.offsetY, 0f)
+        val wide = UnifiedStarLayout.panBy(1f, 0f, 0f, 100_000f, 100_000f, 900f, 500f)
+        assertEquals(1800f, wide.offsetX, 0f)
+        assertEquals(1800f, wide.offsetY, 0f)
+
+        // 非法 zoom 视为 1 并夹在 0.70..6.0；NaN 平移归零；极小画布限幅为 0。
+        assertEquals(1f, UnifiedStarLayout.panBy(Float.NaN, 0f, 0f, 1f, 2f, width, height).zoom, 1e-6f)
+        assertEquals(6f, UnifiedStarLayout.panBy(7f, 0f, 0f, 1f, 2f, width, height).zoom, 1e-5f)
+        assertEquals(0.7f, UnifiedStarLayout.panBy(0.1f, 0f, 0f, 1f, 2f, width, height).zoom, 1e-5f)
+        val nanPan = UnifiedStarLayout.panBy(2f, 10f, 20f, Float.NaN, Float.NaN, width, height)
+        assertEquals(0f, nanPan.offsetX, 0f)
+        assertEquals(0f, nanPan.offsetY, 0f)
+        val zeroCanvas = UnifiedStarLayout.panBy(1f, 50f, -50f, 10f, 10f, 0f, 0f)
+        assertEquals(0f, zeroCanvas.offsetX, 0f)
+        assertEquals(0f, zeroCanvas.offsetY, 0f)
+        assertEquals(1f, zeroCanvas.zoom, 1e-6f)
+    }
 }

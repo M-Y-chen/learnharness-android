@@ -1,0 +1,1358 @@
+{
+  "groupId": "C2",
+  "courses": [
+    {
+      "id": "accounting-principles",
+      "title": "会计学",
+      "positioning": "面向会计学、财务管理等专业课及 MPAcc 相关专业课的基础课程，以企业会计准则为主线，覆盖会计基本理论、复式记账与会计循环、资产、负债、所有者权益、收入费用利润、财务报告与会计调整；不深入审计、税务实务、合并报表与高级金融工具。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "总论",
+          "points": [
+            {
+              "id": "accounting-principles-01",
+              "title": "会计基本理论、基本假设与会计信息质量要求",
+              "scope": "会计的定义、职能与目标，会计基本假设与权责发生制，会计信息质量要求及会计法规与职业道德基础。",
+              "keyPoints": [
+                "会计的定义、基本职能（核算与监督）与会计目标",
+                "会计基本假设：会计主体、持续经营、会计分期、货币计量",
+                "权责发生制与收付实现制的区别及适用范围",
+                "会计信息质量要求：可靠性、相关性、可理解性、可比性、实质重于形式、重要性、谨慎性、及时性",
+                "会计法规体系、会计准则与会计职业道德基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-accounting-principles-reporting-04 的 A 项（可靠性）对应本点，全题主归会计政策、会计估计变更与差错更正考点（accounting-principles-15）。"
+            },
+            {
+              "id": "accounting-principles-02",
+              "title": "会计要素、会计等式与计量属性",
+              "scope": "资产、负债、所有者权益、收入、费用、利润六要素的确认与计量，会计恒等式及其在业务分析中的运用，以及主要会计计量属性。",
+              "keyPoints": [
+                "会计要素的定义、特征与确认条件",
+                "会计恒等式：资产＝负债＋所有者权益；扩展等式与利润表、资产负债表的联系",
+                "经济业务对会计等式的影响：资产与权益同增同减、内部一增一减等类型",
+                "会计计量属性：历史成本、重置成本、可变现净值、现值、公允价值",
+                "权责发生制下收入、费用与利润的归属"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-uni-economics-accounting-bookkeeping-01",
+                "qb-v1-ky-accounting-principles-reporting-01"
+              ],
+              "mappingNote": "v1“会计基础与复式记账”-01（会计恒等式直接计算）与旧 ky-accounting-principles-reporting-01（偿债、接受投资对所有者权益的影响）归本点；后者同时涉及借贷记账（accounting-principles-03），主考会计等式与所有者权益变动。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "复式记账与会计循环",
+          "points": [
+            {
+              "id": "accounting-principles-03",
+              "title": "会计科目、账户与借贷记账法",
+              "scope": "会计科目与账户的设置，借贷记账法的记账规则、会计分录编制、过账与试算平衡，以及企业主要经济业务的账户处理。",
+              "keyPoints": [
+                "会计科目与账户的概念、分类和基本结构",
+                "借贷记账法：有借必有贷、借贷必相等",
+                "资产、负债、所有者权益、收入、费用类账户的借贷方向",
+                "会计分录的编制、过账与试算平衡",
+                "常见记账错误与试算平衡的局限性"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-uni-economics-accounting-bookkeeping-02",
+                "qb-v1-uni-economics-accounting-bookkeeping-03"
+              ],
+              "mappingNote": "v1-02（借款与偿债业务的会计等式/负债计算）与 v1-03（编制五笔业务分录、汇总余额并验证恒等式）归本点；v1-03 第(3)问收入费用对所有者权益的影响、漏记业务分析兼及会计循环与财务报表勾稽（accounting-principles-04）和收入、费用与利润（accounting-principles-13），迁移时可按借贷记账法专项改写或保留综合题。"
+            },
+            {
+              "id": "accounting-principles-04",
+              "title": "会计循环与财务报表勾稽",
+              "scope": "从填制凭证、登记账簿、期末调整、结账到编制财务报表的会计循环，以及会计等式与利润表、资产负债表之间的基本勾稽关系。",
+              "keyPoints": [
+                "会计循环的基本步骤：确认、计量、记录、调整、结账、编表",
+                "期末账项调整：应计收入、应计费用、预收、预付、折旧、摊销与减值",
+                "结账、利润形成与利润分配",
+                "调整后试算平衡与账证、账账核对",
+                "会计等式与利润表、资产负债表的基本勾稽关系"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-principles-reporting-03"
+              ],
+              "mappingNote": "旧 ky-accounting-principles-reporting-03 为综合业务题，主归本点（会计等式、利润表与资产负债表勾稽）；其逐项业务分析兼及会计等式（accounting-principles-02）与借贷记账（accounting-principles-03）。旧点按题拆分：-01 归 02、-02 归 14、-04 归 15。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "流动资产",
+          "points": [
+            {
+              "id": "accounting-principles-05",
+              "title": "货币资金与应收款项",
+              "scope": "库存现金、银行存款、其他货币资金及应收票据、应收账款、预付账款、其他应收款等应收款项的核算，以及坏账准备的计提与核销。",
+              "keyPoints": [
+                "货币资金的构成、现金管理制度与银行存款余额调节",
+                "应收票据、应收账款、预付账款与其他应收款的核算",
+                "坏账准备的计提方法：余额百分比法、账龄分析法等",
+                "坏账准备的确认、计提、核销与转回",
+                "应收款项的减值与现金流量影响"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-assets-liabilities-02"
+              ],
+              "mappingNote": "旧 ky-accounting-assets-liabilities-02（应收账款余额百分比法补提坏账准备）归本点；原旧点其余题按题拆分至存货（accounting-principles-06）、固定资产（accounting-principles-08）与无形资产/资产减值（accounting-principles-09）。"
+            },
+            {
+              "id": "accounting-principles-06",
+              "title": "存货",
+              "scope": "存货的确认与初始计量，发出存货计价方法（先进先出法、加权平均法、个别计价法等），以及期末存货按成本与可变现净值孰低计量和存货跌价准备。",
+              "keyPoints": [
+                "存货的定义、确认条件与初始成本构成",
+                "发出存货计价：先进先出法、月末一次加权平均法、移动加权平均法、个别计价法",
+                "期末存货计量：成本与可变现净值孰低",
+                "存货跌价准备的计提、转回与存货跌价损失",
+                "存货清查、盘盈盘亏的会计处理"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-assets-liabilities-03"
+              ],
+              "mappingNote": "旧 ky-accounting-assets-liabilities-03（月末一次加权平均法、可变现净值、存货跌价准备及会计分录）归本点。"
+            },
+            {
+              "id": "accounting-principles-07",
+              "title": "金融资产",
+              "scope": "以摊余成本计量、以公允价值计量且其变动计入其他综合收益、以公允价值计量且其变动计入当期损益三类金融资产的分类、初始计量与后续计量。",
+              "keyPoints": [
+                "金融资产分类依据：业务模式与合同现金流量特征",
+                "交易性金融资产的取得、持有、公允价值变动与处置",
+                "债权投资的摊余成本与实际利率法",
+                "其他债权投资、其他权益工具投资的公允价值计量与处置",
+                "金融资产重分类与减值基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "非流动资产",
+          "points": [
+            {
+              "id": "accounting-principles-08",
+              "title": "固定资产",
+              "scope": "固定资产的确认与初始计量、折旧方法（年限平均法、工作量法、双倍余额递减法、年数总和法）、后续支出、处置与减值。",
+              "keyPoints": [
+                "固定资产的定义、确认条件与初始计量",
+                "折旧的影响因素与折旧方法：年限平均法、工作量法、双倍余额递减法、年数总和法",
+                "固定资产后续支出的资本化与费用化",
+                "固定资产处置、清理与盘盈盘亏",
+                "固定资产减值与折旧年限变更的会计处理"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-assets-liabilities-01"
+              ],
+              "mappingNote": "旧 ky-accounting-assets-liabilities-01（双倍余额递减法计算第 1 年折旧）归本点；原点为资产、负债与所有者权益综合点，其余题按题拆分至货币资金与应收款项（05）、存货（06）和无形资产/资产减值（09）。"
+            },
+            {
+              "id": "accounting-principles-09",
+              "title": "无形资产、投资性房地产与资产减值",
+              "scope": "无形资产与投资性房地产的确认、计量、摊销、后续计量和处置，以及固定资产、无形资产、商誉等资产减值的可收回金额确定、减值测试与会计处理。",
+              "keyPoints": [
+                "无形资产的确认、初始计量与使用寿命判断",
+                "无形资产摊销、使用寿命不确定的无形资产不摊销但每年进行减值测试",
+                "投资性房地产的范围及成本模式、公允价值模式",
+                "资产可收回金额的确定：公允价值减处置费用与预计未来现金流量现值孰高",
+                "资产减值损失的确认、长期资产减值不得转回与商誉减值测试基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-assets-liabilities-04"
+              ],
+              "mappingNote": "旧 ky-accounting-assets-liabilities-04 为跨点综合多选：A 固定资产减值与 C 无形资产减值归本点；B 溢价发行股票的资本公积属所有者权益（accounting-principles-12），D 应付职工薪酬属负债（accounting-principles-11）。旧题只映射一次，迁移时建议保留 A/C 或改写为无形资产与资产减值专项，也可拆分为多题。"
+            },
+            {
+              "id": "accounting-principles-10",
+              "title": "长期股权投资",
+              "scope": "长期股权投资的初始计量、成本法与权益法、核算方法转换与处置，以及企业合并形成的长期股权投资和合并财务报表范围基础。",
+              "keyPoints": [
+                "长期股权投资的确认与初始计量：同一控制/非同一控制下企业合并、非合并方式",
+                "成本法的适用范围与会计处理",
+                "权益法的适用范围、初始投资成本调整与后续计量",
+                "长期股权投资处置与核算方法转换基础",
+                "企业合并与合并财务报表范围基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "负债与所有者权益",
+          "points": [
+            {
+              "id": "accounting-principles-11",
+              "title": "负债",
+              "scope": "流动负债与非流动负债的确认与计量，包括短期借款、应付账款、应付职工薪酬、应交税费、长期借款与应付债券等。",
+              "keyPoints": [
+                "短期借款、应付票据与应付账款的核算",
+                "应付职工薪酬的范围（短期薪酬、离职后福利、辞退福利等）与确认",
+                "应交税费（增值税、消费税、所得税等）基础",
+                "长期借款与应付债券的核算及实际利率法基础",
+                "预计负债与或有事项基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-accounting-assets-liabilities-04 的 D 项（应付职工薪酬）对应本点，全题主归 accounting-principles-09。"
+            },
+            {
+              "id": "accounting-principles-12",
+              "title": "所有者权益",
+              "scope": "实收资本（股本）、资本公积、其他综合收益与留存收益的核算，以及利润分配顺序和所有者权益变动。",
+              "keyPoints": [
+                "实收资本（股本）的确认与核算",
+                "资本公积（资本溢价/股本溢价、其他资本公积）的来源与用途",
+                "其他综合收益的构成与结转",
+                "留存收益（盈余公积、未分配利润）与利润分配顺序",
+                "所有者权益变动表基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-accounting-assets-liabilities-04 的 B 项（股本溢价计入资本公积）对应本点，全题主归 accounting-principles-09。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "收入、费用和利润",
+          "points": [
+            {
+              "id": "accounting-principles-13",
+              "title": "收入、费用与利润",
+              "scope": "收入确认五步法与主要业务收入核算，销售费用、管理费用、财务费用等期间费用，营业利润、利润总额与净利润的构成，以及所得税费用和利润分配基础。",
+              "keyPoints": [
+                "收入确认五步法与“客户取得相关商品控制权时确认收入”标准",
+                "销售商品、提供劳务等主要收入业务的核算",
+                "期间费用：销售费用、管理费用、财务费用",
+                "营业利润、利润总额与净利润的构成与计算",
+                "所得税费用、利润分配顺序与每股收益基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-income-analysis-01"
+              ],
+              "mappingNote": "旧 ky-accounting-income-analysis-01（营业利润计算，含营业外收入与所得税费用的干扰）归本点；旧点其余题按内容拆分至财务管理财务分析：-02、-03 与 -04 归 accounting-financial-management-12/13（-04 的 A/B 项对应本点收入确认与期间费用）。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "财务报告",
+          "points": [
+            {
+              "id": "accounting-principles-14",
+              "title": "财务报表体系与现金流量表",
+              "scope": "资产负债表、利润表、现金流量表、所有者权益变动表与附注的结构、编制与勾稽，重点为现金流量表的经营、投资、筹资活动分类与间接法调整。",
+              "keyPoints": [
+                "资产负债表的结构、编制与平衡",
+                "利润表的结构、编制与利润形成",
+                "现金流量表的编制基础：现金及现金等价物",
+                "经营活动、投资活动、筹资活动现金流量的分类",
+                "现金流量表直接法与间接法、所有者权益变动表及附注"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-principles-reporting-02"
+              ],
+              "mappingNote": "旧 ky-accounting-principles-reporting-02（间接法计算经营活动现金流量净额）归本点；旧点其余题分别归会计等式（02）、会计循环与报表勾稽（04）及会计政策/估计变更（15）。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "会计调整",
+          "points": [
+            {
+              "id": "accounting-principles-15",
+              "title": "会计政策、会计估计变更与差错更正",
+              "scope": "会计政策变更与会计估计变更的区分、会计处理（追溯调整法与未来适用法）、前期差错更正，以及资产负债表日后事项基础。",
+              "keyPoints": [
+                "会计政策变更的条件与追溯调整法",
+                "会计估计变更的判断与未来适用法",
+                "会计政策变更与会计估计变更的区分（如固定资产折旧年限变更）",
+                "前期差错更正的会计处理",
+                "资产负债表日后事项与披露基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-principles-reporting-04"
+              ],
+              "mappingNote": "旧 ky-accounting-principles-reporting-04 主归本点：B 会计估计变更采用未来适用法、C 折旧年限变更属会计估计变更、D 会计政策变更的条件均属本点；A 可靠性要求对应 accounting-principles-01。旧题只映射一次，迁移时建议保留 B/C/D 或改写为会计政策与会计估计专项多选。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accounting-financial-management",
+      "title": "财务管理",
+      "positioning": "面向会计学、财务管理等专业课及 MPAcc 相关专业课，按财务管理总论、货币时间价值与风险收益、资本预算、资本成本与资本结构、营运资金管理、股利政策、财务分析与价值评估组织；不深入高级衍生品定价、复杂并购重组与投资学微观结构。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "财务管理总论",
+          "points": [
+            {
+              "id": "accounting-financial-management-01",
+              "title": "财务管理目标、代理问题与财务管理环境",
+              "scope": "财务管理的概念、内容与环节，财务管理目标及其比较，股东与经营者、股东与债权人的代理冲突与协调，以及财务管理环境。",
+              "keyPoints": [
+                "财务管理的概念、内容与财务管理环节",
+                "财务管理目标：利润最大化、股东财富最大化、企业价值最大化",
+                "股东与经营者、股东与债权人之间的代理问题与协调机制",
+                "财务管理环境：经济环境、金融环境、法律环境",
+                "财务管理组织、财务经理职责与财务决策类型"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-accounting-finance-management-04 的 C 项（股东财富最大化与代理问题）对应本点，全题主归管理会计变动成本法考点（accounting-management-04）。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "货币时间价值与风险收益",
+          "points": [
+            {
+              "id": "accounting-financial-management-02",
+              "title": "货币时间价值与年金",
+              "scope": "复利终值与现值、各类年金的计算、名义利率与实际利率，以及货币时间价值在筹资、投资和估价中的应用。",
+              "keyPoints": [
+                "资金时间价值的概念与复利终值、现值",
+                "普通年金终值与现值",
+                "预付年金、递延年金与永续年金",
+                "名义利率与实际利率、连续复利基础",
+                "利率的构成与期限结构基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            },
+            {
+              "id": "accounting-financial-management-03",
+              "title": "风险与收益、资本资产定价模型",
+              "scope": "单项资产与资产组合的风险收益衡量、系统风险与非系统风险、β 系数、资本资产定价模型（CAPM）与证券市场线。",
+              "keyPoints": [
+                "单项资产的风险与收益衡量：期望值、方差、标准差、变异系数",
+                "资产组合的期望收益、方差、协方差与相关系数",
+                "系统风险与非系统风险、β 系数",
+                "资本资产定价模型（CAPM）与证券市场线",
+                "风险溢价、必要报酬率与风险态度"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "资本预算",
+          "points": [
+            {
+              "id": "accounting-financial-management-04",
+              "title": "项目现金流量估算",
+              "scope": "资本预算项目现金流量的构成（初始、营业、终结现金流量），营业现金净流量的计算，所得税、折旧与营运资本对现金流量的影响。",
+              "keyPoints": [
+                "项目现金流量的构成与估算原则：增量、税后、实际现金流",
+                "初始现金流量、营运资本垫支与机会成本",
+                "营业现金净流量的计算（直接法/间接法）及折旧、所得税影响",
+                "终结现金流量：净残值、营运资本收回",
+                "沉没成本、机会成本与通货膨胀的处理"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点；旧 ky-accounting-finance-management-03 第(1)问（年折旧额与营业现金净流量计算）对应本点，全题主归资本预算决策指标（accounting-financial-management-05）。"
+            },
+            {
+              "id": "accounting-financial-management-05",
+              "title": "资本预算决策指标与投资决策",
+              "scope": "净现值（NPV）、内部收益率（IRR）、静态与动态投资回收期、盈利指数（PI）的计算与决策规则，以及互斥项目和不确定性条件下的投资决策。",
+              "keyPoints": [
+                "净现值（NPV）的计算与决策规则",
+                "内部收益率（IRR）的计算、插值法与决策规则",
+                "静态与动态投资回收期、盈利指数（PI）",
+                "NPV、IRR 与回收期法的比较及互斥项目决策",
+                "项目不确定性分析：敏感性分析、情景分析基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-finance-management-03"
+              ],
+              "mappingNote": "旧 ky-accounting-finance-management-03 为项目投资综合题，主归本点：第(2)问 NPV、第(3)问静态回收期及与 NPV 比较、第(4)问 IRR 与决策；第(1)问营业现金净流量估算对应项目现金流量（accounting-financial-management-04）。原旧点按题拆分：-01 归管理会计本量利（accounting-management-03）、-02 归资本成本（accounting-financial-management-06）、-04 归管理会计变动成本法（accounting-management-04）。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "资本成本与资本结构",
+          "points": [
+            {
+              "id": "accounting-financial-management-06",
+              "title": "个别资本成本与加权平均资本成本",
+              "scope": "债务资本成本、优先股与普通股资本成本、留存收益资本成本，以及加权平均资本成本（WACC）的计算与权重确定。",
+              "keyPoints": [
+                "资本成本的概念、作用与构成",
+                "债务资本成本：税前与税后",
+                "普通股资本成本：资本资产定价模型、股利增长模型、债券收益率加风险溢价",
+                "优先股与留存收益资本成本",
+                "加权平均资本成本（WACC）与权重选择（账面价值、市场价值、目标资本结构）"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-finance-management-02"
+              ],
+              "mappingNote": "旧 ky-accounting-finance-management-02（税后债务成本与 WACC 计算）归本点。"
+            },
+            {
+              "id": "accounting-financial-management-07",
+              "title": "杠杆效应",
+              "scope": "经营杠杆、财务杠杆与总杠杆的含义、计量及其与经营风险、财务风险和企业价值的关系。",
+              "keyPoints": [
+                "经营杠杆（DOL）与经营风险",
+                "财务杠杆（DFL）与财务风险",
+                "总杠杆（DTL）与销售变动对每股收益的影响",
+                "杠杆系数的计算与影响因素",
+                "杠杆与资本结构决策的关系"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            },
+            {
+              "id": "accounting-financial-management-08",
+              "title": "资本结构理论与决策",
+              "scope": "资本结构的概念与影响因素，MM 定理、权衡理论与优序融资理论，以及每股收益无差别点法、比较资本成本法等资本结构决策方法。",
+              "keyPoints": [
+                "资本结构的概念、影响因素与最佳资本结构",
+                "MM 定理（无税与有税）及其命题",
+                "权衡理论、代理成本与优序融资理论",
+                "资本结构决策：每股收益无差别点法、比较资本成本法",
+                "财务困境成本与资本结构调整"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "营运资金管理",
+          "points": [
+            {
+              "id": "accounting-financial-management-09",
+              "title": "营运资金与流动资产管理",
+              "scope": "营运资金的概念与管理策略，现金管理、应收账款管理与存货管理的基本模型和决策方法。",
+              "keyPoints": [
+                "营运资金的概念、特点与管理策略",
+                "现金管理：持有动机、成本与最佳现金持有量（存货模型、随机模型）",
+                "应收账款管理：信用标准、信用条件与收账政策",
+                "存货管理：经济订货批量（EOQ）、订货点与保险储备",
+                "现金周转期与营运资金管理效率"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            },
+            {
+              "id": "accounting-financial-management-10",
+              "title": "短期融资与营运资金融资策略",
+              "scope": "短期借款、商业信用、短期融资券等短期融资方式及其成本，以及配合型、激进型、保守型营运资金融资策略。",
+              "keyPoints": [
+                "短期借款与短期融资券",
+                "商业信用与现金折扣成本",
+                "应付账款、预收账款等自然融资",
+                "营运资金融资策略：配合型、激进型、保守型",
+                "短期融资成本与风险比较"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "股利政策",
+          "points": [
+            {
+              "id": "accounting-financial-management-11",
+              "title": "股利政策与股利分配",
+              "scope": "股利分配程序与支付方式，股利无关论与股利相关论，以及剩余股利、固定股利等常见股利政策及其选择。",
+              "keyPoints": [
+                "股利分配程序与股利支付方式（现金股利、股票股利、股票回购）",
+                "股利无关论与股利相关论：信号传递、税差、代理理论",
+                "剩余股利政策与固定股利政策",
+                "固定股利支付率、稳定增长与低正常加额外股利政策",
+                "影响股利政策的因素与股利政策选择"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "财务分析",
+          "points": [
+            {
+              "id": "accounting-financial-management-12",
+              "title": "财务比率分析",
+              "scope": "偿债能力、营运能力、盈利能力与成长能力等财务比率的计算与评价，以及现金流量分析与比率分析的评价标准。",
+              "keyPoints": [
+                "偿债能力：流动比率、速动比率、现金比率、资产负债率、利息保障倍数",
+                "营运能力：存货周转率、应收账款周转率、总资产周转率及周转天数",
+                "盈利能力：营业净利率、总资产净利率、净资产收益率、毛利率",
+                "成长能力与现金流量比率",
+                "财务比率分析的评价标准与注意事项"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-income-analysis-03"
+              ],
+              "mappingNote": "旧 ky-accounting-income-analysis-03 为财务报表综合分析题，主归本点：第(1)问偿债比率、第(2)问营运比率与周转天数、第(3)问盈利能力与杜邦验证；第(3)问杜邦验证、第(4)问比率分析局限对应杜邦分析与综合财务分析（accounting-financial-management-13）。旧点按题拆分：-01 归会计学收入费用利润（accounting-principles-13），-02、-04 归本课程财务分析。"
+            },
+            {
+              "id": "accounting-financial-management-13",
+              "title": "杜邦分析体系与综合财务分析",
+              "scope": "杜邦分析体系下净资产收益率的分解与驱动因素分析，以及综合财务分析的局限与改进。",
+              "keyPoints": [
+                "杜邦分析体系：ROE＝营业净利率×总资产周转率×权益乘数",
+                "各驱动因素变动对净资产收益率的影响分析",
+                "杜邦分析的应用与局限",
+                "财务比率分析的局限性：会计政策、季节性、非财务因素等",
+                "综合财务分析与业绩评价方法的衔接"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-income-analysis-02",
+                "qb-v1-ky-accounting-income-analysis-04"
+              ],
+              "mappingNote": "旧 ky-accounting-income-analysis-02（杜邦体系下 ROE 变动）与 -04（收入确认、期间费用、杜邦分析、流动比率局限综合多选）归本点；-04 的 C 项杜邦分析、D 项流动比率局限为本点核心，A 项收入确认、B 项期间费用属会计学收入、费用与利润（accounting-principles-13）。旧题只映射一次，迁移时建议保留 C/D 或改写为财务分析专项多选。旧点 -03 主归财务比率分析（accounting-financial-management-12）。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "企业价值评估",
+          "points": [
+            {
+              "id": "accounting-financial-management-14",
+              "title": "企业价值评估基础",
+              "scope": "企业价值评估的基本方法，包括现金流量折现法、相对价值法与 EVA 等，以及评估假设与参数选择。",
+              "keyPoints": [
+                "企业价值评估的概念、对象与假设",
+                "现金流量折现法：自由现金流量与加权平均资本成本",
+                "相对价值法：市盈率、市净率、市销率等乘数",
+                "EVA 与企业价值评估",
+                "评估方法的选择与局限性"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；与 C1 组公司金融的企业价值评估内容存在交叉，待合并 taxonomy 时确认分工，待后续补题。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accounting-management",
+      "title": "管理会计",
+      "positioning": "面向会计学、财务管理等专业课及 MPAcc 相关专业课，按管理会计总论、成本性态与本量利分析、预测与短期经营决策、长期投资决策、全面预算、标准成本与差异分析、责任会计与业绩评价、作业成本法组织；资本成本、资本结构与资本预算的财务决策归财务管理，本课程侧重管理会计方法与内部管理应用。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "管理会计总论",
+          "points": [
+            {
+              "id": "accounting-management-01",
+              "title": "管理会计的概念、职能与信息特征",
+              "scope": "管理会计的定义、对象与职能，管理会计与财务会计的区别和联系，管理会计信息质量要求与职业道德。",
+              "keyPoints": [
+                "管理会计的定义、目标与职能（预测、决策、规划、控制、评价）",
+                "管理会计与财务会计的区别与联系",
+                "管理会计的内容体系与信息特征",
+                "管理会计信息质量要求与职业道德",
+                "管理会计的发展历程与战略管理会计基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "成本性态与本量利分析",
+          "points": [
+            {
+              "id": "accounting-management-02",
+              "title": "成本性态与混合成本分解",
+              "scope": "成本按性态的分类（固定成本、变动成本、混合成本）、相关范围假设，以及混合成本的分解方法。",
+              "keyPoints": [
+                "成本性态与成本分类：固定成本、变动成本、混合成本",
+                "相关范围与成本性态的假设",
+                "混合成本的分解：高低点法、散布图法、回归分析法",
+                "总成本模型：y＝a＋bx",
+                "成本性态分析在管理决策中的应用"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点；旧 ky-accounting-finance-management-04 的 A 项（成本性态）对应本点，全题主归变动成本法与完全成本法（accounting-management-04）。"
+            },
+            {
+              "id": "accounting-management-03",
+              "title": "本量利分析与保本点、保利点",
+              "scope": "本量利分析的基本假设与模型，边际贡献、保本点、保利点、安全边际与敏感性分析。",
+              "keyPoints": [
+                "本量利分析的基本假设与基本公式",
+                "边际贡献、单位边际贡献与边际贡献率",
+                "保本销售量、保本销售额与保本作业率",
+                "保利点与目标利润分析",
+                "安全边际、敏感性分析与多品种本量利分析"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-finance-management-01"
+              ],
+              "mappingNote": "旧 ky-accounting-finance-management-01（保本销售量与保本销售额计算）归本点；原旧点为财务管理与管理会计基础综合点，按题拆分：-02、-03 归财务管理，-01、-04 归管理会计。"
+            },
+            {
+              "id": "accounting-management-04",
+              "title": "变动成本法与完全成本法",
+              "scope": "变动成本法与完全成本法的成本构成、利润计算差异及其原因，以及两种方法在存货计价和业绩评价中的适用性。",
+              "keyPoints": [
+                "变动成本法与完全成本法的成本构成",
+                "固定制造费用的处理：期间费用与产品成本",
+                "两种方法下营业利润差异及原因分析",
+                "两种方法下存货计价与利润表差异",
+                "变动成本法的优缺点与对外报告调整"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-accounting-finance-management-04"
+              ],
+              "mappingNote": "旧 ky-accounting-finance-management-04 主归本点：B 变动成本法与完全成本法（固定制造费用处理）为核心，A 成本性态对应 accounting-management-02，D 标准成本差异责任对应 accounting-management-10，C 股东财富最大化与代理问题属财务管理目标（accounting-financial-management-01）。旧题只映射一次，迁移时建议保留 A/B 或改写为变动成本法专项多选。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "预测分析与短期经营决策",
+          "points": [
+            {
+              "id": "accounting-management-05",
+              "title": "预测分析",
+              "scope": "销售预测、成本预测、利润预测与资金需要量预测的基本方法，包括定性预测与定量预测。",
+              "keyPoints": [
+                "预测分析的基本程序、原则与种类",
+                "销售预测：定性方法与趋势分析、回归分析等定量方法",
+                "成本预测：高低点法、回归分析法与目标成本预测",
+                "利润预测：本量利分析、目标利润与利润敏感性分析",
+                "资金需要量预测：销售百分比法与回归分析法"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            },
+            {
+              "id": "accounting-management-06",
+              "title": "短期经营决策：相关成本与差量分析",
+              "scope": "短期经营决策的相关成本概念、差量分析、贡献毛益分析，以及自制或外购、亏损产品处置、特殊订单、定价等典型决策。",
+              "keyPoints": [
+                "相关成本与无关成本：沉没成本、机会成本、付现成本、专属成本",
+                "差量分析、贡献毛益分析与成本无差别点法",
+                "生产决策：自制或外购、亏损产品是否停产、特殊订单接受",
+                "定价决策：成本导向、市场导向与亏损产品定价",
+                "约束资源条件下的产品组合决策与短期决策风险"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "长期投资决策",
+          "points": [
+            {
+              "id": "accounting-management-07",
+              "title": "长期投资决策方法与应用",
+              "scope": "长期投资决策的现金流量估算、净现值、内部收益率、回收期与盈利指数等方法，以及互斥项目与不确定性条件下的决策。",
+              "keyPoints": [
+                "长期投资决策的特点、程序与现金流量估算",
+                "净现值（NPV）、内部收益率（IRR）与盈利指数（PI）",
+                "静态与动态投资回收期",
+                "互斥项目比较、资本限量与设备更新决策",
+                "投资决策的不确定性分析与风险调整"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点；方法与财务管理资本预算（accounting-financial-management-04/05）相通，本课程侧重管理会计决策应用；旧 ky-accounting-finance-management-03 主归财务管理资本预算决策指标（accounting-financial-management-05），不在此重复映射。若负责人认为两课程不应重复设点，可删除本点，管理会计变为 12 点。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "全面预算",
+          "points": [
+            {
+              "id": "accounting-management-08",
+              "title": "全面预算体系与编制方法",
+              "scope": "全面预算的概念、体系与编制程序，固定预算、弹性预算、滚动预算、零基预算等预算编制方法及其适用性。",
+              "keyPoints": [
+                "全面预算的概念、作用与体系（经营预算、财务预算、资本预算）",
+                "全面预算的编制程序与组织",
+                "固定预算与弹性预算",
+                "滚动预算与零基预算",
+                "预算编制中的行为问题与预算松弛"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            },
+            {
+              "id": "accounting-management-09",
+              "title": "营业预算与财务预算的编制",
+              "scope": "销售预算、生产预算、直接材料、直接人工、制造费用、销售与管理费用预算，以及现金预算和预计财务报表的编制。",
+              "keyPoints": [
+                "销售预算与生产预算",
+                "直接材料、直接人工与制造费用预算",
+                "销售费用与管理费用预算",
+                "现金预算：现金收入、现金支出、现金余缺与融资",
+                "预计利润表、预计资产负债表与预算平衡"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "标准成本与差异分析",
+          "points": [
+            {
+              "id": "accounting-management-10",
+              "title": "标准成本法与成本差异分析",
+              "scope": "标准成本的制定，直接材料、直接人工、变动制造费用与固定制造费用差异的计算与分析，以及差异责任的归属。",
+              "keyPoints": [
+                "标准成本的概念、种类与制定",
+                "直接材料价格差异与用量差异",
+                "直接人工工资率差异与效率差异",
+                "变动制造费用与固定制造费用差异（两差异、三差异法）",
+                "成本差异的责任归属与例外管理"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点；旧 ky-accounting-finance-management-04 的 D 项（直接材料价格差异与用量差异的责任归属）对应本点，全题主归变动成本法（accounting-management-04）。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "责任会计与业绩评价",
+          "points": [
+            {
+              "id": "accounting-management-11",
+              "title": "责任会计与责任中心",
+              "scope": "责任会计的基本内容、责任中心的划分（成本中心、利润中心、投资中心）及其业绩评价指标，以及内部转移价格。",
+              "keyPoints": [
+                "责任会计的概念、原则与责任中心",
+                "成本中心、利润中心与投资中心的业绩评价",
+                "投资报酬率（ROI）与剩余收益（RI）",
+                "内部转移价格的类型与选择",
+                "责任报告与责任预算"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            },
+            {
+              "id": "accounting-management-12",
+              "title": "业绩评价：EVA、平衡计分卡与关键绩效指标",
+              "scope": "经济增加值（EVA）、平衡计分卡（BSC）与关键绩效指标（KPI）等业绩评价方法的基本原理、指标设计与应用。",
+              "keyPoints": [
+                "经济增加值（EVA）的计算与调整事项",
+                "平衡计分卡的四个维度：财务、客户、内部业务流程、学习与成长",
+                "关键绩效指标（KPI）与目标管理",
+                "业绩评价方法的选择、结合与局限",
+                "业绩评价与激励机制基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；平衡计分卡同时在管理学原理控制与绩效评价考点（management-principles-15）出现，本课程侧重 EVA、BSC 的财务业绩评价应用；旧 ky-management-control-strategy-04 的 B 项 BSC 主归管理学原理（锚点 management-principles-07，跨点 15），建议迁移时协调分工、避免重复出题。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "作业成本法",
+          "points": [
+            {
+              "id": "accounting-management-13",
+              "title": "作业成本法与作业管理基础",
+              "scope": "作业成本法的基本概念、成本动因、作业成本计算程序，以及作业管理与作业基础预算基础。",
+              "keyPoints": [
+                "作业成本法的产生背景与基本概念（作业、成本动因、作业中心）",
+                "作业成本法的计算程序：资源成本分配到作业、作业成本分配到产品",
+                "作业成本法与传统成本计算方法的比较",
+                "作业管理（ABM）与增值作业、非增值作业",
+                "作业成本法的适用条件与局限"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management-principles",
+      "title": "管理学原理",
+      "positioning": "面向管理学学硕及相关专业课（各校自命题），按管理导论、管理环境与社会责任、决策、计划与目标管理、战略管理、组织设计与人力资源管理、领导、激励、沟通、控制等管理职能组织；不针对 199 管理类联考，不考冷门管理学派与具体企业案例数据。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "管理导论",
+          "points": [
+            {
+              "id": "management-principles-01",
+              "title": "管理的概念、职能与管理者角色技能",
+              "scope": "管理的定义、性质与基本职能，管理者的角色（明茨伯格）与技能（卡茨），以及管理者的层次与技能结构。",
+              "keyPoints": [
+                "管理的定义、性质与基本职能（计划、组织、领导、控制）",
+                "管理者的角色：人际关系角色、信息传递角色、决策制定角色",
+                "管理者的技能：技术技能、人际技能、概念技能",
+                "管理层次与管理技能结构：基层、中层、高层",
+                "管理者的素质、责任与有效管理标准"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-intro-decision-04"
+              ],
+              "mappingNote": "旧 ky-management-intro-decision-04 为跨点综合多选，主归本点（A 项管理者角色与技能）；B 项 PEST/SWOT/五力战略分析归战略管理过程与战略分析（management-principles-07），C 项企业社会责任归管理环境与社会责任（management-principles-03），D 项权变理论归管理理论演进（management-principles-02）。旧题只映射一次，迁移时建议保留 A 项或改写为管理者角色与技能专项多选。"
+            },
+            {
+              "id": "management-principles-02",
+              "title": "管理理论演进",
+              "scope": "古典管理理论（泰勒科学管理、法约尔一般管理、韦伯行政组织）、行为科学理论、现代管理理论主要学派与权变思想。",
+              "keyPoints": [
+                "泰勒的科学管理理论：动作与时间研究、标准化、差别计件工资、计划与执行分离",
+                "法约尔的一般管理理论与管理十四项原则、管理五职能",
+                "韦伯的理想行政组织体系（官僚制）与法理型权威",
+                "梅奥人际关系学说、霍桑试验与行为科学",
+                "现代管理理论主要学派与权变理论"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-intro-decision-01"
+              ],
+              "mappingNote": "旧 ky-management-intro-decision-01（管理理论代表人物与贡献）归本点；旧点其余题按题拆分：-02 归决策方法与决策树（management-principles-05），-03 归决策过程、理性与有限理性（management-principles-04），-04 主归管理者角色与技能（management-principles-01）。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "管理环境与社会责任",
+          "points": [
+            {
+              "id": "management-principles-03",
+              "title": "管理环境、企业社会责任与管理伦理",
+              "scope": "组织的一般环境与任务环境、环境不确定性，企业社会责任的内涵与层次、利益相关者管理，以及管理伦理与伦理决策。",
+              "keyPoints": [
+                "组织环境：一般环境与任务环境、环境不确定性",
+                "PEST 分析与环境机会、威胁识别",
+                "企业社会责任的内涵与层次：经济、法律、伦理、慈善责任",
+                "利益相关者管理与卡罗尔 CSR 模型",
+                "管理伦理、伦理困境与伦理决策基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-intro-decision-04 的 C 项（企业社会责任）对应本点，全题主归 management-principles-01。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "决策",
+          "points": [
+            {
+              "id": "management-principles-04",
+              "title": "决策过程、理性与有限理性",
+              "scope": "决策的含义、要素与类型，科学决策的一般程序，完全理性与有限理性、满意原则，以及影响决策的因素与群体决策基础。",
+              "keyPoints": [
+                "决策的含义、要素与类型（程序化/非程序化、确定型/风险型/不确定型）",
+                "科学决策的一般程序：识别问题、确定目标、拟定方案、评价选择、实施反馈",
+                "完全理性与有限理性、西蒙的满意原则",
+                "影响决策的因素：环境、信息、组织文化、决策者",
+                "群体决策的优缺点与常见决策偏差"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-intro-decision-03"
+              ],
+              "mappingNote": "旧 ky-management-intro-decision-03 主归本点：第(1)问科学决策程序、第(2)问有限理性与改进措施为核心；第(3)问目标管理与 SMART 对应计划与目标管理（management-principles-06）。旧题只映射一次，迁移时建议保留前两问或改写为决策过程专项。"
+            },
+            {
+              "id": "management-principles-05",
+              "title": "决策方法与决策树",
+              "scope": "定性决策方法与定量决策方法，风险型决策的决策树与期望值法，不确定型决策准则，以及决策方法的选择。",
+              "keyPoints": [
+                "定性决策方法：头脑风暴、德尔菲、名义群体法",
+                "确定型决策与量本利分析基础",
+                "风险型决策：决策树与期望值法",
+                "不确定型决策准则：乐观、悲观、最小最大后悔值等",
+                "决策方法的选择、信息价值与决策风险"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-intro-decision-02"
+              ],
+              "mappingNote": "旧 ky-management-intro-decision-02（决策树、市场调查信息价值与期望净收益比较）归本点。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "计划与目标管理",
+          "points": [
+            {
+              "id": "management-principles-06",
+              "title": "计划工作、目标管理与战略计划",
+              "scope": "计划的含义、作用、类型与编制过程，目标管理（MBO）与 SMART 原则，目标分解与跟踪，以及滚动计划法等计划方法。",
+              "keyPoints": [
+                "计划的概念、作用与类型（长期/短期、战略/战术/作业）",
+                "计划编制过程与滚动计划法、网络计划技术基础",
+                "目标管理（MBO）的基本思想与过程",
+                "SMART 原则与目标设定",
+                "目标分解、责任落实与跟踪反馈"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-intro-decision-03 第(3)问（目标管理与 SMART）对应本点，全题主归 management-principles-04。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "战略管理",
+          "points": [
+            {
+              "id": "management-principles-07",
+              "title": "战略管理过程与战略分析",
+              "scope": "战略与战略管理的概念、战略层次与战略管理过程，PEST、SWOT、五力模型、价值链等战略分析工具，以及战略选择、实施与控制。",
+              "keyPoints": [
+                "战略与战略管理的概念、战略管理过程",
+                "战略层次：公司层战略、业务层战略、职能层战略",
+                "宏观环境 PEST 与行业竞争五力模型",
+                "SWOT 分析与价值链分析",
+                "战略选择、战略实施与控制基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-control-strategy-04"
+              ],
+              "mappingNote": "旧 ky-management-control-strategy-04 为跨点综合多选，主归本点（C 战略管理层次与过程、D 波特五力模型）；B 平衡计分卡属控制方法与绩效评价（management-principles-15），A 控制类型属控制过程与类型（management-principles-14）。旧 ky-management-intro-decision-04 的 B 项（PEST/SWOT/五力）也对应本点。旧题只映射一次，迁移时建议保留 C/D 或改写为战略管理专项多选。"
+            },
+            {
+              "id": "management-principles-08",
+              "title": "竞争战略与公司层战略",
+              "scope": "波特一般竞争战略（成本领先、差异化、集中化）及其适用条件与风险，公司层战略（成长型、稳定型、收缩型）、多元化、并购与国际化基础。",
+              "keyPoints": [
+                "波特一般竞争战略：成本领先、差异化、集中化",
+                "竞争战略的适用条件、风险与“陷入中间”",
+                "公司层战略：成长型、稳定型与收缩型战略",
+                "多元化战略与并购战略基础",
+                "国际化战略与战略联盟基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-control-strategy-02"
+              ],
+              "mappingNote": "旧 ky-management-control-strategy-02（集中差异化战略判断）归本点；旧点其余题按题拆分：-01 归控制过程与类型（management-principles-14），-03 归人力资源管理（management-principles-10），-04 主归战略管理过程与战略分析（management-principles-07）。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "组织",
+          "points": [
+            {
+              "id": "management-principles-09",
+              "title": "组织设计与组织结构",
+              "scope": "组织设计的任务、原则与影响因素，组织结构类型（直线制、职能制、事业部制、矩阵制、网络型等）及优缺点，管理幅度、层级、部门化、集权与分权。",
+              "keyPoints": [
+                "组织设计的任务、原则与影响因素",
+                "组织结构类型：直线制、职能制、事业部制、矩阵制、网络型",
+                "管理幅度与管理层级、扁平结构与锥形结构",
+                "部门化方式与职权配置：集权、分权、授权",
+                "正式化、机械式组织与有机式组织"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-organization-behavior-01"
+              ],
+              "mappingNote": "旧 ky-management-organization-behavior-01（职能制组织结构判断）归本点；原旧点其余题按内容归组织行为学：-02 知觉与归因（management-organizational-behavior-03）、-03 组织变革与组织文化（management-organizational-behavior-15）、-04 群体决策与冲突管理（management-organizational-behavior-11）。"
+            },
+            {
+              "id": "management-principles-10",
+              "title": "人力资源管理",
+              "scope": "人力资源规划、工作分析与职位设计、招聘与甄选、培训与开发、绩效管理、薪酬福利与劳动关系。",
+              "keyPoints": [
+                "人力资源规划与工作分析",
+                "招聘渠道、甄选方法与录用",
+                "培训开发与职业生涯管理",
+                "绩效管理与绩效考核方法（KPI、OKR、360 度等）",
+                "薪酬福利设计与劳动关系基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-control-strategy-03"
+              ],
+              "mappingNote": "旧 ky-management-control-strategy-03 为人力资源管理综合案例，覆盖工作分析、招聘选拔、培训开发、绩效管理、薪酬管理与劳动关系，主归本点。本点为人力资源管理一章的合并考点；若需更细粒度，可在定稿时拆为“工作分析与招聘选拔”“培训、绩效与薪酬激励”两个考点（课程变为 16 点），旧题按小问或选项拆分的建议。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "领导",
+          "points": [
+            {
+              "id": "management-principles-11",
+              "title": "领导理论",
+              "scope": "领导与管理的区别、领导特质理论、行为理论（领导风格、管理方格等）与权变理论（菲德勒模型、路径-目标理论、领导成员交换等）。",
+              "keyPoints": [
+                "领导与管理的区别、领导的概念与要素",
+                "领导特质理论与领导行为理论（领导风格、管理方格）",
+                "菲德勒权变模型：情境有利度与领导风格匹配",
+                "路径-目标理论与领导成员交换理论",
+                "领导理论在管理实践中的应用"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-leadership-motivation-02（菲德勒权变模型）与 -04 的 C 项（路径-目标理论）按内容归组织行为学领导理论（management-organizational-behavior-07）；本课程保留领导理论考点以覆盖管理学原理大纲，待后续补题。"
+            },
+            {
+              "id": "management-principles-12",
+              "title": "激励理论",
+              "scope": "激励的含义与过程，内容型激励理论（需要层次、双因素、成就需要）、过程型激励理论（期望、公平、目标设置、强化）及其管理应用。",
+              "keyPoints": [
+                "激励的概念、过程与激励—绩效关系",
+                "内容型激励理论：马斯洛需要层次、赫茨伯格双因素、麦克利兰成就需要",
+                "过程型激励理论：弗鲁姆期望理论、亚当斯公平理论",
+                "目标设置理论与强化理论",
+                "激励理论在薪酬、认可与工作设计中的应用"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-leadership-motivation-01（双因素）与 -03（期望、公平、目标设置、强化）按内容归组织行为学激励理论（management-organizational-behavior-05/06）；本课程保留激励理论考点以覆盖管理学原理大纲，待后续补题。"
+            },
+            {
+              "id": "management-principles-13",
+              "title": "沟通与谈判",
+              "scope": "沟通过程、沟通渠道与网络、沟通障碍与改进，倾听与反馈，以及谈判的基本策略与技巧。",
+              "keyPoints": [
+                "沟通过程：发送者、编码、信息、通道、解码、接收者、反馈与噪声",
+                "正式沟通与非正式沟通、沟通渠道与网络",
+                "沟通障碍：语言、情绪、过滤、选择性知觉、信息过载等",
+                "有效沟通：倾听、反馈、双向沟通与冲突处理",
+                "谈判基础：立场与利益、BATNA 与双赢谈判"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-leadership-motivation-04（沟通过程、管理沟通、路径-目标与谈判）主归组织行为学沟通考点（management-organizational-behavior-08），其 C 项归 OB-07、D 项归 OB-09；本课程保留沟通与谈判考点以覆盖管理学原理大纲，待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "控制",
+          "points": [
+            {
+              "id": "management-principles-14",
+              "title": "控制过程、类型与控制系统",
+              "scope": "控制的含义、过程与原则，前馈控制、同期控制与反馈控制，以及控制系统设计、有效控制与例外管理。",
+              "keyPoints": [
+                "控制的含义、目的与原则",
+                "控制过程：确立标准、衡量绩效、纠正偏差",
+                "前馈控制、同期控制与反馈控制",
+                "控制系统设计与有效控制的基本要求",
+                "例外管理与控制中的行为问题"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-control-strategy-01"
+              ],
+              "mappingNote": "旧 ky-management-control-strategy-01（前馈、同期与反馈控制判断）归本点；旧 ky-management-control-strategy-04 的 A 项（控制类型）也对应本点，全题主归战略管理过程与战略分析（management-principles-07）。"
+            },
+            {
+              "id": "management-principles-15",
+              "title": "控制方法与绩效评价",
+              "scope": "预算控制、财务控制、审计控制与平衡计分卡等控制方法，以及组织绩效评价与控制系统有效性。",
+              "keyPoints": [
+                "预算控制与财务控制",
+                "审计控制与内部控制系统",
+                "平衡计分卡的四个维度与指标体系",
+                "目标管理、KPI 与绩效考核方法的结合",
+                "控制系统的有效性评价与持续改进"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-control-strategy-04 的 B 项（平衡计分卡）对应本点，全题主归 management-principles-07。平衡计分卡同时在管理会计业绩评价考点（accounting-management-12）出现，建议合并时协调出题分工。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management-organizational-behavior",
+      "title": "组织行为学",
+      "positioning": "面向管理学学硕及相关专业课（各校自命题），按个体行为、群体行为与组织行为三个层次组织：个体差异与知觉归因、态度与激励、领导与沟通、群体与团队、冲突与谈判、组织结构与文化、组织变革与发展；不考心理测量与统计细节，不针对 199 管理类联考，不涉及具体企业案例数据。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "组织行为学导论",
+          "points": [
+            {
+              "id": "management-organizational-behavior-01",
+              "title": "组织行为学的概念、研究层次与研究方法",
+              "scope": "组织行为学的概念、研究对象与学科性质，个体、群体、组织三个分析层次，组织行为学的发展与研究方法。",
+              "keyPoints": [
+                "组织行为学的概念、研究对象与学科性质",
+                "个体、群体、组织三个分析层次",
+                "组织行为学的发展历程：科学管理、人际关系学说、行为科学",
+                "组织行为学的研究方法与研究伦理",
+                "组织行为学与心理学、社会学、管理学的关系"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "个体心理与行为",
+          "points": [
+            {
+              "id": "management-organizational-behavior-02",
+              "title": "能力、人格与价值观",
+              "scope": "能力与智力差异、人格特质与人格测量、价值观与工作价值观，以及个体与组织匹配。",
+              "keyPoints": [
+                "能力、智力与胜任力",
+                "人格特质理论（大五人格等）与人格测量基础",
+                "价值观、工作价值观与代际差异",
+                "个人—组织匹配与人员甄选启示",
+                "个体差异对行为与绩效的影响"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            },
+            {
+              "id": "management-organizational-behavior-03",
+              "title": "知觉与归因",
+              "scope": "知觉的过程与影响因素、社会知觉偏差，归因理论与基本归因错误、自我服务偏差，以及知觉与归因在管理中的应用。",
+              "keyPoints": [
+                "知觉的概念、过程与影响因素",
+                "社会知觉偏差：首因效应、近因效应、晕轮效应、刻板印象、对比效应",
+                "归因理论：海德归因理论、凯利三维归因模型",
+                "基本归因错误与自我服务偏差",
+                "知觉与归因在绩效评价、招聘和沟通中的应用"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-organization-behavior-02"
+              ],
+              "mappingNote": "旧 ky-management-organization-behavior-02（基本归因错误判断）归本点；原旧点其余题按内容拆分至组织变革与组织文化（management-organizational-behavior-15）、群体决策与群体思维（management-organizational-behavior-11），-01 归管理学原理组织设计（management-principles-09）。"
+            },
+            {
+              "id": "management-organizational-behavior-04",
+              "title": "态度、工作满意度与情绪",
+              "scope": "态度的构成与态度—行为关系、工作满意度、组织承诺、情绪与情绪劳动、工作压力管理。",
+              "keyPoints": [
+                "态度的 ABC 结构（认知、情感、行为意向）与态度—行为关系",
+                "工作满意度的内涵、影响因素与测量",
+                "组织承诺与员工敬业度",
+                "情绪、情绪劳动与情绪智力",
+                "工作压力来源与压力管理"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；待后续补题。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "激励理论",
+          "points": [
+            {
+              "id": "management-organizational-behavior-05",
+              "title": "内容型激励理论",
+              "scope": "马斯洛需要层次理论、赫茨伯格双因素理论、麦克利兰成就需要理论等内容型激励理论及其管理应用。",
+              "keyPoints": [
+                "马斯洛需要层次理论",
+                "赫茨伯格双因素理论：保健因素与激励因素",
+                "麦克利兰成就需要理论",
+                "内容型激励理论的比较与评价",
+                "需要理论对工作设计与激励的启示"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-leadership-motivation-01"
+              ],
+              "mappingNote": "旧 ky-management-leadership-motivation-01（双因素理论保健因素判断）归本点；原旧点其余题按题拆分：-02 归领导理论（management-organizational-behavior-07），-03 归过程型激励理论（management-organizational-behavior-06），-04 主归沟通（management-organizational-behavior-08），其 C 项路径-目标理论对应 07、D 项谈判对应 09。"
+            },
+            {
+              "id": "management-organizational-behavior-06",
+              "title": "过程型激励理论",
+              "scope": "弗鲁姆期望理论、亚当斯公平理论、目标设置理论与强化理论等过程型激励理论，以及激励理论的综合应用。",
+              "keyPoints": [
+                "弗鲁姆期望理论：期望值、工具性与效价",
+                "亚当斯公平理论：投入产出比与公平感恢复",
+                "目标设置理论：目标难度、具体性与反馈",
+                "强化理论：正强化、负强化、惩罚与消退",
+                "激励理论的综合应用与激励方案设计"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-leadership-motivation-03"
+              ],
+              "mappingNote": "旧 ky-management-leadership-motivation-03（期望理论、公平理论、目标设置、强化理论综合案例）归本点；第(3)问改进措施涉及工作设计与奖励机制，可与管理学原理激励理论（management-principles-12）交叉引用。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "领导与沟通",
+          "points": [
+            {
+              "id": "management-organizational-behavior-07",
+              "title": "领导理论",
+              "scope": "领导与管理的区别、领导特质理论、行为理论与权变理论（菲德勒模型、路径-目标理论、领导成员交换等）。",
+              "keyPoints": [
+                "领导与管理的区别、领导的概念与要素",
+                "领导特质理论与领导行为理论（领导风格、管理方格）",
+                "菲德勒权变模型：领导者—成员关系、任务结构、职位权力",
+                "路径-目标理论与领导成员交换理论",
+                "领导理论在管理实践中的应用"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-leadership-motivation-02"
+              ],
+              "mappingNote": "旧 ky-management-leadership-motivation-02（菲德勒权变模型情境判断）归本点；旧 -04 的 C 项（路径-目标理论）也对应本点，全题主归沟通（management-organizational-behavior-08）。管理学原理保留领导理论考点（management-principles-11），该旧题不重复映射。"
+            },
+            {
+              "id": "management-organizational-behavior-08",
+              "title": "沟通",
+              "scope": "沟通过程、沟通渠道与网络、沟通障碍与改进，倾听与反馈，以及组织沟通与跨文化沟通基础。",
+              "keyPoints": [
+                "沟通过程：发送者、编码、信息、通道、解码、接收者、反馈与噪声",
+                "正式沟通与非正式沟通、沟通渠道与网络",
+                "单向沟通与双向沟通、沟通障碍及改进",
+                "倾听、反馈与有效沟通技能",
+                "组织沟通与跨文化沟通基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-leadership-motivation-04"
+              ],
+              "mappingNote": "旧 ky-management-leadership-motivation-04 为跨点综合多选，主归本点（A 沟通过程、B 单向/双向沟通）；C 项路径-目标理论归领导理论（management-organizational-behavior-07），D 项谈判与 BATNA 归谈判（management-organizational-behavior-09）。旧题只映射一次，迁移时建议保留 A/B 或改写为沟通专项多选。"
+            },
+            {
+              "id": "management-organizational-behavior-09",
+              "title": "谈判",
+              "scope": "谈判的概念、类型与过程，立场与利益、BATNA、分配型谈判与整合型谈判，以及谈判策略与技巧。",
+              "keyPoints": [
+                "谈判的概念、类型与谈判过程",
+                "立场与利益、BATNA 与保留价格",
+                "分配型谈判与整合型谈判",
+                "谈判策略：竞争、合作、妥协与双赢",
+                "谈判中的沟通、情绪与文化差异"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-leadership-motivation-04 的 D 项（谈判立场、利益与 BATNA）对应本点，全题主归沟通（management-organizational-behavior-08）。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "群体与团队",
+          "points": [
+            {
+              "id": "management-organizational-behavior-10",
+              "title": "群体与团队基础",
+              "scope": "群体的概念、类型与发展阶段，群体结构（角色、规范、地位、凝聚力、规模），团队类型、团队角色与团队建设。",
+              "keyPoints": [
+                "群体的概念、类型与群体发展阶段",
+                "群体结构：角色、规范、地位、凝聚力与群体规模",
+                "群体规范的形成与对成员行为的影响",
+                "团队与群体的区别、团队类型与团队角色",
+                "团队建设、团队效能与团队决策基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-organization-behavior-04 的 A 项（群体规范）对应本点，全题主归群体决策与群体思维（management-organizational-behavior-11）。"
+            },
+            {
+              "id": "management-organizational-behavior-11",
+              "title": "群体决策与群体思维",
+              "scope": "群体决策的优点与局限、群体思维、群体极化、群体决策技术（头脑风暴、德尔菲、名义群体法等）。",
+              "keyPoints": [
+                "群体决策与个体决策的比较、群体决策的优缺点",
+                "群体思维（groupthink）的表现、成因与防范",
+                "群体极化：冒险转移与谨慎转移",
+                "群体决策技术：头脑风暴、德尔菲法、名义群体法",
+                "群体决策质量与决策参与"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-organization-behavior-04"
+              ],
+              "mappingNote": "旧 ky-management-organization-behavior-04 为跨点综合多选，主归本点（B 群体思维、C 群体极化）；A 项群体规范属群体与团队基础（management-organizational-behavior-10），D 项冲突管理属冲突管理与权力政治（management-organizational-behavior-12）。旧题只映射一次，迁移时建议保留 B/C 或改写为群体决策专项多选。"
+            },
+            {
+              "id": "management-organizational-behavior-12",
+              "title": "冲突管理与权力政治",
+              "scope": "冲突的概念、类型与冲突过程，功能性与失调性冲突，冲突管理策略，以及权力、政治行为与组织公正。",
+              "keyPoints": [
+                "冲突的概念、类型与冲突过程",
+                "功能性冲突与失调性冲突、冲突水平的判断",
+                "冲突管理策略：竞争、合作、妥协、回避、迁就",
+                "权力来源、权力结构与组织政治行为",
+                "组织公正、信任与冲突预防"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-organization-behavior-04 的 D 项（冲突管理应区分功能性与失调性冲突）对应本点，全题主归群体决策与群体思维（management-organizational-behavior-11）。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "组织行为",
+          "points": [
+            {
+              "id": "management-organizational-behavior-13",
+              "title": "组织结构与设计",
+              "scope": "组织结构的基本类型与设计原则、结构对行为的影响、组织设计与环境、战略、技术、规模的匹配。",
+              "keyPoints": [
+                "组织结构的基本类型：职能制、事业部制、矩阵制、网络型等",
+                "组织结构设计维度：专业化、部门化、管理幅度、集权分权、正式化",
+                "组织结构对员工行为与绩效的影响",
+                "组织设计与环境、战略、技术、规模的匹配",
+                "组织结构选择与组织有效性"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-organization-behavior-03 第(1)问（事业部制与职能制比较）对应本点，全题主归组织变革与发展（management-organizational-behavior-15）；旧 -01（职能制判断）归管理学原理组织设计（management-principles-09）。"
+            },
+            {
+              "id": "management-organizational-behavior-14",
+              "title": "组织文化",
+              "scope": "组织文化的概念、层次、类型与功能，组织文化的形成、维系与传播，以及组织文化对行为与变革的影响。",
+              "keyPoints": [
+                "组织文化的概念、特征与层次（物质层、行为层、制度层、精神层）",
+                "组织文化的类型与功能",
+                "组织文化的形成、维系与传播：创始人、故事、仪式、语言",
+                "组织文化对个体与群体行为的影响",
+                "组织文化建设与跨文化管理基础"
+              ],
+              "sourceQuestionIds": [],
+              "mappingNote": "新设考点，本轮无旧题映射；旧 ky-management-organization-behavior-03 第(3)问（组织文化在变革中的作用）对应本点，全题主归组织变革与发展（management-organizational-behavior-15）。"
+            },
+            {
+              "id": "management-organizational-behavior-15",
+              "title": "组织变革与发展",
+              "scope": "组织变革的动因、阻力来源与克服、组织变革过程与模型，以及组织发展、组织学习与创新基础。",
+              "keyPoints": [
+                "组织变革的动因与类型",
+                "组织变革阻力的来源：个体、群体、组织与外部",
+                "克服变革阻力的策略：沟通、参与、培训、领导与激励",
+                "组织变革过程与模型（勒温三阶段模型等）",
+                "组织发展、组织学习与创新基础"
+              ],
+              "sourceQuestionIds": [
+                "qb-v1-ky-management-organization-behavior-03"
+              ],
+              "mappingNote": "旧 ky-management-organization-behavior-03 为组织变革综合题，主归本点（第(2)问变革阻力来源、第(3)问降低阻力措施与组织文化作用）；第(1)问事业部制与职能制比较对应组织结构与设计（management-organizational-behavior-13）及管理学原理组织设计（management-principles-09）。旧题只映射一次，迁移时可保留为组织变革专项或拆分。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "本组为 C2（会计与财务管理、管理学），共 5 门课程、38 章、72 个考点；旧 9 个知识点、35 道旧题全部且只映射一次（无遗漏、无重复），40 个考点暂无旧题（sourceQuestionIds 为空）。各课程考点数：会计学 15、财务管理 14、管理会计 13、管理学原理 15、组织行为学 15，均在约 8–15 个范围内。各课程旧题数：会计学 12、财务管理 5、管理会计 2、管理学原理 9、组织行为学 7。",
+    "旧 ky-accounting 四点按题拆分：ky-accounting-principles-reporting -01→accounting-principles-02、-02→accounting-principles-14、-03→accounting-principles-04、-04→accounting-principles-15；ky-accounting-assets-liabilities -01→accounting-principles-08、-02→accounting-principles-05、-03→accounting-principles-06、-04→accounting-principles-09；ky-accounting-income-analysis -01→accounting-principles-13、-02→accounting-financial-management-13、-03→accounting-financial-management-12、-04→accounting-financial-management-13；ky-accounting-finance-management -01→accounting-management-03、-02→accounting-financial-management-06、-03→accounting-financial-management-05、-04→accounting-management-04；v1 uni-economics-accounting-bookkeeping -01→accounting-principles-02、-02→accounting-principles-03、-03→accounting-principles-03。",
+    "旧 ky-management 四点按内容归位：ky-management-intro-decision -01→management-principles-02、-02→management-principles-05、-03→management-principles-04、-04→management-principles-01；ky-management-control-strategy -01→management-principles-14、-02→management-principles-08、-03→management-principles-10、-04→management-principles-07；ky-management-organization-behavior -01→management-principles-09、-02→management-organizational-behavior-03、-03→management-organizational-behavior-15、-04→management-organizational-behavior-11；ky-management-leadership-motivation -01→management-organizational-behavior-05、-02→management-organizational-behavior-07、-03→management-organizational-behavior-06、-04→management-organizational-behavior-08。管理学原理共 9 题，组织行为学共 7 题。",
+    "跨点主归属与改写提示（旧题只映射一次）：① v1 会计 -03 归 accounting-principles-03，兼及 04/13；② ky-accounting-principles-reporting-03 归 accounting-principles-04，兼及 02/03；③ ky-accounting-principles-reporting-04 归 accounting-principles-15，A 项对应 01；④ ky-accounting-assets-liabilities-04 归 accounting-principles-09，B 项对应 12、D 项对应 11；⑤ ky-accounting-income-analysis-03 归 accounting-financial-management-12，杜邦验证与比率局限对应 13；⑥ ky-accounting-income-analysis-04 归 accounting-financial-management-13，A/B 项对应 accounting-principles-13；⑦ ky-accounting-finance-management-03 归 accounting-financial-management-05，第(1)问现金流对应 04；⑧ ky-accounting-finance-management-04 归 accounting-management-04，A 项对应 02、D 项对应 10、C 项对应 accounting-financial-management-01；⑨ ky-management-intro-decision-03 归 management-principles-04，第(3)问 MBO/SMART 对应 06；⑩ ky-management-intro-decision-04 归 management-principles-01，B/C/D 项分别对应 07/03/02；⑪ ky-management-control-strategy-04 归 management-principles-07，A/B 项分别对应 14/15；⑫ ky-management-organization-behavior-03 归 management-organizational-behavior-15，第(1)问事业部制对应 OB-13 与 management-principles-09；⑬ ky-management-organization-behavior-04 归 management-organizational-behavior-11，A/D 项分别对应 OB-10/12；⑭ ky-management-leadership-motivation-04 归 management-organizational-behavior-08，C/D 项分别对应 OB-07/09。",
+    "v1 会计基础 3 题原为大学基础/标准难度，迁移时需按会计学/财务管理专业课考研深度复核或改写；其中 v1 -03 为借贷记账、会计等式与利润影响综合题，建议保留综合题或拆分小问。",
+    "【待负责人确认·财务报表分析归属】本稿将财务比率分析、杜邦分析与比率分析局限放在财务管理（accounting-financial-management-12/13），会计学只承担财务报表编制与勾稽（accounting-principles-14）；旧 ky-accounting-income-analysis-04 主归财务管理 point 13，其 A/B 项跨会计学 point 13。若希望会计学承担财务报表分析，可将财务管理 12/13 移入会计学，或两课各设部分。",
+    "【待负责人确认·长期投资决策边界】管理会计设 accounting-management-07（长期投资决策方法与应用）以覆盖管理会计教材，但旧 ky-accounting-finance-management-03 主归财务管理资本预算（accounting-financial-management-05），管理会计 point 07 暂无旧题；若两课程不应重复设点，可删除 accounting-management-07（管理会计变为 12 点），并在 positioning 中明确长期投资决策归财务管理。",
+    "【待负责人确认·管理学原理与组织行为学边界】本稿将职能制旧题（org-01）归管理学原理组织设计，将组织变革/文化、归因、群体决策/冲突、领导、激励、沟通旧题归组织行为学；故管理学原理的领导（11）、激励（12）、沟通与谈判（13）及管理环境（03）、计划与目标管理（06）、控制方法与绩效评价（15）考点暂无旧题，组织行为学的组织结构与设计（13）等考点也暂无旧题。若希望管理学原理承接部分领导/激励旧题，可将 lead-01、lead-02 移入 management-principles-11/12；若希望两个课程 8/8 分配，可将 org-01 移入 OB-13。",
+    "【待负责人确认·平衡计分卡重复】管理学原理控制与绩效评价（management-principles-15）与管理会计业绩评价（accounting-management-12）均包含 BSC；旧 ky-management-control-strategy-04 的 B 项主归管理学原理。建议合并 taxonomy 时明确分工：管理学原理侧重 BSC 四维度与控制/战略应用，管理会计侧重 EVA、BSC 的财务业绩评价与指标设计，避免重复出题。",
+    "【待负责人确认·考点粒度】会计学 point 09 将无形资产、投资性房地产与资产减值合并为一个考点；管理学原理 point 10 将人力资源管理（工作分析、招聘、培训、绩效、薪酬、劳动关系）合并为一个综合考点。如需更细，可分别拆为“无形资产与投资性房地产/资产减值”和“工作分析与招聘选拔/培训、绩效与薪酬激励”，两课程各增至 16 点；本稿按约 8–15 点控制暂不拆分。",
+    "【待负责人确认·跨组重叠】财务管理与 C1 组公司金融、投资学在资本预算、资本成本、风险收益、股利政策、企业价值评估等方面存在内容重叠；财务管理 point 14（企业价值评估基础）为新增空考点。建议合并 taxonomy 时与 C1 协调分工与题量；本稿只负责会计方向财务管理课程清单。",
+    "【空考点】本组 40 个考点暂无旧题（会计学 5、财务管理 10、管理会计 11、管理学原理 6、组织行为学 8）；下一阶段需按每点约 4 题补齐，本轮不写新题。空考点包括新增的金融资产、长期股权投资、负债、所有者权益等，以及财务管理/管理会计/管理学原理中较多基础与拓展考点。",
+    "【无法归属旧题】35 道旧题均能在本组 5 门课程中找到内容匹配的考点，无无法归属、需移出本组或需转交其他组的旧题；所有跨点题均已在对应 mappingNote 记录主归属、跨点内容与改写/拆分建议，待负责人确认。"
+  ]
+}

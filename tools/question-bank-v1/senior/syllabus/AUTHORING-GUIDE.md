@@ -3,9 +3,11 @@
 > 面向：9 个学科的写手、独立验证者与后续维护者  
 > 适用范围：`senior/syllabus/`
 
+> **2027-01-01 持续扩充说明**：在首版 9 门高考科目（65 模块 / 396 个知识点）基础上，本指南新增“拓展方向（`layer: "extension"`）”规则，用于 senior 知识网络的 v1 方向（天文与地球、经济与决策、学习与心理、计算机与逻辑）。首批落库“计算机与逻辑”（slug=`tech`）。拓展方向不属于统一高考 9 科必考范围，须在 `scopeNote`、手册与验证报告中明确标注；其 `gextCategoryId` 为 `null`、`relatedGext` 可为空，不适用 80% 题组关联率要求；题组/题目缺口登记在 `reports/EXPANSION-BACKLOG.md`。9 门高考科目的原有字段、校验标准与独立验证要求保持不变。持续扩充记录见 `reports/EXPANSION-LOG.md`。
+
 ## 1. 目标与边界
 
-本库要解决的不是“再多出几道题”，而是先把 **9 门高考文化科目的知识点做全、做细、做成可学的内容**：
+本库要解决的不是“再多出几道题”，而是先把 **9 门高考文化科目的知识点做全、做细、做成可学的内容**，并逐步补齐 senior 网络中的高中拓展/素养方向：
 
 - 以《普通高中课程标准（2017 年版 2020 年修订）》的**必修 + 选择性必修**内容要求为主要范围依据；
 - 以《中国高考评价体系》的“一核四层四翼”作为能力与情境参照（它不是考试大纲，也不是范围规范）；
@@ -25,7 +27,7 @@
 
 - 原始通知：<http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html>（教材〔2020〕3号）
 - 官方附件：<http://www.moe.gov.cn/srcsite/A26/s8001/202006/W020200603315372317586.zip>
-- 本库留存：`sources/official/` 下 10 份 PDF（课程方案 + 9 科课程标准），来源、SHA-256、页数见 `sources/manifest.json` 与 `sources/README.md`。
+- 本库留存：`sources/official/` 下 11 份 PDF（课程方案 + 9 门高考科目课程标准 + 拓展方向所用的信息技术课程标准），来源、SHA-256、页数见 `sources/manifest.json` 与 `sources/README.md`。
 - 检索文本：`sources/extracted/<subject>.txt`，由 PDF 抽取，含 `=== PAGE N ===` 分页标记。**PAGE N 是 PDF 文件的物理页序号（从 1 起）**，不是书上印刷页码；`curriculumRef.pages` 可用“PDF 第 N 页 / 第 N–M 页”定位。
 - 参考框架：教育部《中国高考评价体系》答记者问（<http://www.moe.gov.cn/jyb_xwfb/s271/202001/t20200107_414613.html>）；中国教育考试网考试大纲栏目（<https://www.neea.cn/xhtml1/folder/1509/4950-1.htm>，抓取时可见最新条目为 2019 年；国家层面近年未发布统一现行高考考纲，故不能把 2019 大纲直接当现行范围）。
 
@@ -214,7 +216,7 @@ node syllabus/tools/validate-syllabus.mjs --subject=<slug>
 ```
 
 - 验证者逐点核查后，如发现错误/漏项，报告结论标“未通过/有修改后通过（待修复后复核）”；写手修订后由原验证者复核并更新报告；只有全部关闭后才可算通过。
-- 最终审计会检查 9 份报告齐全、五个字段/结论/关联覆盖等；报告中的“issue”类行需明确是已关闭或非阻塞，便于审计区分。
+- 最终审计会检查每个学科/方向一份验证报告齐全、五个字段/结论/关联覆盖等；报告中的“issue”类行需明确是已关闭或非阻塞，便于审计区分。
 
 ## 6. 生成与最终交付
 
@@ -228,8 +230,8 @@ node syllabus/tools/audit-syllabus.mjs
 
 生成：
 
-- `syllabus/knowledge.json`：9 科合并的机器可读知识库；
-- `syllabus/subjects/<slug>.md`：9 份人读学科知识手册；
+- `syllabus/knowledge.json`：全部学科/方向合并的机器可读知识库；
+- `syllabus/subjects/<slug>.md`：每个学科/方向一份人读知识手册；
 - `syllabus/INDEX.md`：全部知识点索引；
 - `syllabus/reports/VALIDATION.md`、`COVERAGE.md`、`SUMMARY.md`、`WORKLOG.md`。
 
@@ -250,3 +252,31 @@ node syllabus/tools/audit-syllabus.mjs
 - 检索文本：`syllabus/sources/extracted/`
 - 已验收题库：`extension/taxonomy-plan.json`、`extension/bank/points/`
 - 现有总览：`TAXONOMY.md`、`extension/README.md`
+
+## 9. 拓展方向（`layer: "extension"`）与持续扩充（2027-01-01 起）
+
+### 9.1 定位与范围
+
+- senior 知识网络包含 9 门高考科目和 4 个 v1 方向（天文与地球、经济与决策、学习与心理、计算机与逻辑）。v1 方向尚未全部进入 gks 知识层；拓展方向按“高中拓展/素养方向”定位，**不属于统一高考 9 科必考范围**。
+- 首批拓展方向为“计算机与逻辑”（`id: gks-tech`、`slug: tech`），首批只纳入《普通高中信息技术课程标准（2017年版2020年修订）》可支撑的数据、算法、网络、信息系统与信息安全模块；形式逻辑（命题逻辑与真值表、三段论、常见逻辑谬误）待补权威来源后另批纳入，不得用不存在的来源硬写。
+- 9 门高考科目的 `layer` 省略或写 `gaokao`；拓展方向写 `layer: "extension"`。不得改变现有 9 科 slug、ID 与既有内容。
+
+### 9.2 计划与字段
+
+- `plan.json`：每新增一个拓展方向，须有 `id`（`gks-<slug>`）、`slug`、`title`、`layer: "extension"`、`gextCategoryId: null`、`sourceResourceId`（必须在 `sources/manifest.json` 中）、`targetPoints`、`minPointsPerModule`、`scopeNote`、`sourceNote` 与 `modules`；同步更新 `totalTargetPoints`。
+- 知识点数据文件仍为 `data/<slug>/<moduleId>.json`，模块内字段、字数、条数、`curriculumRef`、`contentRequirements`、`knowledge`、`formulas`、`methods`、`commonMistakes`、`examFocus`、`boundary` 与首版一致；`id` 为 `gks-<slug>-<kebab>`，标题在方向内唯一。
+- 拓展方向首批暂不映射 `gext-*` 题组（`relatedGext` 均为 `[]`），不得为了关联率编造映射；如后续确有语义对应的已有 gext 题组，经人工确认并独立复核后可少量映射，但不适用 80% 关联率要求。题目/题组缺口登记到 `reports/EXPANSION-BACKLOG.md`；原有 9 门高考科目仍按 `relatedGext` 规则校验与统计。
+- `examFocus` 仍为必填（≥30 字），但对拓展方向须写明“不属于统一高考 9 科必考范围”，说明可用于信息素养/学业水平/校本拓展等场景；不得写成高考必考承诺。
+
+### 9.3 来源与校验
+
+- 每个拓展方向的首要依据应录入 `sources/official/` 与 `sources/extracted/`，更新 `sources/manifest.json`（含标题、机构、URL/SHA-256、PDF 页数、抽取文本与用途说明）和 `sources/README.md`；`curriculumRef.pages` 使用 PDF 物理页，页码不得超过该来源页数。需要多来源时，先扩展计划/校验/构建/审计（如 `sourceResourceIds` 与逐点 `sourceId`），不得用单一来源页码冒充多来源引文。
+- 工具已支持 `layer: "extension"`：`validate-syllabus.mjs`、`build-syllabus.mjs`、`audit-syllabus.mjs` 以 9 门高考科目 + N 个拓展方向为校验对象，保留原有 9 科的严格校验；`audit-syllabus.mjs` 校验每个学科/方向一份验证报告。不得把 9 门高考科目改成其他数量，也不得为通过校验而放宽字段、页码、覆盖或完整性要求。
+- 新增拓展方向须由未参与写作者独立验证，报告写入 `reports/verification/<slug>.md`，须含验证者、日期、结论、覆盖核对、独立核验、问题清单、修复与复核，结论为“通过”；审计要求报告提到 `gks-<slug>` 及该方向各模块。若新增来源/工具逻辑，验证者也应复核这些改动及对原 9 科的无回归。
+
+### 9.4 持续扩充流程与台账
+
+- 每次扩充前先跑基线校验/构建/审计；记录修改前备份到系统临时目录；失败可回滚。
+- 每轮将规模、来源、增补/修改清单、校验与独立复核结论、题目缺口、下一优先项追加到 `reports/EXPANSION-LOG.md`；维护 `reports/EXPANSION-BACKLOG.md`。
+- 优先顺序：现有 9 科中有权威依据的缺口/过粗点；4 个 v1 方向从 0 到 1 的知识层；其他有权威依据的新方向/课程；题目候选与已有题组映射。不要为凑点数或关联率硬加内容/题组。
+- 如扩展方向/课程或新增多来源，须同步更新本指南、`README.md`、`reports/SUMMARY.md`、`reports/WORKLOG.md` 与审计说明；新增方向未经验证前只可进入 backlog，不得写入正式 `data/`。

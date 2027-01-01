@@ -5,19 +5,19 @@
   "categoryTitle": "数学",
   "officialSubject": "数学",
   "anchorCount": 16,
-  "pointCount": 102,
-  "targetPoints": 101,
+  "pointCount": 108,
+  "targetPoints": 108,
   "allowedRange": [
-    96,
-    103
+    103,
+    113
   ],
   "anchors": [
     {
       "anchorId": "jext-math-real-numbers",
       "anchorTitle": "有理数与实数",
       "level": "basic",
-      "targetPoints": 8,
-      "pointCount": 8,
+      "targetPoints": 9,
+      "pointCount": 9,
       "points": [
         {
           "id": "jfine-math-real-numbers-01",
@@ -225,6 +225,33 @@
             "负整数指数幂",
             "根式化简"
           ]
+        },
+        {
+          "id": "jfine-math-real-numbers-09",
+          "title": "科学记数法表示小于1的正数",
+          "grades": [
+            "八年级"
+          ],
+          "domain": "数与代数",
+          "difficulty": "basic",
+          "summary": "理解负整数指数幂的意义，会用科学记数法表示绝对值小于 1 的正数，并能把科学记数法表示的数还原为小数。",
+          "keyPoints": [
+            "绝对值小于 1 的正数可表示为 a×10⁻ⁿ，其中 1≤a<10，n 为正整数。",
+            "确定负指数时，看把原数的小数点向右移动几位才能得到 a，指数就是移动位数的相反数。",
+            "把 a×10⁻ⁿ 还原成小数，可把 a 的小数点向左移动 n 位，位数不足时在前面用 0 补足。",
+            "用科学记数法表示的近似数，其精确度由 a 的末位数字在原数中所处的数位确定。"
+          ],
+          "examFocus": "常在选择题、填空题中考查用科学记数法表示较小的正数、还原原数或确定精确度，关键是数清小数点移动的位数并保证 1≤a<10。",
+          "commonMistakes": [
+            "把 0.000 035 写成 35×10⁻⁶ 或 0.35×10⁻⁴，不符合 1≤a<10。",
+            "确定负指数时少数或多算小数点移动位数，导致 10 的指数出错。",
+            "误认为科学记数法只能表示较大的数，遇到小于 1 的正数仍用正指数表示。"
+          ],
+          "aliases": [
+            "科学记数法表示小数",
+            "小数科学记数法",
+            "负指数科学记数法"
+          ]
         }
       ]
     },
@@ -232,8 +259,8 @@
       "anchorId": "jext-math-integral-expressions",
       "anchorTitle": "整式与因式分解",
       "level": "basic",
-      "targetPoints": 7,
-      "pointCount": 7,
+      "targetPoints": 8,
+      "pointCount": 8,
       "points": [
         {
           "id": "jfine-math-integral-expressions-01",
@@ -414,6 +441,32 @@
             "化简求值",
             "整体代入",
             "代数式求值"
+          ]
+        },
+        {
+          "id": "jfine-math-integral-expressions-08",
+          "title": "乘法公式的几何背景",
+          "grades": [
+            "八年级"
+          ],
+          "domain": "数与代数",
+          "difficulty": "basic",
+          "summary": "能用面积拼图解释平方差公式与完全平方公式，理解公式的几何背景，体会数形结合思想。",
+          "keyPoints": [
+            "两个边长分别为 a、b 的正方形和两个长 a、宽 b 的长方形可拼成边长 a+b 的正方形，面积关系即 (a+b)²=a²+2ab+b²。",
+            "a>b>0 时，边长 a 的正方形去掉边长 b 的小正方形，剩余部分可拼成长 a+b、宽 a-b 的长方形，故 a²-b²=(a+b)(a-b)。",
+            "完全平方公式也可借助面积模型解释；用面积图验证公式时，各部分面积之和等于整体面积。"
+          ],
+          "examFocus": "常在选择题、填空题或探究题中考查用面积拼图验证乘法公式、由图形面积写出代数恒等式，关键是找准各部分面积与边长的对应关系。",
+          "commonMistakes": [
+            "把 (a+b)² 的几何面积误认为 a²+b²，漏掉两个 ab 对应的面积。",
+            "在平方差公式的拼图中，把长方形的长 a+b 与宽 a-b 对应错，导致面积关系写反。",
+            "认为面积拼图可以代替一般代数推理，忽略图形说明通常只针对正数边长。"
+          ],
+          "aliases": [
+            "乘法公式几何背景",
+            "面积拼图",
+            "数形结合"
           ]
         }
       ]
@@ -1274,8 +1327,8 @@
       "anchorId": "jext-math-quadratic-functions",
       "anchorTitle": "二次函数",
       "level": "advanced",
-      "targetPoints": 7,
-      "pointCount": 7,
+      "targetPoints": 9,
+      "pointCount": 9,
       "points": [
         {
           "id": "jfine-math-quadratic-functions-01",
@@ -1461,6 +1514,59 @@
             "动点问题",
             "二次函数综合"
           ]
+        },
+        {
+          "id": "jfine-math-quadratic-functions-08",
+          "title": "二次函数图象与系数的关系",
+          "grades": [
+            "九年级"
+          ],
+          "domain": "数与代数",
+          "difficulty": "standard",
+          "summary": "能根据抛物线开口方向、对称轴和与 y 轴交点等图象特征，判断 a、b、c 的符号及 a+b+c、a-b+c 等代数式的符号。",
+          "keyPoints": [
+            "a 的符号决定开口方向，|a| 决定开口大小；c 的符号决定抛物线与 y 轴交点的位置。",
+            "对称轴 x=-b/(2a)：在 y 轴左侧时 a、b 同号，在 y 轴右侧时 a、b 异号，与 y 轴重合时 b=0。",
+            "由 x=1 时 y=a+b+c、x=-1 时 y=a-b+c，可结合对应点的纵坐标判断这些代数式的符号。"
+          ],
+          "examFocus": "常以选择题考查由抛物线图象判断 a、b、c 的符号或 a+b+c、a-b+c 等代数式的符号，关键是抓住开口方向、对称轴、与 y 轴交点和特殊点。",
+          "commonMistakes": [
+            "只由对称轴位置判断 b 的符号，没有结合 a 的符号。",
+            "把 c 的符号误由抛物线与 x 轴交点的位置判断，忽略 c 对应与 y 轴交点。",
+            "把 a-b+c 误当成 x=1 时的函数值，或把 a+b+c 误当成 x=-1 时的函数值。"
+          ],
+          "aliases": [
+            "二次函数系数",
+            "图象与系数",
+            "系数符号判断"
+          ]
+        },
+        {
+          "id": "jfine-math-quadratic-functions-09",
+          "title": "用二次函数图象求方程近似解",
+          "grades": [
+            "九年级"
+          ],
+          "domain": "数与代数",
+          "difficulty": "standard",
+          "summary": "会用二次函数的图象确定一元二次方程根所在的范围，并通过逐步缩小范围求出满足精确度要求的近似解。",
+          "keyPoints": [
+            "求近似解时，先列表描点画出较准确的抛物线，找出它与 x 轴交点的大致位置，确定根所在区间。",
+            "当图象穿过 x 轴时，根两侧的函数值异号，可在根附近取点列表，逐步缩小根所在的范围。",
+            "按题目要求的精确度（如精确到 0.1）确定近似值，必要时把近似值代入方程或函数式检验。",
+            "利用图象读数通常得到近似值；若交点恰在格点等特殊位置，需结合解析式或计算确认精确根。"
+          ],
+          "examFocus": "常在选择题、填空题或探究题中，结合图象或函数值表格估算一元二次方程的根、确定根所在的范围，关键是读准交点横坐标并逐步缩小区间。",
+          "commonMistakes": [
+            "把交点坐标 (x,0) 中的 0 当作方程的根，或把交点的横坐标读错。",
+            "只凭粗略草图写出近似值，未按题目要求的精确度缩小根的范围并检验。",
+            "抛物线与 x 轴无交点（Δ<0）时仍强行读出近似解。"
+          ],
+          "aliases": [
+            "方程近似解",
+            "图象法估算根",
+            "根的近似值"
+          ]
         }
       ]
     },
@@ -1468,8 +1574,8 @@
       "anchorId": "jext-math-triangles-congruence",
       "anchorTitle": "三角形与全等",
       "level": "basic",
-      "targetPoints": 7,
-      "pointCount": 7,
+      "targetPoints": 8,
+      "pointCount": 8,
       "points": [
         {
           "id": "jfine-math-triangles-congruence-01",
@@ -1658,6 +1764,34 @@
             "线段范围",
             "三边关系"
           ]
+        },
+        {
+          "id": "jfine-math-triangles-congruence-08",
+          "title": "三角形的高、中线与角平分线",
+          "grades": [
+            "八年级"
+          ],
+          "domain": "图形与几何",
+          "difficulty": "basic",
+          "summary": "理解三角形的高、中线与角平分线的概念，知道三角形的重心和稳定性，能正确画出这些线段并作简单判断。",
+          "keyPoints": [
+            "从三角形的一个顶点向对边所在直线作垂线，顶点与垂足之间的线段是三角形的高；连接顶点与对边中点的线段是中线。",
+            "三角形一个内角的平分线与它的对边相交，这个角的顶点与交点之间的线段是三角形的角平分线。",
+            "三角形的三条中线交于一点，这个点叫三角形的重心，重心在三角形内部。",
+            "三角形具有稳定性，四边形不具有稳定性；画高时要注意锐角、直角、钝角三角形中高的位置不同。"
+          ],
+          "examFocus": "常在选择题、填空题中考查三角形高、中线、角平分线的识别与画法，以及重心、稳定性的简单判断，关键是抓住每条线段的两个端点。",
+          "commonMistakes": [
+            "把三角形的高、中线、角平分线当作直线或射线，忽略它们都是线段。",
+            "画钝角三角形的高时，误认为三条高都在三角形内部，漏画对边延长线上的高。",
+            "把三角形的重心当作三条高线的交点，或认为重心在三角形外部。"
+          ],
+          "aliases": [
+            "三角形的高线",
+            "三角形的中线",
+            "三角形的角平分线",
+            "重心"
+          ]
         }
       ]
     },
@@ -1807,8 +1941,8 @@
       "anchorId": "jext-math-similarity-trigonometry",
       "anchorTitle": "相似三角形与锐角三角函数",
       "level": "advanced",
-      "targetPoints": 7,
-      "pointCount": 7,
+      "targetPoints": 8,
+      "pointCount": 8,
       "points": [
         {
           "id": "jfine-math-similarity-trigonometry-01",
@@ -1995,6 +2129,32 @@
             "综合应用",
             "测量问题",
             "辅助线"
+          ]
+        },
+        {
+          "id": "jfine-math-similarity-trigonometry-08",
+          "title": "黄金分割与黄金比",
+          "grades": [
+            "九年级"
+          ],
+          "domain": "图形与几何",
+          "difficulty": "basic",
+          "summary": "了解黄金分割的意义，知道黄金比约为 0.618，能利用黄金比进行简单计算，并结合建筑、艺术实例感受其应用。",
+          "keyPoints": [
+            "把一条线段分成两部分，使较长部分与全长的比等于较短部分与较长部分的比，这样的分割叫黄金分割。",
+            "黄金分割的比值为 (√5-1)/2，约等于 0.618，称为黄金比；一条线段有两个黄金分割点。",
+            "利用黄金比求线段长时，要分清所求是较长线段、较短线段还是全长；建筑、艺术中的黄金分割实例常取 0.618 作近似值。"
+          ],
+          "examFocus": "常在选择题、填空题中考查黄金分割点与黄金比的计算，或结合建筑、艺术实例判断，关键是分清较长线段、较短线段与全长的比例关系。",
+          "commonMistakes": [
+            "已知全长求较长线段时，把黄金比与它的倒数混淆，误乘 1.618。",
+            "认为一条线段只有一个黄金分割点，漏掉另一侧的对称点。",
+            "把黄金分割点当作线段中点，或把黄金比误记为 1/2。"
+          ],
+          "aliases": [
+            "黄金分割",
+            "黄金比",
+            "黄金分割点"
           ]
         }
       ]
@@ -2197,7 +2357,7 @@
       "anchorId": "jext-math-circles",
       "anchorTitle": "圆",
       "level": "advanced",
-      "targetPoints": 7,
+      "targetPoints": 8,
       "pointCount": 8,
       "points": [
         {

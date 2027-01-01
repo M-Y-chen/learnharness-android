@@ -1,6 +1,7 @@
 package com.mychen.learnharness.domain.knowledge
 
 import com.mychen.learnharness.data.model.NotePoint
+import com.mychen.learnharness.domain.seed.SeedPointDetail
 import com.mychen.learnharness.review.ReviewItem
 import com.mychen.learnharness.review.ReviewLimits
 import com.mychen.learnharness.review.ReviewSources
@@ -85,10 +86,24 @@ data class KnowledgeNode(
     val seedRecommended: Boolean = false,
     /** 已关联到该种子点的用户要点标题（可能多条；正文取最近一条）。 */
     val linkedNoteTitles: List<String> = emptyList(),
-    /** 1.9.4 v2：与其它种子点的关联（内容标注的主题/先修关系 + 同一学习会话的关联）；用于星图小簇与连线。 */
+    /** 1.9.4 v2：与其它种子点的关联（内容标注的主题/先修关系 + 同一学习会话的关联）；旧 v3 星图用于小簇与连线。 */
     val seedRelatedPointIds: List<String> = emptyList(),
     /** 1.9.5 v3：2.5D 星图星座主题名（内容关联簇共享；孤立点为空）。 */
     val seedConstellationName: String = "",
+    // ---- 2.0.0 内容 v4 字段（旧 v3 目录为空/默认，星图回落到上面的关联簇 + 星座名逻辑） ----
+    /** 第 2 层分组稳定 id（锚点 / 模块 / 课程 / 岗位族）；非空时云图按它显式分组。 */
+    val seedGroupId: String = "",
+    /** 第 2 层分组显示标题（取代旧星座主题名作为云图第 2 层标签）。 */
+    val seedGroupTitle: String = "",
+    /** 来源层：v1 / ext / jfine / gext / gks / restructure / v2 / job / legacy；用于详情展示。 */
+    val seedLayer: String = "",
+    /** 题库已有的知识点详情（范围、要点、误区、公式、方法、知识讲解、岗位画像等）。 */
+    val seedDetail: SeedPointDetail = SeedPointDetail(),
+    /**
+     * 2.0.0 树形归属连线目标（jfine→锚点、gks→gext 等）；只表示归属，不表示先修/语义关系。
+     * 云图只绘制这些归属连线；[seedRelatedPointIds] 在显式分组模式下不再绘制。
+     */
+    val seedAttributionIds: List<String> = emptyList(),
 )
 
 /**

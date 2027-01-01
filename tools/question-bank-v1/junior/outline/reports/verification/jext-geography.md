@@ -254,3 +254,53 @@
 核对覆盖：10/10 个锚点、78/78 个细点；结构校验 0 error / 0 warning；未发现实质问题。
 
 结论：**通过（全部细点 verified，无未关闭 issue）**
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+### 一、基本信息
+
+- **验证者**：`verify-r5-geography-art`（独立验证子代理）
+- **日期**：2027-01-01
+- **分类**：`jext-geography`（地理）
+- **复核范围**：本轮新增细点 6 个——`jfine-geography-earth-map-10`、`jfine-geography-world-regions-09`、`jfine-geography-world-regions-10`、`jfine-geography-china-territory-08`、`jfine-geography-china-regions-09`、`jfine-geography-sustainability-08`；受影响锚点 5 个——`jext-geography-earth-map`、`jext-geography-world-regions`、`jext-geography-china-territory`、`jext-geography-china-regions`、`jext-geography-sustainability`。本轮 scope 同步锚点 4 个：`jext-geography-earth-map`、`jext-geography-world-regions`、`jext-geography-china-territory`、`jext-geography-sustainability`；`jext-geography-china-regions` 无 scope 变化（旧 scope 已明确“新疆”）。复核后地理合计 84 点（计划目标 84，允许 79–89）。
+- **独立性**：未参与本轮候选起草、合并、范围同步或校验器编写；仅追加本记录，未修改 parts、taxonomy、题库、计划、工具及其他生成物。
+
+### 二、方法与依据
+
+- 通读 5 个受影响 part 的全部既有细点与 6 个新增细点，逐项核对 `title`/`grades`/`domain`/`difficulty`/`summary`/`keyPoints`/`examFocus`/`commonMistakes`/`aliases`；核对新增点与同锚点旧点、同分类邻近锚点的边界与 MECE。
+- 依据 2022 年版义务教育地理课标、2024 年人教版/湘教版教材公共内容，以及各锚点 `summary`/`scope`/`keyPoints`/`avoid`；重点核对五带与极昼极夜、亚洲地形河流气候、西亚石油与水资源、我国临海/内海/岛屿/领海/南海诸岛/钓鱼岛、新疆“三山夹两盆”与坎儿井、地理实验变量控制；核对区域事实、方位、分界线、数据审慎性、图件依赖与信息自给。
+- 对照 `before/taxonomy.json`、`before/fine-points.json`、`before/outline-plan.json`、`before/extension-VALIDATION.md`、`hash-before-expansion.json` 作全量差异比对（旧 1004 点、134 锚点、47 个 scope 同步、冻结层哈希、题库题量）。
+- 只读运行 `node outline/tools/validate-outline.mjs --only=jext-geography,jext-art`，结果 PASS（0 error / 0 warning）；全量只读校验 PASS（15/15 类、134/134 锚点、1077 点）；未运行 build 或 `--write-report`。
+- 修订复核：对复核中提出的 `jfine-geography-world-regions-09.examFocus` 与 `jext-geography-world-regions.avoid` 边界问题，核对最新 part/fine-points/outline/docs/categories：`examFocus` 已改为“常以亚洲地形、河流、气候的文字材料为情境，……”，旧表述“区域图情境”已从相关生成物清除，该点其余字段未变；同时复核 `AUTHORING-GUIDE.md` 目标表、`SUMMARY.md` 范围说明、`BREADTH-AUDIT.md` 模板占位修复。
+
+### 三、逐点结论（6/6 通过）
+
+- **通过** `jfine-geography-earth-map-10` 五带的划分与极昼极夜：五带划分依据、回归线/极圈界线、热带直射、寒带极昼极夜、温带无二者均与课标/教材一致；与 `earth-map-07` 公转、四季形成“公转基础—五带应用”递进；以文字/纬度信息作答，不依赖地图；字段、年级（七年级）、领域、难度（standard）合理。
+- **通过** `jfine-geography-world-regions-09` 亚洲的地形、河流与气候：主要位于东半球和北半球、北冰洋/太平洋/印度洋环绕、跨寒温热三带；高原山地为主、中部高四周低、河流放射状；气候复杂多样、季风显著、大陆性广，缺热带草原与温带海洋性气候（与现行教材/中考口径一致）；与 `weather-climate-05/06` 为“全球气候类型—亚洲区域综合”分工；`examFocus` 已改为文字材料情境，与 `avoid` 一致，信息自给。
+- **通过** `jfine-geography-world-regions-10` 西亚的石油资源与水资源：“五海三洲之地”、波斯湾及其沿岸、主要产油国、海运外运方向、霍尔木兹海峡、干旱缺水与以色列滴灌/喷灌节水农业均准确；与 `world-regions-06` 民居、`china-resources-03/05` 中国水资源/矿产分工；无过精数据。
+- **通过** `jfine-geography-china-territory-08` 我国濒临的海洋与岛屿：渤海—黄海—东海—南海自北向南；台湾岛第一、海南岛第二大岛；渤海与琼州海峡为内海；领海宽度 12 海里；南海诸岛包括东沙、西沙、中沙、南沙群岛；钓鱼岛及其附属岛屿是我国固有领土；表述符合国家版图与海洋权益口径；不依赖地图。
+- **通过** `jfine-geography-china-regions-09` 新疆的三山夹两盆与坎儿井：阿尔泰山、天山、昆仑山夹准噶尔盆地与塔里木盆地；冰雪融水/山地降水补给山麓绿洲；坎儿井由竖井、暗渠、明渠、蓄水池等组成，暗渠减少蒸发；绿洲长绒棉/瓜果、油气、西气东输、节水与荒漠化防治均准确；与 `china-regions-04` 的西北区域整体特征形成“区域—典型区域”深化，非实质重复。
+- **通过** `jfine-geography-sustainability-08` 地理实验方案设计与变量控制：问题/假设、自变量/因变量/无关变量、单一变量、对照、重复、水土流失模拟材料、记录与模拟局限均准确、安全，属 2022 地理课标“设计简单的实验方案，利用模拟、虚拟等方式开展地理实验”；与 `sustainability-06` 观测/调查/绘图分工；与科学探究的方法层交叠属跨分类地理实践要求，未判实质重复；难度 challenge、七/八年级合理。
+
+### 四、scope 同步复核
+
+- `jext-geography-earth-map`：追加“考查五带的划分及太阳直射、极昼极夜现象。”——对应新增 10，必要；仅五带与相关现象，最小；可追溯至 2022 地理课标“地球公转/地球仪”与 2024 人教/湘教七上“地球的运动”；未扩为整块新内容。
+- `jext-geography-world-regions`：追加“考查亚洲的位置、地形、河流与气候特征，以及西亚的石油资源、水资源与节水农业。”——对应新增 09/10；限于两点的具体方面，未扩成整块亚洲/西亚课程；锚点标题“世界居民、大洲与地区”及原 scope“等世界主要地区”已覆盖主题，可追溯至 2022 课标“认识大洲/认识地区”与 2024 人教/湘教七下；必要、最小。
+- `jext-geography-china-territory`：追加“考查我国濒临的海洋、内海、主要岛屿、领海及南海诸岛、钓鱼岛。”——对应新增 08；范围与新增点一一对应，可追溯至 2022 课标“认识中国全貌”及 2024 人教/湘教八上“疆域”；必要、最小。
+- `jext-geography-sustainability`：追加“考查简单地理实验（含模拟实验）的方案设计、变量控制与对照设置。”——对应新增 08；可追溯至 2022 地理课标“地理实践”原文要求与 2024 教材实验；必要、最小。
+- `jext-geography-china-regions`：无 scope 变化；旧 scope 已列“新疆”典型区域及环境特征/发展条件，新增 09 落在其内，不追加合理。
+- 元数据核对：最新 `extension/taxonomy.json` 相对 before 共 47 个锚点仅 scope 变化、0 个其他字段变化；地理 5 个受影响锚点中 4 个 scope 同步、1 个无 scope 变化，锚点顺序/数量不变，其余 5 个地理锚点未改；追加句与 scope-updates/handoff 精确一致，未改 ID/标题/summary/keyPoints/avoid/aliases/v1Links。
+
+### 五、旧点、题库与结构核对
+
+- 旧 1004 个细点对照 `before/fine-points.json` 全字段深度比对：0 修改、0 删除，原相对顺序保持；本轮 73 个新增点全部为追加，地理新增 6 点为 `-10`、`-09`、`-10`、`-08`、`-09`、`-08`，ID 连续，受影响 5 锚点均 8–10 点（≤10）；分类内标题无重复。
+- 地理 84 点难度 basic 22 / standard 46 / challenge 16，年级七/八、领域 5/5 覆盖；均符合 plan。
+- 冻结层：`extension/bank/**` 哈希 0 变化，134 个点文件 × 5 = 670 题，`extension/taxonomy-plan.json`、`extension/reports/verification/**`、`graph/**`、v1 工作区均 0 变化；`extension/reports/VALIDATION.md` 与 before 仅生成时间不同，仍为 PASS、134/134、670 题。
+- 生成物：`outline.json` 地理 84 点、`outline/categories/jext-geography.json` 84 点、`outline/docs/jext-geography.md` 含全部新增点；134 个 part 与 `fine-points.json` 字段一一一致；最新 `outline/reports/VALIDATION.md` PASS（0 error / 0 warning）。
+
+### 六、问题
+
+- 复核中提出的 `jfine-geography-world-regions-09.examFocus`“区域图情境”与锚点 `avoid` 边界不一致问题，已按建议修订为“常以亚洲地形、河流、气候的文字材料为情境，……”；最新 part/generated 文件核对一致，问题关闭。`AUTHORING-GUIDE.md` 目标表、`SUMMARY.md` 范围说明、`BREADTH-AUDIT.md` 模板占位三项收尾问题已复核修复。
+- 未发现其余知识错误、越界、与既有细点实质重复、旧点改写、scope 越权或元数据变动等阻塞问题。
+
+结论：通过（地理新增 6 点、4 个 scope 同步锚点及旧点/题库未改核对通过，无未关闭 issue）

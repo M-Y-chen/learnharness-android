@@ -1,6 +1,6 @@
-# 英语 · 细化考点（86 个）
+# 英语 · 细化考点（92 个）
 
-> 分类：`jext-english` · 锚点：12 个 · 细考点：86 个 · 目标：86 · 版本：jext-fine-1.0
+> 分类：`jext-english` · 锚点：12 个 · 细考点：92 个 · 目标：92 · 版本：jext-fine-1.0
 > 本文件为人类阅读版，由 `tools/build-outline.mjs` 从 `parts/` 生成；机器读取请用 `categories/jext-english.json` 或 `fine-points.json`。
 
 ## 锚点与细点分布
@@ -8,15 +8,15 @@
 | 锚点 | 细考点数 | 目标 |
 |---|---:|---:|
 | 语音、词汇与拼读（`jext-english-phonetics-vocabulary`） | 8 | 8 |
-| 名词、代词与冠词（`jext-english-nouns-pronouns`） | 7 | 7 |
-| 形容词、副词与介词（`jext-english-adjectives-adverbs`） | 7 | 7 |
+| 名词、代词与冠词（`jext-english-nouns-pronouns`） | 8 | 8 |
+| 形容词、副词与介词（`jext-english-adjectives-adverbs`） | 9 | 9 |
 | 动词时态与语态（`jext-english-verb-tenses`） | 9 | 9 |
 | 情态动词与非谓语动词（`jext-english-modal-nonfinite`） | 6 | 6 |
-| 句子成分与基本句型（`jext-english-sentence-patterns`） | 6 | 6 |
+| 句子成分与基本句型（`jext-english-sentence-patterns`） | 8 | 8 |
 | 并列句与复合句（`jext-english-complex-sentences`） | 8 | 8 |
 | 完形填空（`jext-english-cloze`） | 7 | 7 |
 | 阅读理解（`jext-english-reading`） | 8 | 8 |
-| 补全对话与情景交际（`jext-english-dialogue`） | 6 | 6 |
+| 补全对话与情景交际（`jext-english-dialogue`） | 7 | 7 |
 | 任务型阅读与信息转换（`jext-english-task-reading`） | 6 | 6 |
 | 书面表达（`jext-english-writing`） | 8 | 8 |
 
@@ -154,7 +154,7 @@
 
 ---
 
-## 2. 名词、代词与冠词（7 个细考点）
+## 2. 名词、代词与冠词（8 个细考点）
 
 - 锚点 ID：`jext-english-nouns-pronouns`
 - 锚点层级：基础；锚点精题：`extension/bank/points/jext-english-nouns-pronouns.json`
@@ -271,9 +271,26 @@
   - each of 作主语时谓语误用复数，如 Each of them are here。
 - **检索词**：不定代词、some和any、复合不定代词、both和all
 
+### 2.8 other、another与others的辨析
+
+- 细点 ID：`jfine-english-nouns-pronouns-08`
+- 年级：八年级、九年级 · 领域：语法与句型 · 难度：标准
+- **一句话重点**：能辨析 other、another、others、the other 和 the others 的所指范围与单复数用法，并在语境中正确选用。
+- **关键要点**：
+  - other 作形容词时后接复数名词或不可数名词；others 相当于 other + 复数名词，泛指其他人或物。
+  - the other 指两者中的另一个，可单独使用或后接单数可数名词；the others 指一定范围内其余全部。
+  - another 指三者及以上中的另一个，后接单数可数名词；another + 数词 + 复数名词表示“再……个”。
+  - 常见搭配有 one...the other...、some...others... 和 each other，注意 other 不能直接修饰单数可数名词。
+- **常见考法**：常在单项选择、完形填空和语篇填空中考查，先判断所指范围是两者还是三者以上、泛指还是特指，再确定单复数形式。
+- **常见易错**：
+  - 在 another 后直接接复数名词，如 another books。
+  - 把 others 当作形容词修饰名词，如 others students。
+  - 两者中的另一个误用 another，如 I have two pens. One is red, another is blue。
+- **检索词**：other和another、不定代词other、others辨析、the other
+
 ---
 
-## 3. 形容词、副词与介词（7 个细考点）
+## 3. 形容词、副词与介词（9 个细考点）
 
 - 锚点 ID：`jext-english-adjectives-adverbs`
 - 锚点层级：基础；锚点精题：`extension/bank/points/jext-english-adjectives-adverbs.json`
@@ -389,6 +406,40 @@
   - 看到 than 就用最高级，或看到 of all 却用比较级。
   - 只按汉语意思填词，忽略所修饰词的词性和搭配。
 - **检索词**：比较对象、修饰关系、综合运用
+
+### 3.8 频度副词的位置与用法
+
+- 细点 ID：`jfine-english-adjectives-adverbs-08`
+- 年级：七年级、八年级 · 领域：语法与句型 · 难度：基础
+- **一句话重点**：掌握常见频度副词的意义、频率高低和句中位置，能正确回答 How often 提问并在语境中选用。
+- **关键要点**：
+  - 常见频度副词有 always、usually、often、sometimes、seldom、hardly ever、never，频率依次降低。
+  - 频度副词在 be 动词、情态动词或第一个助动词之后、实义动词之前，如 She is always late 与 I often play basketball。
+  - sometimes 可放句首、句末或实义动词前；How often 问频率，How long 问时间长度，不能混用。
+  - 回答 How often 可用频度副词或 once a week、twice a month 等短语，注意 once、twice 的拼写。
+- **常见考法**：常在单项选择、完形填空和补全对话中考查，先看谓语类型确定频度副词位置，再根据频率和 How often 答语选择。
+- **常见易错**：
+  - 把频度副词放在实义动词后，如 He plays always football。
+  - 把频度副词放在 be 动词前，如 She always is late。
+  - 用 How long 提问频率，或把 How often 的答语写成 for two hours。
+- **检索词**：频度副词、How often、副词位置、always和usually
+
+### 3.9 as...as原级比较句型
+
+- 细点 ID：`jfine-english-adjectives-adverbs-09`
+- 年级：八年级 · 领域：语法与句型 · 难度：标准
+- **一句话重点**：掌握 as...as 与 not as/so...as 的原级比较结构，能准确比较两者在程度上的相同或不同。
+- **关键要点**：
+  - 肯定式：as + 形容词或副词原级 + as，表示“和……一样”，如 He is as tall as his father。
+  - 否定式：not as/so + 原级 + as，表示“不如……”，如 This book isn't as interesting as that one。
+  - as...as 中间必须用原级，不能用比较级；as...as possible 表示“尽可能……”，如 Come as soon as possible。
+  - 比较对象要同类，如 My bike is as new as yours，不能说 My bike is as new as you。
+- **常见考法**：常在单项选择、句型转换和完成句子中考查，先判断是否表示两者程度相同或不及，再确定用原级和 as 结构。
+- **常见易错**：
+  - 在 as...as 中间误用比较级，如 as taller as。
+  - 把 as...as 与 than 混用，如 He is as tall than his father。
+  - 比较对象不一致，如 My bike is as new as you。
+- **检索词**：as...as、原级比较、not as...as、比较级转换
 
 ---
 
@@ -647,7 +698,7 @@
 
 ---
 
-## 6. 句子成分与基本句型（6 个细考点）
+## 6. 句子成分与基本句型（8 个细考点）
 
 - 锚点 ID：`jext-english-sentence-patterns`
 - 锚点层级：基础；锚点精题：`extension/bank/points/jext-english-sentence-patterns.json`
@@ -746,6 +797,39 @@
   - 把 each of 后的复数名词当作主语，谓语误用复数。
   - 把 and 连接的主语一律当复数，忽略指同一人的情况。
 - **检索词**：主谓一致、第三人称单数、单复数一致
+
+### 6.7 祈使句的构成与否定形式
+
+- 细点 ID：`jfine-english-sentence-patterns-07`
+- 年级：七年级 · 领域：语法与句型 · 难度：基础
+- **一句话重点**：掌握祈使句的肯定式、否定式和 Let's 结构，能在规则、请求与建议等语境中得体表达命令、请求和劝告。
+- **关键要点**：
+  - 祈使句通常以动词原形开头，省略主语 you，如 Open the door. 与 Please sit down。
+  - 否定式在动词原形前加 Don't，如 Don't run in the hallways.；Let's 后接动词原形，否定式为 Let's not...。
+  - 祈使句可用于规则、命令、请求和建议，语气要得体：请求常用 Please，禁止和命令要符合场合。
+- **常见考法**：常在单项选择、句型转换和补全对话中考查，先判断肯定或否定，再检查动词是否用原形以及 Let's 后的形式。
+- **常见易错**：
+  - 在祈使句主语位置误加 you，如把 You open the door. 当作祈使句。
+  - 否定式误用 Don't + 动词-ing，或 Let's 后误加 to，如 Let's to go。
+  - 用 No + 动词原形表示禁止，如 No smoke，应说 No smoking。
+- **检索词**：祈使句、祈使句否定、Don't句型、Let's句型
+
+### 6.8 感叹句What与How的用法
+
+- 细点 ID：`jfine-english-sentence-patterns-08`
+- 年级：八年级 · 领域：语法与句型 · 难度：标准
+- **一句话重点**：掌握 What 与 How 引导的感叹句结构，能根据中心词判断引导词并正确转换句式。
+- **关键要点**：
+  - What 引导：What + (a/an) + 形容词 + 名词 + 主语 + 谓语，如 What a nice day!；复数或不可数名词前不用 a/an。
+  - How 引导：How + 形容词或副词 + 主语 + 谓语，如 How nice the day is 与 How fast he runs，句末用感叹号。
+  - 判断引导词看感叹部分的中心词：中心词是名词用 What，是形容词或副词用 How。
+  - 不可数名词前不加 a/an，如 What nice weather；What a nice day 可转换为 How nice the day is。
+- **常见考法**：常在单项选择、句型转换和填空题中考查，先找出感叹句中心词，再判断用 What 还是 How。
+- **常见易错**：
+  - What 与 How 混用，如 How a nice day 或 What beautiful the flowers are。
+  - 在不可数名词前误加 a/an，如 What a nice weather。
+  - 把 How 引导的句子写成 How nice day!，漏掉主语和谓语。
+- **检索词**：感叹句、What与How、感叹句转换
 
 ---
 
@@ -1138,7 +1222,7 @@
 
 ---
 
-## 10. 补全对话与情景交际（6 个细考点）
+## 10. 补全对话与情景交际（7 个细考点）
 
 - 锚点 ID：`jext-english-dialogue`
 - 锚点层级：基础；锚点精题：`extension/bank/points/jext-english-dialogue.json`
@@ -1240,6 +1324,23 @@
   - 只根据平时背的句型填空，不检查与上下文的衔接。
   - 补写句子时遗漏主语、谓语或时态不一致。
 - **检索词**：补全对话、上下文衔接、情景交际综合
+
+### 10.7 同意、不同意与观点表达
+
+- 细点 ID：`jfine-english-dialogue-07`
+- 年级：八年级、九年级 · 领域：情景交际 · 难度：标准
+- **一句话重点**：掌握询问看法、表达同意与不同意及个人观点的常用句式，能在对话中礼貌回应并说明理由。
+- **关键要点**：
+  - 询问看法常用 What do you think of...?、How do you like...? 等句式，也可问 What's your opinion。
+  - 同意可用 I agree (with you).、I think so.、You're right。
+  - 不同意可用 I don't agree.、I don't think so.、I'm afraid not，语气要委婉。
+  - 表达观点可用 I think/believe (that)... 或 In my opinion, ...，并说明理由；不同意时对事不对人。
+- **常见考法**：常在补全对话和情景交际题中考查，先判断对方是在征求意见还是陈述看法，再选择同意、不同意或表达观点。
+- **常见易错**：
+  - 用 I think so 回答 What do you think of...?，造成答非所问。
+  - 把 I don't think so 当成同意对方观点。
+  - 直接说 You're wrong 生硬否定，既不委婉也不说明理由。
+- **检索词**：同意与不同意、观点表达、I agree、I don't think so
 
 ---
 

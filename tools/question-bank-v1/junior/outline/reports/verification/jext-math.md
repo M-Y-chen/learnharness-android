@@ -456,3 +456,46 @@
 经初验、原作者修订与同一验证者逐项复核，MATH-01—MATH-14 全部关闭；数学 16 个锚点 / 102 个细点（含新增 `jfine-math-circles-08`）全部 verified；结构校验 0 error / 0 warning，无未关闭 issue。
 
 结论：**通过（全部细点 verified，无未关闭 issue）**
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+- **验证者**：`verify-r2-math-physics`（独立验证子代理；未参与本轮候选起草、合并、范围同步与校验器编写）
+- **日期**：2027-01-01
+- **分类**：数学（`jext-math`）
+- **范围**：本轮新增 6 点：`jfine-math-real-numbers-09`（科学记数法表示小于1的正数）、`jfine-math-integral-expressions-08`（乘法公式的几何背景）、`jfine-math-quadratic-functions-08`（二次函数图象与系数的关系）、`jfine-math-quadratic-functions-09`（用二次函数图象求方程近似解）、`jfine-math-triangles-congruence-08`（三角形的高、中线与角平分线）、`jfine-math-similarity-trigonometry-08`（黄金分割与黄金比）。scope 同步锚点 3 个：`jext-math-integral-expressions`、`jext-math-triangles-congruence`、`jext-math-similarity-trigonometry`；`jext-math-real-numbers`、`jext-math-quadratic-functions` 新增细点但未改 scope。复核读取 5 个受影响 part 的全量既有细点与新增细点，并对照数学 16 个锚点的 `summary`/`scope`/`keyPoints`/`avoid`。
+- **方法与依据**：逐份通读受影响 part 及同分类邻近锚点，核对公式、条件、年级归属与 field 约束；依据《义务教育数学课程标准（2022年版）》第四学段“数与式”“图形的性质”“图形的变化”相关条目及人教版（2024）七至九年级教材公共口径（七上科学记数法、八上 16.3 乘法公式、八上 18.4 整数指数幂、八上 13.2 与三角形有关的线段、九上第 22 章二次函数、九上第 25 章“阅读与思考 一元二次方程与黄金分割数”、九下 27.1 图形的相似）。对照 `before/fine-points.json`、`before/taxonomy.json`、`before/outline.json`、最新 `verification-handoff.json` 与 `hash-before-expansion.json` 全量比对；只读运行 `node outline/tools/validate-outline.mjs --only=jext-math,jext-physics`（PASS，0 error / 0 warning），并核对 `extension/reports/VALIDATION.md`（PASS，134 锚点 / 670 题）。
+- **修订复核说明**：首轮复核发现的 `jext-math-triangles-congruence` scope 覆盖缺口已由原作者修订；本次复核确认 scope 追加句现为“考查三角形的高、中线与角平分线的概念与性质，了解三角形的重心与稳定性。”，与源 meta、`taxonomy.json`、`extension/points` 文档、`TAXONOMY.md`、扩展校验、最新 handoff 及 `EXPANSION-SCOPE-SYNC.md` 一致，缺口关闭。
+
+### 逐点结论
+
+| 新增细点 | 独立核对要点 | 结论 |
+|---|---|---|
+| `jfine-math-real-numbers-09` 科学记数法表示小于1的正数 | 绝对值小于 1 的正数表为 a×10⁻ⁿ（1≤a<10，n 为正整数）；负指数由小数点右移位数取相反数，还原时左移 n 位补 0；科学记数法近似数的精确度由 a 的末位数字在原数中的数位确定；0.000035=3.5×10⁻⁵ 等例证正确；新点落在原 scope“用科学记数法表示数及近似数”“含简单负整数指数幂的实数混合运算”内，未违反 avoid 的“正数范围内常见表示”；与 -04 的大数科学记数法、-08 的实数混合运算为“表示/精确度—运算”分工，非实质重复；八年级、basic 适当。 | 通过 |
+| `jfine-math-integral-expressions-08` 乘法公式的几何背景 | 两个边长 a、b 的正方形与两个 a×b 长方形拼成边长 a+b 的正方形，面积关系 (a+b)²=a²+2ab+b² 正确；a>b>0 时边长 a 的正方形去掉边长 b 的小正方形，剩余 L 形可拼成 (a+b)×(a−b) 长方形，故 a²−b²=(a+b)(a−b) 正确；明确面积图验证通常只针对正数边长、不能替代一般代数推理，条件严谨；与 -05 的公式结构/正逆用为“代数应用—几何解释”分工；scope 追加句必要、最小、可追溯 2022 课标“了解公式的几何背景”与 2024 人教八上 16.3；八上、basic 适当。 | 通过 |
+| `jfine-math-quadratic-functions-08` 二次函数图象与系数的关系 | a 的符号决定开口方向、a 的绝对值决定开口大小、c 的符号决定与 y 轴交点位置，均正确；对称轴 x=−b/(2a)，轴在 y 轴左侧 a、b 同号、右侧异号、与 y 轴重合 b=0，推导与结论正确；x=1 时 y=a+b+c、x=−1 时 y=a−b+c，易错点“a−b+c 是 x=−1 的函数值”正确；未涉及含参复杂分类讨论，不触 avoid；与 -02 的图象性质、-06 的判别式/方程关系分工清楚；九上、standard 适当。 | 通过 |
+| `jfine-math-quadratic-functions-09` 用二次函数图象求方程近似解 | 列表描点、找抛物线与 x 轴交点、确定根所在区间；图象穿过 x 轴时根两侧函数值异号，可在根附近取表逐步缩小区间；按精确度（如 0.1）取值并代回检验；格点等特殊位置需用解析式/计算确认；Δ<0 无交点不能强行读根；方法、精确度与误区均与九上 22.2 及 2024 人教教材一致；与 -06 的“根与交点关系、判别式”为“精确关系—近似求解”分工；九上、standard 适当。 | 通过 |
+| `jfine-math-triangles-congruence-08` 三角形的高、中线与角平分线 | 高（向对边所在直线作垂线，顶点到垂足线段）、中线（顶点到对边中点）、角平分线（内角平分线与对边交点到顶点线段）的定义与“线段”属性准确；三条中线交于一点为重心、重心在内部，以及三角形稳定性、四边形不稳定性均正确；锐角/直角/钝角三角形高的位置与画法、常见误区准确。2022 课标要求“理解三角形及其内角、外角、中线、高线、角平分线等概念，了解三角形的稳定性”并单列“了解三角形重心的概念”；2024 人教八上 13.2.1（稳定性）、13.2.2（三线与重心）及综合与实践“确定匀质薄板的重心位置”均承载。修订后 scope 已明确覆盖重心与稳定性；与 -05 角平分线性质、-06 高线折叠模型、-07 倍长中线为“基础概念—模型应用”关系，非实质重复；八上、basic 适当。 | 通过 |
+| `jfine-math-similarity-trigonometry-08` 黄金分割与黄金比 | 定义“较长部分/全长=较短部分/较长部分”准确；比值 (√5−1)/2≈0.618、称为黄金比，一条线段有两个黄金分割点的表述正确；求较长、较短、全长时区分比例，建筑/艺术取 0.618 近似；易错“与倒数混淆、漏另一侧分割点、当线段中点”准确。2022 课标“通过建筑、艺术上的实例了解黄金分割”，2024 人教九下 27.1 及九上第 25 章阅读材料承载；与 -01 比例线段为特殊情形，不重复合分比/平行线分线段成比例；九上/九下（九年级）、basic 适当。 | 通过 |
+
+### scope 同步复核
+
+- `jext-math-integral-expressions`：旧 scope 仅列乘法公式、因式分解与化简求值，未列几何背景；追加“考查平方差公式与完全平方公式的几何背景”。必要：2022 课标明确“了解公式的几何背景”，2024 人教八上 16.3 通过面积模型探究公式；最小：只补两公式的几何背景，不扩展公式变形、十字相乘、无理数背景等 avoid 内容；可追溯。通过。
+- `jext-math-triangles-congruence`：旧 scope 只把角平分线、中线、高线放在全等/折叠模型中，未列基本概念与重心、稳定性；追加“考查三角形的高、中线与角平分线的概念与性质，了解三角形的重心与稳定性”。必要：2022 课标三角形条目要求理解三线概念、了解三角形稳定性，并单列了解重心；2024 人教八上 13.2.1、13.2.2 及综合与实践承载；最小：只补本点所需的概念、重心、稳定性，不扩成整块三角形性质或复杂辅助线内容；不触 avoid。首轮缺口已关闭。通过。
+- `jext-math-similarity-trigonometry`：旧 scope 含比例线段与平行线分线段成比例，未列黄金分割；追加“考查黄金分割与黄金比”。必要：2022 课标“通过建筑、艺术上的实例了解黄金分割”，2024 人教九下 27.1 及九上第 25 章阅读材料承载；最小：只补黄金分割与黄金比，不扩展黄金矩形证明、复杂几何构造；不触 avoid。通过。
+- 未改 scope 的两个新增锚点：`jext-math-real-numbers` 的原 scope 已有“用科学记数法表示数及近似数”“含简单负整数指数幂的实数混合运算”，新点在其内且符合 avoid“科学记数法只考正数范围内的常见表示”；`jext-math-quadratic-functions` 的原 scope 已有“二次函数的定义、图象与性质”“二次函数与一元二次方程、不等式的关系”，两个新点分别落在其内，且不涉及含参复杂分类讨论等 avoid。均无需追加 scope。通过。
+- 全量核对（按最新重建后的 taxonomy 与 handoff）：47 个 scope 同步锚点均满足 after scope=before scope 去句末“。”后追加“；”+追加句+“。”，47/47 与 handoff、`EXPANSION-SCOPE-SYNC.md` 一致；仅 scope 字段变化，锚点其他元数据 0 变化，分类字段 0 变化，未涉及锚点未改；`extension/taxonomy/points` 与 `extension/points` 仅同步锚点相应更新，扩展层仍 134 锚点。
+
+### 旧点/题库未改核对
+
+- 全量 1004 个旧细点与 `before/fine-points.json` 逐字段深比较：0 个缺失、0 个字段变化，旧点顺序保持；134 个 part 的旧点按 10 字段投影与基线 0 差异；parts 与 `fine-points.json` 的 10 字段 0 不一致；73 个新增 ID 全部与 handoff 一致、无重复；数学旧 102 点 + 新增 6 点 = 108（目标 108，允许 103–113），受影响锚点 9/8/9/8/8 点，均 ≤10。
+- 冻结层：`extension/bank` 134 个锚点题库 0 文件变化、仍 670 题；`extension/reports/verification` 旧验证记录 0 变化；`graph` 3 个文件、v1 各工作区 0 变化；`extension/reports/VALIDATION.md` 为 PASS（0 error），134/134 知识点、670 题；`outline.json` 旧点 0 变化，`fine-points.json` 为 1077 点；`outline/parts` 仅 handoff 的 61 个锚点变化。
+- 结构校验：`jext-math: 锚点 16/16，细考点 108（目标 108，允许 103–113），difficulty basic 36/standard 55/challenge 17`；`jext-physics: 锚点 12/12，细考点 102（目标 102，允许 97–107），difficulty basic 40/standard 47/challenge 15`；`PASS（0 error / 0 warning）`。
+- 本记录仅追加于原验证记录末尾；原初验正文、parts、题库、taxonomy、其他分类与生成物均未由本验证者修改。
+
+### 问题与边界说明
+
+- 本轮未发现需修订的知识错误、越界、与既有细点实质重复、旧点改写、scope 越权或非 scope 元数据改动；无未关闭问题。
+- 边界说明：`real-numbers-09` 与 `-04`/`-08` 的精确度、负整数指数幂属前后衔接；`integral-expressions-08` 与 `-05` 的公式结构/正逆用分工清楚；`quadratic-functions-08/09` 与 `-02`/`-06` 的图象性质、方程根关系分工清楚；`triangles-congruence-08` 为 `-05`—`-07` 提供概念基础，与 `-06` 高线折叠、`-07` 倍长中线为“基础—应用”关系，未实质重复；`similarity-trigonometry-08` 与 `-01` 为特殊比例情形，未重复合分比或平行线分线段成比例。上述均非未关闭问题。
+- 非阻塞编辑提示：`EXPANSION-SCOPE-SYNC.md` 第 2.31 节引用 2024 人教八上 13.2.2 时仍写“三角形的高、中线与角平分线”，2024 版教材节名为“三角形的中线、角平分线、高”；仅节名顺序差异，不影响 scope 追溯与本次结论，可在后续重生成文档时统一。`triangles-congruence-08` 标题沿用三线主线，正文与 scope 已覆盖重心、稳定性，作为基础概念卡可接受，不要求改标题。
+
+结论：通过（数学 6 个新增细点、3 个 scope 同步锚点全部独立复核通过；scope 覆盖缺口已关闭，旧点、题库与冻结层未改，无未关闭问题）

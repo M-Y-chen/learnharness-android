@@ -1,0 +1,289 @@
+{
+  "schemaVersion": "1.0",
+  "baselineDate": "2027-01-01",
+  "note": "持续维护新增台账。每条记录对应一轮报告；所有较基线新增的考点、章节与关系边都必须逐项登记，audit-maintenance.mjs 会核对。来源与理由必须可追溯；不接受无来源增补。",
+  "entries": [
+    {
+      "date": "2027-01-01",
+      "focus": [
+        "math",
+        "english"
+      ],
+      "points": [
+        {
+          "id": "math-calculus-25",
+          "courseId": "math-calculus",
+          "chapterTitle": "多元函数微分学",
+          "title": "多元函数微分学的几何应用（数一）",
+          "evidence": "2026版数一大纲（适用2027）第五章列明“空间曲线的切线和法平面；曲面的切平面和法线”；现有 math-calculus-18 只列偏导数/全微分/复合与隐函数求导/方向导数与梯度，未覆盖几何应用。",
+          "sources": [
+            {
+              "title": "经纬考研数学·2026年全国硕士研究生招生考试数学一考试大纲（页面说明：2026版与2025版相同，适用于2027年考研）",
+              "locator": "五、考查内容·高等数学·第五章 多元函数微分学：空间曲线的切线和法平面；曲面的切平面和法线",
+              "url": "https://jingweimath.com/syllabus.html",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "新东方网·考研数学考试内容与要求全解析（2026-08-10）",
+              "locator": "二、高等数学各章节考试要求·（五）多元函数微分学：了解空间曲线的切线和法平面、曲面的切平面和法线的概念并会求其方程",
+              "url": "https://mtoutiao.xdf.cn/kaoyan/202608/15323731.html",
+              "accessed": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "math-calculus-26",
+          "courseId": "math-calculus",
+          "chapterTitle": "多元函数积分学",
+          "title": "场论初步：散度与旋度（数一）",
+          "evidence": "2026版数一大纲（适用2027）第六章列明“散度、旋度的概念及计算”；现有 math-calculus-22 只列两类曲线/曲面积分与格林、高斯、斯托克斯公式，未覆盖散度与旋度。",
+          "sources": [
+            {
+              "title": "经纬考研数学·2026年全国硕士研究生招生考试数学一考试大纲（页面说明：2026版与2025版相同，适用于2027年考研）",
+              "locator": "五、考查内容·高等数学·第六章 多元函数积分学：散度、旋度的概念及计算",
+              "url": "https://jingweimath.com/syllabus.html",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "新东方网·考研数学考试内容与要求全解析（2026-08-10）",
+              "locator": "二、高等数学各章节考试要求·（六）多元函数积分学：了解散度与旋度的概念并会计算",
+              "url": "https://mtoutiao.xdf.cn/kaoyan/202608/15323731.html",
+              "accessed": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "math-linear-algebra-11",
+          "courseId": "math-linear-algebra",
+          "chapterTitle": "向量组与线性方程组",
+          "title": "向量空间、基与坐标变换（数一）",
+          "evidence": "2026版数一大纲（适用2027）线性代数第三章列明“向量空间（数一要求）；向量空间的基、维数和坐标；过渡矩阵；内积；正交规范化；规范正交基；正交矩阵及其性质”；现有 math-linear-algebra-05/06 未覆盖基、坐标与过渡矩阵。",
+          "sources": [
+            {
+              "title": "经纬考研数学·2026年全国硕士研究生招生考试数学一考试大纲（页面说明：2026版与2025版相同，适用于2027年考研）",
+              "locator": "五、考查内容·线性代数·第三章 向量：向量空间（数一要求）；向量空间的基、维数和坐标；过渡矩阵；内积；线性无关向量组的正交规范化方法；规范正交基；正交矩阵及其性质",
+              "url": "https://jingweimath.com/syllabus.html",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "新东方在线·2027考研线性代数数学一：全考点与高分突破策略（2026-09-23）",
+              "locator": "数学一专属三大延伸：①向量空间——包括基、维数、坐标、过渡矩阵及坐标变换公式",
+              "url": "https://m.koolearn.com/kaoyan/20260923/1971562.html",
+              "accessed": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "math-probability-statistics-14",
+          "courseId": "math-probability-statistics",
+          "chapterTitle": "多维随机变量及其分布",
+          "title": "常见二维分布：二维均匀分布与二维正态分布",
+          "evidence": "2026版数一大纲（适用2027）概率统计第三章列明“常见二维随机变量的分布”；新东方在线与2027数一资料明确常见二维分布包括二维均匀分布、二维正态分布；现有 math-probability-statistics-05 只列联合/边缘/条件分布与独立性，未列具体二维分布。",
+          "sources": [
+            {
+              "title": "经纬考研数学·2026年全国硕士研究生招生考试数学一考试大纲（页面说明：2026版与2025版相同，适用于2027年考研）",
+              "locator": "五、考查内容·概率论与数理统计·第三章 多维随机变量及其分布：常见二维随机变量的分布",
+              "url": "https://jingweimath.com/syllabus.html",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "新东方在线·2026考研数学概率论：多维随机变量及其分布（2025-08-12）",
+              "locator": "第4项：二维常见分布的性质（二维均匀分布、二维正态分布）",
+              "url": "https://m.koolearn.com/kaoyan/20250812/1859954.html",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "新东方在线·零基础2027考研概率论数一：全考点覆盖与复习重点（2026-11-11）",
+              "locator": "一、考点全景：二维随机变量的联合分布、边缘分布、条件分布、独立性、二维常见分布",
+              "url": "https://m.koolearn.com/kaoyan/20261111/1986195.html",
+              "accessed": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "english-13",
+          "courseId": "english",
+          "chapterTitle": "词汇与语法基础",
+          "title": "构词法与词汇拓展",
+          "evidence": "2027英语一/二大纲语言知识·词汇均要求掌握转化、合成等构词法、常用前缀后缀派生及常见缩略词；现有 english-01 只列语境词义、熟词僻义、一词多义、固定搭配与近义辨析，未覆盖构词法。",
+          "sources": [
+            {
+              "title": "华章翰章·2027年英语（二）考试大纲（非英语专业，原件内容网页版，封面标注教育部教育考试院）",
+              "locator": "Ⅱ 考查目标·（一）语言知识·1. 词汇：掌握转化、合成等构词法，常用前缀和后缀派生，掌握常见缩略词",
+              "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "教育在线·考生关注：2027年考研英语大纲（一）（2026-08-25）",
+              "locator": "二、英语一大纲核心考查内容·语言知识·词汇：转化、合成等构词法、常用前缀后缀派生、常见缩略词",
+              "url": "https://www.eol.cn/kaoshi/ky/zx/202608/t20260825_2767471.shtml",
+              "accessed": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "english-14",
+          "courseId": "english",
+          "chapterTitle": "阅读理解",
+          "title": "阅读理解：篇章结构、论证分析与观点比较",
+          "evidence": "2027英语大纲阅读能力第6)-8)项要求理解文章结构和上下文逻辑关系、分析修辞手法与论证方法、比较事实/观点/态度异同；现有 english-05/06/07/08 按题型组织，未单列这些能力。",
+          "sources": [
+            {
+              "title": "华章翰章·2027年英语（二）考试大纲（非英语专业，原件内容网页版，封面标注教育部教育考试院）",
+              "locator": "Ⅱ 考查目标·（二）语言技能·1. 阅读：6)理解文章结构和上下文逻辑关系；7)分析修辞手法、论证方法等；8)比较事实、观点、态度等的异同",
+              "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "环球青藤·2027考研英语二大纲变动对比分析报告（2026-12-04）",
+              "locator": "2027版与2026版相比考查目标、考试形式、题型与分值均保持不变；阅读 A 节能力要求说明",
+              "url": "https://www.hqwx.com/mem-kaoshi/ziliaolm/1463917.html",
+              "accessed": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "english-15",
+          "courseId": "english",
+          "chapterTitle": "阅读理解",
+          "title": "新题型：多项对应（英语二）",
+          "evidence": "2027英语二大纲阅读 B 节两种备选题型包括“多项对应”（7个判断/概括项为5个主题匹配）；2027英语二大纲变动对比报告与新东方新题型文章均确认；现有 english-08 只列七选五、排序与小标题，未覆盖多项对应。",
+          "sources": [
+            {
+              "title": "华章翰章·2027年英语（二）考试大纲（非英语专业，原件内容网页版，封面标注教育部教育考试院）",
+              "locator": "Ⅲ 考试形式、考试内容与试卷结构·第二部分 阅读理解·B节：2种备选题型（7个判断/概括项匹配5个主题；7个小标题匹配5个语段）",
+              "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "新东方网·27考研英语新题型怎么准备？（2026-05-31）",
+              "locator": "英语一（七选五、排序、小标题）与英语二（多项对应、小标题匹配）新题型对照",
+              "url": "https://mtoutiao.xdf.cn/kaoyan/202605/15215181.html",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "环球青藤·2027考研英语二大纲变动对比分析报告（2026-12-04）",
+              "locator": "2027版与2026版相比考查目标、考试形式、题型与分值均保持不变；阅读 A 节能力要求说明",
+              "url": "https://www.hqwx.com/mem-kaoshi/ziliaolm/1463917.html",
+              "accessed": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "english-16",
+          "courseId": "english",
+          "chapterTitle": "写作",
+          "title": "应用文写作：纪要（Minutes）",
+          "evidence": "2027英语一/二写作 A 节应用文类型明确包括“纪要”；现有 english-11 只列求职信、邀请信/邮件、通知、告示等，未覆盖纪要格式。",
+          "sources": [
+            {
+              "title": "华章翰章·2027年英语（二）考试大纲（非英语专业，原件内容网页版，封面标注教育部教育考试院）",
+              "locator": "Ⅱ 考查目标·（二）语言技能·2. 写作：应用文包括书信、通知、告示、纪要等；Ⅲ 写作 A 节：书信、通知、告示、纪要等",
+              "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+              "accessed": "2027-01-01"
+            },
+            {
+              "title": "教育在线·考生关注：2027年考研英语大纲（一）（2026-08-25）",
+              "locator": "二、英语一大纲核心考查内容·语言技能·写作：应用文包括书信、通知、告示、纪要等",
+              "url": "https://www.eol.cn/kaoshi/ky/zx/202608/t20260825_2767471.shtml",
+              "accessed": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "chapters": [],
+      "edges": [
+        {
+          "from": "math-calculus-17",
+          "to": "math-calculus-25",
+          "type": "prerequisite",
+          "note": "空间解析几何中的平面/直线方程、法向量与向量运算，是求空间曲线切线、法平面与曲面切平面、法线的基础。"
+        },
+        {
+          "from": "math-calculus-18",
+          "to": "math-calculus-25",
+          "type": "prerequisite",
+          "note": "偏导数、全微分与隐函数求导直接用于求空间曲线切向量与曲面法向量。"
+        },
+        {
+          "from": "math-calculus-18",
+          "to": "math-calculus-26",
+          "type": "prerequisite",
+          "note": "散度与旋度由偏导数定义，需先掌握多元函数偏导数与向量场基础。"
+        },
+        {
+          "from": "math-calculus-22",
+          "to": "math-calculus-26",
+          "type": "prerequisite",
+          "note": "曲线曲面积分、高斯公式与斯托克斯公式是理解散度（通量密度）与旋度（环量密度）的前提。"
+        },
+        {
+          "from": "math-linear-algebra-05",
+          "to": "math-linear-algebra-11",
+          "type": "prerequisite",
+          "note": "向量组的线性相关性、秩与极大无关组是定义基、维数、坐标与过渡矩阵的直接基础。"
+        },
+        {
+          "from": "math-linear-algebra-08",
+          "to": "math-linear-algebra-11",
+          "type": "related",
+          "note": "两者均涉及内积与规范正交基；点 08 侧重实对称矩阵正交对角化与施密特正交化，点 11 侧重向量空间结构、基变换与坐标变换。"
+        },
+        {
+          "from": "math-probability-statistics-05",
+          "to": "math-probability-statistics-14",
+          "type": "prerequisite",
+          "note": "联合分布、边缘分布、条件分布与独立性是学习二维均匀分布、二维正态分布的前提。"
+        },
+        {
+          "from": "math-probability-statistics-08",
+          "to": "math-probability-statistics-14",
+          "type": "related",
+          "note": "协方差/相关系数刻画二维正态分布的线性关系，且二维正态中不相关与独立等价，二者可互相参照。"
+        },
+        {
+          "from": "english-01",
+          "to": "english-13",
+          "type": "related",
+          "note": "语境词义与构词法都服务于词汇理解；构词法帮助根据词根词缀推断派生词与生词词义，与熟词僻义/一词多义互补。"
+        },
+        {
+          "from": "english-07",
+          "to": "english-13",
+          "type": "related",
+          "note": "阅读中词义猜测可利用构词法（派生、合成、转化、缩略）辅助语境推断。"
+        },
+        {
+          "from": "english-07",
+          "to": "english-14",
+          "type": "prerequisite",
+          "note": "先能概括主旨与理解词义，再分析篇章结构、论证方法与观点异同。"
+        },
+        {
+          "from": "english-08",
+          "to": "english-14",
+          "type": "related",
+          "note": "新题型（七选五/排序/小标题）与阅读 A 节能力 6–8 均依赖篇章结构与上下文逻辑分析，二者互补。"
+        },
+        {
+          "from": "english-05",
+          "to": "english-15",
+          "type": "prerequisite",
+          "note": "多项对应需先定位具体信息、识别同义替换，再与选项匹配。"
+        },
+        {
+          "from": "english-08",
+          "to": "english-15",
+          "type": "related",
+          "note": "同属阅读理解 B 节新题型：08 覆盖英语一与英语二小标题，15 补齐英语二多项对应；均考查信息匹配与概括比较。"
+        },
+        {
+          "from": "english-11",
+          "to": "english-16",
+          "type": "related",
+          "note": "同属应用文写作：11 覆盖书信/邮件/通知/告示，16 补齐 2027 大纲明确的纪要，可对照迁移格式与语域。"
+        }
+      ]
+    }
+  ]
+}

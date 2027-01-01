@@ -2,7 +2,7 @@
 /**
  * gks-1.0 高考考纲与课标知识库 · 结构校验器（只读数据）。
  *
- * 数据布局：每个学科一个目录，每个模块一个 JSON 文件：
+ * 数据布局：每个学科/方向一个目录，每个模块一个 JSON 文件：
  *   syllabus/data/<slug>/<moduleId>.json
  * 每个模块文件包含 schemaVersion/syllabusVersion/subjectId/moduleId/moduleTitle/points。
  *
@@ -55,15 +55,30 @@ const warn = (m) => warnings.push(m);
 
 // ---------- 计划自检 ----------
 if (plan.syllabusVersion !== "gks-1.0") err("plan.json: syllabusVersion 应为 gks-1.0");
-if (!Array.isArray(plan.subjects) || plan.subjects.length !== 9) err("plan.json: 应有 9 个学科");
-const targetSum = (plan.subjects || []).reduce((s, x) => s + x.targetPoints, 0);
+const allSubjects = Array.isArray(plan.subjects) ? plan.subjects : [];
+const gaokaoSubjects = allSubjects.filter((s) => s.layer !== "extension");
+const extensionSubjects = allSubjects.filter((s) => s.layer === "extension");
+const isExtension = (s) => s.layer === "extension";
+if (!Array.isArray(plan.subjects) || allSubjects.length < 9) err("plan.json: 至少应有 9 门高考科目");
+if (gaokaoSubjects.length !== 9) err(`plan.json: 高考科目应保持 9 门（layer 非 extension），实际 ${gaokaoSubjects.length}`);
+const badLayer = allSubjects.filter((s) => s.layer !== undefined && s.layer !== "gaokao" && s.layer !== "extension");
+if (badLayer.length) err(`plan.json: layer 仅允许省略、gaokao 或 extension（非法：${badLayer.map((s) => s.slug).join("、")}）`);
+const targetSum = allSubjects.reduce((s, x) => s + x.targetPoints, 0);
 if (targetSum !== plan.totalTargetPoints) err(`plan.json: 各学科目标点数之和 ${targetSum} ≠ totalTargetPoints ${plan.totalTargetPoints}`);
 const expectedSlugs = new Set();
-for (const s of plan.subjects || []) {
+const seenSubjectIds = new Set();
+for (const s of allSubjects) {
+  if (!nonEmpty(s.slug)) { err("plan.json: 存在缺少 slug 的学科/方向"); continue; }
+  if (expectedSlugs.has(s.slug)) err(`plan.json: 学科/方向 slug 重复：${s.slug}`);
   expectedSlugs.add(s.slug);
   if (!s.id || !s.id.startsWith("gks-")) err(`plan.json: 学科 id 非法（${s.id}）`);
-  if (!nonEmpty(s.gextCategoryId) || !gextPlan.categories.some((c) => c.id === s.gextCategoryId)) err(`plan.json: ${s.slug} 的 gextCategoryId 不存在`);
-  if (!pageByResource.has(s.sourceResourceId)) err(`plan.json: ${s.slug} 的 sourceResourceId 未在 manifest 中`);
+  else if (seenSubjectIds.has(s.id)) err(`plan.json: 学科 id 重复：${s.id}`);
+  seenSubjectIds.add(s.id);
+  if (!nonEmpty(s.title)) err(`plan.json: ${s.slug} title 不能为空`);
+  if (isExtension(s)) {
+    if (s.gextCategoryId !== null && s.gextCategoryId !== undefined) err(`plan.json: ${s.slug} 为拓展方向，gextCategoryId 应为 null`);
+  } else if (!nonEmpty(s.gextCategoryId) || !gextPlan.categories.some((c) => c.id === s.gextCategoryId)) err(`plan.json: ${s.slug} 的 gextCategoryId 不存在`);
+  if (!nonEmpty(s.sourceResourceId) || !pageByResource.has(s.sourceResourceId)) err(`plan.json: ${s.slug} 的 sourceResourceId 未在 manifest 中`);
   if (!nonEmpty(s.scopeNote) || strLen(s.scopeNote) < 20) err(`plan.json: ${s.slug} scopeNote 不少于 20 字`);
   if (!Array.isArray(s.modules) || s.modules.length < 1) err(`plan.json: ${s.slug} 缺少 modules`);
   if (s.modules.some((m) => !nonEmpty(m.id) || !nonEmpty(m.title))) err(`plan.json: ${s.slug} 模块 id/title 不能为空`);
@@ -157,7 +172,7 @@ function checkPoint(p, s, where, seenPointIds, seenTitles) {
     if (new Set(p.relatedGext).size !== p.relatedGext.length) err(`${pwhere}: relatedGext 不能重复`);
     for (const g of p.relatedGext) {
       if (!gextCategory.has(g)) err(`${pwhere}: relatedGext 含不存在的 gext 点 ${g}`);
-      else if (gextCategory.get(g) !== s.gextCategoryId) err(`${pwhere}: relatedGext ${g} 不属于本学科（${s.gextCategoryId}）`);
+      else if (!isExtension(s) && gextCategory.get(g) !== s.gextCategoryId) err(`${pwhere}: relatedGext ${g} 不属于本学科（${s.gextCategoryId}）`);
     }
   }
 }
@@ -169,7 +184,7 @@ let totalPointsAll = 0, totalModulesAll = 0;
 
 for (const s of subjectsToCheck) {
   const dir = path.join(SYL, "data", s.slug);
-  const res = { slug: s.slug, title: s.title, dir, target: s.targetPoints, points: 0, modulesDone: 0, modulesExpected: s.modules.length, relatedPoints: 0, gextGroups: new Set(), errors: 0, warnings: 0 };
+  const res = { slug: s.slug, title: s.title, layer: isExtension(s) ? "extension" : "gaokao", dir, target: s.targetPoints, points: 0, modulesDone: 0, modulesExpected: s.modules.length, relatedPoints: 0, gextGroups: new Set(), errors: 0, warnings: 0 };
   results.push(res);
   const e0 = errors.length, w0 = warnings.length;
   if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) { err(`${s.slug}: 缺少数据目录 data/${s.slug}/`); res.errors = errors.length - e0; res.warnings = warnings.length - w0; continue; }
@@ -206,7 +221,7 @@ for (const s of subjectsToCheck) {
   if (!onlyModule) {
     if (res.points < s.targetPoints) err(`${s.slug}: 知识点总数 ${res.points} < 目标 ${s.targetPoints}`);
     if (res.points > s.targetPoints + 8) warn(`${s.slug}: 知识点总数 ${res.points} 超过目标 ${s.targetPoints} 较多（建议 ≤ ${s.targetPoints + 8}）`);
-    if (res.relatedPoints / res.points < 0.8) warn(`${s.slug}: 有基准题组关联的知识点比例 ${(res.relatedPoints / res.points * 100).toFixed(1)}% < 80%（当前 ${res.relatedPoints}/${res.points}）`);
+    if (!isExtension(s) && res.points > 0 && res.relatedPoints / res.points < 0.8) warn(`${s.slug}: 有基准题组关联的知识点比例 ${(res.relatedPoints / res.points * 100).toFixed(1)}% < 80%（当前 ${res.relatedPoints}/${res.points}）`);
   }
   res.errors = errors.length - e0;
   res.warnings = warnings.length - w0;
@@ -217,11 +232,11 @@ if (!only && !onlyModule && totalPointsAll < plan.totalTargetPoints) err(`全库
 // ---------- 输出 ----------
 const resultText = errors.length ? `FAIL（${errors.length} error）` : "PASS（0 error）";
 console.log(`# gks-1.0 知识库结构校验`);
-console.log(`\n- 范围：${only ? `subject=${only}${onlyModule ? `, module=${onlyModule}` : ""}` : "全部 9 科"}`);
+console.log(`\n- 范围：${only ? `subject=${only}${onlyModule ? `, module=${onlyModule}` : ""}` : `全部 ${plan.subjects.length} 个学科/方向（高考科目 ${gaokaoSubjects.length} + 拓展方向 ${extensionSubjects.length}）`}`);
 console.log(`- 结果：${resultText}，warning ${warnings.length}`);
 for (const r of results) {
   if (onlyModule) console.log(`- ${r.title}（${r.slug}）: module=${onlyModule}；${r.points} 点；error ${r.errors} / warning ${r.warnings}`);
-  else console.log(`- ${r.title}（${r.slug}）：${r.points}/${r.target} 点，${r.modulesDone}/${r.modulesExpected} 模块；关联基准题组 ${r.relatedPoints}/${r.points || 0} 点，涉及 ${r.gextGroups.size} 个 gext 题组；error ${r.errors} / warning ${r.warnings}`);
+  else console.log(`- ${r.title}（${r.slug}${r.layer === "extension" ? "，拓展方向" : ""}）：${r.points}/${r.target} 点，${r.modulesDone}/${r.modulesExpected} 模块；关联基准题组 ${r.relatedPoints}/${r.points || 0} 点，涉及 ${r.gextGroups.size} 个 gext 题组；error ${r.errors} / warning ${r.warnings}`);
 }
 if (warnings.length) { console.log(`\n## 警告（${warnings.length}）`); for (const w of warnings.slice(0, 40)) console.log("- " + w); if (warnings.length > 40) console.log(`- ...另有 ${warnings.length - 40} 条警告`); }
 if (errors.length) { console.log(`\n## 错误（${errors.length}）`); for (const e of errors.slice(0, 80)) console.log("- " + e); if (errors.length > 80) console.log(`- ...另有 ${errors.length - 80} 条错误`); }
@@ -235,17 +250,18 @@ if (writeReport) {
     lines.push(`- 生成时间：${new Date().toISOString()}`);
     lines.push("- 范围：`syllabus/data/<slug>/<moduleId>.json`、`plan.json`、`sources/manifest.json` 与 gext 映射");
     lines.push(`- 结果：**${resultText}**，warning ${warnings.length}`);
-    lines.push(`- 学科：${results.length}/9；已写模块文件：${results.reduce((s, r) => s + r.modulesDone, 0)}/${results.reduce((s, r) => s + r.modulesExpected, 0)}`);
+    lines.push(`- 学科/方向：${results.length}/${plan.subjects.length}（高考科目 ${gaokaoSubjects.length} + 拓展方向 ${extensionSubjects.length}）；已写模块文件：${results.reduce((s, r) => s + r.modulesDone, 0)}/${results.reduce((s, r) => s + r.modulesExpected, 0)}`);
     lines.push(`- 知识点：${totalPointsAll}（计划目标 ${plan.totalTargetPoints}）`);
     lines.push("");
-    lines.push("## 学科统计", "", "| 学科 | 知识点/目标 | 模块 | 关联题组点数 | 涉及 gext 题组 |", "|---|---:|---:|---:|---:|");
-    for (const r of results) lines.push(`| ${r.title} | ${r.points}/${r.target} | ${r.modulesDone}/${r.modulesExpected} | ${r.relatedPoints}/${r.points} | ${r.gextGroups.size} |`);
+    lines.push("## 学科/方向统计", "", "| 学科/方向 | 层次 | 知识点/目标 | 模块 | 关联题组点数 | 涉及 gext 题组 |", "|---|---|---:|---:|---:|---:|");
+    for (const r of results) lines.push(`| ${r.title} | ${r.layer === "extension" ? "拓展方向" : "高考科目"} | ${r.points}/${r.target} | ${r.modulesDone}/${r.modulesExpected} | ${r.relatedPoints}/${r.points} | ${r.gextGroups.size} |`);
     lines.push("");
     if (warnings.length) { lines.push(`## 警告（${warnings.length}）`, ""); for (const w of warnings) lines.push(`- ${w}`); lines.push(""); }
     if (errors.length) { lines.push(`## 错误（${errors.length}）`, ""); for (const e of errors) lines.push(`- ${e}`); lines.push(""); }
     lines.push("## 说明", "");
     lines.push("- 本报告只覆盖结构、模块/点数下限、字段、页码合法性、关联题组与源文件；知识正确性、覆盖充分性与公式/史实/术语由独立验证者复核。");
     lines.push("- 基准题沿用 `extension/bank/points/gext-*.json`；`relatedGext` 关联的是 gext 知识点题组，不是新出题。");
+    lines.push("- 拓展方向（`layer: \"extension\"`）不属于统一高考 9 科必考范围；其 `gextCategoryId` 为 `null`，`relatedGext` 可为空且不适用 80% 关联率要求；原 9 门高考科目的校验标准不变。");
     lines.push("- 生成物：`knowledge.json`、`subjects/*.md`、`INDEX.md`、`reports/COVERAGE.md` 由 `build-syllabus.mjs` 从 `data/` 重建。");
     fs.mkdirSync(path.join(SYL, "reports"), { recursive: true });
     fs.writeFileSync(path.join(SYL, "reports", "VALIDATION.md"), lines.join("\n") + "\n", "utf8");

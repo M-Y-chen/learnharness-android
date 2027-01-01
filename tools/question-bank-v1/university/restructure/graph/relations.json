@@ -2,23 +2,23 @@
   "schemaVersion": "1.0",
   "generatedAt": "2027-01-01",
   "status": "full",
-  "description": "大学知识网络全量关系图：以 949 个考点为节点，按 prerequisite/related/contrast/appliesTo 四类关系标注；由高数 pilot 与 13 个分组草稿合并去重。",
+  "description": "大学知识网络全量关系图：以 957 个考点为节点，按 prerequisite/related/contrast/appliesTo 四类关系标注；由高数 pilot 与 13 个分组草稿合并去重，并按维护规范持续增补。",
   "nodeSource": "../taxonomy-plan.json",
   "relationTypes": "relation-types.json",
   "stats": {
-    "nodes": 949,
+    "nodes": 957,
     "groups": 13,
-    "edges": 1530,
+    "edges": 1545,
     "byType": {
-      "prerequisite": 1074,
-      "related": 225,
+      "prerequisite": 1082,
+      "related": 232,
       "contrast": 68,
       "appliesTo": 163
     },
     "crossCourse": 285,
     "crossGroup": 65,
     "components": 1,
-    "largestComponent": 949,
+    "largestComponent": 957,
     "duplicateEdgesSkipped": 2,
     "duplicateNoteVariants": 2,
     "warnings": 0
@@ -3769,12 +3769,28 @@
       "note": "主旨大意与段落概括需要以细节信息为基础，避免脱离原文空泛概括。"
     },
     {
+      "from": "english-05",
+      "to": "english-15",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "多项对应需先定位具体信息、识别同义替换，再与选项匹配。"
+    },
+    {
       "from": "english-07",
       "to": "english-08",
       "type": "prerequisite",
       "strength": "medium",
       "source": "editorial",
       "note": "新题型中的小标题概括、语篇排序和七选五都依赖段落主旨与篇章结构判断。"
+    },
+    {
+      "from": "english-07",
+      "to": "english-14",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "先能概括主旨与理解词义，再分析篇章结构、论证方法与观点异同。"
     },
     {
       "from": "english-09",
@@ -6017,6 +6033,14 @@
       "note": "空间曲线、曲面的方程与向量运算（数量积、向量积）是理解曲线积分、曲面积分及其方向的基础。"
     },
     {
+      "from": "math-calculus-17",
+      "to": "math-calculus-25",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "空间解析几何中的平面/直线方程、法向量与向量运算，是求空间曲线切线、法平面与曲面切平面、法线的基础。"
+    },
+    {
       "from": "math-calculus-18",
       "to": "cs-machine-learning-02",
       "type": "prerequisite",
@@ -6033,6 +6057,22 @@
       "note": "多元函数极值以偏导数、全微分与二阶偏导数为工具，先掌握多元微分才能建立极值判别法。"
     },
     {
+      "from": "math-calculus-18",
+      "to": "math-calculus-25",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "偏导数、全微分与隐函数求导直接用于求空间曲线切向量与曲面法向量。"
+    },
+    {
+      "from": "math-calculus-18",
+      "to": "math-calculus-26",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "散度与旋度由偏导数定义，需先掌握多元函数偏导数与向量场基础。"
+    },
+    {
       "from": "math-calculus-20",
       "to": "math-calculus-21",
       "type": "prerequisite",
@@ -6047,6 +6087,14 @@
       "strength": "medium",
       "source": "editorial",
       "note": "高斯公式将空间闭曲面的曲面积分化为三重积分，三重积分是曲面积分计算的重要基础。"
+    },
+    {
+      "from": "math-calculus-22",
+      "to": "math-calculus-26",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "曲线曲面积分、高斯公式与斯托克斯公式是理解散度（通量密度）与旋度（环量密度）的前提。"
     },
     {
       "from": "math-calculus-23",
@@ -6159,6 +6207,14 @@
       "strength": "strong",
       "source": "editorial",
       "note": "基础解系由线性无关的解向量构成，解的结构与通解表示依赖线性相关性与极大无关组。"
+    },
+    {
+      "from": "math-linear-algebra-05",
+      "to": "math-linear-algebra-11",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "向量组的线性相关性、秩与极大无关组是定义基、维数、坐标与过渡矩阵的直接基础。"
     },
     {
       "from": "math-linear-algebra-06",
@@ -6303,6 +6359,14 @@
       "strength": "strong",
       "source": "editorial",
       "note": "协方差、相关系数由联合分布计算，独立性判别也基于联合分布与边缘分布的关系。"
+    },
+    {
+      "from": "math-probability-statistics-05",
+      "to": "math-probability-statistics-14",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "联合分布、边缘分布、条件分布与独立性是学习二维均匀分布、二维正态分布的前提。"
     },
     {
       "from": "math-probability-statistics-07",
@@ -10593,6 +10657,14 @@
       "note": "词汇与语法同属语言基础，常在同一句子理解与写作任务中结合考查。"
     },
     {
+      "from": "english-01",
+      "to": "english-13",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "语境词义与构词法都服务于词汇理解；构词法帮助根据词根词缀推断派生词与生词词义，与熟词僻义/一词多义互补。"
+    },
+    {
       "from": "english-02",
       "to": "english-03",
       "type": "related",
@@ -10631,6 +10703,38 @@
       "strength": "medium",
       "source": "editorial",
       "note": "作者态度/推理判断与主旨概括都需要把握全文立场与结构，常在同一篇阅读中联合考查。"
+    },
+    {
+      "from": "english-07",
+      "to": "english-13",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "阅读中词义猜测可利用构词法（派生、合成、转化、缩略）辅助语境推断。"
+    },
+    {
+      "from": "english-08",
+      "to": "english-14",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "新题型（七选五/排序/小标题）与阅读 A 节能力 6–8 均依赖篇章结构与上下文逻辑分析，二者互补。"
+    },
+    {
+      "from": "english-08",
+      "to": "english-15",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "同属阅读理解 B 节新题型：08 覆盖英语一与英语二小标题，15 补齐英语二多项对应；均考查信息匹配与概括比较。"
+    },
+    {
+      "from": "english-11",
+      "to": "english-16",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "同属应用文写作：11 覆盖书信/邮件/通知/告示，16 补齐 2027 大纲明确的纪要，可对照迁移格式与语域。"
     },
     {
       "from": "finance-corporate-08",
@@ -11183,6 +11287,22 @@
       "strength": "medium",
       "source": "editorial",
       "note": "可逆矩阵与满秩矩阵等价（|A|≠0 ⇔ r(A)=n），初等变换不改变矩阵的秩，两考点常结合判定。"
+    },
+    {
+      "from": "math-linear-algebra-08",
+      "to": "math-linear-algebra-11",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两者均涉及内积与规范正交基；点 08 侧重实对称矩阵正交对角化与施密特正交化，点 11 侧重向量空间结构、基变换与坐标变换。"
+    },
+    {
+      "from": "math-probability-statistics-08",
+      "to": "math-probability-statistics-14",
+      "type": "related",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "协方差/相关系数刻画二维正态分布的线性关系，且二维正态中不相关与独立等价，二者可互相参照。"
     },
     {
       "from": "math-probability-statistics-12",

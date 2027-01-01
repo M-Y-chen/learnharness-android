@@ -24,7 +24,7 @@ import org.robolectric.annotation.Config
  * 1.9.5 自学记录归类（真实内置种子内容 v3）：
  *  - 真实自学记录「我的自学方法总结」「错题整理的三步法」按本地文本相似度归入「学习与心理」，
  *    并与「元认知与自我检查」连线；
- *  - 学科名可把「物理错题：浮力」归入物理，但弱匹配不强连连线；
+ *  - 学科名把「物理错题：浮力」归入物理，并连到内容 v4 的浮力/阿基米德原理知识点；
  *  - 未匹配要点直接并入种子学科节点列表，不生成「我的星团/自学记录」区域；保留复习掌握度；
  *  - 完全无匹配时回退首个学科、不连线；分词过滤虚词与停用词。
  */
@@ -93,7 +93,7 @@ class SeedNoteClassifierTest {
     }
 
     @Test
-    fun `field name confirms physics while weak matches do not create links`() {
+    fun `field name confirms physics and links to expanded buoyancy points`() {
         val result = SeedNoteClassifier.classify(
             title = "物理错题：浮力",
             content = "阿基米德原理：浮力等于排开液体的重力。错题原因是没看清物体是否完全浸没。",
@@ -104,7 +104,14 @@ class SeedNoteClassifierTest {
         assertNotNull(result)
         assertEquals("junior-physics", result!!.cluster.id)
         assertEquals("物理", result.cluster.title)
-        assertTrue("不应把错题经验误连到不相关物理点", result.linkedPointIds.isEmpty())
+        // 内容 v4 体育/物理扩展后有真实的浮力与阿基米德原理细点和锚点：应连到最相近的这两个点。
+        assertEquals(
+            listOf("jfine-physics-pressure-buoyancy-06", "jext-physics-pressure-buoyancy"),
+            result.linkedPointIds,
+        )
+        assertTrue("连线目标都应属于物理", result.linkedPointIds.all { id ->
+            juniorPoints.first { it.id == id }.clusterId == "junior-physics"
+        })
         assertTrue(
             "学科名奖励应让结果高于其他学科",
             result.fieldScore > 0.1f,

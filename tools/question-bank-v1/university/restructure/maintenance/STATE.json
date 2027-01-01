@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "university-16-directions",
+  "createdAt": "2027-01-01",
+  "schedule": {
+    "localTime": "22:00",
+    "timezone": "Asia/Shanghai",
+    "frequency": "daily",
+    "target": "university-16-directions"
+  },
+  "baseline": {
+    "date": "2027-01-01",
+    "snapshotDir": "maintenance/snapshots/baseline-2027-01-01",
+    "plan": {
+      "directions": 16,
+      "courses": 67,
+      "chapters": 466,
+      "points": 949,
+      "legacyPoints": 109,
+      "legacyQuestions": 404,
+      "pointsWithOldQuestions": 309,
+      "newPoints": 640
+    },
+    "graph": {
+      "nodes": 949,
+      "edges": 1530,
+      "byType": {
+        "prerequisite": 1074,
+        "related": 225,
+        "contrast": 68,
+        "appliesTo": 163
+      },
+      "crossCourse": 285,
+      "crossGroup": 65,
+      "components": 1,
+      "largestComponent": 949,
+      "strong": 805,
+      "medium": 725
+    }
+  },
+  "rotation": {
+    "mode": "directions-2-per-run",
+    "order": [
+      "math",
+      "english",
+      "politics",
+      "cs",
+      "economics",
+      "finance",
+      "accounting",
+      "management",
+      "psychology",
+      "education",
+      "law",
+      "medicine",
+      "ee",
+      "mechanical",
+      "materials",
+      "biology"
+    ],
+    "cursor": 2,
+    "perRun": 2,
+    "note": "每轮深审 cursor 起的 2 个方向；完成本轮报告后 cursor 前移 2（16 个方向 8 轮覆盖一遍）。未完成项必须写入 backlog，不得谎报完成。"
+  },
+  "runsCompleted": 1,
+  "lastRun": {
+    "date": "2027-01-01",
+    "finishedAt": "2027-01-01T23:10:00+08:00",
+    "focus": [
+      "math",
+      "english"
+    ],
+    "addedPoints": 8,
+    "addedChapters": 0,
+    "addedEdges": 15,
+    "report": "maintenance/reports/2027-01-01.md",
+    "note": "首轮手动执行（与基线同日）：数学+4、英语+4；高数 26 点触发 >25 warning；来源为2027英语大纲网页版/转录与2026数学大纲（适用2027）多来源交叉核对；其余发现列入 backlog。"
+  },
+  "nextFocus": [
+    "politics",
+    "cs"
+  ],
+  "nextScheduledRun": "2027-01-02T22:00:00+08:00",
+  "backlog": [
+    {
+      "date": "2027-01-01",
+      "directionId": "english",
+      "courseId": "english",
+      "title": "复核 english-08 新题型范围",
+      "reason": "原 scope 称“覆盖英语一与英语二的新题型”，但只列七选五、排序与小标题；英语二多项对应已由新增 english-15 承接。建议明确 08 为英语一三类+英语二小标题，并加交叉引用。",
+      "priority": "medium",
+      "evidence": "2027英语二大纲 B 节备选题型：多项对应、小标题对应；新东方新题型文章。",
+      "sources": [
+        {
+          "title": "华章翰章·2027年英语（二）考试大纲",
+          "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "title": "新东方网·27考研英语新题型怎么准备？",
+          "url": "https://mtoutiao.xdf.cn/kaoyan/202605/15215181.html",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "directionId": "english",
+      "courseId": "english",
+      "title": "复核 english-11 应用文范围",
+      "reason": "原 scope 列求职信、邀请信/邮件、通知、告示等，未列纪要；纪要已由新增 english-16 承接。建议在 11 中补充分工/交叉引用。",
+      "priority": "medium",
+      "evidence": "2027英语一/二写作 A 节应用文类型包括书信、通知、告示、纪要。",
+      "sources": [
+        {
+          "title": "华章翰章·2027年英语（二）考试大纲",
+          "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "title": "教育在线·2027年考研英语大纲（一）",
+          "url": "https://www.eol.cn/kaoshi/ky/zx/202608/t20260825_2767471.shtml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "directionId": "english",
+      "courseId": "english",
+      "title": "复核 english-12 写作 B 节提示形式",
+      "reason": "2027英语二大纲写作 B 节提示信息为文字、图画、图表等，现点只写“英语二图表作文”；建议更新范围并评估是否需补充文字提示写作；同时核对英语一/二字数口径。",
+      "priority": "high",
+      "evidence": "2027英语二大纲写作 B 节：提示信息形式为文字、图画、图表等；环球青藤2027对比报告同述。",
+      "sources": [
+        {
+          "title": "华章翰章·2027年英语（二）考试大纲",
+          "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "title": "环球青藤·2027考研英语二大纲变动对比分析报告",
+          "url": "https://www.hqwx.com/mem-kaoshi/ziliaolm/1463917.html",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "directionId": "english",
+      "courseId": "english",
+      "title": "复核英语语法基础覆盖边界",
+      "reason": "时态、语态、情态动词等未在 english-01/02/03 中明确列出；现行大纲不单列语法项目，建议判断是否单列或并入现有语法点，避免过度细化。",
+      "priority": "low",
+      "evidence": "2027英语一/二大纲：语法、语篇、语用不列具体项目，在语境中运用；现有语法点覆盖虚拟、倒装、主谓一致、非谓语、从句等。",
+      "sources": [
+        {
+          "title": "华章翰章·2027年英语（二）考试大纲",
+          "url": "https://hzmba.net/exam-materials/2027-english-ii/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "directionId": "math",
+      "courseId": "math-calculus",
+      "title": "复核高数大纲未单列/仅隐含条目",
+      "reason": "泰勒定理（03 使用泰勒展开、10 未列）、全微分方程、一阶常系数线性微分方程组等在大纲出现，现有考点未单列或仅部分覆盖；评估新增考点或并入现有范围。",
+      "priority": "medium",
+      "evidence": "2026版数一大纲（适用2027）：一元函数微分学含泰勒定理；常微分方程含全微分方程、一阶常系数线性微分方程组。",
+      "sources": [
+        {
+          "title": "经纬考研数学·2026年数学一考试大纲（适用2027）",
+          "url": "https://jingweimath.com/syllabus.html",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "directionId": "math",
+      "courseId": "math-calculus",
+      "title": "确认高数考点数 26 是否保留",
+      "reason": "math-calculus 因新增 25/26 达 26 点，触发构建器“>25 点”warning；若须严格执行原 8–24/25 点规模，需确认合并或移出，否则保留。",
+      "priority": "medium",
+      "evidence": "build-plan.mjs warning：math-calculus 考点数 26 超过 25；本轮新增均对应大纲明确条目。",
+      "sources": [
+        {
+          "title": "经纬考研数学·2026年数学一考试大纲（适用2027）",
+          "url": "https://jingweimath.com/syllabus.html",
+          "accessed": "2027-01-01"
+        },
+        {
+          "title": "新东方网·考研数学考试内容与要求全解析",
+          "url": "https://mtoutiao.xdf.cn/kaoyan/202608/15323731.html",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "directionId": "math",
+      "courseId": "math-linear-algebra",
+      "title": "复核线性代数边缘条目",
+      "reason": "克拉默法则未单列；线性变换的矩阵表示已在 math-linear-algebra-02 涉及，向量空间/内积/正交矩阵由新增 11 与 08 共同覆盖。建议核实 02/06/11 的范围边界与交叉引用。",
+      "priority": "low",
+      "evidence": "2026版数一大纲（适用2027）：行列式含克拉默法则；矩阵含初等矩阵；线性方程组含克拉默法则；向量含内积/规范正交基/正交矩阵。",
+      "sources": [
+        {
+          "title": "经纬考研数学·2026年数学一考试大纲（适用2027）",
+          "url": "https://jingweimath.com/syllabus.html",
+          "accessed": "2027-01-01"
+        },
+        {
+          "title": "新东方在线·2027考研线性代数数学一：全考点与高分突破策略",
+          "url": "https://m.koolearn.com/kaoyan/20260923/1971562.html",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "directionId": "math",
+      "courseId": "math-probability-statistics",
+      "title": "复核假设检验 χ² 拟合优度检验",
+      "reason": "现行点 13 只列正态总体参数检验与两类错误；大纲数一还列“总体分布假设的 χ² 检验法（拟合优度检验）”，本轮已达 8 点上限未落地，需核对数一/数三适用性并评估新增点。",
+      "priority": "medium",
+      "evidence": "2026版数一大纲（适用2027）第八章：总体分布假设的 χ² 检验法（拟合优度检验）；新东方在线2027数一文章提及数一额外包含拟合优度检验与独立性检验。",
+      "sources": [
+        {
+          "title": "经纬考研数学·2026年数学一考试大纲（适用2027）",
+          "url": "https://jingweimath.com/syllabus.html",
+          "accessed": "2027-01-01"
+        },
+        {
+          "title": "新东方在线·2027考研数理统计数一：完整考纲解读与高频题型",
+          "url": "https://m.koolearn.com/kaoyan/20260907/1971359.html",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

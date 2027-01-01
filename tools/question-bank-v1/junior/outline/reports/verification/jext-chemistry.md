@@ -257,3 +257,46 @@
 - 修订与复核记录：见第六节；C-01～C-04 均已关闭（`salts-07` 为 C-02 关联项）。
 - 校验结果：`node outline/tools/validate-outline.mjs --only=jext-physics,jext-chemistry` → `PASS（0 error / 0 warning）`；`audit-verification.mjs` 中 `jext-chemistry` 为 PASS。
 - 全量状态：化学 77/77 细点 verified；无未关闭 issue。
+
+## 增量复核（2027-01-01 第一轮持续补充）
+
+- **验证者**：`verify-r4-chem-bio-science`（独立验证子代理；未参与本轮候选起草、合并、范围同步与校验器编写）
+- **日期**：2027-01-01
+- **分类**：化学（`jext-chemistry`）
+- **范围**：本轮新增 5 点：`jfine-chemistry-matter-oxygen-09`（化合反应与分解反应）、`jfine-chemistry-particles-elements-09`（元素周期表与单元格信息）、`jfine-chemistry-metals-09`（金属与盐溶液反应后滤渣滤液分析）、`jfine-chemistry-salts-09`（碳酸氢钠的性质与用途）、`jfine-chemistry-experiments-08`（实验仪器的识别、连接与气密性检查）。scope 同步锚点 3 个：`jext-chemistry-matter-oxygen`、`jext-chemistry-particles-elements`、`jext-chemistry-experiments`；`jext-chemistry-metals`、`jext-chemistry-salts` 新增细点但未改 scope。复核读取 5 个受影响 part 的全量既有细点与新增细点，并对照化学 10 个锚点的 `summary`/`scope`/`keyPoints`/`avoid`。
+- **方法与依据**：逐份通读受影响 part 及同分类邻近锚点，逐条核对反应类型、化学方程式与条件/↑、元素周期表单元格信息、金属活动性顺序与滤渣滤液先后/过量逻辑、碳酸氢钠性质与鉴别、仪器识别与气密性操作；对照 `before/fine-points.json`、`before/taxonomy.json`、最新 handoff 与 `hash-before-expansion.json` 做全量比对；依据《义务教育化学课程标准（2022年版）》相关学习主题、2024 修订人教版九年级化学上/下册（第一、二、三、十一单元）及初中实验规范；只读运行 `node outline/tools/validate-outline.mjs --only=jext-chemistry,jext-biology,jext-science`。
+
+### 逐点结论
+
+| 新增细点 | 独立核对要点 | 结论 |
+|---|---|---|
+| `jfine-chemistry-matter-oxygen-09` 化合反应与分解反应 | “多变一/一变多”定义准确；C + O₂、2H₂O₂、2KMnO₄、2H₂O 示例配平、条件与 ↑ 标注正确；强调看反应物/生成物种类而非条件或现象；蜡烛燃烧作为“有 O₂ 参加不一定是化合反应”的反例成立；未引入氧化还原判断；basic 适当。 | 通过 |
+| `jfine-chemistry-particles-elements-09` 元素周期表与单元格信息 | 7 个横行/7 个周期、18 个纵行（16 个族）、原子序数=核电荷数=质子数=核外电子数（原子）准确；单元格给出原子序数、元素符号、名称、相对原子质量；同周期电子层数相同、同族最外层电子数用“一般”限定；氢位于左上角且属非金属；未考结构示意图、同位素、能级；basic 适当。 | 通过 |
+| `jfine-chemistry-metals-09` 金属与盐溶液反应后滤渣滤液分析 | Ag⁺ 先于 Cu²⁺ 被置换；金属不足/足量/过量时滤渣、滤液成分与反应先后逻辑成立；铁生成 Fe²⁺ 而非 Fe³⁺；滤渣加稀盐酸看气泡、滤液加较活泼金属看析出的检验思路属定性原理；未涉及 K/Ca/Na 与盐溶液及 Fe³⁺ 复杂转化；challenge 适当。 | 通过 |
+| `jfine-chemistry-salts-09` 碳酸氢钠的性质与用途 | NaHCO₃ 与 HCl 反应、受热分解方程式及加热条件、俗名与用途准确；Na₂CO₃/NaHCO₃ 分别加热及滴加 CaCl₂ 溶液的鉴别成立；未把分解产物写成 Na₂O 或 O₂；与 `salts-01` 的“总—分”关系合理；standard 适当。 | 通过 |
+| `jfine-chemistry-experiments-08` 实验仪器的识别、连接与气密性检查 | 试管、蒸发皿可直接加热，烧杯、锥形瓶、烧瓶垫陶土网，量筒、集气瓶、漏斗不能加热；常见仪器用途；玻璃管口润湿、橡胶塞安全操作；手捂法“气泡冒出+松手水柱”与洗涤标准准确；未依赖装置图或复杂连接；basic 适当。 | 通过 |
+
+### scope 同步复核
+
+- `jext-chemistry-matter-oxygen`：旧 scope 未含反应类型；追加“考查化合反应、分解反应等基本反应类型的判断”。必要：对应 2022 课标 4.2.1“认识常见的化合反应、分解反应……及简单应用”与 2024 人教版九上第二单元在氧气燃烧、制氧气处建立的概念；最小：只补判断范围，未展开四种基本反应类型或氧化还原；未触及 avoid。通过。
+- `jext-chemistry-particles-elements`：旧 scope 未含周期表；追加“考查元素周期表的结构与单元格信息”。必要：2022 课标“初步认识元素周期表”及能根据原子序数查名称、符号、相对原子质量的要求，2024 人教版九上第三单元课题 3 有结构与单元格；最小：只补结构与单元格，不涉及结构示意图、同位素、核素、能级；未触及 avoid。通过。
+- `jext-chemistry-experiments`：旧 scope 的基本操作未列仪器识别、连接与气密性；追加“考查常见实验仪器的识别、连接与装置气密性检查”。必要：2022 课标基本实验技能“简单仪器的使用及连接”“根据实验需要选择实验试剂和仪器”，2024 人教版九上第一单元课题 2 有常用仪器、连接、气密性与洗涤；最小：仅补上述三项，仪器洗涤由原 scope“等基本操作”与基本实验技能覆盖，未单列不构成范围扩张；未涉及复杂装置图与危险操作。通过。
+- `jext-chemistry-metals`、`jext-chemistry-salts`：本轮未改 scope。金属点落在原 scope 的金属活动性顺序、金属与金属化合物溶液反应及简单计算范围内（旧 `metals-05` 考法已提示滤渣滤液分析，属引入—深化）；盐点落在原 scope 的“碳酸氢钠等常见盐的性质、俗名和用途”内并延伸其与酸、受热分解和鉴别；两者均未越 avoid。通过。
+- 全量核对（按最新重建后的 taxonomy 与 handoff）：47 个 scope 同步锚点均满足 after scope = before scope 去掉句末“。”后追加“；”+追加句+“。”，47/47 与 handoff 一致；非 scope 元数据 0 变化；未涉及锚点未改；`extension/taxonomy/points/` 与 `extension/points/` 仅这 47 个 scope 同步锚点相应更新，旧点文件与旧验证记录未改。
+
+### 旧点/题库未改核对
+
+- 全量 1004 个旧细点与 `before/fine-points.json` 逐字段深比较：0 个缺失、0 个字段变化；73 个新增 ID 全部与 handoff 一致、无重复。化学旧 77 点全部保持原样，新增 5 点后 82 点。
+- 5 个受影响 part 的旧点前缀与旧全量逐字段一致，新点按 09/08 顺序追加；化学 10 个锚点 ID 连续、均 ≤10，分类合计 82（目标 82，允许 77–87），10/10 锚点覆盖；受影响锚点：matter-oxygen 9、particles-elements 9、metals 9、salts 9、experiments 8；其余 5 个锚点 part 哈希未变。
+- 哈希基线（910 个文件）：`extension/bank` 150 个文件（134 个锚点题库，670 题）0 变化；`extension` 旧验证记录 134 个 0 变化；v1 137 个、graph 3 个 0 变化；`outline/parts` 仅 handoff 的 61 个锚点变化。`extension/reports/VALIDATION.md`：PASS（0 error），134/134 知识点、670 题。
+- 结构校验：`jext-chemistry: 锚点 10/10，细考点 82（目标 82，允许 77–87），difficulty basic 33/standard 34/challenge 15`；`PASS（0 error / 0 warning）`。`outline.json` 为 15 分类/134 锚点/1077 点；`fine-points.json` 为 1077 点，与 handoff 的 73 个新增点一致。
+
+### 问题与边界说明
+
+- 本批未发现需修订的知识错误、越界、实质重复、旧点改写、scope 越权或非 scope 元数据改动；无未关闭问题。
+- 非阻塞提示 1：`jfine-chemistry-metals-09` 第 4 条“滤液可加入比待检验金属更活泼的金属观察是否析出金属”是定性检验思路；混合离子体系命题时应给定试剂、用量和可观察现象，避免多种可置换离子造成干扰。卡片主干（先弱后强、不足/足量、Fe²⁺）准确。
+- 非阻塞提示 2：`jfine-chemistry-salts-09` 的受热分解与 CaCl₂ 鉴别按 2024 人教版相关活动及 2022 课标“小苏打性质与应用”复核，未引入高中定量或复杂体系；`jfine-chemistry-experiments-08` 的仪器洗涤由原 scope“等基本操作”与基本实验技能覆盖，追加句未单列，不构成范围扩张。
+
+本记录为增量复核，前文初验与修订记录保持原样；验证者只追加本记录，未修改 parts、题库、taxonomy、其他分类或生成物。
+
+结论：通过（化学 5 个新增细点、3 个 scope 同步锚点全部独立复核通过；旧点、题库与冻结层未改，无未关闭问题）

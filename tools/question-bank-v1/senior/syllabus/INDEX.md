@@ -1,30 +1,31 @@
-# 高考考纲与课标知识库 · 总索引（gks-1.0）
+# 高中知识库（gks-1.0）· 总索引
 
-> 版本：gks-1.0｜日期：2027-01-01｜9 科 / 396 个知识点｜原 PDF + 抽取文本 + 知识手册 + 基准题映射
+> 版本：gks-1.0｜日期：2027-01-01｜10 个学科/方向（9 门高考科目 + 1 个拓展方向）/ 404 个知识点｜原 PDF + 抽取文本 + 知识手册 + 基准题映射
 > 范围依据：[普通高中课程标准（2017年版2020年修订）](sources/README.md)；高考评价体系仅作参照，不是考纲；具体以当地当年考试说明为准。
 > 本轮重点：把知识点做全、做细、做成可学内容；基准题沿用已验收 [gext-1.0 题库](../extension/README.md)，不按每点 5 题扩题。
 
 ## 一、总览
 
-- 共 **9 科 / 65 模块 / 396 个知识点**（计划目标 358）。
-- 已下载并入库 **10 份官方 PDF**（课程方案 + 9 科课程标准，约 31.6 MB），附 SHA-256 与抽取文本；详见 [sources/README.md](sources/README.md) 与 [manifest.json](sources/manifest.json)。
-- 基准题：知识库关联 **381/396** 个点（96.2%），涉及 **162** 个 gext 题组、**810** 道已有题；另有 15 个点暂未关联题组，先保留为知识补充。
+- 共 **10 个学科/方向（9 门高考科目 + 1 个拓展方向）/ 67 模块 / 404 个知识点**（计划目标 366）。
+- 已下载并入库 **11 份官方 PDF**（课程方案、9 门高考科目课程标准与拓展方向来源，约 33.0 MB），附 SHA-256 与抽取文本；详见 [sources/README.md](sources/README.md) 与 [manifest.json](sources/manifest.json)。
+- 基准题：知识库关联 **381/404** 个点（94.3%），涉及 **162** 个 gext 题组、**810** 道已有题；另有 23 个点暂未关联题组，先保留为知识补充。
 - 使用顺序：先读 [README](README.md) 与 [AUTHORING-GUIDE](AUTHORING-GUIDE.md)，按选科进入下方学科手册；每点学完用关联题组做基准练习，再进入整套模拟卷。
 
-## 二、学科手册
+## 二、学科与方向手册
 
-| 学科 | 知识点 | 计划目标 | 模块 | 关联题组 | 基准题 | 手册 |
-|---|---:|---:|---:|---:|---:|---|
-| 语文 | 40 | 36 | 5 | 17 组 | 85 题 | [打开手册](subjects/chinese.md) |
-| 数学 | 46 | 42 | 8 | 21 组 | 105 题 | [打开手册](subjects/math.md) |
-| 英语 | 46 | 40 | 8 | 16 组 | 80 题 | [打开手册](subjects/english.md) |
-| 物理 | 44 | 40 | 8 | 18 组 | 90 题 | [打开手册](subjects/physics.md) |
-| 化学 | 44 | 40 | 9 | 18 组 | 90 题 | [打开手册](subjects/chemistry.md) |
-| 生物学 | 44 | 40 | 6 | 20 组 | 100 题 | [打开手册](subjects/biology.md) |
-| 思想政治 | 44 | 40 | 8 | 17 组 | 85 题 | [打开手册](subjects/politics.md) |
-| 历史 | 44 | 40 | 7 | 19 组 | 95 题 | [打开手册](subjects/history.md) |
-| 地理 | 44 | 40 | 6 | 16 组 | 80 题 | [打开手册](subjects/geography.md) |
-| **合计** | **396** | **358** | **65** | **162 组** | **810 题** | — |
+| 学科/方向 | 层次 | 知识点 | 计划目标 | 模块 | 关联题组 | 基准题 | 手册 |
+|---|---|---:|---:|---:|---:|---:|---|
+| 语文 | 高考科目 | 40 | 36 | 5 | 17 组 | 85 题 | [打开手册](subjects/chinese.md) |
+| 数学 | 高考科目 | 46 | 42 | 8 | 21 组 | 105 题 | [打开手册](subjects/math.md) |
+| 英语 | 高考科目 | 46 | 40 | 8 | 16 组 | 80 题 | [打开手册](subjects/english.md) |
+| 物理 | 高考科目 | 44 | 40 | 8 | 18 组 | 90 题 | [打开手册](subjects/physics.md) |
+| 化学 | 高考科目 | 44 | 40 | 9 | 18 组 | 90 题 | [打开手册](subjects/chemistry.md) |
+| 生物学 | 高考科目 | 44 | 40 | 6 | 20 组 | 100 题 | [打开手册](subjects/biology.md) |
+| 思想政治 | 高考科目 | 44 | 40 | 8 | 17 组 | 85 题 | [打开手册](subjects/politics.md) |
+| 历史 | 高考科目 | 44 | 40 | 7 | 19 组 | 95 题 | [打开手册](subjects/history.md) |
+| 地理 | 高考科目 | 44 | 40 | 6 | 16 组 | 80 题 | [打开手册](subjects/geography.md) |
+| 计算机与逻辑 | 拓展方向 | 8 | 8 | 2 | 0 组 | 0 题 | [打开手册](subjects/tech.md) |
+| **合计** | 9 高考 + 1 拓展 | **404** | **366** | **67** | **162 组** | **810 题** | — |
 
 ## 三、全部知识点索引
 
@@ -655,11 +656,31 @@
 - 43. 地理信息系统与3S综合应用（`gks-geography-gis-3s`）
 - 44. 地理调查、实验设计与区域分析（`gks-geography-fieldwork-region-analysis`）
 
+### 计算机与逻辑（`gks-tech`，拓展方向）
+
+手册：[subjects/tech.md](subjects/tech.md)｜知识点 8 个
+
+#### 数据、算法与程序
+
+- 1. 数据、信息与编码（`gks-tech-data-info`）
+- 2. 算法与算法描述（`gks-tech-algorithms`）
+- 3. 程序设计基础与调试（`gks-tech-programming`）
+- 4. 枚举与递归（`gks-tech-recursion-enumeration`）
+
+#### 网络与信息系统
+
+- 5. 计算机网络与 TCP/IP 协议（`gks-tech-network-protocols`）
+- 6. 网络设备、拓扑与传输介质（`gks-tech-network-devices`）
+- 7. 信息系统组成与功能（`gks-tech-information-systems`）
+- 8. 信息安全与信息社会责任（`gks-tech-information-security`）
+
 ## 四、交付与校验
 
 - 结构校验：[reports/VALIDATION.md](reports/VALIDATION.md)
 - 覆盖与基准题报告：[reports/COVERAGE.md](reports/COVERAGE.md)
-- 独立验证：`reports/verification/<slug>.md`（每科一份）
+- 独立验证：`reports/verification/<slug>.md`（每个学科/方向一份）
+- 拓展方向：`layer: "extension"`，不属于统一高考 9 科必考范围；当前为计算机与逻辑（`gks-tech`）
+- 持续扩充台账：[EXPANSION-LOG.md](reports/EXPANSION-LOG.md)｜[EXPANSION-BACKLOG.md](reports/EXPANSION-BACKLOG.md)
 - 交接总结：[reports/SUMMARY.md](reports/SUMMARY.md)
 - 机器可读全库：[knowledge.json](knowledge.json)
 - 学科数据源：[data/](data/)；生成器：[tools/build-syllabus.mjs](tools/build-syllabus.mjs)；校验器：[tools/validate-syllabus.mjs](tools/validate-syllabus.mjs)

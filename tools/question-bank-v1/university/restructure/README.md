@@ -1,7 +1,8 @@
 # 大学题库重构方案：课程工作区 → 教材章 → 考研考点
 
-> 状态：**重构方案与大学知识网络均已完成（2027-01-01），待确认；尚未迁移或改写任何现有工作区、题目与验证记录。**  
-> 范围：`university/`，及按要求追加到 junior / senior / vocational 的知识网络方案文档。本轮交“课程/考点清单 + 旧题迁移映射 + 知识网络全量关系图”，不写新题。
+> 状态：**重构方案与大学知识网络均已完成（2027-01-01 基线），并已启用每日持续维护；尚未迁移或改写任何现有工作区、题目与验证记录。**  
+> 范围：`university/`，及按要求追加到 junior / senior / vocational 的知识网络方案文档。基线交付“课程/考点清单 + 旧题迁移映射 + 知识网络全量关系图”，不写新题。  
+> 持续维护（2027-01-01 起）：每轮按权威来源比对并增补高置信缺口，范围仅大学 16 个专业方向。**下文规模数字均为 2027-01-01 基线快照；含每日增补的最新规模、增量与 backlog 见 [maintenance/STATUS.md](maintenance/STATUS.md)，规范与流程见 [maintenance/README.md](maintenance/README.md)。**
 
 ## 0. 方案结果
 
@@ -118,16 +119,18 @@
 | `reports/GRAPH-VALIDATION.md` | 全量知识网络校验报告 |
 | `reports/GRAPH-QA.md` | 全量知识网络独立 QA 报告（重建、抽查、修订复核） |
 | `reports/GRAPH-PILOT-VALIDATION.md` | 高数知识网络试点校验报告（历史） |
+| `maintenance/` | 持续维护：规范、基线快照、每日报告、台账、备份与状态面板；入口 [maintenance/README.md](maintenance/README.md)、当前状态 [maintenance/STATUS.md](maintenance/STATUS.md) |
+| `tools/audit-maintenance.mjs`、`tools/maintenance-backup.mjs` | 维护审计（基线保留/台账/连通/统计）与写入前备份 |
 
 ## 8. 校验结果与待确认事项
 
 ### 8.1 已通过的检查
 
 - 13 个组草稿齐全；16 个方向、67 门课程与分派表一致且无重复；
-- 课程章号从 1 连续，考点 ID 按 `<courseId>-NN` 连续；每章至少 1 个考点；每点有 `scope` 与 3–5 条 `keyPoints`；
+- 课程章号从 1 连续；基线 949 个考点 ID 按 `<courseId>-NN` 连续且永久不重编号，持续维护新增考点使用同课程当前最大序号 + 1（`stable-append-only`，详见 [maintenance/README.md](maintenance/README.md)）；每章至少 1 个考点；每点有 `scope` 与 3–5 条 `keyPoints`；
 - 109 个旧点、404 道旧题全部映射且各只出现一次；旧题逐题明细见 [question-migration-map.csv](question-migration-map.csv)；
 - 原 `ky-math-limits` 工作区的 9 个极限知识点均保留为高等数学独立考点（其中 1 个按内容归入积分章，未合并降级）。
-- 知识网络全量图：949/949 节点有边，13/13 组覆盖，1530 条边，先修无环，整图 1 个连通分量；`validate-graph.mjs` 结构校验 PASS（0 error / 1 warning，warning 为 21 对同对多关系的提示）。
+- 知识网络全量图（2027-01-01 基线）：949/949 节点有边，13/13 组覆盖，1530 条边，先修无环，整图 1 个连通分量；`validate-graph.mjs` 结构校验 PASS（0 error / 1 warning，warning 为 21 对同对多关系的提示）。持续维护新增点与边的最新统计见 [maintenance/STATUS.md](maintenance/STATUS.md)。
 - 知识网络独立 QA：PASS；530 条边语义抽查、结构/合并/文档数字独立重算，第一轮 3 项修正与 1 项 metadata 口径均已复核关闭（详见 [reports/GRAPH-QA.md](reports/GRAPH-QA.md)）。
 
 ### 8.2 需要确认或定稿的点
@@ -138,7 +141,7 @@
 4. **旧题迁移与改写**：90/109 个旧点按题拆分，部分旧题是跨考点综合题，v1 的 32 题多为大学基础难度；迁移时需逐题核对是否改写/拆分，尤其是高等数学第 1 章承接 5–6 道旧题的 3 个考点。独立 QA 另标出 8 道跨考点综合题，其中 `qb-v1-ky-mechanical-materials-mechanics-04` 与 `qb-v1-ky-materials-organic-inorganic-04` 只有 1 个选项直击目标考点，迁移前需确认拆题/改写或另设综合点（详见 [reports/INDEPENDENT-QA.md](reports/INDEPENDENT-QA.md) 第 4.4 节）。
 5. **课程边界与重复**：如财务管理 vs 公司金融/投资学、物理化学 vs 无机化学的电化学、计组 vs 操作系统的虚拟内存、心理学测量 vs 教育心理学、习思想 vs 当代世界经济与政治，均有内容重叠，定稿时应明确各自范围。
 6. **数一/数二/数三范围标签**：部分考点目前把选考范围写在 scope/notes 中；后续建议增加结构化属性（如适用卷种），避免出题时超纲。
-7. **知识网络的使用与维护**：全量图已完成（949 节点 / 1530 条边）；在迁移、建范围卡和后续学习路径功能中使用时，请保留 `relations.json` 为唯一权威关系文件，不要改写成散落在两端的重复字段。如果后续需要新增关系类型（如上位/下位），须同时更新注册表、校验器和查询代码。
+7. **知识网络的使用与维护**：全量图已完成（基线 949 节点 / 1530 条边），并已启用每日增量维护（见 [maintenance/README.md](maintenance/README.md)）；在迁移、建范围卡和后续学习路径功能中使用时，请保留 `relations.json` 为唯一权威关系文件，不要改写成散落在两端的重复字段。如果后续需要新增关系类型（如上位/下位），须同时更新注册表、校验器和查询代码。
 
 各组的详细待决问题已保留在 [taxonomy-plan.json](taxonomy-plan.json) 的 `notes` 字段和 `drafts/group-*.json` 中。
 
@@ -207,7 +210,7 @@
 
 - 只能写 `restructure/drafts/<本组文件>`；不改旧工作区、题目、验证记录或本方案其他文件；
 - `course.id`、`course.title` 必须与 `assignments.json` 一致；
-- `chapters[].no` 从 1 连续编号；`points[].id` 为 `<courseId>-<两位序号>`，同一课程内连续编号；
+- `chapters[].no` 从 1 连续编号；基线 949 个考点的 `points[].id` 为 `<courseId>-<两位序号>` 且初始连续；持续维护新增点使用同课程当前最大序号 + 1，**不重编号已有考点**（`stable-append-only`，详见 [maintenance/README.md](maintenance/README.md)）；
 - 每章至少 1 个考点、每考点 3–5 个 `keyPoints`，`scope` 为 1–2 句可执行范围；
 - 本组 `legacy-inventory.json` 中列出的旧题必须**全部且只映射一次**，放进某个考点的 `sourceQuestionIds`；新考点可以 `sourceQuestionIds: []`；
 - 如果一个旧题跨越多个考点，选最匹配的主考点并在 `mappingNote` 说明；无法归入时不要硬塞，写进 `notes` 并回报；

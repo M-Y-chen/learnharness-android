@@ -404,6 +404,16 @@ class MainViewModel(
                 }
                 _seedCatalog.value = initialCatalog
                 _seedReady.value = true
+                // 2.0.0：旧学习档案方向迁移（内容 v4 分类重编）；迁移成功后写回本机档案。
+                val currentProfile = _learningProfile.value
+                if (initialCatalog != null && currentProfile != null && initialCatalog.stage(currentProfile.stageId) != null) {
+                    val resolved = initialCatalog.resolveDirections(currentProfile.stageId, currentProfile.directions)
+                    if (resolved != currentProfile.directions) {
+                        val migrated = currentProfile.copy(directions = resolved)
+                        _learningProfile.value = migrated
+                        runCatching { learningProfileStore?.save(migrated) }
+                    }
+                }
                 // 联网按版本更新：不阻塞首屏；失败/离线静默保留内置快照或缓存。
                 launch(ioDispatcher) {
                     val refreshed = runCatching {
@@ -1047,7 +1057,11 @@ class MainViewModel(
      * 从发现卡直接开始学习：自动把卡片内容与系统记录的基础带入新学习会话，首轮由 AI 确认起点。
      * 不弹选项、不要求用户重新输入；卡片内容进入首条消息，基础进入会话 background。
      */
-    fun startLearningFromCard(card: DiscoverCard): String? {
+    /**
+     * 从发现卡/知识点详情开始学习。2.0.0：新知识点（无旧发现卡）由题库详情即时生成学习起点，
+     * 传入 [cardKind] = "知识点" 让首条用户消息不误称「发现卡」；默认仍为「发现卡」。
+     */
+    fun startLearningFromCard(card: DiscoverCard, cardKind: String = "发现卡"): String? {
         if (!_loaded.value) {
             notifyUser("正在加载本地数据，请稍候")
             return null
@@ -1067,7 +1081,7 @@ class MainViewModel(
             append(DiscoverAi.basisText(basis))
         }
         val initialMessage = buildString {
-            append("我想学习这张发现卡，请从我的实际基础出发带我学：\n")
+            append("我想学习").append(if (cardKind == "发现卡") "这张发现卡" else "这个$cardKind").append("，请从我的实际基础出发带我学：\n")
             append("《").append(card.title).append("》（")
                 .append(card.category.label).append(" · ")
                 .append(card.level.label).append(" · 约 ")

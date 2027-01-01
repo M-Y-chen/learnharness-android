@@ -1,0 +1,1972 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-01",
+  "status": "full",
+  "description": "高中知识网络第一阶段关系图：198 个有题锚点（36 个 v1 种子 + 162 个 gext 扩展锚点），按 prerequisite/related/contrast/appliesTo 四类关系人工语义标注。",
+  "nodeSource": "nodes.json",
+  "relationTypes": "relation-types.json",
+  "stats": {
+    "nodes": 198,
+    "edges": 242,
+    "byType": {
+      "prerequisite": 93,
+      "related": 120,
+      "contrast": 8,
+      "appliesTo": 21
+    },
+    "strength": {
+      "strong": 56,
+      "medium": 186,
+      "weak": 0
+    },
+    "source": {
+      "editorial": 234,
+      "legacy-related": 8,
+      "derived": 0
+    },
+    "crossCourse": 47,
+    "crossDirection": 26,
+    "multiTypePairs": 0,
+    "components": 1,
+    "largestComponent": 198,
+    "warnings": 0
+  },
+  "edges": [
+    {
+      "from": "gext-chinese-info-reading",
+      "to": "gext-chinese-comparative-reading",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "信息类文本的概念筛选、论证分析与观点评价，是多文本比较中跨材料整合与辨析的前提。"
+    },
+    {
+      "from": "gext-chinese-essay-reading",
+      "to": "gext-chinese-fiction-reading",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "小说与散文同属文学类文本，但文体特征、叙事/抒情方式与鉴赏侧重点不同，需对比辨析。"
+    },
+    {
+      "from": "gext-chinese-classical-words",
+      "to": "gext-chinese-classical-translation",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "准确理解文言实词、虚词、特殊句式并正确断句，是文言翻译与内容概括的基础。"
+    },
+    {
+      "from": "gext-chinese-classical-words",
+      "to": "gext-chinese-poetry-image",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "古代诗歌以文言词句和特殊句式为载体，先具备文言基础再鉴赏诗歌语言与手法更顺。"
+    },
+    {
+      "from": "gext-chinese-poetry-image",
+      "to": "gext-chinese-poetry-emotion",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "先读懂诗歌形象、语言与表达手法，才能准确把握情感主旨并作比较鉴赏。"
+    },
+    {
+      "from": "gext-chinese-dictation",
+      "to": "gext-chinese-poetry-emotion",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "名句默写强调情境对应，把握诗歌情感与主旨有助于按语境准确默写。"
+    },
+    {
+      "from": "gext-chinese-idioms-syntax",
+      "to": "gext-chinese-rhetoric",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "成语、词语与病句辨析同标点、修辞都属于语用规范与表达效果：病句常涉搭配、语序、成分残缺，标点与修辞影响语义和语气，三者常在语段修改中综合考查。"
+    },
+    {
+      "from": "gext-chinese-idioms-syntax",
+      "to": "gext-chinese-sentence-transform",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "句式变换（长短句、整散句、主动被动句等）与病句修改都要求在保持原意的前提下调整句法结构，词语和成语的准确运用是变换后表达通顺得体的基础，常在语段修改中一起考查。"
+    },
+    {
+      "from": "gext-chinese-coherence",
+      "to": "gext-chinese-rhetoric",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "修辞效果与语句衔接都服务于表达效果，常结合语段连贯性一起考查。"
+    },
+    {
+      "from": "gext-chinese-coherence",
+      "to": "gext-chinese-sentence-transform",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "补写、压缩与句式变换都要求在保持原意的前提下理顺逻辑，可互相迁移。"
+    },
+    {
+      "from": "gext-chinese-sentence-transform",
+      "to": "gext-chinese-writing-task",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "句式变换、仿写和逻辑连贯训练可直接用于任务驱动作文的语言表达与句式调整。"
+    },
+    {
+      "from": "gext-chinese-writing-theme",
+      "to": "gext-chinese-writing-structure",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "先审清题意、确定中心论点，才能据此安排层次结构与论证方法。"
+    },
+    {
+      "from": "gext-chinese-writing-structure",
+      "to": "gext-chinese-writing-task",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "掌握结构布局与论证方法，是完成情境任务并组织成文的基础。"
+    },
+    {
+      "from": "gext-chinese-info-reading",
+      "to": "gext-chinese-writing-structure",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "信息类文本的论证分析、观点评价与议论文结构布局同属论证能力，可互相迁移。"
+    },
+    {
+      "from": "gext-chinese-fiction-reading",
+      "to": "gext-chinese-reading-culture",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "《红楼梦》整本书阅读以小说阅读方法为支撑，名著积累又反哺小说文本分析。"
+    },
+    {
+      "from": "gext-chinese-classical-words",
+      "to": "gext-chinese-reading-culture",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "《论语》等传统文化经典是文言词句与文化常识的重要载体，文言基础与整本书阅读相互支撑。"
+    },
+    {
+      "from": "gext-chinese-reading-culture",
+      "to": "gext-chinese-writing-task",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "整本书阅读积累的素材、观点与文学文化常识可应用于任务驱动写作的论据与表达。"
+    },
+    {
+      "from": "gext-chinese-comparative-reading",
+      "to": "gext-chinese-writing-task",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "多文本比较中的材料整合与观点辨析，可直接迁移到任务驱动型作文的多材料整合。"
+    },
+    {
+      "from": "gext-chinese-poetry-emotion",
+      "to": "gext-chinese-writing-theme",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "古代诗歌的情感、主旨与比较鉴赏训练从意象、语言和背景中提炼态度与观点的能力，这种把握材料情感倾向与立意的能力可迁移到写作审题立意，故可对照复习。"
+    },
+    {
+      "from": "gext-math-sets-logic",
+      "to": "gext-math-equations-inequalities",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "集合与常用逻辑用语提供数学语言的表达与推理基础，方程、不等式的解集与条件判断都依赖它。"
+    },
+    {
+      "from": "gext-math-sets-logic",
+      "to": "gext-math-functions",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "函数的定义域、值域与充要条件判断都要用到集合与逻辑用语。"
+    },
+    {
+      "from": "gext-math-equations-inequalities",
+      "to": "gext-math-functions",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "函数研究建立在方程与不等式之上，解方程、解不等式是求零点与参数范围的基本工具。"
+    },
+    {
+      "from": "gext-math-functions",
+      "to": "gext-math-exp-log",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "幂、指、对函数是函数概念与性质的具体模型，需先掌握函数的一般研究方法。"
+    },
+    {
+      "from": "gext-math-functions",
+      "to": "gext-math-trig-functions",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "三角函数是周期函数的一种，其图象与性质的研究沿用函数概念、单调性与奇偶性框架。"
+    },
+    {
+      "from": "gext-math-trig-functions",
+      "to": "gext-math-trig-identities-triangle",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "同角关系、三角恒等变换与解三角形，都以三角函数定义、图象和性质为基础。"
+    },
+    {
+      "from": "gext-math-functions",
+      "to": "gext-math-derivative-basic",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "导数是函数变化率的刻画，先理解函数概念与图象、平均变化率，再学导数更自然。"
+    },
+    {
+      "from": "gext-math-derivative-basic",
+      "to": "gext-math-derivative-comprehensive",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "导数综合题需先熟练掌握求导、单调性、极值与最值等基本方法。"
+    },
+    {
+      "from": "gext-math-functions",
+      "to": "gext-math-zeros-models",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "函数零点、二分法与函数模型是函数概念与性质的综合应用，需先掌握函数图象与单调性。"
+    },
+    {
+      "from": "gext-math-sequences-basic",
+      "to": "gext-math-sequences-sum",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "数列求和与递推建立在等差、等比数列的通项与性质之上。"
+    },
+    {
+      "from": "gext-math-vectors-complex",
+      "to": "gext-math-solid-vector",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "平面向量与坐标运算是空间向量及其坐标表示的基础。"
+    },
+    {
+      "from": "gext-math-solid-basic",
+      "to": "gext-math-solid-vector",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "空间几何体与点线面关系为空间向量方法提供几何载体与证明对象。"
+    },
+    {
+      "from": "gext-math-line-circle",
+      "to": "gext-math-conics",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直线与圆是解析几何的基础，圆锥曲线的方程与位置关系研究沿用坐标法。"
+    },
+    {
+      "from": "gext-math-conics",
+      "to": "gext-math-conics-comprehensive",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "直线与圆锥曲线综合需要先掌握椭圆、双曲线、抛物线的方程与几何性质。"
+    },
+    {
+      "from": "gext-math-line-circle",
+      "to": "gext-math-vectors-complex",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "平面向量、复数与直线和圆的坐标法同属数形结合工具，向量方程与复数几何意义可相互印证。"
+    },
+    {
+      "from": "gext-math-trig-identities-triangle",
+      "to": "gext-math-vectors-complex",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "平面向量数量积、复数三角形式与三角恒等变换、解三角形联系紧密，常用向量或复数方法处理三角形问题。"
+    },
+    {
+      "from": "gext-math-equations-inequalities",
+      "to": "gext-math-line-circle",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "直线与圆的方程、位置关系及含参范围问题大量使用方程与不等式，是代数方法的几何应用。"
+    },
+    {
+      "from": "gext-math-functions",
+      "to": "gext-math-sequences-basic",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数列是定义在正整数集上的离散函数，通项、单调性与最值可借助函数观点理解。"
+    },
+    {
+      "from": "gext-math-counting",
+      "to": "gext-math-probability",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "排列组合与计数原理为古典概型、分布列计算提供计数工具，概率情境又反哺计数建模。"
+    },
+    {
+      "from": "gext-math-probability",
+      "to": "gext-math-statistics",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "概率分布与随机变量是统计推断、抽样估计和假设检验的理论基础。"
+    },
+    {
+      "from": "gext-math-modeling",
+      "to": "gext-math-statistics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "统计图表、回归分析与数据推断是数学建模中处理数据、检验模型的重要环节。"
+    },
+    {
+      "from": "gext-math-modeling",
+      "to": "gext-math-zeros-models",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "函数零点、函数模型是数学建模的核心工具，建模过程又反哺对函数模型适用条件的理解。"
+    },
+    {
+      "from": "gext-math-vectors-complex",
+      "to": "senior-math-vector-decomposition",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "扩展点覆盖平面向量线性运算、坐标表示、数量积与复数；v1 点专讲基底分解与正交分解。v1 的坐标化是扩展点坐标运算的基础，扩展点再延伸到夹角、垂直判断与复数，同主题不同粒度。"
+    },
+    {
+      "from": "gext-math-trig-functions",
+      "to": "senior-math-trig-periodic",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "扩展点系统讲任意角、三角函数定义、图象性质与 y=A sin(ωx+φ) 变换；v1 点只聚焦最小正周期与 ω 对周期的影响，是扩展点分析图象变换与性质的一个子环节。"
+    },
+    {
+      "from": "gext-math-derivative-basic",
+      "to": "senior-math-derivative-rate",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "扩展点覆盖基本初等函数求导、单调性/极值/最值、切线方程与实际最优化；v1 点聚焦瞬时变化率的极限含义与切线斜率。v1 建概念，扩展点给求导运算与应用，概念—方法互补。"
+    },
+    {
+      "from": "gext-math-probability",
+      "to": "math-law-of-large-numbers",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "大数定律以概率、随机变量与期望为基础，先理解概率模型再学习频率稳定性。"
+    },
+    {
+      "from": "gext-math-statistics",
+      "to": "math-law-of-large-numbers",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "大数定律说明样本量增大时频率/样本均值趋于概率/期望，是抽样与统计推断的重要基础。"
+    },
+    {
+      "from": "gext-english-nouns-pronouns",
+      "to": "gext-english-attributive",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "定语从句需要先识别先行词（名词/代词）并掌握关系词在句中的成分，名词代词基础是前提。"
+    },
+    {
+      "from": "gext-english-nouns-pronouns",
+      "to": "gext-english-noun-clauses",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "名词性从句在句中充当主语、宾语、表语或同位语，需以名词、代词及句子成分知识为基础。"
+    },
+    {
+      "from": "gext-english-adjectives-adverbs",
+      "to": "gext-english-nouns-pronouns",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "名词、代词、冠词与形容词、副词同属词类知识，比较等级和词性转换常结合考查。"
+    },
+    {
+      "from": "gext-english-tense-voice",
+      "to": "gext-english-modal-subjunctive",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "情态动词与虚拟语气依赖时态、语态的形式变化，尤其需掌握过去式与完成式。"
+    },
+    {
+      "from": "gext-english-tense-voice",
+      "to": "gext-english-nonfinite",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "非谓语动词的时态、语态和完成式建立在谓语动词时态、语态形式之上。"
+    },
+    {
+      "from": "gext-english-attributive",
+      "to": "gext-english-noun-clauses",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "定语从句与名词性从句都是复合句的重要类型，需比较关系词、句子成分与连接词用法。"
+    },
+    {
+      "from": "gext-english-adverbial-special",
+      "to": "gext-english-noun-clauses",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "名词性从句与状语从句同属从句体系，连接词选择和语序规则可对照复习。"
+    },
+    {
+      "from": "gext-english-nonfinite",
+      "to": "gext-english-seven-five-grammar",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "语法填空中提示词为动词时，需根据句子结构与逻辑主语判断用谓语还是非谓语，再确定不定式、动名词或分词形式；非谓语动词知识直接用于该题型的填空判断。"
+    },
+    {
+      "from": "gext-english-word-formation",
+      "to": "gext-english-seven-five-grammar",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "语法填空中提示词需变形时，依据构词法（前缀、后缀、词性转换）判断所填词形；构词法知识直接用于该类填空的提示词变形与词性判断。"
+    },
+    {
+      "from": "gext-english-reading-detail",
+      "to": "gext-english-reading-main",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "细节理解与主旨概括易混：前者定位局部事实，后者统摄全文主旨与作者态度，需对比辨析。"
+    },
+    {
+      "from": "gext-english-cloze",
+      "to": "gext-english-reading-detail",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "完形填空与阅读细节理解都需依托上下文线索、指代关系和逻辑衔接。"
+    },
+    {
+      "from": "gext-english-reading-main",
+      "to": "gext-english-seven-five-grammar",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "七选五重在语篇结构与衔接，与主旨概括、段落功能分析相互支撑。"
+    },
+    {
+      "from": "gext-english-writing-app",
+      "to": "gext-english-writing-continuation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "应用文与读后续写同属写作任务，都需审题、衔接与语言得体；应用文重目的、格式与交际得体，读后续写重情节衔接、人物一致与细节描写，可对照其共性与文体差异。"
+    },
+    {
+      "from": "gext-english-reading-detail",
+      "to": "gext-english-writing-continuation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "读后续写需要提取原文的人物、情节和伏笔，细节理解能力是续写合理性的基础。"
+    },
+    {
+      "from": "gext-english-listening",
+      "to": "gext-english-reading-detail",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "听力理解与阅读细节理解都要抓取事实、数字、时间与态度信息；听力依赖语音辨识与短时记忆，阅读可回看定位，二者在信息抓取与干扰项识别训练上可相互迁移。"
+    },
+    {
+      "from": "gext-english-adjectives-adverbs",
+      "to": "gext-english-word-formation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "构词法中的形容词、副词后缀与词性转换，同形容词、副词用法及比较结构直接相关。"
+    },
+    {
+      "from": "gext-physics-kinematics",
+      "to": "gext-physics-newton-laws",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "匀变速直线运动、位移速度加速度等运动学概念，是应用牛顿运动定律分析动力学问题的基础。"
+    },
+    {
+      "from": "gext-physics-interactions",
+      "to": "gext-physics-newton-laws",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "受力分析、力的合成与分解及共点力平衡，是列牛顿第二定律方程的前提。"
+    },
+    {
+      "from": "gext-physics-newton-laws",
+      "to": "gext-physics-projectile",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "平抛运动是牛顿运动定律与运动合成、分解方法的典型应用，先掌握受力与运动分析。"
+    },
+    {
+      "from": "gext-physics-newton-laws",
+      "to": "gext-physics-circular-gravity",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "圆周运动的向心力来源与临界问题，需用牛顿运动定律分析。"
+    },
+    {
+      "from": "gext-physics-newton-laws",
+      "to": "gext-physics-energy",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "动能定理、机械能守恒定律由牛顿运动定律和运动学推导而来，需先掌握受力与运动分析。"
+    },
+    {
+      "from": "gext-physics-newton-laws",
+      "to": "gext-physics-momentum",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "动量定理和动量守恒定律可由牛顿运动定律结合运动学推出，需先掌握力与加速度的关系。"
+    },
+    {
+      "from": "gext-physics-energy",
+      "to": "gext-physics-momentum",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "动能定理/机械能守恒与动量定理/动量守恒易混：能量是标量、动量是矢量，守恒条件也不同。"
+    },
+    {
+      "from": "gext-physics-newton-laws",
+      "to": "gext-physics-vibration-wave",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "简谐运动是牛顿运动定律在回复力作用下的典型动力学模型，机械波又建立在振动之上。"
+    },
+    {
+      "from": "gext-physics-optics",
+      "to": "gext-physics-vibration-wave",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "机械波与光波都表现干涉、衍射等波动性，波速、频率、波长关系可对照理解。"
+    },
+    {
+      "from": "gext-physics-electrostatics",
+      "to": "gext-physics-circuits",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电荷、电场、电势差等概念是理解电流、电压和电路的能量基础。"
+    },
+    {
+      "from": "gext-physics-circuits",
+      "to": "gext-physics-magnetic-field",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电流的磁效应和磁场对电流的作用，需先掌握恒定电流与电路分析。"
+    },
+    {
+      "from": "gext-physics-magnetic-field",
+      "to": "gext-physics-induction",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "电磁感应以磁场、磁通量及其变化为基础，先理解磁场才能分析感应电流。"
+    },
+    {
+      "from": "gext-physics-circuits",
+      "to": "gext-physics-induction",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电磁感应中的感应电动势、感应电流与电路分析密不可分，需先掌握闭合电路规律。"
+    },
+    {
+      "from": "gext-physics-induction",
+      "to": "gext-physics-ac-em",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "交变电流的产生与描述、电磁波的产生，都以电磁感应为基础。"
+    },
+    {
+      "from": "gext-physics-ac-em",
+      "to": "gext-physics-optics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电磁波谱包含光，光的干涉、衍射与偏振属于波动光学的典型现象，需结合电磁波理解。"
+    },
+    {
+      "from": "gext-physics-energy",
+      "to": "gext-physics-thermal",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "热力学第一定律与能量守恒一脉相承，内能、做功与热传递可与机械能变化对照理解。"
+    },
+    {
+      "from": "gext-physics-modern",
+      "to": "gext-physics-thermal",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "分子动理论、气体微观解释与原子物理都从微观粒子层面研究物质，可相互衔接。"
+    },
+    {
+      "from": "gext-physics-modern",
+      "to": "gext-physics-optics",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "光的波动性与粒子性（波粒二象性）是不同实验事实的两种描述，易混且需对比理解。"
+    },
+    {
+      "from": "gext-physics-experiments",
+      "to": "gext-physics-kinematics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "实验与探究中“研究匀变速直线运动”直接用打点计时器测速度、加速度，与运动学知识对应。"
+    },
+    {
+      "from": "gext-physics-circuits",
+      "to": "gext-physics-experiments",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "测电阻率、测电动势和内阻、多用电表等电学实验，直接检验电路分析能力。"
+    },
+    {
+      "from": "gext-physics-experiments",
+      "to": "gext-physics-optics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "测玻璃折射率、双缝干涉测波长等光学实验，是几何光学与波动光学知识的实验载体。"
+    },
+    {
+      "from": "gext-physics-comprehensive",
+      "to": "gext-physics-energy",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "综合建模中的多过程问题常将动能定理、机械能守恒与功能关系综合使用。"
+    },
+    {
+      "from": "gext-physics-comprehensive",
+      "to": "gext-physics-momentum",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "碰撞、爆炸与多物体系统问题常以动量守恒为核心，是综合建模的典型模型。"
+    },
+    {
+      "from": "gext-physics-comprehensive",
+      "to": "gext-physics-induction",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "导体棒切割、线框过磁场等力电综合问题需综合电磁感应、电路与动力学建模。"
+    },
+    {
+      "from": "gext-physics-newton-laws",
+      "to": "senior-physics-newton-second",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点只围绕 F=ma 的矢量性、瞬时性与两类基本应用；扩展点覆盖牛顿三定律、超重失重、连接体与传送带，把 F=ma 推广到多物体、多过程。v1 是扩展点的核心子模型，扩展点在受力分析与模型迁移上延伸。"
+    },
+    {
+      "from": "gext-physics-electrostatics",
+      "to": "senior-physics-electric-field-potential",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦电场强度、电场线、电势能、电势与 U=Ed；扩展点加入库仑定律、平行板电容器动态分析与带电粒子加速/偏转。v1 提供场与能量的概念基础，扩展点延伸到电容器与带电粒子运动综合。"
+    },
+    {
+      "from": "gext-physics-momentum",
+      "to": "senior-physics-momentum-conservation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦动量守恒的条件与一维应用（碰撞、爆炸）；扩展点先补动量/冲量矢量性与动量定理，再覆盖弹性/完全非弹性碰撞、反冲、人船模型及与能量结合的多过程。v1 是扩展点的守恒应用子集，扩展点概念与模型更完整。"
+    },
+    {
+      "from": "gext-physics-induction",
+      "to": "physics-electromagnetic-induction",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦磁通量变化产生感应电流、楞次定律及发电机/无线充电实例；扩展点进一步给出法拉第定律 E=nΔΦ/Δt、E=BLv、自感与涡流，并分析导体棒切割的电路、能量与电荷量。v1 重现象与方向判断，扩展点重定量与力电综合。"
+    },
+    {
+      "from": "gext-physics-vibration-wave",
+      "to": "physics-wave-frequency",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦波长、频率、波速关系及声波/光的频率与振幅意义；扩展点系统讲简谐运动、单摆周期、机械波形成与传播、质点振动方向及衍射/干涉/多普勒效应。v1 的波速—频率—波长关系是扩展点定量分析波的基础环节。"
+    },
+    {
+      "from": "gext-physics-ac-em",
+      "to": "physics-wave-frequency",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "频率、波速、波长关系同时适用于机械波和电磁波，可与交变电流、电磁波知识结合。"
+    },
+    {
+      "from": "gext-chemistry-basic-language",
+      "to": "gext-chemistry-ionic",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "化学式、化合价与物质的量等基本用语，是书写离子方程式和分析离子反应的前提。"
+    },
+    {
+      "from": "gext-chemistry-basic-language",
+      "to": "gext-chemistry-redox",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "元素化合价、化学式与物质分类是判断氧化还原反应、计算电子转移的基础。"
+    },
+    {
+      "from": "gext-chemistry-ionic",
+      "to": "gext-chemistry-redox",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "离子反应与氧化还原反应从不同角度分类：前者看离子参与，后者看电子转移，同一反应可兼具两类，需辨析。"
+    },
+    {
+      "from": "gext-chemistry-redox",
+      "to": "gext-chemistry-sodium-chlorine",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "钠、氯及其化合物的转化常伴随元素化合价变化，需以氧化还原反应分析为基础。"
+    },
+    {
+      "from": "gext-chemistry-redox",
+      "to": "gext-chemistry-metals",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "铁、铜等金属及其化合物的性质与转化涉及 Fe²⁺/Fe³⁺、Cu²⁺/Cu 等氧化还原电对。"
+    },
+    {
+      "from": "gext-chemistry-redox",
+      "to": "gext-chemistry-sulfur-nitrogen",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "硫、氮及其化合物的转化（SO₂、NO、NO₂ 等）多为氧化还原反应，需先掌握电子转移分析。"
+    },
+    {
+      "from": "gext-chemistry-periodic-bonding",
+      "to": "gext-chemistry-silicon-materials",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "硅、碳同主族，晶体硅与二氧化硅的结构和性质需用周期律与共价键知识理解。"
+    },
+    {
+      "from": "gext-chemistry-periodic-bonding",
+      "to": "gext-chemistry-structure",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "元素周期律、化学键与分子结构是选择性必修“物质结构与性质”的直接基础。"
+    },
+    {
+      "from": "gext-chemistry-rate-equilibrium",
+      "to": "gext-chemistry-solution-equilibrium",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "化学平衡原理是理解弱电解质电离、盐类水解和沉淀溶解平衡的理论基础。"
+    },
+    {
+      "from": "gext-chemistry-redox",
+      "to": "gext-chemistry-electrochem",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "原电池、电解池的电极反应与电子转移均以氧化还原反应为基础。"
+    },
+    {
+      "from": "gext-chemistry-electrochem",
+      "to": "gext-chemistry-thermochem",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "电化学中的电能与反应热、焓变均可从能量转化角度联系，适合对照理解。"
+    },
+    {
+      "from": "gext-chemistry-rate-equilibrium",
+      "to": "gext-chemistry-thermochem",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "热化学研究反应热与方向，速率平衡研究反应快慢与限度，同属反应原理，可结合温度影响理解。"
+    },
+    {
+      "from": "gext-chemistry-organic-hydrocarbons",
+      "to": "gext-chemistry-organic-derivatives",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "烃的结构与性质是学习烃的衍生物的基础，官能团反应建立在碳骨架与化学键之上。"
+    },
+    {
+      "from": "gext-chemistry-organic-derivatives",
+      "to": "gext-chemistry-organic-synthesis",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "掌握烃的衍生物的性质、反应类型与官能团转化，是设计有机合成路线的前提。"
+    },
+    {
+      "from": "gext-chemistry-organic-hydrocarbons",
+      "to": "gext-chemistry-structure",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物质结构中的杂化、分子空间构型与键参数，可解释烃及有机物的结构与性质。"
+    },
+    {
+      "from": "gext-chemistry-basic-language",
+      "to": "gext-chemistry-experiments",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物质的量、摩尔质量、物质的量浓度等计量知识，直接用于溶液配制、滴定和定量实验。"
+    },
+    {
+      "from": "gext-chemistry-experiments",
+      "to": "gext-chemistry-sulfur-nitrogen",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "化学实验基础中的气体制备、净化与收集，与硫、氮化合物的实验室制法直接相关。"
+    },
+    {
+      "from": "gext-chemistry-basic-language",
+      "to": "gext-chemistry-comprehensive",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "物质的量、化学式与守恒关系是化学计算与综合应用的基本工具。"
+    },
+    {
+      "from": "gext-chemistry-comprehensive",
+      "to": "gext-chemistry-electrochem",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "化学计算与综合应用常涉及电化学中的电子转移、电极产物和电量计算。"
+    },
+    {
+      "from": "chemistry-chemical-bond",
+      "to": "gext-chemistry-periodic-bonding",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦离子键、共价键、金属键的形成与成键方式；扩展点把化学键放入周期律框架，要求用原子半径、金属性/非金属性递变判断键型，区分极性/非极性键与离子/共价化合物，并进行元素推断。v1 提供键型概念，扩展点提供周期律情境下的判断与综合推断。"
+    },
+    {
+      "from": "chemistry-periodic-law",
+      "to": "gext-chemistry-periodic-bonding",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦周期表结构与同周期/同主族性质递变（原子半径、金属性、非金属性）；扩展点加入简单离子半径比较、化学键类型判断与元素推断综合。v1 是周期律的概念与表结构基础，扩展点延伸到推理应用与键型整合。"
+    },
+    {
+      "from": "gext-chemistry-rate-equilibrium",
+      "to": "senior-chemistry-reaction-rate",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦化学反应速率的定量表示、影响因素与有效碰撞解释；扩展点进一步覆盖平衡状态判断、平衡常数 K 与浓度商 Q、勒夏特列原理、转化率与平衡计算。v1 是速率部分，扩展点把速率与平衡整合为反应原理。"
+    },
+    {
+      "from": "gext-chemistry-redox",
+      "to": "senior-chemistry-redox",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦化合价升降判断、常见氧化剂/还原剂、电子得失守恒与简单配平；扩展点系统化为电子转移本质、双线桥/单线桥、氧化性/还原性强弱比较、归中/歧化反应及电子守恒计算。v1 重判断与守恒思想，扩展点重表示方法与定量计算。"
+    },
+    {
+      "from": "gext-chemistry-rate-equilibrium",
+      "to": "senior-chemistry-equilibrium",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦可逆反应平衡状态、平衡移动与勒夏特列原理；扩展点补上速率定量、平衡常数 K、浓度商 Q、转化率与平衡组成计算。v1 侧重平衡移动的方向判断，扩展点延伸到平衡的定量描述与计算。"
+    },
+    {
+      "from": "gext-biology-molecules",
+      "to": "gext-biology-cell-structure",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "细胞的分子组成（水、无机盐、糖类、脂质、蛋白质、核酸）是理解细胞结构与功能的基础。"
+    },
+    {
+      "from": "gext-biology-molecules",
+      "to": "gext-biology-enzymes-atp",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "酶绝大多数是蛋白质，ATP 也是由核苷酸衍生而来，需先掌握蛋白质与核酸等分子知识。"
+    },
+    {
+      "from": "gext-biology-cell-structure",
+      "to": "gext-biology-transport",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "细胞膜的结构（磷脂双分子层与蛋白质）决定物质跨膜运输的方式与选择性。"
+    },
+    {
+      "from": "gext-biology-cell-structure",
+      "to": "gext-biology-energy",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "线粒体、叶绿体等细胞器结构与膜系统，是理解细胞呼吸和光合作用的基础。"
+    },
+    {
+      "from": "gext-biology-enzymes-atp",
+      "to": "gext-biology-energy",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "光合作用与细胞呼吸的各步反应都需酶催化，ATP 是能量通货，先掌握酶与 ATP 再学代谢。"
+    },
+    {
+      "from": "gext-biology-homeostasis",
+      "to": "gext-biology-transport",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "细胞膜控制物质进出，与内环境的物质交换和稳态维持直接相关，可联系理解。"
+    },
+    {
+      "from": "gext-biology-cell-structure",
+      "to": "gext-biology-cell-cycle",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "细胞增殖涉及细胞核、染色体与细胞质的分工，需先掌握细胞结构与细胞周期概念。"
+    },
+    {
+      "from": "gext-biology-cell-cycle",
+      "to": "gext-biology-meiosis",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "有丝分裂中染色体行为是理解减数分裂中同源染色体联会、分离的基础。"
+    },
+    {
+      "from": "gext-biology-meiosis",
+      "to": "gext-biology-mendel",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "孟德尔遗传规律需用减数分裂中染色体行为解释，两大主题相互支撑，适合结合学习。"
+    },
+    {
+      "from": "gext-biology-mendel",
+      "to": "gext-biology-sex-linked",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "伴性遗传是分离定律和自由组合定律在性染色体上的应用，需先掌握孟德尔遗传规律。"
+    },
+    {
+      "from": "gext-biology-meiosis",
+      "to": "gext-biology-sex-linked",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "伴性遗传需要理解减数分裂与性染色体传递规律，先掌握减数分裂更易理解。"
+    },
+    {
+      "from": "gext-biology-mendel",
+      "to": "gext-biology-breeding-evolution",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "育种与进化中的遗传变异选择，通常以基因分离、自由组合规律为遗传学基础。"
+    },
+    {
+      "from": "gext-biology-gene",
+      "to": "gext-biology-mendel",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "孟德尔的遗传因子后来被揭示为基因（DNA 片段），经典遗传学与分子遗传学相互印证。"
+    },
+    {
+      "from": "gext-biology-gene",
+      "to": "gext-biology-variation",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "基因突变、基因重组和染色体变异都需以基因的本质、结构与表达为分子基础。"
+    },
+    {
+      "from": "gext-biology-variation",
+      "to": "gext-biology-breeding-evolution",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "可遗传变异是育种的原材料和现代生物进化理论的基础，先理解变异再学育种与进化。"
+    },
+    {
+      "from": "gext-biology-gene",
+      "to": "gext-biology-biotech",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "基因工程工具（限制酶、连接酶、载体）和操作程序，需以 DNA 结构、基因表达为基础。"
+    },
+    {
+      "from": "gext-biology-breeding-evolution",
+      "to": "gext-biology-population-community",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "现代生物进化理论以种群为单位；种群又是种群生态学的基本单位，进化与生态在此衔接。"
+    },
+    {
+      "from": "gext-biology-humoral-immune",
+      "to": "gext-biology-plant-hormone",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "动物激素调节与植物激素调节同属化学调节，可对照激素来源、运输与作用特点。"
+    },
+    {
+      "from": "gext-biology-population-community",
+      "to": "gext-biology-ecosystem",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "种群和群落是生态系统的基础，生态系统的能量流动、物质循环建立在种群、群落之上。"
+    },
+    {
+      "from": "gext-biology-homeostasis",
+      "to": "gext-biology-neural",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "内环境稳态是神经调节、体液调节共同维持的结果；先理解内环境与稳态，再学神经调节。"
+    },
+    {
+      "from": "gext-biology-homeostasis",
+      "to": "gext-biology-humoral-immune",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "体液调节与免疫调节是内环境稳态的重要调节机制，先掌握内环境组成与稳态概念。"
+    },
+    {
+      "from": "gext-biology-humoral-immune",
+      "to": "gext-biology-neural",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "神经调节与体液调节、免疫调节相互协调，共同构成机体的稳态调节网络。"
+    },
+    {
+      "from": "gext-biology-molecules",
+      "to": "gext-biology-experiments",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "检测生物组织中的还原糖、脂肪和蛋白质，是细胞分子组成知识的直接实验应用。"
+    },
+    {
+      "from": "gext-biology-cell-structure",
+      "to": "gext-biology-experiments",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "显微镜观察细胞结构、制作真核细胞模型等实验，需要以细胞结构与功能知识为依据选择材料、识别结构并解释现象；实验又检验和深化对结构与功能的认识。"
+    },
+    {
+      "from": "gext-biology-energy",
+      "to": "gext-biology-experiments",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "探究光合作用、细胞呼吸的影响因素及色素提取，属于能量代谢知识的实验应用。"
+    },
+    {
+      "from": "gext-biology-biotech",
+      "to": "gext-biology-experiments",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "微生物培养分离、发酵、DNA 提取与 PCR 等实验，需要以生物技术与工程知识为依据设计操作流程与条件；实验操作又检验和深化对原理的理解。"
+    },
+    {
+      "from": "gext-biology-transport",
+      "to": "senior-biology-membrane-transport",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦细胞膜结构与被动/主动运输、胞吞胞吐的方式；扩展点加入质壁分离与复原实验的原理、操作与现象分析及影响运输速率的因素。v1 是结构与方式基础，扩展点延伸到实验探究与速率分析。"
+    },
+    {
+      "from": "gext-biology-mendel",
+      "to": "senior-biology-segregation-law",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦一对等位基因的分离定律、遗传图解与测交验证；扩展点加入两对相对性状、自由组合定律、假说—演绎过程、9∶3∶3∶1 变式与遗传概率计算。v1 是分离定律核心，扩展点扩展到自由组合与概率综合。"
+    },
+    {
+      "from": "gext-biology-ecosystem",
+      "to": "senior-biology-energy-flow",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦能量流动的过程、10%–20% 传递效率与能量金字塔；扩展点把能量流动纳入生态系统组成、物质循环、信息传递、稳定性与生态工程的整体框架。v1 是扩展点能量流动部分的具体展开，扩展点再补充物质循环与生态工程。"
+    },
+    {
+      "from": "biology-dna-gene",
+      "to": "gext-biology-gene",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦 DNA 双螺旋、基因是有遗传效应的 DNA 片段及中心法则概述；扩展点系统展开 DNA 是主要遗传物质的实验证据、半保留复制、转录与翻译机制、密码子与反密码子、中心法则的补充及表观遗传。v1 是概念总览，扩展点提供实验证据与机制细节。"
+    },
+    {
+      "from": "biology-natural-selection",
+      "to": "gext-biology-breeding-evolution",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦自然选择机制（可遗传变异、环境选择、种群基因频率变化）与抗药性实例；扩展点把自然选择纳入现代生物进化理论，并补充多种育种方法、物种形成与基因频率计算。v1 是进化的核心机制，扩展点扩展到育种应用与理论体系。"
+    },
+    {
+      "from": "gext-politics-socialism",
+      "to": "gext-politics-ownership-market",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "社会主义基本制度是理解我国生产资料所有制、市场经济体制等经济制度的前提。"
+    },
+    {
+      "from": "gext-politics-ownership-market",
+      "to": "gext-politics-development-common-prosperity",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "基本经济制度、市场机制与政府作用，是理解经济发展、共同富裕和社会保障的制度基础。"
+    },
+    {
+      "from": "gext-politics-party-leadership",
+      "to": "gext-politics-people-democracy",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "党的领导是人民当家作主的根本保证，先理解党的领导地位再学人民民主制度。"
+    },
+    {
+      "from": "gext-politics-party-leadership",
+      "to": "gext-politics-rule-of-law",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "党的领导是全面推进依法治国的根本保证，依法执政与依法治国相互联系。"
+    },
+    {
+      "from": "gext-politics-people-democracy",
+      "to": "gext-politics-rule-of-law",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "人民当家作主与全面依法治国有机统一，发展全过程人民民主需要法治保障。"
+    },
+    {
+      "from": "gext-politics-party-leadership",
+      "to": "gext-politics-socialism",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中国特色社会主义最本质的特征是中国共产党领导，两者在历史与理论上相互印证。"
+    },
+    {
+      "from": "gext-politics-dialectical-materialism",
+      "to": "gext-politics-materialist-dialectics",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两点同属辩证唯物主义哲学体系：其中唯物论关于物质、运动、规律与意识的观点是理解联系、发展、矛盾观点的基础；认识论（实践、认识与真理）不构成唯物辩证法的整体先修，故按主题相关处理，可对照学习。"
+    },
+    {
+      "from": "gext-politics-materialist-dialectics",
+      "to": "gext-politics-historical-materialism",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "历史唯物主义把唯物辩证法应用于社会历史领域，需先掌握联系、发展、矛盾等基本观点。"
+    },
+    {
+      "from": "gext-politics-materialist-dialectics",
+      "to": "gext-politics-dialectical-logic",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "辩证思维与创新思维以唯物辩证法为方法论基础，学会联系、发展、矛盾分析再看思维方法。"
+    },
+    {
+      "from": "gext-politics-culture",
+      "to": "gext-politics-historical-materialism",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "社会存在决定社会意识，文化作为社会意识的重要组成部分，需结合历史唯物主义理解文化传承创新。"
+    },
+    {
+      "from": "gext-politics-international",
+      "to": "gext-politics-china-diplomacy",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "了解当代国际政治经济格局，是理解中国外交政策与人类命运共同体的背景基础。"
+    },
+    {
+      "from": "gext-politics-china-diplomacy",
+      "to": "gext-politics-culture",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "人类命运共同体倡导文明交流互鉴，与中国文化多样性、文化交流点直接关联。"
+    },
+    {
+      "from": "gext-politics-rule-of-law",
+      "to": "gext-politics-civil-rights",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "全面依法治国是民事权利保护与民事责任的制度基础，民法典是依法治国的重要成果。"
+    },
+    {
+      "from": "gext-politics-civil-rights",
+      "to": "gext-politics-family-employment",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "学习家庭、婚姻、就业与争议解决，需先掌握民事权利、合同与侵权等民法基础。"
+    },
+    {
+      "from": "gext-politics-dialectical-logic",
+      "to": "gext-politics-formal-logic",
+      "type": "contrast",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "形式逻辑与辩证逻辑的思维规则、适用范围不同，材料分析中需辨析二者，避免混用。"
+    },
+    {
+      "from": "gext-politics-dialectical-logic",
+      "to": "gext-politics-comprehensive",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "辩证思维、创新思维的方法可迁移到综合材料分析中的矛盾分析、评析与开放探究。"
+    },
+    {
+      "from": "gext-history-ancient-early",
+      "to": "gext-history-ancient-qin-han",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "早期中华文明与先秦制度文化是理解秦汉大一统国家建立的历史前提。"
+    },
+    {
+      "from": "gext-history-ancient-qin-han",
+      "to": "gext-history-ancient-sui-tang",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "秦汉确立的统一多民族国家格局与制度框架，为魏晋南北朝民族交融和隋唐发展所承继。"
+    },
+    {
+      "from": "gext-history-ancient-sui-tang",
+      "to": "gext-history-ancient-song-yuan",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "隋唐制度创新与经济文化繁荣，是理解宋元社会变化与多民族政权并立的基础。"
+    },
+    {
+      "from": "gext-history-ancient-song-yuan",
+      "to": "gext-history-ancient-ming-qing",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宋元经济重心南移、市民文化发展与制度变化，为明清统一多民族国家发展提供背景。"
+    },
+    {
+      "from": "gext-history-ancient-ming-qing",
+      "to": "gext-history-modern-late-qing",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "明清社会经济、政治制度与对外关系，是理解晚清列强侵略与近代化探索的内部基础。"
+    },
+    {
+      "from": "gext-history-modern-late-qing",
+      "to": "gext-history-modern-republic",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "晚清民族危机与近代化探索，为辛亥革命和中华民国的建立准备了条件。"
+    },
+    {
+      "from": "gext-history-modern-late-qing",
+      "to": "gext-history-modern-cpc",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "晚清以来列强侵略、救亡图存与马克思主义传播，是新民主主义革命兴起的历史背景。"
+    },
+    {
+      "from": "gext-history-modern-cpc",
+      "to": "gext-history-modern-republic",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "辛亥革命（旧民主主义革命）与新民主主义革命在领导力量、指导思想、革命前途上不同，易混需对比。"
+    },
+    {
+      "from": "gext-history-modern-cpc",
+      "to": "gext-history-prc-socialism",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "新民主主义革命胜利和新中国成立，是中华人民共和国史与社会主义建设探索的起点。"
+    },
+    {
+      "from": "gext-history-prc-socialism",
+      "to": "gext-history-prc-reform",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "社会主义建设道路的探索及其经验教训，是理解改革开放与新时代的历史前提。"
+    },
+    {
+      "from": "gext-history-world-ancient",
+      "to": "gext-history-world-modern",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "古代世界文明与中古世界的发展，为走向近代的资本主义制度确立提供历史基础。"
+    },
+    {
+      "from": "gext-history-world-modern",
+      "to": "gext-history-world-industrial",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "资本主义制度的确立与思想解放，是工业革命发生的重要前提。"
+    },
+    {
+      "from": "gext-history-world-industrial",
+      "to": "gext-history-world-wars",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "工业革命、世界市场与殖民扩张，是两次世界大战和冷战格局形成的重要历史背景。"
+    },
+    {
+      "from": "gext-history-world-wars",
+      "to": "gext-history-world-contemporary",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "两次世界大战、十月革命与冷战，直接塑造了当代世界的发展格局。"
+    },
+    {
+      "from": "gext-history-modern-late-qing",
+      "to": "gext-history-world-industrial",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "工业革命后的世界市场与殖民扩张，是晚清列强侵略和近代化探索的外部背景，可内外关联。"
+    },
+    {
+      "from": "gext-history-modern-cpc",
+      "to": "gext-history-world-wars",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "一战、十月革命和世界反法西斯战争，与新民主主义革命、抗日战争相互影响，可结合理解。"
+    },
+    {
+      "from": "gext-history-prc-socialism",
+      "to": "gext-history-world-wars",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "两次世界大战后的冷战格局与新中国社会主义建设探索，处于同一国际背景，可对照理解。"
+    },
+    {
+      "from": "gext-history-ancient-qin-han",
+      "to": "gext-history-institutions",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "国家制度与社会治理专题以秦汉中央集权、官僚制等制度为重要历史基础。"
+    },
+    {
+      "from": "gext-history-institutions",
+      "to": "gext-history-modern-republic",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "近代共和制、代议制与文官制度等，是制度史专题中连接古代与当代的重要环节。"
+    },
+    {
+      "from": "gext-history-ancient-song-yuan",
+      "to": "gext-history-economy-society",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "宋元商业革命、城市与市民生活，是经济与社会生活专题的重要内容。"
+    },
+    {
+      "from": "gext-history-economy-society",
+      "to": "gext-history-world-industrial",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "工业革命带来的生产方式、交通与生活变化，是经济与社会生活专题的重要内容。"
+    },
+    {
+      "from": "gext-history-ancient-early",
+      "to": "gext-history-culture-exchange",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "中华优秀传统文化的源头可追溯到先秦百家争鸣与早期文明，文化史专题需以早期史为基础。"
+    },
+    {
+      "from": "gext-history-culture-exchange",
+      "to": "gext-history-world-modern",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "古代世界文明与近代思想解放、文化交流，是文化传播与交流专题的重要线索。"
+    },
+    {
+      "from": "gext-history-ancient-early",
+      "to": "gext-history-methods",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "考古遗存与甲骨文、青铜铭文等史料，是早期中华文明学习中进行史料实证的典型对象。"
+    },
+    {
+      "from": "gext-history-methods",
+      "to": "gext-history-modern-cpc",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新民主主义革命史学习需辨析回忆录、档案、报刊等史料，并作历史解释与开放论述。"
+    },
+    {
+      "from": "gext-geography-earth-motion",
+      "to": "gext-geography-atmosphere",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "地球运动与太阳辐射的纬度分布，是理解大气受热过程和热力环流的基础。"
+    },
+    {
+      "from": "gext-geography-atmosphere",
+      "to": "gext-geography-climate",
+      "type": "prerequisite",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "大气受热过程与热力环流，是学习气压带风带、季风与气候类型的基础。"
+    },
+    {
+      "from": "gext-geography-atmosphere",
+      "to": "gext-geography-weather",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "锋面、高低压等天气系统建立在气团运动与热力环流之上。"
+    },
+    {
+      "from": "gext-geography-climate",
+      "to": "gext-geography-weather",
+      "type": "contrast",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "天气是短时间大气状况，气候是长期统计特征；二者概念与描述尺度不同，易混。"
+    },
+    {
+      "from": "gext-geography-climate",
+      "to": "gext-geography-water-ocean",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "海陆分布、洋流与大气环流共同影响气候，气候与水文、海洋知识相互联系。"
+    },
+    {
+      "from": "gext-geography-climate",
+      "to": "gext-geography-vegetation-soil",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "气候的水热条件影响植被类型与土壤发育，气候与植被土壤可对照学习。"
+    },
+    {
+      "from": "gext-geography-geomorphology",
+      "to": "gext-geography-hazards",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "地震、滑坡、泥石流等地质灾害与地貌、地质构造直接相关，可结合灾害防治学习。"
+    },
+    {
+      "from": "gext-geography-hazards",
+      "to": "gext-geography-weather",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "台风、寒潮、暴雨等气象灾害与天气系统直接相关，是自然灾害学习的重要内容。"
+    },
+    {
+      "from": "gext-geography-environment",
+      "to": "gext-geography-geomorphology",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "地貌是自然地理环境的组成要素，地貌演变影响气候、水文、土壤与植被。"
+    },
+    {
+      "from": "gext-geography-environment",
+      "to": "gext-geography-vegetation-soil",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "植被与土壤是自然地理环境的重要组成要素，理解整体性与差异性需结合二者。"
+    },
+    {
+      "from": "gext-geography-environment",
+      "to": "gext-geography-population",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "自然环境的整体性与差异性影响人口分布，人口分布又反映人地关系，可相互联系。"
+    },
+    {
+      "from": "gext-geography-population",
+      "to": "gext-geography-urban",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "人口分布、迁移与容量是理解城镇化进程和城乡空间结构的基础。"
+    },
+    {
+      "from": "gext-geography-industry",
+      "to": "gext-geography-urban",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "工业化与城镇化相互促进，产业集聚影响城镇空间结构，二者可结合分析。"
+    },
+    {
+      "from": "gext-geography-industry",
+      "to": "gext-geography-transport",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "产业布局与交通运输相互影响：交通条件影响产业区位，产业活动产生运输需求。"
+    },
+    {
+      "from": "gext-geography-transport",
+      "to": "gext-geography-regional",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "交通运输等基础设施改善是区域发展的重要条件，先理解交通联系再学区域协调发展。"
+    },
+    {
+      "from": "gext-geography-regional",
+      "to": "gext-geography-security",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "区域发展与资源、环境、国家安全相互制约，区域协调需统筹发展与安全。"
+    },
+    {
+      "from": "gext-geography-practice",
+      "to": "gext-geography-regional",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "区域分析与地理实践需运用地图、GIS、调查等方法，实践能力服务于区域认知与综合思维。"
+    },
+    {
+      "from": "gext-geography-earth-motion",
+      "to": "senior-earth-kepler-laws",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "开普勒定律描述行星绕日运动，与地球公转、近日点/远日点速度变化等地球运动知识直接相关。"
+    },
+    {
+      "from": "gext-physics-circular-gravity",
+      "to": "senior-earth-kepler-laws",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "万有引力定律与圆周运动动力学，可推导和解释开普勒行星运动定律。"
+    },
+    {
+      "from": "gext-geography-geomorphology",
+      "to": "senior-earth-rock-cycle",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "岩石循环是地貌与地质作用的基础，岩浆岩、沉积岩、变质岩的形成与内外力作用直接相关。"
+    },
+    {
+      "from": "gext-geography-climate",
+      "to": "senior-earth-atmospheric-circulation",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "v1 点聚焦三圈环流、七个气压带与六个风带及其季节移动对气候的影响；扩展点系统覆盖海陆热力性质差异形成的气压中心、东亚/南亚季风，以及主要气候类型的成因、特征、分布与判读。二者同名但 v1 侧重环流机制，扩展点侧重季风与气候类型综合。"
+    },
+    {
+      "from": "senior-earth-atmospheric-circulation",
+      "to": "senior-earth-rock-cycle",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：岩石循环与大气环流分别体现岩石圈与大气圈的物质循环/能量过程，同属地球系统，可对照圈层相互作用。"
+    },
+    {
+      "from": "senior-economics-externalities-public-goods",
+      "to": "senior-economics-game-theory",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：公共物品与外部性常引发集体行动困境，博弈论（囚徒困境）为分析这类问题提供工具。"
+    },
+    {
+      "from": "gext-politics-ownership-market",
+      "to": "senior-economics-price-elasticity",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "需求价格弹性是分析市场价格机制与供求关系的工具，与社会主义市场经济中市场作用相通。"
+    },
+    {
+      "from": "gext-politics-ownership-market",
+      "to": "senior-economics-externalities-public-goods",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "外部性与公共物品说明市场失灵和政府干预的必要性，与“市场决定作用与更好发挥政府作用”直接相关。"
+    },
+    {
+      "from": "learning-forgetting-curve",
+      "to": "learning-spaced-repetition",
+      "type": "prerequisite",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "遗忘曲线揭示遗忘先快后慢，间隔重复据此把复习安排在快忘记时进行。"
+    },
+    {
+      "from": "learning-forgetting-curve",
+      "to": "senior-learning-memory-strategies",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：理解遗忘规律有助于选择精细加工、主动回忆等记忆策略；记忆策略又能减缓遗忘。"
+    },
+    {
+      "from": "learning-spaced-repetition",
+      "to": "senior-learning-memory-strategies",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：间隔重复与主动回忆是记忆策略的重要组成，可与精细加工、组织策略配合使用。"
+    },
+    {
+      "from": "learning-deliberate-practice",
+      "to": "senior-learning-focus-attention",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：刻意练习要求高度专注与及时反馈，专注力是有效练习的前提之一。"
+    },
+    {
+      "from": "senior-learning-focus-attention",
+      "to": "senior-learning-stress-performance",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：注意控制与唤醒水平共同影响学习表现；压力适中时专注与发挥通常更好。"
+    },
+    {
+      "from": "senior-learning-focus-attention",
+      "to": "senior-learning-memory-strategies",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "专注是记忆编码与策略使用的前提，记忆策略也需要在工作记忆中合理分配注意。"
+    },
+    {
+      "from": "gext-biology-neural",
+      "to": "senior-learning-focus-attention",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "注意与学习记忆的神经基础属于神经调节内容，认知训练需了解神经系统的基本规律。"
+    },
+    {
+      "from": "gext-biology-humoral-immune",
+      "to": "senior-learning-stress-performance",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "压力反应涉及神经—内分泌—免疫调节，理解激素与免疫调节有助于科学管理学习压力。"
+    },
+    {
+      "from": "senior-learning-memory-strategies",
+      "to": "gext-english-word-formation",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "精细加工、组块与间隔复述等记忆策略，可直接用于英语构词法与词汇记忆。"
+    },
+    {
+      "from": "senior-tech-propositional-logic",
+      "to": "tech-syllogism",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：命题逻辑与三段论同属演绎推理，前者用真值表分析复合命题，后者用中项联结两个前提。"
+    },
+    {
+      "from": "tech-logical-fallacies",
+      "to": "tech-syllogism",
+      "type": "related",
+      "strength": "medium",
+      "source": "legacy-related",
+      "note": "原星图相关配对，经复核语义成立，保留为 related：三段论的有效性与逻辑谬误识别相互关联，都需检查推理形式与前提。"
+    },
+    {
+      "from": "senior-tech-propositional-logic",
+      "to": "tech-logical-fallacies",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "命题逻辑的真值表和否定后件等规则，可用于识别和解释常见逻辑谬误。"
+    },
+    {
+      "from": "gext-physics-ac-em",
+      "to": "senior-tech-network-layers",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "网络分层中的物理层依赖电信号/电磁波传输，与交变电流、电磁波知识直接相关。"
+    },
+    {
+      "from": "gext-math-counting",
+      "to": "senior-tech-recursion-enumeration",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "排列组合与计数原理可用于枚举算法的复杂度估算、排列组合型问题的计数。"
+    },
+    {
+      "from": "gext-politics-formal-logic",
+      "to": "senior-tech-propositional-logic",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "命题逻辑与形式逻辑均研究命题、推理与有效性问题，术语体系可相互参照。"
+    },
+    {
+      "from": "gext-politics-formal-logic",
+      "to": "tech-syllogism",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "三段论是形式逻辑的经典推理形式，与政治逻辑与思维中的推理规则直接相关。"
+    },
+    {
+      "from": "gext-math-sets-logic",
+      "to": "gext-politics-formal-logic",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "数学常用逻辑用语中的充分必要条件、量词与命题否定，同形式逻辑的判断、推理规则直接相通。"
+    },
+    {
+      "from": "gext-math-vectors-complex",
+      "to": "gext-physics-interactions",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "平面向量的合成、分解与正交分解，是力学中力的合成与分解、共点力平衡的数学工具。"
+    },
+    {
+      "from": "gext-math-derivative-basic",
+      "to": "gext-physics-kinematics",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "导数刻画瞬时变化率，可直接解释运动学中的瞬时速度与瞬时加速度。"
+    },
+    {
+      "from": "gext-math-exp-log",
+      "to": "gext-chemistry-solution-equilibrium",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "对数运算与换底公式用于处理 pH、电离常数等水溶液平衡中的定量关系。"
+    },
+    {
+      "from": "gext-math-probability",
+      "to": "gext-biology-mendel",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "概率的乘法、加法与条件概率，是分析孟德尔遗传比值和遗传概率的工具。"
+    },
+    {
+      "from": "gext-math-trig-functions",
+      "to": "gext-geography-earth-motion",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "三角函数、弧度制与正午太阳高度计算，是地球运动及地理意义量化的基础工具。"
+    },
+    {
+      "from": "gext-physics-circuits",
+      "to": "gext-chemistry-electrochem",
+      "type": "appliesTo",
+      "strength": "strong",
+      "source": "editorial",
+      "note": "闭合电路欧姆定律、电流与电压等电路规律，可直接用于原电池、电解池的定量分析。"
+    },
+    {
+      "from": "gext-chemistry-organic-derivatives",
+      "to": "gext-biology-molecules",
+      "type": "appliesTo",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "有机官能团（羟基、羧基、氨基等）的组成与性质，是理解糖类、脂质、蛋白质和核酸等生物分子的化学基础。"
+    },
+    {
+      "from": "gext-biology-ecosystem",
+      "to": "gext-geography-environment",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "生态系统中的能量流动、物质循环与自然地理环境的整体性（要素相互联系）和差异性（地域分异）都强调系统内物质、能量与要素的联系，可对照理解。"
+    },
+    {
+      "from": "gext-chinese-reading-culture",
+      "to": "gext-history-culture-exchange",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "历史文化交流与中华优秀传统文化，和语文整本书阅读、文学文化常识共享大量经典与文化素材。"
+    },
+    {
+      "from": "gext-history-modern-cpc",
+      "to": "gext-politics-party-leadership",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "新民主主义革命的历史进程是理解中国共产党领导地位的历史依据，政治与历史可相互印证。"
+    },
+    {
+      "from": "gext-history-prc-reform",
+      "to": "gext-politics-socialism",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "改革开放和新时代成就是中国特色社会主义开创与发展的历史实践，历史与政治可相互印证。"
+    },
+    {
+      "from": "gext-history-culture-exchange",
+      "to": "gext-politics-culture",
+      "type": "related",
+      "strength": "medium",
+      "source": "editorial",
+      "note": "文化交流与传播同文化传承、文化创新、文明交流互鉴主题直接相关。"
+    }
+  ]
+}

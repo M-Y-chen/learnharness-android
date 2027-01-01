@@ -43,8 +43,16 @@ object SeedMapBuilder {
         review: ReviewUiState,
         sessionLinks: Map<String, String> = emptyMap(),
     ): KnowledgeMapData {
-        val seedClusters: List<SeedCluster> = if (catalog == null || stageId == null) emptyList() else catalog.clustersFor(stageId, directionIds)
-        val selectedPoints: List<SeedPoint> = catalog?.pointsForClusters(seedClusters.map { it.id }) ?: emptyList()
+        // 2.0.0：旧学习档案方向迁移（职教旧 6 大类 → 新 16 方向；旧大学「物理与工程」→ 电子信息/机械/材料等）。
+        // 空集合保持“空选择”语义（回落普通云图）；null / 空档案按全选处理。
+        val effectiveDirections: Set<String>? = when {
+            catalog == null || stageId == null -> null
+            directionIds == null -> null
+            directionIds.isEmpty() -> emptySet()
+            else -> catalog.resolveDirections(stageId, directionIds).toSet()
+        }
+        val seedClusters: List<SeedCluster> = if (catalog == null || stageId == null) emptyList() else catalog.clustersFor(stageId, effectiveDirections)
+        val selectedPoints: List<SeedPoint> = catalog?.mapPointsForClusters(seedClusters.map { it.id }) ?: emptyList()
 
         if (catalog == null || selectedPoints.isEmpty()) {
             // 没有种子范围：完全沿用原有云图（普通聚类）。
@@ -52,6 +60,10 @@ object SeedMapBuilder {
         }
 
         val pointIds = selectedPoints.map { it.id }.toSet()
+        val selectedPointsById = selectedPoints.associateBy { it.id }
+        val attributionTargets: Map<String, List<String>> = catalog.links.mapNotNull { link ->
+            if (link.from in pointIds && link.to in pointIds && link.to != link.from) link.from to link.to else null
+        }.groupBy({ it.first }, { it.second }).mapValues { (_, targets) -> targets.distinct() }
 
         // ---- 1) 要点 → 种子点（显式会话映射优先，其次标题/别名） ----
         val itemsById = review.items.associateBy { it.id }
@@ -186,11 +198,17 @@ object SeedMapBuilder {
                 .filter { it.score >= SeedNoteClassifier.LINK_THRESHOLD && it.point.id in component }
                 .take(SeedNoteClassifier.MAX_LINKS)
                 .map { it.point.id }
+            // 2.0.0：显式分组模式下，把归入的自学要点放进最相近种子点所在的分组（不画语义连线）。
+            val topPoint = classification.ranked.firstOrNull { it.score >= SeedNoteClassifier.LINK_THRESHOLD }?.point
+            val extraGroupId = topPoint?.groupId.orEmpty()
+            val extraGroupTitle = if (extraGroupId.isNotBlank()) topPoint?.groupTitle.orEmpty() else ""
             extraNodesByCluster.getOrPut(classification.cluster.id) { ArrayList() }.add(
                 extraNode.copy(
                     clusterId = seedClusterId(classification.cluster.id),
                     clusterTitle = classification.cluster.title,
                     seedRelatedPointIds = linkedPointIds,
+                    seedGroupId = extraGroupId,
+                    seedGroupTitle = extraGroupTitle,
                 ),
             )
         }
@@ -198,7 +216,7 @@ object SeedMapBuilder {
         // ---- 5) 构建种子星系（保持目录顺序；节点按点 sortOrder，归入的自学要点追加在后） ----
         val clusters = ArrayList<KnowledgeCluster>(seedClusters.size)
         for (cluster in seedClusters) {
-            val points = catalog.pointsForCluster(cluster.id)
+            val points = catalog.mapPointsForCluster(cluster.id).filter { it.id in selectedPointsById }
             val nodes = points.map { point ->
                 seedNode(
                     point = point,
@@ -207,6 +225,7 @@ object SeedMapBuilder {
                     items = itemsByPoint[point.id].orEmpty(),
                     relatedPointIds = relatedAdj[point.id].orEmpty().sorted(),
                     constellationName = point.constellationName,
+                    attributionIds = attributionTargets[point.id].orEmpty(),
                 )
             } + extraNodesByCluster[cluster.id].orEmpty()
             clusters += KnowledgeCluster(
@@ -230,6 +249,7 @@ object SeedMapBuilder {
         items: List<ReviewItem>,
         relatedPointIds: List<String> = emptyList(),
         constellationName: String = "",
+        attributionIds: List<String> = emptyList(),
     ): KnowledgeNode {
         val mastered = items.any { KnowledgeMapBuilder.masteryOf(it) == KnowledgeMastery.MASTERED }
         val mastery = when {
@@ -263,11 +283,16 @@ object SeedMapBuilder {
             lastRating = KnowledgeMapBuilder.lastRatingOf(primaryItem),
             seedPointId = point.id,
             seedSummary = point.summary,
-            seedCardId = point.cardId,
+            seedCardId = point.cardId.takeIf { it.isNotBlank() },
             seedRecommended = point.recommended,
             linkedNoteTitles = linkedTitles,
             seedRelatedPointIds = relatedPointIds,
             seedConstellationName = constellationName,
+            seedGroupId = point.groupId,
+            seedGroupTitle = point.groupTitle,
+            seedLayer = point.layer,
+            seedDetail = point.detail,
+            seedAttributionIds = attributionIds,
         )
     }
 }

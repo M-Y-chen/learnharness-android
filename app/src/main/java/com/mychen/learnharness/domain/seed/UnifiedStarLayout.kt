@@ -21,8 +21,9 @@ import kotlin.random.Random
  *
  * 相机与标签（无 Android 依赖，UI 只做状态持有与手势转发）：
  * - 固定 2.5D 斜视角：投影使用 [DEFAULT_YAW_RAD] / [DEFAULT_PITCH_RAD]，**不提供旋转**；
- * - [zoomAround] 双指缩放（朝捏合中心，zoom 限制在 [ZOOM_MIN]..[ZOOM_MAX]）+ 双指平移，
- *   偏移限制在 ±max(宽, 高) × [OFFSET_LIMIT_FACTOR]，避免拖丢；
+ * - [zoomAround] 双指缩放（朝捏合中心，zoom 限制在 [ZOOM_MIN]..[ZOOM_MAX]）+ 双指平移；
+ *   [panBy] 单指拖动平移（保持当前 zoom）；两者偏移都限制在 ±max(宽, 高) × [OFFSET_LIMIT_FACTOR]，
+ *   避免拖丢；
  * - [subjectLabelAlpha] / [constellationLabelAlpha] / [nodeLabelAlpha] 是随 zoom 变化的 smoothstep
  *   淡入/淡出：低倍只看学科名，放大依次看星座名、知识点名；相邻两层在过渡带交叉淡化且同一时刻至多一层接近 1。
  *
@@ -349,6 +350,32 @@ object UnifiedStarLayout {
         value < -limit -> -limit
         value > limit -> limit
         else -> value
+    }
+
+    /**
+     * 单指拖动平移：zoom 不变，仅把屏幕偏移累加 `(panX, panY)` 并按与 [zoomAround] 相同的限幅收敛。
+     *
+     * - 当前 zoom 非法/非正时按 1 处理，并夹在 [ZOOM_MIN]..[ZOOM_MAX]；
+     * - offset / pan 非有限时按 0 处理；结果限制在 ±max(宽, 高) × [OFFSET_LIMIT_FACTOR]。
+     * - 手势层保证单指拖动超过触摸阈值后才调用；未超过阈值仍按点按处理。
+     */
+    fun panBy(
+        zoom: Float,
+        offsetX: Float,
+        offsetY: Float,
+        panX: Float,
+        panY: Float,
+        widthPx: Float,
+        heightPx: Float,
+    ): CameraState {
+        val safeZoom = if (zoom.isFinite() && zoom > 0f) zoom.coerceIn(ZOOM_MIN, ZOOM_MAX) else 1f
+        val span = maxOf(widthPx, heightPx, 0f)
+        val limit = if (span.isFinite()) span * OFFSET_LIMIT_FACTOR else 0f
+        return CameraState(
+            zoom = safeZoom,
+            offsetX = clampOffset(offsetX + panX, limit),
+            offsetY = clampOffset(offsetY + panY, limit),
+        )
     }
 
     // ---------------------------------------------------------------------

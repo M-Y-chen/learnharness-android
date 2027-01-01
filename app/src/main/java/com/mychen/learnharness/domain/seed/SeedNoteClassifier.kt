@@ -31,6 +31,13 @@ internal object SeedNoteClassifier {
     /** 学科分数的次高分权重：让同一学科有多个相关点时略占优势。 */
     private const val SECOND_POINT_WEIGHT = 0.25f
 
+    /** 学习主题关键词：避免「错题整理」「自学方法」等学习策略记录被扩科后的劳动/其他学科抢走。 */
+    private const val LEARNING_HINT_BONUS = 0.13f
+    private val LEARNING_HINT_TOKENS = listOf(
+        "错题", "自学", "学习方法", "学习策略", "复习方法", "记忆方法",
+        "元认知", "成长型思维", "间隔重复", "反思",
+    )
+
     /** 候选侧最高词权重（标题/别名 = 3），用于把覆盖率分数归一到 0..1。 */
     private const val MAX_CANDIDATE_WEIGHT = 3f
 
@@ -136,9 +143,16 @@ internal object SeedNoteClassifier {
             val sortedScores = indices.map { rawScores[it] }.sortedDescending()
             val label = normalizeForField(cluster.title)
             val bonus = if (label.length >= 2 && normalizedNote.contains(label)) FIELD_TITLE_BONUS else 0f
+            // 内容 v4 扩到全科后，「错题/自学/反思」类记录与劳动、其他学科的字面重合变多；
+            // 学习与心理学科额外识别学习策略关键词（只加学科分，不改点级排序/连线）。
+            val learningHint = if (cluster.id.endsWith("-learning") && LEARNING_HINT_TOKENS.any { normalizedNote.contains(it) }) {
+                LEARNING_HINT_BONUS
+            } else {
+                0f
+            }
             val fieldScore = sortedScores[0] +
                 SECOND_POINT_WEIGHT * (sortedScores.getOrNull(1) ?: 0f) +
-                bonus
+                bonus + learningHint
             // 只有严格更高才替换：同分保持目录顺序，结果稳定。
             if (fieldScore > bestFieldScore) {
                 bestFieldScore = fieldScore

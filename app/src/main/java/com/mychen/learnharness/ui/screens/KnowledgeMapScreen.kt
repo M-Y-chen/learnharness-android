@@ -49,7 +49,11 @@ import com.mychen.learnharness.domain.knowledge.KnowledgeMastery
 import com.mychen.learnharness.domain.knowledge.KnowledgeNode
 import com.mychen.learnharness.domain.seed.LearningProfile
 import com.mychen.learnharness.domain.seed.SeedCatalog
+import com.mychen.learnharness.domain.seed.SeedKnowledgeBlock
 import com.mychen.learnharness.domain.seed.SeedMapBuilder
+import com.mychen.learnharness.domain.seed.SeedPoint
+import com.mychen.learnharness.domain.seed.SeedPointDetail
+import com.mychen.learnharness.domain.seed.SeedProfileLine
 import com.mychen.learnharness.review.ReviewUiState
 import com.mychen.learnharness.ui.components.EmptyState
 import com.mychen.learnharness.ui.components.LearnAlertDialog
@@ -63,11 +67,13 @@ import com.mychen.learnharness.ui.theme.LearnPalette
 import com.mychen.learnharness.ui.theme.LocalLearnColors
 
 /**
- * 知识云图（1.9.5 统一固定视角 2.5D 星图版）：
+ * 知识云图（2.0.0：统一固定视角 2.5D 星图 + 三层知识结构）：
  * - 当前学段/方向内所有学科画在同一张固定视角 2.5D 星图画布里，学科之间靠距离区分；自学记录会按内容归入
  *   最相近的学科，作为该学科的学习星点与相近种子知识点连线，不再单独形成「我的星团 / 自学记录」分区；
  * - 页面与底部导航跟随浅/深主题，只有星图画布带星云肌理（浅色=柔和浅色星云，深色=深空星云）；
- * - 默认全图不显示文字；放大依次显示 学科名 → 星座主题名 → 知识点标题；
+ * - 默认全图不显示文字；放大依次显示 学科名 → 分组名（锚点/模块/课程/岗位族）→ 知识点标题；
+ * - 内容 v4 的 3,165 个知识点详情来自题库（范围、要点、聚焦、误区、公式、方法、知识讲解、岗位画像等）；
+ *   旧发现卡点继续展示卡片正文；连线只表示树形归属（细点→锚点、知识层→扩展锚点）；
  * - 顶部只显示已掌握/学习中计数（都为 0 时隐藏），不显示未开始与知识点总数；
  * - 星点点击详情、学习计划与框图删除规则沿用。
  */
@@ -79,13 +85,15 @@ fun KnowledgeMapScreen(
     onStartReview: (String) -> Boolean = { false },
     onOpenNotes: () -> Unit = {},
     onStartLearning: () -> Unit = {},
-    /** 1.9.5 种子内容库（v3）：预置知识星系 + 星座名；自学记录归入学科。 */
+    /** 种子内容库（v4）：预置知识星系 + 三层分组；自学记录归入学科。 */
     seedCatalog: SeedCatalog? = null,
     learningProfile: LearningProfile? = null,
     /** 显式会话 → 种子点映射（从种子卡/灰点进入学习时记录）。 */
     seedSessionLinks: Map<String, String> = emptyMap(),
     /** 灰点详情里的「学习这个知识点」：复用发现卡学习流程（会自动记录会话↔种子点映射）。 */
     onLearnCard: (DiscoverCard) -> Unit = {},
+    /** 新知识点（无旧发现卡）的「学习这个知识点」：按题库内容即时生成学习起点并记录会话↔知识点映射。 */
+    onLearnSeedPoint: (SeedPoint) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val data = remember(notes, review, seedCatalog, learningProfile, seedSessionLinks) {
@@ -186,11 +194,15 @@ fun KnowledgeMapScreen(
         val selectedLinkedSeedTitles = selectedNode.seedRelatedPointIds
             .mapNotNull { seedCatalog?.point(it)?.title }
             .distinct()
+        val selectedAttributionTitles = selectedNode.seedAttributionIds
+            .mapNotNull { seedCatalog?.point(it)?.title }
+            .distinct()
         KnowledgeNodeDialog(
             node = selectedNode,
             seedCard = selectedSeedCard,
             seedColor = selectedSeedColor,
             linkedSeedTitles = selectedLinkedSeedTitles,
+            attributionTitles = selectedAttributionTitles,
             onDismiss = { selectedNodeId = null },
             onStartReview = { itemId ->
                 selectedNodeId = null
@@ -204,6 +216,10 @@ fun KnowledgeMapScreen(
                 selectedNodeId = null
                 onLearnCard(card)
             },
+            onLearnSeedId = { pointId ->
+                selectedNodeId = null
+                seedCatalog?.point(pointId)?.let(onLearnSeedPoint)
+            },
         )
     }
 
@@ -215,49 +231,49 @@ fun KnowledgeMapScreen(
             text = {
                 Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
                     Text(
-                        text = "云图把当前学段与学习方向下的所有学科画在同一张固定视角的 2.5D 星图里：同一星座的关联知识点靠近成簇并连线，同一学科的知识点聚成一片，不同学科之间用较远的距离区分。自学记录与复习要点会按内容归入最相近的学科，作为该学科的学习星点与相近知识点连线，不再另设独立的自学分区。只有星图画布带星云肌理：浅色主题使用柔和的浅色星云，深色主题使用深空星云；页面其余部分与底部导航跟随浅/深主题。",
+                        text = "云图把当前学段与学习方向下的所有学科画在同一张固定视角的 2.5D 星图里：同一学科成片；学科内按分组（锚点 / 模块 / 课程 / 岗位族）聚成小簇；不同学科靠距离区分。当前 2.0.0 收录 3,173 个知识点（初中 1,173、高中 602、大学 957、职业教育 441），来自题库的扩展锚点、初中细点、高中知识层、大学重构知识点、职教章节与岗位。自学记录与复习要点会按内容归入最相近的学科与分组，与种子点同色同规则，不再另设独立的自学分区。只有星图画布带星云肌理：浅色主题使用柔和的浅色星云，深色主题使用深空星云；页面其余部分与底部导航跟随浅/深主题。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "操作：固定 2.5D 视角，不支持拖动旋转；双指捏合缩放（朝捏合中心放大）；双指拖动平移；右上角重置恢复默认缩放与位置；单指点按星点查看标题、简介与内容。",
+                        text = "操作：固定 2.5D 视角，不支持拖动旋转；单指拖动平移；双指捏合缩放（朝捏合中心放大）；双指拖动平移；右上角重置恢复默认缩放与位置；单指点按星点查看标题、简介与知识要点。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "标题按缩放层级出现：默认全图不显示文字；放大后先显示学科名，继续放大显示星座主题名，放大到具体星球时才显示知识点标题；同一时刻只显示当前层级（相邻层级在切换时淡出/淡入）。",
+                        text = "标题按缩放层级出现：默认全图不显示文字；放大后先显示学科名，继续放大显示分组名（锚点 / 模块 / 课程 / 岗位族），放大到具体星球时才显示知识点标题；同一时刻只显示当前层级（相邻层级在切换时淡出/淡入）。同层标签会自动避让重叠，放不下的标签会暂时隐藏，平移或继续放大后再出现。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "星座主题名来自内容 v3：每个 2–3 点关联簇一个名字（同簇同名、同星系唯一），关联来自人工标注的主题/先修关系、同一学习会话产生的要点，以及自学要点与相近种子知识点的自动关联。未开始是灰点，学习中亮起领域色微光，已掌握是领域色高亮并带较大光晕；自学要点归入分野后与种子点采用同一套领域色与掌握度样式，不再单独以中性星显示。",
+                        text = "连线只表示树形归属：初中细点 → 对应锚点、高中知识层 → 对应扩展锚点（岗位的关联课程在详情里展示）。连线和分组不表示先修关系、学习顺序或推理链；题库关系图仍在逐条复核，本版不把未复核的语义关系当作权威展示。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "点亮方式：从种子卡或灰点「学习」时记录对应关系；从对话自学时，要点标题与种子点标题或别名一致或包含时直接归入该种子点；其余自学记录与复习条目按标题和正文的本地文本相似度归入最相近的学科，并连接该学科内最相近的种子知识点（本机计算，不联网，结果确定）。纯通用栏目标题（如「常见易错点」「易错点」「常见错误」）不生成独立云图星点，只保留在知识要点库中。",
+                        text = "知识点与详情取自题库已有内容：扩展锚点（考查范围 / 要点 / 不考范围）、初中细点（要点 / 考试聚焦 / 常见误区 / 适用年级）、高中知识层（课标要求 / 知识讲解 / 公式 / 方法 / 误区 / 边界）、大学重构点（范围 / 要点 / 映射说明）、职教章节（考查范围 / 配套题量）与岗位画像（职责 / 技能 / 证书 / 成长路径 / 关联课程）。发现卡暂保留原有 128 张，新知识点暂不生成发现卡。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "布局为固定随机：同一份数据每次打开星点位置稳定，固定 2.5D 视角下缩放与平移只改变观察距离与位置。顶部只显示已掌握/学习中数量，不显示未开始与总数。连线只表示主题/先修、同一学习会话，或自学要点与相近种子知识点的关联，不表示推理链；学习目标与步骤由对话学习中的「学习计划」展示。",
+                        text = "未开始是灰点，学习中亮起领域色微光，已掌握是领域色高亮并带较大光晕；自学要点归入分组后与种子点采用同一套领域色与掌握度样式，不再单独以中性星显示。点亮方式：从种子卡或灰点「学习」时记录对应关系；从对话自学时，要点标题与知识点标题或别名一致或包含时直接归入该知识点；其余自学记录与复习条目按标题和正文的本地文本相似度归入最相近的学科与分组（本机计算，不联网，结果确定）。纯通用栏目标题（如「常见易错点」「易错点」「常见错误」）不生成独立云图星点，只保留在知识要点库中。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "点亮与掌握：种子知识点学习后产生关联要点即显示「学习中」；关联复习至少一条达到「最近一次自评记得/轻松且稳定度 ≥ 7 天」后变为「已掌握」（首次自评「轻松」通常即可达标；只学习、未复习不会完全点亮；最近评忘记/模糊会降回学习中）。归入分野的自学要点按对应的复习记录显示学习中/已掌握，未加入复习的保留为未开始。",
+                        text = "点亮与掌握：种子知识点学习后产生关联要点即显示「学习中」；关联复习至少一条达到「最近一次自评记得/轻松且稳定度 ≥ 7 天」后变为「已掌握」（首次自评「轻松」通常即可达标；只学习、未复习不会完全点亮；最近评忘记/模糊会降回学习中）。归入分组/学科的自学要点按对应的复习记录显示学习中/已掌握，未加入复习的保留为未开始。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "云图只按知识要点与复习记录归类与连线，当前不包含自动推理链，也不会伪造推理链。",
+                        text = "布局为固定随机：同一份数据每次打开星点位置稳定；分组由内容树的锚点 / 模块 / 课程 / 岗位族决定；固定 2.5D 视角下缩放与平移只改变观察距离与位置。顶部只显示已掌握/学习中数量，不显示未开始与总数。云图只按知识要点与复习记录归类，当前不包含自动推理链，也不会伪造推理链。",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -295,14 +311,18 @@ private fun KnowledgeNodeDialog(
     seedCard: DiscoverCard? = null,
     seedColor: Color? = null,
     linkedSeedTitles: List<String> = emptyList(),
+    attributionTitles: List<String> = emptyList(),
     onDismiss: () -> Unit,
     onStartReview: (String) -> Unit,
     onOpenNotes: () -> Unit,
     onLearnCard: (DiscoverCard) -> Unit = {},
+    onLearnSeedId: (String) -> Unit = {},
 ) {
     val colors = MaterialTheme.colorScheme
     val correct = LocalLearnColors.current.correct
     val isSeedNode = node.seedPointId != null
+    val seedDetail = node.seedDetail
+    val hasSeedDetail = isSeedNode && seedDetail.hasContent()
     // 归入种子学科的自学要点与种子点一样使用领域色；仅无种子范围的普通节点沿用掌握度色。
     val fieldStyled = isSeedNode || seedColor != null
     val masteryColor = when {
@@ -359,9 +379,17 @@ private fun KnowledgeNodeDialog(
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        text = if (fieldStyled) "来源：${node.sourceLabel} · ${node.clusterTitle}" else "来源：${node.sourceLabel}",
+                        text = buildString {
+                            append("来源：").append(node.sourceLabel)
+                            if (fieldStyled) {
+                                append(" · ").append(node.clusterTitle)
+                                node.seedGroupTitle.takeIf { it.isNotBlank() }?.let { append(" · ").append(it) }
+                                seedLayerLabel(node.seedLayer).takeIf { it.isNotBlank() }?.let { append(" · ").append(it) }
+                            }
+                        },
                         style = MaterialTheme.typography.bodySmall,
                         color = colors.onSurfaceVariant,
+                        modifier = Modifier.testTag("map_detail_source"),
                     )
                     if (!isSeedNode && linkedSeedTitles.isNotEmpty()) {
                         Spacer(Modifier.height(4.dp))
@@ -370,6 +398,15 @@ private fun KnowledgeNodeDialog(
                             style = MaterialTheme.typography.bodySmall,
                             color = colors.onSurfaceVariant,
                             modifier = Modifier.testTag("map_detail_related_seed_points"),
+                        )
+                    }
+                    if (isSeedNode && attributionTitles.isNotEmpty()) {
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            text = "关联锚点：" + attributionTitles.joinToString("、"),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = colors.onSurfaceVariant,
+                            modifier = Modifier.testTag("map_detail_attribution"),
                         )
                     }
                     Spacer(Modifier.height(12.dp))
@@ -447,6 +484,14 @@ private fun KnowledgeNodeDialog(
                                     color = colors.onSurfaceVariant,
                                 )
                             }
+                        } else if (hasSeedDetail) {
+                            Text(
+                                text = "题库知识详情",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = colors.onSurfaceVariant,
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            SeedPointDetailSections(detail = seedDetail)
                         } else if (node.content.isNotBlank()) {
                             MarkdownText(
                                 markdown = node.content,
@@ -488,6 +533,16 @@ private fun KnowledgeNodeDialog(
                                 color = colors.onSurfaceVariant,
                             )
                         }
+                        if (isSeedNode && seedCard == null && hasSeedDetail) {
+                            Spacer(Modifier.height(14.dp))
+                            Text(
+                                text = "知识要点参考",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = colors.onSurfaceVariant,
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            SeedPointDetailSections(detail = seedDetail)
+                        }
                         Spacer(Modifier.height(18.dp))
                         Spacer(Modifier.height(76.dp))
                     }
@@ -500,9 +555,12 @@ private fun KnowledgeNodeDialog(
                 ) {
                     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 10.dp)) {
                         if (isSeedNode && node.mastery == KnowledgeMastery.NOT_STARTED) {
-                            if (seedCard != null) {
+                            if (seedCard != null || hasSeedDetail) {
                                 LearnButton(
-                                    onClick = { onLearnCard(seedCard) },
+                                    onClick = {
+                                        if (seedCard != null) onLearnCard(seedCard)
+                                        else node.seedPointId?.let(onLearnSeedId)
+                                    },
                                     modifier = Modifier.fillMaxWidth().height(48.dp).testTag("map_detail_learn"),
                                 ) {
                                     Icon(LearnIcons.Play, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -567,4 +625,167 @@ private fun ratingName(rating: Int): String = when (rating) {
     3 -> "记得"
     4 -> "轻松"
     else -> "未评价"
+}
+
+/** 内容 v4 来源层 → 详情页展示标签。 */
+private fun seedLayerLabel(layer: String): String = when (layer) {
+    "v1" -> "基础锚点"
+    "ext", "gext" -> "扩展锚点"
+    "jfine" -> "细点"
+    "gks" -> "知识层"
+    "restructure" -> "重构知识点"
+    "v2" -> "章节知识点"
+    "job" -> "岗位"
+    "legacy" -> "经典种子"
+    else -> ""
+}
+
+/**
+ * 2.0.0 题库知识详情：按题库已有字段有条件展示（范围 / 课标 / 知识讲解 / 要点 / 聚焦 / 公式 / 方法 /
+ * 误区 / 边界 / 不考范围 / 映射说明 / 岗位画像 / 关联课程 / 来源补充）。不改写原文。
+ */
+@Composable
+private fun SeedPointDetailSections(detail: SeedPointDetail) {
+    val colors = MaterialTheme.colorScheme
+    Column(
+        modifier = Modifier.fillMaxWidth().testTag("map_detail_sections"),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        if (detail.scope.isNotBlank()) DetailTextSection("考查范围", detail.scope, "map_detail_scope")
+        if (detail.contentRequirements.isNotEmpty()) {
+            DetailBulletSection("课标要求", detail.contentRequirements, "map_detail_curriculum_requirements")
+        }
+        if (detail.curriculumRef.isNotBlank()) DetailTextSection("课标索引", detail.curriculumRef, "map_detail_curriculum_ref")
+        if (detail.knowledge.isNotEmpty()) DetailKnowledgeSection(detail.knowledge)
+        if (detail.keyPoints.isNotEmpty()) DetailBulletSection("知识要点", detail.keyPoints, "map_detail_key_points")
+        if (detail.examFocus.isNotBlank()) DetailTextSection("考试聚焦", detail.examFocus, "map_detail_exam_focus")
+        if (detail.formulas.isNotEmpty()) DetailBulletSection("公式", detail.formulas, "map_detail_formulas")
+        if (detail.methods.isNotEmpty()) DetailBulletSection("方法", detail.methods, "map_detail_methods")
+        if (detail.commonMistakes.isNotEmpty()) DetailBulletSection("常见误区", detail.commonMistakes, "map_detail_mistakes")
+        if (detail.boundary.isNotBlank()) DetailTextSection("考查边界", detail.boundary, "map_detail_boundary")
+        if (detail.avoid.isNotBlank()) DetailTextSection("不考范围", detail.avoid, "map_detail_avoid")
+        val meta = buildList {
+            if (detail.grades.isNotEmpty()) add("适用年级：" + detail.grades.joinToString("、"))
+            if (detail.domain.isNotBlank()) add("领域：" + detail.domain)
+            if (detail.difficulty.isNotBlank()) add("难度：" + detail.difficulty)
+        }.joinToString(" · ")
+        if (meta.isNotBlank()) {
+            Text(
+                text = meta,
+                style = MaterialTheme.typography.bodySmall,
+                color = colors.onSurfaceVariant,
+                modifier = Modifier.testTag("map_detail_meta"),
+            )
+        }
+        if (detail.mappingNote.isNotBlank()) DetailTextSection("重构说明", detail.mappingNote, "map_detail_mapping_note")
+        if (detail.jobProfile.isNotEmpty()) DetailJobProfileSection(detail.jobProfile)
+        if (detail.mappedCourses.isNotEmpty()) DetailBulletSection("关联课程", detail.mappedCourses, "map_detail_mapped_courses")
+        if (detail.examPapers.isNotEmpty()) DetailBulletSection("岗位模拟卷", detail.examPapers, "map_detail_exam_papers")
+        if (detail.sourceNote.isNotBlank()) DetailTextSection("来源补充", detail.sourceNote, "map_detail_source_note")
+    }
+}
+
+@Composable
+private fun DetailSectionTitle(text: String) {
+    Text(
+        text = text,
+        style = MaterialTheme.typography.labelMedium,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+}
+
+@Composable
+private fun DetailTextSection(title: String, body: String, tag: String) {
+    Column(modifier = Modifier.fillMaxWidth().testTag(tag)) {
+        DetailSectionTitle(title)
+        Spacer(Modifier.height(3.dp))
+        Text(
+            text = body,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurface,
+        )
+    }
+}
+
+@Composable
+private fun DetailBulletSection(title: String, items: List<String>, tag: String) {
+    Column(modifier = Modifier.fillMaxWidth().testTag(tag)) {
+        DetailSectionTitle(title)
+        Spacer(Modifier.height(3.dp))
+        items.forEach { item ->
+            Row(modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
+                Text(
+                    text = "·",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.width(6.dp))
+                Text(
+                    text = item,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.weight(1f),
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun DetailKnowledgeSection(blocks: List<SeedKnowledgeBlock>) {
+    Column(modifier = Modifier.fillMaxWidth().testTag("map_detail_knowledge")) {
+        DetailSectionTitle("知识讲解")
+        Spacer(Modifier.height(3.dp))
+        blocks.forEach { block ->
+            if (block.heading.isNotBlank()) {
+                Text(
+                    text = block.heading,
+                    style = MaterialTheme.typography.bodyMedium,
+                    fontWeight = FontWeight.SemiBold,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.padding(top = 6.dp, bottom = 2.dp),
+                )
+            }
+            block.bullets.forEach { bullet ->
+                Row(modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
+                    Text(
+                        text = "·",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.width(6.dp))
+                    Text(
+                        text = bullet,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                        modifier = Modifier.weight(1f),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DetailJobProfileSection(lines: List<SeedProfileLine>) {
+    Column(modifier = Modifier.fillMaxWidth().testTag("map_detail_job_profile")) {
+        DetailSectionTitle("岗位画像")
+        Spacer(Modifier.height(3.dp))
+        lines.forEach { line ->
+            Row(modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
+                Text(
+                    text = "·",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.width(6.dp))
+                Text(
+                    text = if (line.label.isBlank()) line.value else "${line.label}：${line.value}",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.weight(1f),
+                )
+            }
+        }
+    }
 }

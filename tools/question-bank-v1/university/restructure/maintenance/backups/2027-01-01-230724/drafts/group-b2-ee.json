@@ -1,0 +1,855 @@
+{
+  "groupId": "B2",
+  "courses": [
+    {
+      "id": "ee-circuit-analysis",
+      "title": "电路分析",
+      "positioning": "面向电子信息类专业的电路基础课程，系统讲授直流电阻电路、动态电路、正弦稳态电路与网络分析的基本概念、定理和方法。它是后续信号与系统、模拟电子技术、数字电子技术等课程的理论基础。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "电路模型和电路定律",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-01",
+              "title": "电路变量、参考方向与基本元件",
+              "scope": "电流、电压参考方向与关联参考方向，电功率与能量计算；电阻、电容、电感及独立源、受控源的伏安关系与电路模型。",
+              "keyPoints": ["电流、电压的参考方向与关联参考方向", "电功率计算及吸收/发出功率判断", "电阻、电容、电感的伏安关系", "独立源与四种受控源模型", "基本元件的串并联电压电流关系"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写基础题。"
+            },
+            {
+              "id": "ee-circuit-analysis-02",
+              "title": "基尔霍夫定律与功率平衡",
+              "scope": "基尔霍夫电流定律（KCL）与电压定律（KVL）的列写及应用，结合欧姆定律分析简单直流电路；电源模型、路端电压与功率平衡。",
+              "keyPoints": ["KCL、KVL 的列写与参考方向", "含内阻电源的电动势与路端电压", "电路功率平衡与功率计算", "简单单回路、单节点电路分析", "受控源电路的 KCL/KVL"],
+              "sourceQuestionIds": ["qb-v1-uni-physics-circuit-analysis-03"],
+              "mappingNote": "旧简答题综合串并联化简、含内阻电源、支路电流与功率平衡，主归本点（KCL/KVL 与功率平衡）；迁移时可保留综合题，但评分要点需聚焦 KCL/KVL、路端电压与功率平衡，串并联部分与 ee-circuit-analysis-03 衔接，必要时拆问。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "电阻电路的等效变换",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-03",
+              "title": "电阻的串并联、混联与 Y-Δ 等效",
+              "scope": "电阻串联、并联与混联电路的等效电阻、分压与分流；Y-Δ 等效变换及含源一端口输入电阻的计算。",
+              "keyPoints": ["串联、并联等效电阻与分压分流", "混联电路的逐步等效化简", "Y-Δ 等效变换", "含受控源一端口的输入电阻", "电桥平衡与简单对称电路"],
+              "sourceQuestionIds": ["qb-v1-uni-physics-circuit-analysis-01", "qb-v1-uni-physics-circuit-analysis-02"],
+              "mappingNote": "旧 01（6Ω 与 3Ω 并联求等效电阻）与旧 02（含源混联电路求干路电流）均以电阻等效化简为核心，归入本点；旧 01 可直接保留，旧 02 兼及欧姆定律与 KVL，迁移后可保留为混联基础题，并补充 Y-Δ、分压分流题以覆盖本点。"
+            },
+            {
+              "id": "ee-circuit-analysis-04",
+              "title": "电源的等效变换与含源一端口化简",
+              "scope": "实际电源的两种模型及等效互换，电压源与电流源的串并联化简；含源一端口网络的等效化简。",
+              "keyPoints": ["实际电压源与实际电流源模型及互换", "电压源、电流源的串联与并联", "含受控源电路的电源等效变换", "电源等效变换与 KCL/KVL 的一致性", "等效变换的适用条件"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写电源等效变换题。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "电阻电路的一般分析",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-05",
+              "title": "支路电流法、网孔电流法与回路电流法",
+              "scope": "支路电流法、网孔电流法与回路电流法的列写步骤；独立方程数、回路选择及含电流源、受控源支路的处理。",
+              "keyPoints": ["支路电流法与独立方程数", "网孔电流法与网孔选取", "回路电流法与回路选择", "含电流源、受控源支路的处理", "回路方程的矩阵形式基础"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-circuit-analysis-06",
+              "title": "节点电压法与含受控源电阻电路",
+              "scope": "节点电压法的列写、参考节点选取与电导矩阵；含受控源、无伴电压源电路的节点分析。",
+              "keyPoints": ["节点电压法与参考节点选择", "电导矩阵与节点方程的列写", "无伴电压源、受控源的处理", "节点法分析含运放电阻电路", "节点法与网孔法的选择比较"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "电路定理",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-07",
+              "title": "叠加定理、替代定理与齐性定理",
+              "scope": "线性电路的叠加定理、齐性定理与替代定理；线性电路中功率不能直接叠加的辨析。",
+              "keyPoints": ["叠加定理与独立源分组", "齐性定理与比例性", "替代定理及其适用条件", "叠加时独立源、受控源的处理", "功率不能直接叠加的原因"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-circuit-analysis-08",
+              "title": "戴维宁/诺顿等效与最大功率传输",
+              "scope": "戴维宁定理与诺顿定理求含源一端口等效参数；最大功率传输条件及匹配时的效率。",
+              "keyPoints": ["开路电压与短路电流", "含受控源一端口的等效内阻", "戴维宁/诺顿等效互换", "最大功率传输条件", "匹配效率与工程意义"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "含运算放大器的电阻电路",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-09",
+              "title": "理想运算放大器与电阻运算电路",
+              "scope": "理想运放的虚短与虚断；反相/同相比例、加减、跨阻等电阻运算电路的分析及含运放电阻网络的节点分析。",
+              "keyPoints": ["理想运放模型与虚短、虚断", "反相与同相比例运算电路", "加法、减法运算电路", "含运放电阻网络的节点分析", "线性工作区与输出饱和限制"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写（本课程只含电阻性运放网络，积分、微分、滤波与运放内部结构归模拟电子技术课程）。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "动态电路的时域分析",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-10",
+              "title": "换路定则与一阶电路响应",
+              "scope": "电容、电感的储能与换路定则；一阶电路的零输入、零状态与全响应，三要素法及阶跃响应。",
+              "keyPoints": ["电容电压、电感电流的换路定则", "一阶电路零输入、零状态与全响应", "时间常数与三要素法", "阶跃响应与初始条件处理", "RC、RL 电路的充放电过程"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-circuit-analysis-11",
+              "title": "二阶电路与冲激/阶跃响应",
+              "scope": "RLC 二阶电路的零输入响应与阻尼状态；冲激响应、阶跃响应及用卷积积分求零状态响应。",
+              "keyPoints": ["RLC 串联、并联二阶电路", "过阻尼、临界阻尼与欠阻尼", "冲激响应与阶跃响应", "卷积积分求零状态响应", "二阶电路初始条件与跃变"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "正弦稳态电路分析",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-12",
+              "title": "相量法、阻抗导纳与正弦稳态功率",
+              "scope": "正弦量的相量表示与相量法；RLC 串并联电路的阻抗、导纳，正弦稳态功率与功率因数。",
+              "keyPoints": ["正弦量与相量、有效值", "阻抗、导纳与相量图", "正弦稳态有功、无功与视在功率", "功率因数与无功补偿", "正弦稳态电路的计算"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-circuit-analysis-13",
+              "title": "耦合电感与变压器",
+              "scope": "互感、耦合系数与同名端；耦合电感电路的相量分析，理想变压器的电压电流关系与阻抗变换。",
+              "keyPoints": ["互感与同名端", "耦合电感的去耦等效", "变压器电压、电流关系", "理想变压器折合阻抗", "含互感电路的相量分析"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "电路的频率响应",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-14",
+              "title": "频率响应与谐振",
+              "scope": "网络频率响应与幅频、相频特性；串联与并联谐振、品质因数与通频带，滤波器基础。",
+              "keyPoints": ["网络函数与频率响应", "串联、并联谐振条件与特征", "品质因数 Q 与通频带", "低通、高通、带通滤波概念", "谐振曲线与选择性"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "title": "二端口网络",
+          "points": [
+            {
+              "id": "ee-circuit-analysis-15",
+              "title": "二端口网络的参数与等效",
+              "scope": "二端口的 Z、Y、H、T 参数与方程；互易、对称二端口的性质及级联、并联组合。",
+              "keyPoints": ["Z、Y 参数与方程", "H 参数与混合方程", "传输参数 T 与级联", "互易与对称条件", "二端口等效与组合"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee-signals-systems",
+      "title": "信号与系统",
+      "positioning": "研究连续与离散时间信号、系统的描述与分析方法，以卷积、傅里叶变换、拉普拉斯变换和 Z 变换为主线。培养从时域与变换域分析 LTI 系统响应、稳定性与频率特性的能力。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "信号与系统导论",
+          "points": [
+            {
+              "id": "ee-signals-systems-01",
+              "title": "信号分类与基本运算",
+              "scope": "连续/离散、周期/非周期、能量/功率信号的分类；信号平移、反转、尺度、四则运算与单位阶跃、冲激、斜坡信号。",
+              "keyPoints": ["连续/离散与周期/非周期信号", "能量信号与功率信号", "信号平移、反转与尺度变换", "单位阶跃、单位冲激与斜坡信号", "信号的基本运算与波形变换"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-signals-systems-02",
+              "title": "系统性质与 LTI 系统",
+              "scope": "线性、时不变、因果、稳定系统的判断；LTI 系统的冲激响应/单位脉冲响应与卷积表示。",
+              "keyPoints": ["线性与齐次性判断", "时不变性判断", "因果性与 BIBO 稳定性", "LTI 系统与冲激响应", "系统框图与微分/差分方程表示"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "连续时间系统的时域分析",
+          "points": [
+            {
+              "id": "ee-signals-systems-03",
+              "title": "连续时间微分方程与零输入/零状态响应",
+              "scope": "连续 LTI 系统微分方程的建立与经典解法；零输入、零状态响应及自然响应、强迫响应的分解。",
+              "keyPoints": ["微分方程与特征根", "零输入响应与初始条件", "零状态响应", "自然响应与强迫响应", "响应分解与线性性质"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-signals-systems-04",
+              "title": "卷积积分与冲激响应",
+              "scope": "卷积积分的定义、性质与图解法；连续 LTI 系统的单位冲激响应及零状态响应的卷积表示。",
+              "keyPoints": ["卷积积分定义与积分上下限", "卷积的交换、结合、分配与微积分性质", "图解法卷积", "冲激响应与阶跃响应", "分段信号的卷积计算"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-signals-systems-01"],
+              "mappingNote": "旧题以 h(t)=2e^(-2t)u(t) 与分段输入 x(t)=u(t)-u(t-1) 求 y(2)，考查卷积积分与分段处理，主归本点；题干、选项、答案与解析可直接沿用，后续可补图解法与卷积性质题。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "离散时间系统的时域分析",
+          "points": [
+            {
+              "id": "ee-signals-systems-05",
+              "title": "离散时间差分方程与零输入/零状态响应",
+              "scope": "离散 LTI 系统差分方程的建立与求解；零输入、零状态响应及单位脉冲响应。",
+              "keyPoints": ["差分方程与递推求解", "零输入响应与初始状态", "零状态响应", "单位脉冲响应与阶跃响应", "自然响应与强迫响应"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-signals-systems-06",
+              "title": "卷积和与单位脉冲响应",
+              "scope": "卷积和的定义、性质与计算；离散 LTI 系统的单位脉冲响应及零状态响应。",
+              "keyPoints": ["卷积和定义与求和上下限", "卷积和性质", "单位脉冲响应与阶跃响应", "列表法、分段计算卷积和", "离散卷积与连续卷积对比"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "傅里叶分析",
+          "points": [
+            {
+              "id": "ee-signals-systems-07",
+              "title": "连续时间傅里叶级数",
+              "scope": "周期信号的三角形式与指数形式傅里叶级数、频谱与功率分配；傅里叶级数的基本性质。",
+              "keyPoints": ["三角与指数形式傅里叶级数", "周期信号频谱与带宽", "Dirichlet 条件与级数收敛", "傅里叶级数性质", "周期信号通过 LTI 系统"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-signals-systems-08",
+              "title": "连续时间傅里叶变换",
+              "scope": "连续时间傅里叶变换的定义、性质与常用变换对；频域分析及实信号频谱对称性。",
+              "keyPoints": ["傅里叶变换定义与反变换", "线性、时移、频移、尺度与卷积性质", "矩形、三角、指数等常用变换对", "实信号频谱的共轭对称性", "能量谱与帕塞瓦尔定理"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的 C 选项（实偶信号傅里叶变换为实偶函数）应归本点，见 ee-signals-systems-10 的 mappingNote。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "拉普拉斯变换与 s 域分析",
+          "points": [
+            {
+              "id": "ee-signals-systems-09",
+              "title": "拉普拉斯变换与收敛域",
+              "scope": "双边与单边拉普拉斯变换的定义、收敛域；常用变换对、性质与部分分式法逆变换。",
+              "keyPoints": ["拉普拉斯变换定义与收敛域", "常用变换对与性质", "部分分式展开与逆变换", "收敛域与左边、右边信号", "初值定理与终值定理"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-signals-systems-02"],
+              "mappingNote": "旧题给 X(s)=(3s+5)/((s+1)(s+2)) 与收敛域 -2<Re(s)<-1，求反变换，直接对应本点（收敛域决定左右边信号）；题干、选项、答案与解析无需改写，可直接保留，后续补性质与初终值题。"
+            },
+            {
+              "id": "ee-signals-systems-10",
+              "title": "连续时间 LTI 系统函数、零极点与稳定性",
+              "scope": "由微分方程或冲激响应求 H(s)；零极点分布、频率响应、因果稳定性判据及零状态响应的 s 域求解。",
+              "keyPoints": ["系统函数 H(s) 与零极点", "零极点分布与频率响应", "因果连续系统稳定判据", "零状态响应的 s 域求解", "系统函数与初值、终值定理"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-signals-systems-04"],
+              "mappingNote": "旧多选为跨点综合：A 连续因果系统 ROC（本点）、B 离散因果稳定极点（应归 ee-signals-systems-12）、C 实偶信号傅里叶变换（应归 ee-signals-systems-08）、D 采样定理（应归 ee-signals-systems-13）；主归本点（连续 ROC 与稳定性）。迁移时必须改写或拆分为各单点题，不能原样放入本点。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "Z 变换与 z 域分析",
+          "points": [
+            {
+              "id": "ee-signals-systems-11",
+              "title": "Z 变换与收敛域",
+              "scope": "双边 Z 变换的定义、收敛域；常用 Z 变换对、性质与部分分式法逆 Z 变换。",
+              "keyPoints": ["Z 变换定义与收敛域", "常用 Z 变换对", "移位、卷积等 Z 变换性质", "逆 Z 变换与部分分式展开", "收敛域与左边、右边序列"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 03 的差分方程取 Z 变换及 ROC 小问与本点交叉，见 ee-signals-systems-12 的 mappingNote。"
+            },
+            {
+              "id": "ee-signals-systems-12",
+              "title": "离散时间 LTI 系统函数、零极点与稳定性",
+              "scope": "由差分方程求 H(z)；零极点分布、因果稳定性判据、单位脉冲响应与零状态响应的 z 域求解。",
+              "keyPoints": ["H(z) 与差分方程", "零极点与频率响应", "因果离散系统稳定判据（极点在单位圆内）", "零状态响应的 z 域求解", "单位脉冲响应与系统性质"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-signals-systems-03"],
+              "mappingNote": "旧简答综合差分方程、H(z)/ROC、因果稳定性、h[n] 与零状态响应；主归本点（z 域系统函数与稳定性），其中 Z 变换/ROC 部分与 ee-signals-systems-11 交叉。迁移时可保留综合题并按小问拆分评分，或将 Z 变换/逆变换小问拆至 ee-signals-systems-11。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "采样、频率响应与调制",
+          "points": [
+            {
+              "id": "ee-signals-systems-13",
+              "title": "采样定理与信号重建",
+              "scope": "时域采样与频谱周期延拓；奈奎斯特采样定理、混叠与抗混叠滤波、理想与实际信号重建。",
+              "keyPoints": ["理想采样与频谱周期延拓", "奈奎斯特采样定理", "混叠现象与抗混叠滤波", "理想低通重建", "零阶保持与采样保持"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的采样条件选项应归本点，见 ee-signals-systems-10 的 mappingNote。"
+            },
+            {
+              "id": "ee-signals-systems-14",
+              "title": "频率响应、滤波与调制",
+              "scope": "连续与离散 LTI 系统的频率响应及无失真传输条件；理想滤波器、幅度调制与频分复用基础。",
+              "keyPoints": ["频率响应与幅频、相频特性", "无失真传输条件", "理想低通、高通、带通滤波器", "幅度调制与频谱搬移", "频分复用与滤波应用"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "状态空间分析",
+          "points": [
+            {
+              "id": "ee-signals-systems-15",
+              "title": "状态方程与状态转移矩阵基础",
+              "scope": "连续与离散 LTI 系统状态方程、输出方程的建立；状态转移矩阵及零输入、零状态响应的求解。",
+              "keyPoints": ["状态变量与状态方程建立", "状态转移矩阵及性质", "连续系统状态方程求解", "离散系统状态方程求解", "由系统函数、框图列状态方程"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee-analog-circuits",
+      "title": "模拟电子技术",
+      "positioning": "以半导体器件与放大电路为基础，讲授二极管、三极管与 MOSFET、基本放大电路、反馈、集成运放应用、功率放大与直流电源等内容。强调器件特性、电路分析与典型应用，是电子信息类专业的核心专业基础课。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "常用半导体器件",
+          "points": [
+            {
+              "id": "ee-analog-circuits-01",
+              "title": "二极管及其基本电路",
+              "scope": "二极管伏安特性、理想与恒压降模型及导通/截止判断；稳压、限幅、整流等基本二极管电路。",
+              "keyPoints": ["PN 结单向导电与伏安特性", "理想模型与恒压降模型", "二极管导通/截止判断", "稳压、限幅、整流电路基础", "静态工作点与负载线"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-analog-circuits-01"],
+              "mappingNote": "旧题考硅二极管串联回路的导通判断与电流计算，直接对应本点；题干、选项、答案与解析可直接保留，后续可补稳压、限幅、整流题。"
+            },
+            {
+              "id": "ee-analog-circuits-02",
+              "title": "三极管（BJT）特性与工作区",
+              "scope": "BJT 电流放大作用、输入/输出特性与放大、饱和、截止三种工作区条件；静态工作点与偏置基础。",
+              "keyPoints": ["BJT 结构与电流分配关系", "输入、输出特性曲线", "放大、饱和、截止条件", "Q 点与直流负载线", "温度对 BJT 参数的影响"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 03 的 Q 点与 β 影响部分与本点交叉，见 ee-analog-circuits-04。"
+            },
+            {
+              "id": "ee-analog-circuits-03",
+              "title": "MOSFET 特性与基本电路",
+              "scope": "MOSFET 类型、转移/输出特性与开启条件；共源、源极跟随器基础及栅极高输入电阻特性。",
+              "keyPoints": ["增强型、耗尽型 MOSFET 特性", "开启电压与工作区", "共源、源极跟随器基础", "栅极输入电阻与栅极电流", "MOSFET 与 BJT 比较"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的 MOSFET 栅极输入电阻选项应归本点，见 ee-analog-circuits-09 的 mappingNote。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "基本放大电路",
+          "points": [
+            {
+              "id": "ee-analog-circuits-04",
+              "title": "共射放大电路（静态工作点与微变等效分析）",
+              "scope": "固定偏置与分压偏置共射放大电路的静态工作点、微变等效模型、电压放大倍数、输入/输出电阻与失真分析。",
+              "keyPoints": ["固定偏置、分压偏置共射电路", "静态工作点 Q 估算", "h 参数微变等效模型", "Au、Ri、Ro 计算", "Q 点稳定与饱和、截止失真"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-analog-circuits-03"],
+              "mappingNote": "旧简答综合 Q 点、带载 Au/Ri/Ro、β 增大对 Q 点影响与固定偏置稳定性，直接对应本点；题干、选项、答案与评分可直接沿用；如后续拆点，可把温度稳定性部分并入本点 keyPoints。"
+            },
+            {
+              "id": "ee-analog-circuits-05",
+              "title": "共集与共基放大电路",
+              "scope": "共集（射极跟随器）与共基放大电路的组成、静态与动态分析、输入/输出电阻及适用场合。",
+              "keyPoints": ["共集电路（射极跟随器）", "共集电路 Ri、Ro 与电压跟随", "共基电路电流跟随与频响", "共射、共集、共基比较", "放大电路组态判断"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-analog-circuits-06",
+              "title": "差分放大电路",
+              "scope": "差分放大电路的组成、差模与共模信号、共模抑制比与零点漂移抑制；长尾电流源与输入/输出方式。",
+              "keyPoints": ["差分电路结构与零点漂移", "差模、共模信号与放大", "共模抑制比 CMRR", "长尾电流源与恒流源偏置", "双端、单端输入输出方式"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-analog-circuits-07",
+              "title": "功率放大电路基础",
+              "scope": "功率放大电路的分类（甲、乙、甲乙类）、乙类互补推挽、交越失真与效率计算基础。",
+              "keyPoints": ["功率放大电路特点与分类", "乙类互补推挽电路", "交越失真与甲乙类偏置", "输出功率与效率", "功率管选择与安全"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "放大电路的频率响应",
+          "points": [
+            {
+              "id": "ee-analog-circuits-08",
+              "title": "频率响应与增益带宽",
+              "scope": "放大电路频率响应、中频增益、上限/下限截止频率与带宽；增益带宽积与频率失真基础。",
+              "keyPoints": ["幅频、相频特性与截止频率", "中频区、低频区、高频区分析", "耦合、旁路电容对低频影响", "结电容与增益带宽积", "多级放大电路频率响应"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "放大电路中的反馈",
+          "points": [
+            {
+              "id": "ee-analog-circuits-09",
+              "title": "反馈类型判断与负反馈作用",
+              "scope": "反馈的基本概念与类型判断（电流/电压、串联/并联、正/负反馈）；负反馈对增益、输入输出电阻、带宽与失真的影响。",
+              "keyPoints": ["反馈通路识别与极性判断", "电压/电流、串联/并联反馈类型", "负反馈对增益与稳定性的影响", "负反馈对 Ri、Ro 与带宽的影响", "深度负反馈估算基础"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-analog-circuits-04"],
+              "mappingNote": "旧多选横跨反馈类型与作用（A、B）、MOSFET 栅极输入电阻（C）与反相比例运放虚地（D）；主归本点（反馈类型与作用）。迁移时必须改写或拆分：C 移至 ee-analog-circuits-03，D 移至 ee-analog-circuits-11，或重编为仅考反馈类型与作用的多选、单选。"
+            },
+            {
+              "id": "ee-analog-circuits-10",
+              "title": "深度负反馈与稳定性基础",
+              "scope": "深度负反馈条件下闭环增益估算；反馈放大电路的自激振荡条件与稳定性判断基础。",
+              "keyPoints": ["深度负反馈与闭环增益估算", "反馈系数与环路增益", "负反馈放大电路自激条件", "相位裕度与稳定性判断", "反馈网络稳定性补偿概念"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "集成运算放大器的应用",
+          "points": [
+            {
+              "id": "ee-analog-circuits-11",
+              "title": "集成运放线性运算电路",
+              "scope": "理想运放线性应用（虚短、虚断）；比例、加减、积分、微分、对数/指数运算电路及跨阻电路。",
+              "keyPoints": ["理想运放与线性区条件", "反相、同相比例电路", "加减、差分运算电路", "积分、微分运算电路", "虚地、输入电阻与负载效应"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-analog-circuits-02"],
+              "mappingNote": "旧题以双端输入（反相+同相）运放电路求输出，考查虚短、虚断与叠加，主归本点；题干、选项、答案与解析可直接保留，迁移后可补充积分、微分、差分题以覆盖本点。旧 04 的 D 选项（反相比例虚地）亦属本点，见 ee-analog-circuits-09。"
+            },
+            {
+              "id": "ee-analog-circuits-12",
+              "title": "有源滤波与电压比较器",
+              "scope": "一阶、二阶有源滤波电路（低通、高通、带通）基础；单限与滞回比较器及电压传输特性。",
+              "keyPoints": ["有源低通、高通、带通滤波", "滤波电路截止频率与阶数", "单限比较器与阈值", "滞回比较器与正反馈", "比较器与运放线性应用区别"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "直流电源",
+          "points": [
+            {
+              "id": "ee-analog-circuits-13",
+              "title": "整流、滤波与稳压电路基础",
+              "scope": "单相半波、桥式整流，电容滤波与串联型线性稳压电路；纹波、整流二极管与稳压指标基础。",
+              "keyPoints": ["单相半波、桥式整流", "电容滤波与纹波", "串联型稳压电路", "三端稳压器概念与指标", "整流、滤波、稳压波形与计算"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee-digital-circuits",
+      "title": "数字电子技术",
+      "positioning": "讲授数制与编码、逻辑代数、门电路、组合逻辑、触发器、时序逻辑、脉冲电路、存储器与 ADC/DAC 等数字系统基础。培养数字电路分析、设计与仿真验证能力。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "数制与码制",
+          "points": [
+            {
+              "id": "ee-digital-circuits-01",
+              "title": "数制转换与二进制运算",
+              "scope": "十进制、二进制、十六进制、八进制互转，二进制加减与进位规则，位权与数制转换验证。",
+              "keyPoints": ["十进制、二进制、十六进制、八进制互转", "二进制加减运算与进位", "二进制小数转换", "位权与数值范围", "数制转换的验证方法"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写基础题。"
+            },
+            {
+              "id": "ee-digital-circuits-02",
+              "title": "补码、反码与常用编码",
+              "scope": "原码、反码、补码的定义与真值换算；补码加减、溢出判断及 8421 BCD 码、格雷码等常用编码。",
+              "keyPoints": ["原码、反码、补码定义", "补码表示范围与真值换算", "补码加减与溢出判断", "8421 BCD 码", "格雷码与可靠性编码"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-digital-circuits-01"],
+              "mappingNote": "旧题由 8 位补码 E6H 求十进制真值，直接对应本点（补码真值换算）；题干、选项、答案与解析可保留，迁移后可补原码/反码、BCD 与格雷码题。旧题难度为 single/standard，可作为本点基础题。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "逻辑代数基础",
+          "points": [
+            {
+              "id": "ee-digital-circuits-03",
+              "title": "逻辑代数公式、定理与逻辑函数表示",
+              "scope": "逻辑代数基本公式、定理、对偶与反演规则；逻辑函数的真值表、表达式与最小项/最大项表示。",
+              "keyPoints": ["逻辑与、或、非及复合运算", "交换、结合、分配、吸收与摩根定律", "对偶规则与反演规则", "真值表与逻辑表达式转换", "最小项与最大项表示"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-digital-circuits-04",
+              "title": "卡诺图与逻辑函数化简",
+              "scope": "卡诺图化简逻辑函数（含无关项）；与或、或与及与非/或非形式转换与竞争冒险初步。",
+              "keyPoints": ["卡诺图构造与填图", "合并最小项与化简规则", "含无关项化简", "与或、或与、与非形式转换", "逻辑化简结果验证"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 02 的最小项之和与卡诺图相关，见 ee-digital-circuits-07 的 mappingNote。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "门电路",
+          "points": [
+            {
+              "id": "ee-digital-circuits-05",
+              "title": "CMOS 与 TTL 门电路基础",
+              "scope": "CMOS、TTL 反相器、与非门、或非门与三态门基础；逻辑电平、噪声容限、功耗与负载能力。",
+              "keyPoints": ["MOS 管开关模型与 CMOS 反相器", "CMOS 与非、或非、三态门", "TTL 门电路结构基础", "逻辑电平与噪声容限", "功耗、扇出与传输延迟"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的 CMOS 反相器选项应归本点，见 ee-digital-circuits-09 的 mappingNote。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "组合逻辑电路",
+          "points": [
+            {
+              "id": "ee-digital-circuits-06",
+              "title": "组合逻辑分析与设计",
+              "scope": "组合逻辑电路的逐级分析、真值表/表达式提取；用小规模集成门或中规模器件设计组合逻辑。",
+              "keyPoints": ["组合逻辑电路分析步骤", "逻辑表达式与真值表", "组合逻辑门级设计", "多输出组合逻辑", "竞争冒险与消除"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 02 的 MUX 逻辑函数实现兼及组合设计，见 ee-digital-circuits-07 的 mappingNote。"
+            },
+            {
+              "id": "ee-digital-circuits-07",
+              "title": "编码器、译码器与数据选择器",
+              "scope": "优先编码器、二进制译码器、数据选择器与数据分配器的功能、表达式及扩展应用；用译码器/MUX 实现逻辑函数。",
+              "keyPoints": ["二进制译码器与使能端", "显示译码与段码基础", "优先编码器", "数据选择器与数据分配", "用 MUX、译码器实现逻辑函数"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-digital-circuits-02"],
+              "mappingNote": "旧题以 4 选 1 MUX 实现 F(A,B,C)=Σm(1,2,4,7)，主归本点（数据选择器应用），兼及最小项/卡诺图（ee-digital-circuits-04）与组合设计（ee-digital-circuits-06）；题干、选项、答案与解析可保留，迁移时可标注为 MUX 功能扩展题，后续补译码器应用与扩展题。"
+            },
+            {
+              "id": "ee-digital-circuits-08",
+              "title": "加法器、比较器与组合逻辑综合",
+              "scope": "半加器、全加器、四位加法器与数值比较器的功能；组合逻辑竞争冒险与多器件综合应用。",
+              "keyPoints": ["半加器与全加器", "串行进位与超前进位加法器", "数值比较器", "组合逻辑竞争冒险", "中规模组合器件综合"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "触发器",
+          "points": [
+            {
+              "id": "ee-digital-circuits-09",
+              "title": "触发器的类型、特性方程与时序特性",
+              "scope": "SR、JK、D、T 触发器的逻辑功能、特性方程与触发方式（电平/边沿）；时序波形分析。",
+              "keyPoints": ["SR 触发器与约束条件", "JK 触发器与特性方程", "D、T 触发器", "电平触发与边沿触发", "触发器波形与状态转换"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-digital-circuits-04"],
+              "mappingNote": "旧多选为跨点综合：A CMOS 反相器（应归 ee-digital-circuits-05）、B D 触发器特性方程（本点）、C 8 位 SAR ADC（应归 ee-digital-circuits-14）、D 555 多谐振荡（应归 ee-digital-circuits-12）；主归本点（触发器）。迁移时必须改写或拆分为各单点题，不能原样放入本点。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "时序逻辑电路",
+          "points": [
+            {
+              "id": "ee-digital-circuits-10",
+              "title": "同步时序逻辑分析与状态机设计",
+              "scope": "同步时序电路的状态方程、状态表与状态图分析；状态化简与状态机设计基础（含自启动思想）。",
+              "keyPoints": ["同步时序电路分析步骤", "状态方程与状态转换表", "状态图与状态化简", "状态机设计基础（二进制/独热码）", "自启动与无效状态检验"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 03 的状态循环与自启动分析与本点交叉，见 ee-digital-circuits-11 的 mappingNote。"
+            },
+            {
+              "id": "ee-digital-circuits-11",
+              "title": "寄存器与计数器",
+              "scope": "寄存器、移位寄存器与同步/异步计数器；任意进制计数器构成、自启动及输出频率、占空比分析。",
+              "keyPoints": ["数据寄存器与移位寄存器", "同步二进制计数器", "异步与任意进制计数器", "扭环形、环形计数器", "输出频率、占空比与自启动"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-digital-circuits-03"],
+              "mappingNote": "旧简答以 3 位 D 触发器构成扭环形（Johnson）计数器，求状态循环、模值、自启动、无效状态及 Q2 频率/占空比，主归本点（寄存器与计数器）；触发器特性（-09）与同步时序分析（-10）为前置。题干与评分可保留，迁移时在本点下注明为综合题。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "脉冲波形的产生和整形",
+          "points": [
+            {
+              "id": "ee-digital-circuits-12",
+              "title": "555 定时器与脉冲波形产生",
+              "scope": "555 定时器构成的多谐振荡器、单稳态触发器与施密特触发器；脉冲宽度、周期与占空比计算基础。",
+              "keyPoints": ["555 定时器结构与比较、放电原理", "多谐振荡器与占空比", "单稳态触发器与脉宽", "施密特触发器与波形整形", "定时参数与 R、C 选择"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的 555 多谐振荡选项应归本点，见 ee-digital-circuits-09 的 mappingNote。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "半导体存储器与可编程逻辑",
+          "points": [
+            {
+              "id": "ee-digital-circuits-13",
+              "title": "半导体存储器与可编程逻辑基础",
+              "scope": "ROM、RAM 分类与存储容量、地址线/数据线计算；PROM/PLA/PAL 与可编程逻辑基础概念。",
+              "keyPoints": ["ROM 类型与存储单元", "RAM（SRAM、DRAM）基础", "存储容量与地址线、数据线", "PROM、PLA、PAL 基本结构", "可编程逻辑与硬件描述语言概念"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "title": "数模与模数转换",
+          "points": [
+            {
+              "id": "ee-digital-circuits-14",
+              "title": "DAC 与 ADC 基础",
+              "scope": "DAC、ADC 的性能指标，权电阻/R-2R DAC，逐次逼近型与双积分型 ADC 的原理与码值计算。",
+              "keyPoints": ["DAC 分辨率、线性度与建立时间", "权电阻、R-2R DAC", "ADC 分辨率与量化误差", "逐次逼近型 ADC", "双积分型 ADC 与转换时间"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的 8 位 SAR ADC 选项应归本点，见 ee-digital-circuits-09 的 mappingNote。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee-communication",
+      "title": "通信原理",
+      "positioning": "系统讲授通信系统模型与性能指标、随机过程与信道、模拟与数字调制、基带传输、信源编码、差错控制编码和多址技术。面向电子信息类专业的通信系统分析与设计基础。",
+      "chapters": [
+        {
+          "no": 1,
+          "title": "通信系统概述",
+          "points": [
+            {
+              "id": "ee-communication-01",
+              "title": "通信系统模型、信息量与性能指标",
+              "scope": "通信系统组成与模型；信息量、熵基础，码元速率/比特率、频带利用率、误码率与信噪比等性能指标。",
+              "keyPoints": ["通信系统模型与分类", "信息量与平均信息量（熵）", "码元速率、比特率与带宽", "有效性指标（频带利用率）", "可靠性指标（误码率、误信率）"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "title": "随机过程与信道",
+          "points": [
+            {
+              "id": "ee-communication-02",
+              "title": "随机过程与白噪声基础",
+              "scope": "随机过程基本概念、平稳与各态历经性；高斯白噪声、窄带噪声与相关函数、功率谱基础。",
+              "keyPoints": ["随机过程与统计特性", "平稳过程与各态历经性", "高斯过程与白噪声", "窄带高斯噪声", "相关函数与功率谱密度"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-communication-03",
+              "title": "信道特性、无线信道与信道容量",
+              "scope": "信道的分类与模型、有线/无线信道传输特性（多径、衰落、路径损耗）；香农公式与信道容量。",
+              "keyPoints": ["信道分类与数学模型", "路径损耗、多径与衰落", "噪声与干扰对信道的影响", "香农公式与信道容量", "带宽、信噪比与容量关系"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-communication-02"],
+              "mappingNote": "旧题由香农公式反求最小 S/N，直接对应本点（信道容量）；题干、选项、答案与解析可保留，迁移后可补多径、衰落与信道模型题。"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "title": "模拟调制",
+          "points": [
+            {
+              "id": "ee-communication-04",
+              "title": "线性调制（AM、DSB、SSB）",
+              "scope": "AM、DSB、SSB、VSB 的调制解调原理、波形与频谱、带宽与功率分配；调制效率与抗噪声性能比较。",
+              "keyPoints": ["AM 调制与调制指数、功率分配", "DSB、SSB、VSB 的产生与带宽", "相干解调与包络检波", "线性调制的抗噪声性能", "频分复用与调制应用"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-communication-01"],
+              "mappingNote": "旧题考单频 AM 的调制指数与边带功率，直接对应本点；题干、选项、答案与解析可保留，迁移后可补 DSB/SSB 功率、带宽与解调题。旧 04 的 DSB 带宽、载波选项亦属本点，见 ee-communication-08 的 mappingNote。"
+            },
+            {
+              "id": "ee-communication-05",
+              "title": "角度调制（FM）与抗噪声性能",
+              "scope": "调频、调相基本概念，FM 信号带宽（卡森公式）、频偏与调制指数；FM 抗噪声性能与预加重、去加重基础。",
+              "keyPoints": ["瞬时频率与调频、调相", "FM 带宽与卡森公式", "调频指数与频偏", "FM 解调与门限效应", "FM 与 AM 抗噪声性能比较"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "title": "数字基带传输",
+          "points": [
+            {
+              "id": "ee-communication-06",
+              "title": "数字基带信号与码型",
+              "scope": "数字基带信号波形、功率谱与常用码型（单极性/双极性、AMI、HDB3、Manchester 等）；码型选择原则。",
+              "keyPoints": ["数字基带信号波形与功率谱", "单极性、双极性码", "AMI 与 HDB3 码", "Manchester、传号差分码", "码型选择原则与定时信息"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            },
+            {
+              "id": "ee-communication-07",
+              "title": "奈奎斯特第一准则与码间串扰",
+              "scope": "码间串扰与奈奎斯特第一准则；理想低通、升余弦滚降系统，带宽与频带利用率；眼图与均衡基础。",
+              "keyPoints": ["码间串扰与奈奎斯特第一准则", "理想低通传输与奈奎斯特带宽", "升余弦滚降与带宽", "频带利用率与码元速率", "眼图与均衡基础"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "title": "数字带通传输",
+          "points": [
+            {
+              "id": "ee-communication-08",
+              "title": "二进制数字调制（2ASK、2FSK、2PSK、2DPSK）",
+              "scope": "2ASK、2FSK、2PSK、2DPSK 的调制解调原理、带宽与误码率；相干与非相干解调性能比较。",
+              "keyPoints": ["2ASK 调制与解调", "2FSK 调制与解调", "2PSK、2DPSK 与相位模糊", "二进制数字调制的带宽", "误码率比较与 Eb/N0"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-communication-04"],
+              "mappingNote": "旧多选为跨点综合：A 2PSK 与 2FSK 误码比较（本点）、B DSB 带宽与载波（应归 ee-communication-04）、C 奈奎斯特抽样与 PCM（应归 ee-communication-10、-11）、D TDMA/FDMA/CDMA（应归 ee-communication-14）；主归本点（二进制数字调制误码比较）。迁移时必须改写或拆分为各单点题，不能原样放入本点。"
+            },
+            {
+              "id": "ee-communication-09",
+              "title": "多进制数字调制（QPSK、QAM）与误码性能",
+              "scope": "QPSK、OQPSK、QAM 的星座图、调制解调与带宽、误码性能；数字调制方式比较与选择。",
+              "keyPoints": ["QPSK 调制与星座图", "OQPSK、π/4-QPSK 基础", "QAM 调制与星座图", "多进制调制的带宽与频带利用率", "误码率与调制方式比较"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "title": "信源编码",
+          "points": [
+            {
+              "id": "ee-communication-10",
+              "title": "抽样定理与量化",
+              "scope": "低通、带通抽样定理；均匀与非均匀量化、量化信噪比与编码位数。",
+              "keyPoints": ["低通抽样定理与频谱延拓", "带通抽样基础", "均匀量化与量化误差", "量化信噪比与编码位数", "非均匀量化与压扩（A 律、μ 律）基础"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的抽样/PCM 选项与本点及 -11 交叉，见 ee-communication-08 的 mappingNote。"
+            },
+            {
+              "id": "ee-communication-11",
+              "title": "PCM 编码与传输速率",
+              "scope": "PCM 系统组成、编码规则与码元速率、带宽计算；增量调制（ΔM）与 DPCM 基础。",
+              "keyPoints": ["PCM 抽样—量化—编码流程", "PCM 码元速率与带宽", "A 律 13 折线编码基础", "增量调制（ΔM）", "DPCM 与压缩编码概念"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 03 第（1）问的 PCM 速率、最小带宽应归本点，见 ee-communication-12 的 mappingNote。"
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "title": "差错控制编码",
+          "points": [
+            {
+              "id": "ee-communication-12",
+              "title": "汉明码与线性分组码基础",
+              "scope": "差错控制方式、最小码距与检错/纠错能力；汉明码编码、伴随式译码及线性分组码基础。",
+              "keyPoints": ["差错控制方式与最小码距", "检错、纠错能力与码距关系", "奇偶校验与汉明码构造", "(7,4) 汉明码编码与伴随式", "线性分组码生成矩阵、校验矩阵基础"],
+              "sourceQuestionIds": ["qb-v1-ky-ee-communication-03"],
+              "mappingNote": "旧简答含 PCM 速率、最小带宽（第（1）问，应归 ee-communication-11）与 (7,4) 汉明码编码、伴随式译码（第（2）（3）问，本点）；主归本点（汉明码）。迁移时必须按问拆分：第（1）问移至 -11，或保留综合题并在本点下注明跨点与拆分评分。"
+            },
+            {
+              "id": "ee-communication-13",
+              "title": "循环码与 CRC 校验",
+              "scope": "循环码的生成多项式与编码、译码基础；CRC 校验原理、生成多项式与检错能力。",
+              "keyPoints": ["循环码多项式表示与生成多项式", "系统循环码编码", "CRC 生成多项式与校验", "CRC 检错能力与漏检", "循环码译码（伴随式）基础"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。"
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "title": "多路复用与多址",
+          "points": [
+            {
+              "id": "ee-communication-14",
+              "title": "频分、时分与码分多址",
+              "scope": "FDM、TDM 复用原理与帧结构基础；FDMA、TDMA、CDMA 的多址方式及容量、抗干扰特点比较。",
+              "keyPoints": ["频分复用 FDM 与保护频带", "时分复用 TDM 与帧结构", "FDMA、TDMA 多址特点", "CDMA 扩频与正交码", "多址方式容量与抗干扰比较"],
+              "sourceQuestionIds": [],
+              "mappingNote": "新考点，本轮无旧题；后续需新写。旧 04 的多址选项应归本点，见 ee-communication-08 的 mappingNote。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "课程范围取舍（待负责人确认）：电路分析按电子信息方向设 15 个考点并保留二端口网络，未单列三相电路、非正弦周期电流电路、线性动态电路复频域分析、非线性电路等章节；若院校大纲覆盖三相或复频域，可在核心课程 15–25 个考点的上限内增补。信号与系统未单列离散时间傅里叶变换/DFT 与最佳接收，如目标院校要求可增补。",
+    "课程边界：拉普拉斯变换、Z 变换与 s/z 域系统分析主要放在信号与系统；电路分析只保留电阻性理想运放网络，运放线性运算、反馈与频率响应归模拟电子技术；数字电子技术含 555 定时器与 ADC/DAC，模拟电子技术含功率放大与直流电源。模拟电子技术未单列正弦波振荡/波形发生，通信原理未单列同步原理/最佳接收；如院校大纲要求可作增量考点。",
+    "旧题跨点、需改写清单：uni-physics-circuit-analysis-03（主归 ee-circuit-analysis-02，串并联部分与 -03 交叉）；ky-ee-signals-systems-03（主归 ee-signals-systems-12，Z 变换/ROC 与 -11 交叉）；ky-ee-signals-systems-04（主归 ee-signals-systems-10，B/C/D 分属 -12/-08/-13）；ky-ee-analog-circuits-04（主归 ee-analog-circuits-09，C/D 分属 -03/-11）；ky-ee-digital-circuits-04（主归 ee-digital-circuits-09，A/C/D 分属 -05/-14/-12）；ky-ee-communication-03（主归 ee-communication-12，PCM 部分归 -11）；ky-ee-communication-04（主归 ee-communication-08，B/C/D 分属 -04/-10、-11/-14）。其余旧题与目标考点基本直接对应，可保留题干与答案。",
+    "本组 5 个旧点、19 道旧题已全部映射且各仅一次；其余新考点暂为空，待下一阶段按每点约 4 题补写。旧题中 3 道 v1 电路题为基础/标准难度，5 道旧 ky-ee 题为考研基础至综合难度，迁移时需按新课程难度定位统一复核。",
+    "课程命名按 assignments.json：数字电子技术（旧工作区名“数字电路与数字系统”）、通信原理（旧“通信原理与综合应用”）；旧 ky-ee 四门与 uni-physics 电路分析 5 个旧点的 19 道旧题已全部保留，无题外溢或遗漏。"
+  ]
+}
