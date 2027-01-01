@@ -1,7 +1,8 @@
 # 出题设置与 FSRS-6 复习提醒（Android）
 
-> 状态：2027-01-01 · 本文档对应 **`1.9.5-preview`（候选版，尚未发布；待用户确认后发布）**。当前已上架官网与 GitHub 预发布的预览版仍为 `1.9.4-preview`。本候选版新增 **「复习测试模式」**（本机测试加速工具，见 §9；验证见 §8.5）；出题设置、FSRS-6 复习、复习 tab/日历/通知、`.ics` 与跨端同步沿用既有实现，历史验证记录（§8.1–§8.4，v1.2.0 时期）保留。
+> 状态：2027-01-01 · 本文档对应 **`1.9.5-preview`（已发布预发布，2027-01-01）**。GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`）与官网均已上架；`releases/latest` 仍为稳定版 `v1.3.0`。本版新增 **「复习测试模式」**（本机测试加速工具，见 §9；验证见 §8.5）；出题设置、FSRS-6 复习、复习 tab/日历/通知、`.ics` 与跨端同步沿用既有实现，历史验证记录（§8.1–§8.4，v1.2.0 时期）保留。
 > 对应仓库：`F:\Study\learnharness-android`。桌面端说明见桌面仓库 `docs/review-and-quiz.md`；两端共享契约与实现期验收记录见工作区 `F:\Study\qingxue-work\review-feature\`（`SPEC.md`、`QA-PLAN.md`、`evidence/`，不在本仓库）。共享测试向量随仓库提供：`app/src/test/resources/review-fsrs-vectors.json`（与桌面 `tests/fixtures/review-fsrs-vectors.json` 同一份）。
+> 发布记录（2027-01-01）：用户确认发布；Android 仓库 `main` 已推送至 `f223beb64509a5430512b2f8a5439680e8087611`；GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`，target `f223beb…`，`draft=false` / `prerelease=true` / `make_latest=false`，`published_at=2027-01-01T08:34:44Z`），最终 APK 89,707,221 字节 / SHA-256 `b3db629d…b12b8`；官网已上架（页面远端提交 `b0b1253adce4ea43c11f02e01016d72abb34e40e`，线上浏览器复验 31/31 通过）；`releases/latest` 仍为稳定版 `v1.3.0`（id `502240711`）。
 
 ## 1. 功能概览
 
@@ -11,7 +12,7 @@
 - **日历 + 时钟 + 提醒**：底部「复习」tab，含实时时钟、月历、今日/逾期任务、稍后/暂停、提醒设置；每日一个本地提醒时刻（默认 20:00）发到期摘要；支持 Android 本地通知、后台/进程被杀后提醒；`.ics` 导出分享。
 - **跨端同步**：出题默认、复习默认、单点覆盖、复习条目/状态/历史随账号同步（`shared.review_item`、`shared.review_settings`，记录级 LWW）；与桌面版互通；无需 Supabase SQL 迁移。现有 Flashcards 插件保持独立，不并入该队列。
 - **题型差异**：Android 复习会话使用 `lh-question` 题卡（单选/多选/简答）；桌面复习为开放题（problem）。两端的题量/难度配置、自评与 FSRS 规则一致。
-- **复习测试模式（1.9.5-preview 候选新增）**：设置主页「出题与复习」下的本机开关（默认关）。打开后复习页顶部出现「测试：全部立即到期」，任务卡与「全部知识点」菜单在确实会改变到期日时出现「立即到期（测试）」。只把到期日改为今天并清除 snooze，不改变稳定度/难度/复习历史；之后评分仍按真实 FSRS 排期。开关仅本机 `qingxue_review_test`、不参与账号同步/备份，清空本机数据/切换账号复位。**仅用于测试加速，不属于正式学习功能**；详见 §9。
+- **复习测试模式（1.9.5-preview 新增）**：设置主页「出题与复习」下的本机开关（默认关）。打开后复习页顶部出现「测试：全部立即到期」，任务卡与「全部知识点」菜单在确实会改变到期日时出现「立即到期（测试）」。只把到期日改为今天并清除 snooze，不改变稳定度/难度/复习历史；之后评分仍按真实 FSRS 排期。开关仅本机 `qingxue_review_test`、不参与账号同步/备份，清空本机数据/切换账号复位。**仅用于测试加速，不属于正式学习功能**；详见 §9。
 
 ## 2. 出题设置
 
@@ -113,7 +114,7 @@
 
 - `filesDir/learnharness-data/review/state.json`：`items`、`settings`、`settingsSavedAt`、`suppressedIds`、`sessions`、`reconcileInitialized`、`version`；原子写（临时文件 + fsync + rename），旧版保留 `.bak`；主文件损坏回退 `.bak` 并恢复主文件；主/备均不可读时进入「损坏恢复」：空状态 + `state.recovery` 边车标记，不把空状态当成本地全部删除；有账号时同步层先忘掉旧 review 快照（只忘 `shared.review_item`/`shared.review_settings`，不推 tombstone）并从云端拉取回填，元数据落盘后才消费标记；恢复前 reconcile 不自动新建条目（避免以更新的 `updatedAt` 覆盖远端 FSRS/历史）。纯本地模式（无账号）直接消费标记并重新按新卡排期补建。文件不含 API Key。
 - 提醒本地标记 `SharedPreferences: review_reminder_local`：`daily_sent_day`（YYYY-MM-DD）、`scheduled_snooze_ids`；仅本机、不参与同步/备份。`ReviewStore` 通过 `ReviewStore.shared` 在 ViewModel、同步引擎与通知 Receiver 间共享同一实例；通知 Receiver 直接读盘，不依赖 UI 存活。
-- 复习测试模式开关 `SharedPreferences: qingxue_review_test`（`MODE_PRIVATE`，键 `enabled`，默认 `false`；1.9.5 候选新增）：仅本机，不进入 `review/state.json`、`qingxue_settings`、`review_reminder_local`、账号同步或 API Key 保险库，重启保留。清空本机数据 / 切换账号时复位为关（`MainViewModel.clearAllData` / `clearLocalStateForAccountSwitch`）；退出登录不重置该本机开关。打开/关闭开关本身只影响测试入口的显示与可用性，不改变任何复习数据；执行「立即到期」后的条目变更才写入 `state.json`（见 §9.3）。
+- 复习测试模式开关 `SharedPreferences: qingxue_review_test`（`MODE_PRIVATE`，键 `enabled`，默认 `false`；1.9.5 新增）：仅本机，不进入 `review/state.json`、`qingxue_settings`、`review_reminder_local`、账号同步或 API Key 保险库，重启保留。清空本机数据 / 切换账号时复位为关（`MainViewModel.clearAllData` / `clearLocalStateForAccountSwitch`）；退出登录不重置该本机开关。打开/关闭开关本身只影响测试入口的显示与可用性，不改变任何复习数据；执行「立即到期」后的条目变更才写入 `state.json`（见 §9.3）。
 - 删除会话会级联删除其知识要点；复习条目的来源缺失对账会同步移除/抑制（仅 Android 来源）；桌面来源条目不受 Android 来源对账影响，但会被远端 tombstone 或手动移除删除。
 - 清空本地数据/切换账号会清除复习状态、抑制列表、会话映射、`state.recovery` 并重排本地提醒（不删云端）；首次登录合并提示包含复习条目/已保存的复习设置；新设备登录会拉取云端复习队列。退出登录保留本机复习数据与绑定。
 
@@ -126,7 +127,7 @@
 - 采用远端 review 数据后 `reviewChanged` 回调触发：刷新 `review` StateFlow、reconcile（Android 来源）并重排提醒；本地 review 变更（保存设置/覆盖、增删、暂停、稍后、评分、来源对账、提醒清空 snooze）触发提醒重排与账号同步去抖（约 1.5 秒）；登录后、手动、生成完成等既有触发不变。同步摘要中的上传/采用/删除计数包含 review 记录；首次登录合并提示/本地摘要包含复习条目（如「N 个复习知识点」）与已保存的复习设置；换号/清空清理复习数据，避免串号。
 - 错误展示沿用现有：网络/401/5xx 重试或过期处理；review 记录无法应用时在同步摘要 warnings 中给出（不含记录内容/ID）。
 - 不实时推送；多设备并发编辑同一知识点为**记录级 LWW**（后同步者胜出）；历史随条目同步；两端同时离线修改同一记录未做真实并发验收（见 §7）。跨端删除记录（tombstone）与 canonical 的「只读保留」边界不同：canonical 桌面来源永不因本地缺失被 Android tombstone；review 条目两端均可删，Android 手动移除桌面来源条目会推 tombstone。
-- **复习测试模式开关不参与同步**（仅本机 `qingxue_review_test`；1.9.5 候选新增）。但执行「立即到期」会修改本机条目的 `fsrs.due`/`dueDay`/`snoozeUntil`/`updatedAt`，这些属于既有 `shared.review_item` 记录，会经既有同步去抖上传并可能改变另一端的到期日——这是既有条目同步语义，不新增同步集合；未登录/离线时只影响本机。详见 §9.3。
+- **复习测试模式开关不参与同步**（仅本机 `qingxue_review_test`；1.9.5 新增）。但执行「立即到期」会修改本机条目的 `fsrs.due`/`dueDay`/`snoozeUntil`/`updatedAt`，这些属于既有 `shared.review_item` 记录，会经既有同步去抖上传并可能改变另一端的到期日——这是既有条目同步语义，不新增同步集合；未登录/离线时只影响本机。详见 §9.3。
 
 ## 6. 关键代码位置
 
@@ -140,7 +141,7 @@
 | 同步 | `account/{SyncEngine,SyncWireModels,AccountManager,AccountModels}.kt`, `AppContainer.kt`；`SyncEngineReviewTest`, `AccountManagerReviewTest`, `SupabaseHttpTest`（扩展） |
 | ViewModel/导航 | `ui/MainViewModel.kt`, `ui/LearnHarnessApp.kt`, `MainActivity.kt`；`MainViewModelReviewTest`, `ReviewNavigationTest` |
 | UI | `ui/screens/{ReviewScreen,HomeScreen,ChatScreen,SettingsScreen}.kt`, `ui/components/{Review*,QuizOverridesSection}.kt`；`ReviewScreenTest`, `ChatReviewBarTest`, `HomeReviewOverridesTest`, `SettingsReviewSectionTest`, `ReviewSupportTest` |
-| 复习测试模式（1.9.5 候选新增） | `data/store/ReviewTestModeStore.kt`、`review/ReviewStore.kt`（`forceDue`/`forceAllDue`/`forceDueItem`）、`ui/MainViewModel.kt`（`reviewTestMode`、`setReviewTestMode`、`forceAllReviewsDue`、`forceReviewDue`）、`ui/screens/{SettingsScreen,ReviewScreen}.kt`、`ui/LearnHarnessApp.kt`、`AppContainer.kt`；`ReviewTestModeStoreTest`, `ReviewStoreForceDueTest`, `ReviewTestModeViewModelTest`, `ReviewTestModeScreenTest`, `SettingsReviewTestModeTest` |
+| 复习测试模式（1.9.5 新增） | `data/store/ReviewTestModeStore.kt`、`review/ReviewStore.kt`（`forceDue`/`forceAllDue`/`forceDueItem`）、`ui/MainViewModel.kt`（`reviewTestMode`、`setReviewTestMode`、`forceAllReviewsDue`、`forceReviewDue`）、`ui/screens/{SettingsScreen,ReviewScreen}.kt`、`ui/LearnHarnessApp.kt`、`AppContainer.kt`；`ReviewTestModeStoreTest`, `ReviewStoreForceDueTest`, `ReviewTestModeViewModelTest`, `ReviewTestModeScreenTest`, `SettingsReviewTestModeTest` |
 | 许可 | `app/src/main/assets/licenses/FSRS-LICENSE.txt`, `docs/THIRD_PARTY_LICENSES.md` |
 
 > 注：测试文件名以 `app/src/test/java/com/mychen/learnharness/` 下实际文件为准；本节列的是本次新增/扩展的主要文件。
@@ -154,8 +155,8 @@
 - **来源边界**：首次存量分散/每日上限受当前设置影响；已同步条目不在本机重复入队。来源删除与手动移除都会抑制自动重建；手动重新加入会重置本次 FSRS 并按新任务排期。Android 无桌面来源的「重新加入」入口。跨时区时 `dueDay` 以排期设备生成的本机日历日为准，另一端可能显示不同日期。
 - **`.ics` 边界**：仅快照（未暂停条目），不做系统日历双向同步；数据变化后需重新导出；已验证生成/分享与缓存文件内容，未验证第三方日历 App 实际导入效果；`VALARM` 提醒时间按导出时的设置写入。
 - **题型/旧数据**：Android 复习用 `lh-question` 题卡，桌面复习为开放题（problem）；新/旧 Flashcards 插件保持独立；旧会话没有 `study` 时按旧提示行为。
-- **复习测试模式（1.9.5-preview 候选）**：仅为本机测试加速工具，不属于正式学习功能；会改动到期日（`fsrs.due`/`dueDay`）并清除 snooze，使知识点提前进入「今日待复习/逾期」与提醒（这是设计目的）；不改变稳定度/难度/FSRS 记忆字段/复习历史/掌握度，之后评分仍按真实 FSRS 重新排期。开关仅本机、不参与同步/备份，清空数据/换号复位；但执行「立即到期」后的条目变更会随既有 `shared.review_item` 同步到另一端并触发提醒重排。验收仅在 Android 16 模拟器 `lh_fresh`（最终签名 APK，非实体真机）完成「测试：全部立即到期」与结果文案；逐条菜单「立即到期（测试）」由单测覆盖、未在模拟器逐项点击。`forceAllDue` 返回 0 时无法区分「没有需要修改的条目」与「唯一一次写入失败」（`forceDue` 写失败返回 `false`）；`forceDue` 对已到期且无 snooze 的条目返回 `true` 但不变更数据（幂等、不 bump `updatedAt`）。该测试开关为 1.9.5 Android 端新增；桌面端不在本次范围。
-- **发布签名**：仓库 `assembleRelease` 默认 debug 签名（仅本地验证）；正式 1.2.0 APK 由发布负责人用既有发布密钥重签并校验；APK 大小/SHA-256/下载 URL 由发布负责人回填（本文档不记录构建产物数值）。
+- **复习测试模式（1.9.5-preview）**：仅为本机测试加速工具，不属于正式学习功能；会改动到期日（`fsrs.due`/`dueDay`）并清除 snooze，使知识点提前进入「今日待复习/逾期」与提醒（这是设计目的）；不改变稳定度/难度/FSRS 记忆字段/复习历史/掌握度，之后评分仍按真实 FSRS 重新排期。开关仅本机、不参与同步/备份，清空数据/换号复位；但执行「立即到期」后的条目变更会随既有 `shared.review_item` 同步到另一端并触发提醒重排。验收仅在 Android 16 模拟器 `lh_fresh`（最终签名 APK，非实体真机）完成「测试：全部立即到期」与结果文案；逐条菜单「立即到期（测试）」由单测覆盖、未在模拟器逐项点击。`forceAllDue` 返回 0 时无法区分「没有需要修改的条目」与「唯一一次写入失败」（`forceDue` 写失败返回 `false`）；`forceDue` 对已到期且无 snooze 的条目返回 `true` 但不变更数据（幂等、不 bump `updatedAt`）。该测试开关为 1.9.5 Android 端新增；桌面端不在本次范围。
+- **发布签名**：仓库 `assembleRelease` 默认 debug 签名（仅本地验证）；正式 1.2.0 APK 由发布负责人用既有发布密钥重签并校验；APK 大小/SHA-256/下载 URL 由发布负责人回填（1.2.0 历史口径；1.9.5-preview 的最终 APK 见 §8.5 与发布记录）。
 
 ## 8. 验证与修复记录
 
@@ -187,7 +188,7 @@
 - 正式 1.2.0 APK（versionName 1.2.0 / versionCode 3）需由发布负责人用既有发布密钥重签并校验（v2+v3），在 Android 16 模拟器上以 v1.1.0 数据覆盖安装验证升级；APK 大小、SHA-256、Release 资产与下载 URL 由发布负责人回填 README「安装」节与「发布清单」。
 - 本轮 debug APK 已构建成功；未在实体真机验证；未使用真实模型验证题量/难度遵循度；稍后 10 分钟已真实到点，稍后 1 小时未单独等待到点；开机/时间/时区/应用更新重排仅自动化覆盖；真实跨端并发 LWW 未验证（详见 §7）。
 
-### 8.5 1.9.5-preview 候选：复习测试模式（2027-01-01）
+### 8.5 1.9.5-preview 已发布：复习测试模式（2027-01-01）
 
 - **自动化（最终代码）**：Android `:app:testDebugUnitTest` 全量 **105 suites / 1094 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 `ReviewFileProviderTest`、`ReviewIcsShareTest`，Windows 宿主 Robolectric FileProvider 已知限制）。相对上轮：**+1 套件 / +8 条**；相对 1.9.4 基线 82 suites / 846 tests：**+23 suites / +248 tests**（拆分：新增 23 个测试套件 186 条 + 既有套件净增 62 条 = +248）。完整日志 `F:\Study\qingxue-work\1.9.5\fulltest-7.log`（仓库外）。本轮新增/更新为自学记录归类相关（`SeedNoteClassifierTest` 5、`SeedMapBuilderTest` 18（+2）、`KnowledgeMapSeedTest` 16（+1））；复习测试模式相关测试未变。本功能相关测试：
   - `ReviewStoreForceDueTest`：未来到期条目 → 今天到期、清 snooze、bump `updatedAt`，FSRS 记忆字段（稳定度/难度/state/reps/lapses/last_review）与历史不变；不存在/暂停项拒绝且不改状态/文件；已到期无 snooze 为幂等 no-op（不改到期日与 `updatedAt`）；已到期带 snooze 归一到今天并清 snooze；`forceAllDue` 只改需修改的未暂停项、单次提交、幂等；**强制到期后评分仍走真实 FSRS 并记录历史**。
@@ -198,9 +199,9 @@
 - **模拟器验收（Android 16 模拟器 `lh_fresh`，候选周期内签名构建；非实体真机；该功能代码在最终签名 APK `b3db629d…`（89,707,221 字节）未再改动，最终全量测试 105 suites / 1094 tests 在最终代码上通过）**：设置主页「复习测试模式」开启（截图 `docs/screenshots/58-review-test-mode.png`）→ 复习页顶部出现「测试：全部立即到期」；点击后显示「已将 3 条设为今天到期」；**今日待复习 1→4**，原定 1/2、1/10、1/12 到期的标记移到今天（截图 `docs/screenshots/59-review-force-all.png`；58/59 均为候选周期内构建、非最终 APK；原图在仓库外 `F:\Study\qingxue-work\1.9.5\shots\195-*.png`）。验收后已恢复干净备份，当前测试模式关闭。
 - **未在模拟器完成**：逐条菜单「立即到期（测试）」（由 `ReviewTestModeScreenTest` 等单测覆盖）；未做实体真机验证。
 
-## 9. 复习测试模式（1.9.5-preview 候选新增）
+## 9. 复习测试模式（1.9.5-preview 新增）
 
-> 状态：**1.9.5-preview 候选，尚未发布；待用户确认后发布**。当前已上架官网与 GitHub 预发布的预览版仍为 `1.9.4-preview`。复习测试模式是**本机测试加速工具**，不属于正式学习功能；正式复习的 FSRS-6 规则、题量/难度、提醒、`.ics` 与跨端同步语义不变。
+> 状态：**1.9.5-preview 已发布预发布（2027-01-01）**。GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`）与官网均已上架；`releases/latest` 仍为稳定版 `v1.3.0`。复习测试模式是**本机测试加速工具**，不属于正式学习功能；正式复习的 FSRS-6 规则、题量/难度、提醒、`.ics` 与跨端同步语义不变。
 
 ### 9.1 入口与行为
 

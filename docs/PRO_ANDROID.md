@@ -1,19 +1,20 @@
 # 理阶 Pro（Android）— 发布者托管的 DeepSeek 高级模型
 
-> 状态：2027-01-01 · **`1.9.5-preview`（候选版，尚未发布；待用户确认后发布）**。当前已上架官网与 GitHub 预发布的预览版仍为 `1.9.4-preview`。本候选版新增 **Pro 语音识别（发布者代理）**，复用现有 Pro 账号、凭证、额度与请求计数（见 §8；验证见 §6.1–§6.2）。
-> 历史：1.5.0-preview 落地 Pro 客户端与真实联调；1.6.0-preview 做 UI/交互重构（对话优先入口、隐藏菜单、题卡居中）；1.7.0-preview 把设置里的 Pro 改名为「高级教师」，Pro 状态/额度/兑换码/切回与自定义模型统一收进「设置 → 高级设置」；1.8.0-preview 新增发现首页、知识云图/框图与三主入口，未改 Pro 客户端/后端/额度/协议；1.9.0-preview 新增「AI 根据知识云图生成发现卡」，**未改 Pro 客户端/后端/额度/协议**，用同一 Pro 聊天补全调用生成 3 批 AI 卡（另 2 次失败重试、5 次直接诊断探针；用量更新见 §6.2 第 10 项）。Pro 后端、额度与协议未改；1.7.0 的实测补充见 §6.2 第 8 项。1.9.5-preview（候选）新增 Pro 语音（§8）；Pro 聊天补全、额度口径与协议沿用现有实现，后端的 ASR 实测见 §6.1 与桌面仓库 `docs/pro-tier.md`。
+> 状态：2027-01-01 · **`1.9.5-preview`（已发布预发布，2027-01-01）**。当前 GitHub 预发布为 `v1.9.5-preview`，官网已上架 Android `1.9.5-preview`；`releases/latest` 仍为稳定版 `v1.3.0`。本版新增 **Pro 语音识别（发布者代理）**，复用现有 Pro 账号、凭证、额度与请求计数（见 §8；验证见 §6.1–§6.2）。
+> 历史：1.5.0-preview 落地 Pro 客户端与真实联调；1.6.0-preview 做 UI/交互重构（对话优先入口、隐藏菜单、题卡居中）；1.7.0-preview 把设置里的 Pro 改名为「高级教师」，Pro 状态/额度/兑换码/切回与自定义模型统一收进「设置 → 高级设置」；1.8.0-preview 新增发现首页、知识云图/框图与三主入口，未改 Pro 客户端/后端/额度/协议；1.9.0-preview 新增「AI 根据知识云图生成发现卡」，**未改 Pro 客户端/后端/额度/协议**，用同一 Pro 聊天补全调用生成 3 批 AI 卡（另 2 次失败重试、5 次直接诊断探针；用量更新见 §6.2 第 10 项）。Pro 后端、额度与协议未改；1.7.0 的实测补充见 §6.2 第 8 项。1.9.5-preview 新增 Pro 语音（§8）；Pro 聊天补全、额度口径与协议沿用现有实现，后端的 ASR 实测见 §6.1 与桌面仓库 `docs/pro-tier.md`。
 > 支付尚未接入；当前以**兑换码内测**开通，按账号绑定、按 30 天滚动周期限额。
 > 服务端实现、部署、额度与实测见桌面仓库 [`docs/pro-tier.md`](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md) 与 [`supabase/`](https://github.com/M-Y-chen/learnharness/tree/main/supabase)；1.9.5 的 Pro ASR SQL 见 [`supabase/pro-asr-quota.sql`](https://github.com/M-Y-chen/learnharness/blob/main/supabase/pro-asr-quota.sql)。
+> 发布记录（2027-01-01）：用户确认发布；Android 仓库 `main` 已推送至 `f223beb64509a5430512b2f8a5439680e8087611`；GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`，target `f223beb…`，`draft=false` / `prerelease=true` / `make_latest=false`，`published_at=2027-01-01T08:34:44Z`），APK 资产 `Lijie-1.9.5-preview.apk`（89,707,221 字节，SHA-256 `b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`）；官网已上架（页面远端提交 `b0b1253adce4ea43c11f02e01016d72abb34e40e`，线上浏览器复验 31/31 通过）；`releases/latest` 仍为稳定版 `v1.3.0`（id `502240711`）；桌面仓库 Pro ASR 后端远端 `main` 为 `d49548e7b1e7075b7b6c122285bab2d0c3061b89`（后端独立验证 79/79）。同批附加资产另含题库归档 ZIP 与 SHA256SUMS（App 不读取题库，内容仍为种子 v3；详见 README）。
 
 ## 1. 与免费体验 / 自带 Key 的关系
 
-> 1.9.5-preview（候选）新增 **理阶 Pro 语音（ASR，发布者代理）**：Pro 用户在「设置 → 语音输入」开启总开关且存在可用来源时，可按来源优先级使用发布者代理的语音识别（§8）。它不是新的模型档位，不改变当前模型服务设置、聊天配置或既有的免费体验 / BYOK / 本机知识数据。
+> 1.9.5-preview 新增 **理阶 Pro 语音（ASR，发布者代理）**：Pro 用户在「设置 → 语音输入」开启总开关且存在可用来源时，可按来源优先级使用发布者代理的语音识别（§8）。它不是新的模型档位，不改变当前模型服务设置、聊天配置或既有的免费体验 / BYOK / 本机知识数据。
 
 | 档位 | 模型 | 谁付 API 成本 | 客户端配置 | 说明 |
 | --- | --- | --- | --- | --- |
 | 免费体验 | 智谱 GLM-4.5-Flash（经发布者 `free-llm` 代理，每日限额） | 发布者 | 新安装自动配置（CUSTOM + 代理 Base URL + 空 API Key） | 1.3.0 起保留，未改动 |
 | 理阶 Pro | DeepSeek `deepseek-v4-pro`（经发布者 `pro-llm` 代理，按账号额度） | 发布者（内测由发布者承担） | 账号兑换/开通后切换到 Pro 设置；Pro 凭证保存在独立 ProStore | 1.5.0-preview 新增；需登录账号 |
-| 理阶 Pro 语音（ASR） | DeepSeek 语音识别 `/v1/tools/asr`（经发布者 `pro-llm` 代理，按账号语音次数） | 发布者（内测由发布者承担） | 无需客户端 Key：Pro 有效且本机有 Pro 凭证即计入来源；需在「设置 → 语音输入」开启总开关 | 1.9.5-preview 候选新增；300 次/30 天并计入 Pro 请求额度；优先级见 §8 |
+| 理阶 Pro 语音（ASR） | DeepSeek 语音识别 `/v1/tools/asr`（经发布者 `pro-llm` 代理，按账号语音次数） | 发布者（内测由发布者承担） | 无需客户端 Key：Pro 有效且本机有 Pro 凭证即计入来源；需在「设置 → 语音输入」开启总开关 | 1.9.5-preview 新增；300 次/30 天并计入 Pro 请求额度；优先级见 §8 |
 | 自带 Key（BYOK） | 用户自选的 OpenAI 兼容服务 | 用户 | 服务商预设 + Base URL + API Key | 始终免费保留；与 Pro 互不覆盖：启用 Pro 前会保存 BYOK 设置作为回退 |
 
 Pro 的启用只改变当前模型服务设置，不会删除或改写用户的 BYOK Key、免费体验配置或账号数据；切回原设置时恢复 ProStore 中保存的回退快照。
@@ -35,9 +36,9 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
 7. 退出登录/会话失效：清除本机 Pro 凭证、回退原设置（若当前指向 Pro）；Pro 权益仍绑定账号，重新登录后可再获取。
 8. 「清空本地数据」/切换账号：清除 Pro 凭证、回退快照与 Pro 状态（不删除云端权益/用量）。
 9. 1.7.0-preview 主设置点「初级教师」→ `useFree()`：明确切到免费体验（不恢复旧自定义设置），保留 Pro 权益/凭证/回退快照与独立语音 Key；点「高级教师」且已开通 → `usePro()`；未开通/未登录 → 打开高级设置。主设置不展示 tokens/Base URL/Key。
-10. 语音输入（1.9.5-preview 候选新增）：设置主页「语音输入」总开关默认跟随是否「高级教师」——选高级教师（Pro）自动开启；切到初级教师或自定义老师自动关闭。手动切换后写入本机 `qingxue_voice`，之后以用户选择为准；清空本机数据 / 切换账号会复位。关闭时输入栏完全隐藏麦克风（仍可用系统输入法语音）；开启但无来源时仍隐藏麦克风，设置页提示需要配置来源。
-11. Pro 语音（1.9.5-preview 候选新增）：语音输入总开关开启、Pro 生效、本机有 Pro 凭证且未配置优先的自备 Key 时，设置页显示「当前使用：理阶 Pro 语音（经发布者代理转写，单次最长 60 秒，计入 Pro 请求额度）。」，聊天输入栏出现「语音输入（理阶 Pro 语音）」麦克风。录音最长 60 秒（到上限自动停止并开始识别），停止后经发布者 `pro-llm` 代理转写；识别文本只追加到输入框草稿、不自动发送；客户端总超时 60 秒、不自动重试；失败显示中文提示。服务端校验、限额与计数见 §8 与 §5.1。
-12. 来源优先级（1.9.5-preview 候选新增）：总开关开启时按 自备 DeepSeek 语音识别 Key（直连，30 秒超时、录音上限 120 秒）→ 理阶 Pro 语音（60 秒）→ 本地 SenseVoiceSmall（离线，录音上限 120 秒）→ 无 选择。不提供「云端/本地」偏好开关；有自备 Key 时始终优先自备 Key（Pro 用户也可在高级设置填写自己的 Key，启用 Pro / 切回 / 切初级教师均保留）。
+10. 语音输入（1.9.5-preview 新增）：设置主页「语音输入」总开关默认跟随是否「高级教师」——选高级教师（Pro）自动开启；切到初级教师或自定义老师自动关闭。手动切换后写入本机 `qingxue_voice`，之后以用户选择为准；清空本机数据 / 切换账号会复位。关闭时输入栏完全隐藏麦克风（仍可用系统输入法语音）；开启但无来源时仍隐藏麦克风，设置页提示需要配置来源。
+11. Pro 语音（1.9.5-preview 新增）：语音输入总开关开启、Pro 生效、本机有 Pro 凭证且未配置优先的自备 Key 时，设置页显示「当前使用：理阶 Pro 语音（经发布者代理转写，单次最长 60 秒，计入 Pro 请求额度）。」，聊天输入栏出现「语音输入（理阶 Pro 语音）」麦克风。录音最长 60 秒（到上限自动停止并开始识别），停止后经发布者 `pro-llm` 代理转写；识别文本只追加到输入框草稿、不自动发送；客户端总超时 60 秒、不自动重试；失败显示中文提示。服务端校验、限额与计数见 §8 与 §5.1。
+12. 来源优先级（1.9.5-preview 新增）：总开关开启时按 自备 DeepSeek 语音识别 Key（直连，30 秒超时、录音上限 120 秒）→ 理阶 Pro 语音（60 秒）→ 本地 SenseVoiceSmall（离线，录音上限 120 秒）→ 无 选择。不提供「云端/本地」偏好开关；有自备 Key 时始终优先自备 Key（Pro 用户也可在高级设置填写自己的 Key，启用 Pro / 切回 / 切初级教师均保留）。
 
 > Pro 模型启用只影响模型服务设置，不影响本地会话、知识要点、复习队列与免费体验配置；Pro 语音是否可用另取决于 Pro 状态与本机 Pro 凭证（§8），其本身不改变模型服务设置。语音来源由「设置 → 语音输入」与来源优先级控制。
 
@@ -76,7 +77,7 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
 - **Pro 代理鉴权**：`pro-llm` 使用 Pro 凭证的 SHA-256 查表，不依赖可伪造的安装 ID；Pro 代理不持有/不记录用户密码、Supabase access token 或明文 Pro 凭证。
 - **上游 Key**：DeepSeek Key 只在 Supabase Secrets（`PRO_LLM_API_KEY`）；客户端与 APK 不包含。
 - **数据流**：Pro 请求经发布者托管的 `pro-llm` 转发给 DeepSeek，上游会收到完整对话上下文/系统提示/题卡/要点参考；代理记录每次请求的 token 用量（输入、缓存命中、输出、推理 token）用于额度统计与计费核对，**不保存对话正文**。不要发送敏感信息。
-- **Pro 语音边界（1.9.5-preview 候选新增）**：`ProAsrClient` 只使用当前构建 Supabase 配置的 `ProTier.asrUrl`（未配置时本地失败、不发请求），请求仅带 `Authorization: Bearer <Pro 凭证>` 与 multipart `file`；不携带自备 Key、`settings.apiKey` 或 Supabase 用户 access token，也不会把录音发到 DeepSeek 直连地址。**Pro 用户不接触发布者 Key**：上游 DeepSeek Key 只在服务端 Supabase Secrets（ASR 复用 `PRO_LLM_API_KEY`，未新增 Secret），客户端/APK 不包含它；Pro 凭证仍只保存在本机 `qingxue_pro`（未额外加密），不进入设置同步或 API Key 保险库。
+- **Pro 语音边界（1.9.5-preview 新增）**：`ProAsrClient` 只使用当前构建 Supabase 配置的 `ProTier.asrUrl`（未配置时本地失败、不发请求），请求仅带 `Authorization: Bearer <Pro 凭证>` 与 multipart `file`；不携带自备 Key、`settings.apiKey` 或 Supabase 用户 access token，也不会把录音发到 DeepSeek 直连地址。**Pro 用户不接触发布者 Key**：上游 DeepSeek Key 只在服务端 Supabase Secrets（ASR 复用 `PRO_LLM_API_KEY`，未新增 Secret），客户端/APK 不包含它；Pro 凭证仍只保存在本机 `qingxue_pro`（未额外加密），不进入设置同步或 API Key 保险库。
 - **Pro 语音隐私与重试**：服务端只做校验、转写与元数据记账，不保存/不记录音频字节、客户端文件名、转写文本与上游错误正文；音频会发送给 DeepSeek ASR（受 DeepSeek 条款与数据留存政策约束）。应用不把录音写入磁盘或日志；识别结果只追加到输入框草稿、不自动发送。客户端总超时 60 秒、`retryOnConnectionFailure(false)`，失败不自动重试；服务端对已接受请求单次调用上游（超时 45 秒），已消耗语音次数与请求计数不因上游失败或客户端中断而退还，重试会再次计数（§8.3）。
 - **语音总开关与自备 Key**：`qingxue_voice` 仅存本机、不参与账号同步/系统备份；启用 Pro、切回原设置或切到初级教师时保留 `deepseekAsrKey`，有自备 Key 时仍优先直连 DeepSeek（30 秒超时、按量计费）。Pro 语音不需要客户端配置任何发布者 Key；自备 `deepseekAsrKey` 仍按既有模型设置保存在本机（`qingxue_settings`），不会发送给 Pro 语音代理。
 - **撤销**：退出登录/会话失效/清空本地数据/换号时清除本机凭证；服务端撤销/额度由管理员控制。Pro 凭证与 BYOK API Key 一样保存在本机私有存储（未额外加密），请保护设备。
@@ -99,7 +100,7 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
 
 免费体验（1.3.0）保持原限额：每设备 50 / 每 IP 150 / 全局 1,000 模型请求/天（北京时间，服务端可调）。
 
-### 5.1 Pro 语音（ASR）限额（1.9.5-preview 候选新增）
+### 5.1 Pro 语音（ASR）限额（1.9.5-preview 新增）
 
 以下为服务端默认值（`PRO_ASR_*` 环境变量；客户端不展示/不读取剩余语音次数）；后端细节与实测见桌面仓库 `docs/pro-tier.md` §3.3/§6.1。
 
@@ -133,7 +134,7 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
 - `OpenAiClientTest`：Pro Base URL 注入 Pro 凭证到 chat/models；普通 Base URL 不查询/不泄漏 Pro 凭证；凭证不进入请求体；BYOK 头保持。
 - `HomeScreenTest`：Pro 提示取代免费提示；`ApiHelpersTest`：Pro 401/403/429（用户/全局）/503 专用中文提示，免费 429 不回归。
 
-**1.9.5-preview 候选（2027-01-01，最终代码）**：Android 主机测试 **105 suites / 1094 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 `ReviewFileProviderTest`、`ReviewIcsShareTest`，Windows 宿主 Robolectric FileProvider 已知限制）。相对上轮：**+1 套件 / +8 条**；相对 1.9.4 基线 82 suites / 846 tests：**+23 suites / +248 tests**（拆分：新增 23 个测试套件 186 条 + 既有套件净增 62 条 = +248）。本轮新增/更新为自学记录归类相关：`SeedNoteClassifierTest`（5 条，新套件；真实种子内容下的归类/连线/回退/分词/无独立分区）、`SeedMapBuilderTest`（18 条，+2）、`KnowledgeMapSeedTest`（16 条，+1）；Pro 语音相关测试未变。完整日志 `F:\Study\qingxue-work\1.9.5\fulltest-7.log`（仓库外）。Pro 语音相关新增/更新测试（节选）：
+**1.9.5-preview 已发布（2027-01-01，最终代码）**：Android 主机测试 **105 suites / 1094 tests / 0 failures / 0 errors / 2 skipped**（2 skipped 仍为 `ReviewFileProviderTest`、`ReviewIcsShareTest`，Windows 宿主 Robolectric FileProvider 已知限制）。相对上轮：**+1 套件 / +8 条**；相对 1.9.4 基线 82 suites / 846 tests：**+23 suites / +248 tests**（拆分：新增 23 个测试套件 186 条 + 既有套件净增 62 条 = +248）。本轮新增/更新为自学记录归类相关：`SeedNoteClassifierTest`（5 条，新套件；真实种子内容下的归类/连线/回退/分词/无独立分区）、`SeedMapBuilderTest`（18 条，+2）、`KnowledgeMapSeedTest`（16 条，+1）；Pro 语音相关测试未变。完整日志 `F:\Study\qingxue-work\1.9.5\fulltest-7.log`（仓库外）。Pro 语音相关新增/更新测试（节选）：
 
 - `ProAsrClientTest`（MockWebServer）：正确端点 + Pro 凭证 + multipart `file`、文件名清理、不带自备 Key/用户 Key；未配置 Supabase 或空凭证本地失败且不发请求；>60 秒本地拦截、60 秒整接受、无效 WAV；空 `text`/无法解析/200 内 `error`；401/403/413/429/5xx 中文映射且不重试；超时映射且不重试；默认超时常量 60 秒（DeepSeek 直连仍 30 秒）。
 - `ProTierTest`/`ProManagerTest`（更新）：`ProTier.asrUrl` 端点；启用 Pro、兑换、切回原设置、切到初级教师时保留用户已填的独立 `deepseekAsrKey`（旧 Pro 设置无 Key 时从回退快照恢复）。
@@ -163,16 +164,16 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
     - 另有 **5 次直接 Pro 诊断探针**（2 次最小提示、3 次完整系统/用户提示组合）用于定位上述失败，均在仓库外执行（`pro-discover-probe*.mjs`），不经过 Android 客户端。
     - 设置 → 高级设置最终显示：输入约 **3.0 万** / 200 万、输出约 **5.2 万** / 30 万、请求 **20** / 1,500、缓存命中约 **1.1 万** tokens；有效期仍至 2027-01-28，Pro 凭证/状态/账号保留。相对 1.8 结束（1.9 万输入 / 1.6 万输出 / 6,528 缓存 / 10 请求）：**请求 +10**（3 成功应用生成 + 2 失败重试 + 5 诊断探针）、输入约 +1.1 万、输出约 +3.6 万、缓存约 +4,500（UI 以「万」四舍五入，未读 DB 精确值）。
     - 观察：Pro 思考模式生成一批 4 张约 **45–60 秒**、单批输出约 5.9k tokens（含推理）；明显慢于普通对话，自动生成必须有前台稳定性与失败回退（已实现加载态/错误态/旧卡保留/10 分钟冷却）。**1.9 未改 Pro 客户端代码、未重新兑换/登录、未向免费层发请求**；Pro 后端、额度、白名单与协议未改。
-11. **1.9.5-preview 候选：Pro 语音与语音开关（2027-01-01，候选周期内签名构建，非最终 APK；Pro 语音/语音设置代码在最终签名 APK `b3db629d…` 未再改动，最终全量测试 105 suites / 1094 tests 在最终代码上重跑通过；Android 16 模拟器 `lh_fresh`，账号 B 登录并启用 Pro）**：
+11. **1.9.5-preview 已发布：Pro 语音与语音开关（2027-01-01，候选周期内签名构建，非最终 APK；Pro 语音/语音设置代码在最终签名 APK `b3db629d…` 未再改动，最终全量测试 105 suites / 1094 tests 在最终代码上重跑通过；Android 16 模拟器 `lh_fresh`，账号 B 登录并启用 Pro）**：
     - 默认规则：选高级教师（Pro）→ 语音开关自动开启，设置主页显示「当前使用：理阶 Pro 语音（经发布者代理转写，单次最长 60 秒，计入 Pro 请求额度）。」，聊天输入栏出现「语音输入（理阶 Pro 语音）」麦克风；切到初级教师 → 自动关闭；切回高级教师 → 自动开启。清空账号/Pro 后保留本地模型：开关开启显示本地来源（SenseVoiceSmall），聊天栏为「语音输入（本地离线识别）」。开关开启但无来源时：设置页提示无来源、聊天不显示麦克风。对应截图 `docs/screenshots/60`、`62`（63 为含 Pro 语音麦克风的对话流式截图）。
     - 真实语音调用（debug 自测 APK，**不发布**；`debug` source set 的 `VoiceDebugActivity` 不进入 release APK/UI）：用预置 16 kHz 单声道 WAV 走真实 Pro 语音代理，返回成功且 `duration_ms=5666`；本地 SenseVoice 推理成功（首字加载约 6 秒），输出与音频一致的中文文本。**按约束不记录/不贴出音频或完整转写文本**。真实麦克风录音未在模拟器上验证（headless 模拟器无法注入麦克风；录音代码有单测覆盖）。
     - 后端独立验证 **79/79** 通过；Android 最终测试 **105 suites / 1094 tests**（见 §6.1）。验收后模拟器最终状态（最终 APK 验收结束时）：干净 1.9.4 备份（无账号/无 Pro、测试模式关；保留本地模型与语音偏好）、浅色/中文/云图默认视角。
 
 证据（仓库外）：`F:\Study\qingxue-work\free-llm\`：`android-1.5.0-preview-settings-pro-signedout.png`、`...-loggedin-inactive.png`、`android-1.5.0-preview-pro-redeemed.png`、`android-1.5.0-preview-settings-pro-usage.png`、`android-1.5.0-preview-pro-stopped.png`、`android-1.5.0-preview-pro-reenabled.png`、`pro-session2-progress.png`、`pro-session2-feedback.png`、`android-1.5.0-preview-chat-avatar.png`、`pro-backend-smoke.json`。
 
-1.9.5-preview 候选验收截图（仓库外 `F:\Study\qingxue-work\1.9.5\shots\` 的 `195-*.png`；已选入 `docs/screenshots/` 的 52–71，Pro 语音相关为 60、62、63；70/71 为自学要点归入「学习与心理」与相近种子点连线的验收，不属 Pro 语音）与后端 `pro-asr-e2e-results.json` 均不含凭据/账号/音频/转写全文。截图 provenance：52–56、67–71 为最终签名 APK（`b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`，89,707,221 字节）实拍；57–66 为候选周期内构建。
+1.9.5-preview 发布验收截图（仓库外 `F:\Study\qingxue-work\1.9.5\shots\` 的 `195-*.png`；已选入 `docs/screenshots/` 的 52–71，Pro 语音相关为 60、62、63；70/71 为自学要点归入「学习与心理」与相近种子点连线的验收，不属 Pro 语音）与后端 `pro-asr-e2e-results.json` 均不含凭据/账号/音频/转写全文。截图 provenance：52–56、67–71 为最终签名 APK（`b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`，89,707,221 字节）实拍；57–66 为候选周期内构建。
 
-**未验证/限制**：未做完整一节学习（只完成 2 个回合）；未做实体真机、弱网、长会话（>100K 输入）、大额度打满、真实上游 429/5xx/超时、支付回调/退款/自动续费；未做并发压测。正式发布前需补。**1.9.5 候选新增**：Pro 语音的模拟器验收使用 debug 自测 APK + 预录 WAV（不发布），未在 headless 模拟器做真实麦克风录音；真实噪声/静音/口音音频的转写质量未评估；后端 ASR 上游 502/504、60 秒整真实识别、8 MiB 整文件边界与空文本响应未真实触发（见桌面仓库 `docs/pro-tier.md` §7）。
+**未验证/限制**：未做完整一节学习（只完成 2 个回合）；未做实体真机、弱网、长会话（>100K 输入）、大额度打满、真实上游 429/5xx/超时、支付回调/退款/自动续费；未做并发压测。后续正式版发布前需补。**1.9.5 新增**：Pro 语音的模拟器验收使用 debug 自测 APK + 预录 WAV（不发布），未在 headless 模拟器做真实麦克风录音；真实噪声/静音/口音音频的转写质量未评估；后端 ASR 上游 502/504、60 秒整真实识别、8 MiB 整文件边界与空文本响应未真实触发（见桌面仓库 `docs/pro-tier.md` §7）。
 
 ### 6.3 成本实测摘要
 
@@ -183,7 +184,7 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
 - 多轮缓存命中：第 3 次 1,280 / 1,951 输入 token（65.6%）。
 - 按当前样本外推，一次完整学习（10–20 次调用）约 ¥0.2–0.7（空闲）/ ¥0.4–1.4（高峰）；当前 ¥29/30 天、2M+300K 额度在内测样本下偏安全、有毛利，但样本少且未完成完整会话，需 2–4 周真实数据校准（可能下调价格或增加额度/权益，或降低默认思考强度）。完整情景与公式见仓库外 `F:\Study\qingxue-work\free-llm\PRO-COST-MODEL.md`。
 
-> 1.9.5 候选新增的 Pro 语音按上游 DeepSeek ASR（音频时长）计费，未纳入以上 1.5.0 聊天成本样本；`pro_usage.asr_requests` 只计次数、不计音频秒数，成本需后续按真实用量评估（见桌面仓库 `docs/pro-tier.md`）。
+> 1.9.5 新增的 Pro 语音按上游 DeepSeek ASR（音频时长）计费，未纳入以上 1.5.0 聊天成本样本；`pro_usage.asr_requests` 只计次数、不计音频秒数，成本需后续按真实用量评估（见桌面仓库 `docs/pro-tier.md`）。
 
 ## 7. 已知限制与后续
 
@@ -194,14 +195,14 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
 - **账号依赖**：Pro 需要登录；验证码/邮箱确认、忘记密码由现有 Supabase Auth 与账号页支持。若账号服务未配置，设置页显示「账号服务未配置」，Pro 不可用，本地/免费/BYOK 不受影响。
 - **品牌临时性**：「理阶」为临时品牌（未做正式商标检索/注册）；正式商业化前需完成 9/41/42/38 类检索与注册。图标/名称变更不影响 Pro 实现（模型 ID、技术标识不变）。
 - **服务端上游 Key**：当前内测使用发布者已有的 DeepSeek Key（由发布者环境配置）；正式上线前建议改用专用 Key、设置 DeepSeek 账户预算/告警并定期轮换。
-- **Pro 语音（1.9.5-preview 候选）**：计入 Pro 请求额度（300 次/30 天、单次 ≤60 秒、≤8 MiB）；通过校验并消耗语音次数的请求，无论上游成功/失败/超时都计 1 次语音 + 1 次 Pro 请求，不退款、不自动重试；服务端上游单次调用 45 秒超时，客户端总超时 60 秒；客户端失败后只提示，需用户重新录音；客户端不展示剩余语音次数（`get_pro_status` 不返回 `asr_requests`）。真实麦克风录音未在实体真机/模拟器验证（用预录 WAV + debug 自测入口代替，录音代码有单测）；真实噪声/静音/口音音频的转写质量未评估；后端 ASR 上游 502/504、60 秒整真实识别、8 MiB 整文件边界、空 `text` 响应未真实触发（见桌面仓库 `docs/pro-tier.md` §7）。
+- **Pro 语音（1.9.5-preview）**：计入 Pro 请求额度（300 次/30 天、单次 ≤60 秒、≤8 MiB）；通过校验并消耗语音次数的请求，无论上游成功/失败/超时都计 1 次语音 + 1 次 Pro 请求，不退款、不自动重试；服务端上游单次调用 45 秒超时，客户端总超时 60 秒；客户端失败后只提示，需用户重新录音；客户端不展示剩余语音次数（`get_pro_status` 不返回 `asr_requests`）。真实麦克风录音未在实体真机/模拟器验证（用预录 WAV + debug 自测入口代替，录音代码有单测）；真实噪声/静音/口音音频的转写质量未评估；后端 ASR 上游 502/504、60 秒整真实识别、8 MiB 整文件边界、空 `text` 响应未真实触发（见桌面仓库 `docs/pro-tier.md` §7）。
 - **1.9.5 语音相关安装边界**：APK 体积从 1.9.4 约 10.4 MB 增至约 89.7 MB（sherpa-onnx / ONNX Runtime 原生库）；仅支持 64 位 ABI（arm64-v8a、x86_64），不支持 32 位设备；本地 SenseVoiceSmall 模型约 229 MB，不随 APK 分发，需联网按需下载（建议 Wi-Fi），首次加载约有数秒初始化时间；下载模型不会自动打开语音开关。自备 DeepSeek 语音识别 Key 仍为可选付费直连（30 秒超时、120 秒录音上限）。
 - **未做**：实体真机；国内商店/Google Play 审核；生成式 AI 备案/内容审核/未成年人保护等合规；Pro 的 P0 合规整改（AGPL 源码链接现已补本项目链接，但桌面/第三方 notices/JLaTeXMath 等仍在清单）；跨端 Pro（本轮仅 Android）。
 - **未验证**：DeepSeek 长时间高并发/限流、上游 `deepseek-v4-pro` 版本变化、真实支付回调、退款/对账；Pro 的隐私文案需律师/合规确认。
 
-## 8. Pro 语音（发布者代理，1.9.5-preview 候选新增）
+## 8. Pro 语音（发布者代理，1.9.5-preview 新增）
 
-> 状态：**1.9.5-preview 候选，尚未发布；待用户确认后发布**。当前已上架官网与 GitHub 预发布的预览版仍为 `1.9.4-preview`。本节为 Android 客户端与发布者代理的集成说明；服务端契约、部署与实测以桌面仓库 [`docs/pro-tier.md`](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md) §3.3/§6.1、[`supabase/functions/pro-llm/index.ts`](https://github.com/M-Y-chen/learnharness/blob/main/supabase/functions/pro-llm/index.ts) 与 [`supabase/pro-asr-quota.sql`](https://github.com/M-Y-chen/learnharness/blob/main/supabase/pro-asr-quota.sql) 为准。
+> 状态：**1.9.5-preview 已发布预发布（2027-01-01）**。GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`）与官网均已上架；`releases/latest` 仍为稳定版 `v1.3.0`。本节为 Android 客户端与发布者代理的集成说明；服务端契约、部署与实测以桌面仓库 [`docs/pro-tier.md`](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md) §3.3/§6.1、[`supabase/functions/pro-llm/index.ts`](https://github.com/M-Y-chen/learnharness/blob/main/supabase/functions/pro-llm/index.ts) 与 [`supabase/pro-asr-quota.sql`](https://github.com/M-Y-chen/learnharness/blob/main/supabase/pro-asr-quota.sql) 为准。
 
 ### 8.1 定位、开关与来源优先级
 
@@ -256,6 +257,6 @@ Pro 语音的可用条件是「Pro 有效（`proState.active`）且本机 `ProSt
 - [桌面仓库 Pro 后端文档](https://github.com/M-Y-chen/learnharness/blob/main/docs/pro-tier.md)（含 Pro 语音 `/tools/asr` 与 79/79 实测）
 - [桌面仓库 Pro ASR SQL](https://github.com/M-Y-chen/learnharness/blob/main/supabase/pro-asr-quota.sql)
 - [第三方组件与许可说明](THIRD_PARTY_LICENSES.md)（sherpa-onnx / ONNX Runtime / SenseVoiceSmall 模型、DeepSeek ASR 与 Pro 语音代理）
-- [1.9.5-preview 预览说明](PREVIEW_1.9.5.md)（候选版，尚未发布）
+- [1.9.5-preview 预览说明](PREVIEW_1.9.5.md)（已发布预发布，2027-01-01）
 - [README](../README.md)（1.9.5 语音输入、来源与本地模型）
 - [1.5.0-preview 预览说明](PREVIEW_1.5.0.md)

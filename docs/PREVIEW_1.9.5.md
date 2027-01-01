@@ -1,11 +1,12 @@
 # 理阶 Android 1.9.5-preview — 语音输入三来源与本地离线识别、统一 3D 星座星图（自学记录归入分野）、内容 v3 与体验细节
 
-> **状态：候选版，尚未发布（待用户确认）。** 2027-01-01 完成实现、自动化测试、最终签名构建与 Android 16 模拟器验收；**线上（GitHub 预发布 / 官网）仍是 1.9.4-preview**，GitHub Release、官网与远端 Git 均未改动。本文件描述的是待发布候选版；经用户确认后才会执行 GitHub 预发布、官网与发布记录回填（§14）。
+> **状态：已发布预发布（2027-01-01）。** 2027-01-01 用户确认发布；已完成 Android/桌面提交推送、GitHub 预发布 `v1.9.5-preview`（release id `506277166`，target `f223beb…`）、官网 Android 1.9.5-preview 上架与公网验收。**线上 GitHub 预发布与官网当前均为 1.9.5-preview；`releases/latest` 仍为稳定版 v1.3.0，未提升为 latest。** 本文件为已发布版本的功能、验收与发布记录；1.9.4 及更早内容保留为历史。
 >
 > 本轮在用户确认后追加了三项改动：① 修复聊天等 Markdown 正文中模型常用 `\(...\)` / `\[...\]` 公式定界符的显示（§6）；② 云图改版为**统一 3D 星座星图**：不再按学科分卡，当前学段/方向下所有学科画在一张图里、靠距离区分；星云肌理仅保留在星图画布内（浅色 UI 用浅色星云、深色 UI 用深空星云）；顶部只保留已掌握/学习中计数；标题默认不显示、随缩放按「学科名 → 星座主题名 → 知识点标题」三层出现（§3）；③ **自学记录归入分野并与相近知识点连线**：不再另设「我的星团 / 自学记录」独立区域、会话标题区域或标题；未被种子点直接吸收的要点/复习条目按标题+正文的**本地文本相似度**归入最相近的可见学科，与相近种子知识点连线，并与种子点使用同一套领域色、区域/星座分组与掌握度样式（同色同规则，§3.2）。
 >
 > 基线：1.9.4-preview（versionCode 14）→ 本版 **1.9.5-preview / versionCode 15**。
-> 最终候选 APK：`F:\Study\learnharness-release\Lijie-1.9.5-preview.apk`（89,707,221 字节，约 89.7 MB；SHA-256 `b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`）。
+> 最终发布 APK：`F:\Study\learnharness-release\Lijie-1.9.5-preview.apk`（89,707,221 字节，约 89.7 MB；SHA-256 `b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`）；发布资产：APK + 题库 ZIP `Lijie-question-bank-v1-2027-01-01.zip` + `SHA256SUMS.txt`（§14）。
+> GitHub 预发布：<https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview>；官网：<https://m-y-chen.github.io/>。
 > 全量测试 **105 suites / 1094 tests**（§10）；精选截图 **52–71 共 20 张**（§12.10）。
 
 ## 1. 这一版做了什么
@@ -113,9 +114,9 @@
 
 - **不再生成「我的星团 / 我的自学记录」独立区域、会话标题区域或中性色星点。** 只要已选择学段且有可见种子内容，云图分区只有种子学科（本机数据 8 个学科）；会话标题（如「我的自学记录」）不再作为区域名/星座名/节点标题出现。
 - **未被种子点直接吸收的要点/复习条目**按**标题 + 正文本地文本相似度**归入最相近的当前可见学科：
-  - **候选特征**（当前可见种子点）：标题（权重 3）、别名（3）、简介（2）、卡片标签（2.5）、卡片正文（1）、星座名（1.5）、学科名（1.5）。
+  - **种子点侧特征**（当前可见种子点）：标题（权重 3）、别名（3）、简介（2）、卡片标签（2.5）、卡片正文（1）、星座名（1.5）、学科名（1.5）。
   - **笔记侧**：标题权重 3、正文权重 1；中文按**字符二元组**切分，英文/数字按**整词**（≥2 字符）切分；过滤虚词（如「的、了、是、在、和、与」等）与常见停用词（如「我的、这个、可以、就是」等）。
-  - **IDF 加权**：按当前可见种子点的文档频率计算 `ln((N+1)/(df+1))+1`，避免「学习」「方法」等常见词主导；覆盖率按候选侧最高权重 3 归一到 **0..1**。
+  - **IDF 加权**：按当前可见种子点的文档频率计算 `ln((N+1)/(df+1))+1`，避免「学习」「方法」等常见词主导；覆盖率按种子点侧最高权重 3 归一到 **0..1**。
   - **学科分数 = 学科内最高分点 + 0.25 × 次高分点 + 学科名出现奖励 0.12**（学科名在标题+正文归一化后出现时）；先选学科，再在该学科内按分数降序排序（同分保持目录顺序）。
   - **连线阈值 `LINK_THRESHOLD = 0.07`**；每个自学要点最多连 **`MAX_LINKS = 2`** 个相近种子点，且只在最高分目标所属的**同一既有星座连通簇**内取第 1–2 个，避免用两条连线把两个既有星座强行合并。
   - **无显著匹配**（最高分低于阈值 0.07，含完全无字面重叠、分数 0 的情况）时仍归入首个/最佳学科，但**不连线**；不再有独立兜底区域。学科名可帮助归属，但不会把弱匹配强行连到不相关知识点（如「物理错题：浮力」归入物理但不强连）。
@@ -285,23 +286,23 @@
 - 关键套件：`SeedNoteClassifierTest` 5、`SeedMapBuilderTest` 18、`KnowledgeMapSeedTest` 16、`UnifiedStarLayoutTest` 17、`SeedStarLayoutTest` 29、`MarkdownInlineLatexTest` 9。
 - 覆盖重点：自学记录归入（真实两条记录归入学习与心理并连接元认知、物理错题归入物理但不误连、空匹配回退首个学科、分词过滤虚词/停用词、无「我的星团/自学记录」分区、自学要点保留来源/掌握度）；语音来源路由/开关默认/持久化/清数据复位、Pro ASR 客户端、本地模型下载/校验/取消/删除/失败重试/真实引擎加载；统一星图布局/距离分区/三层标签阈值与过渡/旋转/朝捏合中心缩放/平移/重置/计数隐藏/浅深主题；流式淡入与思考折叠；提示词自检；练习页公式与可读文本；`\(...\)`/`\[...\]` 归一化（9 条）；复习立即到期与测试模式；内容 v3 快照与远程加载；许可弹窗。
 
-## 11. 构建、签名与 APK（候选，未发布）
+## 11. 构建、签名与 APK（已发布：2027-01-01）
 
 - 构建：`gradle :app:assembleRelease` → BUILD SUCCESSFUL；`zipalign -f -p 4` → `apksigner sign`（既有发布密钥；v1 关 / v2+v3 开 / v4 关）。
-- **最终候选 APK**：`F:\Study\learnharness-release\Lijie-1.9.5-preview.apk`
+- **最终发布 APK**：`F:\Study\learnharness-release\Lijie-1.9.5-preview.apk`
   - **89,707,221 字节**（约 89.7 MB；1.9.4 为 10,449,039 字节，增量来自 sherpa-onnx / ONNX Runtime 原生库）
   - **SHA-256 `b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`**
   - `versionName=1.9.5-preview` / `versionCode=15`；minSdk 26 / compileSdk & targetSdk 36；仅 **arm64-v8a + x86_64**
   - 签名 v2 + v3；与 1.9.4 相同发布密钥（可在已装 1.9.4 的模拟器上直接覆盖安装并保留数据，已实测）
   - 构建/签名脚本：`F:\Study\qingxue-work\seed-1.9.5\build-sign-195.ps1`（不打印口令）；构建/签名日志：`F:\Study\qingxue-work\1.9.5\build-sign-195-final2.log`；备份：`F:\Study\qingxue-work\seed-1.9.5\Lijie-1.9.5-preview.apk`、`candidate-final-b3db629d.apk`、`F:\Study\qingxue-work\1.9.5\Lijie-1.9.5-preview.apk`。
-- 上一候选构建已被本最终构建取代，旧备份已清理；当前交付以本最终 APK 为准。
-- **尚未发布**：未创建 GitHub Release、未上传资产、未更新官网、未推送远端 Git；等用户确认后执行（§14）。
+- 此前的中间构建已被本最终 APK 取代，旧备份已清理；发布资产以本最终 APK 为准。
+- **已发布**：本 APK 已作为 GitHub 预发布 `v1.9.5-preview` 的资产发布（release id `506277166`；SHA-256 与本地一致），官网 Android 下载区已上架 1.9.5-preview；完整发布记录见 §14。
 - 不发布的调试自测包：`F:\Study\qingxue-work\1.9.5\Lijie-1.9.5-preview-debugtest.apk`（含 debug-only `VoiceDebugActivity`；仅用于模拟器验证语音引擎，**不用于分发**）。
 
-## 12. 验收（最终签名 APK，Android 16 模拟器）
+## 12. 验收（最终发布 APK，Android 16 模拟器；发布前完成）
 
-环境：AVD `lh_fresh`（Android 16 / API 36，1080×2400 / 420dpi）。最终签名 APK（`b3db629d…`）覆盖安装到既有 1.9.4 数据上（保留数据成功）；验收后恢复干净 1.9.4 备份（无账号/无 Pro、测试模式关；保留本地模型与语音偏好），并切回浅色/中文/默认视角。截图证据：`F:\Study\qingxue-work\1.9.5\shots\195-*.png`（本轮新增 `195-78/79` 对应 70/71）；精选 **52–71 共 20 张**已收入 `docs/screenshots/`（见 §12.10 与 README「界面截图」）。
-> 验收来源说明：统一星图与自学记录归类（§12.2；截图 52–56、67–71，含新增 70/71）在**最终签名 APK**（`b3db629d…`）上复验；语音（§12.3）、复习测试（§12.5）、Pro 真实对话（§12.6）、公式与许可（§12.4、§12.7；截图 57–66）在**候选周期内签名构建**验收，相应功能页面在最终版未再改动，最终全量测试在最终代码上通过（§10）。
+环境：AVD `lh_fresh`（Android 16 / API 36，1080×2400 / 420dpi）。最终签名 APK（`b3db629d…`；现为 GitHub 预发布 `v1.9.5-preview` 的发布资产，release id `506277166`，§14）覆盖安装到既有 1.9.4 数据上（保留数据成功）；验收后恢复干净 1.9.4 备份（无账号/无 Pro、测试模式关；保留本地模型与语音偏好），并切回浅色/中文/默认视角。截图证据：`F:\Study\qingxue-work\1.9.5\shots\195-*.png`（本轮新增 `195-78/79` 对应 70/71）；精选 **52–71 共 20 张**已收入 `docs/screenshots/`（见 §12.10 与 README「界面截图」）。以下验收在发布前完成，发布资产即该最终 APK。
+> 验收来源说明：统一星图与自学记录归类（§12.2；截图 52–56、67–71，含新增 70/71）在**最终签名 APK**（`b3db629d…`）上复验；语音（§12.3）、复习测试（§12.5）、Pro 真实对话（§12.6）、公式与许可（§12.4、§12.7；截图 57–66）在**发布前签名构建**验收，相应功能页面在最终版未再改动，最终全量测试在最终代码上通过（§10）。
 
 ### 12.1 覆盖安装与数据保留
 
@@ -379,28 +380,28 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [52-map-unified-light.png](screenshots/52-map-unified-light.png) | 浅色默认统一星图：浅色星云画布、仅「已掌握 2 · 学习中 2」、无任何文字标签；37 个星点（35 种子 + 2 条归入学习与心理的自学要点）按学科成片/成环分布，学习与心理区域 5 星；无「我的星团/我的自学记录」分区（最终 APK） |
-| [53-map-subject-labels.png](screenshots/53-map-subject-labels.png) | 浅色 1.6×：学科名出现（实拍可见 经济与决策/学习与心理/数学/物理/计算机与逻辑/生物）；无「我的自学记录」「我的星团」；重置按钮出现（最终 APK） |
-| [54-map-constellation-labels.png](screenshots/54-map-constellation-labels.png) | 浅色 2.6×：星座主题名（数学星座「几何证明」、物理星座「质量与惯性」「能量转化」）；学科名淡出（最终 APK） |
-| [55-map-node-titles.png](screenshots/55-map-node-titles.png) | 浅色 4.0×：星球下方知识点标题（二元一次方程组/反比例函数/全等三角形/勾股定理）；学科/星座标签消失（最终 APK） |
-| [56-map-dark.png](screenshots/56-map-dark.png) | 深色默认：深空星云画布 + 深色页面/状态栏/底部导航 + 已掌握/学习中计数；学习与心理区域仍 5 星、无标签（最终 APK） |
-| [57-practice-formula.png](screenshots/57-practice-formula.png) | 开始练习页真实公式排版 + 已选 1 条（候选周期内构建） |
-| [58-review-test-mode.png](screenshots/58-review-test-mode.png) | 设置主页复习测试模式已开启（候选周期内构建） |
-| [59-review-force-all.png](screenshots/59-review-force-all.png) | 全部立即到期结果（已将 3 条设为今天到期）（候选周期内构建） |
-| [60-voice-default-pro.png](screenshots/60-voice-default-pro.png) | 高级教师默认开启语音、当前使用理阶 Pro 语音（候选周期内构建） |
-| [61-local-model-ready.png](screenshots/61-local-model-ready.png) | 高级设置本地语音识别已就绪（真实下载/校验）（候选周期内构建） |
-| [62-voice-local-offline.png](screenshots/62-voice-local-offline.png) | 免费 + 本地模型就绪时的语音设置（候选周期内构建） |
-| [63-chat-streaming.png](screenshots/63-chat-streaming.png) | 真实 Pro 流式期间：思考中折叠、输入栏 Pro 语音麦克风（候选周期内构建；测试账号 B） |
-| [64-chat-thinking-folded.png](screenshots/64-chat-thinking-folded.png) | 回复完成：思考过程默认折叠 + 展开箭头、正文完整（候选周期内构建；测试账号 B） |
-| [65-licenses.png](screenshots/65-licenses.png) | 开源许可与第三方声明（含 sherpa-onnx / SenseVoiceSmall）（许可更新后候选构建） |
+| [52-map-unified-light.png](screenshots/52-map-unified-light.png) | 浅色默认统一星图：浅色星云画布、仅「已掌握 2 · 学习中 2」、无任何文字标签；37 个星点（35 种子 + 2 条归入学习与心理的自学要点）按学科成片/成环分布，学习与心理区域 5 星；无「我的星团/我的自学记录」分区（最终发布 APK） |
+| [53-map-subject-labels.png](screenshots/53-map-subject-labels.png) | 浅色 1.6×：学科名出现（实拍可见 经济与决策/学习与心理/数学/物理/计算机与逻辑/生物）；无「我的自学记录」「我的星团」；重置按钮出现（最终发布 APK） |
+| [54-map-constellation-labels.png](screenshots/54-map-constellation-labels.png) | 浅色 2.6×：星座主题名（数学星座「几何证明」、物理星座「质量与惯性」「能量转化」）；学科名淡出（最终发布 APK） |
+| [55-map-node-titles.png](screenshots/55-map-node-titles.png) | 浅色 4.0×：星球下方知识点标题（二元一次方程组/反比例函数/全等三角形/勾股定理）；学科/星座标签消失（最终发布 APK） |
+| [56-map-dark.png](screenshots/56-map-dark.png) | 深色默认：深空星云画布 + 深色页面/状态栏/底部导航 + 已掌握/学习中计数；学习与心理区域仍 5 星、无标签（最终发布 APK） |
+| [57-practice-formula.png](screenshots/57-practice-formula.png) | 开始练习页真实公式排版 + 已选 1 条（发布前构建） |
+| [58-review-test-mode.png](screenshots/58-review-test-mode.png) | 设置主页复习测试模式已开启（发布前构建） |
+| [59-review-force-all.png](screenshots/59-review-force-all.png) | 全部立即到期结果（已将 3 条设为今天到期）（发布前构建） |
+| [60-voice-default-pro.png](screenshots/60-voice-default-pro.png) | 高级教师默认开启语音、当前使用理阶 Pro 语音（发布前构建） |
+| [61-local-model-ready.png](screenshots/61-local-model-ready.png) | 高级设置本地语音识别已就绪（真实下载/校验）（发布前构建） |
+| [62-voice-local-offline.png](screenshots/62-voice-local-offline.png) | 免费 + 本地模型就绪时的语音设置（发布前构建） |
+| [63-chat-streaming.png](screenshots/63-chat-streaming.png) | 真实 Pro 流式期间：思考中折叠、输入栏 Pro 语音麦克风（发布前构建；测试账号 B） |
+| [64-chat-thinking-folded.png](screenshots/64-chat-thinking-folded.png) | 回复完成：思考过程默认折叠 + 展开箭头、正文完整（发布前构建；测试账号 B） |
+| [65-licenses.png](screenshots/65-licenses.png) | 开源许可与第三方声明（含 sherpa-onnx / SenseVoiceSmall）（许可更新后发布前构建） |
 | [66-chat-formula.png](screenshots/66-chat-formula.png) | **聊天公式修复复验**：真实 Pro「密度与物质鉴别」会话中 ρ=m/V、1 kg=1000 g、1 m³=10⁶ cm³ 渲染为公式（公式修复中间构建；测试账号 B；对应页面在最终版未再改动） |
-| [67-map-info.png](screenshots/67-map-info.png) | 新「云图说明」弹窗：统一星图/距离/仅画布星云/三层标题/计数/学习计划，并说明自学记录按内容归入相近学科、与相近种子点连线、同色同规则、不再另设独立自学分区；无「我的星团/我的自学记录」；长文可滚动（最终 APK） |
-| [68-map-dark-labels.png](screenshots/68-map-dark-labels.png) | 深色 1.6×：深空星云上的学科名（经济与决策/学习与心理/数学/物理/计算机与逻辑/生物 等）；无「我的自学记录」「我的星团」（最终 APK） |
-| [69-map-detail.png](screenshots/69-map-detail.png) | 统一星图上的种子点详情（反比例函数 · 学习中；来源「预置知识星系 · 数学」）（最终 APK） |
-| [70-map-study-constellation.png](screenshots/70-map-study-constellation.png) | **新增**：浅色 2.6×「学会学习」星座：5 星含两条归入的自学要点，两条要点与「元认知与自我检查」连线；只显示既有星座名「学会学习」（画面另有「几何证明」），无「我的自学记录」等自学标题（最终 APK） |
-| [71-map-study-detail.png](screenshots/71-map-study-detail.png) | **新增**：自学要点「我的自学方法总结」详情：已掌握；来源「安卓端知识 · 学习与心理」；关联相近知识点「元认知与自我检查」；复习稳定度 14 天 · 已复习 4 次 · 最近自评轻松；下次复习 2027-01-12；正文；去复习/查看知识要点（最终 APK） |
+| [67-map-info.png](screenshots/67-map-info.png) | 新「云图说明」弹窗：统一星图/距离/仅画布星云/三层标题/计数/学习计划，并说明自学记录按内容归入相近学科、与相近种子点连线、同色同规则、不再另设独立自学分区；无「我的星团/我的自学记录」；长文可滚动（最终发布 APK） |
+| [68-map-dark-labels.png](screenshots/68-map-dark-labels.png) | 深色 1.6×：深空星云上的学科名（经济与决策/学习与心理/数学/物理/计算机与逻辑/生物 等）；无「我的自学记录」「我的星团」（最终发布 APK） |
+| [69-map-detail.png](screenshots/69-map-detail.png) | 统一星图上的种子点详情（反比例函数 · 学习中；来源「预置知识星系 · 数学」）（最终发布 APK） |
+| [70-map-study-constellation.png](screenshots/70-map-study-constellation.png) | **新增**：浅色 2.6×「学会学习」星座：5 星含两条归入的自学要点，两条要点与「元认知与自我检查」连线；只显示既有星座名「学会学习」（画面另有「几何证明」），无「我的自学记录」等自学标题（最终发布 APK） |
+| [71-map-study-detail.png](screenshots/71-map-study-detail.png) | **新增**：自学要点「我的自学方法总结」详情：已掌握；来源「安卓端知识 · 学习与心理」；关联相近知识点「元认知与自我检查」；复习稳定度 14 天 · 已复习 4 次 · 最近自评轻松；下次复习 2027-01-12；正文；去复习/查看知识要点（最终发布 APK） |
 
-> 截图来源：`52–56、67–71` 为**最终签名 APK**（`b3db629d…`，89,707,221 字节）在 AVD `lh_fresh` 实拍（2027-01-01；浅色→深色→浅色，最终已回浅色/中文/默认视角）；`57–62` 为候选周期较早签名构建；`63–65` 为许可更新后候选构建；`66` 为公式修复中间构建；相应页面功能代码在最终版未再改动，最终全量测试在最终代码上通过。`63/64/66` 来自测试账号 B；`52–56/67–71` 数据来自干净 1.9.4 备份 + 既有测试记录（35 种子 + 2 条自学要点 = 37 星点，`已掌握 2 · 学习中 2`），邮箱已隐藏。外部原图对应：`52←195-70`、`53←195-71`、`54←195-72`、`55←195-73`、`56←195-74`、`67←195-76`、`68←195-75`、`69←195-77`、`70←195-78`、`71←195-79`（`F:\Study\qingxue-work\1.9.5\shots\`）。`195-80..86` 为过程验收图，不作为精选。
+> 截图来源：`52–56、67–71` 为**最终发布 APK**（`b3db629d…`，89,707,221 字节）在 AVD `lh_fresh` 实拍（2027-01-01；浅色→深色→浅色，最终已回浅色/中文/默认视角）；`57–62` 为发布前较早签名构建；`63–65` 为许可更新后发布前构建；`66` 为公式修复中间构建；相应页面功能代码在最终版未再改动，最终全量测试在最终代码上通过。`63/64/66` 来自测试账号 B；`52–56/67–71` 数据来自干净 1.9.4 备份 + 既有测试记录（35 种子 + 2 条自学要点 = 37 星点，`已掌握 2 · 学习中 2`），邮箱已隐藏。外部原图对应：`52←195-70`、`53←195-71`、`54←195-72`、`55←195-73`、`56←195-74`、`67←195-76`、`68←195-75`、`69←195-77`、`70←195-78`、`71←195-79`（`F:\Study\qingxue-work\1.9.5\shots\`）。`195-80..86` 为过程验收图，不作为精选。
 
 ## 13. 已知限制与未覆盖
 
@@ -419,17 +420,35 @@
 13. **公式定界符**：Markdown 正文支持 `$...$`、`$$...$$`、`\(...\)`、`\[...\]`；`\(...\)` 仅在同一行闭合时转换（未闭合的流式中间态保持原文）、`\[...\]` 可跨行；围栏/行内代码与转义反斜杠不转换；复杂宏包、TikZ、部分环境可能无法渲染（显示错误占位或原文）；不改变既有 `$` 数学区与货币金额规则。
 14. **复习测试模式**：仅为测试加速工具，会改到期日，不属于正式学习功能；开关不参与同步；清数据/换号复位；暂停项跳过；执行强制到期后的条目变更仍会随既有 `shared.review_item` 同步到另一端。
 15. **1.9.4 历史验收中的限制仍在适用范围内**：旧用户迁移未做专项（用户指示尚未开始运营）；标题匹配为字符串规则；显式关联仅本机不入同步；2 条 Windows 宿主既有跳过测试（`ReviewFileProviderTest`、`ReviewIcsShareTest`）未变。
-16. **尚未发布**：本版目前是候选；GitHub 预发布、官网与远端 Git 均未变更，线上仍是 1.9.4-preview；Android 与桌面仓库（含 Pro ASR 后端）改动均未提交推送。
+16. **发布后仍未覆盖/后续**：本版已发布预发布（2027-01-01，§14）；实体真机多点触控、真实麦克风、长会话/低端机性能与深色 OLED 观感仍未验证（§12.9）；题库已入库并随发布上传 ZIP，但 **App/APK 不读取题库**，App 按需拉取安排到后续版本；官网 Windows 下载、功能卡、截图、FAQ、sitemap 未改（与 1.9.4 发布时一致）。
 
-## 14. 发布记录（待用户确认，未执行）
+## 14. 发布记录（已发布：2027-01-01）
 
-> **当前状态：等待用户确认，尚未发布。** 以下为确认后计划执行的事项，完成后回填实际结果（发布记录暂空）：
+> **状态：已发布预发布。** 2027-01-01 用户确认发布；随后完成自学记录归类、题库归档（方案 A）与最终发布。以下为实际发布结果与验证证据。
 
-1. 用户确认发布 1.9.5-preview（已确认先完成公式修复、云图改版与自学记录归类；最终确认后发布）。
-2. 提交并推送 Android 仓库 1.9.5 代码与文档（含本文件、README、Pro/复习/种子文档、许可、截图 52–71、`app/libs/sherpa-onnx-2.0.4.aar`、`app/src/debug` 自测源码、`UnifiedStarLayout.kt`/`UnifiedStarMap.kt`、`SeedNoteClassifier.kt`、`SeedNoteClassifierTest.kt`、两张星云纹理，以及题库归档 `tools/question-bank-v1/`）与桌面仓库 Pro ASR 后端改动；确认远端提交与本地树一致。
-3. 创建 GitHub 预发布 `v1.9.5-preview`（`draft=false`、`prerelease=true`、`make_latest=false`），上传 `Lijie-1.9.5-preview.apk`、`SHA256SUMS.txt` 与题库归档 ZIP；核对 GitHub digest 与本地 SHA-256 一致（`b3db629d…`）。
-4. 更新官网下载区（版本、文件名、大小、SHA-256、Release/资产链接、预览版说明），并做公网下载核对。
-5. 生成发布说明与 `SHA256SUMS-1.9.5-preview.txt`；回填 README / 本文件 / 外部交付说明的发布记录；保持 `releases/latest` 为稳定版 v1.3.0。
+1. **发布确认与版本**：用户于 2027-01-01 确认发布；版本 `1.9.5-preview` / `versionCode 15`（基线 1.9.4-preview / 14）。线上 GitHub 预发布与官网当前均为 1.9.5-preview；**`releases/latest` 仍为稳定版 v1.3.0**（id `502240711`，`prerelease=false`），本版未提升为 latest。
+2. **Android 仓库提交与推送**：本地与远端 `main` 均为 `f223beb64509a5430512b2f8a5439680e8087611`（父 `bf5766dec6a612efb5cbb8d9ad68b5cc9ad8c099`；树 `cc295b8a7066442029b0453b1c43cdf21f8fe072`）；提交：`1.9.5-preview：统一星图与自学记录归入分野、语音三来源/本地离线、公式修复、内容 v3 与题库存档`；4,238 个文件变更（56 修改 + 4,182 新增），含 `tools/question-bank-v1/`、`app/libs/sherpa-onnx-2.0.4.aar`、debug 自测源码、截图 52–71。远端 commit：<https://github.com/M-Y-chen/learnharness-android/commit/f223beb64509a5430512b2f8a5439680e8087611>。
+3. **桌面仓库 Pro 语音后端**：远端 `M-Y-chen/learnharness` `main` = `d49548e7b1e7075b7b6c122285bab2d0c3061b89`（本地 `e2d01a15268ce65e51cad5af5a0ae3b36f25694d`，父 `d3bf937`；5 个文件：`docs/pro-tier.md`、`supabase/README.md`、`supabase/functions/pro-llm/index.ts`、`supabase/pro-proxy.sql`、`supabase/pro-asr-quota.sql`）；后端独立验证 79/79。
+4. **GitHub 预发布**：
+   - tag **`v1.9.5-preview`**；release id **`506277166`**；`draft=false`、`prerelease=true`、`make_latest=false`；target **`f223beb64509a5430512b2f8a5439680e8087611`**；published_at `2027-01-01T08:34:44Z`；URL <https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview>。
+   - 资产（3 项，GitHub 资产大小与 SHA-256 均与本地一致）：
+     - `Lijie-1.9.5-preview.apk`：89,707,221 字节（约 89.7 MB）；SHA-256 `b3db629dd28b05a84435a358def640122acd8a639ab5799964a229db922b12b8`。
+     - `Lijie-question-bank-v1-2027-01-01.zip`：56,114,279 字节（约 53.51 MB）；SHA-256 `484181ba81de9c368e5da5ee485742f212bb0439b159c05f1991152b04b3a14c`。
+     - `SHA256SUMS.txt`：194 字节（APK + ZIP 两行）；SHA-256 `fcf60ba6c41b1d850c01f86db675f74e0c85623f458cf61b932d1fa972c6caea`。
+   - 本地 `SHA256SUMS.txt` 位于 `F:\Study\qingxue-work\1.9.5\SHA256SUMS.txt`（194 字节；两行分别为 APK 与题库 ZIP 的 SHA-256）。
+5. **题库归档（方案 A，已完成并入库）**：
+   - `tools/question-bank-v1/` 已随提交入库：**4,118 个文件**（源 4,117 + `ARCHIVE-NOTE.md`），原始 **137,377,039 字节（约 131.0 MB / 131.01 MiB）**；ZIP 内保留 `question-bank-v1/` 根结构并含 `ARCHIVE-NOTE.md`。
+   - 校验：1,901 个 JSON 全部可解析、0 空文件、0 临时/可疑文件、未发现高风险凭据内容；tar 列目录 4,577 项（含目录）。ZIP 本地：`F:\Study\learnharness-release\Lijie-question-bank-v1-2027-01-01.zip`、`F:\Study\qingxue-work\1.9.5\Lijie-question-bank-v1-2027-01-01.zip`；源工作区未修改，归档仅新增 `ARCHIVE-NOTE.md`。
+   - **App/APK 不读取该题库，内容仍为种子 v3**；题库已入库，App 按需拉取安排到后续版本。源工作区根 README 的「不属于 1.9.5」为制作期口径，以 `ARCHIVE-NOTE.md` 与发布说明为准。
+6. **官网已上架**：
+   - 页面提交：本地 `585c78e4f449c5e306367db6112f861698b5a4ef` → 远端 **`b0b1253adce4ea43c11f02e01016d72abb34e40e`**（`M-Y-chen/m-y-chen.github.io` main；树 `73c1891375f6b72cd66d29bef4a436c1f81613a9`；改 `index.html`、`assets/js/i18n.js`）。
+   - 下载区/首屏/版本行/Android 卡/预览说明/旧数据说明/OSS/页脚 Release 均已指向 1.9.5-preview；APK 89,707,221 字节（约 85.55 MB）、SHA-256 `B3DB…B12B8`；题库存档在说明中提及（另附 ZIP）。
+   - **本地浏览器预检：30/30 通过**（`F:\Study\qingxue-work\site-review-v0195\local\verify.json`、`F:\Study\qingxue-work\site-review-v0195\local-verify.log`；桌面 1440 + 移动 390，中英双语，无 404 检查）。
+   - **线上浏览器复验（发布后）：31/31 通过**（`F:\Study\qingxue-work\site-review-v0195\live\verify.json`、`F:\Study\qingxue-work\site-review-v0195\live-verify.log`；`https://m-y-chen.github.io/`；桌面 1440×900 + 移动 390×844，中英双语）：首屏版本/CTA、下载卡文件/版本/大小/系统要求/SHA/复制、三张下载卡、6 条安装说明、8 功能卡、11 FAQ、无横向溢出、无 console/page error、无失败请求、自定义 404、APK/题库 ZIP/SHA256SUMS Range 校验均通过；无旧 1.9.4 APK/Release 链接。
+   - 线上截图：`site-review-v0195\live\desktop-zh-hero.png`、`desktop-zh-download.png`、`desktop-en-hero.png`、`desktop-en-download.png`、`mobile-zh-hero.png`、`mobile-zh-download.png`。
+   - Windows 下载、功能卡、截图、FAQ、sitemap 未改（与 1.9.4 发布时一致）。
+7. **公网 Release 核对**：GitHub API 元数据/资产/digest 校验全部 PASS（release id `506277166`、tag `v1.9.5-preview`、target `f223beb…`、三资产大小与 digest、`releases/latest` 仍为 v1.3.0；日志 `F:\Study\qingxue-work\free-llm\verify-public-195.log`）；Range 探测已通过（官网线上复验记录 APK `status=206 content-range=bytes 0-0/89707221`、ZIP `bytes 0-0/56114279`、SUMS `bytes 0-0/194`）。
+8. **文档回填**：本文件已按已发布口径回填；README 等关联文档的发布记录以各自文件为准。测试口径保持 **105 suites / 1094 tests / 2 skipped**，APK 保持 **89,707,221 字节 / `b3db629d…b12b8`**，截图保持 **52–71 共 20 张**，`fulltest-7.log`、`build-sign-195-final2.log` 不变。
 
 ## 15. 相关文档
 
@@ -443,7 +462,7 @@
 
 ## 附录：本轮相关文件清单
 
-> 路径相对 Android 仓库根；仅列与本轮「自学记录归入分野 + 新最终构建」直接相关的代码、测试与截图。种子内容 v3、题库、语音/复习/公式逻辑未在本轮改动。
+> 路径相对 Android 仓库根；仅列与本轮「自学记录归入分野 + 新最终构建」直接相关的代码、测试与截图。种子内容 v3 与语音/复习/公式逻辑未在本轮改动；题库已随发布归档入库 `tools/question-bank-v1/` 并上传 ZIP（§8、§14），App 不读取。
 
 ```text
 app/src/main/java/com/mychen/learnharness/
@@ -466,5 +485,5 @@ docs/
 └─ screenshots/
    ├─ 52-map-unified-light.png … 69-map-detail.png
    └─ 70-map-study-constellation.png、71-map-study-detail.png   # 新增（52–71 共 20 张）
-tools/question-bank-v1/              # 题库归档（4,118 文件 / 原始约 131.0 MB；另见 Release ZIP；App 不读取）
+tools/question-bank-v1/              # 已入库：题库归档（4,118 文件 / 原始约 131.0 MB；另见 Release ZIP；App 不读取）
 ```
