@@ -1,7 +1,7 @@
 # 理阶 Android 2.0.0-preview 预览说明（2027-01-02）
 
 > 版本：**2.0.0-preview**（versionCode **17**，versionName `2.0.0-preview`）
-> 性质：GitHub 预发布（`prerelease=true`、`make_latest=false`）；稳定版 latest 仍为 **v1.3.0**；1.9.6/1.9.5 历史保留。
+> 性质：GitHub 预发布（**已发布**，release id `506647535`；`prerelease=true`、`make_latest=false`；2027-01-02 00:11 北京时间）；稳定版 latest 仍为 **v1.3.0**；1.9.6/1.9.5 历史保留。
 > 适用范围：Android 8.0+（minSdk 26 / targetSdk 36），APK 仅 64 位 ABI（arm64-v8a + x86_64）。
 > 前置版本：1.9.6-preview（versionCode 16）。2.0.0 可覆盖 1.9.x 安装并保留本机数据。
 
@@ -25,11 +25,11 @@
 |---|---:|---|
 | `Lijie-2.0.0-preview.apk` | 91,362,063 字节（约 87.13 MB） | `d8890338d75d52b3abf9657ab396345ca1939f16ec78cb180625d4c2bfab4f00` |
 | `Lijie-question-bank-v1-2027-01-01-2.0.0.zip` | 61,024,026 字节（约 58.20 MB） | `dbed2a6c308578dcfc91be357462003448e0795586a4189a2e6b741cab8cd842` |
-| `SHA256SUMS.txt` | 194 字节 | APK + ZIP 两行（见 Release 资产） |
+| `SHA256SUMS.txt` | 200 字节 | APK + ZIP 两行（见 Release 资产） |
 
 - APK：v2 + v3 签名（v1 关闭），包名 `com.mychen.qingxue`，versionCode **17** / versionName `2.0.0-preview`。
 - 本题库 ZIP 名称带 `-2.0.0`，**不覆盖** 1.9.6 的 `Lijie-question-bank-v1-2027-01-01.zip`；1.9.6/1.9.5 APK、ZIP 与 release 记录均保留。
-- 完整发布记录（Android 提交、GitHub release id/target、官网提交、线上验收、公网校验）在发布后回填至文末 §10。
+- 完整发布记录（Android 提交、GitHub release id/target、官网提交、线上验收、公网校验）已回填至文末 §10。
 
 ## 3. 内容 v4：3,173 个可见知识点
 
@@ -109,10 +109,15 @@
 - 模拟器软件 GPU 性能仅参考；未做实体机性能验收。
 - 2.0.0 仍不做书封视觉；旧大学/新节点与旧卡不做逐点映射；Supabase 仍 v3 未更新。
 
-## 10. 发布记录（发布后回填）
+## 10. 发布记录（2027-01-02 回填）
 
-- Android 提交 / 推送：待回填。
-- GitHub 预发布 `v2.0.0-preview`：release id、target commit、published_at、资产 URL / digest：待回填。
-- 官网页面与 README 更新：提交哈希、Pages 构建、线上浏览器复验（中英/桌面/移动）与公网快速校验结果：待回填。
-- 历史保留核对：`v1.9.6-preview`（release `506413698`）、`v1.9.5-preview`（release `506277166`）、`releases/latest = v1.3.0`、旧资产未变：待回填确认。
-- 题库归档与发布资产记录：`F:\Study\qingxue-work\2.0.0\qbank-zip-info.json`、`SHA256SUMS.txt`；归档说明见 `tools/question-bank-v1/ARCHIVE-NOTE.md`。
+- **Android 仓库**：本地提交 `27406e17cd3832de72c740a212a2e4b61c9faafc`；远端 `main`（GitHub API 提交，父 `3861bae664d94a2d3f222cc75be75e5ad2ecd7a2`）= **`eb5428a5173085723f7642926fcbd8b83ae8164d`**（树 `d2a877ac638c051311751019b9786906059b3d4c`，与本地一致）；详见 README「发布清单」。
+- **GitHub 预发布 `v2.0.0-preview`**：release id `506647535`；target `eb5428a5173085723f7642926fcbd8b83ae8164d`；`draft=false`、`prerelease=true`、`make_latest=false`；published_at `2027-01-01T16:11:57Z`（北京时间 2027-01-02 00:11:57）；URL <https://github.com/M-Y-chen/learnharness-android/releases/tag/v2.0.0-preview>。
+  - `Lijie-2.0.0-preview.apk`：91,362,063 字节；`sha256:d8890338d75d52b3abf9657ab396345ca1939f16ec78cb180625d4c2bfab4f00`。
+  - `Lijie-question-bank-v1-2027-01-01-2.0.0.zip`：61,024,026 字节；`sha256:dbed2a6c308578dcfc91be357462003448e0795586a4189a2e6b741cab8cd842`。
+  - `SHA256SUMS.txt`：**200 字节**；`sha256:74af4679f91c38a5d86a9ed855b6ca22edefee07d6a74441ddbe8775763cc4d9`；Release 说明中误写的 194 字节已 PATCH 更正为 200 字节。
+- **官网页面**：首版 `b9a5ab0555e4ff83130cf5d48c35c34695e06a6f`（父 `1b2ea677…`，树 `c8cc3b23832f0e4584f579e819c51a129b972c2c`，3 文件）；最终 `9ecfa205d574775df41dc6776ad47462e5f529b9`（父 `b9a5ab05…`，树 `e5e8b2bc5049f77844243208bbd331eb1458753f`，补 19/13 计数与英文「保持前台」提示）。线上浏览器复验 **36/36**（`site-review-v0200/live/verify.json`，桌面 1440 + 移动 390，中英双语；2.0.0 截图卡加载成功、三资产 Range 206：APK `0-0/91362063`、ZIP `0-0/61024026`、SUMS `0-0/200`；自定义 404 正常；无控制台错误/失败请求）。官网 README 验收记录 **`f673669aebec4fec308214bb302f53ccc5bb656a`**（父 `9ecfa205…`，树 `108da52ff1aa33b07402e6dbcd3f788bf2b4af57`）。
+- **历史保留核对（GitHub API 2027-01-02）**：`releases/latest` 仍为 `v1.3.0`（id `502240711`）；`v1.9.6-preview`（release `506413698`）资产未变：APK 89,707,221 字节 / `0545598c…`、ZIP 56,134,294 字节 / `9bb61e5c…`、SUMS 194 字节；`v1.9.5-preview`（`506277166`）保留；标签顺序 v2.0.0 → v1.9.6 → v1.9.5 → …。
+- **公网资产核对**：未重新完整下载 152 MB 二进制；以 GitHub API digest/大小、本地 SHA-256、SHA256SUMS 全文与 Range 206 大小交叉验证（详见 README 发布清单；日志 `F:\Study\qingxue-work\2.0.0\verify-releases-200.log`）。
+- **题库归档与发布资产记录**：`F:\Study\qingxue-work\2.0.0\qbank-zip-info.json`、`SHA256SUMS.txt`、`verify-releases-200.log`；归档说明见 `tools/question-bank-v1/ARCHIVE-NOTE.md`。
+- **说明**：本文件属于 Android 仓库 `eb5428a5…` 之后的发布文档回填提交；本文件无法包含自身提交哈希，远端最终 `main` 哈希与站点 README 提交记录见工作区 `F:\Study\qingxue-work\2.0.0\DOCS-FACTS.md` 及最终发布汇报。
