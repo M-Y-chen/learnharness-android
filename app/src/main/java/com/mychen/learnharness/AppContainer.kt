@@ -12,6 +12,9 @@ import com.mychen.learnharness.data.store.SettingsStorage
 import com.mychen.learnharness.data.store.SharedPreferencesProStore
 import com.mychen.learnharness.data.store.SharedPreferencesDiscoverStore
 import com.mychen.learnharness.data.store.SharedPreferencesSettingsStorage
+import com.mychen.learnharness.data.seed.LearningProfileStore
+import com.mychen.learnharness.data.seed.SeedCatalogStore
+import com.mychen.learnharness.data.seed.SeedLinkStore
 import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.network.ChatService
 import com.mychen.learnharness.network.OpenAiClient
@@ -43,6 +46,18 @@ class AppContainer(context: Context) {
 
 /** 「发现」收藏（独立 prefs，仅本机，不参与账号同步）。 */
     val discoverStore: DiscoverStore = SharedPreferencesDiscoverStore(appContext)
+
+    /**
+     * 1.9.4 种子内容库：内置快照 + 按版本从 Supabase 只读表更新（离线可用，不需要登录）。
+     * 懒加载：仅真正进入主界面时读取 assets；Robolectric 账号/复习测试不触碰。
+     */
+    val seedCatalogStore: SeedCatalogStore by lazy { SeedCatalogStore(appContext) }
+
+    /** 会话 → 种子点的显式关联（本机 prefs，不参与同步）。 */
+    val seedLinkStore: SeedLinkStore by lazy { SeedLinkStore(appContext) }
+
+    /** 首次选择的学习档案（学段 + 学习方向；本机 prefs）。 */
+    val learningProfileStore: LearningProfileStore by lazy { LearningProfileStore(appContext) }
 
     /**
      * 复习数据（`filesDir/learnharness-data/review/state.json`）：进程内共享实例，

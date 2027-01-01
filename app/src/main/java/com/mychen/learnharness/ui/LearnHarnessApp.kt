@@ -71,6 +71,7 @@ import com.mychen.learnharness.ui.screens.ChatScreen
 import com.mychen.learnharness.ui.screens.DiscoverScreen
 import com.mychen.learnharness.ui.screens.HistoryScreen
 import com.mychen.learnharness.ui.screens.KnowledgeMapScreen
+import com.mychen.learnharness.ui.screens.LearningStageOnboardingScreen
 import com.mychen.learnharness.ui.screens.LandingScreen
 import com.mychen.learnharness.ui.screens.LearningOptionsDialog
 import com.mychen.learnharness.ui.screens.NotesScreen
@@ -125,6 +126,10 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
     val review by viewModel.review.collectAsStateWithLifecycle()
     val openReview by viewModel.openReview.collectAsStateWithLifecycle()
     val discover by viewModel.discover.collectAsStateWithLifecycle()
+    val seedCatalog by viewModel.seedCatalog.collectAsStateWithLifecycle()
+    val seedReady by viewModel.seedReady.collectAsStateWithLifecycle()
+    val learningProfile by viewModel.learningProfile.collectAsStateWithLifecycle()
+    val seedSessionLinks by viewModel.seedSessionLinks.collectAsStateWithLifecycle()
     val context = LocalContext.current
 
     var currentTabName by rememberSaveable { mutableStateOf(MainTab.DISCOVER.name) }
@@ -218,6 +223,23 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
         return
     }
 
+    // 1.9.4 首次选择：尚未选择过学段/方向（含老用户升级后首次）先到引导页；
+    // 内置种子快照读取完成前稍等（毫秒级）；目录异常缺失时不阻塞主界面。
+    if (viewModel.onboardingEnabled && learningProfile == null) {
+        if (!seedReady) {
+            LoadingScreen()
+            return
+        }
+        val onboardingCatalog = seedCatalog
+        if (onboardingCatalog != null && onboardingCatalog.stages.isNotEmpty()) {
+            LearningStageOnboardingScreen(
+                catalog = onboardingCatalog,
+                onSave = { profile -> viewModel.saveLearningProfile(profile) },
+            )
+            return
+        }
+    }
+
     val openSession = openSessionId?.let { id -> sessions.firstOrNull { it.id == id } }
 
     if (showAccount) {
@@ -300,6 +322,8 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
             return false
         }
         val id = viewModel.startLearningFromCard(card) ?: return false
+        // 1.9.4：种子卡 → 记录 会话↔种子点 显式关联（该会话产生的要点/复习点亮对应种子点）。
+        viewModel.seedPointIdForCard(card.id)?.let { pointId -> viewModel.linkSeedSession(id, pointId) }
         openSession(id, MainTab.DISCOVER)
         return true
     }
@@ -457,6 +481,8 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                     aiAvailable = configured,
                                     autoReady = loaded,
                                     preferBasic = usingFreeTier,
+                                    seedCatalog = seedCatalog,
+                                    learningProfile = learningProfile,
                                     onToggleFavorite = { viewModel.toggleDiscoverFavorite(it) },
                                     onShareCard = { card ->
                                         if (!shareDiscoverCard(context, card)) {
@@ -477,6 +503,10 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                     onStartReview = { itemId -> startReview(itemId, null, MainTab.MAP) },
                                     onOpenNotes = { goToTab(MainTab.NOTES) },
                                     onStartLearning = { goToTab(MainTab.CHAT) },
+                                    seedCatalog = seedCatalog,
+                                    learningProfile = learningProfile,
+                                    seedSessionLinks = seedSessionLinks,
+                                    onLearnCard = { card -> startLearningFromCard(card) },
                                 )
 
                                 MainTab.CHAT -> LandingScreen(
@@ -565,6 +595,12 @@ fun LearnHarnessApp(viewModel: MainViewModel) {
                                     onUsePro = { viewModel.useProModel() },
                                     onStopPro = { viewModel.stopProModel() },
                                     onUseFree = { viewModel.useFreeModel() },
+                                    seedCatalog = seedCatalog,
+                                    learningProfile = learningProfile,
+                                    onSaveLearningProfile = { profile ->
+                                        viewModel.saveLearningProfile(profile)
+                                        viewModel.notifyUser("学习阶段与方向已更新")
+                                    },
                                     onOpenMenu = { scope.launch { drawerState.open() } },
                                 )
                             }

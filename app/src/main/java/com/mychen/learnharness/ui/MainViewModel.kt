@@ -29,6 +29,9 @@ import com.mychen.learnharness.data.store.InMemoryDiscoverStore
 import com.mychen.learnharness.data.store.InMemoryProStore
 import com.mychen.learnharness.data.store.ProStore
 import com.mychen.learnharness.data.store.SettingsStorage
+import com.mychen.learnharness.data.seed.LearningProfileStore
+import com.mychen.learnharness.data.seed.SeedCatalogStore
+import com.mychen.learnharness.data.seed.SeedLinkStore
 import com.mychen.learnharness.domain.AnswerMessageFormatter
 import com.mychen.learnharness.domain.BaseUrl
 import com.mychen.learnharness.domain.ConversationStart
@@ -43,6 +46,8 @@ import com.mychen.learnharness.domain.discover.DiscoverAiSnapshot
 import com.mychen.learnharness.domain.discover.DiscoverBasis
 import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCatalog
+import com.mychen.learnharness.domain.seed.LearningProfile
+import com.mychen.learnharness.domain.seed.SeedCatalog
 import com.mychen.learnharness.domain.prompt.PromptAssembler
 import com.mychen.learnharness.domain.prompt.ReferenceNotesBuilder
 import com.mychen.learnharness.domain.protocol.MessageParser
@@ -144,6 +149,12 @@ class MainViewModel(
     private val proStore: ProStore = InMemoryProStore(),
     /** 「发现」收藏的本机存储（仅本机，不参与账号同步）。 */
     private val discoverStore: DiscoverStore = InMemoryDiscoverStore(),
+    /** 1.9.4 种子内容库（内置快照 + Supabase 版本更新）；null 时保持旧行为（测试默认）。 */
+    private val seedCatalogStore: SeedCatalogStore? = null,
+    /** 会话 → 种子点显式关联；null 时仅内存保存。 */
+    private val seedLinkStore: SeedLinkStore? = null,
+    /** 首次选择的学习档案（学段 + 方向）；null 时不启用首次引导。 */
+    private val learningProfileStore: LearningProfileStore? = null,
 ) : ViewModel() {
 
     val sessions: StateFlow<List<Session>> = repository.sessions
@@ -266,8 +277,49 @@ class MainViewModel(
     )
     val discover: StateFlow<DiscoverUiState> = _discover.asStateFlow()
 
+    // -----------------------------------------------------------------------
+    // 1.9.4 种子内容库：学段/方向档案、种子点显式关联、目录快照
+    // -----------------------------------------------------------------------
+
+    private val _seedCatalog = MutableStateFlow<SeedCatalog?>(null)
+    val seedCatalog: StateFlow<SeedCatalog?> = _seedCatalog.asStateFlow()
+
+    /** 内置快照/缓存是否已加载完成（决定首次引导页是否可显示；原生加载毫秒级）。 */
+    private val _seedReady = MutableStateFlow(seedCatalogStore == null)
+    val seedReady: StateFlow<Boolean> = _seedReady.asStateFlow()
+
+    /** null = 尚未选择（老用户升级后首次也会补选）；选择后保存在本机。 */
+    private val _learningProfile = MutableStateFlow<LearningProfile?>(null)
+    val learningProfile: StateFlow<LearningProfile?> = _learningProfile.asStateFlow()
+
+    /** 是否启用首次「学段 + 方向」引导（仅生产注入 LearningProfileStore 时为 true；直接构造 ViewModel 的测试为 false）。 */
+    val onboardingEnabled: Boolean = learningProfileStore != null
+
+    /** 会话 → 种子点 id（显式关联；云图据此点亮种子点）。 */
+    private val _seedSessionLinks = MutableStateFlow<Map<String, String>>(emptyMap())
+    val seedSessionLinks: StateFlow<Map<String, String>> = _seedSessionLinks.asStateFlow()
+
     init {
         viewModelScope.launch {
+            _learningProfile.value = runCatching { learningProfileStore?.load() }.getOrNull()
+            _seedSessionLinks.value = runCatching { seedLinkStore?.load() }.getOrNull() ?: emptyMap()
+            val catalogStore = seedCatalogStore
+            if (catalogStore != null) {
+                val initialCatalog = withContext(ioDispatcher) {
+                    runCatching { catalogStore.loadInitial() }.getOrNull()
+                }
+                _seedCatalog.value = initialCatalog
+                _seedReady.value = true
+                // 联网按版本更新：不阻塞首屏；失败/离线静默保留内置快照或缓存。
+                launch(ioDispatcher) {
+                    val refreshed = runCatching {
+                        catalogStore.refreshRemote(initialCatalog?.version ?: 0)
+                    }.getOrNull()
+                    if (refreshed != null) _seedCatalog.value = refreshed
+                }
+            } else {
+                _seedReady.value = true
+            }
             val loadedSettings = runCatching { settingsStorage.load() }.getOrDefault(ModelSettings())
             // 默认免费体验（发布者代理）：仅新安装、从未保存过设置且构建含 Supabase 地址时启用。
             // 已有配置（包括用户自己的 Key 或其他服务商）永不被覆盖；测试注入空 URL 时不触发。
@@ -502,6 +554,34 @@ class MainViewModel(
     }
 
     // -----------------------------------------------------------------------
+    // 种子内容库：首次档案、卡片→种子点、会话→种子点显式关联
+    // -----------------------------------------------------------------------
+
+    /** 种子卡 id → 种子点 id（非种子卡/目录未加载返回 null）。 */
+    fun seedPointIdForCard(cardId: String): String? = _seedCatalog.value?.pointByCardId(cardId)?.id
+
+    /** 保存首次/修改后的「学段 + 学习方向」；写盘失败只记录，不阻塞界面。 */
+    fun saveLearningProfile(profile: LearningProfile) {
+        _learningProfile.value = profile
+        runCatching { learningProfileStore?.save(profile) }
+    }
+
+    /** 显式关联：某学习会话来自某个种子点（种子卡/灰点「学习」入口）。 */
+    fun linkSeedSession(sessionId: String, pointId: String) {
+        if (sessionId.isBlank() || pointId.isBlank()) return
+        val store = seedLinkStore
+        _seedSessionLinks.value = runCatching { store?.link(sessionId, pointId) }.getOrNull()
+            ?: (_seedSessionLinks.value + (sessionId to pointId))
+    }
+
+    /** 删除会话时同步移除其显式关联。 */
+    private fun unlinkSeedSession(sessionId: String) {
+        val store = seedLinkStore
+        _seedSessionLinks.value = runCatching { store?.unlinkSession(sessionId) }.getOrNull()
+            ?: (_seedSessionLinks.value - sessionId)
+    }
+
+    // -----------------------------------------------------------------------
     // 发现：AI 根据知识云图生成发现卡（本机保存；只生成卡，不改云图）
     // -----------------------------------------------------------------------
 
@@ -564,7 +644,8 @@ class MainViewModel(
         }.onFailure { notifyUser("移除卡片失败，请重试") }
     }
 
-    private fun discoverCardPool(): List<DiscoverCard> = discoverAiSnapshot.cards + DiscoverCatalog.cards
+    private fun discoverCardPool(): List<DiscoverCard> =
+        discoverAiSnapshot.cards + (_seedCatalog.value?.cards?.takeIf { it.isNotEmpty() } ?: DiscoverCatalog.cards)
 
     private fun buildDiscoverAiContext(direction: String = ""): DiscoverAi.Context {
         val current = _discover.value
@@ -576,6 +657,9 @@ class MainViewModel(
             sessions = repository.sessions.value,
             difficulty = _review.value.settings.quiz.difficulty,
             direction = direction,
+            stageLabel = _seedCatalog.value?.stage(_learningProfile.value?.stageId)?.title.orEmpty(),
+            directionLabels = _learningProfile.value?.directions.orEmpty()
+                .mapNotNull { _seedCatalog.value?.cluster(it)?.title },
         )
     }
 
@@ -602,7 +686,7 @@ class MainViewModel(
                 // 把本次生成使用的云图基础冻结进卡片：之后卡片详情显示“生成时记录”，
                 // 从卡片开始学习时也原样带入会话（旧卡无 basis 时回退当前记录）。
                 val basis = DiscoverAi.basisFrom(context, now)
-                val existingTitles = DiscoverCatalog.cards.map { it.title } +
+                val existingTitles = (_seedCatalog.value?.cards?.takeIf { it.isNotEmpty() } ?: DiscoverCatalog.cards).map { it.title } +
                     discoverAiSnapshot.cards.map { it.title }
                 val baseRequest = DiscoverAi.buildRequest(context, existingTitles)
                 // 免费体验上游是智谱 GLM（默认开启思考模式）：发现卡生成显式关闭思考，
@@ -756,11 +840,16 @@ class MainViewModel(
                 runCatching { reviewStore?.clearAll() }
         // 发现页收藏同样属于本机数据。
                 runCatching { discoverStore.clear() }
+                // 1.9.4：种子点显式关联与学习档案也属于本机数据。
+                runCatching { seedLinkStore?.clear() }
+                runCatching { learningProfileStore?.clear() }
             }
             _settings.value = ModelSettings()
             _review.value = ReviewUiState()
             _discover.value = DiscoverUiState()
             discoverAiSnapshot = DiscoverAiSnapshot()
+            _seedSessionLinks.value = emptyMap()
+            _learningProfile.value = null
             proManager?.reset()
             withContext(ioDispatcher) { runCatching { reminderScheduling?.scheduleAll() } }
             // 清空本地数据同时解除本机账号绑定、token 与保险库本地信封；不删除云端数据（重新登录可恢复）。
@@ -1732,6 +1821,7 @@ class MainViewModel(
         if (voiceSessionId == sessionId) cancelVoice()
         viewModelScope.launch(ioDispatcher) {
             val ok = repository.deleteSession(sessionId)
+            unlinkSeedSession(sessionId)
             pruneNoteSelection()
             if (!ok) notifyUser("删除会话失败，请重试")
             onLocalDataChanged()
@@ -2007,6 +2097,9 @@ class MainViewModel(
         private val freeTierSupabaseUrl: String = "",
         private val proStore: ProStore = InMemoryProStore(),
         private val discoverStore: DiscoverStore = InMemoryDiscoverStore(),
+        private val seedCatalogStore: SeedCatalogStore? = null,
+        private val seedLinkStore: SeedLinkStore? = null,
+        private val learningProfileStore: LearningProfileStore? = null,
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
@@ -2024,6 +2117,9 @@ class MainViewModel(
                     freeTierSupabaseUrl = freeTierSupabaseUrl,
                     proStore = proStore,
                     discoverStore = discoverStore,
+                    seedCatalogStore = seedCatalogStore,
+                    seedLinkStore = seedLinkStore,
+                    learningProfileStore = learningProfileStore,
                 ) as T
             }
             throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")

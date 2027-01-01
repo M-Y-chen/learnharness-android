@@ -88,7 +88,7 @@ object DiscoverShareImage {
         }
 
         // 1.9.3 起界面不强调 AI：封面只保留分类/难度/时长；AI 声明仅在文末免责句中出现。
-        val meta = "${card.category.label} · ${card.level.label} · 约 ${card.readMinutes} 分钟"
+    val meta = "${card.subjectLabel ?: card.category.label} · ${card.level.label} · 约 ${card.readMinutes} 分钟"
         val titleLayout = textLayout(card.title.trim(), titlePaint, contentWidth, spacing = 8f)
         val summaryLayout = textLayout(card.summary.trim(), summaryPaint, contentWidth, spacing = 8f)
         val bodyLayout = textLayout(card.body.trim(), bodyPaint, contentWidth, spacing = 12f)

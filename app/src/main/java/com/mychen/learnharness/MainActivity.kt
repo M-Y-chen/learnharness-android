@@ -40,6 +40,9 @@ class MainActivity : ComponentActivity() {
             freeTierSupabaseUrl = SupabaseConfig.fromBuildConfig().url,
             proStore = app.container.proStore,
             discoverStore = app.container.discoverStore,
+            seedCatalogStore = app.container.seedCatalogStore,
+            seedLinkStore = app.container.seedLinkStore,
+            learningProfileStore = app.container.learningProfileStore,
         )
     }
 

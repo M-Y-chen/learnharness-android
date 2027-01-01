@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
@@ -64,6 +65,9 @@ import com.mychen.learnharness.domain.discover.DiscoverCard
 import com.mychen.learnharness.domain.discover.DiscoverCatalog
 import com.mychen.learnharness.domain.discover.DiscoverCategory
 import com.mychen.learnharness.domain.discover.DiscoverRecommender
+import com.mychen.learnharness.domain.seed.LearningProfile
+import com.mychen.learnharness.domain.seed.SeedCatalog
+import com.mychen.learnharness.domain.seed.SeedCluster
 import com.mychen.learnharness.review.Difficulty
 import com.mychen.learnharness.review.ReviewUiState
 import com.mychen.learnharness.ui.components.EmptyState
@@ -82,18 +86,20 @@ private const val FILTER_BASIC = "basic"
 private const val FILTER_FAVORITES = "favorites"
 
 /**
- * 发现首页（1.9.3 起对齐 Windows 桌面版：单列列表、黑白灰、说明收进隐藏菜单）。
+ * 发现首页（1.9.4：种子内容库 + 首次规则；沿用 1.9.3 桌面版的单列列表与隐藏说明）。
  *
- * - Pro / 自定义老师默认「推荐」：优先展示由当前老师根据知识云图生成的卡（[DiscoverCard.isAi]），
- *   不足时用内置基础卡补位；学习/云图/收藏变化或超过 24 小时会自动生成一批；也可点右上角
- *   刷新「换一批」，或在「⋯」里填写一次性的「想探索的方向」。
- * - 免费体验（[preferBasic] = true）默认「基础卡」，不自动生成；主动切到「推荐」时才按需生成。
- * - 顶栏只保留菜单、刷新与「⋯」（想探索的方向 / 推荐说明）；筛选=「推荐 / 基础卡 / 收藏」
- *   三段 +「分类」弹层；不再有说明行、页码与轮播。
- * - 单列每行：左侧小缩略图 + 右侧衬线标题、一句话摘要、一行「分类 · 分钟」；右端收藏星标。
- * - 1.9.3 起不强调 AI：界面不显示 AI 角标；「AI」只保留在隐藏说明的免责声明（AI 生成内容仅供学习参考…）。
- * - 卡片详情为全屏面板：顶栏关闭/收藏/分享/「⋯」（生成说明、移除这张卡）；正文、你的基础、
- *   底部主按钮「学习这张卡」；难度、完整内容在详情查看。
+ * - 种子内容库（[seedCatalog]）：按所选学段与学习方向（[learningProfile]）过滤推荐 / 基础卡 / 分类；
+ *   收藏显示全部。推荐 = AI 卡（若有，最新在前）+ 种子推荐卡（不再用基础卡补位）；基础卡 = 非推荐种子卡
+ *   （含按学段归入的 32 张经典卡）。无 catalog 时回退旧的内置 32 张卡逻辑（兜底/旧测试）。
+ * - 无学习记录（无会话、无知识要点、无复习条目；收藏不算）：所有人默认「推荐」= 所选学段+方向的种子推荐卡，
+ *   不调用 AI、零等待。
+ * - 有学习记录：Pro / 自定义老师默认「推荐」并按条件自动生成；免费体验（[preferBasic] = true）默认「基础卡」，
+ *   仅主动切到「推荐」、点刷新或填写方向时按需生成；从种子卡学习返回不触发免费自动生成。
+ * - 顶栏只保留菜单、刷新与「⋯」（想探索的方向 / 推荐说明）；筛选=「推荐 / 基础卡 / 收藏」三段 +「分类」弹层；
+ *   切换筛选回到列表顶部。
+ * - 单列每行：左侧小缩略图 + 右侧衬线标题、一句话摘要、一行「学科 · 分钟」；右端收藏星标。
+ * - 不强调 AI：界面不显示 AI 角标；AI 免责仅在隐藏的推荐说明与生成说明中。
+ * - 卡片详情为全屏面板：顶栏关闭/收藏/分享/「⋯」；正文、你的基础、底部主按钮「学习这张卡」。
  * - 收藏仅本机保存；分享生成卡片图片并打开系统分享；不保存“发布”状态，非公共社区。
  */
 @Composable
@@ -111,6 +117,10 @@ fun DiscoverScreen(
     autoReady: Boolean = true,
     /** 免费体验：默认展示基础卡；AI 推荐仅在用户主动切到该 Tab 时生成（Pro/自定义仍默认 AI）。 */
     preferBasic: Boolean = false,
+    /** 1.9.4 种子内容库；null 时回退旧的 32 张内置卡逻辑（兼容旧测试）。 */
+    seedCatalog: SeedCatalog? = null,
+    /** 首次选择的学习档案（学段 + 学习方向）；null 时不做学段/方向过滤（兼容旧测试）。 */
+    learningProfile: LearningProfile? = null,
     onToggleFavorite: (String) -> Unit = {},
     onShareCard: (DiscoverCard) -> Unit = {},
     onLearnCard: (DiscoverCard) -> Unit = {},
@@ -121,30 +131,97 @@ fun DiscoverScreen(
     modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
+
+    // 1.9.4：「无学习记录」= 无会话、无知识要点、无复习条目；收藏不算。
+    val hasLearningRecords = sessions.isNotEmpty() || notes.isNotEmpty() || review.items.isNotEmpty()
+
+    // 种子范围：所选学段 + 所选方向（catalog 存在但档案为空时展示全库，容错/测试）。
+    val seedActive = seedCatalog != null && !seedCatalog.isEmpty
+    val scopedClusters: List<SeedCluster> = remember(seedCatalog, learningProfile) {
+        val catalog = seedCatalog ?: return@remember emptyList<SeedCluster>()
+        val profile = learningProfile
+        val stageId = profile?.stageId?.takeIf { catalog.stage(it) != null }
+        if (stageId == null) {
+            catalog.clusters
+        } else {
+            val dirs = profile.directions.filter { catalog.cluster(it)?.stageId == stageId }.toSet()
+            catalog.clustersFor(stageId, dirs.takeIf { it.isNotEmpty() })
+        }
+    }
+    val scopedClusterIds = remember(scopedClusters) { scopedClusters.map { it.id }.toSet() }
+    val scopedPoints = remember(seedCatalog, scopedClusterIds) {
+        seedCatalog?.points?.filter { it.clusterId in scopedClusterIds }.orEmpty()
+    }
+    val seedRecommended = remember(seedCatalog, scopedPoints) {
+        if (!seedActive) emptyList() else scopedPoints.filter { it.recommended }.mapNotNull { seedCatalog?.card(it.cardId) }
+    }
+    val seedBase = remember(seedCatalog, scopedPoints) {
+        if (!seedActive) emptyList() else scopedPoints.filter { !it.recommended }.mapNotNull { seedCatalog?.card(it.cardId) }
+    }
+
+    // 首次/无学习记录：所有人默认「推荐」（种子推荐卡），不自动生成；有记录后恢复 免费=基础卡 / Pro=推荐 的分层。
     var filterKey by rememberSaveable {
-        mutableStateOf(if (preferBasic) FILTER_BASIC else FILTER_AI)
+        mutableStateOf(if (preferBasic && hasLearningRecords) FILTER_BASIC else FILTER_AI)
     }
     var lastPreferBasic by rememberSaveable { mutableStateOf(preferBasic) }
+    // 用户是否主动点过「推荐」分段；首次无记录默认落在「推荐」不算主动（从种子卡学习返回不触发免费自动生成）。
+    var aiTabExplicit by rememberSaveable { mutableStateOf(false) }
+    var lastHasRecords by rememberSaveable { mutableStateOf(hasLearningRecords) }
     var selectedCardId by rememberSaveable { mutableStateOf<String?>(null) }
     var showAiDialog by rememberSaveable { mutableStateOf(false) }
     var showAiInfo by rememberSaveable { mutableStateOf(false) }
     var showCategoryDialog by rememberSaveable { mutableStateOf(false) }
     var showOverflowMenu by rememberSaveable { mutableStateOf(false) }
+    val listState = rememberLazyListState()
+    var lastFilterKey by rememberSaveable { mutableStateOf(filterKey) }
+    // 切换「推荐 / 基础卡 / 收藏 / 分类」时回到列表顶部，避免从长列表底部切过去落在中间。
+    LaunchedEffect(filterKey) {
+        if (lastFilterKey != filterKey) {
+            listState.scrollToItem(0)
+            lastFilterKey = filterKey
+        }
+    }
+    // 新一批 AI 卡插入「推荐」最前面时，LazyColumn 会按 key 锚定原来的首项，把新卡留在视口上方；
+    // 若生成开始时用户就在列表顶部，生成结束后回到顶部，让新卡立即可见（在下方浏览时不打断）。
+    var scrollToTopForNewAi by remember { mutableStateOf(false) }
+    var wasAiLoading by remember { mutableStateOf(aiLoading) }
+    LaunchedEffect(aiLoading, filterKey, listState) {
+        if (aiLoading && !wasAiLoading) {
+            scrollToTopForNewAi = filterKey == FILTER_AI && listState.firstVisibleItemIndex == 0
+        } else if (!aiLoading && wasAiLoading) {
+            if (scrollToTopForNewAi && filterKey == FILTER_AI) {
+                listState.scrollToItem(0)
+            }
+            scrollToTopForNewAi = false
+        }
+        wasAiLoading = aiLoading
+    }
 
     // 从设置切换老师后再回发现页：免费层必须落到「基础卡」，不能恢复成之前保存的「AI 推荐」。
     LaunchedEffect(preferBasic) {
         if (lastPreferBasic != preferBasic) {
-            filterKey = if (preferBasic) FILTER_BASIC else FILTER_AI
+            filterKey = if (preferBasic && hasLearningRecords) FILTER_BASIC else FILTER_AI
             lastPreferBasic = preferBasic
         }
     }
-    // 非免费层（Pro/自定义）：进入发现即可后台生成 AI 卡。
-    LaunchedEffect(autoReady, preferBasic) {
-        if (autoReady && !preferBasic) onAutoGenerate()
+    // 首次无记录 → 产生第一条学习记录后恢复分层：免费层回到「基础卡」，不自动生成；Pro 留在「推荐」自动生成。
+    LaunchedEffect(hasLearningRecords) {
+        if (hasLearningRecords && !lastHasRecords && preferBasic && filterKey == FILTER_AI && !aiTabExplicit) {
+            filterKey = FILTER_BASIC
+        }
+        lastHasRecords = hasLearningRecords
     }
-    // 免费体验：不在进入发现时自动消耗免费额度；用户主动切到「AI 推荐」时才生成。
-    LaunchedEffect(autoReady, preferBasic, filterKey, lastPreferBasic) {
-        if (autoReady && preferBasic && filterKey == FILTER_AI && lastPreferBasic == preferBasic) onAutoGenerate()
+    // 非免费层（Pro/自定义）：有学习记录后进入发现即可后台生成；首次无记录零 AI 调用。
+    LaunchedEffect(autoReady, preferBasic, hasLearningRecords) {
+        if (autoReady && !preferBasic && hasLearningRecords) onAutoGenerate()
+    }
+    // 免费体验：有学习记录且用户主动切到「推荐」时才按需生成；从种子卡学习返回不触发。
+    LaunchedEffect(autoReady, preferBasic, filterKey, lastPreferBasic, hasLearningRecords, aiTabExplicit) {
+        if (autoReady && preferBasic && hasLearningRecords && aiTabExplicit &&
+            filterKey == FILTER_AI && lastPreferBasic == preferBasic
+        ) {
+            onAutoGenerate()
+        }
     }
 
     val rankedBuiltIn = remember(cards, sessions, notes, review, difficulty) {
@@ -158,13 +235,39 @@ fun DiscoverScreen(
         DiscoverAi.currentBasis(notes, review, difficulty)
     }
     val aiFeed = remember(aiCards, rankedBuiltIn) { DiscoverAi.aiFeed(aiCards, rankedBuiltIn) }
-    val allCards = remember(aiCards, rankedBuiltIn) { aiCards + rankedBuiltIn }
-    val filtered = remember(filterKey, aiFeed, rankedBuiltIn, allCards, favoriteIds) {
+    val catalogCards = remember(seedCatalog) { seedCatalog?.cards.orEmpty() }
+    // 收藏显示全部（不按学段/方向过滤）。
+    val allCards = remember(aiCards, rankedBuiltIn, seedActive, catalogCards) {
+        if (seedActive) aiCards + catalogCards else aiCards + rankedBuiltIn
+    }
+    // 推荐 = AI 卡（若有，最新在前）+ 种子推荐卡；不再用基础卡补位（基础卡独立在「基础卡」）。
+    // 注意：aiFeed 会用内置卡把 AI 卡补到 4 的整数倍（旧逻辑），有种子库时不能走它，否则会混入未选方向的旧卡。
+    val recommendedFeed = remember(aiCards, aiFeed, seedRecommended, seedActive) {
+        if (seedActive) aiCards + seedRecommended else aiFeed
+    }
+    val baseFeed = remember(rankedBuiltIn, seedBase, seedActive) {
+        if (seedActive) seedBase else rankedBuiltIn
+    }
+    val selectedCluster = seedCatalog?.cluster(filterKey)
+    val filtered = remember(filterKey, recommendedFeed, baseFeed, allCards, favoriteIds, seedActive, selectedCluster) {
         when (filterKey) {
-            FILTER_AI -> aiFeed
-            FILTER_BASIC -> rankedBuiltIn
+            FILTER_AI -> recommendedFeed
+            FILTER_BASIC -> baseFeed
             FILTER_FAVORITES -> allCards.filter { it.id in favoriteIds }
-            else -> allCards.filter { it.category.id == filterKey }
+            else -> if (seedActive) {
+                val cluster = selectedCluster
+                if (cluster != null) {
+                    // 种子卡按所属星系归属；AI 卡按 8 类映射到同 category 的星系。
+                    allCards.filter { card ->
+                        card.seedClusterId == cluster.id || (card.isAi && card.category == cluster.category)
+                    }
+                } else {
+                    val old = DiscoverCategory.fromId(filterKey)
+                    allCards.filter { card -> card.isAi && old != null && card.category == old }
+                }
+            } else {
+                allCards.filter { it.category.id == filterKey }
+            }
         }
     }
     val selectedCard = selectedCardId?.let { id -> allCards.firstOrNull { it.id == id } }
@@ -225,23 +328,28 @@ fun DiscoverScreen(
                         LearnSegment(tag = FILTER_FAVORITES, label = "收藏"),
                     ),
                     selectedTag = if (filterKey in setOf(FILTER_AI, FILTER_BASIC, FILTER_FAVORITES)) filterKey else null,
-                    onSelect = { filterKey = it },
+                    onSelect = {
+                        filterKey = it
+                        if (it == FILTER_AI) aiTabExplicit = true
+                    },
                     modifier = Modifier.weight(1f).testTag("discover_filter_segments"),
                     testTagPrefix = "discover_filter_",
                 )
                 Spacer(Modifier.width(8.dp))
                 CategoryButton(
-                    categoryLabel = if (isCategoryFilter) {
-                        DiscoverCategory.fromId(filterKey)?.label ?: "分类"
-                    } else {
-                        "分类"
+                    categoryLabel = when {
+                        !isCategoryFilter -> "分类"
+                        selectedCluster != null -> selectedCluster.title
+                        else -> DiscoverCategory.fromId(filterKey)?.label ?: "分类"
                     },
                     active = isCategoryFilter,
                     onClick = { showCategoryDialog = true },
                 )
             }
 
-            if (filterKey == FILTER_AI) {
+            if (filterKey == FILTER_AI &&
+                (hasLearningRecords || aiLoading || !aiError.isNullOrBlank() || !aiAvailable)
+            ) {
                 val status = when {
                     !aiAvailable -> "尚未配置老师，配置后可生成推荐。"
                     aiLoading -> "正在生成…"
@@ -280,6 +388,7 @@ fun DiscoverScreen(
             }
         } else {
             LazyColumn(
+                state = listState,
                 modifier = Modifier.fillMaxWidth().weight(1f).testTag("discover_list"),
                 contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 16.dp),
                 verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -332,6 +441,7 @@ fun DiscoverScreen(
     if (showCategoryDialog) {
         DiscoverCategoryDialog(
             selected = if (isCategoryFilter) filterKey else null,
+            clusters = if (seedActive) scopedClusters else emptyList(),
             onSelect = { categoryId ->
                 filterKey = categoryId
                 showCategoryDialog = false
@@ -424,7 +534,7 @@ private fun DiscoverListRow(
                 Spacer(Modifier.height(6.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text = "${card.category.label} · ${card.readMinutes} 分钟",
+                        text = "${card.subjectLabel ?: card.category.label} · ${card.readMinutes} 分钟",
                         style = MaterialTheme.typography.labelSmall,
                         color = colors.onSurfaceVariant,
                         maxLines = 1,
@@ -693,7 +803,7 @@ private fun DiscoverDetailDialog(
                         Spacer(Modifier.height(16.dp))
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(
-                                text = card.category.label,
+                                text = card.subjectLabel ?: card.category.label,
                                 style = MaterialTheme.typography.labelMedium,
                                 color = colors.onSurface,
                                 fontWeight = FontWeight.SemiBold,
@@ -751,7 +861,7 @@ private fun DiscoverDetailDialog(
             "这张卡由当前老师根据知识云图中的要点、收藏与最近学习生成；新卡排在最前，最多保留 30 张（收藏不淘汰）。" +
                 "卡片只保存在本机，不进入知识云图，也不改变掌握度与复习计划。"
         } else {
-            "内置基础卡是固定的原创图文卡，按当前难度与最近学习在本机排序；不调用模型，也不会上传数据。"
+            "这张卡来自预置内容库（按当前学段与学习方向展示），按当前难度与最近学习在本机排序；不调用模型，也不会上传数据。"
         }
         val disclaimer = "AI 生成内容仅供学习参考，可能有误；请以教材或可靠来源为准。"
         LearnInfoDialog(
@@ -928,12 +1038,12 @@ private fun DiscoverAiDialog(
 private fun DiscoverAiInfoDialog(onDismiss: () -> Unit) {
     LearnInfoDialog(
         title = "推荐说明",
-        text = "推荐会优先展示由当前老师根据知识云图中的要点、收藏与最近学习生成的卡片，每批 4 张（不足由基础卡补位）；" +
-            "生成时会把相关标题、摘要与最近学习主题发给当前老师，其余数据只在本机使用。\n\n" +
-            "新批次排在最前，最多保留 30 张（收藏不淘汰）；生成的卡片只保存在本机，不进入知识云图，" +
-            "也不改变掌握度与复习计划。\n\n" +
-            "免费体验默认展示基础卡，切到「推荐」或点刷新才会生成并消耗 1 次免费额度；" +
-            "同一上下文自动失败后 10 分钟内不会自动重试。\n\n" +
+        text = "推荐会先展示由当前老师根据知识云图中的要点、收藏与最近学习生成的卡片（每批 4 张），随后是预置内容库的推荐卡；" +
+            "还没有学习记录时只展示预置推荐卡，不调用模型、不等待生成。\n\n" +
+            "有学习记录后：Pro 与自定义老师默认展示推荐并按需自动生成；免费体验默认展示基础卡，主动切到「推荐」、点刷新或填写方向才会生成并消耗 1 次免费额度；" +
+            "从预置卡学习返回不会自动生成。同一上下文自动失败后 10 分钟内不会自动重试。\n\n" +
+            "生成时会把相关标题、摘要与最近学习主题发给当前老师，其余数据只在本机使用；新批次排在最前，最多保留 30 张（收藏不淘汰）。" +
+            "生成与预置的卡片只在本机使用，不进入知识云图，也不改变掌握度与复习计划。\n\n" +
             "AI 生成内容仅供学习参考，可能有误；请以教材或可靠来源为准。",
         tag = "discover_ai_info_dialog",
         onDismiss = onDismiss,
@@ -944,6 +1054,7 @@ private fun DiscoverAiInfoDialog(onDismiss: () -> Unit) {
 @Composable
 private fun DiscoverCategoryDialog(
     selected: String?,
+    clusters: List<SeedCluster> = emptyList(),
     onSelect: (String) -> Unit,
     onDismiss: () -> Unit,
 ) {
@@ -969,8 +1080,13 @@ private fun DiscoverCategoryDialog(
                         color = colors.onSurface,
                     )
                     Spacer(Modifier.height(8.dp))
-                    DiscoverCategory.entries.forEach { category ->
-                        val isSelected = selected == category.id
+                    val options: List<Pair<String, String>> = if (clusters.isNotEmpty()) {
+                        clusters.map { it.id to it.title }
+                    } else {
+                        DiscoverCategory.entries.map { it.id to it.label }
+                    }
+                    options.forEach { (optionId, optionLabel) ->
+                        val isSelected = selected == optionId
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -979,14 +1095,14 @@ private fun DiscoverCategoryDialog(
                                 .selectable(
                                     selected = isSelected,
                                     role = Role.RadioButton,
-                                    onClick = { onSelect(category.id) },
+                                    onClick = { onSelect(optionId) },
                                 )
-                                .testTag("discover_filter_${category.id}"),
+                                .testTag("discover_filter_$optionId"),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp),
                         ) {
                             Text(
-                                text = category.label,
+                                text = optionLabel,
                                 style = MaterialTheme.typography.bodyLarge,
                                 fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal,
                                 color = if (isSelected) colors.onSurface else colors.onSurfaceVariant,

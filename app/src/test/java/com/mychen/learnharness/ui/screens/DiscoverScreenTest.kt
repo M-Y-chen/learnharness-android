@@ -15,6 +15,8 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import com.mychen.learnharness.data.model.NotePoint
+import com.mychen.learnharness.data.model.Session
+import com.mychen.learnharness.data.model.SessionMode
 import com.mychen.learnharness.domain.discover.DiscoverArt
 import com.mychen.learnharness.domain.discover.DiscoverBasis
 import com.mychen.learnharness.domain.discover.DiscoverBasisPoint
@@ -58,6 +60,15 @@ class DiscoverScreenTest {
     private val deletedAi = mutableListOf<String>()
     private val learned = mutableListOf<DiscoverCard>()
     private var autoGenerateCalls = 0
+
+    /** 占位学习记录：让旧用例处于「已有学习记录」状态（1.9.4：首次无记录不自动生成）；
+     *  文本刻意不命中任何卡片标签，保证本地推荐排序与空上下文一致。 */
+    private val recordSession = Session(
+        id = "seed-record-session",
+        mode = SessionMode.LEARN,
+        title = "占位学习记录",
+        goal = "占位学习记录",
+    )
 
     private fun card(
         id: String,
@@ -105,6 +116,9 @@ class DiscoverScreenTest {
         autoReady: Boolean = true,
         notes: List<NotePoint> = emptyList(),
         preferBasic: Boolean = false,
+        /** false = 首次使用（无会话/要点/复习条目）；默认 true 保持旧用例语义。 */
+        hasRecords: Boolean = true,
+        sessions: List<Session> = emptyList(),
     ) {
         favorites.clear()
         shared.clear()
@@ -123,6 +137,7 @@ class DiscoverScreenTest {
                     aiAvailable = aiAvailable,
                     autoReady = autoReady,
                     notes = notes,
+                    sessions = if (hasRecords && notes.isEmpty() && sessions.isEmpty()) listOf(recordSession) else sessions,
                     preferBasic = preferBasic,
                     onToggleFavorite = { favorites += it },
                     onShareCard = { shared += it },

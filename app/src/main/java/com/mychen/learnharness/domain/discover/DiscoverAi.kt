@@ -68,6 +68,9 @@ object DiscoverAi {
         val recentTopics: List<String> = emptyList(),
         val difficulty: Difficulty = Difficulty.ADAPTIVE,
         val direction: String = "",
+        /** 1.9.4 学习档案：学段（初中/高中/大学/职业教育）与所选学习方向（学科大类名称）。 */
+        val stageLabel: String = "",
+        val directionLabels: List<String> = emptyList(),
     ) {
         val hasCloud: Boolean get() = mastered.isNotEmpty() || learning.isNotEmpty() || notStarted.isNotEmpty()
     }
@@ -92,6 +95,8 @@ object DiscoverAi {
         sessions: List<Session>,
         difficulty: Difficulty,
         direction: String = "",
+        stageLabel: String = "",
+        directionLabels: List<String> = emptyList(),
     ): Context {
         val map = KnowledgeMapBuilder.build(notes, review)
 
@@ -138,6 +143,8 @@ object DiscoverAi {
                 .toList(),
             difficulty = difficulty,
             direction = clip(cleanInline(direction), MAX_DIRECTION_CHARS),
+            stageLabel = clip(cleanInline(stageLabel), 16),
+            directionLabels = directionLabels.map { clip(cleanInline(it), 20) }.filter { it.isNotEmpty() }.distinct().take(8),
         )
     }
 
@@ -229,6 +236,8 @@ object DiscoverAi {
             append("favoriteTags=").append(context.favoriteTags.sorted().joinToString("|")).append('\n')
             append("favoriteCategories=").append(context.favoriteCategories.sorted().joinToString("|")).append('\n')
             append("recentTopics=").append(context.recentTopics.sorted().joinToString("|")).append('\n')
+            append("stage=").append(context.stageLabel).append('\n')
+            append("directions=").append(context.directionLabels.sorted().joinToString("|")).append('\n')
         }
         val digest = MessageDigest.getInstance("SHA-256").digest(canonical.toByteArray(Charsets.UTF_8))
         return digest.joinToString("") { String.format(Locale.ROOT, "%02x", it) }.take(32)
@@ -254,6 +263,8 @@ object DiscoverAi {
             appendLine("兴趣分类：" + listOrNone(context.favoriteCategories))
             appendLine("最近学习主题：" + listOrNone(context.recentTopics))
             appendLine("【当前出题难度】" + context.difficulty.label + "（" + difficultyHint(context.difficulty) + "）")
+            appendLine("【学习者学段】" + context.stageLabel.ifBlank { "（未指定）" })
+            appendLine("【学习方向】" + listOrNone(context.directionLabels))
             appendLine("【想探索的方向】" + if (context.direction.isBlank()) "（未指定；按云图与兴趣自动选题）" else "《${context.direction}》")
             appendLine("【已有卡片标题（请避免重复）】" + listOrNone(existing))
             append("请生成 ").append(MAX_BATCH).append(" 张知识卡，直接输出 JSON 对象：{\"cards\":[...]}。")
@@ -275,6 +286,7 @@ object DiscoverAi {
         appendLine("选题与写作要求：")
         appendLine("- 生成 ${MAX_BATCH} 张互不重复的卡，尽量来自 ${MAX_BATCH} 个不同分类，优先结合学习者已掌握的内容：至少 1 张是「已掌握内容的延伸、应用或易错点」，至少 1 张是「与已掌握内容或兴趣相近、但学习者尚未学过的新知识」。若没有已掌握内容，则依据兴趣、最近学习和临时方向选题；若仍无线索，生成 ${MAX_BATCH} 张不同学科的基础入门卡。")
         appendLine("- 若提供了「想探索的方向」，至少 2 张必须围绕该方向。")
+        appendLine("- 若提供了「学习者学段」与「学习方向」，请让选题、深度与表述贴合该学段，并优先在所选学习方向的学科内选题（至少 3 张）；方向为空时按云图与兴趣选题。")
         appendLine("- 不要照抄学习者已有的知识要点或已有卡片的标题/正文，也不要重复【已有卡片标题】中的主题；卡片是给学习者的新内容，不要写成对学习者的评价或诊断。")
         appendLine("- title 2–18 个汉字；summary 约 18–32 个汉字（一句话导语，能单独看懂）；body 约 150–300 个汉字、2–3 段，用空行分段，纯文本——不要 Markdown、列表符号、链接、代码块或表情符号；tags 3–5 个中文关键词（每个 2–8 字）；readMinutes 取 1 或 2。")
         appendLine("- 事实准确、表述稳妥：不编造统计数据、引文、人名、年份、研究结论或历史细节；不确定的地方用概括、审慎的说法。不给医疗、投资、法律等专业建议；不包含敏感、歧视或成人内容；不使用真实商标或品牌。")

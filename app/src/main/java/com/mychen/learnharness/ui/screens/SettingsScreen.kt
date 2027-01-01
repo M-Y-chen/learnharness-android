@@ -67,6 +67,8 @@ import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProTier
 import com.mychen.learnharness.domain.ProviderPreset
 import com.mychen.learnharness.domain.SettingsValidator
+import com.mychen.learnharness.domain.seed.LearningProfile
+import com.mychen.learnharness.domain.seed.SeedCatalog
 import com.mychen.learnharness.review.ReviewSettings
 import com.mychen.learnharness.ui.ConnectionTestState
 import com.mychen.learnharness.ui.components.ConfirmDialog
@@ -118,6 +120,10 @@ fun SettingsScreen(
     onStopPro: () -> Unit = {},
     /** 切换到初级教师（免费体验）；默认空实现，保持既有调用/测试兼容。 */
     onUseFree: () -> Unit = {},
+    /** 1.9.4 种子内容库与当前学习档案（设置里可修改学段/学习方向）；默认 null 时隐藏入口（兼容旧测试）。 */
+    seedCatalog: SeedCatalog? = null,
+    learningProfile: LearningProfile? = null,
+    onSaveLearningProfile: (LearningProfile) -> Unit = {},
     /** 打开隐藏菜单（根组件传入）；为 null 时不显示菜单按钮，兼容既有调用/测试。 */
     onOpenMenu: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
@@ -142,6 +148,7 @@ fun SettingsScreen(
     var showAgplDialog by rememberSaveable { mutableStateOf(false) }
     var moreMenuOpen by remember { mutableStateOf(false) }
     var showHelpDialog by rememberSaveable { mutableStateOf(false) }
+    var showProfileDialog by rememberSaveable { mutableStateOf(false) }
     // 高级设置为页面内子页：离开设置再回来默认回到易懂的主设置；旋转/进程重建也回到主设置。
     var showAdvanced by remember { mutableStateOf(false) }
     val scrollState = rememberScrollState()
@@ -657,6 +664,55 @@ fun SettingsScreen(
             }
 
             if (!showAdvanced) {
+            // ---------------- 学习阶段与方向（1.9.4 种子内容库） ----------------
+            if (seedCatalog != null && learningProfile != null) {
+                Spacer(Modifier.height(26.dp))
+                HorizontalDivider(color = colors.outlineVariant)
+                Spacer(Modifier.height(18.dp))
+                Text(
+                    text = "学习阶段与方向",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = colors.onSurface,
+                )
+                Spacer(Modifier.height(8.dp))
+                val stageTitle = seedCatalog.stage(learningProfile.stageId)?.title ?: learningProfile.stageId
+                val directionTitles = learningProfile.directions.mapNotNull { seedCatalog.cluster(it)?.title }
+                    .ifEmpty { learningProfile.directions }
+                Surface(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("settings_learning_profile")
+                        .clickable(role = Role.Button) { showProfileDialog = true },
+                    shape = RoundedCornerShape(12.dp),
+                    color = colors.surfaceContainerLow,
+                    border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.7f)),
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "$stageTitle · ${directionTitles.joinToString("、")}",
+                                style = MaterialTheme.typography.titleSmall,
+                                color = colors.onSurface,
+                            )
+                            Spacer(Modifier.height(2.dp))
+                            Text(
+                                text = "推荐、基础卡、分类与知识星系按学段和方向显示；收藏显示全部。",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.onSurfaceVariant,
+                            )
+                        }
+                        Text(
+                            text = "修改",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = colors.primary,
+                        )
+                    }
+                }
+            }
+
             // ---------------- 出题与复习 ----------------
             Spacer(Modifier.height(26.dp))
             HorizontalDivider(color = colors.outlineVariant)
@@ -805,7 +861,7 @@ fun SettingsScreen(
     if (showClearDialog) {
         ConfirmDialog(
             title = "清空本地数据？",
-            text = "将删除本机保存的全部会话、知识要点、设置与 API Key，并解除本机账号绑定、清除登录状态与保险库缓存；不会删除云端数据（重新登录可恢复）。本机数据清除后无法恢复。",
+            text = "将删除本机保存的全部会话、知识要点、设置、学习阶段与方向档案、API Key 与种子点关联，并解除本机账号绑定、清除登录状态与保险库缓存；不会删除云端数据（重新登录可恢复）。本机数据清除后无法恢复。",
             confirmLabel = "全部清空",
             destructive = true,
             onConfirm = {
@@ -829,6 +885,17 @@ fun SettingsScreen(
             showAdvanced = showAdvanced,
             modeNote = modeNote,
             onDismiss = { showHelpDialog = false },
+        )
+    }
+    if (showProfileDialog && seedCatalog != null && learningProfile != null) {
+        LearningProfileDialog(
+            catalog = seedCatalog,
+            initial = learningProfile,
+            onSave = { profile ->
+                showProfileDialog = false
+                onSaveLearningProfile(profile)
+            },
+            onDismiss = { showProfileDialog = false },
         )
     }
 }

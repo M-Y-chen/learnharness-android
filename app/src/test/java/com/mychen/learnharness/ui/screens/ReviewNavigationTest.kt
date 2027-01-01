@@ -12,6 +12,8 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.test.core.app.ApplicationProvider
 import com.mychen.learnharness.MainActivity
+import com.mychen.learnharness.data.seed.LearningProfileStore
+import com.mychen.learnharness.domain.seed.LearningProfile
 import org.junit.After
 import org.junit.Assert.assertFalse
 import org.junit.Rule
@@ -45,6 +47,13 @@ class ReviewNavigationTest {
     }
 
     private fun launch(intent: Intent? = null): MainActivity {
+        // 1.9.4：首次进入主界面前须先有「学段 + 学习方向」档案（引导页）；本组测试聚焦通知导航，
+        // 先写入一个最小档案，等价于已完成首次选择的老用户。
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        val profiles = LearningProfileStore(app)
+        if (profiles.load() == null) {
+            profiles.save(LearningProfile(stageId = "junior", directions = listOf("junior-math")))
+        }
         val c = if (intent != null) {
             Robolectric.buildActivity(MainActivity::class.java, intent)
         } else {
@@ -198,7 +207,9 @@ class ReviewNavigationTest {
         // 云图：测试数据为空时显示空状态。
         clickPrimary("primary_tab_map")
         waitForMap()
-        composeRule.onNodeWithTag("map_empty_start").assertExists()
+        // 1.9.4：有种子内容库时，无学习记录也显示预置知识星系的灰色骨架（不再空态）。
+        composeRule.onNodeWithTag("map_summary").assertExists()
+        composeRule.onNodeWithTag("map_empty_start").assertDoesNotExist()
         composeRule.onNodeWithTag("primary_tab_map").assertIsDisplayed()
 
         // 回到发现。

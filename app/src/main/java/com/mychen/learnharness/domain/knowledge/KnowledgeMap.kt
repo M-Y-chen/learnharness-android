@@ -74,6 +74,19 @@ data class KnowledgeNode(
     val reps: Int = 0,
     val dueDay: String? = null,
     val lastRating: Int? = null,
+    // ---- 1.9.4 种子内容库字段（仅 seed:<id> 节点非空；普通节点保持默认） ----
+    /** 对应的种子知识点 id；非种子节点为 null。 */
+    val seedPointId: String? = null,
+    /** 种子点的一句话简介（未点亮时详情展示）。 */
+    val seedSummary: String? = null,
+    /** 关联的种子卡片 id（未点亮时展示卡片正文并可「学习这个知识点」）。 */
+    val seedCardId: String? = null,
+    /** 该种子点是否推荐卡（推荐卡在推荐/基础卡中的归属）。 */
+    val seedRecommended: Boolean = false,
+    /** 已关联到该种子点的用户要点标题（可能多条；正文取最近一条）。 */
+    val linkedNoteTitles: List<String> = emptyList(),
+    /** 1.9.4 v2：与其它种子点的关联（内容标注的主题/先修关系 + 同一学习会话的关联）；用于星图小簇与连线。 */
+    val seedRelatedPointIds: List<String> = emptyList(),
 )
 
 /**
@@ -86,6 +99,13 @@ data class KnowledgeCluster(
     val id: String,
     val title: String,
     val nodes: List<KnowledgeNode> = emptyList(),
+    // ---- 1.9.4 种子星系字段（普通聚类保持默认） ----
+    /** 种子星系的领域色（#RRGGBB）；普通聚类为 null（用中性星色）。 */
+    val color: String? = null,
+    /** 种子星系所属学段 id；普通聚类为 null。 */
+    val stageId: String? = null,
+    /** 是否种子星系（云图/框图按领域色星云渲染）。 */
+    val seedCluster: Boolean = false,
 )
 
 /**

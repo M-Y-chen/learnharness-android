@@ -170,4 +170,11 @@ data class DiscoverCard(
     val isAi: Boolean = false,
     /** AI 卡生成时的系统记录基础；内置卡与旧版 AI 卡为 null（显示/学习时用当前记录）。 */
     val basis: DiscoverBasis? = null,
+    /**
+     * 1.9.4 种子内容库：所属「学段 × 学科大类」的显示名（如「经济与管理」「职业教育·信息技术」中的学科名）。
+     * null 表示旧的内置/AI 卡，回退到 [category].label 显示。
+     */
+    val subjectLabel: String? = null,
+    /** 1.9.4 种子内容库：所属星系（cluster）id；null 表示非种子卡。 */
+    val seedClusterId: String? = null,
 )

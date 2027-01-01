@@ -17,6 +17,11 @@ import androidx.compose.ui.test.performTextReplacement
 import com.mychen.learnharness.data.model.ModelSettings
 import com.mychen.learnharness.domain.FreeTier
 import com.mychen.learnharness.domain.ProviderPreset
+import com.mychen.learnharness.domain.discover.DiscoverCategory
+import com.mychen.learnharness.domain.seed.LearningProfile
+import com.mychen.learnharness.domain.seed.SeedCatalog
+import com.mychen.learnharness.domain.seed.SeedCluster
+import com.mychen.learnharness.domain.seed.SeedStage
 import com.mychen.learnharness.network.ConnectionTestResult
 import com.mychen.learnharness.ui.ConnectionTestState
 import com.mychen.learnharness.ui.theme.LearnHarnessTheme
@@ -45,6 +50,9 @@ class SettingsScreenTest {
         initialState: ConnectionTestState = ConnectionTestState.Idle,
         saveResult: Boolean = true,
         enterAdvanced: Boolean = false,
+        seedCatalog: SeedCatalog? = null,
+        learningProfile: LearningProfile? = null,
+        onSaveLearningProfile: (LearningProfile) -> Unit = {},
     ) {
         val settingsState = mutableStateOf(initial)
         val connectionState = mutableStateOf(initialState)
@@ -64,6 +72,9 @@ class SettingsScreenTest {
                     },
                     onClearTestResult = { connectionState.value = ConnectionTestState.Idle },
                     onClearAllData = { clearCalls++ },
+                    seedCatalog = seedCatalog,
+                    learningProfile = learningProfile,
+                    onSaveLearningProfile = onSaveLearningProfile,
                 )
             }
         }
@@ -76,6 +87,47 @@ class SettingsScreenTest {
 
     private fun fieldText(tag: String): String =
         composeRule.onNodeWithTag(tag).fetchSemanticsNode().config[SemanticsProperties.EditableText].text
+
+    // -----------------------------------------------------------------------
+    // 1.9.4 学习阶段与方向（设置里可修改）
+    // -----------------------------------------------------------------------
+
+    @Test
+    fun `learning stage and directions can be changed from settings`() {
+        val catalog = SeedCatalog(
+            version = 1,
+            stages = listOf(
+                SeedStage("junior", "初中", "初中内容", 1),
+                SeedStage("senior", "高中", "高中内容", 2),
+            ),
+            clusters = listOf(
+                SeedCluster("junior-math", "junior", "数学", DiscoverCategory.MATH, "#E6B450", 1),
+                SeedCluster("junior-physics", "junior", "物理", DiscoverCategory.PHYSICS, "#5B9CF6", 2),
+                SeedCluster("senior-math", "senior", "数学", DiscoverCategory.MATH, "#E6B450", 1),
+            ),
+        )
+        val saved = mutableListOf<LearningProfile>()
+        setSettings(
+            seedCatalog = catalog,
+            learningProfile = LearningProfile("junior", listOf("junior-math")),
+            onSaveLearningProfile = { saved += it },
+        )
+
+        composeRule.onNodeWithTag("settings_learning_profile").performScrollTo().assertExists()
+        composeRule.onNodeWithText("初中 · 数学").assertExists()
+        composeRule.onNodeWithTag("settings_learning_profile").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("learning_profile_dialog").assertExists()
+        composeRule.onNodeWithTag("profile_stage_senior").performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("profile_direction_senior-math").assertIsSelected()
+        composeRule.onNodeWithTag("learning_profile_save").performClick()
+        composeRule.waitForIdle()
+        composeRule.runOnIdle {
+            assertEquals(listOf(LearningProfile("senior", listOf("senior-math"))), saved)
+        }
+        composeRule.onNodeWithTag("learning_profile_dialog").assertDoesNotExist()
+    }
 
     // -----------------------------------------------------------------------
     // 表单展示 / 关于 / 隐私
@@ -100,7 +152,7 @@ class SettingsScreenTest {
 
         // 关于：显示名、版本、原创品牌/图标声明、非官方社区二创声明、本项目/上游源码、技术标识、AGPL 与隐私说明
         composeRule.onNodeWithText("理阶").assertExists()
-        composeRule.onNodeWithText("版本 1.9.3-preview（13）").performScrollTo().assertExists()
+        composeRule.onNodeWithText("版本 1.9.4-preview（14）").performScrollTo().assertExists()
         composeRule.onNodeWithText("非官方社区中文二创版", substring = true).assertExists()
         composeRule.onNodeWithText("LearnHarness（AGPL-3.0）", substring = true).assertExists()
         composeRule.onNodeWithText("与上游项目没有隶属关系，也未获得其背书", substring = true).assertExists()
