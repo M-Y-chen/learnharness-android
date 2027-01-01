@@ -1,6 +1,6 @@
 # 理阶 Android 1.9.4-preview — 预置种子内容库、首次选择与知识星系
 
-> **状态：候选，尚未发布。** 2026-12-31 完成实现、测试、构建、签名与全新环境浅/深验收；**v2 星图改版**（星系内按真实关联聚成小簇、固定随机布局、星图不显示标题；框图保留标题）与内容 **v2**（`related_point_ids`）已并入并重新验收。**等待用户确认截图与 96 张新增卡文案后再发布**（GitHub 预发布 + 官网 + 文档回填均未执行）。
+> **状态：已发布预览版（2027-01-01）。** 2026-12-31 完成实现、测试、构建、签名与全新环境浅/深验收；**v2 星图改版**（星系内按真实关联聚成小簇、固定随机布局、星图不显示标题；框图保留标题）与内容 **v2**（`related_point_ids`）已并入并重新验收。2027-01-01 经用户确认后发布：GitHub 预发布 `v1.9.4-preview`（release id `506012044`，target `3c6c6d324028679e42879750c628b5c368c958df`）、官网已切换（页面提交 `807e2774502a58ce7b4debc2a1fe1a4ac35a2045`，线上 29/29）、文档已回填；稳定版 `latest` 仍为 v1.3.0。详见 §12。
 > 基线：1.9.3-preview（versionCode 13）→ 本版 **1.9.4-preview / versionCode 14**。
 
 ## 1. 这一版做了什么
@@ -177,20 +177,20 @@
   - `SettingsScreenTest` 新增：设置里入口显示当前档案、打开弹窗切换学段并保存。
 - 既有测试兼容：`DiscoverScreenTest` 旧「Pro 默认自动生成」用例通过占位学习记录保持原语义；`KnowledgeMapScreenTest` 手势/点击测试在「按在节点上也参与手势」的新检测下通过；`ReviewNavigationTest` 通知导航集成测试通过（预置档案后）。
 
-## 9. 构建、签名与 APK（本地候选）
+## 9. 构建、签名与 APK（已发布）
 
 - 构建：`gradle :app:assembleRelease` → BUILD SUCCESSFUL；`zipalign -f -p 4` → `apksigner sign`（发布密钥，v1 关 / v2+v3 开 / v4 关）。
-- **候选 APK**：`F:\Study\learnharness-release\Lijie-1.9.4-preview.apk`
+- **发布 APK**：`F:\Study\learnharness-release\Lijie-1.9.4-preview.apk`
   - **10,449,039 字节**（1.9.3 为 10,297,611，增加 151,428 字节，主要为内置种子快照 v2 与星图改版）
 - **SHA-256 `019f23dde16cea94546d9e9ddc60bcc6a9eb6661b20237f83edb14c432d95281`**
   - `versionName=1.9.4-preview` / `versionCode=14`；`minSdk 26` / `targetSdk 36`
   - 签名 v2 + v3；证书 SHA-256 指纹 `18d2dc8989a7ba50d9d189aa47257fdcae3de4ff07a36de9f7647348850e0191`（与 1.0.0–1.9.3 相同发布密钥）
   - 构建/签名脚本：`F:\Study\qingxue-work\seed-1.9.4\build-sign-194.ps1`（不打印口令）。
-- 未创建 GitHub Release、未改官网、未推远程（待用户确认）。
+- **已发布（2027-01-01）**：GitHub 预发布 `v1.9.4-preview`（release id `506012044`；`draft=false`、`prerelease=true`、`make_latest=false`；target `3c6c6d324028679e42879750c628b5c368c958df`）；资产 `Lijie-1.9.4-preview.apk`（10,449,039 字节；GitHub digest 与本地一致）与 `SHA256SUMS.txt`（91 字节）；公网下载完整核对通过；`releases/latest` 仍为 `v1.3.0`。官网页面提交 `807e2774502a58ce7b4debc2a1fe1a4ac35a2045`，线上浏览器复验 29/29。详见 §12。
 
 ## 10. 验收（全新环境，Android 16 模拟器）
 
-> 截图说明：仓库精选 **42–51 共 10 张**均于 2026-12-31 23:12–23:22 用**最终候选 APK（`019f23dd…`）**在干净 AVD 重拍（42/43/44/45/46/47/48/49/50/51 ← `194-fresh-01/03/09/10/13/16`、`194-dark-04/06`、`194-fresh-05/18b`）。外部 `194-*.png` 共 50 张：其中 `194-v2-*` 5 张为本次新增证据（引导、学习入口、云图说明、点亮态终检、远程 v2 缓存星图），`194-pro-*` 7 张来自较早构建 `580cec76…` 的 Pro 真机验证；另有 `195-pro-01..06-*-final.png`（6 张，浅色）与 `196-pro-dark-00..05-*.png`（6 张，深色）为最终构建的 Pro 真机复验；深色首次引导/发现等未受星图改版影响的旧图保留。星图相关的 44/45/46/47/48/49/51 与我的星团 `194-fresh-13b` 均为最终构建新图。
+> 截图说明：仓库精选 **42–51 共 10 张**均于 2026-12-31 23:12–23:22 用**最终发布 APK（`019f23dd…`）**在干净 AVD 重拍（42/43/44/45/46/47/48/49/50/51 ← `194-fresh-01/03/09/10/13/16`、`194-dark-04/06`、`194-fresh-05/18b`）。外部 `194-*.png` 共 50 张：其中 `194-v2-*` 5 张为本次新增证据（引导、学习入口、云图说明、点亮态终检、远程 v2 缓存星图），`194-pro-*` 7 张来自较早构建 `580cec76…` 的 Pro 真机验证；另有 `195-pro-01..06-*-final.png`（6 张，浅色）与 `196-pro-dark-00..05-*.png`（6 张，深色）为最终构建的 Pro 真机复验；深色首次引导/发现等未受星图改版影响的旧图保留。星图相关的 44/45/46/47/48/49/51 与我的星团 `194-fresh-13b` 均为最终构建新图。
 
 环境：干净 AVD `lh_fresh`（android-36 google_apis x86_64，1080×2400 / 420dpi / 2GB），`pm clear com.mychen.qingxue` 后全新安装最终 APK（`019f23dd…`，versionCode 14），系统浅色→深色→浅色切换验证。原 `lh_android`（1.9.3-preview + Pro 数据）保持停机未动；按用户指示不做旧用户升级专项。脚本：`F:\Study\qingxue-work\seed-1.9.4\e2e-*.mjs`；截图：`F:\Study\qingxue-work\free-llm\free-discover-debug\e2e\194-*.png`（50 张：fresh 27 / dark 11 / pro 7 / v2 5）+ `195-pro-*.png`（6 张，最终构建 Pro）。
 
@@ -252,7 +252,7 @@
 | v2 缓存内容 | ✅ `version=2`、`publishedAt=2026-12-30T16:00:00+00:00`、4/28/128/128 |
 | v2 逐项与关联 | ✅ 学段/星系/点/卡顺序一致；**128 点 × 10 字段（含 `relatedPointIds`）与内置快照逐项一致**；96 点有关联、**62 条边**、关联对称且同星系；卡片正文一致（缓存省略默认 `basis=null`）；**15 项 PASS**（`catalog-cache-v2-analysis.json`） |
 | v2 远程缓存星图 | ✅ 临时构建加载远程缓存后打开云图：`2/2/33`、无标题、关联小簇正常（`194-v2-05-map-from-remote-v2.png`） |
-| 恢复最终候选 APK | ✅ 恢复 v2 资产与最终 APK（`019f23dd…`，**10,449,039 字节**）并重新安装：远程 v2 缓存保留，云图仍 `2/2/33`、无标题；最终 APK 内置 v2 与远程缓存内容一致 |
+| 恢复最终发布 APK | ✅ 恢复 v2 资产与最终 APK（`019f23dd…`，**10,449,039 字节**）并重新安装：远程 v2 缓存保留，云图仍 `2/2/33`、无标题；最终 APK 内置 v2 与远程缓存内容一致 |
 
 > 说明：临时构建（v0 与 v1 资产）只用于触发真实拉取，不随交付；最终交付 APK 始终为内置 v2 的 `019f23dd…`。v1 缓存证据：`device-seed/catalog-cache-from-real-supabase.json`、`-fixed.json`；v2 缓存证据：`device-seed/catalog-cache-from-real-supabase-v2.json`（201,946 字节含换行）与 `device-seed/catalog-cache-v2-analysis.json`。恢复最终 APK 后设备保留了这份来自真实 Supabase 的 v2 缓存。
 
@@ -307,12 +307,13 @@
 10. **白星聚类名称**：未被吸收的笔记沿用来源会话标题（本验收为「我的自学记录」），不强制统一叫「我的星团」。
 11. **文案**：96 张新增卡经过内容组自查 + 自动校验（字段/字数/唯一性/别名冲突/经典卡归属）；关联边经过 4 个内容组自查 + 构建脚本硬校验（对称/同星系/度数/分量/每星系边数）；最终编辑口径（如个别术语「表现型」等）由用户在确认阶段定夺；详见内容审阅文档。
 12. 2 条既有跳过测试（Windows 宿主）未变；未测平板/折叠屏/360dp 极窄屏/真实多指触控/长期深色 OLED；外部 50 张 `194-*` 证据中有旧构建留存图（首次深色引导/发现等未受星图改版影响的项目，以及较早构建的 Pro 7 张）+ 12 张最终构建 Pro 截图（浅色 `195-pro-*` 6 张、深色 `196-pro-dark-*` 6 张），仓库 42–51 均为最终 APK；官网功能卡/截图仍为 1.3.0 旧品牌时期内容，未重拍。
-13. 本版仍为**候选**：GitHub 预发布、官网切换、README/外部交付说明回填均待用户确认后执行。
+13. 本版已于 2027-01-01 作为预览版发布（GitHub 预发布 `v1.9.4-preview` / release id `506012044`；官网已上架；稳定版 `latest` 仍为 v1.3.0）；发布记录见 §12。
 
-## 12. 待用户确认后的发布步骤（尚未执行）
+## 12. 发布记录（2027-01-01，已执行）
 
-1. 用户审阅：截图（浅/深）+ [SEED_CONTENT_1.9.4.md](SEED_CONTENT_1.9.4.md)（96 张新卡原文）。
-2. 必要时微调内容/文案 → 重新生成快照与 SQL（若内容变化需同步更新 Supabase 并递增 `content_meta.version`）→ 重跑测试、重签 APK。
-3. Android：提交 → 远程推送 → 创建 GitHub 预发布 `v1.9.4-preview`（`prerelease=true`、`make_latest=false`）并上传 APK + `SHA256SUMS.txt` → 公网完整下载校验。
-4. 官网：更新中英文版本行、下载卡、预览说明与 README；等待 Pages → 线上复验（沿用 1.9.3 的 29 项检查，新增种子内容说明）→ 文档回填真实提交/release id/校验值。
-5. 保持 `releases/latest` 为稳定版 v1.3.0；不合并成正式版。
+1. **用户确认**：2027-01-01 09:24（北京时间）用户回复「确认发布」。
+2. **Android 代码与文档提交**：本地 `0d0dc3df…`（基于本地父提交 `a2090cc…`，树 `e3341dfb…`）；远端 `main` 当时为 `a8fc265…`（树与本地父提交相同）。经 GitHub API 在真实远端父提交 `a8fc265…` 上重放同一树，生成远端提交 **`3c6c6d324028679e42879750c628b5c368c958df`**（树 `e3341dfb…` 与本地一致；52 个文件变更；`push-android-194.log`）。本地仓库已 reset 到该远端提交。
+3. **GitHub 预发布**：`v1.9.4-preview`，release id **`506012044`**；`draft=false`、`prerelease=true`、`make_latest=false`；target `3c6c6d324028679e42879750c628b5c368c958df`；资产 `Lijie-1.9.4-preview.apk`（**10,449,039 字节**；GitHub digest `sha256:019f23dde16cea94546d9e9ddc60bcc6a9eb6661b20237f83edb14c432d95281`）与 `SHA256SUMS.txt`（91 字节；digest `sha256:8a188ade12c90d1c7ee2b639c567d2fc2144a96681e042c977ce7113c22aa712`）。**公网核对**：APK 完整下载 10,449,039 字节、SHA-256 与本地一致；`SHA256SUMS.txt` 内容一致；APK Range 请求 `206`、`Content-Range: bytes 0-0/10449039`；`releases/latest` 仍为 `v1.3.0`（pre-release，非 latest）。证据 `release-verify-194.json`、`create-android-194-release.log`。
+4. **官网（2027-01-01）**：更新 `index.html` 与 `assets/js/i18n.js`（中英双语版本行、首屏 Android CTA、下载卡文件名/版本/大小 9.96 MB · 10,449,039 字节/SHA-256/复制按钮/Release 与资产链接、预览版说明、旧数据说明含「无学习档案首次启动进入引导页」、OSS/页脚 Release 链接）。页面提交本地 `6279fb22…`（父 `1c56421…`，树 `f80ae255…`）；远端 `main` 当时为 `212bf393…`（树与本地父提交一致），经 GitHub API 在同树推送为远端提交 **`807e2774502a58ce7b4debc2a1fe1a4ac35a2045`**（树 `f80ae255…`；2 个文件变更；`push-site-194.log`）。Pages 部署后，`https://m-y-chen.github.io/` 线上浏览器复验 **29/29**（`site-review-v0194/live/verify.json`；Chrome 无头 1440×900 桌面 + 390×844 移动，中英双语；下载卡版本/大小/SHA/链接/6 条安装说明/功能卡 8/FAQ 11/404/Range 资产均通过）；本地预检 **28/28**（`site-review-v0194/local/`）。首次 live 运行中 `SHA256SUMS.txt` 出现一次 Node fetch 失败，重跑后 `attempt=2` 通过、29/29。
+5. **发布说明与回填**：`F:\Study\qingxue-work\free-llm\RELEASE_NOTES-android-1.9.4-preview.md`、`SHA256SUMS-1.9.4-preview.txt`；Android README / 本文件 / 外部交付说明 / 官网 README 的发布记录由后续 docs 提交回填（不改页面内容）。
+6. 保持 `releases/latest` 为稳定版 v1.3.0；不合并成正式版。后续内容更新按 `content_meta.version` 递增发布。
