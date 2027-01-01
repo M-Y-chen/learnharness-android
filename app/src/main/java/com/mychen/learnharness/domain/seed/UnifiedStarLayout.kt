@@ -8,7 +8,7 @@ import kotlin.math.sqrt
 import kotlin.random.Random
 
 /**
- * 1.9.5 云图改版：**统一 3D 星图**的纯逻辑（不依赖 Android，可在 JVM 单测中直接运行）。
+ * 1.9.5 云图改版：**统一固定视角 2.5D 星图**的纯逻辑（不依赖 Android，可在 JVM 单测中直接运行）。
  *
  * 一张星图同时容纳多个「区域」（学科 = 种子区域，我的星团 = 非种子区域）：
  * - [layout] 把每个区域放到一个椭圆环上的锚点（[REGION_RING_RX] × [REGION_RING_RY]），
@@ -20,7 +20,7 @@ import kotlin.random.Random
  * - 空输入返回空 [Placement]；每个节点恰好一个位置，`regionNodeIndices` 与 `positions` 对齐。
  *
  * 相机与标签（无 Android 依赖，UI 只做状态持有与手势转发）：
- * - [rotateYawPitch] 单指旋转（yaw 不设限，pitch 限制在 ±[PITCH_LIMIT_RAD]）；
+ * - 固定 2.5D 斜视角：投影使用 [DEFAULT_YAW_RAD] / [DEFAULT_PITCH_RAD]，**不提供旋转**；
  * - [zoomAround] 双指缩放（朝捏合中心，zoom 限制在 [ZOOM_MIN]..[ZOOM_MAX]）+ 双指平移，
  *   偏移限制在 ±max(宽, 高) × [OFFSET_LIMIT_FACTOR]，避免拖丢；
  * - [subjectLabelAlpha] / [constellationLabelAlpha] / [nodeLabelAlpha] 是随 zoom 变化的 smoothstep
@@ -39,7 +39,6 @@ object UnifiedStarLayout {
     const val DEFAULT_PITCH_RAD = -0.26f
     const val ZOOM_MIN = 0.70f
     const val ZOOM_MAX = 6.0f
-    const val PITCH_LIMIT_RAD = 1.15f
     const val SCENE_RADIUS_RATIO = 0.32f
 
     /** 学科名淡入起止 zoom；[SUBJECT_LABEL_IN_START] 之前为 0，[SUBJECT_LABEL_IN_END] 之后为 1。 */
@@ -79,12 +78,6 @@ object UnifiedStarLayout {
 
     /** 区域整体（锚点）的 z 小抖动幅度：|z| ≤ 该值；同一区域所有节点共享，保证组内相对距离不变。 */
     const val REGION_Z_JITTER = 0.18f
-
-    /** 单指拖动每像素的 yaw 变化（弧度）。 */
-    const val YAW_PER_PX = 0.0075f
-
-    /** 单指拖动每像素的 pitch 变化（弧度）。 */
-    const val PITCH_PER_PX = 0.006f
 
     /** 相机偏移（offsetX/offsetY）相对 max(宽, 高) 的限幅倍率：±max(宽, 高) × 该值。 */
     const val OFFSET_LIMIT_FACTOR = 2f
@@ -133,10 +126,8 @@ object UnifiedStarLayout {
         val regionOrder: List<String>,
     )
 
-    /** 相机状态：yaw/pitch 视角（弧度）、zoom 缩放、offsetX/offsetY 屏幕平移（px）。 */
+    /** 相机状态：zoom 缩放、offsetX/offsetY 屏幕平移（px）；视角固定为 2.5D 斜视角。 */
     data class CameraState(
-        val yaw: Float,
-        val pitch: Float,
         val zoom: Float,
         val offsetX: Float,
         val offsetY: Float,
@@ -147,7 +138,7 @@ object UnifiedStarLayout {
     // ---------------------------------------------------------------------
 
     /**
-     * 把多个区域排布成一张统一的 3D 星图。
+     * 把多个区域排布成一张统一的固定视角 2.5D 星图。
      *
      * 确定性与输入顺序无关：区域按 id 排序后等弧长分布在椭圆环上（n=1 时锚点在原点）；
      * 每个区域的局部布局只依赖自身 id / nodeCount / groups 与种子区域标记，不受 regions 顺序影响。
@@ -306,21 +297,11 @@ object UnifiedStarLayout {
     }
 
     // ---------------------------------------------------------------------
-    // 相机：旋转 / 缩放 + 平移
+    // 相机：固定 2.5D 视角、缩放 + 平移
     // ---------------------------------------------------------------------
 
     /**
-     * 单指拖动：水平拖动改变 yaw（[YAW_PER_PX] 弧度/px），竖直拖动改变 pitch（[PITCH_PER_PX] 弧度/px）。
-     * pitch 夹紧到 ±[PITCH_LIMIT_RAD]；yaw 不设限（可无限旋转），返回 (yaw, pitch)。
-     */
-    fun rotateYawPitch(yaw: Float, pitch: Float, panX: Float, panY: Float): Pair<Float, Float> {
-        val newYaw = yaw + panX * YAW_PER_PX
-        val newPitch = (pitch + panY * PITCH_PER_PX).coerceIn(-PITCH_LIMIT_RAD, PITCH_LIMIT_RAD)
-        return newYaw to newPitch
-    }
-
-    /**
-     * 双指手势：朝捏合中心缩放 + 双指平移，返回新的相机状态（yaw/pitch 不变）。
+     * 双指手势：朝捏合中心缩放 + 双指平移，返回新的相机状态（固定 2.5D 视角不变）。
      *
      * 记画布中心 (cx, cy)、`f = newZoom / zoom`、`newZoom = (zoom × zoomFactor).coerceIn(ZOOM_MIN, ZOOM_MAX)`：
      * - `newOffsetX = centroidX + panX - cx + f × (offsetX + cx - centroidX)`（y 同理）；
@@ -329,8 +310,6 @@ object UnifiedStarLayout {
      * - offset 最终限制在 ±max(宽, 高) × [OFFSET_LIMIT_FACTOR]，避免拖丢；非有限的 offset 归零。
      */
     fun zoomAround(
-        yaw: Float,
-        pitch: Float,
         zoom: Float,
         offsetX: Float,
         offsetY: Float,
@@ -359,8 +338,6 @@ object UnifiedStarLayout {
             limit,
         )
         return CameraState(
-            yaw = yaw,
-            pitch = pitch,
             zoom = newZoom,
             offsetX = newOffsetX,
             offsetY = newOffsetY,

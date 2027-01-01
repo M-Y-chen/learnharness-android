@@ -43,13 +43,13 @@ import org.robolectric.annotation.Config
 import kotlin.math.hypot
 
 /**
- * 1.9.5 统一 3D 星图（无框图、无学科分卡）：
+ * 1.9.5/1.9.6 统一固定视角 2.5D 星图（无框图、无学科分卡）：
  *  - 当前学段/方向内所有学科画在同一张星图：同星座靠近、同学科成片、不同学科靠距离区分；
  *    自学记录按内容归入相近学科、与相近种子点连线，不再有独立「我的星团/自学记录」分区与标题；
  *  - 画布随主题使用浅色星云（浅色 UI）或深空星云（深色 UI），页面与底部导航跟随主题；
  *  - 默认全图不显示任何文字；放大依次显示 学科名 → 星座主题名 → 知识点标题（只显示当前层级）；
  *  - 顶部只显示已掌握/学习中计数（都为 0 时整行隐藏），不显示未开始与知识点总数；
- *  - 单指拖动旋转、双指捏合朝捏合中心缩放、双指拖动平移、右上角重置；
+ *  - 固定 2.5D 斜视角（不旋转）：双指捏合朝捏合中心缩放、双指拖动平移、单指点按、右上角重置；
  *  - 旧的「框图」按钮/模式切换/tag 全部不存在；点亮/详情/吸收/方向过滤/同会话关联沿用。
  */
 @RunWith(RobolectricTestRunner::class)
@@ -423,13 +423,15 @@ class KnowledgeMapSeedTest {
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("map_info_dialog").assertExists()
         // 一张统一星图 + 按距离区分学科 + 仅画布带星云肌理（浅色/深色各自适配）。
-        composeRule.onNodeWithText("同一张 3D 星图", substring = true).assertExists()
+        composeRule.onNodeWithText("同一张固定视角的 2.5D 星图", substring = true).assertExists()
         composeRule.onNodeWithText("不同学科之间用较远的距离区分", substring = true).assertExists()
         composeRule.onNodeWithText("只有星图画布带星云肌理", substring = true).assertExists()
         composeRule.onNodeWithText("浅色主题使用柔和的浅色星云", substring = true).assertExists()
         composeRule.onNodeWithText("深色主题使用深空星云", substring = true).assertExists()
         // 操作与缩放层级。
-        composeRule.onNodeWithText("单指拖动旋转视角", substring = true).assertExists()
+        composeRule.onNodeWithText("固定 2.5D 视角，不支持拖动旋转", substring = true).assertExists()
+        composeRule.onNodeWithText("单指拖动旋转视角", substring = true).assertDoesNotExist()
+        composeRule.onNodeWithText("单指点按星点", substring = true).assertExists()
         composeRule.onNodeWithText("双指捏合缩放（朝捏合中心放大）", substring = true).assertExists()
         composeRule.onNodeWithText("双指拖动平移", substring = true).assertExists()
         composeRule.onNodeWithText("右上角重置", substring = true).assertExists()
@@ -447,6 +449,8 @@ class KnowledgeMapSeedTest {
         composeRule.onNodeWithText("本地文本相似度", substring = true).assertExists()
         composeRule.onNodeWithText("自学要点归入分野后与种子点采用同一套领域色与掌握度样式", substring = true)
             .assertExists()
+        composeRule.onNodeWithText("纯通用栏目标题", substring = true).assertExists()
+        composeRule.onNodeWithText("只保留在知识要点库中", substring = true).assertExists()
         composeRule.onAllNodesWithText("我的星团", substring = true).assertCountEquals(0)
         composeRule.onAllNodesWithText("我的自学记录", substring = true).assertCountEquals(0)
         // 计数口径：只显示已掌握/学习中，不显示未开始与总数。
@@ -682,14 +686,14 @@ class KnowledgeMapSeedTest {
     // ---------------------------------------------------------------------
 
     @Test
-    fun `single finger drag rotates the 3D map and reset restores projection`() {
+    fun `single finger drag does not rotate the 2_5D map and keeps reset hidden`() {
         setMapSeed(profile = allJunior)
         val canvas = composeRule.onAllNodesWithTag("map_cloud_canvas").onFirst()
         val initial = listOf("jm-1", "jm-2", "jm-3").map { center("map_node_seed:$it") }
         composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(0)
         assertEquals("缩放 1.0 倍", zoomState())
 
-        // 单指拖动：旋转 yaw/pitch（不改变缩放），不误开详情。
+        // 固定 2.5D：单指拖动不旋转、不平移，不出现重置、不误开详情。
         canvas.performTouchInput {
             val c = center
             down(0, c)
@@ -699,30 +703,36 @@ class KnowledgeMapSeedTest {
             up(0)
         }
         composeRule.waitForIdle()
-        composeRule.onNodeWithTag("map_cloud_reset").assertExists()
+        composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(0)
         composeRule.onNodeWithTag("map_node_detail").assertDoesNotExist()
-        val rotated = listOf("jm-1", "jm-2", "jm-3").map { center("map_node_seed:$it") }
-        val moved = initial.indices.maxOf { distance(initial[it], rotated[it]) }
-        assertTrue("旋转后至少一颗星点的投影位置应明显变化（实际最大位移 ${moved}dp）", moved > 3f)
-        assertEquals("旋转不应改变缩放倍数", "缩放 1.0 倍", zoomState())
+        val afterDrag = listOf("jm-1", "jm-2", "jm-3").map { center("map_node_seed:$it") }
+        initial.indices.forEach { i ->
+            assertTrue(
+                "单指拖动不应改变 2.5D 星点投影（第 $i 颗位移 ${distance(initial[i], afterDrag[i])}dp）",
+                distance(initial[i], afterDrag[i]) < 0.75f,
+            )
+        }
+        assertEquals("单指拖动不应改变缩放倍数", "缩放 1.0 倍", zoomState())
         assertEquals(emptyList<String>(), subjectLabels())
         assertEquals(emptyList<String>(), constellationLabels())
         assertEquals(emptyList<String>(), nodeTitleTags())
 
-        resetView()
-        composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(0)
-        val restored = listOf("jm-1", "jm-2", "jm-3").map { center("map_node_seed:$it") }
-        initial.indices.forEach { i ->
-            assertTrue(
-                "重置后第 $i 颗星应回到初始投影（位移 ${distance(initial[i], restored[i])}dp）",
-                distance(initial[i], restored[i]) < 0.75f,
-            )
-        }
-        assertEquals("重置后缩放恢复 1.0 倍", "缩放 1.0 倍", zoomState())
+        // 单指点按仍然正常打开详情。
         composeRule.onNodeWithTag("map_node_seed:jm-1").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("map_node_detail").assertExists()
         composeRule.onNodeWithText("二元一次方程组 的简介。").assertExists()
+    }
+
+    @Test
+    fun `generic common mistakes note stays out of the cloud map while specific notes remain`() {
+        val generic = note("g1", "常见易错点", content = "极限与连续、矩阵变换中的常见错误。")
+        val specific = note("n1", "错题整理的三步法", content = "先标出卡住的一步，再写错误想法，最后总结同类陷阱。")
+        setMapSeed(profile = allJunior, notes = listOf(generic, specific))
+
+        composeRule.onNodeWithTag("map_node_android:note:g1").assertDoesNotExist()
+        composeRule.onNodeWithTag("map_node_android:note:n1").assertExists()
+        assertDefaultMapChrome()
     }
 
     @Test
@@ -838,7 +848,7 @@ class KnowledgeMapSeedTest {
         composeRule.onNodeWithText("反比例函数").assertExists()
         composeRule.onNodeWithTag("map_detail_mastery").assertTextContains("未开始")
         composeRule.onNodeWithText("反比例函数 的简介。").assertExists()
-        // 轻触不应触发旋转/缩放，故不出现重置。
+        // 轻触不应触发缩放/平移，故不出现重置。
         composeRule.onAllNodesWithTag("map_cloud_reset").assertCountEquals(0)
     }
 }

@@ -8,12 +8,12 @@ import kotlin.math.abs
 import kotlin.math.sqrt
 
 /**
- * 1.9.5 云图改版：统一 3D 星图布局与相机/标签纯逻辑。
+ * 1.9.5 云图改版：统一固定视角 2.5D 星图布局与相机/标签纯逻辑。
  *
  * 锁定：空输入、单区近原点、多区椭圆环、确定性与输入顺序无关、下标/位置对齐、
  * 缺失/乱序分组与零/负节点数、组内更近、区域间距离明显大于区内、学科最小间距、
  * 非种子区域并入且局部尺度 0.82×、n>9 的 sqrt(9/n) 缩放、大量区域/大区域、
- * 标签三层在代表 zoom 与过渡带的交叉淡化、单指旋转/俯仰限制、双指缩放锚点/平移/限幅。
+ * 标签三层在代表 zoom 与过渡带的交叉淡化、双指缩放锚点/平移/限幅（固定 2.5D 视角，不旋转）。
  */
 class UnifiedStarLayoutTest {
 
@@ -597,7 +597,6 @@ class UnifiedStarLayoutTest {
         assertEquals(-0.26f, UnifiedStarLayout.DEFAULT_PITCH_RAD, 0f)
         assertEquals(0.70f, UnifiedStarLayout.ZOOM_MIN, 0f)
         assertEquals(6.0f, UnifiedStarLayout.ZOOM_MAX, 0f)
-        assertEquals(1.15f, UnifiedStarLayout.PITCH_LIMIT_RAD, 0f)
         assertEquals(0.32f, UnifiedStarLayout.SCENE_RADIUS_RATIO, 0f)
         assertEquals(1.22f, UnifiedStarLayout.SUBJECT_LABEL_IN_START, 0f)
         assertEquals(1.38f, UnifiedStarLayout.SUBJECT_LABEL_IN_END, 0f)
@@ -722,44 +721,8 @@ class UnifiedStarLayoutTest {
     }
 
     // ---------------------------------------------------------------------
-    // 相机：单指旋转 / 双指缩放与平移
+    // 相机：固定 2.5D 视角，双指缩放与平移
     // ---------------------------------------------------------------------
-
-    @Test
-    fun `rotateYawPitch applies pan deltas and clamps pitch only`() {
-        assertEquals(0.0075f, UnifiedStarLayout.YAW_PER_PX, 0f)
-        assertEquals(0.006f, UnifiedStarLayout.PITCH_PER_PX, 0f)
-        assertEquals(1.15f, UnifiedStarLayout.PITCH_LIMIT_RAD, 0f)
-
-        // 零位移：保持原值。
-        val (sameYaw, samePitch) = UnifiedStarLayout.rotateYawPitch(0.42f, -0.26f, 0f, 0f)
-        assertEquals(0.42f, sameYaw, 1e-6f)
-        assertEquals(-0.26f, samePitch, 1e-6f)
-
-        // 水平拖动改变 yaw、竖直拖动改变 pitch（yaw + panX*0.0075，pitch + panY*0.006）。
-        val (yaw, pitch) = UnifiedStarLayout.rotateYawPitch(0f, 0f, 100f, -50f)
-        assertEquals(0.75f, yaw, 1e-5f)
-        assertEquals(-0.30f, pitch, 1e-5f)
-
-        // yaw 不设限（可连续旋转）；panX 不影响 pitch、panY 不影响 yaw。
-        val (bigYaw, yawOnlyPitch) = UnifiedStarLayout.rotateYawPitch(3f, 0.1f, 1000f, 0f)
-        assertEquals(10.5f, bigYaw, 1e-4f)
-        assertEquals(0.1f, yawOnlyPitch, 1e-6f)
-        val (negativeYaw, _) = UnifiedStarLayout.rotateYawPitch(-3f, 0f, -1000f, 0f)
-        assertEquals(-10.5f, negativeYaw, 1e-4f)
-        val (unchangedYaw, _) = UnifiedStarLayout.rotateYawPitch(0.2f, 0f, 0f, 1000f)
-        assertEquals(0.2f, unchangedYaw, 1e-6f)
-
-        // pitch 限制在 ±PITCH_LIMIT_RAD。
-        assertEquals(1.15f, UnifiedStarLayout.rotateYawPitch(0f, 0f, 0f, 10000f).second, 0f)
-        assertEquals(-1.15f, UnifiedStarLayout.rotateYawPitch(0f, 0f, 0f, -10000f).second, 0f)
-        assertEquals(1.15f, UnifiedStarLayout.rotateYawPitch(0f, 1f, 0f, 1000f).second, 0f)
-        assertEquals(-1.15f, UnifiedStarLayout.rotateYawPitch(0f, -1f, 0f, -1000f).second, 0f)
-        // 到顶后往回拖可恢复（不会卡死在上限）。
-        val (recoveredYaw, recoveredPitch) = UnifiedStarLayout.rotateYawPitch(0f, 1.15f, 0f, -100f)
-        assertEquals(0.55f, recoveredPitch, 1e-4f)
-        assertEquals(0f, recoveredYaw, 1e-6f)
-    }
 
     @Test
     fun `zoomAround about the canvas center keeps zero offset and scales around center`() {
@@ -773,8 +736,6 @@ class UnifiedStarLayoutTest {
         // 从零 offset 开始朝画布中心缩放：offset 保持 0，不产生漂移。
         for (factor in listOf(0.8f, 1.5f, 2.0f, 3.0f)) {
             val camera = UnifiedStarLayout.zoomAround(
-                yaw = yaw,
-                pitch = pitch,
                 zoom = 1f,
                 offsetX = 0f,
                 offsetY = 0f,
@@ -786,8 +747,6 @@ class UnifiedStarLayoutTest {
                 widthPx = width,
                 heightPx = height,
             )
-            assertEquals(yaw, camera.yaw, 0f)
-            assertEquals(pitch, camera.pitch, 0f)
             assertEquals("factor=$factor zoom 应按倍率变化", factor, camera.zoom, 1e-5f)
             assertEquals("factor=$factor 中心缩放不应产生 offsetX", 0f, camera.offsetX, 1e-4f)
             assertEquals("factor=$factor 中心缩放不应产生 offsetY", 0f, camera.offsetY, 1e-4f)
@@ -800,8 +759,6 @@ class UnifiedStarLayoutTest {
         val offsetY = -16f
         val factor = 1.6f
         val camera = UnifiedStarLayout.zoomAround(
-            yaw = yaw,
-            pitch = pitch,
             zoom = zoom,
             offsetX = offsetX,
             offsetY = offsetY,
@@ -826,7 +783,7 @@ class UnifiedStarLayoutTest {
         )
         val ratio = UnifiedStarLayout.SCENE_RADIUS_RATIO
         val before = SeedStarLayout.project(stars, yaw, pitch, zoom, width, height, offsetX, offsetY, ratio)
-        val after = SeedStarLayout.project(stars, camera.yaw, camera.pitch, camera.zoom, width, height, camera.offsetX, camera.offsetY, ratio)
+        val after = SeedStarLayout.project(stars, UnifiedStarLayout.DEFAULT_YAW_RAD, UnifiedStarLayout.DEFAULT_PITCH_RAD, camera.zoom, width, height, camera.offsetX, camera.offsetY, ratio)
         for (i in stars.indices) {
             assertEquals("点 $i 应围绕画布中心按 f 放大", centerX + (before[i].x - centerX) * f, after[i].x, 2e-2f)
             assertEquals("点 $i 应围绕画布中心按 f 放大", centerY + (before[i].y - centerY) * f, after[i].y, 2e-2f)
@@ -857,8 +814,6 @@ class UnifiedStarLayoutTest {
         val centroidY = before[0].y
         val factor = 1.6f
         val camera = UnifiedStarLayout.zoomAround(
-            yaw = yaw,
-            pitch = pitch,
             zoom = zoom,
             offsetX = offsetX,
             offsetY = offsetY,
@@ -873,10 +828,8 @@ class UnifiedStarLayoutTest {
         val f = camera.zoom / zoom
         assertEquals(1.76f, camera.zoom, 1e-4f)
         assertEquals(1.6f, f, 1e-4f)
-        assertEquals(yaw, camera.yaw, 0f)
-        assertEquals(pitch, camera.pitch, 0f)
 
-        val after = SeedStarLayout.project(stars, camera.yaw, camera.pitch, camera.zoom, width, height, camera.offsetX, camera.offsetY, ratio)
+        val after = SeedStarLayout.project(stars, UnifiedStarLayout.DEFAULT_YAW_RAD, UnifiedStarLayout.DEFAULT_PITCH_RAD, camera.zoom, width, height, camera.offsetX, camera.offsetY, ratio)
         // 捏合中心下的场景点缩放后仍停在同一屏幕位置，深度不变。
         assertEquals("锚点屏幕 x 应保持", centroidX, after[0].x, 5e-2f)
         assertEquals("锚点屏幕 y 应保持", centroidY, after[0].y, 5e-2f)
@@ -903,8 +856,6 @@ class UnifiedStarLayoutTest {
 
         // factor = 1 时，双指平移只把 offset 平移 pan（centroid 项相互抵消）。
         val panned = UnifiedStarLayout.zoomAround(
-            yaw = 0.42f,
-            pitch = -0.26f,
             zoom = 1.4f,
             offsetX = 12f,
             offsetY = -7f,
@@ -916,20 +867,18 @@ class UnifiedStarLayoutTest {
             widthPx = width,
             heightPx = height,
         )
-        assertEquals(0.42f, panned.yaw, 0f)
-        assertEquals(-0.26f, panned.pitch, 0f)
         assertEquals(1.4f, panned.zoom, 1e-5f)
         assertEquals(42f, panned.offsetX, 1e-3f)
         assertEquals(-27f, panned.offsetY, 1e-3f)
 
         // zoom 上限 6.0、下限 0.70。
-        val maxed = UnifiedStarLayout.zoomAround(0f, 0f, 5f, 0f, 0f, 200f, 150f, 0f, 0f, 3f, width, height)
+        val maxed = UnifiedStarLayout.zoomAround(5f, 0f, 0f, 200f, 150f, 0f, 0f, 3f, width, height)
         assertEquals(6.0f, maxed.zoom, 1e-4f)
-        val minned = UnifiedStarLayout.zoomAround(0f, 0f, 0.8f, 0f, 0f, 200f, 150f, 0f, 0f, 0.1f, width, height)
+        val minned = UnifiedStarLayout.zoomAround(0.8f, 0f, 0f, 200f, 150f, 0f, 0f, 0.1f, width, height)
         assertEquals(0.70f, minned.zoom, 1e-4f)
 
         // 触发 zoom 限幅时，offset 仍按实际 f = newZoom / zoom 缩放（不是按原始 zoomFactor）。
-        val clampedZoom = UnifiedStarLayout.zoomAround(0f, 0f, 5f, 10f, -6f, 250f, 100f, 4f, 8f, 3f, width, height)
+        val clampedZoom = UnifiedStarLayout.zoomAround(5f, 10f, -6f, 250f, 100f, 4f, 8f, 3f, width, height)
         val fHigh = 6.0f / 5.0f
         val expectedX = (250f + 4f - 200f + fHigh * (10f + 200f - 250f)).coerceIn(-limit, limit)
         val expectedY = (100f + 8f - 150f + fHigh * (-6f + 150f - 100f)).coerceIn(-limit, limit)
@@ -938,29 +887,29 @@ class UnifiedStarLayoutTest {
 
         // zoomFactor <= 0（以及 NaN）视为 1：zoom 不变、offset 只受 pan 平移。
         for (badFactor in listOf(0f, -1f, -0.5f, Float.NaN)) {
-            val camera = UnifiedStarLayout.zoomAround(0.42f, -0.26f, 1.2f, 5f, 6f, 200f, 150f, 0f, 0f, badFactor, width, height)
+            val camera = UnifiedStarLayout.zoomAround(1.2f, 5f, 6f, 200f, 150f, 0f, 0f, badFactor, width, height)
             assertEquals("factor=$badFactor 应视为 1", 1.2f, camera.zoom, 1e-6f)
             assertEquals("factor=$badFactor 时 offsetX 应不变", 5f, camera.offsetX, 1e-4f)
             assertEquals("factor=$badFactor 时 offsetY 应不变", 6f, camera.offsetY, 1e-4f)
         }
 
         // 超大平移被限幅到 ±max(宽, 高)×2，避免拖丢。
-        val dragged = UnifiedStarLayout.zoomAround(0.42f, -0.26f, 1f, 0f, 0f, 200f, 150f, 100_000f, -100_000f, 1f, width, height)
+        val dragged = UnifiedStarLayout.zoomAround(1f, 0f, 0f, 200f, 150f, 100_000f, -100_000f, 1f, width, height)
         assertEquals(limit, dragged.offsetX, 0f)
         assertEquals(-limit, dragged.offsetY, 0f)
 
         // 放大后原本接近限幅的 offset 会被放大并重新限幅。
-        val scaledClamp = UnifiedStarLayout.zoomAround(0f, 0f, 1f, 700f, -700f, 200f, 150f, 0f, 0f, 2f, width, height)
+        val scaledClamp = UnifiedStarLayout.zoomAround(1f, 700f, -700f, 200f, 150f, 0f, 0f, 2f, width, height)
         assertEquals(limit, scaledClamp.offsetX, 0f)
         assertEquals(-limit, scaledClamp.offsetY, 0f)
 
         // 限幅基准是 max(宽, 高)：宽 > 高时两轴都按宽计算（900×2 = 1800）。
-        val wide = UnifiedStarLayout.zoomAround(0f, 0f, 1f, 0f, 0f, 450f, 250f, 100_000f, 100_000f, 1f, 900f, 500f)
+        val wide = UnifiedStarLayout.zoomAround(1f, 0f, 0f, 450f, 250f, 100_000f, 100_000f, 1f, 900f, 500f)
         assertEquals(1800f, wide.offsetX, 0f)
         assertEquals(1800f, wide.offsetY, 0f)
 
         // 极小的画布（0×0）不抛异常，offset 限幅为 0。
-        val zeroCanvas = UnifiedStarLayout.zoomAround(0f, 0f, 1f, 50f, -50f, 0f, 0f, 0f, 0f, 1f, 0f, 0f)
+        val zeroCanvas = UnifiedStarLayout.zoomAround(1f, 50f, -50f, 0f, 0f, 0f, 0f, 1f, 0f, 0f)
         assertEquals(0f, zeroCanvas.offsetX, 0f)
         assertEquals(0f, zeroCanvas.offsetY, 0f)
         assertEquals(1f, zeroCanvas.zoom, 1e-6f)

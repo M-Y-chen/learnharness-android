@@ -10,7 +10,7 @@ import kotlin.math.sqrt
 import kotlin.random.Random
 
 /**
- * 1.9.5 星图布局与投影：**每学科一张 3D 星图**（固定随机）。
+ * 固定视角 2.5D 星图布局与投影（固定随机）。
  *
  * - [groupsOf] 由关联边求连通分量（星座 = 2–3 点小簇 + 孤立点）；
  * - [layout3D] 以星系固定种子在三维空间里散布星座：每个簇一个锚点（best-candidate 让簇间疏密错落），

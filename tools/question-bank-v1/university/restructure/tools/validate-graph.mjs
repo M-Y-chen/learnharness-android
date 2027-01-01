@@ -180,7 +180,7 @@ graph.edges.forEach((e, i) => {
 // 同对多关系提示（允许，但需要显式知道）
 const multiTypePairs = [...pairTypes.entries()].filter(([, s]) => s.size > 1);
 if (multiTypePairs.length) {
-  warnings.push(`同一对知识点存在多种关系（允许，需确认语义）：${multiTypePairs.slice(0, 10).map(([k, s]) => `${k} → ${[...s].join("+")}`).join("；")}`);
+  warnings.push(`同一对知识点存在多种关系（允许，需确认语义；共 ${multiTypePairs.length} 对）：${multiTypePairs.map(([k, s]) => `${k} → ${[...s].join("+")}`).join("；")}`);
 }
 
 // 对注册表中声明 acyclic 的关系，按类型分别检查是否有向环

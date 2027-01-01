@@ -1,8 +1,10 @@
 # 出题设置与 FSRS-6 复习提醒（Android）
 
-> 状态：2027-01-01 · 本文档对应 **`1.9.5-preview`（已发布预发布，2027-01-01）**。GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`）与官网均已上架；`releases/latest` 仍为稳定版 `v1.3.0`。本版新增 **「复习测试模式」**（本机测试加速工具，见 §9；验证见 §8.5）；出题设置、FSRS-6 复习、复习 tab/日历/通知、`.ics` 与跨端同步沿用既有实现，历史验证记录（§8.1–§8.4，v1.2.0 时期）保留。
+> 状态：2027-01-01 · 本文档对应 **`1.9.6-preview`（已发布预发布，2027-01-01；versionCode 16）**。当前 GitHub 预发布 [`v1.9.6-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.6-preview) 与官网均已上架；`releases/latest` 仍为稳定版 `v1.3.0`。**1.9.6 未改出题设置/FSRS-6/复习测试模式**（仅版本号、云图固定 2.5D 与通用标题过滤、题库归档；详见 `docs/PREVIEW_1.9.6.md`）；1.9.5 起新增 **「复习测试模式」**（本机测试加速工具，见 §9；验证见 §8.5）；出题设置、FSRS-6 复习、复习 tab/日历/通知、`.ics` 与跨端同步沿用既有实现，历史验证记录（§8.1–§8.4，v1.2.0 时期）保留。
 > 对应仓库：`F:\Study\learnharness-android`。桌面端说明见桌面仓库 `docs/review-and-quiz.md`；两端共享契约与实现期验收记录见工作区 `F:\Study\qingxue-work\review-feature\`（`SPEC.md`、`QA-PLAN.md`、`evidence/`，不在本仓库）。共享测试向量随仓库提供：`app/src/test/resources/review-fsrs-vectors.json`（与桌面 `tests/fixtures/review-fsrs-vectors.json` 同一份）。
-> 发布记录（2027-01-01）：用户确认发布；Android 仓库 `main` 已推送至 `f223beb64509a5430512b2f8a5439680e8087611`；GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`，target `f223beb…`，`draft=false` / `prerelease=true` / `make_latest=false`，`published_at=2027-01-01T08:34:44Z`），最终 APK 89,707,221 字节 / SHA-256 `b3db629d…b12b8`；官网已上架（页面远端提交 `b0b1253adce4ea43c11f02e01016d72abb34e40e`，线上浏览器复验 31/31 通过）；`releases/latest` 仍为稳定版 `v1.3.0`（id `502240711`）。
+> 1.9.6 发布记录（2027-01-01）：见 README「发布清单」v1.9.6-preview 发布清单与 `docs/PREVIEW_1.9.6.md`；1.9.6 未改出题设置/FSRS-6/复习测试模式。
+>
+> 1.9.5 发布记录（历史，2027-01-01）：用户确认发布；Android 仓库 `main` 已推送至 `f223beb64509a5430512b2f8a5439680e8087611`；GitHub 预发布 [`v1.9.5-preview`](https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.5-preview)（release id `506277166`，target `f223beb…`，`draft=false` / `prerelease=true` / `make_latest=false`，`published_at=2027-01-01T08:34:44Z`），最终 APK 89,707,221 字节 / SHA-256 `b3db629d…b12b8`；官网已上架（页面远端提交 `b0b1253adce4ea43c11f02e01016d72abb34e40e`，线上浏览器复验 31/31 通过）；`releases/latest` 仍为稳定版 `v1.3.0`（id `502240711`）。
 
 ## 1. 功能概览
 

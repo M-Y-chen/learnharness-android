@@ -10,7 +10,8 @@
 - 旧题可迁考点 309 个，**需新写考点 640 个**；按每考点容量补齐：每点 3 题需新增 **2460** 题、每点 4 题需新增 **3396** 题（总量下界公式为 2443 / 3392 题；见 [MIGRATION-MAP.md](MIGRATION-MAP.md) 第 5 节）。
 - 方案校验：**PASS（0 error，3 warnings）**；3 条 warning 来自高等数学第 1 章“函数、极限与连续”的 3 个考点（未定式、连续与间断、闭区间连续函数性质）承接了 5–6 道旧题，迁移时需确认是否拆点或保留为综合题组。详见 [reports/PLAN-VALIDATION.md](reports/PLAN-VALIDATION.md)。
 - 独立 QA：**PASS**。独立验证者用自写脚本重算全部统计，抽查 66 道旧题 / 34 个目标考点（覆盖全部 13 组，含 3 个 warning 点全部 16 题），未发现必须重映射的错配或结构错误。详见 [reports/INDEPENDENT-QA.md](reports/INDEPENDENT-QA.md)。
-- 知识网络（新增）：已为 **949 个考点**补齐 **1531 条关系边**（先修 1074、相关 226、易混 68、应用 163），全节点覆盖、整图 1 个连通分量；结构校验 **PASS（0 error / 1 warning）**，详见 [KNOWLEDGE-GRAPH.md](KNOWLEDGE-GRAPH.md) 与 [reports/GRAPH-VALIDATION.md](reports/GRAPH-VALIDATION.md)。
+- 知识网络（新增）：已为 **949 个考点**补齐 **1530 条关系边**（先修 1074、相关 225、易混 68、应用 163），全节点覆盖、整图 1 个连通分量；结构校验 **PASS（0 error / 1 warning）**，详见 [KNOWLEDGE-GRAPH.md](KNOWLEDGE-GRAPH.md) 与 [reports/GRAPH-VALIDATION.md](reports/GRAPH-VALIDATION.md)。
+- 独立 QA（知识网络）：**PASS**。独立验证者重建全部节点与边，完整核对结构、合并、13 组覆盖和文档数字；语义抽查 530 条不同边（占 34.6%，含全部 285 条跨课程边/65 条跨组边、全部 163 条 appliesTo、全部 68 条 contrast、全部 75 个度-1 节点关联边、全部 21 对多关系），未发现必须修复的结构性问题；详见 [reports/GRAPH-QA.md](reports/GRAPH-QA.md)。
 - 大学侧只新增 `restructure/` 方案文件；原 6 个 v1 工作区、`kaoyan/` 17 个工作区、旧点/旧题/旧验证记录均未改动。另在 junior / senior / vocational 追加了各自的知识网络方案与 `graph/relation-types.json`（未替它们批量补边）。
 
 ## 1. 为什么要重构
@@ -108,13 +109,14 @@
 | `reports/INDEPENDENT-QA.md` | 独立 QA 复核报告（重算统计、抽查映射） |
 | `KNOWLEDGE-GRAPH.md` | 知识网络方案与全量结果：现状、关系类型、字段、查询、校验与后续 |
 | `graph/relation-types.json` | 关系类型注册表（先修/相关/易混对比/应用） |
-| `graph/relations.json` | 全量知识网络：949 考点 / 1531 条边（权威关系文件） |
+| `graph/relations.json` | 全量知识网络：949 考点 / 1530 条边（权威关系文件） |
 | `graph/groups.json`、`graph/DRAFTING-GUIDE.md` | 13 组关系补边分派与作者指南 |
 | `graph/drafts/group-*.json` | 13 组关系边草稿（追溯用） |
 | `graph/relations.pilot.json` | 高数知识网络试点（15 条，已并入全量图，保留为历史样例） |
 | `tools/validate-graph.mjs` | 关系图校验器（类型、端点、对称边、重复边、先修环） |
 | `tools/build-full-graph.mjs`、`tools/check-graph-draft.mjs` | 全量合并器、分组草稿自检器 |
 | `reports/GRAPH-VALIDATION.md` | 全量知识网络校验报告 |
+| `reports/GRAPH-QA.md` | 全量知识网络独立 QA 报告（重建、抽查、修订复核） |
 | `reports/GRAPH-PILOT-VALIDATION.md` | 高数知识网络试点校验报告（历史） |
 
 ## 8. 校验结果与待确认事项
@@ -125,7 +127,8 @@
 - 课程章号从 1 连续，考点 ID 按 `<courseId>-NN` 连续；每章至少 1 个考点；每点有 `scope` 与 3–5 条 `keyPoints`；
 - 109 个旧点、404 道旧题全部映射且各只出现一次；旧题逐题明细见 [question-migration-map.csv](question-migration-map.csv)；
 - 原 `ky-math-limits` 工作区的 9 个极限知识点均保留为高等数学独立考点（其中 1 个按内容归入积分章，未合并降级）。
-- 知识网络全量图：949/949 节点有边，13/13 组覆盖，1531 条边，先修无环，整图 1 个连通分量；`validate-graph.mjs` 结构校验 PASS（0 error / 1 warning，warning 为 21 对同对多关系的提示）。
+- 知识网络全量图：949/949 节点有边，13/13 组覆盖，1530 条边，先修无环，整图 1 个连通分量；`validate-graph.mjs` 结构校验 PASS（0 error / 1 warning，warning 为 21 对同对多关系的提示）。
+- 知识网络独立 QA：PASS；530 条边语义抽查、结构/合并/文档数字独立重算，第一轮 3 项修正与 1 项 metadata 口径均已复核关闭（详见 [reports/GRAPH-QA.md](reports/GRAPH-QA.md)）。
 
 ### 8.2 需要确认或定稿的点
 
@@ -135,7 +138,7 @@
 4. **旧题迁移与改写**：90/109 个旧点按题拆分，部分旧题是跨考点综合题，v1 的 32 题多为大学基础难度；迁移时需逐题核对是否改写/拆分，尤其是高等数学第 1 章承接 5–6 道旧题的 3 个考点。独立 QA 另标出 8 道跨考点综合题，其中 `qb-v1-ky-mechanical-materials-mechanics-04` 与 `qb-v1-ky-materials-organic-inorganic-04` 只有 1 个选项直击目标考点，迁移前需确认拆题/改写或另设综合点（详见 [reports/INDEPENDENT-QA.md](reports/INDEPENDENT-QA.md) 第 4.4 节）。
 5. **课程边界与重复**：如财务管理 vs 公司金融/投资学、物理化学 vs 无机化学的电化学、计组 vs 操作系统的虚拟内存、心理学测量 vs 教育心理学、习思想 vs 当代世界经济与政治，均有内容重叠，定稿时应明确各自范围。
 6. **数一/数二/数三范围标签**：部分考点目前把选考范围写在 scope/notes 中；后续建议增加结构化属性（如适用卷种），避免出题时超纲。
-7. **知识网络的使用与维护**：全量图已完成（949 节点 / 1531 条边）；在迁移、建范围卡和后续学习路径功能中使用时，请保留 `relations.json` 为唯一权威关系文件，不要改写成散落在两端的重复字段。如果后续需要新增关系类型（如上位/下位），须同时更新注册表、校验器和查询代码。
+7. **知识网络的使用与维护**：全量图已完成（949 节点 / 1530 条边）；在迁移、建范围卡和后续学习路径功能中使用时，请保留 `relations.json` 为唯一权威关系文件，不要改写成散落在两端的重复字段。如果后续需要新增关系类型（如上位/下位），须同时更新注册表、校验器和查询代码。
 
 各组的详细待决问题已保留在 [taxonomy-plan.json](taxonomy-plan.json) 的 `notes` 字段和 `drafts/group-*.json` 中。
 
@@ -164,7 +167,7 @@
 | `contrast` 易混对比 | 无向 | 易混辨析、错因关联 |
 | `appliesTo` 方法/概念应用 | 有向 | 方法迁移、综合应用 |
 
-这样程序直接按 `type`、`from`、`to` 过滤即可得到先修/后续/对比/应用列表，不需要大模型理解自然语言。13 个原起草组已补齐并合并为全量图：**949 个节点、1531 条边**；类型为先修 1074、相关 226、易混 68、应用 163；跨课程 286 条、跨方向 71 条、跨组 66 条；整图 1 个连通分量。结构校验为 **PASS（0 error / 1 warning）**，warning 是 21 对“同对多关系”的提示（如先修 + 易混对比，均为有意保留）。全量文件是 [graph/relations.json](graph/relations.json)，校验报告是 [reports/GRAPH-VALIDATION.md](reports/GRAPH-VALIDATION.md)，早期试点保留在 [graph/relations.pilot.json](graph/relations.pilot.json) 与 [reports/GRAPH-PILOT-VALIDATION.md](reports/GRAPH-PILOT-VALIDATION.md)。详见 [KNOWLEDGE-GRAPH.md](KNOWLEDGE-GRAPH.md)。
+这样程序直接按 `type`、`from`、`to` 过滤即可得到先修/后续/对比/应用列表，不需要大模型理解自然语言。13 个原起草组已补齐并合并为全量图：**949 个节点、1530 条边**；类型为先修 1074、相关 225、易混 68、应用 163；跨课程 285 条、跨方向 70 条、跨组 65 条；整图 1 个连通分量。结构校验为 **PASS（0 error / 1 warning）**，warning 是 21 对“同对多关系”的提示（如先修 + 易混对比，均为有意保留）；独立 QA 复核也为 **PASS**（抽查 530 条边/34.6%，覆盖全部 13 组，详见 [reports/GRAPH-QA.md](reports/GRAPH-QA.md)）。全量文件是 [graph/relations.json](graph/relations.json)，校验报告是 [reports/GRAPH-VALIDATION.md](reports/GRAPH-VALIDATION.md)，早期试点保留在 [graph/relations.pilot.json](graph/relations.pilot.json) 与 [reports/GRAPH-PILOT-VALIDATION.md](reports/GRAPH-PILOT-VALIDATION.md)。详见 [KNOWLEDGE-GRAPH.md](KNOWLEDGE-GRAPH.md)。
 
 ## 11. 附录：起草格式（已执行，供追溯）
 

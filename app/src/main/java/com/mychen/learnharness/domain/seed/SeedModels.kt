@@ -48,7 +48,7 @@ data class SeedPoint(
      */
     val relatedPointIds: List<String> = emptyList(),
     /**
-     * 1.9.5 内容 v3：3D 星图里的星座主题名（2–6 个汉字）。
+ * 1.9.5 内容 v3：2.5D 星图里的星座主题名（2–6 个汉字）。
      * 同一内容关联簇的新点共用同一个非空主题名；孤立点与仅经典孤立点为空（不显示星座名）。
      */
     val constellationName: String = "",

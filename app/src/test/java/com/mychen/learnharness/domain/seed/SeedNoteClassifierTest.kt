@@ -188,4 +188,37 @@ class SeedNoteClassifierTest {
         // 种子点本身没有被误当成笔记吸收。
         assertEquals(3, learningCluster.nodes.count { it.seedPointId != null && it.mastery == KnowledgeMastery.NOT_STARTED })
     }
+
+    @Test
+    fun `generic meta titles are excluded from the cloud map while specific notes remain`() {
+        val genericTitles = listOf(
+            "常见易错点", "易错点", "常见错误", "错题整理", "易错点总结",
+            "常见易错点与注意事项", "高频易错点", "易错题集",
+        )
+        val specificTitles = listOf(
+            "错题整理的三步法", "我的自学方法总结", "常见易错点（数学）", "二分法求根", "矩阵的列就是基向量",
+        )
+        for (title in genericTitles) assertTrue("应识别为通用栏目标题：$title", SeedNoteClassifier.isGenericMetaTitle(title))
+        for (title in specificTitles) assertFalse("不应误伤具体记录：$title", SeedNoteClassifier.isGenericMetaTitle(title))
+
+        val notes = listOf(
+            note("g1", "常见易错点", "函数极限与连续、矩阵变换里的常见错误。"),
+            note("g2", "易错点总结", "先审题再计算，注意分类讨论。"),
+            note("n1", "错题整理的三步法", "先标出卡住的一步，再写错误想法，最后总结同类陷阱。"),
+            note("n2", "我的自学方法总结", "先用自己的话复述概念，再隔天做一次提取练习。"),
+        )
+        val review = ReviewUiState(
+            loaded = true,
+            items = listOf(item("g1", "常见易错点"), item("g2", "易错点总结")),
+            today = "2027-01-01",
+        )
+        val data = SeedMapBuilder.build(catalog, "junior", null, notes, review)
+
+        // 通用栏目标题不生成云图星点，也不计入掌握度；具体记录仍正常归入学习与心理。
+        assertTrue(data.nodes.none { it.noteId == "g1" || it.noteId == "g2" || it.title in setOf("常见易错点", "易错点总结") })
+        assertTrue(data.nodes.any { it.noteId == "n1" } && data.nodes.any { it.noteId == "n2" })
+        assertEquals(juniorPoints.size + 2, data.nodes.size)
+        assertEquals(0, data.masteredCount + data.learningCount)
+        assertTrue(data.clusters.all { it.seedCluster })
+    }
 }

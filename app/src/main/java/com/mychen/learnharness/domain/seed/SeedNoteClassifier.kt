@@ -15,6 +15,7 @@ import kotlin.math.ln
  *
  * 归类的目标是「不再另设自学记录/我的星团分区」：每个自学要点都落入当前可见的一个学科。
  * 没有明显文本匹配时仍回退到首个学科（分数 0、不连线），由调用方决定显示方式。
+ * 纯通用栏目标题（如「常见易错点」「易错点总结」）不生成独立云图星点，仅保留在知识要点库。
  */
 internal object SeedNoteClassifier {
 
@@ -34,6 +35,15 @@ internal object SeedNoteClassifier {
     private const val MAX_CANDIDATE_WEIGHT = 3f
 
     private val TOKEN_RE = Regex("[\\u3400-\\u9fff]+|[a-z0-9]+")
+
+    /**
+     * 纯通用栏目标题：不含具体主题的「常见易错点 / 易错点 / 常见错误 / 错题整理 / 注意事项」等。
+     * 这些记录只保留在知识要点库，不在云图上单独成为星点，避免被误归入某个学科。
+     * 含具体主题或方法步骤的标题（如「错题整理的三步法」「我的自学方法总结」）不会命中。
+     */
+    private val GENERIC_META_TITLE = Regex(
+        "^(?:常见|高频|重点|典型|易混)?(?:易错|易混|错误|错题)(?:点|知识点|题|集|题集|集锦)?(?:(?:与|及|和)?(?:易混点|常见错误|注意事项))?(?:(?:总结|归纳|整理|梳理|辨析|分析|汇总|清单)(?:与|及|和)?)*$",
+    )
 
     /** 虚词：含这些字的中文二元组多为噪声（如「的学」「己的」），不参与匹配。 */
     private val PARTICLES: Set<Char> = "的了是在和与也就都而及着把被让给对从向于为以之其".toSet()
@@ -146,6 +156,9 @@ internal object SeedNoteClassifier {
             fieldScore = bestFieldScore,
         )
     }
+
+    /** 是否为不应在云图单独出现的纯通用栏目标题（仍保留在原知识要点库中）。 */
+    fun isGenericMetaTitle(title: String): Boolean = GENERIC_META_TITLE.matches(normalizeForField(title))
 
     /** 归一化文本：小写并只保留文字/数字，用于判断学科名是否出现在笔记中。 */
     internal fun normalizeForField(text: String): String =

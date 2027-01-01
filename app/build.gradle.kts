@@ -30,8 +30,8 @@ android {
         applicationId = "com.mychen.qingxue"
         minSdk = 26
         targetSdk = 36
-    versionCode = 15
-    versionName = "1.9.5-preview"
+        versionCode = 16
+        versionName = "1.9.6-preview"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true

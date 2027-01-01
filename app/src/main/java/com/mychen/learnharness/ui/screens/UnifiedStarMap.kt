@@ -112,10 +112,11 @@ private data class MapScene(
 )
 
 /**
- * 1.9.5 云图的一整张 3D 星图：
+ * 云图的一整张固定视角 2.5D 星图：
  * - 当前学段/学习方向下所有学科画在同一张星图里：同学科成片、同星座更近，不同学科靠距离区分；
  *   自学记录按内容归入相近学科，与种子点同色同规则，并与相近种子点连线，不另设独立分区；
- * - 单指拖动旋转（yaw/pitch）、双指捏合缩放（朝捏合中心）、双指拖动平移、点按星点、右上角重置；
+ * - 固定 2.5D 斜视角（保留深度/透视，不再旋转）；双指捏合缩放（朝捏合中心）、双指拖动平移、
+ *   单指点按星点、右上角重置缩放与位置；
  * - 默认全图不显示文字；放大依次显示 学科名 → 星座主题名 → 知识点标题（只显示当前层级，下层淡出/淡入）；
  * - 浅色主题使用柔和浅色星云画布 + 深色星点/文字；深色主题使用深空星云画布 + 浅色星点/文字。
  */
@@ -129,14 +130,10 @@ internal fun UnifiedStarMap(
     val colors = MaterialTheme.colorScheme
     val darkCanvas = colors.background.luminance() < 0.5f
 
-    var yaw by rememberSaveable { mutableFloatStateOf(UnifiedStarLayout.DEFAULT_YAW_RAD) }
-    var pitch by rememberSaveable { mutableFloatStateOf(UnifiedStarLayout.DEFAULT_PITCH_RAD) }
     var zoom by rememberSaveable { mutableFloatStateOf(1f) }
     var offsetX by rememberSaveable { mutableFloatStateOf(0f) }
     var offsetY by rememberSaveable { mutableFloatStateOf(0f) }
-    val resetNeeded = abs(yaw - UnifiedStarLayout.DEFAULT_YAW_RAD) > 0.01f ||
-        abs(pitch - UnifiedStarLayout.DEFAULT_PITCH_RAD) > 0.01f ||
-        abs(zoom - 1f) > 0.005f || abs(offsetX) > 0.5f || abs(offsetY) > 0.5f
+    val resetNeeded = abs(zoom - 1f) > 0.005f || abs(offsetX) > 0.5f || abs(offsetY) > 0.5f
 
     val mapText = if (darkCanvas) MapSpaceText else MapLightText
     val mapMuted = if (darkCanvas) MapSpaceMuted else MapLightMuted
@@ -154,18 +151,11 @@ internal fun UnifiedStarMap(
             .pointerInput(scene) {
                 val tapRadiusPx = 26.dp.toPx()
                 detectUnifiedMapGestures(
-                    onRotate = { pan ->
-                        val (newYaw, newPitch) = UnifiedStarLayout.rotateYawPitch(yaw, pitch, pan.x, pan.y)
-                        yaw = newYaw
-                        pitch = newPitch
-                    },
                     onZoom = { centroid, pan, zoomChange ->
                         val w = size.width.toFloat()
                         val h = size.height.toFloat()
                         if (w > 0f && h > 0f) {
                             val next = UnifiedStarLayout.zoomAround(
-                                yaw = yaw,
-                                pitch = pitch,
                                 zoom = zoom,
                                 offsetX = offsetX,
                                 offsetY = offsetY,
@@ -177,8 +167,6 @@ internal fun UnifiedStarMap(
                                 widthPx = w,
                                 heightPx = h,
                             )
-                            yaw = next.yaw
-                            pitch = next.pitch
                             zoom = next.zoom
                             offsetX = next.offsetX
                             offsetY = next.offsetY
@@ -190,8 +178,8 @@ internal fun UnifiedStarMap(
                         if (w > 0f && h > 0f) {
                             val current = SeedStarLayout.project(
                                 points = scene.placement.positions,
-                                yaw = yaw,
-                                pitch = pitch,
+                                yaw = UnifiedStarLayout.DEFAULT_YAW_RAD,
+                                pitch = UnifiedStarLayout.DEFAULT_PITCH_RAD,
                                 zoom = zoom,
                                 widthPx = w,
                                 heightPx = h,
@@ -223,11 +211,11 @@ internal fun UnifiedStarMap(
         val heightPx = constraints.maxHeight.toFloat()
         val safeWidth = widthPx.coerceAtLeast(1f)
         val safeHeight = heightPx.coerceAtLeast(1f)
-        val projected = remember(scene, yaw, pitch, zoom, offsetX, offsetY, widthPx, heightPx) {
+        val projected = remember(scene, zoom, offsetX, offsetY, widthPx, heightPx) {
             SeedStarLayout.project(
                 points = scene.placement.positions,
-                yaw = yaw,
-                pitch = pitch,
+                yaw = UnifiedStarLayout.DEFAULT_YAW_RAD,
+                pitch = UnifiedStarLayout.DEFAULT_PITCH_RAD,
                 zoom = zoom,
                 widthPx = safeWidth,
                 heightPx = safeHeight,
@@ -236,12 +224,12 @@ internal fun UnifiedStarMap(
                 sceneRadiusRatio = UnifiedStarLayout.SCENE_RADIUS_RATIO,
             )
         }
-        val anchorProjected = remember(scene, yaw, pitch, zoom, offsetX, offsetY, widthPx, heightPx) {
+        val anchorProjected = remember(scene, zoom, offsetX, offsetY, widthPx, heightPx) {
             scene.placement.regionCenters.mapValues { (_, center) ->
                 SeedStarLayout.project(
                     points = listOf(center),
-                    yaw = yaw,
-                    pitch = pitch,
+                    yaw = UnifiedStarLayout.DEFAULT_YAW_RAD,
+                    pitch = UnifiedStarLayout.DEFAULT_PITCH_RAD,
                     zoom = zoom,
                     widthPx = safeWidth,
                     heightPx = safeHeight,
@@ -524,8 +512,6 @@ internal fun UnifiedStarMap(
                 icon = LearnIcons.Refresh,
                 contentDescription = "重置视角",
                 onClick = {
-                    yaw = UnifiedStarLayout.DEFAULT_YAW_RAD
-                    pitch = UnifiedStarLayout.DEFAULT_PITCH_RAD
                     zoom = 1f
                     offsetX = 0f
                     offsetY = 0f
@@ -697,13 +683,12 @@ private fun UnifiedMapStar(
 
 /**
  * 统一星图手势：
- * - 单指拖动 → 旋转视角（yaw/pitch）；
+ * - 固定 2.5D 视角，不使用单指旋转；单指只用于点按；
  * - 双指捏合 → 朝捏合中心缩放；双指同向拖动 → 平移；
  * - 轻触（未超过滑动阈值且未移动）→ 点按星点。
  * 与 Compose `detectTransformGestures` 的区别：不因按在节点上而中止；按压星点开始的双指缩放也能正常进行。
  */
 private suspend fun PointerInputScope.detectUnifiedMapGestures(
-    onRotate: (pan: Offset) -> Unit,
     onZoom: (centroid: Offset, pan: Offset, zoom: Float) -> Unit,
     onTap: (Offset) -> Unit,
 ) {
@@ -731,8 +716,6 @@ private suspend fun PointerInputScope.detectUnifiedMapGestures(
                     if (zoomChange != 1f || panChange != Offset.Zero) {
                         onZoom(lastEvent.calculateCentroid(useCurrent = false), panChange, zoomChange)
                     }
-                } else if (pressed == 1) {
-                    if (panChange != Offset.Zero) onRotate(panChange)
                 }
                 lastEvent.changes.forEach { change ->
                     if (change.position != change.previousPosition) change.consume()

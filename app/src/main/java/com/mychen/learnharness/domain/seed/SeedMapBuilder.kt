@@ -147,7 +147,16 @@ object SeedMapBuilder {
         }
 
         // ---- 4) 未被种子吸收的要点/复习：本地归类到当前可见学科，并与相近种子点连线 ----
-        val extraNotes = notes.filter { notePoint[it.id] == null }
+        // 纯通用栏目标题（「常见易错点」「易错点」等）不生成独立云图星点，仍保留在知识要点库。
+        val excludedItemIds = HashSet<String>()
+        val extraNotes = notes.filter { note ->
+            if (notePoint[note.id] != null) return@filter false
+            if (SeedNoteClassifier.isGenericMetaTitle(note.title)) {
+                excludedItemIds += ReviewSources.itemIdFor(note.id)
+                return@filter false
+            }
+            true
+        }
         val absorbedItemIds = HashSet<String>()
         for (note in notes) {
             if (notePoint[note.id] != null) absorbedItemIds += ReviewSources.itemIdFor(note.id)
@@ -155,7 +164,11 @@ object SeedMapBuilder {
         for (item in review.items) {
             if (itemPoint[item.id] != null) absorbedItemIds += item.id
         }
-        val extraItems = review.items.filter { it.id !in absorbedItemIds }
+        val extraItems = review.items.filter {
+            it.id !in absorbedItemIds &&
+                it.id !in excludedItemIds &&
+                !SeedNoteClassifier.isGenericMetaTitle(it.title)
+        }
         val extras = KnowledgeMapBuilder.build(extraNotes, review.copy(items = extraItems, sources = emptyList()))
         val extraNodesByCluster = HashMap<String, MutableList<KnowledgeNode>>()
         for (extraNode in extras.nodes.sortedWith(compareBy({ it.title }, { it.id }))) {

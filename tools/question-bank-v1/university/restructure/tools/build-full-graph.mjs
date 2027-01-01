@@ -216,7 +216,7 @@ const stats = {
   components: components.length,
   largestComponent: components[0]?.length || 0,
   duplicateEdgesSkipped: duplicateCount,
-  conflicts: conflicts.length,
+  duplicateNoteVariants: conflicts.length,
   warnings: warnings.length,
 };
 
@@ -241,7 +241,7 @@ const out = {
 };
 fs.writeFileSync(path.join(graphDir, "relations.json"), JSON.stringify(out, null, 2) + "\n", "utf8");
 
-console.log(`合并完成：${stats.nodes} 节点 / ${stats.edges} 边；跨课程 ${crossCourse}，跨组 ${crossGroup}；分量 ${stats.components}（最大 ${stats.largestComponent}）；去重 ${duplicateCount}；冲突 ${stats.conflicts}；warning ${warnings.length}`);
+console.log(`合并完成：${stats.nodes} 节点 / ${stats.edges} 边；跨课程 ${crossCourse}，跨组 ${crossGroup}；分量 ${stats.components}（最大 ${stats.largestComponent}）；去重 ${duplicateCount}；重复边备注差异 ${stats.duplicateNoteVariants}；warning ${warnings.length}`);
 console.log("类型：" + Object.entries(byType).map(([k, v]) => `${k} ${v}`).join("、"));
 console.log("各组：");
 for (const g of groupStats) console.log(`  ${g.id} ${g.label}: 本组点 ${g.ownPoints}，草稿边 ${g.draftEdges}，涉及边 ${g.involvingEdges}，跨组边 ${g.crossGroupEdges}，未覆盖 ${g.missing}`);

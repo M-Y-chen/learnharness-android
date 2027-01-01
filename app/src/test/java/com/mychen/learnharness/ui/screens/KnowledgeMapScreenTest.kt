@@ -216,12 +216,13 @@ class KnowledgeMapScreenTest {
         composeRule.onNodeWithTag("map_info").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("map_info_dialog").assertExists()
-        // 1.9.5 统一星图说明：一张 3D 星图、按距离区分学科、仅画布带星云肌理、三层缩放标题、学习计划与掌握规则。
-        composeRule.onNodeWithText("同一张 3D 星图", substring = true).assertExists()
+        // 1.9.6 统一星图说明：固定 2.5D 视角（不旋转）、按距离区分学科、仅画布带星云肌理、三层缩放标题、学习计划与掌握规则。
+        composeRule.onNodeWithText("同一张固定视角的 2.5D 星图", substring = true).assertExists()
         composeRule.onNodeWithText("不同学科之间用较远的距离区分", substring = true).assertExists()
         composeRule.onNodeWithText("只有星图画布带星云肌理", substring = true).assertExists()
         composeRule.onNodeWithText("浅色主题使用柔和的浅色星云", substring = true).assertExists()
-        composeRule.onNodeWithText("单指拖动旋转视角", substring = true).assertExists()
+        composeRule.onNodeWithText("固定 2.5D 视角，不支持拖动旋转", substring = true).assertExists()
+        composeRule.onNodeWithText("单指拖动旋转视角", substring = true).assertDoesNotExist()
         composeRule.onNodeWithText("双指捏合缩放（朝捏合中心放大）", substring = true).assertExists()
         composeRule.onNodeWithText("放大后先显示学科名", substring = true).assertExists()
         composeRule.onNodeWithText("星座主题名来自内容 v3", substring = true).assertExists()

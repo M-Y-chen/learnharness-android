@@ -1,7 +1,7 @@
 # 大学知识网络（Knowledge Graph）方案与全量关系图
 
 > 日期：2027-01-01  
-> 状态：**全量关系图已完成**——13 个起草组补齐，949 个考点、1531 条关系边，全部考点覆盖，整图连通；结构校验 PASS（0 error / 1 warning）。  
+> 状态：**全量关系图已完成**——13 个起草组补齐，949 个考点、1530 条关系边，全部考点覆盖，整图连通；结构校验 PASS（0 error / 1 warning），独立 QA PASS。  
 > 范围：计划中的大学 949 个考点。**未改动旧 6 个 v1 工作区、`kaoyan/`、`_shared/`，也未改动 949 点方案本体与题目数据。**
 >
 > 本文说明知识点原来怎么存、为什么需要显式的关联数据结构、当前全量图的结果与使用方式。其他学段（junior / senior / vocational）的追加方案见各自目录下的 `KNOWLEDGE-GRAPH.md`。
@@ -11,21 +11,22 @@
 | 项目 | 结果 |
 |---|---:|
 | 节点（考点） | 949 |
-| 关系边 | 1531 |
+| 关系边 | 1530 |
 | 有边节点 | 949 / 949（100%） |
-| 关系类型 | prerequisite 1074、related 226、contrast 68、appliesTo 163 |
+| 关系类型 | prerequisite 1074、related 225、contrast 68、appliesTo 163 |
 | 有边组 | 13 / 13 |
-| 跨课程边 | 286 |
-| 跨方向边 | 71 |
-| 跨组边 | 66 |
+| 跨课程边 | 285 |
+| 跨方向边 | 70 |
+| 跨组边 | 65 |
 | 无向连通分量 | 1（覆盖全部 949 个节点） |
 | 同对多关系 | 21 对（如先修 + 易混对比，校验器列为提示） |
 | 合并去重 | 2 条重复边（仅备注措辞不同，无类型/强度冲突） |
 
 - 全量图文件：[graph/relations.json](graph/relations.json)；关系类型注册表：[graph/relation-types.json](graph/relation-types.json)。
 - 数据来自 13 个组的关系草稿（`graph/drafts/group-*.json`）与已验证的高数 pilot（[graph/relations.pilot.json](graph/relations.pilot.json)，15 条边均包含在全量图中）；分派见 [graph/groups.json](graph/groups.json)。
-- 每个考点至少有一条边；全图无孤立点、无未知端点、无自环、无重复 `(type, from, to)`；先修边全局无环；所有边均有 `note`、`source: editorial`，强度为 strong（805）或 medium（726）。
+- 每个考点至少有一条边；全图无孤立点、无未知端点、无自环、无重复 `(type, from, to)`；先修边全局无环；所有边均有 `note`、`source: editorial`，强度为 strong（805）或 medium（725）。
 - 校验报告：[reports/GRAPH-VALIDATION.md](reports/GRAPH-VALIDATION.md)。校验 PASS（error 0 / warning 1）；唯一 warning 是 21 对“同一对考点存在多种关系”的提示，用于人工确认，不是结构错误。
+- 独立 QA：[reports/GRAPH-QA.md](reports/GRAPH-QA.md)。PASS；独立重算全部统计/合并/覆盖/连通性，语义抽查 530 条不同边（34.6%，含全部跨组边、appliesTo、contrast 与多关系边）；第一轮 3 项修正及 metadata 口径均已复核关闭，剩余仅为非阻塞语义建议。
 
 ## 1. 原来的知识点是怎么保存的
 
@@ -124,7 +125,7 @@ graph/relations.json（边，唯一权威副本）
 
 - **边的唯一键**：`(type, from, to)`；对称关系必须按 `from < to` 的字典序保存。不同 `type` 的同一对节点允许共存。
 - **节点不重复存**：节点的标题、课程、章节从 `taxonomy-plan.json` 读取；边文件只引用 ID。图中不写课程/章的“包含边”，层级关系直接由 taxonomy 读取。
-- **跨课程/跨方向**：全量图含 286 条跨课程边、71 条跨方向边；查询时可从节点元数据知道端点的课程/章节。
+- **跨课程/跨方向**：全量图含 285 条跨课程边、70 条跨方向边；查询时可从节点元数据知道端点的课程/章节。
 - **可扩展**：`source` 可记录来源批次；若图继续增大，边文件可改用 JSONL，但需固定字段与校验规则。
 
 ## 5. 不使用大模型也能查询
@@ -168,9 +169,9 @@ node restructure/tools/check-graph-draft.mjs --group=A
 - `prerequisite` 按有向图检查无环；跨课程边不报错；
 - 全量图要求 949 个节点全部至少出现一次；合并器另检查每组覆盖、整图连通与去重。
 
-全量结果（2027-01-01）：**PASS，error 0 / warning 1**；涉及 949/949 个节点，1531 条边；跨课程 286、跨方向 71、跨组 66；整图 1 个连通分量。唯一 warning 为 21 对“同对多关系”的提示，详见 [reports/GRAPH-VALIDATION.md](reports/GRAPH-VALIDATION.md)。早期试点报告保留于 [reports/GRAPH-PILOT-VALIDATION.md](reports/GRAPH-PILOT-VALIDATION.md)。
+全量结果（2027-01-01）：**PASS，error 0 / warning 1**；涉及 949/949 个节点，1530 条边；跨课程 285、跨方向 70、跨组 65；整图 1 个连通分量。唯一 warning 为 21 对“同对多关系”的提示，详见 [reports/GRAPH-VALIDATION.md](reports/GRAPH-VALIDATION.md)。早期试点报告保留于 [reports/GRAPH-PILOT-VALIDATION.md](reports/GRAPH-PILOT-VALIDATION.md)。
 
-校验只保证结构、端点、方向、环、覆盖和一致性，不替代逐条学科审核；各边理由由原起草组在 `note` 中说明。
+校验只保证结构、端点、方向、环、覆盖和一致性，不替代逐条学科审核；各边理由由原起草组在 `note` 中说明。独立 QA 报告见 [reports/GRAPH-QA.md](reports/GRAPH-QA.md)：结构/合并/覆盖全量独立重算，语义抽查 530 条边；第一轮发现的 1 条语义不匹配边已删除，其余问题已关闭或列为非阻塞建议。
 
 ## 7. 边界与后续
 

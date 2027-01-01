@@ -87,7 +87,7 @@ data class KnowledgeNode(
     val linkedNoteTitles: List<String> = emptyList(),
     /** 1.9.4 v2：与其它种子点的关联（内容标注的主题/先修关系 + 同一学习会话的关联）；用于星图小簇与连线。 */
     val seedRelatedPointIds: List<String> = emptyList(),
-    /** 1.9.5 v3：3D 星图星座主题名（内容关联簇共享；孤立点/我的星团为空）。 */
+    /** 1.9.5 v3：2.5D 星图星座主题名（内容关联簇共享；孤立点为空）。 */
     val seedConstellationName: String = "",
 )
 
