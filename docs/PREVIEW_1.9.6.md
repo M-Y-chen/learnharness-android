@@ -200,9 +200,13 @@ gradle :app:testDebugUnitTest --console=plain
 
 ## 11. 发布记录（2027-01-01）
 
-> 发布后由回填提交更新：GitHub 预发布 `v1.9.6-preview` 的 release id、target commit、published_at、资产 digest；官网页面提交与线上验收结果；README「发布清单」同步。发布前本节保留为待回填。
-
-（发布后回填）
+- **GitHub 预发布**：`v1.9.6-preview`（release id `506413698`；`draft=false`、`prerelease=true`、`make_latest=false`；target `9fc8eec4702028e1ef2efd62b1b17b01e8546ee6`；`published_at=2027-01-01T11:40:48Z`；<https://github.com/M-Y-chen/learnharness-android/releases/tag/v1.9.6-preview>）；资产：
+  - `Lijie-1.9.6-preview.apk`（89,707,221 字节；GitHub digest `sha256:0545598c7b9b95e1cadb6af370613e54a88b309e018a1268d18123dbd507958c`）
+  - `Lijie-question-bank-v1-2027-01-01.zip`（56,134,294 字节；GitHub digest `sha256:9bb61e5c1aeda0c1bb18292ff9c1bec16eed5fdd1ee4de88ff7e2ff7d61b4a59`）
+  - `SHA256SUMS.txt`（194 字节；sha256 `560d714174dbc2c9a1a6733a334af356608787a132fcea6595dac87623799ba5`）
+- **Android 仓库**：本地与远端 `main` = `9fc8eec4702028e1ef2efd62b1b17b01e8546ee6`（父 `e1965b2db6495c5ebf628f6563dc8f7bd1a17776`；树 `3d8888665de677ec8efc326eb8797710777c2918`；提交信息「1.9.6-preview：云图固定 2.5D（取消旋转）、通用易错点标题只留知识要点库、题库归档刷新」；40 文件变更，+904/−233）；`releases/latest` 仍为稳定版 `v1.3.0`（id `502240711`），1.9.5-preview 资产与历史保留。
+- **官网**：页面提交本地 `4db802acd31aeff65f68e773cc532a1c37372d9c` → 远端 `23ffebd6caa4a40415ecedb3cfdb248cbb62494c`（树 `a89e609d5f62de7456d80f993f522e1303ee6acc`；API 推送，2 文件：`index.html`、`assets/js/i18n.js`；GitHub Pages 构建成功）；官网 README 验收记录本地 `6814eb8267b82e15005930350cda948e41c657c6` → 远端 `1b2ea67705094f5459679cf775aba5c2c24bd768`。线上浏览器复验 **31/31** 通过（Chrome 无头，桌面 1440×900 + 移动 390×844，中英双语；`site-review-v0196/live/verify.json`）：首屏版本与 CTA/下载按钮、Android 卡文件名/版本/大小/SHA 与复制按钮、6 条安装说明、功能卡 8 / FAQ 11、无旧 1.9.5 APK/Release 链接、无横向溢出、无 page/console error、无失败请求、自定义 404、三资产 Range `206`。
+- **公网 Release 验证（快速校验 21/21）**：GitHub API 核对 release id / target / prerelease / 三资产大小与 digest 全部与本地一致；`releases/latest` 为 `v1.3.0`；`SHA256SUMS.txt` 全文下载与本地一致且两行匹配 APK/ZIP；Range 探测 APK `0-0/89707221`、ZIP `0-0/56134294`、SUMS `0-0/194`（均 206）。**未重新完整下载 146 MB 二进制资产**：本机到 GitHub Release CDN 限速（实测单流 2 MB 48.1 s ≈ 0.04 MB/s；4×2 MB 并行 116.1 s ≈ 0.07 MB/s），预计完整下载需 35–60 分钟；完整性由 GitHub digest + 本地 SHA-256 + SUMS 全文 + Range 大小交叉验证。结果 `F:\Study\qingxue-work\free-llm\release-verify-196.json`、日志 `verify-public-196-fast.log`；带完整下载的 `verify-public-196.mjs` 元数据检查在 `verify-public-196.log` 已 PASS，完整下载阶段因限速中止。
 
 ## 12. 相关文档
 
